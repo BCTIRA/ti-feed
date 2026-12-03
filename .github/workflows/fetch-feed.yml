@@ -1,0 +1,36 @@
+name: Fetch Inoreader feed
+
+on:
+  schedule:
+    # Hourly at :50 UTC on weekdays. Covers 06:50-18:50 Berlin time in winter and summer,
+    # so a fresh snapshot is ready before every Claude run at :05.
+    - cron: '50 4-17 * * 1-5'
+    # Every three hours at weekends, so weekend items are kept for Monday's briefing.
+    - cron: '50 */3 * * 0,6'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-feed
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch feed and merge new items
+        env:
+          FEED_URL: ${{ secrets.FEED_URL }}
+        run: python3 .github/scripts/fetch_feed.py
+      - name: Commit snapshot
+        run: |
+          git config user.name "ti-feed-bot"
+          git config user.email "ti-feed-bot@users.noreply.github.com"
+          git add feed/
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Feed snapshot $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push
