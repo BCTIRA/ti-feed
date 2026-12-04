@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-04T12:46:19+00:00",
+ "updated": "2026-12-04T13:58:17+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-04T02:41:16+00:00",
-  "newest": "2026-12-04T12:43:46+00:00",
-  "new_items": 14
+  "oldest": "2026-12-04T07:02:01+00:00",
+  "newest": "2026-12-04T13:53:48+00:00",
+  "new_items": 17
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764ef9fbd4": {
@@ -2475,6 +2475,240 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764d7e2685",
    "_first_seen": "2026-12-04T12:46:19+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d8cec59": {
+   "title": "Smartphones und Computer: Speicherkrise mit steigenden Preisen soll noch zwei Jahre anhalten",
+   "url": "https://www.golem.de/news/smartphones-und-computer-speicherkrise-mit-steigenden-preisen-soll-noch-zwei-jahre-anhalten-2612-216029.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216029-612384-612382_rc.jpg\" width=\"416\" height=\"234\" alt=\"216029-612384-612382_rc.jpg\">Die Speicherkrise drückt auf Absatz und Preise. Marktforscher erwarten 2027 einen Verkaufsrückgang bei Smartphones unter den Wert von 2012. (<a href=\"https://www.golem.de/specials/pc-und-notebooks/\">PC &amp; Notebooks</a>, <a href=\"https://www.golem.de/specials/smartphone/\">Smartphone</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216029&amp;page=1&amp;ts=1796392021\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-04T13:53:48+00:00",
+   "authors": [
+    {
+     "name": "Tobias Költzsch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d8cec59",
+   "_first_seen": "2026-12-04T13:58:17+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d8dd7fd": {
+   "title": "Chinese-speaking hackers spied on dozens of organizations in Russia and Belarus",
+   "url": "https://therecord.media/china-hackers-russia-belarus",
+   "content_html": "Chinese-speaking hackers have targeted dozens of organizations in Russia and Belarus as part of a cyber-espionage operation dating back to at least 2022, Kaspersky researchers said.",
+   "date_published": "2026-12-04T13:46:42+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/Gen_AI_b3c549b81a.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d8dd7fd",
+   "_first_seen": "2026-12-04T13:58:17+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d8e0944": {
+   "title": "Cyberangriff auf Verivox: Angreifer erbeuten auch Bankverbindungen",
+   "url": "https://www.heise.de/news/Cyberangriff-auf-Verivox-Angreifer-erbeuten-auch-Bankverbindungen-11549882.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Cyberangriff-auf-Verivox-Angreifer-erbeuten-auch-Bankverbindungen-11549882.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/1/2/2/shutterstock_2402114883-1477bf50b9d1c602.jpeg\" alt=\"Ein Smartphone zeigt im App Store die Verivox-App mit einer Person im Vordergrund\"></a></p><p>Bei einem Cyberangriff auf Verivox haben Unbekannte auch Bankverbindungen entwendet. Wie viele Kunden betroffen sind, lässt das Unternehmen offen.</p>",
+   "date_published": "2026-12-04T13:45:22+00:00",
+   "authors": [
+    {
+     "name": "Alexander Preczek"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d8e0944",
+   "_first_seen": "2026-12-04T13:58:17+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d8fc576": {
+   "title": "Roche activates security measures after alleged cyber attack",
+   "url": "https://databreaches.net/2026/12/04/roche-activates-security-measures-after-alleged-cyber-attack/",
+   "content_html": "Marleen ​Kaesebier reports:  Roche on Friday said it had activated its incident response procedures after the ​Swiss pharmaceuticals company became the latest firm to be ‌hit by a possible cyber attack. “Roche is aware of reports concerning a potential cybersecurity incident,” the company said in a statement. “As part ​of our standard processes, we activated...",
+   "date_published": "2026-12-04T13:32:52+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d8fc576",
+   "_first_seen": "2026-12-04T13:58:17+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d892ec2": {
+   "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
+   "url": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/06/Feedback-Friday.jpeg\" alt=\"Feedback-Friday.jpeg\"></p><p>Experts commented on the NSA’s call to speed up the post-quantum transition, Anthropic’s research, and crypto agility.</p> \n<p>The post <a href=\"https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/\">Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-04T13:23:02+00:00",
+   "authors": [
+    {
+     "name": "Eduard Kovacs"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d892ec2",
+   "_first_seen": "2026-12-04T13:58:17+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d893d06": {
+   "title": "AWS Announces New Continuum Capabilities to Boost AI Security",
+   "url": "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent",
+   "content_html": "At AWS Re:Invent, Amazon Web Services unveiled security features previously available only to organizations in Glasswing or Daybreak, making them accessible to enterprises.",
+   "date_published": "2026-12-04T13:22:36+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt0ad606d551f8c860/6894e4130a8f4f54e601d5dc/aws_CynthiaLee_Alamy.jpg?width=1600&amp;quality=80&amp;disable=upscale"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Agam Shah"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d893d06",
+   "_first_seen": "2026-12-04T13:58:17+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d89b427": {
+   "title": "NASA contractor's $2,000 lunar rover wheel deal could buy him ten years",
+   "url": "https://www.theregister.com/offbeat/2026/12/04/nasa-contractors-2000-lunar-rover-wheel-deal-could-buy-him-ten-years/5314576",
+   "content_html": "A former NASA contractor stole a wheel from the space agency's VIPER lunar rover program and attempted to sell it for $2,000 on Facebook Marketplace. Christopher Garcia, a 28-year-old former Air Force reservist and NASA contractor, has pleaded guilty to theft of government property. He faces up to ten years in federal prison and a possible $250,000 fine. The wheel itself is estimated to be worth more than $40,000. The listing appeared in June 2025, and it is unclear whether anyone made an offer before a NASA employee spotted it and reported it to authorities at Johnson Space Center. Garcia deleted the listing, but investigators identified him anyway, according to the Department of Justice. NASA canceled the Volatiles Investigating Polar Exploration Rover (VIPER) in 2024 after reviewing the project's cost overruns and deciding to cut its losses. Although the rover was complete, it still needed further testing and integration. The planned launch had slipped from late 2023 to late 2024 and then to September 2025, prompting NASA's bean counters to swing the axe. VIPER was to be stripped for parts. Its mission was to hunt for lunar resources, particularly water ice. The Register asked NASA whether the wheel that turned up on Facebook Marketplace was part of the rover or a flight spare, and will update this article if the space agency responds. On September 19, 2025, NASA announced another route to the Moon for VIPER after canceling an earlier partnership solicitation in May that year. Blue Origin was awarded a contract including an option to deliver the trundlebot to the lunar south pole in late 2027. The original plan was to deliver it on Astrobotic's Griffin lander, which has yet to launch (the latest estimate is January 2027). It is not illegal to sell surplus NASA gear, although trying to flog lunar samples is likely to results in a visit from the authorities. The seller must hold legal title, and overseas sales must comply with applicable export controls. Exactly how Garcia got the wheel out of NASA's hands is unanswered. However, it might amuse some to imagine an engineer arriving one morning to find VIPER sitting on a stack of bricks. Sentencing is scheduled for February 25, before US District Judge David Hittner. ®",
+   "date_published": "2026-12-04T13:19:19+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=153730&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d89b427",
+   "_first_seen": "2026-12-04T13:58:17+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d89b408": {
+   "title": "Eurocops crack cash-cleaning platform used by Conti, Trickbot, arrest 4",
+   "url": "https://www.theregister.com/security/2026/12/04/eurocops-crack-cash-cleaning-platform-used-by-conti-trickbot-arrest-4/5314622",
+   "content_html": "A European police operation has drilled into the core of a veteran money laundering machine used by some of Russia's most prolific cybercriminals, seizing huge sums of cash and securing four arrests. Led by German authorities, investigators shuttered the SEVA cryptocurrency laundering service, grabbing its \"meticulously maintained accounting records\" as well as its backend infrastructure. Formerly known as SEVA Club, the money-laundering-as-a-service site was primarily marketed to Russian-speaking users via underground forums since 2015, with known clients including Conti, Rhysida, and Trickbot. All three of the groups were frontrunning outfits in the cybercrime and ransomware scenes during their respective heydays. SEVA allowed clients to exchange cryptocurrencies for other tokens, as well as make transfers to bank accounts and cash withdrawals in fiat currencies, such as US dollars and Russian rubles. These withdrawals were made in the US, EU, and Russia. Through examining SEVA's files and accounting records, investigators said they uncovered a \"highly complex network of money mules\" with more than 150 user accounts, and the same records kept a clear tally of its customers. Ongoing analyses of these files, as well as the 12 million private messages seized from SEVA's servers, are expected to result in additional arrests, officials said. Police have already made four arrests. Two of the main alleged operators, a man and a woman, both Russian nationals aged 37, were detained by Serbian authorities in Belgrade. Two more people were cuffed in Czechia in a separate probe into a romance scam that authorities suspect caused at least €690,000 ($774,000) in damages. SEVA allegedly laundered the proceeds. Police in Prague detained a 55-year-old Kyrgyz national and a 70-year-old Czech national born in Russia under suspicion of handling the fraud's proceeds and facilitating the cash withdrawals in Germany. German police also identified a German-Russian resident of the Rhein-Erft district, west of Köln, who is suspected of renting infrastructure for SEVA. No arrest was made, though \"police action was taken,\" officials said. Investigators believe SEVA may have processed billions of dollars' worth of transactions during its lifetime, judging by its books. Their analysis showed a turnover of $620 million in Bitcoin alone, with much more expected to have moved through other cryptocurrencies. Police seized assets worth more than €270 million ($291,000). \"Our crackdown on SEVA will keep the cybercriminal scene busy,\" said Carsten Meywirth, head of the Federal Criminal Police Office's (BKA) cybercrime unit. \"The evidence we seized brings us close to tracking down many of the perpetrators. \"They will also have to find new ways to monetize their loot in the future. This has once again increased the risk for cybercriminals on several levels.\" The operation took place between December 1-2 and involved authorities from Czechia, Serbia, and the US. In Germany, the Frankfurt am Main Public Prosecutor's Office – Central Office for Combating Internet Crime (ZIT) – was also involved. The SEVA takedown is the latest effort by global law enforcement to hit the business model of cybercrime from different angles. Some operations target the groups themselves, with mixed long-term results. Over time, police learned that lasting impact meant undermining trust in leading criminal enterprises until they collapsed. The National Crime Agency's takedown of LockBit, for example, saw officials leak internal logs that confirmed group leadership stored information about affiliates and retained victims’ data even after paying a ransom. Before long, the once-leading ransomware titan all but shut down after affiliates fled for other operations. Other efforts have targeted the infrastructure that supports these gangs, such as bulletproof hosting providers on which cybercriminals rely to host their leak sites, as well as the platforms that help them get paid and clean their cash. The UK most recently announced more drastic steps, confirming it will go ahead with a polarizing ransomware payments ban, which it described this week as a first-of-its-kind measure. ®",
+   "date_published": "2026-12-04T13:19:19+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=261161&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d89b408",
+   "_first_seen": "2026-12-04T13:58:17+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d8a672b": {
+   "title": "E-Autos: Ministerium widerspricht Bericht über Kfz-Steuerreform",
+   "url": "https://www.golem.de/news/e-autos-ministerium-widerspricht-bericht-ueber-kfz-steuerreform-2612-216015.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216015-612313-612310_rc.jpg\" width=\"416\" height=\"234\" alt=\"216015-612313-612310_rc.jpg\">Kommt die Kfz-Steuer für E-Autos? Das Finanzministerium widerspricht einem Bericht: Entscheidungen stünden derzeit nicht an. (<a href=\"https://www.golem.de/specials/elektroauto/\">Elektroauto</a>, <a href=\"https://www.golem.de/specials/politik-recht/\">Politik</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216015&amp;page=1&amp;ts=1796389741\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-04T13:14:22+00:00",
+   "authors": [
+    {
+     "name": "Michael Linden"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d8a672b",
+   "_first_seen": "2026-12-04T13:58:17+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d8aaf31": {
+   "title": "OpenEMR healthcare software bugs exploited for credential theft",
+   "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+   "content_html": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
+   "date_published": "2026-12-04T13:12:34+00:00",
+   "authors": [
+    {
+     "name": "Bill Toulas"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d8aaf31",
+   "_first_seen": "2026-12-04T13:58:17+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d8af38b": {
+   "title": "Google Pillowfort: KI-Tool macht Spieleentwicklung zum Kinderspiel",
+   "url": "https://www.heise.de/news/Google-Pillowfort-KI-Tool-macht-Spieleentwicklung-zum-Kinderspiel-11549866.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Google-Pillowfort-KI-Tool-macht-Spieleentwicklung-zum-Kinderspiel-11549866.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/1/1/4/CleanShot_2026-12-04_at_13.49.40-92dd1d3bdc733881.jpeg\" alt=\"Eine Spielszene in einer bunten Fantasiewelt mit schwebenden Plattformen und Figuren\"></a></p><p>Das experimentelle Web-Tool Pillowfort, das Anfang Dezember vorgestellt wurde, macht aus wenigen Sätzen lauffähige Spiele. EU-Nutzer sind vorerst außen vor.</p>",
+   "date_published": "2026-12-04T13:10:46+00:00",
+   "authors": [
+    {
+     "name": "Malte Kirchner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d8af38b",
+   "_first_seen": "2026-12-04T13:58:17+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d8af384": {
+   "title": "heise-Angebot: iX-Workshop: Industrial Security nach IEC 62443 – Ein Praxisleitfaden",
+   "url": "https://www.heise.de/news/iX-Workshop-Industrial-Security-nach-IEC-62443-Ein-Praxisleitfaden-11533426.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/iX-Workshop-Industrial-Security-nach-IEC-62443-Ein-Praxisleitfaden-11533426.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/5/7/9/7/Standard-IEC-62443-Industrial-Security_Ticker-Header-16-9-83945ac7315ce442.png\" alt=\"iX-Workshop: KRITIS-Anforderungen in der Praxis\"></a></p><p>IEC 62443 für industrielle Automatisierungs- und Steuerungssysteme – Wie Sie Ihre Produktentwicklung von Anfang an sicher und normenkonform gestalten.</p>",
+   "date_published": "2026-12-04T13:10:46+00:00",
+   "authors": [
+    {
+     "name": "Ilona Krause"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d8af384",
+   "_first_seen": "2026-12-04T13:58:17+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d8bdf2b": {
+   "title": "Schnelle Fouriertransformation: WTF, FFT?! ... oder wie Gauß das nukleare Wettrüsten hätte verhindern können",
+   "url": "https://www.golem.de/news/schnelle-fouriertransformation-wtf-fft-oder-wie-gauss-das-nukleare-wettruesten-haette-verhindern-koennen-2612-215862.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/215862-611624-611622_rc.jpg\" width=\"416\" height=\"234\" alt=\"215862-611624-611622_rc.jpg\">Was haben Musikdateien, WLAN und Kernwaffentests gemeinsam? Ein mathematischer Algorithmus hat die Verarbeitung von Signalen revolutioniert. Ein Deep Dive von Stefan Ruloff (<a href=\"https://www.golem.de/specials/wissen/\">Wissen</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=215862&amp;page=1&amp;ts=1796389202\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-04T13:04:23+00:00",
+   "authors": [
+    {
+     "name": "Stefan Ruloff"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d8bdf2b",
+   "_first_seen": "2026-12-04T13:58:17+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d8bdf22": {
+   "title": "Anzeige: Gaming-Monitor mit 27'', WQHD, 144 Hz zum Tiefstpreis bei Amazon",
+   "url": "https://www.golem.de/news/anzeige-gaming-monitor-mit-27-wqhd-144-hz-zum-tiefstpreis-bei-amazon-2612-216030.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216030-612392-612390_rc.jpg\" width=\"416\" height=\"234\" alt=\"216030-612392-612390_rc.jpg\">Ein Gaming-Monitor von Acer mit 27''-IPS-Display, WQHD-Auflösung, 144 Hz und 2-W-Lautsprechern ist bei Amazon zum Tiefstpreis erhältlich. (<a href=\"https://www.golem.de/specials/tv-und-monitore/\">TV &amp; Monitore</a>, <a href=\"https://www.golem.de/specials/display/\">Display</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216030&amp;page=1&amp;ts=1796389141\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-04T13:04:23+00:00",
+   "authors": [
+    {
+     "name": "Antje Lüth"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d8bdf22",
+   "_first_seen": "2026-12-04T13:58:17+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d748048": {
+   "title": "#TGIQF: Das kleine Quiz rund um Nano",
+   "url": "https://www.heise.de/news/TGIQF-Das-kleine-Quiz-rund-um-Nano-11548011.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/TGIQF-Das-kleine-Quiz-rund-um-Nano-11548011.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/1/7/5/Overlay_TGIQF_1__55_-abb57886cfe4955d.png\" alt=\"Farbige Rasterelektronenmikroskop-Aufnahme von Kristallen.\"></a></p><p>Die Nanotechnik ist aus der Wissenschaft und Technik nicht mehr wegzudenken. Ein kleines Quiz über sehr kleine Dimensionen. Knobeln Sie mit! </p>",
+   "date_published": "2026-12-04T13:00:15+00:00",
+   "authors": [
+    {
+     "name": "Markus Will"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d748048",
+   "_first_seen": "2026-12-04T13:58:17+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d75cb3a": {
+   "title": "Ausprobiert: Das kann Apples HomeView – und das nicht",
+   "url": "https://www.heise.de/news/Ausprobiert-Das-kann-Apples-HomeView-und-das-nicht-11539891.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Ausprobiert-Das-kann-Apples-HomeView-und-das-nicht-11539891.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/9/0/6/6/aufmacher-1795976188367-0bd1c3a2da879d86.png\" alt=\"Frau sitzt am Tisch und schreibt in ein Notizbuch, daneben steht ein Apple HomeView\"></a></p><p>Noch ist Apples Smart-Home-Hub nicht in der EU erhältlich. Wir konnten bereits einen Blick auf ein US-Modell werfen – und seine Vor- und Nachteile.</p>",
+   "date_published": "2026-12-04T12:50:40+00:00",
+   "authors": [
+    {
+     "name": "Ben Schwan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d75cb3a",
+   "_first_seen": "2026-12-04T13:58:17+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d75cb36": {
+   "title": "Proxmox Datacenter Manager 1.2 erweitert Verwaltung verteilter Infrastrukturen",
+   "url": "https://www.heise.de/news/Proxmox-Datacenter-Manager-1-2-erweitert-Verwaltung-verteilter-Infrastrukturen-11549728.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Proxmox-Datacenter-Manager-1-2-erweitert-Verwaltung-verteilter-Infrastrukturen-11549728.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/0/4/3/Proxmox-Datacenter-Manager-1-2-Overview-Dashboard-174410bacee0b103.png\" alt=\"Das Dashboard des Proxmox Datacenter Managers\"></a></p><p>Der Proxmox Datacenter Manager 1.2 erweitert die zentrale Verwaltung verteilter Infrastrukturen um Massenaktionen, Konsolenzugriff und differenzierte Rechte.</p>",
+   "date_published": "2026-12-04T12:50:40+00:00",
+   "authors": [
+    {
+     "name": "Michael Plura"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d75cb36",
+   "_first_seen": "2026-12-04T13:58:17+00:00"
   }
  }
 }
