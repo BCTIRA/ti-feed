@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-04T06:48:32+00:00",
+ "updated": "2026-12-04T09:13:22+00:00",
  "last_snapshot": {
-  "item_count": 20,
-  "oldest": "2026-12-04T01:17:08+00:00",
-  "newest": "2026-12-04T06:42:14+00:00",
-  "new_items": 9
+  "item_count": 100,
+  "oldest": "2026-12-03T16:47:24+00:00",
+  "newest": "2026-12-04T09:13:20+00:00",
+  "new_items": 51
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764ef9fbd4": {
@@ -984,6 +984,733 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764d420e43",
    "_first_seen": "2026-12-04T06:48:32+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d6bc2ae": {
+   "title": "Nasa-Rover: Dieb wollte Mondrover-Rad bei Facebook verkaufen",
+   "url": "https://www.golem.de/news/nasa-rover-dieb-wollte-mondrover-rad-bei-facebook-verkaufen-2612-216009.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216009-612279-612274_rc.jpg\" width=\"416\" height=\"234\" alt=\"216009-612279-612274_rc.jpg\">Ein Rad eines Mondrovers zu stehlen, ist eigentlich töricht genug. Der Dieb wollte es zudem bei Facebook verkaufen. (<a href=\"https://www.golem.de/specials/nasa/\">Nasa</a>, <a href=\"https://www.golem.de/specials/jeff-bezos/\">Jeff Bezos</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216009&amp;page=1&amp;ts=1796375042\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-04T09:13:20+00:00",
+   "authors": [
+    {
+     "name": "Tobias Költzsch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d6bc2ae",
+   "_first_seen": "2026-12-04T09:13:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d54eef1": {
+   "title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
+   "url": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2023/10/F5-Vulnerability.jpg\" alt=\"F5-Vulnerability.jpg\"></p><p>This will be F5’s third AI security acquisition in the last 15 months, after buying CalypsoAI for $180 million and SurePath AI for $50 million.</p> \n<p>The post <a href=\"https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/\">F5 Bets $700 Million on AI Agent Security With Zenity Deal</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-04T09:04:35+00:00",
+   "authors": [
+    {
+     "name": "Eduard Kovacs"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d54eef1",
+   "_first_seen": "2026-12-04T09:13:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d554e34": {
+   "title": "Ransomware-Bande behauptet Datenklau bei Nvidia",
+   "url": "https://www.heise.de/news/Ransomware-Bande-behauptet-Datenklau-bei-Nvidia-11548968.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Ransomware-Bande-behauptet-Datenklau-bei-Nvidia-11548968.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/6/5/6/2026-12-04-Nvidia-Sicherheit-Problem-Aufmacher-38ba36ac37bee894.png\" alt=\"Das Nvidia-Logo vor einem Hintergrund aus grünem Programmcode.\"></a></p><p>Die Cybergang INC Ransom behauptet auf ihrer Leaksite im Darknet, große Mengen an vertraulichen Daten bei Nvidia kopiert zu haben.</p>",
+   "date_published": "2026-12-04T09:03:09+00:00",
+   "authors": [
+    {
+     "name": "Dirk Knop"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d554e34",
+   "_first_seen": "2026-12-04T09:13:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d55dbf6": {
+   "title": "AWS European Sovereign Cloud: architecture, assurance, and compliance",
+   "url": "https://www.theregister.com/paas-and-iaas/2026/12/04/partner-content-partner-content-aws-european-sovereign-cloud-architecture-assurance-and-compliance/5312386",
+   "content_html": "Hi, I'm Mustafa Isik, Chief Technologist, Sovereign Cloud, Amazon Web Services. I lead a team of technology and compliance specialists focused on digital sovereignty, working closely with customers, partners, regulators, but also national and international cybersecurity authorities in Europe and globally. In this presentation, I will give you a comprehensive overview of the AWS European Sovereign Cloud, what it is, how it's built, why it matters, and what's available to you today. I'll walk you through the sovereignty assurances we've designed into the architecture, the compliance milestones we've already achieved, the services and capabilities available, and real examples of organizations building on it today. Whether you're evaluating sovereign cloud options, navigating regulatory requirements like DORA or NIS2 or simply exploring how to innovate without compromising control, this session is for you. How does digital sovereignty differ from traditional data residency?  There is no single definition of digital sovereignty. It means different things to different organizations, depending on their industry, their regulatory environment, and their risk posture. But from our conversations with thousands of customers, partners and regulators, we've identified consistent themes. At AWS, we organize these into two core dimensions. What are the key pillars of AWS European Sovereign Cloud? First, data sovereignty. This is about data residency: where your data physically resides? And it's about operator access restrictions: who can access your data and under what conditions? Second, operational sovereignty. This is about the resilience and survivability of your infrastructure, and it's about independence and transparency, understanding how your cloud operates and ensuring that it can function when exposed to different types of disruptive scenarios. These are the principles that guide everything we build and operate regarding digital sovereignty. They're not abstract; they're engineering requirements that drive real design decisions. The AWS Cloud is sovereign-by-design. Let me explain what that means. We offer a comprehensive set of cutting-edge technical measures, operational controls, and contractual protections that give customers control over where their data is located, who can access it, and how it's used. Security is and has always been our top priority at AWS. It's fundamental to digital sovereignty. You cannot have sovereignty without security, and we've built both into the foundation of our cloud from day one. We have the most proven operational experience of any cloud provider. Our customers benefit from a cloud and network architecture designed to meet the requirements of the most security sensitive organizations on the planet. Millions of customers around the world rely on AWS not simply for innovative technology, but for a secure and trustworthy foundation on which that technology operates. To provide greater transparency and assurance, we continue to pursue and obtain third-party attestations, accreditations, and certifications. Today, AWS supports more than 140 security standards and compliance certifications globally. But we know that for some customers, particularly in the European public sector and highly regulated industries, and for some of their workloads, they need something complementary that caters to different interpretations of specific requirements in the domains of data privacy, data protection, cybersecurity, and resilience and transparency. And that's exactly why we built what I'm about to describe. AWS offers a wide range of capabilities from distributed cloud to edge computing to meet requirements with capabilities wherever customers need them. Customers take advantage of the same services, same architecture, same APIs, and same tools across all environments. That consistency is critical. It accelerates innovation, increases operational efficiency, reduces costs, and helps you meet industry and government specific compliance standards without rearchitecting. This includes AWS regions, local zones, outposts, dedicated local zones, AI factories, and hybrid cloud and far edge solutions like EKS anywhere and IoT. And it includes the AWS European Sovereign Cloud. What makes AWS European Sovereign Cloud different from regular AWS regions, and why it matters for European organizations? We announced the general availability of the AWS European Sovereign Cloud on January 15, 2026. The AWS European Sovereign Cloud Region is located in the state of Brandenburg, Germany, supported by €7.8 billion investment in infrastructure, talent and skills development. Everything needed to operate the AWS European Sovereign Cloud is located in the European Union. The talent, the technology, the infrastructure, the leadership. What you find in the AWS European Sovereign Cloud is the experience you know from our other AWS Regions. The resilience of multiple availability zones, the security of the AWS Nitro system, encryption capabilities, and the full depth of AWS services. The AWS European Sovereign Cloud also has separate billing and usage metering systems operating entirely within the region. But there is more. The AWS European Sovereign Cloud is built on four fundamental assurances. The first assurance is enhanced data residency. Customers have always had control over the location of their data in AWS. Your customer content, the data you upload to S3 buckets, stored in RDS databases, and so on, stays within the AWS Region you select. That's true in every AWS Region globally. The AWS European Sovereign Cloud goes further. It allows customers to keep all the metadata they create within the EU. Elements like roles, permissions, resource tags, and configurations you use to operate on AWS. This is a meaningful distinction for organizations with broad EU data residency requirements. It's important to note that sovereignty is a continuum. Customers can choose to deploy their data to any of our eight existing AWS European regions to keep data securely in Europe, or they can build on our six regions located within EU member states to meet specific EU data residency needs. The AWS European Sovereign Cloud provides the broadest level of residency assurance for those who require it. The second assurance is operational autonomy. The AWS European Sovereign Cloud has no critical dependencies, physical or logical, on any AWS infrastructure outside of the EU. It is more than a region; it is an independent cloud. Daily operations, technical support, and customer services are provided exclusively by EU residents who are located in EU member states and subject to EU law. Datacenters are exclusively managed by EU residents located in the EU. We are also gradually transitioning the AWS European Sovereign Cloud to be operated exclusively by EU citizens located in the EU. During this transition period we will continue to work with a blended team of EU residents and EU citizens located in the EU. Its unique design allows it to continue operations indefinitely, even in the event of disruption of communications with the rest of the world. To support continuity, even in extreme circumstances, authorized AWS employees of the European Sovereign Cloud have independent access to a replica of the source code necessary to maintain services. That is a level of operational independence that is unique to the AWS European Sovereign Cloud. The third assurance is European governance. Who controls AWS European Sovereign Cloud? AWS has established a dedicated governance structure in Europe. We incorporated a new parent company, AWS European Sovereign Cloud GMBH, in Germany, along with three local subsidiaries, one for infrastructure, one for research and development, and one serving as a trust and certificate provider. The AWS European Sovereign Cloud is led by EU citizens who are required to comply with European laws and act in the best interest of the region. Two EU member state citizens",
+   "date_published": "2026-12-04T09:01:34+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5312388&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d55dbf6",
+   "_first_seen": "2026-12-04T09:13:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d57060b": {
+   "title": "Calm the FUD down and use post-quantum cryptography, says former NSA cyber boss",
+   "url": "https://www.theregister.com/security/2026/12/04/calm-the-fud-down-and-use-post-quantum-cryptography-says-former-nsa-cyber-boss/5314463",
+   "content_html": "A few voices of sanity have entered the encryption-is-broken, sky-is-falling chat. “There is no break of RSA,” former National Security Agency cyber boss Rob Joyce said on Thursday in a LinkedIn post, noting that “people are reading too much into the government advisories and listening to conjecture.” “Elliptic curve crypt is still solid,” Joyce continued. “Use modern key lengths. Avoid already deprecated crypt.” The real takeaways from the US and UK lead cybersecurity agencies' alerts are that “AI advancements are bringing Q-day, the day a practical quantum computer will threaten classical cryptography, closer,” according to Joyce. “Generally, people are woefully unprepared with a Q-day transition plan and need to implement the recommended actions.” On Wednesday, the US National Security Agency issued an alert urging national security system owners, operators, and vendors to take “immediate actions” toward adopting post-quantum cryptography. The NSA cited “recent discoveries” - but didn’t provide any specific details - from AI companies about security threats to current cryptographic systems, along with the decades-old threat of super-powerful quantum computers breaking public-key encryption. A day later, the UK National Cyber Security Centre confirmed that there is, in fact, a previously undisclosed discovery affecting today’s cryptography, but said there is \"no immediate threat.” Also on Thursday, Ciaran Martin, who founded the UK’s NCSC and served as its first CEO, weighed in on all the AI and Q-day doomerism (cough: Matthew Prince). “If Wall Street and the City of London genuinely thought that RSA or another key plank of cryptography was already secretly broken, there would have been a massive financial market impact,” Martin wrote on LinkedIn. “Please everyone – read the actual American and British government documents,” he added. “They’re important and useful and clear about what we have to do to protect our systems from advancing AI capabilities. Read them, not the commentary around them.” Not a 0day risk None of this should come as a surprise to anyone. Security researchers have lamented the hypothetical risk of Q-day for three decades now. More recently, Western governments began warning that state-sponsored hackers - including those working for China - don’t need to wait until Q-day when they can simply “steal now, decrypt later” once a cryptographically relevant quantum computer becomes available. In 2022, the White House issued a national security memorandum to address quantum computing and security, including ordering federal agencies to begin a multi-year process of migrating computer systems to quantum-resistant cryptography. Two years later, NIST released its first three finalized post-quantum cryptography (PQC) standards, and President Trump issued two more post-quantum directives in June 2025 and June 2026. The first directed the Department of Homeland Security to publish and maintain a list of product categories supporting post-quantum cryptography, which CISA published in January 2026. The second requires federal agencies to migrate high-value assets and high-impact systems, excluding national security systems, to NIST-approved PQC key establishment by December 31, 2030, and PQC digital signatures a year later. It also directs regulators to propose a December 31, 2030 compliance deadline for covered federal contractors. Despite all of this, nearly 90 percent of internet-facing SSH servers still don't support PQC, according to research published by Forescout in June. The recent, rapid advances in AI and its mathematical skills are real. The ominous, over-hyped nothingburger from Anthropic on Monday: not so much. All of this, however, has raised the collective Q-day anxiety to a fever pitch. But organizations already have a clear roadmap for the transition. What to do now The NSA wants national security system owners to specify Commercial National Security Algorithm Suite 2.0 – a suite of quantum-resistant cryptographic algorithms – in new purchases. US and Australian cybersecurity agencies advise organizations to inventory their cryptographic dependencies, assess risks, verify third-party vendors' PQC readiness, and implement mitigations. As Palo Alto Networks EVP of Network Security Anand Oswal said on Tuesday: “Prioritize sensitive, long-lived data and critical communications. Use approved post-quantum standards and hybrid key establishment, so a breakthrough against one algorithm doesn’t expose your data.” The UK government advises organizations to adopt NCSC’s post-quantum TLS profiles and ask their cloud services providers how and when they will introduce quantum-resistant encryption and support recommended PQC profiles. “This is a strategic call to arms. It is not a tactical emergency,” Joyce said. “Heed the warning. Get moving toward quantum resistance. Don't cancel your evening and weekend plans.” ®",
+   "date_published": "2026-12-04T08:48:29+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=262682&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d57060b",
+   "_first_seen": "2026-12-04T09:13:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d57a8df": {
+   "title": "Woolworths discloses data breach affecting 14 million Australians",
+   "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/04/Woolworths-store.jpg\" alt=\"Woolworths-store.jpg\"></p>Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of 14 million Australians. [...]",
+   "date_published": "2026-12-04T08:43:37+00:00",
+   "authors": [
+    {
+     "name": "Sergiu Gatlan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d57a8df",
+   "_first_seen": "2026-12-04T09:13:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d5192ad": {
+   "title": "Heimnetz: Speicherkrise macht Fritzboxen noch teurer",
+   "url": "https://www.golem.de/news/heimnetz-speicherkrise-macht-fritzboxen-noch-teurer-2612-216003.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216003-612260-612258_rc.jpg\" width=\"416\" height=\"234\" alt=\"216003-612260-612258_rc.jpg\">Sieben Fritzboxen und weitere Geräte erhalten höhere Preisempfehlungen. Fritz verweist auf teuren Arbeitsspeicher. (<a href=\"https://www.golem.de/specials/fritz-box/\">Fritzbox</a>, <a href=\"https://www.golem.de/specials/netzwerk/\">Netzwerk</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216003&amp;page=1&amp;ts=1796372641\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-04T08:29:02+00:00",
+   "authors": [
+    {
+     "name": "Nils Matthiesen"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d5192ad",
+   "_first_seen": "2026-12-04T09:13:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d5281fa": {
+   "title": "Roboterhund von Pudu Robotics unterstützt Forscher bei Gletscher-Expedition",
+   "url": "https://www.heise.de/news/Roboterhund-von-Pudu-Robotics-unterstuetzt-Forscher-bei-Gletscher-Expedition-11548914.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Roboterhund-von-Pudu-Robotics-unterstuetzt-Forscher-bei-Gletscher-Expedition-11548914.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/6/2/9/Pudu_D5-c06ecd903f39c6a0.jpeg\" alt=\"Pudu D5-Roboterhund auf eisigem Untergrund.\"></a></p><p>Der vierbeinige Roboterhund Pudu D5 unterstützte Forscher bei einer Gletscher-Expedition, transportierte Ausrüstung und filmte in Eishöhlen.</p>",
+   "date_published": "2026-12-04T08:21:30+00:00",
+   "authors": [
+    {
+     "name": "Oliver Bünte"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d5281fa",
+   "_first_seen": "2026-12-04T09:13:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d5281f0": {
+   "title": "unkernel: Linux-Kernel als WebAssembly bootet im Browser in unter einer Sekunde",
+   "url": "https://www.heise.de/news/unkernel-Linux-Kernel-als-WebAssembly-bootet-im-Browser-in-unter-einer-Sekunde-11548239.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/unkernel-Linux-Kernel-als-WebAssembly-bootet-im-Browser-in-unter-einer-Sekunde-11548239.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/2/9/0/Zakharchuk_Shutterstock.com-53c36a709d124d50.png\" alt=\"zwei Laptop-Monitore nebeneinander, auf denen Codezeilen zu sehen sind.\"></a></p><p>Ein Link genügt für ein komplettes Linux samt Paketmanager im Browser-Tab. In Chromium-Browsern darf es auch auf USB und Bluetooth zugreifen.</p>",
+   "date_published": "2026-12-04T08:21:30+00:00",
+   "authors": [
+    {
+     "name": "Kornelius Kindermann"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d5281f0",
+   "_first_seen": "2026-12-04T09:13:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d52c07e": {
+   "title": "Trek Rail+ im Test: Auch mit 750 Watt kommen wir ins Schwitzen",
+   "url": "https://www.golem.de/news/trek-rail-im-test-auch-mit-750-watt-kommen-wir-ins-schwitzen-2612-215548.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/215548-610125-610123_rc.jpg\" width=\"416\" height=\"234\" alt=\"215548-610125-610123_rc.jpg\">Beim Antritt hilft der Bosch-Motor sofort, bei langen Anstiegen fordert er unsere Kondition. Das Trek Rail+ fährt sich anstrengender als gedacht. Gut so. Ein Test von Mario Petzold (<a href=\"https://www.golem.de/specials/e-bike/\">E-Bike</a>, <a href=\"https://www.golem.de/specials/test/\">Test</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=215548&amp;page=1&amp;ts=1796372102\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-04T08:19:26+00:00",
+   "authors": [
+    {
+     "name": "Mario Petzold"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d52c07e",
+   "_first_seen": "2026-12-04T09:13:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d5c0139": {
+   "title": "Jensen Huang did not wear a leather jacket for his Senate roasting",
+   "url": "https://www.theregister.com/legal/2026/12/04/jensen-huang-did-not-wear-a-leather-jacket-for-his-senate-roasting/5314486",
+   "content_html": "For the genius whose brilliance made Nvidia one of the most valuable companies in the world, CEO Jensen Huang's memory was awfully fuzzy during almost three hours of testimony before the Senate Banking Committee on Thursday. In case you've been on an extended break with no internet connectivity, Huang resigned last month after news broke that he had engaged in multiple affairs with employees and business partners, including one who may have been a Chinese intelligence asset and whose company Megaspeed now faces allegations of GPU smuggling. Under apparent pressure from the Trump administration, the board reinstated Huang last week. He was out of the big chair for less than two weeks. The legislative branch of the US government wants to know why and if he broke any laws or caused national security problems. Dressed in a suit instead of his once-customary leather jacket, Huang faced an onslaught of questions from committee members. He often couldn't quite recall much about his dealings with Megaspeed or its former exec Alice Huang (no relation), the alleged Chinese spy with whom he'd engaged in an extramarital affair between late 2024 and late 2025. Or was it early 2026? When pressed about the relationship, Huang couldn't recall exactly when he broke things off. Huang's claimed ignorance didn't go over well with committee members, including Senator John Kennedy (R-LA), who ridiculed the executive's lack of judgment and awareness. \"We have an attractive Chinese businesswoman, twenty years your junior, who's buying billions of dollars' worth of Nvidia chips and technology. Nvidia is making a 75 percent profit margin on those chips. She's using that technology to run a datacenter or datacenters whose main customers were ... listed as Chinese military companies by the Department of Defense,\" Kennedy stated. \"On top of that, she wants to have sex with you. That didn't raise any red flags?\" Apparently not. As Huang emphasized that he saw \"no red flags\" from Nvidia's work with Megaspeed, telling senators that he didn't believe Megaspeed was engaged in smuggling GPUs into China nor that Alice Huang was a spy. \"We have done site visits, and we did investigations, and we have found no evidence that the concerns were substantiated,\" Huang said of Megaspeed. That's despite the fact that Nvidia's own general counsel, Tim Teter, placed the company on a no-ship list in 2025 after a US Commerce Department investigation. Teter did that after Nvidia conducted on-site inspections of Megaspeed's datacenters, which apparently did raise red flags. Asked when he became aware that Megaspeed may have been diverting chips to China, Huang told Senator Mike Rounds (R-SD) that he would be guessing, but it would have been around 2025 as investigations were taking place. Pressed on whether Nvidia made the Commerce Department aware of its investigation into Megaspeed and the no-ship order, Huang claimed ignorance. Likewise, when pressed about whether he discussed the decision with Alice Huang, the exec said he couldn't recall when he was told about the no-sell order. But the exec assured senators that Nvidia is hard at work solving the mystery. \"I don't personally, at this moment, have all the details. We have a large team of people studying it,\" he said about reports that investigators have tied companies affiliated with Megaspeed to GPU smuggling into China. \"We are learning about this, relatively, in real time, just as everybody else is. And we're studying it, and we'll get to the bottom of this.\" Huang touted Nvidia's newly introduced chip-tracking mandate, conveniently announced on Monday, just prior to his televised Senate grilling. Huang emphasized that chip supply chains are complex and it's very difficult for a chip designer like Nvidia to keep track of what happens to the customer of its customers' customers' products or services. But through tools like Nvidia's Fleet Intelligence and collaboration with the US government, he believes that more can be done to prevent nations like China from getting its hands on the best accelerators made by US companies. These platitudes didn't sit right with Senator Ruben Gallego (D-AZ), who lambasted the Nvidia boss. \"For one of the most powerful, smartest CEOs that this country has ever produced, you seem to not have any recall of things that are going to be very convenient,\" he said. Huang's excuse: \"Nvidia is a very large company with many things going on.\" The CEO reportedly has 60 direct reports, an unheard-of managerial load in most large corporates. Yet, when Senator Bill Hagerty (R-TN) asked if Huang feels any organizational changes are needed at Nvidia. That's a matter of import given the share price crash which followed the Huang's resignation. The CEO responded by suggesting he doesn't need a designated successor and that Nvidia is just built different. \"If we built our company like every other company, we would achieve the same thing as every other company,\" Huang argued. \"Our corporate board is serious about succession planning. It's just that we don't use this system called 'heir apparent designation.' We believe assigning an heir apparent has more counterproductive benefits than the strategy philosophy we use.\" ®",
+   "date_published": "2026-12-04T08:09:22+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5314518&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d5c0139",
+   "_first_seen": "2026-12-04T09:13:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d5c056b": {
+   "title": "Seva: BKA zerschlägt Geldwäschedienst mit Milliardenumsatz",
+   "url": "https://www.golem.de/news/seva-bka-zerschlaegt-geldwaeschedienst-mit-milliardenumsatz-2612-216001.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216001-612255-612253_rc.jpg\" width=\"416\" height=\"234\" alt=\"216001-612255-612253_rc.jpg\">Die Strafverfolger haben die mutmaßlichen Betreiber von Seva verhaftet und sind an umfangreiche Informationen über deren Kundschaft gelangt. (<a href=\"https://www.golem.de/specials/cybercrime/\">Cybercrime</a>, <a href=\"https://www.golem.de/specials/security/\">Security</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216001&amp;page=1&amp;ts=1796371441\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-04T08:09:14+00:00",
+   "authors": [
+    {
+     "name": "Marc Stöckel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d5c056b",
+   "_first_seen": "2026-12-04T09:13:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d5c0559": {
+   "title": "Anzeige: Mit der E-Rechnung Effizienz gewinnen",
+   "url": "https://www.golem.de/news/anzeige-mit-der-e-rechnung-effizienz-gewinnen-2612-215997.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/215997-612233-612231_rc.jpg\" width=\"416\" height=\"234\" alt=\"215997-612233-612231_rc.jpg\">E-Rechnung? Klingt erst einmal nach Pflicht und kompliziert. Tatsächlich punktet sie mit Effizienz, wenn man etwa mit DATEV Unternehmen online E-Rechnungen verarbeitet und in die eigenen Prozesse integriert. Ihre Steuerkanzlei unterstützt Sie dabei. (<a href=\"https://www.golem.de/specials/datev/\">Datev</a>, <a href=\"https://www.golem.de/specials/software/\">Software</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=215997&amp;page=1&amp;ts=1796371201\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-04T08:09:14+00:00",
+   "authors": [
+    {
+     "name": "DATEV"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d5c0559",
+   "_first_seen": "2026-12-04T09:13:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d5c8f55": {
+   "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
+   "url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2024/07/Acronis.jpeg\" alt=\"Acronis.jpeg\"></p><p>A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure.</p> \n<p>The post <a href=\"https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/\">Another Acronis Backup Plugin Zero-Day Exploited in Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-04T08:04:54+00:00",
+   "authors": [
+    {
+     "name": "Ionut Arghire"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d5c8f55",
+   "_first_seen": "2026-12-04T09:13:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d5d057b": {
+   "title": "heise+ | HVO-Heizöl: Wird es die Ölheizung retten?",
+   "url": "https://www.heise.de/ratgeber/HVO-Heizoel-Wird-es-die-Oelheizung-retten-11530924.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/ratgeber/HVO-Heizoel-Wird-es-die-Oelheizung-retten-11530924.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/4/5/3/5/Sunpines_anlaeggning-b7420f6e7d776dc9.jpeg\" alt=\"\"></a></p><p>HVO-Diesel existiert. Künftiges HVO-Heizöl könnte die geforderte „Biotreppe“ für neue Ölheizungen erfüllen. Eine Einordnung, was das für Ölheizer bedeutet.</p>",
+   "date_published": "2026-12-04T08:01:10+00:00",
+   "authors": [
+    {
+     "name": "Clemens Gleich"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d5d057b",
+   "_first_seen": "2026-12-04T09:13:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d5d380d": {
+   "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+   "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+   "content_html": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. \n \nThe technique is one of nine vulnerabilities detailed in the report, five of which it lists as having no public fix. \n \nZimbra released version 10.1.22 the same day, but the",
+   "date_published": "2026-12-04T07:59:34+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8o9fp1qseiQex27goemcSy12tMswG_U_6P5CyU6jFLFnKyucfmUuHX6Brjt0JW0Jja4vQEr31RJvojOcuFh5T8iPxFHwHdp2vazp54V93JJyaISuzleLQK6byeDaKhfaY0bCKv_Cx2ZWD9Ve99fBve5seQe4RKxqmpbQoEK4cAxsHjpUy7mpkHQmU13g/s1600/zimbra-hacking.png"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d5d380d",
+   "_first_seen": "2026-12-04T09:13:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d5d3885": {
+   "title": "Extra Computer: So viel Europa passt derzeit in einen lautlosen Mini-PC",
+   "url": "https://www.golem.de/news/extra-computer-so-viel-europa-passt-derzeit-in-einen-lautlosen-mini-pc-2612-216002.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216002-612251-612249_rc.jpg\" width=\"416\" height=\"234\" alt=\"216002-612251-612249_rc.jpg\">Extra Computer baut einen Mini-PC mit Hardware vom Kontinent. Bei den Chips stößt das Konzept allerdings an Grenzen. (<a href=\"https://www.golem.de/specials/pc/\">PC</a>, <a href=\"https://www.golem.de/specials/mainboard/\">Mainboard</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216002&amp;page=1&amp;ts=1796370782\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-04T07:59:33+00:00",
+   "authors": [
+    {
+     "name": "Nils Matthiesen"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d5d3885",
+   "_first_seen": "2026-12-04T09:13:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d5f3ab5": {
+   "title": "software-architektur.tv: REST – Integration wie im Web",
+   "url": "https://www.heise.de/news/software-architektur-tv-REST-Integration-wie-im-Web-11547382.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/software-architektur-tv-REST-Integration-wie-im-Web-11547382.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/8/5/5/REST-6ad98a4e78367683.png\" alt=\"Logo von software-architektur.tv\"></a></p><p>REST ist mehr als HTTP. Die Episode erklärt, welche Prinzipien hinter dem Web stehen und warum sie für verteilte Systeme wichtig bleiben.</p>",
+   "date_published": "2026-12-04T07:42:01+00:00",
+   "authors": [
+    {
+     "name": "Manuel Masiero"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d5f3ab5",
+   "_first_seen": "2026-12-04T09:13:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d5f3ab0": {
+   "title": "heise-Angebot: iX-Workshop: Effizienter programmieren mit Claude Code",
+   "url": "https://www.heise.de/news/iX-Workshop-Claude-Code-in-der-Praxis-effizienter-entwickeln-mit-KI-Agenten-11533414.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/iX-Workshop-Claude-Code-in-der-Praxis-effizienter-entwickeln-mit-KI-Agenten-11533414.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/5/7/9/1/Hands-on-Claude-Code_ticker_1920x1080-61c759c53ec186c9.png\" alt=\"Stilisierte Oberfläche einer Leiterplatte mit blau leuchtenden Rechtecken, darüber orange leuchtende, eine stilisierte 3D-Variante des Logos von Anthropic Claude\"></a></p><p>Erfahren Sie, wie Sie Ihre Entwicklungsaufgaben mit Claude Code autonom bearbeiten lassen und Ihre Workflows mit KI-Agenten spürbar beschleunigen können.</p>",
+   "date_published": "2026-12-04T07:42:01+00:00",
+   "authors": [
+    {
+     "name": "Ilona Krause"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d5f3ab0",
+   "_first_seen": "2026-12-04T09:13:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d5f7263": {
+   "title": "Working in an actual chocolate factory smelled great, but made maintenance a dark and bitter chore",
+   "url": "https://www.theregister.com/on-prem/2026/12/04/working-in-an-actual-chocolate-factory-smelled-great-but-made-maintenance-a-dark-and-bitter-chore/5314186",
+   "content_html": "As northern hemisphere days shorten and cool, The Register hopes readers start their working days with something warm, tasty, and comforting – like a new installment of On Call, our weekly reader-contributed tale of tech support! This week, meet a reader we'll Regomize as \"Joe,\" who told us his career kicked off at a suburban computer repair shop, which started sending him on service calls as his skills improved. Joe didn't mind this at all because it meant he didn't have to answer the phone or juggle multiple jobs. But it did have a downside because Joe somehow ended up doing the dirty work at the dustiest clients the repair shop serviced. \"The first was a cocoa processing plant,\" Joe told On Call. \"This facility took in cocoa beans from South America, cleaned, and then ground the beans into a fine powder for food usage.\" Cocoa powder is a wonderful substance that you can use to make all sorts of delicious chocolatey things. So we're calling this plant a chocolate factory. Joe found cocoa powder has other qualities too. \"There really is no containing that cocoa powder,\" he wrote. \"It literally gets everywhere, especially into PCs with fans. Opening up those computers always required some level of care so you wouldn't get the 'brown mist' all over yourself – it was much like printer toner.\" Once Joe got inside, he found \"complete coverage.\" \"All upward-facing PCB and chip faces would be completely obscured by the rich dark brown layer.\" Cleaning those machines wasn't easy or fun. \"But the processing plant smelled amazing,\" Joe enthused. His boss also sent him to a port terminal that handled white kaolin clay powder, a substance used to make porcelain, toothpaste, and cosmetics – among other things. \"The terminal had eight or ten massive concrete silos. The stuff was loaded onto bulk carrier ships via conveyor belt, then dropped down a chute into a huge holding space on the cargo ship.\" \"You can imagine the white cloud that's created in the process,\" Joe wrote. \"Powder coats everything at that site within half a mile of the dock.\" PCs at the port terminal were therefore completely white inside. \"They tended to be clean aside from the white dust and really were quite striking but you did not want to be wearing a dark shirt or pants if you were going out there to work on PCs,\" Joe wrote. What kind of substances have you had to contend with inside hardware? Click here to share your story with On Call, so we can give readers a taste of your experience on a future Friday. ®",
+   "date_published": "2026-12-04T07:40:07+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5314189&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d5f7263",
+   "_first_seen": "2026-12-04T09:13:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d5f7e65": {
+   "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
+   "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/04/Acronis.jpg\" alt=\"Acronis.jpg\"></p>Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
+   "date_published": "2026-12-04T07:39:43+00:00",
+   "authors": [
+    {
+     "name": "Sergiu Gatlan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d5f7e65",
+   "_first_seen": "2026-12-04T09:13:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d58c32d": {
+   "title": "Luftfahrt: EU genehmigt Milliardenhilfe für synthetisches Kerosin",
+   "url": "https://www.golem.de/news/luftfahrt-eu-genehmigt-milliardenhilfe-fuer-synthetisches-kerosin-2612-216000.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216000-612242-612240_rc.jpg\" width=\"416\" height=\"234\" alt=\"216000-612242-612240_rc.jpg\">Kerosin lässt sich aus Wasserstoff und CO2 herstellen. Anlagen dafür sollen mit Finanzierungshilfen aus Deutschland, Luxemburg und Österreich entstehen. (<a href=\"https://www.golem.de/specials/luftfahrt/\">Luftfahrt</a>, <a href=\"https://www.golem.de/specials/politik-recht/\">Politik</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216000&amp;page=1&amp;ts=1796368802\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-04T07:28:39+00:00",
+   "authors": [
+    {
+     "name": "Przemyslaw Szymanski"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d58c32d",
+   "_first_seen": "2026-12-04T09:13:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d599721": {
+   "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+   "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+   "content_html": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme. \n \nAs part of the National Cyber Action Plan due to be announced later this month, hospitals, councils, and schools will be banned from paying ransoms",
+   "date_published": "2026-12-04T07:21:19+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZQqU6b1iqH4-VsBg1RwK7oAiQBbY9bg-TBfZK5xFCoEUTtqwgYYjvaCtKNs6gysNk3vwi_-G7mzsNXWhlaaN331jcfPby9oHoTpFThFyk31cgbxd9EQ47L6LdIzZgEBmVOXSr4T_szYFQiBKK4lw-Yvo0UnT62kwwhyXwNeT4hYyPDrBCkeplDkK2exgL/s1600/uk-ransomware.png"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d599721",
+   "_first_seen": "2026-12-04T09:13:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d599b9d": {
+   "title": "Woolworths suspends loyalty program as 14 million members’ PII compromised",
+   "url": "https://www.theregister.com/cyber-crime/2026/12/04/woolworths-suspends-loyalty-program-as-14-million-members-pii-compromised/5314540",
+   "content_html": "Australian supermarket giant Woolworths has restricted access to its Everyday Rewards loyalty program after warning that 14 million members’ personally identifiable information was “compromised.” In a late Friday statement, the grocer revealed it “identified unauthorised access by cyber criminals to Woolworths Group’s customer database.” “As a precaution to protect customers’ data and their rewards points balances, access to the Everyday Rewards app and website has been restricted. The customer database has now been contained and will remain offline until investigations conclude.” Woolworths has commenced an investigation and at the time of writing hasn’t offered any information about the nature of the incident, other than to say “data that was accessed included first name and surname, date of birth, address, email, phone number and Everyday Rewards card number.” A crim can have a good try at identity fraud with that info. Thankfully, the attacker did not access credit card information, bank details, or passwords. Woolworths’ customers in New Zealand escaped unharmed. The chain advised “The number of impacted members and customers is being assessed,” suggesting the attackers may not have accessed the entire database. Woolworths partners with plenty of big corporates to make its loyalty scheme more attractive, so perhaps they’re enmeshed in this mess too. Many big Australian orgs have cyber-strife of their own as Australia has had its fair share of attacks on large entities, such as incidents at telco Optus, airline QANTAS, travel agent group Flight Centre, and public health insurance scheme Medicare. Australia’s government has also found itself under attack by rogue agents that OpenAI set in motion. The Land Down Under is far from alone in suffering cyberattacks. It is in rare company with its “vision of becoming a world leader in cyber security by 2030.” Canberra adopted that vision after previously chasing a goal of “making Australia the most cyber secure nation in the world by 2030.” Woolworths has promised to update members ASAP. Many will hope to get the all clear sooner rather than later, so they can either use hard-earned points to splurge on seasonal goodies or use Christmas shopping to score more rewards. ®",
+   "date_published": "2026-12-04T07:21:11+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=263064&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d599b9d",
+   "_first_seen": "2026-12-04T09:13:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d5a9611": {
+   "title": "heise-Angebot: iX-Workshop: Claude Code in der Praxis – effizienter entwickeln mit KI-Agenten",
+   "url": "https://www.heise.de/news/iX-Workshop-Claude-Code-in-der-Praxis-effizienter-entwickeln-mit-KI-Agenten-11533414.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/iX-Workshop-Claude-Code-in-der-Praxis-effizienter-entwickeln-mit-KI-Agenten-11533414.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/5/7/9/1/Hands-on-Claude-Code_ticker_1920x1080-61c759c53ec186c9.png\" alt=\"Stilisierte Oberfläche einer Leiterplatte mit blau leuchtenden Rechtecken, darüber orange leuchtende, eine stilisierte 3D-Variante des Logos von Anthropic Claude\"></a></p><p>Erfahren Sie, wie Sie Ihre Entwicklungsaufgaben mit Claude Code autonom bearbeiten lassen und Ihre Workflows mit KI-Agenten spürbar beschleunigen können.</p>",
+   "date_published": "2026-12-04T07:12:19+00:00",
+   "authors": [
+    {
+     "name": "Ilona Krause"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d5a9611",
+   "_first_seen": "2026-12-04T09:13:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d5ae9df": {
+   "title": "Internet der Dinge: Vodafone testet abgespecktes 5G Redcap für intelligente Stromzähler",
+   "url": "https://www.golem.de/news/internet-der-dinge-vodafone-testet-abgespecktes-5g-redcap-fuer-intelligente-stromzaehler-2612-215995.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/215995-612224-612222_rc.jpg\" width=\"416\" height=\"234\" alt=\"215995-612224-612222_rc.jpg\">Gemeinsam mit Smart-Meter-Herstellern erprobt Vodafone die stromsparende 5G-Variante Redcap. Doch für den Einsatz tief in Zählerkästen und Kellern gibt es physikalische Nachteile. (<a href=\"https://www.golem.de/specials/vodafone/\">Vodafone</a>, <a href=\"https://www.golem.de/specials/mobilfunk/\">Mobilfunk</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=215995&amp;page=1&amp;ts=1796367602\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-04T07:09:15+00:00",
+   "authors": [
+    {
+     "name": "Achim Sawall"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d5ae9df",
+   "_first_seen": "2026-12-04T09:13:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d5bb587": {
+   "title": "Tesla und SpaceX: Bislang keine Einigung auf eine Fusion",
+   "url": "https://www.heise.de/news/Tesla-und-SpaceX-Bislang-keine-Einigung-auf-eine-Fusion-11548794.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Tesla-und-SpaceX-Bislang-keine-Einigung-auf-eine-Fusion-11548794.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/5/6/9/shutterstock_2718291675-6f59e51414a32984.jpeg\" alt=\"Mehrere silberne Pick-ups parken vor einem Gebäude mit einem Wandgemälde und Baukränen\"></a></p><p>Bei der Aktionärsversammlung von Tesla hieß es jetzt einmal mehr, dass über eine Fusion mit SpaceX verhandelt wird. Dass sie kommt, sei aber nicht garantiert.</p>",
+   "date_published": "2026-12-04T07:02:01+00:00",
+   "authors": [
+    {
+     "name": "Martin Holland"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d5bb587",
+   "_first_seen": "2026-12-04T09:13:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d15e1c5": {
+   "title": "Nvidia ransomed again, crew claims execs didn’t care",
+   "url": "https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398",
+   "content_html": "Nvidia is facing fresh data theft claims from another ransomware crew, which says most of the executives and employees it purportedly contacted showed little or no interest in addressing the matter. This time, Inc Ransomware claims to have stolen about 650 GB of confidential information from the AI chipmaker. According to the extortionists – The Register has not verified any of these claims, which are posted on the Ransomware.Live website – the data includes a ton of sensitive files. Some of it is, purportedly, chip-related software and documentation, drivers, configurations, and NDA-protected software packages, technology roadmaps, joint projects with Oracle, Meta and other customers, and prototype projects involving Vera Rubin, Nvidia’s datacenter AI computing platform for large-scale AI training, reasoning models, and agentic AI workloads. “The projects cover the period from 2019 to 2026,” the ransomware criminals said in a Thursday post on their data leak site. Inc, a ransomware-as-a-service crew believed to be based in Russia or the broader Commonwealth of Independent States (CIS) region, also claimed to have called several senior Nvidia executives and employees about the purportedly stolen files. The crew listed phone numbers purportedly belonging to CEO Jensen Huang's wife and son, among others, and said, “most of them showed little or no interest in addressing this serious matter.” The miscreants also posted multiple screenshots to support their claims and threatened to leak the files in 20 days. “We look forward to your feedback – it’s all in your hands!” they wrote. Nvidia did not respond to The Register’s request for comment. Inc’s claims follow earlier data-theft-and-leak allegations from another extortion group, The Gentlemen, which last month also said that it hacked the AI giant and stole sensitive information. At the time, an Nvidia spokesperson told The Register that it was investigating a possible third-party data breach. “We have found no indication that Nvidia systems or networks were affected,” a spokesperson said. “We continue to monitor the situation.” After apparently not receiving a ransom payment by the original November 28 deadline, The Gentlemen released more samples of purportedly stolen data. “I wouldn’t classify this as a ‘National Security Threat’ like they are trying but they have to say that to try and get paid,” security researcher Dominic Alvieri said on social media. It’s unclear whether the data that Inc claims to have stolen is separate from the earlier incident or just a duplicate of The Gentlemen’s files. ®",
+   "date_published": "2026-12-03T22:09:23+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5314415&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d15e1c5",
+   "_first_seen": "2026-12-04T09:13:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d15e1be": {
+   "title": "Socket polishes RubyGems to make packages nearly flawless",
+   "url": "https://www.theregister.com/security/2026/12/03/socket-polishes-rubygems-to-make-packages-nearly-flawless/5314385",
+   "content_html": "Security biz Socket says it has developed fixes for all known patchable vulnerabilities in the RubyGems ecosystem. The company has developed an automated vulnerability remediation platform called Socket Zero that handles dependency upgrades and applies code patches to packages that don't yet have a fixed version available. This represents an extension of Socket's work last month that delivered free patches for 100 percent of the patchable critical CVEs afflicting the RubyGems ecosystem. Socket's coverage now extends to high-, medium-, and low-severity vulnerabilities for CVE-associated RubyGems advisories published before December 1, 2026. Only critical patches are free, however. Non-critical security patches are available through Socket Zero, which is offered as an add-on for self-service customers. Enterprise pricing is available on request. Socket engineer Mikola Lysenko, who helped develop the automated patching system, told The Register in an email that the cost of developing these patches varies depending on the complexity of the package, the number of relevant CVEs, and other factors. \"For some of the more complicated packages, we've spent tens of thousands of dollars developing fixes across their CVEs and affected versions,\" Lysenko said. \"It doesn't make sense to have thousands of engineering teams independently investigating and fixing the same vulnerabilities. We can do that work once, validate the fixes, and make them available to everyone using those affected package versions.\" Lysenko said the biggest challenge in developing the patches was the testing and validation, not to mention the human review for each one. \"We need to establish that vulnerable behavior exists before patching and is eliminated afterward,\" he said. \"Our validation process includes running original and downstream dependency tests and analyzing changes in behavior, performance, and memory usage. \"Even the AI models can get in the way. Frontier models sometimes refuse security-related tasks in our patching workflow, despite the work being part of defensive security research. That's an additional complication when trying to automate vulnerability testing and verification.\" The initiative, which Socket aims to extend to other software ecosystems, represents an attempt to address the asymmetry that AI has exacerbated for security practitioners – finding and weaponizing flaws can be easier than fixing them due to the interrelated nature of dependencies and the testing required before deployment. Vulnerability discovery can be easier to automate than reliable remediation. Socket has developed an AI-augmented engineering system that investigates vulnerabilities, generates patches, and validates the fixes before human review. Not every vulnerability is immediately patchable – applications may incorporate an unsafe dependency that needs to be replaced or may lose some functionality with a patch. \"Approximately 12 percent of affected package versions fall outside our current patching scope,\" said Lysenko. \"That's a percentage of affected versions, not distinct CVEs.\" \"Some vulnerabilities cannot be fixed without breaking existing functionality, or the security fix cannot be separated from unrelated changes. Other exclusions include malware-related advisories, broken published artifacts, pre-release versions, and vulnerabilities originating in components outside the ecosystems we support.\" Socket's goal is to automate as much of the remediation process as possible. \"AI has made it possible to discover vulnerabilities at a scale we couldn't have imagined a few years ago,\" said Feross Aboukhadijeh, founder and CEO of Socket, in a statement. \"We believe it should also be possible to fix them at that scale. RubyGems is our first demonstration of what that looks like. Our ambition is to make this level of remediation coverage available across every major open source ecosystem.\" That will require further effort. Lysenko said, \"Maven and NuGet introduce additional challenges because packages are often distributed as compiled artifacts. Patching them may require decompiling and recompiling the published files. \"We expect the overall workflow to generalize to other ecosystems, but each package registry has its own quirks that require additional work.\" Defensive improvements are sorely needed. In September, Google Threat Intelligence Group reported that the number of vulnerabilities disclosed per month doubled between January 2026 and July 2026, from 5,045 to 10,477. And vulnerability exploitation, averaging around 18 per month during the period between January and August 2026, is up from an average of 10.5 per month in 2025. AI-based detection is helping, but defenders need further assistance. As noted earlier this year by CERT-EU, \"The traditional cycle of discover, disclose, patch, deploy was designed for a slower adversary. That adversary no longer exists.\" ®",
+   "date_published": "2026-12-03T22:09:23+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5314401&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d15e1be",
+   "_first_seen": "2026-12-04T09:13:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d1777b2": {
+   "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+   "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+   "content_html": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. \n \nThe bug, tracked as CVE-2026-139281, is rated 9.1 out of 10 by Red Hat and requires no credentials or user interaction. It comes into play only where fragmented IPv6 traffic reaches a vulnerable kernel.",
+   "date_published": "2026-12-03T21:55:00+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhyzkqit10wnjIYN9r2jj3RvuNP8d3isRXMgr9nPD-ZHV4W_5vCTzlNQkaQsAhR06lHw_YlmKeO0KqY0oGn7DHRFMRo-6CHfN5W__7a-SvOr-c5lvNoRphlpAEyIgqcy3Ba29CZbhwMa5KtaMEDqhd0KmKqb_yITC88XTz5cXPoA8c-l07zKmZ1HXw2_ds/s1600/linux-hack.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d1777b2",
+   "_first_seen": "2026-12-04T09:13:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d1777a3": {
+   "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+   "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+   "content_html": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it. \n \nSome are using AI to collect and sort stolen credentials. Others are hiding malicious code in places few people think to check. Even security checks are being used as bait,",
+   "date_published": "2026-12-03T21:55:00+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhtVfNUl91zB3QEu8A2vK-bLtDmIVSYtumiIGKH2HmMY4albxVGbd4rOYpZ7BTpFHpIylel6YUHN-DcSLJlrLD9a6_LdKPm6qYZ-FbMAGLHJcbeAGli2vE3apXn1xIh5FGtWWyTdNLL3sHLWRsUGnNmykfNnH4mQW2MYJ0DD3PUKBLySs4SugiNAGUBKBX/s1600/threatsday-dec.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d1777a3",
+   "_first_seen": "2026-12-04T09:13:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d102918": {
+   "title": "UK to Ban Ransom Payments & Mandate Incident Reporting",
+   "url": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting",
+   "content_html": "Long heralded as a good idea in theory, Britain will be the first to test whether banning ransom payments actually works.",
+   "date_published": "2026-12-03T21:48:28+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt27397d0711598317/6b11be3c73ceac02636ecd82/UK_cabinet-Yau_Ming_Low-Getty.jpg?width=1600&amp;quality=80&amp;disable=upscale"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Nate Nelson"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d102918",
+   "_first_seen": "2026-12-04T09:13:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d1093d6": {
+   "title": "BKA gelingt „schwerer Schlag gegen Geldwäsche” mit Kryptowährungen",
+   "url": "https://www.heise.de/news/BKA-gelingt-schwerer-Schlag-gegen-Geldwaesche-mit-Kryptowaehrungen-11548686.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/BKA-gelingt-schwerer-Schlag-gegen-Geldwaesche-mit-Kryptowaehrungen-11548686.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/5/1/5/shutterstock_1840858240-85b8ba1c286f8ec7.jpeg\" alt=\"Geldscheine mit Kluppen zum Trocknen aufgehängt\"></a></p><p>Mehr als 271 Millionen Euro, zwölf Millionen Chat-Nachrichten, und detaillierte Buchhaltung konnten Ermittler festmachen. Außerdem mehrere Verdächtige.</p>",
+   "date_published": "2026-12-03T21:44:39+00:00",
+   "authors": [
+    {
+     "name": "Daniel AJ Sokolov"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d1093d6",
+   "_first_seen": "2026-12-04T09:13:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d112fc3": {
+   "title": "American Bar Association battles AI-powered cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/03/aba-attack.jpg\" alt=\"aba-attack.jpg\"></p>The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]",
+   "date_published": "2026-12-03T21:39:12+00:00",
+   "authors": [
+    {
+     "name": "Lawrence Abrams"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d112fc3",
+   "_first_seen": "2026-12-04T09:13:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d11fa22": {
+   "title": "HHS’ Office for Civil Rights Settles Ransomware Investigation of Electrostim Medical Services, Inc.",
+   "url": "https://databreaches.net/2026/12/03/hhs-office-for-civil-rights-settles-ransomware-investigation-of-electrostim-medical-services-inc/",
+   "content_html": "NOTE: This settlement marks OCR’s 23rd ransomware enforcement action. The enforcement action is based solely on the entity’s failure to conduct an accurate and thorough risk analysis. The resolution agreement does not mention whether the data were ever leaked by AlphV (aka BlackCat) or whether there was any reported and concrete harm or injury to...",
+   "date_published": "2026-12-03T21:32:15+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d11fa22",
+   "_first_seen": "2026-12-04T09:13:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d13862f": {
+   "title": "What We Missed: 1Password Breached Via GitHub Account",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
+   "content_html": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a series of high-profile breaches against US government networks.",
+   "date_published": "2026-12-03T21:18:23+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt19d196d95deb3a21/6b11e8a2d745ef3997767537/databreach-Just_Super-Getty-1472024368.jpg?width=1600&amp;quality=80&amp;disable=upscale"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Rob Wright"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d13862f",
+   "_first_seen": "2026-12-04T09:13:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d1c957b": {
+   "title": "Critical vBulletin flaw lets attackers run commands without logging in",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/07/28/vbulletin.jpg\" alt=\"vbulletin.jpg\"></p>A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]",
+   "date_published": "2026-12-03T21:08:51+00:00",
+   "authors": [
+    {
+     "name": "Bill Toulas"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d1c957b",
+   "_first_seen": "2026-12-04T09:13:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d186527": {
+   "title": "European Commission: Meta likely broke the law by allowing scam ads",
+   "url": "https://therecord.media/ec-says-meta-likely-broke-law-scam-ads",
+   "content_html": "An initial assessment by European authorities found that Meta repeatedly failed to protect users from scam ads on Instagram and Facebook.",
+   "date_published": "2026-12-03T20:34:13+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/dole777_g_Pet7_Pdx_I1_Q_unsplash_aa1f5e15fc.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d186527",
+   "_first_seen": "2026-12-04T09:13:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d18c4c8": {
+   "title": "The spies left the door open: two years of China-linked espionage commands against at least 23 countries, left readable on GitHub",
+   "url": "https://databreaches.net/2026/12/03/the-spies-left-the-door-open-two-years-of-china-linked-espionage-commands-against-at-least-23-countries-left-readable-on-github/",
+   "content_html": "Matan Giladi, Head of Research at Apiiro, contacted DataBreaches to alert us to some new research they have published. TL;DR: A Chinese-speaking espionage operation managed its implants from public GitHub repositories, and its activity was saved. Apiiro decoded 80,409 commands against victims in 23 countries. Apiiro found 92 C2 repositories on GitHub and 2,902 distinct...",
+   "date_published": "2026-12-03T20:31:04+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d18c4c8",
+   "_first_seen": "2026-12-04T09:13:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d1a685c": {
+   "title": "AOK zwingt Versicherte zu Smartphone-App für Portal-Login",
+   "url": "https://www.heise.de/news/AOK-zwingt-Versicherte-zu-Smartphone-App-fuer-Portal-Login-11548455.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/AOK-zwingt-Versicherte-zu-Smartphone-App-fuer-Portal-Login-11548455.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/3/9/8/Screenshot_2026-12-03_at_20-21-26_Screenshot_20260928_082210_AOK_Ident.jpg__JPEG-Grafik_1080____2340_Pixel__-_Skaliert__31__-f33e7a8379234858.png\" alt=\"AOK GesundheitsID\"></a></p><p>Wer „Meine AOK“ nutzen will, braucht jetzt zwingend ein Smartphone mit der App „AOK Ident“ und eine GesundheitsID.</p>",
+   "date_published": "2026-12-03T20:17:11+00:00",
+   "authors": [
+    {
+     "name": "Marie-Claire Koch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d1a685c",
+   "_first_seen": "2026-12-04T09:13:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d07cad8": {
+   "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+   "content_html": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]",
+   "date_published": "2026-12-03T19:31:13+00:00",
+   "authors": [
+    {
+     "name": "Lawrence Abrams"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d07cad8",
+   "_first_seen": "2026-12-04T09:13:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d01e9aa": {
+   "title": "Die besten Saugroboter im Test: Aufzug für den Mopp, Greifarm für die Socke",
+   "url": "https://www.heise.de/bestenlisten/testsieger/die-besten-saugroboter-im-test-aufzug-fuer-den-mopp-greifarm-fuer-die-socke/2dxtvlp?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p>Saugroboter mit Wischfunktion erleichtern den Alltag. Wir zeigen die besten Modelle mit Reinigungsstation aus über 150 Tests.</p>",
+   "date_published": "2026-12-03T19:14:05+00:00",
+   "authors": [
+    {
+     "name": "heise online"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d01e9aa",
+   "_first_seen": "2026-12-04T09:13:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d0c9305": {
+   "title": "AWS gives AI coding agents their own PostgreSQL playgrounds",
+   "url": "https://www.theregister.com/databases/2026/12/03/aws-gives-ai-coding-agents-their-own-postgresql-playgrounds/5314246",
+   "content_html": "AWS is previewing Aurora PostgreSQL features that give AI coding agents isolated databases for testing and replicate operational data into Apache Iceberg tables for analytics. Among them is Aurora PostgreSQL, for which AWS is previewing the ability to create isolated, copy-on-write versions of a database, allowing developers and AI coding agents to test changes against production data on the fly. AWS said each branch runs on its own serverless compute with its own endpoint, such that testing in one branch doesn't affect production or other branches. Branching is in preview for Aurora PostgreSQL 17 and later in Ohio, Frankfurt, and Mumbai. AWS charges for the serverless compute used and data changed within each branch, rather than branching itself. Speaking to The Register, G2 Krishnamoorthy, VP of AWS database services, said the feature is designed to help developers iterate safely on their applications faster and more cheaply. Krishnamoorthy described the branches as sandboxes for coding agents: \"When the agent is trying out changes in the database, it's not impacting the production system. The endpoint is also serverless, so when the agent is not operating on it, it scales down.\" Devin Pratt, AI, automation, data, and analytics research director at IDC, said the feature would benefit developers deploying agents that work at machine speed and need a safe, production-like copy to test against. \"In IDC's research, nearly eight in ten organizations are investing significantly in agentic AI or already running it, and security and compliance is the top roadblock to scaling it. \"Agents build and test at machine speed. Aurora branching gives them a safe copy of production with the same security controls, so teams can move faster without adding risk.\" The move puts AWS in a strong position because it is set to offer branching on existing Aurora databases without migration. About two-thirds of organizations are trying to consolidate onto fewer data vendors, according to IDC research. \"Competition is also heating up, as Databricks, Snowflake, and Google all connect PostgreSQL to analytics and AI, and Databricks Lakebase already offers branching,\" Pratt said. \"Branching is increasingly expected for AI development. AWS's advantage is delivering it on the databases customers already run.\" AWS is also previewing an integration that continuously replicates Aurora PostgreSQL data into S3 Tables as Apache Iceberg tables within minutes. AWS says it handles schema changes and table maintenance, removing the need for customers to build and maintain their own replication pipelines. The replicated tables can be queried using Athena, EMR, Redshift, and other compatible engines. Krishnamoorthy cited refund processing as one use case: an application could analyze replicated order and customer data to calculate risk scores without a separately maintained data pipeline. \"We really believe in zero ETL: you can simply configure to make your operational data available in your analytical environment,\" he said. Pratt said that in IDC's research, lakehouse tables are the top data type organizations want to support alongside live operational data: 82 percent rate converged operational and analytical workloads as very or extremely important over the next 12 to 24 months. \"Removing the pipeline between Aurora and analytics is a real win. Teams get fresh data in an open format without maintaining the plumbing,\" he said. ®",
+   "date_published": "2026-12-03T18:52:57+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5298971&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d0c9305",
+   "_first_seen": "2026-12-04T09:13:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d0c9302": {
+   "title": "For my next party trick, I'll prove I, Qwen, read minds",
+   "url": "https://www.theregister.com/science/2026/12/03/for-my-next-party-trick-ill-prove-i-qwen-read-minds/5314373",
+   "content_html": "It appears AI can read minds with some degree of accuracy, at least for a given value of “mind” and “read.” RuxyTrace, a startup working to further understanding of the internals of how LLMs “think,” published the results of a research project Thursday that found an unmodified version of Qwen2.5-7B could interpret brain wave patterns from paralyzed patients and interpret them into sentences correctly to within one word almost half of the time (44 percent). When given four options to choose from, Qwen was correct 62 percent of the time – far better than chance. The data originally came from a 2025 study that used microelectrode arrays implanted in the brains of four patients to pick up brain waves from internal speech, such as thinking particular sentences. Now, don’t go thinking that this is some sort of LLM miracle: RuxyTrace’s results are not as good as those from the 2025 experiment that used the same set of brain wave recordings to develop speech decoders for paralyzed patients. In that experiment, actual human neurologists developed a speech decoder that output incorrect words no more than 33 percent of the time. On better runs, it was only off 14 percent of the time. Could Qwen get that good? RuxyTrace founder and research engineer Pio Borgelt didn’t weigh in on that question when we put it to him – all he cared to explain was the purpose behind the project and what he believes he got out of it. “Our normal work is carrying signals between AI models with small adapters,” Borgelt told The Register in an email. “Here we asked whether a small adapter can also map from a very different system, a human brain, into an unchanged language model. “The recordings don't go in raw, they pass through the adapter first,” Borgelt said. “In testing, the adapter gets recordings it never saw in training, and Qwen writes the sentence.” As explained on the GitHub page accompanying the project, the adapter used 49 million parameters and was trained on around 1,000 brain wave recordings of the same person Qwen was later tested on. RuxyTrace also tested Llama in the same manner, building an adapter for it as well, and while it was “worse at writing exact sentences,” it did get the meaning right around a third of the time, suggesting AI models may generally be trainable to act as speech decoders. As for whether we need to start worrying about brain-scanning robots equipped with AI that can read thoughts – we don’t. “This does not read minds,” Borgelt clarified. “It needs implanted electrodes, about 1,000 recordings from the same person, and someone deliberately thinking set sentences.” Still, the fact an untrained AI model can perform better than chance on an algorithm custom built to purpose means it could – like so many other things – just be a matter of time. ®",
+   "date_published": "2026-12-03T18:52:57+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5314380&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d0c9302",
+   "_first_seen": "2026-12-04T09:13:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d0d6bd3": {
+   "title": "Polish prime minister Donald Tusk alleges NSO Group access to eavesdropping",
+   "url": "https://cyberscoop.com/poland-tusk-nso-group-pegasus-spyware-access/",
+   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2306539575.jpg\" alt=\"GettyImages-2306539575.jpg\"></p><p>Polish Prime Minister Donald Tusk said Wednesday that Pegasus spyware maker NSO Group “had full access” to information the former governing party of the country collected from eavesdropping on communications involving himself and others — the latest allegation that the firm has greater entrée to the information its spyware gathers than previously claimed or known. </p> \n \n \n \n<p>“Poland was ruled for years by an organized criminal group,” Tusk <a href=\"https://x.com/donaldtusk/status/2128009165666758884?s=46\">wrote on X</a> about former national prosecutor Bogdan Święczkowski and the Law and Justice (PiS) party, led by Jarosław Kaczyński, “wiretapping the opposition.”</p> \n \n \n \n<p>“The Israeli owner of the Pegasus system had full access to the information collected in this way by Kaczyński’s services,” Tusk continued.</p> \n \n \n \n<p>NSO Group has long denied having any access to any information its Pegasus system gathers. It did not respond to requests for comment on Tusk’s comments Wednesday or Thursday from CyberScoop or other media outlets.</p> \n \n \n \n<p>But they’re the kinds of allegations that NSO Group has encountered, and addressed, before. In 2024, as part of its lawsuit against the company, WhatsApp <a href=\"https://cyberscoop.com/nso-group-used-whatsapp-exploits-after-the-messaging-app-sued-the-spyware-developer-court-filing-says/\">made the case</a> that NSO <a href=\"https://www.theguardian.com/technology/2024/nov/14/nso-pegasus-spyware-whatsapp\">operates the spyware</a> itself.</p> \n \n \n \n<p>At the time, NSO disputed the allegations.</p> \n \n \n \n<p>“NSO stands behind its previous statements in which we repeatedly detailed that the system is operated solely by our clients and that neither NSO nor its employees have access to the intelligence gathered by the system,” a spokesperson, Gil Lanier, said. “We are confident that these claims, like many others in the past, will be proven wrong in court, and we look forward to the opportunity to do so.”</p> \n \n \n \n<p>NSO Group isn’t the only spyware maker who has <a href=\"https://techcrunch.com/2025/12/04/sanctioned-spyware-maker-intellexa-had-direct-access-to-government-espionage-victims-researchers-say/\">denied having access</a> to customer data, which could raise questions about legal liability and human rights safeguards in the case of misuse. And last year, <a href=\"https://cyberscoop.com/intellexa-remotely-accessed-predator-spyware-customer-systems-investigation-finds/\">an investigation</a> found evidence suggesting that Intellexa retained the capacity to remotely access the systems of customers who had used its Predator spyware.</p> \n \n \n \n<p>That investigation was conducted by Amnesty International, which commented to CyberScoop on Tusk’s allegations.</p> \n \n \n \n<p>“The Prime Minister’s concerns over who else might have had access to the data extracted with Pegasus are precisely why it is urgent to hold this industry to account,” said Elina Castillo Jiménez, advocacy and policy adviser. “Our analysis of NSO Group’s own internal documentation shows that NSO Group operates the delivery and relay infrastructure and monitors customer systems, and keeping Pegasus running requires close, ongoing collaboration with the customer.”</p> \n \n \n \n<p>“Governments are therefore asked to trust assurances about who can see what, with no transparency nor independent audit,” she continued. “With Intellexa, we documented exactly that kind of remote access. The industry’s assurances are not enough.”</p> \n \n \n \n<p>Tusk’s comments were part of a flurry of activity this week in Poland’s <a href=\"https://cyberscoop.com/inside-polands-groundbreaking-effort-to-reckon-with-spyware-abuses/\">groundbreaking reckoning</a> with its spyware use.</p> \n \n \n \n<p>Minister of Justice Waldemar Żurek followed up Tusk’s comments by adding more allegations, including about surveillance of a PiS ally turned critic.</p> \n \n \n \n<p>“Bogdan Święczkowski requested Pegasus surveillance of (Polish political figure and attorney) Roman Giertych, demanded that the recordings be sent to him, and then received weekly reports on his private conversations and matters covered by attorney-client privilege,” Żurek <a href=\"https://x.com/w_zurek/status/2128040037228933255?ref_src=twsrc%5Etfw%7Ctwcamp%5Etweetembed%7Ctwterm%5E2128040037228933255%7Ctwgr%5E1bd962dcbc8de3d35f06b7418415d15bd8b4c310%7Ctwcon%5Es1_&amp;ref_url=https%3A%2F%2Fwww.polskieradio.pl%2F395%2F7784%2Fartykul%2F3759452tusk-sikorski-among-polish-politicians-targeted-with-spyware-by-previous-government-justice-minister-says\">said on X</a>.</p> \n \n \n \n<p>He said that Deputy Prime Minister Radosław Sikorski and Tusk family members Małgorzata Tusk and Katarzyna Tusk-Cudna were also surveillance targets.</p> \n \n \n \n<p>Prosecutors also said Tuesday that they had <a href=\"https://www.gov.pl/web/prokuratura-krajowa/informacja-o-stanie-postepowan-dotyczacych-stosowania-systemu-pegasus\">charged nine individuals</a> related to the use of Pegasus.</p> \n<p>The post <a href=\"https://cyberscoop.com/poland-tusk-nso-group-pegasus-spyware-access/\">Polish prime minister Donald Tusk alleges NSO Group access to eavesdropping</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
+   "date_published": "2026-12-03T18:46:08+00:00",
+   "authors": [
+    {
+     "name": "Tim Starks"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d0d6bd3",
+   "_first_seen": "2026-12-04T09:13:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764ef3779d": {
+   "title": "CTO at UK cyber-agency: There IS an undisclosed issue with current cryptography, but no immediate threat",
+   "url": "https://www.theregister.com/security/2026/12/03/cto-at-uk-cyber-agency-there-is-an-undisclosed-issue-with-current-cryptography-but-no-immediate-threat/5314346",
+   "content_html": "UK cybersecurity officials have confirmed the existence of a previously undisclosed discovery affecting cryptography currently in use, but say there is \"no immediate threat,\" despite the urgency of the NSA's advisory. Ollie Whitehouse, CTO at the UK's NCSC, made the comments to reporters on Thursday, but declined to disclose details of the discovery, including which algorithms were affected. \"There has been a discovery, and that discovery is new, and that discovery is valid,\" he said. Whitehouse's comments clear up the confusion derived from security messaging issued by the NSA and certain high-profile figures in tech on Wednesday evening. As The Register reported at the time, the NSA was the first to issue an advisory claiming that frontier AI labs responsibly disclosed nonpublic issues \"that impact the security of some cryptographic systems currently in use.\" The same advisory urged an \"immediate transition to post-quantum cryptography to protect national security systems.\" It also noted that the discoveries, alongside existing concerns regarding quantum computing, posed \"a significant threat to cryptographic systems protecting sensitive information.\" The urgency in the NSA's wording prompted much tumult in the cybersecurity community, with many speculating that there was an imminent threat to the cryptographic algorithms on which the entire world relies. Offering no help whatsoever was Cloudflare CEO Matthew Prince, whose alarmist words followed the NSA's advisory and a joint statement from major tech companies and have since been quoted extensively. He said, linking to the companies' joint statement, which made no such remarks: \"Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it's a big deal. No, we can't give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards.\" Prince's Xeets, which also suggested that systems relying on RSA and elliptic curve cryptography (ECC) could be affected by recent discoveries, did little to quell the speculation, which has also been echoed by Elon Musk, of all people. Further, Prince responded to one user who questioned if RSA-2048 was broken, in a now-deleted post, saying that \"there are things worse than that.\" Whitehouse's confirmation of there being no immediate threat on Thursday offers additional credence to what CISA came out with after the NSA published its advisory. A statement co-signed by the NSA and the Office of the National Cyber Director said that recent AI advances did not present an immediate and widespread threat to today's cryptography. However, despite the differing emphasis in the two US government statements, the comments from the NCSC's CTO lend weight to the calmer voices in the cybersecurity industry that tried to assuage early panic. Whitehouse also echoed NCSC CEO Richard Horne’s statement that confirmed the agency's January 2031 PQC migration deadline remained unchanged. The NCSC set the deadline for organizations to complete the \"highest priority actions\" in their PQC migrations in March 2025, and that deadline has remained unchanged since then. Whitehouse told reporters that the deadline continues to apply, but remains under ongoing review. Before organizations reach that 2031 deadline, Horne said that interim measures are available to build PQC resilience today, which include configuring TLS for PQC and understanding cloud providers’ plans for the future. Offering a sense of the UK's current PQC migration status, Whitehouse said that \"about 70 percent\" of UK internet traffic is post-quantum protected. \"If we look at internet traffic at the moment in the UK, about 70 percent of it is post-quantum protected, which sounds like a good spot to kind of be in,\" he said. \"However, I think we would all recognize that there are going to be a set of internal networks in some very large and complex organizations which are going to require work and focus.\" Toward PQC The correct interpretation of the situation is that organizations should continue with their PQC migrations as planned, in line with the 2031 deadline the NCSC set almost two years ago. The recent scares should serve as a useful jolt for those not giving their PQC migrations the attention they deserve, but the NCSC's migration timetable remains unchanged, despite the urgency of the NSA's advisory on Wednesday. Nor has the research published by Anthropic earlier in the week prompted the NCSC to revise its timetable. The rumor mill whirred especially loudly over the weekend when the infosec community was awash with people peddling supposed insider information about frontier AI labs having the answers to break modern encryption standards. What followed was Anthropic publishing a collection of research papers on lattice cryptography, which underpins PQC standards such as ML-KEM and ML-DSA, but not traditional public-key algorithms such as RSA and ECC. Crucially, however, none of the four papers outlined any methods that could be used to threaten any of the PQC algorithms in any practical sense. ®",
+   "date_published": "2026-12-03T17:08:08+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5314340&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764ef3779d",
+   "_first_seen": "2026-12-04T09:13:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764efc2187": {
+   "title": "heise+ | Atombombe im All: Welche Kettenreaktion eine Explosion auslösen würde",
+   "url": "https://www.heise.de/hintergrund/Atombombe-im-All-Welche-Kettenreaktion-eine-Explosion-ausloesen-wuerde-11547603.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Atombombe-im-All-Welche-Kettenreaktion-eine-Explosion-ausloesen-wuerde-11547603.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/9/6/8/shutterstock_2799122933-b0ca2edf071a8425.jpeg\" alt=\"Eine digitale Weltkugel mit Netzstrukturen und Satellitenbahnen im Weltraum.\"></a></p><p>Westliche Militärs und Geheimdienste verdächtigen Russland, eine Atombombe im Orbit stationieren zu wollen. Würde sie gezündet, hätte das immense Auswirkungen.</p>",
+   "date_published": "2026-12-03T17:03:51+00:00",
+   "authors": [
+    {
+     "name": "Werner Pluta"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764efc2187",
+   "_first_seen": "2026-12-04T09:13:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764efc217b": {
+   "title": "ZVEI-Studie: Elektroindustrie braucht bis 2035 deutlich mehr Rohstoffe",
+   "url": "https://www.heise.de/news/ZVEI-Studie-Elektroindustrie-braucht-bis-2035-deutlich-mehr-Rohstoffe-11548407.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/ZVEI-Studie-Elektroindustrie-braucht-bis-2035-deutlich-mehr-Rohstoffe-11548407.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/3/7/4/SelteneErden-bbb397c43878e566.jpeg\" alt=\"Eine Hand hält einen Silberklumpen vor einer Ansammlung weiterer Klumpen.\"></a></p><p>Die Elektrifizierung wird den Rohstoffbedarf der deutschen Elektro- und Digitalindustrie bis 2035 deutlich ansteigen lassen. Der ZVEI warnt vor Engpässen.</p>",
+   "date_published": "2026-12-03T17:03:51+00:00",
+   "authors": [
+    {
+     "name": "Stefan Krempl"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764efc217b",
+   "_first_seen": "2026-12-04T09:13:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764efc2176": {
+   "title": "Von Kindeswohlgefährdung bis Gefahrenlagen: KI darf in Bayern jetzt entscheiden",
+   "url": "https://www.heise.de/news/Bayern-erlaubt-KI-auch-fuer-Entscheidungen-wie-Kindeswohlgefaehrdung-11531630.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Bayern-erlaubt-KI-auch-fuer-Entscheidungen-wie-Kindeswohlgefaehrdung-11531630.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/4/8/9/2/Verwaltung-21309cd3dda4d8ec.jpeg\" alt=\"Verschwommene Silhouetten vor einem Schreibtisch\"></a></p><p>In Bayern darf KI künftig auch Entscheidungen in der Verwaltung treffen, bei denen es keine eindeutige Antwort gibt. Der Landtag hat das Gesetz verabschiedet.</p>",
+   "date_published": "2026-12-03T17:03:51+00:00",
+   "authors": [
+    {
+     "name": "Carolin Riethmüller"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764efc2176",
+   "_first_seen": "2026-12-04T09:13:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764efca6b7": {
+   "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
+   "url": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/05/Foxconn.jpeg\" alt=\"Foxconn.jpeg\"></p><p>The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom.</p> \n<p>The post <a href=\"https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/\">Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-03T17:00:43+00:00",
+   "authors": [
+    {
+     "name": "Eduard Kovacs"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764efca6b7",
+   "_first_seen": "2026-12-04T09:13:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764efeb510": {
+   "title": "Electronic Arts: Iron Man hebt 2027 in Chicago für Einzelspieler ab",
+   "url": "https://www.golem.de/news/electronic-arts-iron-man-hebt-2027-in-chicago-fuer-einzelspieler-ab-2612-215992.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/215992-612208-612203_rc.jpg\" width=\"416\" height=\"234\" alt=\"215992-612208-612203_rc.jpg\">Im Kampf wechselt der Marvel-Superheld zwischen Schwebeflug, schnellen Ausweichmanövern und Nahkampf. (<a href=\"https://www.golem.de/specials/marvel/\">Marvel</a>, <a href=\"https://www.golem.de/specials/electronic-arts/\">Electronic Arts</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=215992&amp;page=1&amp;ts=1796315821\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-03T16:47:24+00:00",
+   "authors": [
+    {
+     "name": "Peter Steinlechner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764efeb510",
+   "_first_seen": "2026-12-04T09:13:22+00:00"
   }
  }
 }
