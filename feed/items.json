@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-04T21:44:05+00:00",
+ "updated": "2026-12-04T22:46:00+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-04T11:33:04+00:00",
-  "newest": "2026-12-04T21:18:19+00:00",
-  "new_items": 2
+  "oldest": "2026-12-04T11:58:14+00:00",
+  "newest": "2026-12-04T22:06:40+00:00",
+  "new_items": 4
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764ef9fbd4": {
@@ -3656,6 +3656,62 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764dcb9e7f",
    "_first_seen": "2026-12-04T21:44:05+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764dcd9b5b": {
+   "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
+   "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
+   "content_html": "<p>The two have an <a href=\"https://theconversation.com/what-lurks-below-newfoundland-waters-a-marine-biologist-explains-the-science-behind-the-show-295615\">interesting history</a>.</p> \n<p>As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered.</p> \n<p><a href=\"https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.html\">Blog moderation policy.</a></p>",
+   "date_published": "2026-12-04T22:06:40+00:00",
+   "authors": [
+    {
+     "name": "Bruce Schneier"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764dcd9b5b",
+   "_first_seen": "2026-12-04T22:46:00+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764dcddc81": {
+   "title": "G.SKILL website hacked to distribute malware in software downloads",
+   "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/04/g.skill-header.jpg\" alt=\"g.skill-header.jpg\"></p>The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
+   "date_published": "2026-12-04T22:03:59+00:00",
+   "authors": [
+    {
+     "name": "Lawrence Abrams"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764dcddc81",
+   "_first_seen": "2026-12-04T22:46:00+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764dcdfaf7": {
+   "title": "Attackers batter open source medical record system a day after bugs disclosed",
+   "url": "https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810",
+   "content_html": "OpenEMR, an open source electronic medical record system, contained multiple bugs that attackers are exploiting in unpatched versions to steal database credentials and plant webshells. The attacks began just a day after the first vulnerabilities were disclosed. OpenEMR is a free electronic health record (EHR) and medical practice management platform used by around 100,000 medical providers serving more than 120 million patients globally. As such, the system collects a ton of very sensitive personal and protected health information along with patients’ financial and insurance data. Last month, more than 100 CVEs identifying OpenEMR vulnerabilities came to light, and VulnCheck, a CVE Numbering Authority (CNA), disclosed many of these. The vulnerability intelligence shop dropped the first batch on November 8 and the second on November 13, while also deploying vulnerable Docker containers into its honeypot canary network to see what attackers would do with the bugs. “On November 9, the first attacks landed,” VulnCheck chief technology officer Jacob Baines said on Friday. “Over the next 23 days, our canaries recorded more than 1,000 attacks from 12 IPs targeting 8 OpenEMR CVEs (six new CVEs plus two from earlier in 2026).” The vulnerabilities are:  CVE-2026-124469, a critical, 9.4 CVSS-rated SQL injection vulnerability that allows authenticated miscreants to extract patient data and users_secure bcrypt hashes.  CVE-2026-124450, a critical, 9.3-rated broken access control and path traversal flaw that can be abused to recover database credentials and write arbitrary files as the web user, enabling remote code execution.  CVE-2026-124490, a critical, 9.4-rated path traversal vulnerability that allows authenticated attackers to read credentials and source code, or write web-executable files for code execution.  CVE-2026-124446, an 8.7-rated path traversal vulnerability that allows authenticated low-privilege users to read and overwrite arbitrary files.  CVE-2026-24849, a vuln rated 9.9 by GitHub and 6.5 by NIST that can be abused by any authenticated user to read sensitive files.  CVE-2026-126443, a 6.5-rated missing authorization vuln that allows authenticated users without patients/demo permission to query patient demographics including names, dates of birth, contact details, and Social Security numbers across the practice.  CVE-2026-32238, a critical, 9.1-rated command injection bug that can be abused by authenticated attackers.  CVE-2026-124488, an 8.6-rated authorization bypass flaw that allows authenticated users without high-sensitivity permissions to tamper with clinical records.  A “small number” of attackers using possibly AI-built tools attacked VulnCheck’s canaries to steal credentials, deploy webshells, and maintain long-term access to compromised systems at scale, according to Baines. In the webshell attacks, intruders moved from database credential theft to webshell deployment to verification, allowing the miscreants to read and write arbitrary files from the server, in under four minutes. Plus, in another “particularly interesting” incident, the attacker “hosted their own payload delivery infrastructure, attempted to download shell scripts onto targets, and self-identified as an ‘authorised lab’ while attacking honeypots across five countries,” Baines wrote. As of Friday, none of these - or any other - OpenEMR vulnerabilities is listed in the US Cybersecurity and Infrastructure Security Agency’s Known Exploited Vulnerabilities catalog. Organizations running OpenEMR should update to version 8.5.0, which fixes these eight CVEs plus hundreds of other security issues. Plus, as Baines recommends: “If you expose it to the internet, reconsider that decision.” ®",
+   "date_published": "2026-12-04T22:02:38+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5314814&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764dcdfaf7",
+   "_first_seen": "2026-12-04T22:46:00+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764dcdfaf5": {
+   "title": "Researchers try and pin down exactly how fickle AI is with its changing answers",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/04/researchers-try-and-pin-down-exactly-how-fickle-ai-is-with-its-changing-answers/5314777",
+   "content_html": "Computing output is generally expected to be repeatable under identical conditions. Provide the same input repeatedly, and you should expect exactly the same output, though AI models can produce different results under certain circumstances. Andrés Mac Allister, founder and CEO of The SEMQ Group, an AI infrastructure biz, argues that output reproducibility isn't just a desirable feature for corporate AI use - it's a necessity. In an effort to help organizations understand this issue, The SEMQ Group has introduced the AI Reproducibility Index (ARI), a benchmark for assessing the consistency of AI systems. ARI's initial run covers embedding models, which turn input data such as text, images, and audio into vectors so they can be used in applications like semantic search, retrieval-augmented generation (RAG), recommendations, and categorization tasks. SEMQ stands for Symbolic Embedding Multi-Quantization, which is a technique that Mac Allister developed for transforming embeddings into representations that make them less susceptible to variation during execution. In an ARI test evaluating 14 different embedding models – five cloud-hosted and nine self-hosted – the cloud-hosted models performed poorly, apart from one, while the self-hosted models remained consistent, at least when using FP32 precision to represent model weights. Google's model, Gemini Embedding 001, was the only cloud-hosted model that provided 100 percent consistent output during the test. The self-hosted models also managed 100 percent consistency in their responses. OpenAI's Text Embedding 3 Large scored 84.5 percent. Mistral AI's Mistral Embed scored 69.9 percent. Voyage AI's Voyage 4 Large managed just 50 percent. And Cohere's Embed V4.0 scored just 16.9 percent. The results however shouldn't be taken as a validation of self-hosting; rather, as the results suggest, they're a reflection of the serving stack. \"Self-hosting definitely helps because you have more control over the execution environment,\" Mac Allister told The Register. \"But one of the interesting findings was that even self-hosted models went from 100 percent agreement to almost zero when switching from FP32 to BF16. Google is actually a very interesting case because it shows that reproducibility is achievable even through a hosted API.\" Mac Allister said these response variations shouldn't be thought of as errors. \"The embeddings are changing, but that doesn't always translate into a drop in retrieval quality,\" he explained. \"The problem is that most companies have no visibility into these changes. \"So I think the bigger takeaway is not necessarily that companies should self-host, but that they should be able to measure and verify the consistency of their AI systems regardless of where they run. That's one of the reasons we built ARI in the first place.\" ®",
+   "date_published": "2026-12-04T22:02:38+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5314790&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764dcdfaf5",
+   "_first_seen": "2026-12-04T22:46:00+00:00"
   }
  }
 }
