@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-04T13:58:17+00:00",
+ "updated": "2026-12-04T15:01:54+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-04T07:02:01+00:00",
-  "newest": "2026-12-04T13:53:48+00:00",
-  "new_items": 17
+  "oldest": "2026-12-04T08:29:02+00:00",
+  "newest": "2026-12-04T14:55:07+00:00",
+  "new_items": 20
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764ef9fbd4": {
@@ -2709,6 +2709,274 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764d75cb36",
    "_first_seen": "2026-12-04T13:58:17+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d842b00": {
+   "title": "Reaktion auf Kritik: Bei Amazon gibt es kein KI-Spielzeug mehr",
+   "url": "https://www.golem.de/news/reaktion-auf-kritik-bei-amazon-gibt-es-kein-ki-spielzeug-mehr-2612-216033.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216033-612406-612404_rc.jpg\" width=\"416\" height=\"234\" alt=\"216033-612406-612404_rc.jpg\">KI-fähiges Spielzeug ist bisher nicht reguliert. Mit Amazon reagiert ein erster Onlinehändler auf Kritik und nimmt solche Produkte aus dem Sortiment. (<a href=\"https://www.golem.de/specials/amazon/\">Amazon</a>, <a href=\"https://www.golem.de/specials/onlineshop/\">Onlineshop</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216033&amp;page=1&amp;ts=1796395562\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-04T14:55:07+00:00",
+   "authors": [
+    {
+     "name": "Ingo Pakalski"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d842b00",
+   "_first_seen": "2026-12-04T15:01:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d8482af": {
+   "title": "PowerSchool Breach Puts Subcontractor Security in Focus",
+   "url": "https://databreaches.net/2026/12/04/powerschool-breach-puts-subcontractor-security-in-focus/",
+   "content_html": "Roma Patel of Robinson + Cole writes: In a previous blog post, we covered the 2024 PowerSchool data breach and the court’s decision to let a medical-privacy claim against PowerSchool proceed. On November 23, 2026, the court allowed school districts to pursue negligence, negligent training, and negligent supervision claims against Movate, PowerSchool’s technical support subcontractor....",
+   "date_published": "2026-12-04T14:52:37+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d8482af",
+   "_first_seen": "2026-12-04T15:01:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d848ebd": {
+   "title": "AI-wielding crooks help themselves to DoorDash user data",
+   "url": "https://www.theregister.com/cyber-crime/2026/12/04/ai-wielding-crooks-help-themselves-to-doordash-user-data/5314694",
+   "content_html": "Food delivery giant DoorDash says hackers armed with AI tools helped themselves to users' personal information in a cyberattack discovered last month. The US company disclosed the breach on Thursday, confirming that the attackers got their hands on names, email addresses, phone numbers, and delivery locations. DoorDash says its investigation points to the use of \"automated AI tools\" by the intruders, though the company hasn't said which tools the miscreants used or how much of the attack was automated. For some of the company's delivery drivers, known as Dashers, the crooks may also have accessed information about their delivery history and referral bonuses. DoorDash says the intruders didn't get hold of passwords, payment card details, or full bank account information, and that drivers' government-issued ID numbers and driving license details weren't exposed either. The company has plugged the security hole, brought in an outside cybersecurity firm, and alerted law enforcement. It hasn't disclosed how many people were affected, nor has it identified the perpetrators or established what they were after. As for how DoorDash plans to fend off future AI-assisted attacks, the answer is apparently more AI. The delivery giant said it was already using the technology to hunt for security flaws in its own systems and intends to expand those efforts following the intrusion. DoorDash says it has notified those affected and has no evidence their information has been used to cause harm. However, it warned that scammers could use the exposed information to lend legitimacy to phishing attempts, and reminded users that its staff will never ask them to hand over their passwords or login codes. DoorDash is the latest in a growing list of organizations to finger AI in the aftermath of a cyberattack. Earlier this week, UK Prime Minister Andy Burnham told MPs that AI tools were likely used in the attack that knocked out the Department for Work and Pensions' online services. DoorDash is keeping schtum about the security hole the crooks exploited, making it difficult to gauge how much of a helping hand AI gave them. The company hasn't said whether the attackers used AI to uncover a previously unknown vulnerability or whether they simply put the technology to work automating an attack they already knew how to carry out. The Register has asked DoorDash for more details, including the scale of the breach and whether users of its UK delivery business, Deliveroo, were affected. ®",
+   "date_published": "2026-12-04T14:52:21+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5314698&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d848ebd",
+   "_first_seen": "2026-12-04T15:01:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d848ea9": {
+   "title": "Microsoft 365 phishers make themselves at home in hundreds of corporate networks",
+   "url": "https://www.theregister.com/security/2026/12/04/microsoft-365-phishers-make-themselves-at-home-in-hundreds-of-corporate-networks/5314595",
+   "content_html": "More than 300 organizations had some unwelcome additions to their Microsoft 365 environments in November: devices registered by phishers intent on sticking around. Researchers at Huntress said on Thursday they'd spotted 468 instances of miscreants registering their own devices in victims' Microsoft Entra ID environments, giving themselves persistent access to corporate cloud services. The researchers traced the activity to 326 compromised user accounts across 305 organizations in November alone, and say the campaign is ongoing. The attackers are exploiting Microsoft's device code authentication mechanism, which lets users sign in on devices that lack a suitable interface for entering credentials. Victims are tricked into authorizing a login on Microsoft's legitimate authentication page, handing hackers session tokens without needing to steal passwords. One lure was a bogus non-disclosure agreement supposedly protected by Adobe, which victims were told they needed to authenticate with Microsoft to access. Rather than simply hijack an account, the crooks appear to be using the publicly available ROADtools toolkit to register their own Windows devices in victims' Entra ID tenants. That means they can keep access even if the victim changes their password. That's thanks to Microsoft's Primary Refresh Token (PRT), which facilitates single sign-on across applications. In the attacks observed by Huntress, the crooks used their newfound access to get into Microsoft Office and, in some cases, OneDrive, SharePoint, and Exchange. \"Microsoft invalidates a PRT on a password change only when the token was obtained with the password, and here it comes from a phished token instead,\" the researchers explained. The attackers have left some fairly conspicuous clues for sysadmins. Their purported Windows machines report a build number associated with a version of Windows 10 that Microsoft stopped servicing in 2021. It's also the default build number used by ROADtools. Most rogue device names also began with MH- followed by 16 uppercase hexadecimal characters. The crooks appear to keep office hours, with Huntress recording little activity over weekends. Most initial suspicious sign-ins came from US and UK home and business broadband connections, though that tells us little about the attackers' actual location. The crooks are making liberal use of residential proxies too, but huntress didn't see any residential proxy IP used against more than two victims, limiting the usefulness of IP blocklists. Huntress hasn't attributed the campaign to a known threat group, although the researchers noted similarities to a device code phishing operation documented by Microsoft in February 2025 and attributed to a crew it tracks as Storm-2372. The Register asked Microsoft whether it's aware of the latest campaign and whether it plans to change its authentication mechanisms to prevent this type of abuse, but hasn't received a response. The availability of the tools used in these attacks makes attribution difficult. Huntress is tracking two additional clusters of suspicious device registrations, though it's unclear whether the same miscreants are responsible. The security firm is urging admins to scrutinize Entra audit logs for suspicious device registrations, review authentication methods and mailbox rules on compromised accounts, and restrict who can enroll new devices. Those paying for Microsoft's Conditional Access capabilities can block device code authentication altogether. For those who've already fallen victim, add another item to the incident response checklist: alongside revoking sessions and resetting credentials, admins need to delete the offending device from Entra ID. ®",
+   "date_published": "2026-12-04T14:52:21+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=225057&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d848ea9",
+   "_first_seen": "2026-12-04T15:01:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d86fc03": {
+   "title": "Cyberangriffe: Britischer KI-Minister schlägt Zweitkonto vor",
+   "url": "https://www.golem.de/news/cyberangriffe-britischer-ki-minister-schlaegt-zweitkonto-vor-2612-216031.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216031-612397-612395_rc.jpg\" width=\"416\" height=\"234\" alt=\"216031-612397-612395_rc.jpg\">Fällt die Bank aus, kann laut dem britischen KI-Minister ein Zweitkonto helfen. Die Regierung rät hingegen zu Bargeld. (<a href=\"https://www.golem.de/specials/online-banking/\">Onlinebanking</a>, <a href=\"https://www.golem.de/specials/cyberwar/\">Cyberwar</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216031&amp;page=1&amp;ts=1796394422\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-04T14:34:27+00:00",
+   "authors": [
+    {
+     "name": "Przemyslaw Szymanski"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d86fc03",
+   "_first_seen": "2026-12-04T15:01:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d86fbfd": {
+   "title": "Anzeige: Outdoor-Smartphone von Blackview mit riesigem Speicher für unter 200 Euro bei Amazon",
+   "url": "https://www.golem.de/news/anzeige-outdoor-smartphone-von-blackview-mit-riesigem-speicher-fuer-unter-200-euro-bei-amazon-2612-216035.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216035-612414-612412_rc.jpg\" width=\"416\" height=\"234\" alt=\"216035-612414-612412_rc.jpg\">Besondere Pläne erfordern besonderes Equipment: Für Outdoor-Abenteuer bietet Blackview ein spezielles Smartphone mit langer Akkulaufzeit. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>, <a href=\"https://www.golem.de/specials/smartphone/\">Smartphone</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216035&amp;page=1&amp;ts=1796394421\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-04T14:34:27+00:00",
+   "authors": [
+    {
+     "name": "Simon Krebs"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d86fbfd",
+   "_first_seen": "2026-12-04T15:01:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d872000": {
+   "title": "KI-Brillen: Meta kooperiert mit deutschem Blindverband",
+   "url": "https://www.heise.de/news/KI-Brillen-Meta-kooperiert-mit-deutschem-Blindverband-11549987.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/KI-Brillen-Meta-kooperiert-mit-deutschem-Blindverband-11549987.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/1/7/5/shutterstock_2397215569-7b8dcf5e6fb89ba5.jpeg\" alt=\"Nahaufnahme einer schwarzen Ray-Ban-Meta-Smart-Brille mit integrierter Kamera im Brillenrahmen und verspiegelten Gläsern auf einem Holztisch.\"></a></p><p>Der Deutsche Blinden- und Sehbehindertenverband will gemeinsam mit Meta den praktischen Nutzen von KI-Brillen untersuchen.</p>",
+   "date_published": "2026-12-04T14:33:27+00:00",
+   "authors": [
+    {
+     "name": "Tomislav  Bezmalinović"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d872000",
+   "_first_seen": "2026-12-04T15:01:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d87280d": {
+   "title": "Iran-linked hackers steal US inmate data across multiple states, send bomb threats to jails",
+   "url": "https://databreaches.net/2026/12/04/iran-linked-hackers-steal-us-inmate-data-across-multiple-states-send-bomb-threats-to-jails/",
+   "content_html": "Reuters reports: An Iran-linked hacking group with a history of targeting US organizations stole data about inmates in several states and used their computer tablets to send bomb threats to multiple jails, according to the group, interviews with jail officials and a review of the stolen data. The group, which calls itself Handala Team, claimed...",
+   "date_published": "2026-12-04T14:33:12+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d87280d",
+   "_first_seen": "2026-12-04T15:01:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d8753d2": {
+   "title": "F5 to buy AI agent security firm Zenity for about $700 million",
+   "url": "https://cyberscoop.com/f5-to-acquire-zenity-ai-agent-security/",
+   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2025/09/F5-Tower-Exterior-Lobby-01.jpg\" alt=\"F5-Tower-Exterior-Lobby-01.jpg\"></p><p>F5 said Thursday it will acquire Zenity, a New York-based company specializing in AI agent security, for approximately $700 million, pairing two approaches to securing software that acts on its own.</p> \n \n \n \n<p>AI agents plan with a model, then call APIs, tools and other agents, often with an employee’s authority, and act non-deterministically. “A perfectly valid request can still be the wrong action,” Kunal Anand, F5’s chief product officer, <a href=\"https://www.f5.com/company/blog/f5-to-acquire-zenity-to-enable-context-and-control-for-every-agent\">wrote in a blog post</a>. “Inspecting traffic is necessary but no longer sufficient. You have to know what the agent is supposed to be doing.”</p> \n \n \n \n<p>“An attacker doesn’t go after your firewall,” Anand wrote. “They hide an instruction inside something completely ordinary, like a calendar invite the agent processes. No click. No human review.” The agent follows it, exposing files and passwords across the systems it can reach; “every step was permitted, but the intent was not followed.” </p> \n \n \n \n<p>Zenity’s answer is context: its platform learns what each agent is, what it can reach and what it intends, then sets and enforces boundaries through five capabilities spanning agent observability, security posture management, authorization, detection and response, and agentic endpoint security. But enforcement through platform integrations extends only as far as each platform allows, and agents rarely stay on one.</p> \n \n \n \n<p>F5 contributes the other half: inline enforcement in the traffic path of the apps, APIs and models agents call. In the calendar-invite case, the agent can still read the invite and do its job while the hidden instruction is blocked, without taking the agent offline. “F5 alone can enforce, but without agent context,” Anand wrote. “Zenity alone can enforce to the extent of its integrations.”</p> \n \n \n \n<p>They plan a feedback loop: telemetry from the traffic F5 sees inline will train Zenity’s behavioral models, and Zenity’s picture of each agent tells F5’s controls what normal looks like. Zenity Labs brings more than 30 threat researchers and co-leads the OWASP Top 10 for Agentic Applications; F5 Labs adds model security research.</p> \n \n \n \n<p>The hardest part of new technology, Anand wrote, is rarely one component. “It’s the seams between them, where attackers live, and AI multiplies them.”<br><br>The deal is expected to close in F5’s second fiscal quarter of 2027 pending regulatory approvals.  </p> \n<p>The post <a href=\"https://cyberscoop.com/f5-to-acquire-zenity-ai-agent-security/\">F5 to buy AI agent security firm Zenity for about $700 million</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
+   "date_published": "2026-12-04T14:32:05+00:00",
+   "authors": [
+    {
+     "name": "Greg Otto"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d8753d2",
+   "_first_seen": "2026-12-04T15:01:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d800dea": {
+   "title": "Polish public health institute restricts IT access after cyber incident",
+   "url": "https://therecord.media/polish-national-public-health-institute-cyber-disruption",
+   "content_html": "A November 30 incident forced the Poland's National Public Health Institute to take down connections with some external services.",
+   "date_published": "2026-12-04T14:27:08+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/poland_national_institut_public_health_Jolanta_Dyr_deec175735.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d800dea",
+   "_first_seen": "2026-12-04T15:01:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d80a671": {
+   "title": "Speicherkrise: Smartphones und PCs werden 2027 laut IDC noch teurer",
+   "url": "https://www.heise.de/news/Speicherkrise-Smartphones-und-PCs-werden-2027-laut-IDC-noch-teurer-11549946.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Speicherkrise-Smartphones-und-PCs-werden-2027-laut-IDC-noch-teurer-11549946.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/1/5/4/Aufmacher_jpg-6301535d46358a1b-6efd4fc0b2c95bd9-1-afe1e53558259db0-b592cf3b82d3bf1c.jpeg\" alt=\"Drei Smartphones liegen nah beieinander auf einer rauen Oberfläche\"></a></p><p>Die Speicherkrise soll den PC- und Smartphonemarkt auch im nächsten Jahr fest im Griff haben. IDC prognostiziert zweistellige Rückgänge und höhere Preise.</p>",
+   "date_published": "2026-12-04T14:22:58+00:00",
+   "authors": [
+    {
+     "name": "Andreas Floemer"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d80a671",
+   "_first_seen": "2026-12-04T15:01:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d80a66f": {
+   "title": "KI-Update Deep-Dive: Lokale KI-Modelle selbst betreiben",
+   "url": "https://www.heise.de/news/KI-Update-Deep-Dive-Lokale-KI-Modelle-selbst-betreiben-11544266.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/KI-Update-Deep-Dive-Lokale-KI-Modelle-selbst-betreiben-11544266.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/1/2/9/3/KIupdate_Titel_122023-40c6bd56627dea8a.jpeg\" alt=\"KI-Update-Logo\"></a></p><p>Wer sensible Daten oder eigenen Quellcode nicht an Cloud-Anbieter in den USA oder China schicken will, kann KI-Modelle auch auf eigener Hardware laufen lassen.</p>",
+   "date_published": "2026-12-04T14:22:58+00:00",
+   "authors": [
+    {
+     "name": "Isabel Grünewald"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d80a66f",
+   "_first_seen": "2026-12-04T15:01:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d80bf68": {
+   "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/04/Roblox.jpg\" alt=\"Roblox.jpg\"></p>A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
+   "date_published": "2026-12-04T14:22:15+00:00",
+   "authors": [
+    {
+     "name": "Bill Toulas"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d80bf68",
+   "_first_seen": "2026-12-04T15:01:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d81e8a9": {
+   "title": "Westwoods Retro-Strategiespiel: Fanprojekt macht Dune 2000 dreidimensional",
+   "url": "https://www.golem.de/news/westwoods-retro-strategiespiel-fanprojekt-macht-dune-2000-dreidimensional-2612-216022.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216022-612344-612342_rc.jpg\" width=\"416\" height=\"234\" alt=\"216022-612344-612342_rc.jpg\">In OpenD2K können Fans des Westwood-Klassikers auch miteinander im Koop die Wüste von Arrakis unsicher machen. (<a href=\"https://www.golem.de/specials/dune/\">Dune</a>, <a href=\"https://www.golem.de/specials/games/\">Spiele</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216022&amp;page=1&amp;ts=1796393102\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-04T14:14:19+00:00",
+   "authors": [
+    {
+     "name": "Oliver Nickel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d81e8a9",
+   "_first_seen": "2026-12-04T15:01:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d823b01": {
+   "title": "DoorDash Says Customer Data Exposed by AI-Enabled Cyberattack",
+   "url": "https://databreaches.net/2026/12/04/doordash-says-customer-data-exposed-by-ai-enabled-cyberattack/",
+   "content_html": "Kelly Cloonan reports: DoorDash said hackers used artificial-intelligence tools to get access to information about its users, marking the latest company hit by an AI-aided cyberattack. The delivery platform said the cyberattack mainly exposed customers’ contact information such as names, email addresses, phone numbers, and delivery addresses or drop-off locations. The hackers did not access...",
+   "date_published": "2026-12-04T14:12:17+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d823b01",
+   "_first_seen": "2026-12-04T15:01:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d823afe": {
+   "title": "AU: Monash IVF cyberattack exposes sensitive patient data, risks financial data theft",
+   "url": "https://databreaches.net/2026/12/04/au-monash-ivf-cyberattack-exposes-sensitive-patient-data-risks-financial-data-theft/",
+   "content_html": "Paul Parashchak reports: Australian fertility services provider Monash IVF Group (ASX: MVF) confirmed on 4 December 2026 that cybercriminals had accessed and copied sensitive patient information after breaching its IT environment. The company detected the unauthorised access between 1 and 2 December. The number and identity of affected individuals have yet to be established. Monash...",
+   "date_published": "2026-12-04T14:12:17+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d823afe",
+   "_first_seen": "2026-12-04T15:01:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d82ff11": {
+   "title": "Chrome to ditch widely used cryptography as rumors of ‘break’ circulate",
+   "url": "https://therecord.media/cryptography-google-chrome-security",
+   "content_html": "Google announced that the Chrome web browser will stop trusting certificates issued using one of the internet’s most widely used cryptographic algorithms, amid broader concerns about new unconfirmed cryptographic vulnerabilities.",
+   "date_published": "2026-12-04T14:07:06+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/mitchell_luo_U_Zqq8_Oi7_P_Xk_unsplash_fdffd92c55.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d82ff11",
+   "_first_seen": "2026-12-04T15:01:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d836feb": {
+   "title": "heise+ | Kinder-Messenger Karri 2: Sprachnachrichten statt Smartphone-Risiken",
+   "url": "https://www.heise.de/tests/Kinder-Messenger-Karri-2-Sprachnachrichten-statt-Smartphone-Risiken-11484061.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/tests/Kinder-Messenger-Karri-2-Sprachnachrichten-statt-Smartphone-Risiken-11484061.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/1/8/0/7/2/4/nij.Kinder_El-2037391695-ONLINE-wod-363d11755553fa0f.jpeg\" alt=\"Zwei kleine elektronische Geräte liegen auf bunten Kärtchen.\"></a></p><p>Erreichbar ohne Apps, Spiele und soziale Medien: Der Karri Messenger 2 verspricht Kindern Freiheit und Eltern Sicherheit. Wie gut klappt das?</p>",
+   "date_published": "2026-12-04T14:04:05+00:00",
+   "authors": [
+    {
+     "name": "Nico Jurran"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d836feb",
+   "_first_seen": "2026-12-04T15:01:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d836fea": {
+   "title": "Datenabfluss bei Verivox: Persönliche Daten und IBANs entwendet",
+   "url": "https://www.heise.de/news/Cyberangriff-auf-Verivox-Angreifer-erbeuten-auch-Bankverbindungen-11549882.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Cyberangriff-auf-Verivox-Angreifer-erbeuten-auch-Bankverbindungen-11549882.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/1/2/2/shutterstock_2402114883-1477bf50b9d1c602.jpeg\" alt=\"Ein Smartphone zeigt im App Store die Verivox-App mit einer Person im Vordergrund\"></a></p><p>Bei einem Cyberangriff auf Verivox haben Unbekannte auch Bankverbindungen entwendet. Wie viele Kunden betroffen sind, lässt das Unternehmen offen.</p>",
+   "date_published": "2026-12-04T14:04:05+00:00",
+   "authors": [
+    {
+     "name": "Alexander Preczek"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d836fea",
+   "_first_seen": "2026-12-04T15:01:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d83787d": {
+   "title": "Open Source in der Golem-Community: Ein Treffpunkt für Menschen, die freie Software voranbringen",
+   "url": "https://www.golem.de/news/open-source-in-der-golem-community-ein-treffpunkt-fuer-menschen-die-freie-software-voranbringen-2612-216012.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216012-612296-612294_rc.jpg\" width=\"416\" height=\"234\" alt=\"216012-612296-612294_rc.jpg\">Wie sieht die Zukunft freier Software aus? Diskutiere mit anderen Entwicklern, IT-Profis und Open-Source-Begeisterten in unserer Community. (<a href=\"https://www.golem.de/specials/golem.de/\">In eigener Sache</a>, <a href=\"https://www.golem.de/specials/linux/\">Linux</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216012&amp;page=1&amp;ts=1796392801\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-04T14:03:52+00:00",
+   "authors": [
+    {
+     "name": "Andrea Pawlowski"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d83787d",
+   "_first_seen": "2026-12-04T15:01:54+00:00"
   }
  }
 }
