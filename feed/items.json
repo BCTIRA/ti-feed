@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-04T22:46:00+00:00",
+ "updated": "2026-12-04T23:46:46+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-04T11:58:14+00:00",
-  "newest": "2026-12-04T22:06:40+00:00",
-  "new_items": 4
+  "oldest": "2026-12-04T12:02:16+00:00",
+  "newest": "2026-12-04T23:19:54+00:00",
+  "new_items": 1
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764ef9fbd4": {
@@ -3712,6 +3712,19 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764dcdfaf5",
    "_first_seen": "2026-12-04T22:46:00+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764dc6db22": {
+   "title": "Attackers exploit OpenEMR vulnerabilities that CISA KEV doesn’t even mention?",
+   "url": "https://databreaches.net/2026/12/04/attackers-exploit-openemr-vulnerabilities-that-cisa-kev-doesnt-even-mention/",
+   "content_html": "Jessica Lyons reports: OpenEMR, an open source electronic medical record system, contained multiple bugs that attackers are exploiting in unpatched versions to steal database credentials and plant webshells. The attacks began just a day after the first vulnerabilities were disclosed. OpenEMR is a free electronic health record (EHR) and medical practice management platform used by...",
+   "date_published": "2026-12-04T23:19:54+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764dc6db22",
+   "_first_seen": "2026-12-04T23:46:46+00:00"
   }
  }
 }
