@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-04T15:01:54+00:00",
+ "updated": "2026-12-04T16:08:05+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-04T08:29:02+00:00",
-  "newest": "2026-12-04T14:55:07+00:00",
-  "new_items": 20
+  "oldest": "2026-12-04T09:44:09+00:00",
+  "newest": "2026-12-04T16:06:45+00:00",
+  "new_items": 16
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764ef9fbd4": {
@@ -2977,6 +2977,234 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764d83787d",
    "_first_seen": "2026-12-04T15:01:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d91a4e5": {
+   "title": "Mitmach-Aktion: Ersetzt KI eure Arbeit?",
+   "url": "https://www.golem.de/news/mitmach-aktion-ersetzt-ki-eure-arbeit-2612-215988.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/215988-612197-612195_rc.jpg\" width=\"416\" height=\"234\" alt=\"215988-612197-612195_rc.jpg\">Von der willkommenen Entlastung bis zur Angst um den eigenen Job: Erzählt uns, welche Aufgaben KI bereits übernimmt und wie sich das für euch anfühlt. (<a href=\"https://www.golem.de/specials/ki/\">KI</a>, <a href=\"https://www.golem.de/specials/wirtschaft/\">Wirtschaft</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=215988&amp;page=1&amp;ts=1796400062\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-04T16:06:45+00:00",
+   "authors": [
+    {
+     "name": "Mike Faust"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d91a4e5",
+   "_first_seen": "2026-12-04T16:08:05+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d91e024": {
+   "title": "Your coding agents are burying you in pull requests. Now what?",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/04/partner-content-your-coding-agents-are-burying-you-in-pull-requests-now-what/5312571",
+   "content_html": "AI coding agents are helping developers take on more features and fixes, but what happens after the agent finishes its turn? Does a colleague still have to read every pull request (PR), check what changed, and manually test each new flow? If so, the time you saved writing code gets spent waiting for someone to validate it. Asking senior engineers to work through a bigger pile of PRs will only get your team so far. How much bigger is the pile getting? CodeRabbit tracked the same 20,000 developers for a year and found their PR volume increased 128 percent, as The Pragmatic Engineer reported. DX’s Q3 2026 research shows the same strain on review. Organizations generating at least 80 percent of their code with AI waited a median of 82 minutes for a first review, compared with a 40-minute wait at organizations in the 20 percent to 40 percent range. You could ask the coding agent to review its own work, but that amounts to self-review, without the independent scrutiny you'd expect before shipping a colleague's code. Specialized code review agents typically produce better reviews because they use a dedicated harness, the system around a model that controls its instructions, tools, context, and workflow. A coding agent's harness is built to write and change code, while a review agent's is built to investigate the implementation and check findings before reporting them. CodeRabbit is the governance layer for agentic software, built around a dedicated review agent that fixes bugs before they reach production. You can keep using your preferred coding agents while CodeRabbit helps you understand and prioritize their work, then review, test and secure it. Today’s agentic SDLC workflows need an agentic loop from code gen → review → fix → verify → fix again, without making a developer relay every finding between tools. CodeRabbit delivers that workflow in your developers’ local coding agent app and in pull requests. In this article, we will cover two offerings from CodeRabbit: ● CodeRabbit Review, which checks whether the implementation holds up against your codebase and standards. ● CodeRabbit Verify, which checks whether the application works by simulating an end-user journey in a sandbox. Pair your coding agent with an adversarial review An adversarial review gives your coding agent a separate reviewer whose job is to challenge the implementation. Where does it break, what requirement did it miss and does it fit the codebase? CodeRabbit's coding-agent integrations let you build that review into your local workflow. The coding agent writes code, CodeRabbit reviews it and the coding agent works through the findings before the PR enters your colleagues' queue. The CLI’s agent mode returns structured findings the coding agent can investigate and fix. Your workflow can then request a fresh review of the corrected code. A configurable severity gate can stop the handoff on serious findings or an incomplete review, while you decide which unresolved issues need an engineer. Review your PRs in the context of the codebase Suppose your coding agent changes what a shared function returns. The new implementation can look correct while another part of the application still expects the old data structure. To catch that problem, the reviewer needs to follow the commit into the code that is impacted by it. CodeRabbit follows where changed code is used, examines dependencies, and looks at files that changed together in the past. Its semantic search and codebase indexing help it find related implementations and tests even when they use different names, so the review reaches beyond the edited lines. Swiggy put CodeRabbit ahead of senior developers as its first reviewer and reports 70 percent lower average PR merge time and 30 percent fewer review cycles. The team found the feedback useful because CodeRabbit understood repository context, dependencies, and even Swiggy's internal logging conventions: “AI-assisted code generation increased our output, but it also increased risk. CodeRabbit became the stabilizing force, accelerating merges while preserving platform standards.” Vivek Garg, VP Platform Engineering, Swiggy Your team should not have to explain its standards every time another agent opens a PR. CodeRabbit uses supported instruction files such as AGENTS.md and CLAUDE.md as review criteria, while Learnings carry guidance from review conversations into future reviews. Recording why a convention exists makes that guidance more useful. Before you get a review comment, a separate verification agent challenges it against the code, guidelines, and repository configuration. A warning about a missing check might turn out to be unnecessary because a caller already enforces it. Following that path helps avoid asking you to fix a problem the application already handles. You need the reviewer to catch real bugs without burying you in false alarms. CodeRabbit’s model evaluation checks precision (whether reported findings are correct) and recall (how many real problems it catches), alongside false positives and latency. Test complete user workflows with CodeRabbit Verify More agent-generated code also means more behavior for QA tests to cover. If someone has to write those tests by hand after every change, you have moved the bottleneck again. CodeRabbit Verify acts as your QA agent. CodeRabbit’s unit-test generation feature examines PR changes and your existing testing framework and conventions, then generates tests for relevant behavior, edge cases, and error conditions. You can request tests by invoking “@coderabbit verify” in the PR and receive them as a commit on the current branch. CodeRabbit can use CI feedback to fix integration problems such as broken imports or missing dependencies, so those corrections do not become another round of manual back-and-forth. CodeRabbit Verify uses the PR and repository context to plan scenarios, then runs the application in an isolated environment. For regression testing across the repository, Verify automatically proposes user journeys from your codebase for your team to review and save. You can run those journeys on demand or on a schedule to check that existing functionality keeps working as developers and agents add more code. When a check fails, you can inspect the expected and observed behavior, reproduction steps, recordings, screenshots, and logs, then hand the finding off for repair. You can watch Verify run each user journey in its built-in browser. Any bugs or blockers can be fixed using the CodeRabbit Agent. Ship software faster with an agentic SDLC Faster code generation does little for your team if every change still waits for someone to review it, test it, and relay fixes back to the coding agent. Getting the full benefit means building independent review and functional testing into the workflow, so agents can work through routine corrections without your developers coordinating every handoff. That is how an agentic SDLC turns faster coding into faster software delivery. Your team should see the difference in shorter review queues, less manual testing, and more working features reaching production. Start a free CodeRabbit Review trial and pair your coding agent with an independent reviewer. Supplied by CodeRabbit",
+   "date_published": "2026-12-04T16:05:13+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5312602&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d91e024",
+   "_first_seen": "2026-12-04T16:08:05+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d91e01c": {
+   "title": "Good news, everyone! Fortnite on Linux is in beta",
+   "url": "https://www.theregister.com/os-platforms/2026/12/04/good-news-everyone-fortnite-on-linux-is-in-beta/5314701",
+   "content_html": "The real news here is that Epic Games gets its anti-cheating tools working… with serious requirements in terms of Secure Boot, a digitally signed kernel, and much more. Epic Games titles its announcement that the Windows version of Fortnite is on its way to Linux to lead with the tech that enabled this: EAC Linux v2 Brings Fortnite to Linux in Beta. In other words, this isn't really about video games at all. It's really about the background tools that make sure you're not up to anything naughty – everyday reality on Windows, but coming soon to the OS that was once considered the hackers' playground. \"EAC\" stands for Easy Anti-Cheat, and that was the real bottleneck there. Back in mid-October, Epic Games announced that it was working on upgrading EAC for Windows games on Linux, and it started showing results earlier this week with a beta of Fortnite on Linux. We know, The Register says it's an enterprise tech news publication, and you might be wondering what Fornite is and how it's relevant – but it genuinely is. Fortnite is a free-to-play game, so it doesn't show up in the bestseller charts, but even so, it's pretty big: DemandSage reckons it's number seven in the top ten most-played games. CBR (which formerly stood for Comic Book Resources) puts it at number six. As we write, 1.6 million people are online playing. Fortnite may be free, but it is big business. (If you're wondering who or what Epic Games is, it's the company behind the infamous Unreal games engine; in 2013 The Reg looked back at its history. Unreal developer and now Epic boss Tim Sweeney is a long-time opponent of cheating in games, as The Reg reported 25 years ago. Nowadays, the company is very much in favor of FOSS.) This is more relevant than it seems to enterprise Linux adoption. The list of features that EAC2 for Linux requires is formidable: the October announcement mentioned \"using existing Linux features including signed kernel, signed kernel modules, and secure boot with attestation.\" That means you also need a TPM2 chip, and it also means these restrictions apply to third party device drivers, as well. (We're looking at Nvidia here.) You must have Secure Boot enabled (which in turn means UEFI firmware, and legacy BIOS boot disabled). Your PC must have an \"Input-Output Memory Management Unit (IOMMU),\" and it must be \"enabled in your system's BIOS, and the Linux kernel is configured with IOMMU enabled and passthrough disabled.\" The kernel lockdown feature must be on, which prevents processes from modifying the kernel image in memory. The Kexec tool which lets one kernel load another, without rebooting, must be disabled. (This vulture used to use this for much faster Linux restarts without going through the full reboot and POST, but it stopped working for that years ago.) It also needs an eBPF program that talks to the Linux Security Module to be present and running. In other words, this is some serious Linux security hardening. This is cranking all the security settings up to 11, and then ripping the knobs off. It includes, but goes way past, anything that Windows 11 requires. We're also strongly reminded of the security features of Lennart \"Agent P\" Poettering's new company Amutable, and Canonical is paying close attention to that too. Hilariously to us, the EAC2 requirements also mean that it excludes the single dominant Linux device for playing games: Valve's Steam Deck handheld, launched in 2021. Valve doesn't disclose numbers, but we have seen estimates of over 5.5 million units shifted, although this year's RAM famine is making it dearer, which has to hurt sales. Even so, as we've previously written, the Steam Deck's custom Steam OS 3 distro is noticeably speeding up the evolution of Linux interoperability. We have described before how the Steam Deck runs Windows games via a layer called Proton, which includes WINE but goes much further. That's part of Linux's ever-improving ability to run Windows binaries. Another example is the NTsync API call the kernel gained – just to make WINE faster. To many a business – or home hobbyist user – running Windows games on Linux may sound like harmless fun, but this is a measurable commercial market now. Even free-to-play games like Fortnite matter, and their developers are paying attention. This is already driving the evolution of Linux, and if the ability to enable all these security bells, whistles, and water-powered whirling knives will bring paying users to Linux, then the popular Linux distros are going to start enabling all this stuff by default. The days of compiling your own kernel are long gone for 99 percent of Linux users, but stuff like this confiscates your permission to do it. You had your fun, but that stuff is gone. But never mind: you can distract yourself with some fun games instead. ®",
+   "date_published": "2026-12-04T16:05:13+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=233232&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d91e01c",
+   "_first_seen": "2026-12-04T16:08:05+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d927cf5": {
+   "title": "EU-Kommission will Zölle auf E-Autos im Handel mit Großbritannien abwenden",
+   "url": "https://www.heise.de/news/EU-Kommission-will-Zoelle-auf-E-Autos-im-Handel-mit-Grossbritannien-abwenden-11550124.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/EU-Kommission-will-Zoelle-auf-E-Autos-im-Handel-mit-Grossbritannien-abwenden-11550124.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/2/4/4/shutterstock_1745559233-75ba59ee87539fa5.jpeg\" alt=\"Hände halten ein Smartphone mit einer Ladeanzeige und einem Auto-Symbol vor einem Auto\"></a></p><p>Ab Januar drohen zehn Prozent Zoll auf E-Autos zwischen EU und UK. Die Kommission will Herstellern den Nachweis der Batterieherkunft befristet erleichtern.</p>",
+   "date_published": "2026-12-04T16:01:07+00:00",
+   "authors": [
+    {
+     "name": "Florian Pillau"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d927cf5",
+   "_first_seen": "2026-12-04T16:08:05+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d92f816": {
+   "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
+   "url": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
+   "content_html": "US government agencies, tech companies, and cybersecurity experts warn of new weaknesses in widespread encryption standards, though the details remain unclear.",
+   "date_published": "2026-12-04T15:57:44+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blta1290a8592d6a570/6b11b242c9e8619dbc3f961f/AI-hands-keyboard-quantum-crypto-Taris_Tonsa-shutterstock.jpg?width=1600&amp;quality=80&amp;disable=upscale"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Robert Lemos"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d92f816",
+   "_first_seen": "2026-12-04T16:08:05+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d932cd0": {
+   "title": "Nvidia-Skandal: Trump gibt Huang nur noch bedingt Rückendeckung",
+   "url": "https://www.golem.de/news/nvidia-skandal-trump-gibt-huang-nur-noch-bedingt-rueckendeckung-2612-216024.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216024-612366-612364_rc.jpg\" width=\"416\" height=\"234\" alt=\"216024-612366-612364_rc.jpg\">Der US-Präsident knüpft seine Unterstützung für Jensen Huang an den Ausgang neuer Prüfungen zu Nvidia und Exportkontrollen. (<a href=\"https://www.golem.de/specials/jensenhuang/\">Jensen Huang</a>, <a href=\"https://www.golem.de/specials/nvidia/\">Nvidia</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216024&amp;page=1&amp;ts=1796399642\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-04T15:56:24+00:00",
+   "authors": [
+    {
+     "name": "Michael Linden"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d932cd0",
+   "_first_seen": "2026-12-04T16:08:05+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d9c9464": {
+   "title": "EU Kids Act: Irischer Kompromiss plant nächtliche Sperre für Jugendliche",
+   "url": "https://www.heise.de/news/EU-Kids-Act-Irischer-Kompromiss-plant-naechtliche-Sperre-fuer-Jugendliche-11550128.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/EU-Kids-Act-Irischer-Kompromiss-plant-naechtliche-Sperre-fuer-Jugendliche-11550128.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/2/4/6/shutterstock_2229886135-8f575ba92b1abfad.jpeg\" alt=\"Ein Mensch liegt im Bett und schaut auf ein Smartphone.\"></a></p><p>Die irische Ratspräsidentschaft legt einen Kompromiss zum EU Kids Act vor: nächtliche Sperrstunde für soziale Medien und strengere KI-Regeln.</p>",
+   "date_published": "2026-12-04T15:46:38+00:00",
+   "authors": [
+    {
+     "name": "Stefan Krempl"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d9c9464",
+   "_first_seen": "2026-12-04T16:08:05+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d9e1c66": {
+   "title": "Ultranet: Deutschlands erste große Gleichstromtrasse geht in Betrieb",
+   "url": "https://www.golem.de/news/ultranet-deutschlands-erste-grosse-gleichstromtrasse-geht-in-betrieb-2612-216032.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216032-612402-612400_rc.jpg\" width=\"416\" height=\"234\" alt=\"216032-612402-612400_rc.jpg\">Die rund 340 Kilometer lange Stromtrasse Ultranet kann bis zu zwei Gigawatt übertragen und soll die Kosten für Eingriffe ins Stromnetz senken. (<a href=\"https://www.golem.de/specials/energiewende/\">Energiewende</a>, <a href=\"https://www.golem.de/specials/energie-und-klima/\">Energie &amp; Klima</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216032&amp;page=1&amp;ts=1796398261\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-04T15:35:59+00:00",
+   "authors": [
+    {
+     "name": "Peter Steinlechner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d9e1c66",
+   "_first_seen": "2026-12-04T16:08:05+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d9f27ac": {
+   "title": "Texas investigating cyberattack on state environmental agency",
+   "url": "https://therecord.media/texas-cyberattack-environmental-outage",
+   "content_html": "Texas cybersecurity officials are investigating a cyberattack on the Texas Commission on Environmental Quality that has caused outages at the agency’s offices.",
+   "date_published": "2026-12-04T15:28:57+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/Texas_flag_db543fbc20.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d9f27ac",
+   "_first_seen": "2026-12-04T16:08:05+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d9fa052": {
+   "title": "Anzeige: Revell F-14A Tomcat aus 2.687 Klemmbausteinen zum Black-Friday-Preis",
+   "url": "https://www.golem.de/news/anzeige-revell-f-14a-tomcat-aus-2-687-klemmbausteinen-zum-black-friday-preis-2612-216034.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216034-612424-612422_rc.jpg\" width=\"416\" height=\"234\" alt=\"216034-612424-612422_rc.jpg\">Die F-14A Tomcat mit offizieller Top-Gun-Lizenz ist noch immer zum Black-Friday-Preis zu haben. (<a href=\"https://www.golem.de/specials/lego/\">Lego</a>, <a href=\"https://www.golem.de/specials/unterhaltung-und-hobby/\">Unterhaltung &amp; Hobby</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216034&amp;page=1&amp;ts=1796397421\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-04T15:25:35+00:00",
+   "authors": [
+    {
+     "name": "Benjamin Gründken"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d9fa052",
+   "_first_seen": "2026-12-04T16:08:05+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d9fddc0": {
+   "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
+   "url": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
+   "content_html": "<p>Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI, Perplexity fends off AI attacker, OpenEMR exploitation, Gemini CLI flaw.</p> \n<p>The post <a href=\"https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/\">In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-04T15:24:07+00:00",
+   "authors": [
+    {
+     "name": "SecurityWeek News"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d9fddc0",
+   "_first_seen": "2026-12-04T16:08:05+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d98fa57": {
+   "title": "Microsoft: Directstorage 1.4 soll PC-Spiele schrumpfen lassen",
+   "url": "https://www.golem.de/news/microsoft-directstorage-1-4-soll-pc-spiele-schrumpfen-lassen-2612-216019.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216019-612331-612329_rc.jpg\" width=\"416\" height=\"234\" alt=\"216019-612331-612329_rc.jpg\">Bei Texturdaten sind Einsparungen von bis zu 50 Prozent möglich. Mit verlustfreier Kompression sind die Werte niedriger. (<a href=\"https://www.golem.de/specials/directx/\">DirectX</a>, <a href=\"https://www.golem.de/specials/microsoft/\">Microsoft</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216019&amp;page=1&amp;ts=1796396882\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-04T15:16:26+00:00",
+   "authors": [
+    {
+     "name": "Peter Steinlechner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d98fa57",
+   "_first_seen": "2026-12-04T16:08:05+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d993de4": {
+   "title": "Aufschub beim CO2-Faktor für PHEV könnte Marken aus Deutschland und China nützen",
+   "url": "https://www.heise.de/news/Aufschub-beim-CO2-Faktor-fuer-PHEV-koennte-Marken-aus-Deutschland-und-China-nuetzen-11549928.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Aufschub-beim-CO2-Faktor-fuer-PHEV-koennte-Marken-aus-Deutschland-und-China-nuetzen-11549928.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/1/4/5/Opel_Astra_PHEV-06f190640709f5b7.jpeg\" alt=\"Opel Astra PHEV\"></a></p><p>Dass für PHEV ab 80 km E-Reichweite der Utility-Factor bis 2030 gelten soll, könnte vor allem deutschen Premiummarken und chinesischen Autoherstellern nützen.</p>",
+   "date_published": "2026-12-04T15:14:39+00:00",
+   "authors": [
+    {
+     "name": "Florian Pillau"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d993de4",
+   "_first_seen": "2026-12-04T16:08:05+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d993ddf": {
+   "title": "Motorola Edge 70 Plus im Test: 200-MP-Kamera und großer Akku für 399 Euro",
+   "url": "https://www.heise.de/bestenlisten/testbericht/motorola-edge-70-plus-im-test-200-mp-kamera-und-grosser-akku-fuer-399-euro/nkp27vd?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p>Das Edge 70 Plus überzeugt mit hellem Display und guten Fotos. Doch Ultraweitwinkel, Telekamera und Schutz vor Untertauchen fehlen. Lohnt es sich trotzdem?</p>",
+   "date_published": "2026-12-04T15:14:39+00:00",
+   "authors": [
+    {
+     "name": "heise online"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d993ddf",
+   "_first_seen": "2026-12-04T16:08:05+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d9a602e": {
+   "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+   "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/posts/2026/12/03/gendigital-can-you-hack-this.jpg\" alt=\"gendigital-can-you-hack-this.jpg\"></p>AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]",
+   "date_published": "2026-12-04T15:07:20+00:00",
+   "authors": [
+    {
+     "name": "Sponsored by Gen Digital"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d9a602e",
+   "_first_seen": "2026-12-04T16:08:05+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d9aba60": {
+   "title": "Who's Responsible for the AI Agents Running in Your Network?",
+   "url": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
+   "content_html": "If no one can explain who authorized an agent, what it can change, how to stop it, and who owns the consequences, it's not ready to deploy.",
+   "date_published": "2026-12-04T15:05:05+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt2af591c5bd6c4586/6abbc44b643a94805c0c2f8c/restrict-ai-Andrii-Yalanskyi-Getty-2257906560.jpg?width=1600&amp;quality=80&amp;disable=upscale"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Justin Henkel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d9aba60",
+   "_first_seen": "2026-12-04T16:08:05+00:00"
   }
  }
 }
