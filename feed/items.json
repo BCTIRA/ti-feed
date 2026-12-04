@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-04T18:16:09+00:00",
+ "updated": "2026-12-04T18:53:05+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-04T11:11:21+00:00",
-  "newest": "2026-12-04T17:55:04+00:00",
-  "new_items": 7
+  "oldest": "2026-12-04T11:22:16+00:00",
+  "newest": "2026-12-04T18:19:34+00:00",
+  "new_items": 2
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764ef9fbd4": {
@@ -3500,6 +3500,32 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764dafa27e",
    "_first_seen": "2026-12-04T18:16:09+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764da6ed36": {
+   "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+   "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2021/09/23/Chrome.jpg\" alt=\"Chrome.jpg\"></p>Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",
+   "date_published": "2026-12-04T18:19:34+00:00",
+   "authors": [
+    {
+     "name": "Lawrence Abrams"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764da6ed36",
+   "_first_seen": "2026-12-04T18:53:05+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764da7562c": {
+   "title": "Anzeige: Drehbarer Heizlüfter mit Fernbedienung zum Tiefstpreis bei Amazon",
+   "url": "https://www.golem.de/news/anzeige-drehbarer-heizluefter-mit-fernbedienung-zum-tiefstpreis-bei-amazon-2612-216039.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216039-612438-612436_rc.jpg\" width=\"416\" height=\"234\" alt=\"216039-612438-612436_rc.jpg\">2.000 W, Thermostat und automatische Temperaturregelung: Dreos Solaris Slim H3 ist bei Amazon für unter 64 Euro erhältlich. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>, <a href=\"https://www.golem.de/specials/amazon/\">Amazon</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216039&amp;page=1&amp;ts=1796407501\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-04T18:16:18+00:00",
+   "authors": [
+    {
+     "name": "Erik Körner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764da7562c",
+   "_first_seen": "2026-12-04T18:53:05+00:00"
   }
  }
 }
