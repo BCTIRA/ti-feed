@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-04T16:08:05+00:00",
+ "updated": "2026-12-04T17:10:56+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-04T09:44:09+00:00",
-  "newest": "2026-12-04T16:06:45+00:00",
-  "new_items": 16
+  "oldest": "2026-12-04T10:58:27+00:00",
+  "newest": "2026-12-04T17:06:10+00:00",
+  "new_items": 14
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764ef9fbd4": {
@@ -3205,6 +3205,208 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764d9aba60",
    "_first_seen": "2026-12-04T16:08:05+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764da8d35a": {
+   "title": "(g+) KI: Die \"Intelligenzexplosion\" muss eingedämmt werden",
+   "url": "https://www.golem.de/news/ki-die-intelligenzexplosion-muss-eingedaemmt-werden-2612-216026.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216026-612370-612368_rc.jpg\" width=\"416\" height=\"234\" alt=\"216026-612370-612368_rc.jpg\">KI könnte sich bald ohne menschliches Zutun weiterentwickeln. Die Meinungsredaktion der Financial Times erklärt, warum die Selbstregulierung der KI-Konzerne nicht ausreicht. Von The Editorial Board (<a href=\"https://www.golem.de/specials/ki/\">KI</a>, <a href=\"https://www.golem.de/specials/software/\">Software</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216026&amp;page=1&amp;ts=1796403602\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-04T17:06:10+00:00",
+   "authors": [
+    {
+     "name": "The Editorial Board"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764da8d35a",
+   "_first_seen": "2026-12-04T17:10:56+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764da92a9c": {
+   "title": "Google, Mozilla kicking out P-256 in wake of mystery cryptographic algo weakness",
+   "url": "https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707",
+   "content_html": "Both Google and Mozilla are turning their backs on P-256 amid rampant speculation about which of the widely used modern cryptographic algorithms is weakened by recent AI discoveries. The two companies issued statements on Thursday saying they are moving away from the P-256 algorithm, although neither company has drawn an explicit link between these moves and the weakness disclosed by intelligence agencies this week. In Google's case, it said by March 15, 2027, Chrome will stop trusting certificate chains that contain root or intermediate certificate authority (CA) keys using P-256, a widely used algorithm based on elliptic curve cryptography (ECC). The Chocolate Factory advised all web operators to request new certificates from their CA that are CNSA 1.0-compliant, which means opting for P-384, RSA-3072, or stronger. Separately, Google recommends enabling a hybrid scheme - those that combine classical and post-quantum cryptography (PQC) - such as X25519MLKEM768 for TLS key exchange, If web operators and CAs fail to upgrade from P-256 by Google’s deadline, Chrome users will be served a full-page warning that their intended destination’s TLS cert is unsafe. The Register asked Google if the announcement was in any way related to this week's disclosures by intelligence agencies, but it did not respond. Mozilla, meanwhile, hinted a little more strongly at the motivation behind its shift in mentality. Its blog cited the recent discoveries related to modern cryptographic systems as a reason for accelerating its PQC deployment timeline. \"The nature of the discoveries has not been disclosed to Mozilla, but we understand there has been a substantial advance in classical cryptanalysis of at least one widely deployed public-key cryptosystem,\" said Dennis Jackson and John Schanck, two of Mozilla's cryptography engineers. \"A joint statement from NSA and other US agencies notes that the cryptanalytic advances do not present an immediate and widespread threat. \"While we do not want to speculate on the exact form of the threat, Mozilla’s cryptography engineering team assumes at least one widely deployed asymmetric cryptosystem could now be within reach of well-resourced state actors. Such a capability would present an ‘immediate but narrow threat’ to high-value targets.\" Instead of taking a hard-line stance on the matter with TLS certs, as Google is doing by setting a three-month deadline to oust P-256, the Firefox team is still looking to move away from the algorithm in TLS key shares and its Web PKI. As with Google, for key exchange, Mozilla's preference is for the hybrid scheme X25519MLKEM768, or failing that, P-384 - the stronger ECC algorithm. Mozilla acknowledged that some Firefox components remain reliant on weaker algos, including P-256, Curve25519, and RSA-2048, but the company is still deciding whether to dedicate resources to transitioning to stronger classical algos in the interim, or go all in on PQC. In Firefox, Mozilla enabled support for post-quantum TLS certs last month, but because there are no publicly trusted post-quantum CAs at present, these are only available to organizations running private certs on their own networks. In the long run, it believes Merkle Tree Certificates, a proposed redesign of TLS certs, are the way forward to keep handshakes fast and post-quantum-secure. But until then, Mozilla suggests server operators support protocols such as ACME, so websites can automatically issue secure certificates without having to track them manually. P-256: The work ahead Elliptic Curve Digital Signature Algorithm (ECDSA) P-256 is one of the most prevalent algorithms used to protect internet traffic currently in use, so a large proportion of website operators will be working on moving away from it in the coming months. Experts say, however, that web operators should get to work on meeting Google's three-month deadline now, rather than engaging their CA in February, leaving little time to complete the migration. \"When Google says Chrome will stop trusting certificate authorities using it from March 2027, that's not a niche technical adjustment,\" said Muhammad Yahya Patel, vCISO and cybersecurity advisor for EMEA at Huntress. \"It has practical implications for website operators, certificate authorities, and anyone running infrastructure that depends on TLS certificates signed with that algorithm. \"The practical takeaway for security leaders is the same regardless of the specific connection: audit which certificates and cryptographic implementations in your environment use P-256, understand your certificate authority's migration plans, and treat March 2027 as a hard deadline rather than a distant horizon. For website operators specifically, this means engaging with your certificate provider now rather than in February 2027. \"The honest answer on how significant this is: it's meaningful for web certificate infrastructure but manageable with adequate lead time.\" Beyond meeting Google's deadline, Mozilla highlighted the importance of supporting PQC in TLS to protect users against harvest now, decrypt later (HNDL) attacks. The threat of HNDL attacks is widely documented, and nation-states are suspected of having engaged in this kind of activity for years. It involves collecting encrypted data today and sitting on it until the computational power required to break the underlying key exchange becomes available, allowing it to decrypt the data. The previous assumption was that HNDL wouldn't prove useful until fault-tolerant quantum computers are available. However, with the recent discoveries from AI labs about a weakness(es) in modern classical algos, the threat may be a little more acute than what was thought a week ago. We won't really know how big of a deal it is until more details about that weakness are released, if ever. ®",
+   "date_published": "2026-12-04T17:03:47+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=258201&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764da92a9c",
+   "_first_seen": "2026-12-04T17:10:56+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764da9b83c": {
+   "title": "November's Outages Are a Resilience Wake-Up Call",
+   "url": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
+   "content_html": "From the FAA to Microsoft, a month of major outages traces back to authorized changes gone wrong, exposing how fragile networks remain against their own upgrades.",
+   "date_published": "2026-12-04T17:00:10+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltb829cbabdc2b8c60/6b11c66fe29fa87e84c3193e/Aircraft_landing_at_sunrise-Jetlinerimages-GettyImages-1303030943.jpg?width=1600&amp;quality=80&amp;disable=upscale"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Alexander Culafi"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764da9b83c",
+   "_first_seen": "2026-12-04T17:10:56+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764daa1ef9": {
+   "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+   "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+   "content_html": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. \n \nThe plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published by Kaspersky. The exact initial infection vector remains unknown. \n \nEAGERBEE (",
+   "date_published": "2026-12-04T16:57:11+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjaC7l3zA0QzkGwodAHQgzT6NMqeEm2uF7E4P4c9OqyQCF8gx1clVdhobOGbmJ_BDuIXt7m6z23lpbE5L4UQrcfqwy9PP8lYp1DCyIkmCTeZ1-bWc9Vu3OGe3-qS-iE5K1sj25KZT5ru6ZF7X18IP4vudY_2Hm1XMGhS89z2mpQngAmRTrE9a07fYFOE520/s1600/malware-here.png"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764daa1ef9",
+   "_first_seen": "2026-12-04T17:10:56+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764daa3d64": {
+   "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
+   "url": "https://databreaches.net/2026/12/04/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
+   "content_html": "Zack Whittaker reports: When you apply for a U.S. bank account, you might expect to have to share your Social Security number (SSN) for background checks. What you might not realize is that some American banks also share your SSN with advertising giants like Reddit and X in real time. Security researchers say they have...",
+   "date_published": "2026-12-04T16:56:20+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764daa3d64",
+   "_first_seen": "2026-12-04T17:10:56+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764daa6f50": {
+   "title": "DoorDash says AI tools used to steal user data",
+   "url": "https://therecord.media/doordash-data-breach-used-ai-tools",
+   "content_html": "DoorDash said cybercriminals stole names, phone numbers and addresses of customers but did not gain access to “full” bank account details, payment card information or passwords.",
+   "date_published": "2026-12-04T16:54:59+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/doordash_grocery_delivery_7b55e2b9a7.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764daa6f50",
+   "_first_seen": "2026-12-04T17:10:56+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764daaa432": {
+   "title": "Ausfall bei Handyticket.de dauert an: Nun sollen PDFs verschickt werden",
+   "url": "https://www.heise.de/news/Ausfall-bei-Handyticket-de-dauert-an-Nun-sollen-PDFs-verschickt-werden-11549653.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Ausfall-bei-Handyticket-de-dauert-an-Nun-sollen-PDFs-verschickt-werden-11549653.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/0/0/5/ditcketapp_effekt_glitch-63b353e58a241989.png\" alt=\"Gerade weder schnell noch ein Weg zur Fahrkarte: Deutschlandticket-App von Init Cloud Solutions\"></a></p><p>Seit letzter Woche ist das Angebot der Init Cloud Solutions, vormals HanseCom, nicht zu nutzen. Nun ist ein Workaround geplant. Ungeklärt bleiben Kündigungen.</p>",
+   "date_published": "2026-12-04T16:53:29+00:00",
+   "authors": [
+    {
+     "name": "Ben Schwan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764daaa432",
+   "_first_seen": "2026-12-04T17:10:56+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d942570": {
+   "title": "19.830 Euro Schadenersatz wegen reiner TLS-Verschlüsselung bei Rechnungs-E-Mail",
+   "url": "https://www.heise.de/news/19-830-Euro-Schadenersatz-wegen-reiner-TLS-Verschluesselung-bei-Rechnungs-E-Mail-11550243.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/19-830-Euro-Schadenersatz-wegen-reiner-TLS-Verschluesselung-bei-Rechnungs-E-Mail-11550243.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/3/0/4/shutterstock_2291389825-5b8220fc2c20325a.jpeg\" alt=\"Hände tippen auf einer Laptop-Tastatur, darüber schweben digitale E-Mail-Symbole.\"></a></p><p>Das Landgericht Frankenthal hat entschieden, dass TLS-Verschlüsselung bei fünfstelligen Rechnungsbeträgen nicht ausreicht. Das Unternehmen haftet.</p>",
+   "date_published": "2026-12-04T16:42:45+00:00",
+   "authors": [
+    {
+     "name": "Stefan Krempl"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d942570",
+   "_first_seen": "2026-12-04T17:10:56+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d950aed": {
+   "title": "Anzeige: ANC-Kopfhörer nie günstiger - Legendärer Sony WH-1000XM4 als neues C-Modell",
+   "url": "https://www.golem.de/news/anzeige-anc-kopfhoerer-nie-guenstiger-legendaerer-sony-wh-1000xm4-als-neues-c-modell-2612-216038.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216038-612433-612431_rc.jpg\" width=\"416\" height=\"234\" alt=\"216038-612433-612431_rc.jpg\">Den ausgezeichneten ANC-Kopfhörer Sony WH-1000XM4 gibt es als neues C-Modell mit etlichen Verbesserungen - und zum Bestpreis bei Amazon. (<a href=\"https://www.golem.de/specials/active-noise-cancellation/\">ANC</a>, <a href=\"https://www.golem.de/specials/sony/\">Sony</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216038&amp;page=1&amp;ts=1796402041\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-04T16:36:47+00:00",
+   "authors": [
+    {
+     "name": "Claus Ludewig"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d950aed",
+   "_first_seen": "2026-12-04T17:10:56+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d969e00": {
+   "title": "Autonomes Taxi: Cybercab-Start und Musks Wette mit MKBHD",
+   "url": "https://www.golem.de/news/autonomes-taxi-cybercab-start-und-musks-wette-mit-mkbhd-2612-216025.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216025-612360-612358_rc.jpg\" width=\"416\" height=\"234\" alt=\"216025-612360-612358_rc.jpg\">Die ersten Cybercab-Verkäufe sollen auch eine Wette mit einem Youtuber entscheiden. Fragen zu Versicherung und Flottenbetrieb lässt Elon Musk offen. (<a href=\"https://www.golem.de/specials/cybercab/\">Cybercab</a>, <a href=\"https://www.golem.de/specials/elektroauto/\">Elektroauto</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216025&amp;page=1&amp;ts=1796401022\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-04T16:26:31+00:00",
+   "authors": [
+    {
+     "name": "Michael Linden"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d969e00",
+   "_first_seen": "2026-12-04T17:10:56+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d96fb72": {
+   "title": "Microsoft updates Teams with unexpected meeting avoidance feature",
+   "url": "https://www.theregister.com/saas/2026/12/04/microsoft-updates-teams-with-unexpected-meeting-avoidance-feature/5314612",
+   "content_html": "Microsoft has admitted that a Teams client update has left some users unable to join meetings. The Windows giant began looking into reports of problems early this morning. Users attempting to enter meetings through the desktop client or browser encountered \"intermittent failures.\" The advice for affected customers is \"to start a new Teams meeting if their meeting isn't joinable.\" It took Microsoft just under an hour to find the culprit, although we suspect users accustomed to the company's somewhat creative approach to \"quality\" beat them to it: \"We've determined that a code issue introduced by a recent Microsoft Teams client update is resulting in intermittent impact.\" Microsoft says it expects the fix to take effect by its next status update, scheduled for 0300 GMT on December 9. The incident is tracked as TM1578723. No rush, then. In the meantime, Microsoft suggests creating a new meeting – presumably hoping the next one proves more joinable. Microsoft has a bit of a habit of making updates that break things in its cloud. A bug that stops users from joining online meetings strikes at the very heart of what Teams does. Then again, it also allows those users to skip gatherings that could have been an email. Redmond reportedly declared a \"code red\" after an outage that disrupted Exchange Online and laid bare shortcomings in the company's engineering and crisis management. The quality problems aren't confined to the cloud. Windows updates have long needed emergency fixes of their own, and now the Redmond bork fairy has paid the Teams client a visit. ®",
+   "date_published": "2026-12-04T16:24:09+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=254434&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d96fb72",
+   "_first_seen": "2026-12-04T17:10:56+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d909c99": {
+   "title": "iPhone Duo: 400.000 optimierte Apps – kommt jetzt Bewegung rein?",
+   "url": "https://www.heise.de/news/iPhone-Duo-400-000-optimierte-Apps-kommt-jetzt-Bewegung-rein-11550120.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/iPhone-Duo-400-000-optimierte-Apps-kommt-jetzt-Bewegung-rein-11550120.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/2/4/2/teamsbalken-c2b90a39be386655.jpeg\" alt=\"Ein iPhone Duo zeigt eine geöffnete App mit diversen Symbolen und Menüpunkten auf dem Bildschirm.\"></a></p><p>400.000 Apps sollen für Apples faltbares iPhone Duo optimiert sein, doch wichtige Apps wie Microsoft Teams zeigen weiterhin schwarze Balken.</p>",
+   "date_published": "2026-12-04T16:13:25+00:00",
+   "authors": [
+    {
+     "name": "Malte Kirchner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d909c99",
+   "_first_seen": "2026-12-04T17:10:56+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d909c95": {
+   "title": "heise+ | Kryptografie im KI-Zeitalter: Was hinter der aktuellen Panik steckt",
+   "url": "https://www.heise.de/hintergrund/Kryptografie-im-KI-Zeitalter-Was-hinter-der-aktuellen-Panik-steckt-11547702.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Kryptografie-im-KI-Zeitalter-Was-hinter-der-aktuellen-Panik-steckt-11547702.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/0/2/0/2024-03-15-Bing_Designer-Schutz-2-2160px-0af24aa655f5550d.png\" alt=\"Ein Laptop mit einem Schutzschild auf dem Bildschirm\"></a></p><p>In der Welt der Kryptografie herrscht gerade Chaos, Gerüchte um geknackte Verfahren machen die Runde. Wir geben einen Überblick über die ungewöhnliche Lage.</p>",
+   "date_published": "2026-12-04T16:13:25+00:00",
+   "authors": [
+    {
+     "name": "Wilhelm Drehling"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d909c95",
+   "_first_seen": "2026-12-04T17:10:56+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d909c93": {
+   "title": "Wie findet man das beste lokale KI-Modell? | c't 3003",
+   "url": "https://www.heise.de/news/Wie-findet-man-das-beste-lokale-KI-Modell-c-t-3003-11550142.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Wie-findet-man-das-beste-lokale-KI-Modell-c-t-3003-11550142.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/2/5/3/3003_Thumb_Giraffenbench_v3-59166a31cba76a70.png\" alt=\"Jan-Keno und ein paar Giraffen und giraffen-ähnliche Wesen\"></a></p><p>Immer mehr (lokale) Modelle, immer weniger Überblick: GiraffeBench 1.0 von c’t 3003 hilft bei der schnellen Qualitätseinschätzung.</p>",
+   "date_published": "2026-12-04T16:13:25+00:00",
+   "authors": [
+    {
+     "name": "Jan-Keno Janssen"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d909c93",
+   "_first_seen": "2026-12-04T17:10:56+00:00"
   }
  }
 }
