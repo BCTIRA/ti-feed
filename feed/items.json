@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-04T18:53:05+00:00",
+ "updated": "2026-12-04T19:59:45+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-04T11:22:16+00:00",
-  "newest": "2026-12-04T18:19:34+00:00",
-  "new_items": 2
+  "oldest": "2026-12-04T11:24:00+00:00",
+  "newest": "2026-12-04T19:32:43+00:00",
+  "new_items": 5
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764ef9fbd4": {
@@ -3526,6 +3526,71 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764da7562c",
    "_first_seen": "2026-12-04T18:53:05+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764dbdf507": {
+   "title": "Attackers move swiftly to exploit flaws in OpenEMR, open-source tool that serves 200 million patients",
+   "url": "https://cyberscoop.com/openemr-vulnerabilities-exploited-vulncheck-cisa-kev/",
+   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2227572984.jpg\" alt=\"GettyImages-2227572984.jpg\"></p><p>Hackers began exploiting vulnerabilities in an open-source electronic health record and medical practice management platform that serves hundreds of millions of patients within 24 hours of the flaws’ disclosures, VulnCheck said Friday.</p> \n \n \n \n<p>An estimated 100,000 medical providers use the free platform, <a href=\"https://www.open-emr.org/\">OpenEMR</a>. Last month, more than 100 CVEs covering OpenEMR vulnerabilities were published.</p> \n \n \n \n<p>Attackers began hitting VulnCheck’s honeypots almost immediately to steal database credentials and deploy webshells over the course of November.</p> \n \n \n \n<p>“This wasn’t background noise or unfocused scanning,” <a href=\"https://www.vulncheck.com/blog/openemr-under-siege\">wrote Jacob Baines</a>, chief technology officer for VulnCheck. “We observed targeted exploitation by a small number of actors with purpose-built (or AI-built) tools.”</p> \n \n \n \n<p>The company said it wasn’t in touch with the maintainers of OpenEMR, since the vulnerabilities are patched. But they aren’t on the known exploited vulnerabilities list that the Cybersecurity and Infrastructure Security Agency keeps.</p> \n \n \n \n<p>“As of November 30, 2026, not a single OpenEMR CVE [Common Vulnerabilities and Exposures] appears in the CISA <a href=\"https://cyberscoop.com/cisa-kev-catalog-must-patch-list/\">Known Exploited Vulnerabilities</a> (KEV) catalog,” Baines said. “This includes the eight vulnerabilities discussed in this post and the more than 200 OpenEMR CVEs cataloged over the past decade. Despite the exploitation documented here, organizations relying solely on CISA KEV for patch prioritization would have no indication that these vulnerabilities are being actively exploited.”</p> \n \n \n \n<p>Open-source projects endured a wave of attacks earlier this year, even as U.S. government efforts to <a href=\"https://cyberscoop.com/open-source-software-security-crisis/\">secure open-source</a> flagged. </p> \n \n \n \n<p>OpenEMR is used for things like patient scheduling, prescriptions, medical billing and more.</p> \n \n \n \n<p>The attackers “came equipped with private exploit tooling, multi-stage attack chains, and clear objectives: steal database credentials, plant webshells, and establish persistent access,” Baines wrote. “One particularly interesting actor hosted their own payload delivery infrastructure, attempted to download shell scripts onto targets, and self-identified as an ‘authorised lab’ while attacking honeypots across five countries.”</p> \n \n \n \n<p>VulnCheck urged OpenEMR users to take action.</p> \n \n \n \n<p>“If you run OpenEMR, update it or apply mitigations,” he said. “If you expose it to the internet, reconsider that decision.”</p> \n<p>The post <a href=\"https://cyberscoop.com/openemr-vulnerabilities-exploited-vulncheck-cisa-kev/\">Attackers move swiftly to exploit flaws in OpenEMR, open-source tool that serves 200 million patients</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
+   "date_published": "2026-12-04T19:32:43+00:00",
+   "authors": [
+    {
+     "name": "Tim Starks"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764dbdf507",
+   "_first_seen": "2026-12-04T19:59:45+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764dbf981b": {
+   "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/09/24/TeamCity.jpg\" alt=\"TeamCity.jpg\"></p>Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
+   "date_published": "2026-12-04T19:19:26+00:00",
+   "authors": [
+    {
+     "name": "Bill Toulas"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764dbf981b",
+   "_first_seen": "2026-12-04T19:59:45+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764dbfac90": {
+   "title": "Privacy Commissioner of Canada receives commitment from Meta to improve how it addresses Canadians’ concerns related to hacked or disabled accounts",
+   "url": "https://databreaches.net/2026/12/04/privacy-commissioner-of-canada-receives-commitment-from-meta-to-improve-how-it-addresses-canadians-concerns-related-to-hacked-or-disabled-accounts/",
+   "content_html": "From the Privacy Commissioner of Canada: O December 3, 2026 – Gatineau, Quebec In the context of an investigation initiated by Privacy Commissioner of Canada Philippe Dufresne, Meta Platforms, Inc. (Meta) has signed a compliance letter in which it has committed to improve its response to users who are seeking to recover a disabled or...",
+   "date_published": "2026-12-04T19:18:51+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764dbfac90",
+   "_first_seen": "2026-12-04T19:59:45+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764db890aa": {
+   "title": "Vögel beobachten vom Sofa: Die besten Futterhäuser & Nistkästen mit Kamera",
+   "url": "https://www.heise.de/bestenlisten/testsieger/voegel-beobachten-vom-sofa-die-besten-futterhaeuser-und-nistkaesten-mit-kamera/1zfv3b1?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p>Ein Vogelhaus oder Futterhaus mit Kamera bringt das Gartenleben live aufs Smartphone: mit Livestream, KI-Vogelerkennung oder zum Selberbauen.</p>",
+   "date_published": "2026-12-04T19:11:23+00:00",
+   "authors": [
+    {
+     "name": "heise online"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764db890aa",
+   "_first_seen": "2026-12-04T19:59:45+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764db890a8": {
+   "title": "Quantensichere Kryptografie: Projekte beschleunigen Umstieg",
+   "url": "https://www.heise.de/news/Nach-NSA-Warnung-Zahlreiche-Projekte-beschleunigen-PQC-Migration-erheblich-11549890.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Nach-NSA-Warnung-Zahlreiche-Projekte-beschleunigen-PQC-Migration-erheblich-11549890.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/1/2/6/shutterstock_1873734748-cebe7ed9c849b558.jpeg\" alt=\"Ein leuchtendes Schlüsselloch auf einem digitalen Raster aus Binärcodes mit vertikalen Lichtstrahlen\"></a></p><p>Aus akutem Misstrauen gegenüber gängigen kryptografischen Verfahren forcieren viele Projekte ihren Umstieg auf quantensichere Alternativen.</p>",
+   "date_published": "2026-12-04T19:11:23+00:00",
+   "authors": [
+    {
+     "name": "Sylvester Tremmel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764db890a8",
+   "_first_seen": "2026-12-04T19:59:45+00:00"
   }
  }
 }
