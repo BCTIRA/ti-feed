@@ -29,7 +29,9 @@ def parse_time(value, fallback):
         return fallback
 
 
-request = urllib.request.Request(FEED_URL, headers={"User-Agent": "dcso-ti-feed-relay/1.0"})
+# Ask for more than the default 20 items; Inoreader ignores the parameter if unsupported.
+url = FEED_URL + ("&" if "?" in FEED_URL else "?") + "n=100"
+request = urllib.request.Request(url, headers={"User-Agent": "dcso-ti-feed-relay/1.0"})
 with urllib.request.urlopen(request, timeout=60) as response:
     feed = json.load(response)
 
@@ -71,5 +73,6 @@ store = {
     },
     "items": items,
 }
-store_path.write_text(json.dumps(store, ensure_ascii=False, indent=1), encoding="utf-8")
+if new or not store_path.exists():
+    store_path.write_text(json.dumps(store, ensure_ascii=False, indent=1), encoding="utf-8")
 print(f"Snapshot: {len(feed_items)} items, {new} new, {len(items)} kept")
