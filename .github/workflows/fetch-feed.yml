@@ -2,11 +2,13 @@ name: Fetch Inoreader feed
 
 on:
   schedule:
-    # Hourly at :50 UTC on weekdays. Covers 06:50-18:50 Berlin time in winter and summer,
-    # so a fresh snapshot is ready before every Claude run at :05.
-    - cron: '50 4-17 * * 1-5'
-    # Every three hours at weekends, so weekend items are kept for Monday's briefing.
-    - cron: '50 */3 * * 0,6'
+    # The Inoreader feed only shows the newest items, so fetch often enough that nothing
+    # drops out between fetches. Times are UTC; public repos run Actions for free.
+    # Every 10 minutes on weekdays during the day (about 05:00-19:00 Berlin time):
+    - cron: '*/10 4-17 * * 1-5'
+    # Every 30 minutes at night and at weekends:
+    - cron: '*/30 0-3,18-23 * * 1-5'
+    - cron: '*/30 * * * 0,6'
   workflow_dispatch: {}
 
 permissions:
