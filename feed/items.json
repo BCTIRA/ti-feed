@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-04T20:49:52+00:00",
+ "updated": "2026-12-04T21:44:05+00:00",
  "last_snapshot": {
   "item_count": 100,
   "oldest": "2026-12-04T11:33:04+00:00",
-  "newest": "2026-12-04T20:46:26+00:00",
+  "newest": "2026-12-04T21:18:19+00:00",
   "new_items": 2
  },
  "items": {
@@ -3621,6 +3621,41 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764db5a92e",
    "_first_seen": "2026-12-04T20:49:52+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764dca5fad": {
+   "title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
+   "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
+   "content_html": "The ABA said its website has been subject to 'a high volume of AI-powered malicious activity\" since November 24, and has no time frame for restoration.",
+   "date_published": "2026-12-04T21:18:19+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/aba_logo_969f7e0831.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764dca5fad",
+   "_first_seen": "2026-12-04T21:44:05+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764dcb9e7f": {
+   "title": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
+   "url": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
+   "content_html": "Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution.",
+   "date_published": "2026-12-04T21:06:37+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt47b5184e7fe8f437/6b131828dd731effcf53e4a9/PLC-piyaset-Getty.jpg?width=1600&amp;quality=80&amp;disable=upscale"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Nate Nelson"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764dcb9e7f",
+   "_first_seen": "2026-12-04T21:44:05+00:00"
   }
  }
 }
