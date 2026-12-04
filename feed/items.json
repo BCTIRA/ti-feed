@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-04T17:10:56+00:00",
+ "updated": "2026-12-04T18:16:09+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-04T10:58:27+00:00",
-  "newest": "2026-12-04T17:06:10+00:00",
-  "new_items": 14
+  "oldest": "2026-12-04T11:11:21+00:00",
+  "newest": "2026-12-04T17:55:04+00:00",
+  "new_items": 7
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764ef9fbd4": {
@@ -3407,6 +3407,99 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764d909c93",
    "_first_seen": "2026-12-04T17:10:56+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764da21faa": {
+   "title": "Anzeige: Microsoft 365 Copilot sicher integrieren und administrieren",
+   "url": "https://www.golem.de/news/anzeige-microsoft-365-copilot-sicher-integrieren-und-administrieren-2612-215887.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/215887-611698-611696_rc.jpg\" width=\"416\" height=\"234\" alt=\"215887-611698-611696_rc.jpg\">Microsoft 365 Copilot stellt IT-Administratoren vor neue technische und sicherheitsbezogene Aufgaben. Ein Online-Workshop vermittelt Grundlagen für den produktiven Betrieb. (<a href=\"https://www.golem.de/specials/golemakademie/\">Golem Karrierewelt</a>, <a href=\"https://www.golem.de/specials/serverapps/\">Server-Applikationen</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=215887&amp;page=1&amp;ts=1796406302\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-04T17:55:04+00:00",
+   "authors": [
+    {
+     "name": "Golem Karrierewelt"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764da21faa",
+   "_first_seen": "2026-12-04T18:16:09+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764da3d003": {
+   "title": "NIST mulls more ‘aggressive’ timeline on PQC migration as Google phases out older forms of encryption ",
+   "url": "https://cyberscoop.com/nist-post-quantum-encryption-standards-deprecation-timeline/",
+   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/padlock.jpeg\" alt=\"padlock.jpeg\"></p><p>As the public continues to sift through a series of cryptic announcements from <a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\">government</a> and <a href=\"https://x.com/Cloudflare/status/2128331729010115041/photo/1\">industry</a> urging faster implementation of newer, “post-quantum” forms of encryption, the National Institute for Standards and Technology stood behind its security vetting process and said it was mulling a more “aggressive” timeline in response. </p> \n \n \n \n<p>In a statement sent to CyberScoop Thursday, the agency <a href=\"https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security\">said</a> it had reviewed research by AI company Anthropic alleging new theoretical weaknesses in two algorithms, ML-KEM and ML-DSA, that NIST has endorsed for post-quantum encryption and “remains confident in the security of our post-quantum cryptography standards.” </p> \n \n \n \n<p>However, the agency said it is also planning to release a “more aggressive depreciation timeline” for older encryption assets that require migrating to new post-quantum standards.</p> \n \n \n \n<p>As AI is “providing ever more capable analytic tools, it is both prudent and urgent that NIST and the cryptography community re-evaluate projections about how long quantum-vulnerable encryption algorithms and standards will continue to adequate to protect our information-based society,” the NIST statement reads. </p> \n \n \n \n<p>Successfully exploiting the attack described in the Anthropic paper would almost certainly require a quantum computer and nearly unimaginable computing power. While it’s <a href=\"https://cyberscoop.com/quantum-computing-industry-timeline-threat-accelerating/\">impossible to predict</a> when or where a quantum computer will eventually emerge that can break classic encryption, U.S. national security officials have warned for years that intelligence agencies from China, Russia and other adversarial countries are hoarding encrypted data today in the hopes of breaking it with a quantum computer in the future. </p> \n \n \n \n<p>This is not the first time NIST has had to confront security holes in their post-quantum algorithms. In fact, Dustin Moody, who leads the agency’s post-quantum work, told CyberScoop that every single round of evaluation NIST has conducted thus far has resulted in at least one algorithm being removed due to newly-discovered flaws.</p> \n \n \n \n<p>But this kind of rigorous vetting, performed over almost a decade, is one of the reasons NIST remains confident in its overall approach to post-quantum encryption. It’s also why the agency has pushed to identify and support multiple algorithms and standards, to avoid putting all of society’s encryption risk into one algorithm or standard that could be broken. </p> \n \n \n \n<p>The federal government recently sped up its own timelines for switching to post-quantum encryption, from 2035 to 2030, while companies like Google and Cloudflare have set similar or shorter timeframes for migrating their tech. </p> \n \n \n \n<p>Meanwhile Google also <a href=\"https://blog.google/security/keeping-https-connections-safe-in-chrome/\">announced</a> it will stop automatically trusting website certification authorities relying on certain forms of classical encryption next year.</p> \n \n \n \n<p>Starting on Mar. 15, 2027, the Google Chrome browser will stop accepting certification authority keys signed with ECDSA P-256, and will start serving visitors to those websites a “full-page interstitial” notification about the expired encryption protocol. </p> \n \n \n \n<p>“We’ve communicated with all [certificate authorities] using impacted keys,” Google said in a statement. Website operators can check if any certificate in their chain has an [affected] key. If so, they should work with their [certificate authority] or hosting provider to acquire and install a replacement certificate before March 15, 2027. We strongly encourage website operators to migrate their own server’s keys away from ECDSA P-256 and to adopt hybrid ML-KEM key agreement to ensure your website’s traffic is secure from emerging attacks.” </p> \n \n \n \n<p>Google did not cite any other encryption standards, nor provide an explanation for why users should move away from ECDSA P-256. The announcement follows a week of intense rumors and speculation among cryptographers, academics and industry leaders on social media that frontier AI models have identified a flaw that puts the security of elliptic curve encryption at risk. </p> \n \n \n \n<p>But while the NSA has said that AI companies have recently disclosed additional findings that “impact the security of some cryptographic systems currently in use” other agencies like the Cybersecurity and Infrastructure Security Agency have said “our current assessment, in consultation with these technology companies, is that recent SI advances do not present an immediate and widespread threat to that cryptography.” </p> \n \n \n \n<p>The research affecting current cryptographic systems remains non-public, but a similar round of panic gripped the same community leading up to release of a recent Anthropic paper, including fears that core elements of modern cryptography, like RSA-2048 and elliptic curve encryption, had been broken or significantly weakened. </p> \n \n \n \n<p>The reality turned out to be <a href=\"https://cyberscoop.com/anthropic-claude-post-quantum-encryption-research/\">substantially less urgent</a>, having no impact on current encryption and a modest impact on future algorithms. <a href=\"https://www.scworld.com/analysis/how-the-nsa-is-getting-ready-for-the-coming-quantum-codebreaking-revolution\">As an example</a>, the NSA is implementing the ML-KEM, the same lattice-based post-quantum algorithm described in the Anthropic paper to encrypt their national security systems, and has not pivoted to a new approach in the wake of the research. </p> \n \n \n \n<p>In the past few days, some former U.S. officials have issued statements suggesting that the problems identified, while real and requiring action, do not warrant the kind of apocalyptic panic and fear that has gripped parts of the public. </p> \n \n \n \n<p>Rob Joyce, who spent three decades as cybersecurity director at the NSA and later served as White House cyber coordinator, said bluntly: “People are reading too much into the government advisories and listening to conjecture.” </p> \n \n \n \n<p> “There is no break of RSA. Elliptic curve crypt is still solid. Use modern key lengths. Avoid already deprecated crypt,” Joyce <a href=\"https://www.linkedin.com/feed/update/urn:li:share:7534248929639444480/\">wrote</a> on LinkedIn.</p> \n \n \n \n<p>For most organizations transitioning to post-quantum cryptography will be a <a href=\"https://cyberscoop.com/quantum-computing-industry-timeline-threat-accelerating/\">years-long process</a>, so they shouldn’t wait for a quantum computer to emerge or some other technology to break something before they start migrating their systems and data. </p> \n \n \n \n<p>The NSA’s messaging is designed to spur those organizations into quicker action, not necessarily to sound the alarm about a specific vulnerability in a specific algorithm. </p> \n \n \n \n<p>“This is a strategic call to arms,” Joyce wrote. “It is not a tactical emergency. Heed the warning. Get moving toward quantum resistance. Don’t cancel your evening and weekend plans.”</p> \n \n \n \n<p>Chris Krebs, former director of the Cybersecurity and Infrastructure Security Agency, said he interpreted the NSA’s advisory as “a starting point, not necessarily a list of what’s ‘broken.’”</p> \n \n \n \n<p>“From what I gather, both discovering and exploiting these weaknesses require capabilities available to (very?) few actors today: cutting-edge AI to find them, substantial co",
+   "date_published": "2026-12-04T17:41:50+00:00",
+   "authors": [
+    {
+     "name": "djohnson"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764da3d003",
+   "_first_seen": "2026-12-04T18:16:09+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764dac6708": {
+   "title": "DOJ issues guidance on use of AI, saying it will not be a ‘general regulator’ of its deployment",
+   "url": "https://therecord.media/artificial-intelligence-doj-regulation",
+   "content_html": "The Department of Justice issued guidance on how it expects corporations to handle use of artificial intelligence and comply with existing laws while also making clear that it will not act as a “general regulator” of AI development or deployment.",
+   "date_published": "2026-12-04T17:37:23+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/png",
+     "url": "http://cms.therecord.media/uploads/doj_seal_ebc5e5c5b7.png"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764dac6708",
+   "_first_seen": "2026-12-04T18:16:09+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764dac8f59": {
+   "title": "Anzeige: Starthilfe-Powerbank mit Kompressor reduziert bei Amazon",
+   "url": "https://www.golem.de/news/anzeige-starthilfe-powerbank-mit-kompressor-reduziert-bei-amazon-2612-216036.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216036-612419-612417_rc.jpg\" width=\"416\" height=\"234\" alt=\"216036-612419-612417_rc.jpg\">Eine Starthilfe-Powerbank mit 6.000 A, 23.800 mAh, 150-PSI-Kompressor und LED-Licht ist bei Amazon zum Aktionspreis erhältlich. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216036&amp;page=1&amp;ts=1796405702\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-04T17:36:12+00:00",
+   "authors": [
+    {
+     "name": "Antje Lüth"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764dac8f59",
+   "_first_seen": "2026-12-04T18:16:09+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764daee3d3": {
+   "title": "Nach NSA-Warnung: Zahlreiche Projekte beschleunigen PQC-Migration erheblich",
+   "url": "https://www.heise.de/news/Nach-NSA-Warnung-Zahlreiche-Projekte-beschleunigen-PQC-Migration-erheblich-11549890.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Nach-NSA-Warnung-Zahlreiche-Projekte-beschleunigen-PQC-Migration-erheblich-11549890.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/1/2/6/shutterstock_1873734748-cebe7ed9c849b558.jpeg\" alt=\"Ein leuchtendes Schlüsselloch auf einem digitalen Raster aus Binärcodes mit vertikalen Lichtstrahlen\"></a></p><p>Aus akutem Misstrauen gegenüber gängigen kryptografischen Verfahren forcieren viele Projekte ihren Umstieg auf quantensichere Alternativen.</p>",
+   "date_published": "2026-12-04T17:19:25+00:00",
+   "authors": [
+    {
+     "name": "Sylvester Tremmel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764daee3d3",
+   "_first_seen": "2026-12-04T18:16:09+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764daee3c4": {
+   "title": "19.830 Euro Schaden: DSGVO-Urteil zu E-Mail-Verschlüsselung bei Rechnungen",
+   "url": "https://www.heise.de/news/19-830-Euro-Schadenersatz-wegen-reiner-TLS-Verschluesselung-bei-Rechnungs-E-Mail-11550243.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/19-830-Euro-Schadenersatz-wegen-reiner-TLS-Verschluesselung-bei-Rechnungs-E-Mail-11550243.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/3/0/4/shutterstock_2291389825-5b8220fc2c20325a.jpeg\" alt=\"Hände tippen auf einer Laptop-Tastatur, darüber schweben digitale E-Mail-Symbole.\"></a></p><p>Das Landgericht Frankenthal hat entschieden, dass TLS-Verschlüsselung bei fünfstelligen Rechnungsbeträgen nicht ausreicht. Das Unternehmen haftet.</p>",
+   "date_published": "2026-12-04T17:19:25+00:00",
+   "authors": [
+    {
+     "name": "Stefan Krempl"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764daee3c4",
+   "_first_seen": "2026-12-04T18:16:09+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764dafa27e": {
+   "title": "Twitter Hacked – The Forum Alias That Led to a Real Name",
+   "url": "https://www.darknet.org.uk/2026/12/twitter-hacked-forum-alias-that-stickler/",
+   "content_html": "<p><img src=\"https://www.darknet.org.uk/wp-content/uploads/2026/11/twitter-hacked-forum-alias-that-stickler.webp\" alt=\"twitter-hacked-forum-alias-that-stickler.webp\"></p>In July 2020 callers posing as Twitter's IT help desk reached the company's internal tools, and famous accounts posted a bitcoin scam. A summary of the Stickler Files episode, following the charging papers from two forum nicknames to the two adults charged.",
+   "date_published": "2026-12-04T17:14:16+00:00",
+   "authors": [
+    {
+     "name": "Darknet"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764dafa27e",
+   "_first_seen": "2026-12-04T18:16:09+00:00"
   }
  }
 }
