@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-04T11:37:22+00:00",
+ "updated": "2026-12-04T12:46:19+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-03T22:09:23+00:00",
-  "newest": "2026-12-04T11:33:04+00:00",
-  "new_items": 22
+  "oldest": "2026-12-04T02:41:16+00:00",
+  "newest": "2026-12-04T12:43:46+00:00",
+  "new_items": 14
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764ef9fbd4": {
@@ -2270,6 +2270,211 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764d67f50b",
    "_first_seen": "2026-12-04T11:37:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d76b211": {
+   "title": "Bahnreisen zu Gerichtsterminen: Anwalt müssen für Bahnfahrten ausreichend Zeitpuffer einplanen",
+   "url": "https://www.golem.de/news/bahnreisen-zu-gerichtsterminen-anwalt-muessen-fuer-bahnfahrten-ausreichend-zeitpuffer-einplanen-2612-216027.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216027-612374-612372_rc.jpg\" width=\"416\" height=\"234\" alt=\"216027-612374-612372_rc.jpg\">Ein Anwalt verpasst einen Gerichtstermin. Die Bahnverspätung akzeptiert das Gericht nicht als unverschuldet. (<a href=\"https://www.golem.de/specials/deutsche-bahn/\">Deutsche Bahn</a>, <a href=\"https://www.golem.de/specials/rechtsstreitigkeiten/\">Rechtsstreitigkeiten</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216027&amp;page=1&amp;ts=1796388121\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-04T12:43:46+00:00",
+   "authors": [
+    {
+     "name": "Ingo Pakalski"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d76b211",
+   "_first_seen": "2026-12-04T12:46:19+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d770ef4": {
+   "title": "heise+ | Modernisierungsstau auflösen: Wie Asset-based Modernization Systeme bewertet",
+   "url": "https://www.heise.de/hintergrund/Modernisierungsstau-aufloesen-Wie-Asset-based-Modernization-Systeme-bewertet-11544173.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Modernisierungsstau-aufloesen-Wie-Asset-based-Modernization-Systeme-bewertet-11544173.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/1/2/4/6/AdobeStock_1765125821__1_-d152cc92295d883c.jpeg\" alt=\"Hände über einem Schreibtisch der universumsgleich 3 dimensional ist und Apps aufweist.\"></a></p><p>Effektive IT-Modernisierung erfordert ganzheitliche Ansätze, die Technologie, Organisation und Prozesse integrieren und messbaren Geschäftswert liefern.</p>",
+   "date_published": "2026-12-04T12:41:10+00:00",
+   "authors": [
+    {
+     "name": "Uwe Barthel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d770ef4",
+   "_first_seen": "2026-12-04T12:46:19+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d7021a1": {
+   "title": "(g+) Zentralisiertes Logging: Mit Loki und SeaweedFS Logs ressourcenschonend verwalten",
+   "url": "https://www.golem.de/news/zentralisiertes-logging-mit-loki-und-seaweedfs-logs-ressourcenschonend-verwalten-2612-216016.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216016-612318-612316_rc.jpg\" width=\"416\" height=\"234\" alt=\"216016-612318-612316_rc.jpg\">Mit Loki lassen sich Logs großer Plattformen zentral verwalten. Wir zeigen, wie der Aufbau mit SeaweedFS und Grafana gelingt. Eine Anleitung von Martin Loschwitz (<a href=\"https://www.golem.de/specials/linux/\">Linux</a>, <a href=\"https://www.golem.de/specials/posix/\">POSIX</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216016&amp;page=1&amp;ts=1796387402\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-04T12:33:32+00:00",
+   "authors": [
+    {
+     "name": "Martin Loschwitz"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d7021a1",
+   "_first_seen": "2026-12-04T12:46:19+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d7102c4": {
+   "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+   "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+   "content_html": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed. \n \nOperation ShadowCloud is the moniker assigned to a cyber attack cluster that has targeted government sectors in Asia and Africa using backdoors",
+   "date_published": "2026-12-04T12:27:11+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhAUAwYTyuQ6tFeY10Yrxn72_bN7DsrrLJcTi8hIlskE3ipF1pXdp_-07O9zxs9BXS7WBIgrotcjPewdZFuf1I_qXfi1uNDUaqcf7XI1a_p9p146fhwP7S_b3vMZARZAQWjeIuCHDxIlPgZkSAmCo8-KmL1AA489-bJbXiaGh6CKMXM7iU1-sULrwO7zEA/s1600/chinese-github.png"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d7102c4",
+   "_first_seen": "2026-12-04T12:46:19+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d71bcbe": {
+   "title": "Qwen4 öffnet sich: Alibaba veröffentlicht Modell mit offenen Gewichten",
+   "url": "https://www.heise.de/news/Qwen4-oeffnet-sich-Alibaba-veroeffentlicht-Modell-mit-offenen-Gewichten-11549647.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Qwen4-oeffnet-sich-Alibaba-veroeffentlicht-Modell-mit-offenen-Gewichten-11549647.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/0/0/2/chinese-chatbot-21ffa6f71e81abeb.png\" alt=\"Roboter mit chineischer Flagge\"></a></p><p>Das erste Modell der Qwen4-Serie mit offenen Gewichten nutzt Mixture of Experts und ein anpassbares Reasoning, das standardmäßig viele Token verbraucht.</p>",
+   "date_published": "2026-12-04T12:22:00+00:00",
+   "authors": [
+    {
+     "name": "Dr. Christian Winkler"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d71bcbe",
+   "_first_seen": "2026-12-04T12:46:19+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d731187": {
+   "title": "KI bei Apple: FileMaker mit Coding-Agenten, Online-Laden mit Agenten-Shopping",
+   "url": "https://www.heise.de/news/KI-bei-Apple-FileMaker-mit-Coding-Agenten-Online-Laden-mit-Agenten-Shopping-11547053.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/KI-bei-Apple-FileMaker-mit-Coding-Agenten-Online-Laden-mit-Agenten-Shopping-11547053.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/6/8/8/DocZet_a_roboter_surrounded_by_speech_bubbles_022169d6-a311-4a93-b14a-44b5ee161b23-4751dfa30530ccc8.png\" alt=\"Roboter umrundet von Sprechblasen\"></a></p><p>Auch bei Apple ist der Hype um agentische KI ausgebrochen. Erste Umsetzungen gibt es in Filemaker, im E-Commerce-Sektor sucht Apple noch Experten.</p>",
+   "date_published": "2026-12-04T12:12:33+00:00",
+   "authors": [
+    {
+     "name": "Ben Schwan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d731187",
+   "_first_seen": "2026-12-04T12:46:19+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d731183": {
+   "title": "Zimbra: Kritische Lücke bleibt offen, Nginx-Lücken mit Update geschlossen",
+   "url": "https://www.heise.de/news/Zimbra-Update-stopft-Nginx-Sicherheitslecks-laesst-kritische-Luecke-offen-11549549.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Zimbra-Update-stopft-Nginx-Sicherheitslecks-laesst-kritische-Luecke-offen-11549549.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/9/5/3/shutterstock_1458873818-67aee12ac5f12202.jpeg\" alt=\"Hände tippen auf einer Laptop-Tastatur, überlagert mit Symbolen für Personen und E-Mail.\"></a></p><p>In der Zimbra Collaboration Suite klaffen teils kritische Sicherheitslücken. Ein Update schließt zumindest Nginx-Schwachstellen.</p>",
+   "date_published": "2026-12-04T12:12:33+00:00",
+   "authors": [
+    {
+     "name": "Dirk Knop"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d731183",
+   "_first_seen": "2026-12-04T12:46:19+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d731181": {
+   "title": "SSDs: Chinas YMTC arbeitet am stärksten gegen den Speichermangel",
+   "url": "https://www.heise.de/news/Speicher-fuer-SSDs-Flash-Hersteller-setzen-erstmals-100-Milliarden-US-Dollar-um-11549565.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Speicher-fuer-SSDs-Flash-Hersteller-setzen-erstmals-100-Milliarden-US-Dollar-um-11549565.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/9/6/1/shutterstock_1965137614-7e232482cc75d2b4.jpeg\" alt=\"Nahaufnahme einer SSD auf dunklem Untergrund mit Spiegelung.\"></a></p><p>Gut für Samsung, SK Hynix &amp; Co., schlecht für Endkunden: Preiserhöhungen sorgen für Rekordumsätze mit NAND-Flash-Speicher.</p>",
+   "date_published": "2026-12-04T12:12:33+00:00",
+   "authors": [
+    {
+     "name": "Mark Mantel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d731181",
+   "_first_seen": "2026-12-04T12:46:19+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d7c656a": {
+   "title": "Detecting Police Cars Using Wi-Fi and Bluetooth",
+   "url": "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
+   "content_html": "<p>SØPHIA is an Android app that <a href=\"https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth\">detects</a> undercover police cars by their electromagnetic broadcasting:</p> \n<blockquote><p>More details from the dev:</p> \n<p>“SØPHIA observes wireless information available to your phone. Some drones, cameras, vehicles, and other equipment may be observable when they emit supported signals within range. Not every device broadcasts a detectable signal.”</p> \n<p>“A signal or manufacturer match is context, not proof of who owns a device or what it’s being used for. SØPHIA does not read private messages or pinpoint a transmitter’s location.?</p> \n<p>For spotting police cars, this could be a great companion to a radar detector. A modern police car is loaded with electronics: body cams, dash cams, in-car routers, laptops, fleet telematics, and all the docks and gateways that tie it together. Plenty of that gear is constantly announcing itself over Bluetooth and Wi-Fi so it can pair with everything else. An unmarked Charger can look like any other Charger, but it can’t easily hide that it’s broadcasting like a rolling IT closet.</p></blockquote>",
+   "date_published": "2026-12-04T12:03:40+00:00",
+   "authors": [
+    {
+     "name": "Bruce Schneier"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d7c656a",
+   "_first_seen": "2026-12-04T12:46:19+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d7c9ea7": {
+   "title": "DoorDash User Information Compromised in AI-Assisted Attack",
+   "url": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2025/11/Doordash.jpeg\" alt=\"Doordash.jpeg\"></p><p>The attackers accessed names, email addresses, phone numbers, and delivery locations.</p> \n<p>The post <a href=\"https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/\">DoorDash User Information Compromised in AI-Assisted Attack</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-04T12:02:16+00:00",
+   "authors": [
+    {
+     "name": "Ionut Arghire"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d7c9ea7",
+   "_first_seen": "2026-12-04T12:46:19+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d7d2e29": {
+   "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+   "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+   "content_html": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. \n \nThe company says it will stop sending prompts like these. It described the responses on Wednesday as a security countermeasure against suspected automated abuse. \n \nIts",
+   "date_published": "2026-12-04T11:58:14+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhLK_HY32yFzqhiGmMeKoXuozXiOaPNrOX0V3mKLZYGr4TCFJbY570jXejqSsVByALf0cLeUs3ihER-ZpBLlSNBCrJRCFbTpOlWWH_ZdOuGZlagJCwjmRu4VExHFB-cGMTGTctcHG0D9Vz_YlVZ_YZ627r5nVR6_Xavf129GUfeQ3F8Utbil1qEPr1ce7g/s1600/alibaba-prompt.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d7d2e29",
+   "_first_seen": "2026-12-04T12:46:19+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d7d2e03": {
+   "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+   "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+   "content_html": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down. \n \nThe opposite happened. Researchers tracking the framework counted every publicly exposed ARTEX console in Validin crawl",
+   "date_published": "2026-12-04T11:58:14+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1lhzM9gvAcqTP2VDEeMEavw4YIyevSCWgMsZXCPtHvQuusE_PuootsjsZD48hi1Ribh1612M50OlRLXxPMZfFgjo9DQhkKUQXa7TQ9lZFuBLe5AC9n8yTeTJB98Bu_cap2ks_WWC9TODtv1OtZXZwD-BD39uzkPgKumOvrCTErYt_T2vrNJggsBPZ75s/s1600/MAIN.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d7d2e03",
+   "_first_seen": "2026-12-04T12:46:19+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d7e0ba6": {
+   "title": "Acquia Data Breach Puts Customer Credentials at Risk",
+   "url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2025/11/website-system-security-hacked.jpeg\" alt=\"website-system-security-hacked.jpeg\"></p><p>The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines.</p> \n<p>The post <a href=\"https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/\">Acquia Data Breach Puts Customer Credentials at Risk</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-04T11:51:28+00:00",
+   "authors": [
+    {
+     "name": "Ionut Arghire"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d7e0ba6",
+   "_first_seen": "2026-12-04T12:46:19+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764d7e2685": {
+   "title": "Project Gutenberg stuck offline after vandal turns book pages into smut link farm",
+   "url": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326",
+   "content_html": "Project Gutenberg has been offline for more than two weeks after an intruder used credentials belonging to its late CEO to pepper popular book pages with links to porn sites. Founded in 1971, Project Gutenberg is the oldest digital library and offers tens of thousands of free ebooks, the vast majority of which are works whose US copyrights have expired. Its collection is available without registration or payment. Eric Hellman, executive director of the Project Gutenberg Literary Archive Foundation, told The Register that the incident occurred on November 15 and was discovered by a staffer a few hours later. Hellman confirmed that internal systems had been compromised but reported no data theft, deletion, or encryption. It's not yet clear how the miscreant got hold of the credentials or how many book pages they managed to deface. Perhaps the most frustrating chapter in this particular tale is that Project Gutenberg says it could have been back online a fortnight ago. Hellman told us the website was ready to return three days after the incident, but the Information Security Office at the University of North Carolina, which hosts the website, has yet to sign off on its return. \"The website has not been turned on because the Information Security Office at the University of North Carolina, a unit of which hosts our website, has apparently not had time to review our security checklist,\" Hellman told The Register. \"I'm sure they have bigger fish to fry.\" We've asked the university what's taking so long and will update this story if we hear back. In an update posted to Facebook over the weekend, Project Gutenberg assured readers that its books would be available to search, read, and download as usual once its web servers were back online. Some of the project's internal tools, including those used to administer its catalog, upload new books, and handle copyright clearance, will take a little longer to return. Its internal book-building tool is already back in action. As for who was responsible, Hellman offered a two-word assessment: \"Claude kiddies.\" In the meantime, anyone hoping to get stuck into a bit of Dickens will have to wait for the university's security team to finish its reading. ®",
+   "date_published": "2026-12-04T11:50:39+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=229795&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764d7e2685",
+   "_first_seen": "2026-12-04T12:46:19+00:00"
   }
  }
 }
