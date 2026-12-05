@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-05T01:15:56+00:00",
+ "updated": "2026-12-05T03:57:35+00:00",
  "last_snapshot": {
   "item_count": 100,
   "oldest": "2026-12-04T12:12:33+00:00",
-  "newest": "2026-12-05T00:19:00+00:00",
-  "new_items": 2
+  "newest": "2026-12-05T02:52:33+00:00",
+  "new_items": 1
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764ef9fbd4": {
@@ -3753,6 +3753,19 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764dda5233",
    "_first_seen": "2026-12-05T01:15:56+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764dd7630b": {
+   "title": "DOJ Moves to Weaken Journalists’ Protections",
+   "url": "https://databreaches.net/2026/12/04/doj-moves-to-weaken-journalists-protections/",
+   "content_html": "Ben Penn reports: The Justice Department is preparing to release an updated policy on arresting and charging journalists and obtaining their records, according to a regulatory notice posted this week. DOJ transmitted a draft of its revised news media procedures to the White House Office of Management and Budget for final review on Dec. 1,...",
+   "date_published": "2026-12-05T02:52:33+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764dd7630b",
+   "_first_seen": "2026-12-05T03:57:35+00:00"
   }
  }
 }
