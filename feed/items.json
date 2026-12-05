@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-05T17:20:24+00:00",
+ "updated": "2026-12-05T18:17:22+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-04T14:52:37+00:00",
-  "newest": "2026-12-05T17:08:21+00:00",
-  "new_items": 1
+  "oldest": "2026-12-04T15:07:20+00:00",
+  "newest": "2026-12-05T18:14:27+00:00",
+  "new_items": 3
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764ef9fbd4": {
@@ -4350,6 +4350,54 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764c2958f3",
    "_first_seen": "2026-12-05T17:20:24+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764c22d9f2": {
+   "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+   "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+   "content_html": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. \n \nThe campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.",
+   "date_published": "2026-12-05T18:14:27+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiY4OONl7PoCaw_4ZU7ft1xIr3ZQ4e1Xzbw4vigJ9jlY_IVIuqX1R4E2WCwnJdSuL6x4v8rfx9r3OQ7AqXJB1cpPd3LyoGhv2eNbO7oDkgTfUbLtO7DKKloy42hRX36XOIrRfcpfOor86dKMbLA9XL8Hiu4RjBPeMS4dQJ22Db78KSZqy9xOe8eOtINGw4/s1600/fbi-ai.png"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764c22d9f2",
+   "_first_seen": "2026-12-05T18:17:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764c2d396b": {
+   "title": "10 KI-Prinzipien: Tech-Konzerne geloben bei König Charles menschliche Kontrolle",
+   "url": "https://www.heise.de/news/10-KI-Prinzipien-Tech-Konzerne-geloben-bei-Koenig-Charles-menschliche-Kontrolle-11550792.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/10-KI-Prinzipien-Tech-Konzerne-geloben-bei-Koenig-Charles-menschliche-Kontrolle-11550792.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/5/8/4/shutterstock_2276252513-5b7fe251ccac3214.jpeg\" alt=\"A,Person's,Head,Covered,By,An,Ai-labeled,Dark,Cloud\"></a></p><p>Google, OpenAI und Nvidia unterzeichnen unverbindliche Leitlinien zu Rechenzentren, Widerspruchsrechten und Sicherheit. Kritiker fordern härtere Regulierung.</p>",
+   "date_published": "2026-12-05T17:49:08+00:00",
+   "authors": [
+    {
+     "name": "Stefan Krempl"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764c2d396b",
+   "_first_seen": "2026-12-05T18:17:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764c2e8225": {
+   "title": "Dancing Baby: 30 Jahre Ooga-Chaka, Ooga-Chaka",
+   "url": "https://www.spiegel.de/netzwelt/dancing-baby-30-jahre-ooga-chaka-ooga-chaka-a-ce4a3c8e-3818-46e2-bf22-731b0f8552f0#ref=rss",
+   "content_html": "Ein computeranimiertes Kleinkind tanzt in Windeln Cha-Cha-Cha – und das Netz verliert den Verstand. Was der Aufstieg des »Dancing Baby« über Memes verrät. Eine Ahnenforschung.",
+   "date_published": "2026-12-05T17:35:40+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/20fb433f-77de-4ecb-9b31-b4674bdc3535_w520_r2.08_fpx52.11_fpy52.98.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764c2e8225",
+   "_first_seen": "2026-12-05T18:17:22+00:00"
   }
  }
 }
