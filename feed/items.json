@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-05T03:57:35+00:00",
+ "updated": "2026-12-05T06:23:50+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-04T12:12:33+00:00",
-  "newest": "2026-12-05T02:52:33+00:00",
-  "new_items": 1
+  "oldest": "2026-12-04T12:22:00+00:00",
+  "newest": "2026-12-05T05:55:49+00:00",
+  "new_items": 2
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764ef9fbd4": {
@@ -3766,6 +3766,39 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764dd7630b",
    "_first_seen": "2026-12-05T03:57:35+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764de32a71": {
+   "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+   "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+   "content_html": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them. \n \nThe vulnerabilities are listed below - \n \n \n  CVE-2026-80325 (CVSS score: 9.3)",
+   "date_published": "2026-12-05T05:55:49+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJHtrZ34R5gZH2s3YhEhnJjtm0f-ReoFEdQyikh2JamXW-nbW_HBSFfBiiqXWZZxnF0gVLOxCmr-21hv21UCpYaP_Vq8F1ORrHmnZka5rmvJU8kqVySq9-fYtKNBZKRDmfqdHQY8YGzWicMyRSon0zqoGVYuvLVW8oNNaiy-3jL4OCPv5sStpq7JRGu2rs/s1600/cisaa.png"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764de32a71",
+   "_first_seen": "2026-12-05T06:23:50+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764de3deb8": {
+   "title": "Smart-TVs: So sammeln die Geräte Daten, so verhindern Sie es | c’t uplink",
+   "url": "https://www.heise.de/news/Smart-TVs-So-sammeln-die-Geraete-Daten-so-verhindern-Sie-es-c-t-uplink-11549198.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Smart-TVs-So-sammeln-die-Geraete-Daten-so-verhindern-Sie-es-c-t-uplink-11549198.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/7/7/6/Zeichenfla__che_3.3.1-e14601883d0ab564.jpeg\" alt=\"Aufmacherbild c't uplink zeigt Redakteur mit externen Datenträgern in der Hand\"></a></p><p>Smart TVs sind bequeme Streaming-Zentralen und gierige Datenkraken zugleich. Im c’t uplink diskutieren wir, wie man das Beste aus aktuellen Modellen herausholt.</p>",
+   "date_published": "2026-12-05T05:45:28+00:00",
+   "authors": [
+    {
+     "name": "Greta Friedrich"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764de3deb8",
+   "_first_seen": "2026-12-05T06:23:50+00:00"
   }
  }
 }
