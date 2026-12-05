@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-05T10:53:01+00:00",
+ "updated": "2026-12-05T11:49:52+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-04T13:22:36+00:00",
-  "newest": "2026-12-05T10:48:17+00:00",
-  "new_items": 3
+  "oldest": "2026-12-04T13:46:42+00:00",
+  "newest": "2026-12-05T11:34:22+00:00",
+  "new_items": 4
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764ef9fbd4": {
@@ -4018,6 +4018,72 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764df7ffa8",
    "_first_seen": "2026-12-05T10:53:01+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764c0ff706": {
+   "title": "Rockstar: Nationalbibliothek archiviert geheime Entwicklerunterlagen von GTA 6",
+   "url": "https://www.golem.de/news/rockstar-nationalbibliothek-archiviert-geheime-entwicklerunterlagen-von-gta-6-2612-216044.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216044-612455-612453_rc.jpg\" width=\"416\" height=\"234\" alt=\"216044-612455-612453_rc.jpg\">Streng geheime Entwicklungsunterlagen und Arbeitsversionen von GTA 6 werden in Paris archiviert. Forscher erhalten ab Anfang 2027 Zugang. (<a href=\"https://www.golem.de/specials/gta-6/\">GTA 6</a>, <a href=\"https://www.golem.de/specials/rockstar/\">Rockstar</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216044&amp;page=1&amp;ts=1796469961\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-05T11:34:22+00:00",
+   "authors": [
+    {
+     "name": "Peter Steinlechner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764c0ff706",
+   "_first_seen": "2026-12-05T11:49:52+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764c086c0c": {
+   "title": "The State of Cybersecurity in the Age of AI",
+   "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+   "content_html": "Insights and innovations from the companies shaping what comes next \n \nFeaturing: \n \nCybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit identities, vulnerabilities, and gaps in visibility. At the same time, organizations",
+   "date_published": "2026-12-05T11:29:08+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-ovHwdm6pycOsuXaXYHEIedr7ffICfD8k_EhlFZ8kCLsBcGk8LMIrDzyRvSnU5av_lNNrBVqRmkUK41sc2qKEWT0MhvhZOjcyMcof6bQmEXU1fpBeacWYvJFtiKEje1YRWoDdtEpJxZJa6_PozfDkvKBOHyfz70zoNpKJ34qpcvRsaEfspt1l3UtDXjU/s1600/state.png"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764c086c0c",
+   "_first_seen": "2026-12-05T11:49:52+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764c086bfa": {
+   "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+   "content_html": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. \n \nThe vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - \n \n \n  CVE-2026-58072 (CVSS score: 9.0) - A vulnerability allowing arbitrary file write on the management server, which",
+   "date_published": "2026-12-05T11:29:08+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5U7YGcWksEQiJoUlL40RDdHxbxG-ahWKrS2QVQxxVMREzc3sNAghds2i1f_iVluq-OEKYCW-WKvqDr2ODQHPNW6-H7MxgXCVmsc57pRK3IkkFAfAYprON0CoS05jdc6u1sooXXEBG7aR5z0mKKHBpRd9_VaFZSoweplyANRJtF-rh9DXtpMWbmzs5hK1u/s1600/open-veeam.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764c086bfa",
+   "_first_seen": "2026-12-05T11:49:52+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764c0ac1ab": {
+   "title": "IT-Sicherheit: 600 Millionen falsche Datensätze sollen Cyberkriminelle ausbremsen",
+   "url": "https://www.golem.de/news/it-sicherheit-600-millionen-falsche-datensaetze-sollen-cyberkriminelle-ausbremsen-2612-216043.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216043-612451-612449_rc.jpg\" width=\"416\" height=\"234\" alt=\"216043-612451-612449_rc.jpg\">Ein japanischer Aktivist will Datendiebe mit einer absichtlich schlecht geschützten Webseite anlocken. (<a href=\"https://www.golem.de/specials/datensicherheit/\">Datensicherheit</a>, <a href=\"https://www.golem.de/specials/wordpress/\">Wordpress</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216043&amp;page=1&amp;ts=1796468221\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-05T11:04:19+00:00",
+   "authors": [
+    {
+     "name": "Peter Steinlechner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764c0ac1ab",
+   "_first_seen": "2026-12-05T11:49:52+00:00"
   }
  }
 }
