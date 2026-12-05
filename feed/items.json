@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-05T21:19:17+00:00",
+ "updated": "2026-12-05T22:16:48+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-04T15:56:24+00:00",
-  "newest": "2026-12-05T20:37:02+00:00",
-  "new_items": 1
+  "oldest": "2026-12-04T16:01:07+00:00",
+  "newest": "2026-12-05T22:16:36+00:00",
+  "new_items": 2
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764ef9fbd4": {
@@ -4538,6 +4538,32 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764c3f616f",
    "_first_seen": "2026-12-05T21:19:17+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764c30790e": {
+   "title": "Empath Health Remains Silent After Daixin Leaks 191,000 Purported Patient Records",
+   "url": "https://databreaches.net/2026/12/05/empath-health-remains-silent-after-daixin-leaks-191000-purported-patient-records/",
+   "content_html": "Florida hospice giant Empath Health remained silent this week after the Daixin cybercrime group published data containing 191,000 purported patient records—a figure verified through an independent review of the leaked files. Trustbridge and Empath Health (now collectively known as Empath Health) comprise Florida’s largest non-profit hospice network. In addition to offering hospice care, they provide palliative...",
+   "date_published": "2026-12-05T22:16:36+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764c30790e",
+   "_first_seen": "2026-12-05T22:16:48+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764c30a3b8": {
+   "title": "Kryptografie: Anthropic und OpenAI finden Lücken in Verschlüsselung",
+   "url": "https://www.golem.de/news/kryptografie-anthropic-und-openai-finden-luecken-in-verschluesselung-2612-216052.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216052-612483-612481_rc.jpg\" width=\"416\" height=\"234\" alt=\"216052-612483-612481_rc.jpg\">Anthropic und OpenAI haben bei Tests mit neuen KI-Modellen Schwachstellen in verbreiteter Kryptografie gefunden. (<a href=\"https://www.golem.de/specials/verschluesselung/\">Verschlüsselung</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216052&amp;page=1&amp;ts=1796508541\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-05T22:14:03+00:00",
+   "authors": [
+    {
+     "name": "Andreas Donath"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764c30a3b8",
+   "_first_seen": "2026-12-05T22:16:48+00:00"
   }
  }
 }
