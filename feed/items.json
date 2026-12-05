@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-05T11:49:52+00:00",
+ "updated": "2026-12-05T12:56:32+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-04T13:46:42+00:00",
-  "newest": "2026-12-05T11:34:22+00:00",
-  "new_items": 4
+  "oldest": "2026-12-04T14:22:15+00:00",
+  "newest": "2026-12-05T12:45:15+00:00",
+  "new_items": 9
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764ef9fbd4": {
@@ -4084,6 +4084,125 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764c0ac1ab",
    "_first_seen": "2026-12-05T11:49:52+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764c01ad9c": {
+   "title": "Nvidia verschiebt Quartalsbericht, Trump distanziert sich",
+   "url": "https://www.heise.de/news/Nvidia-verschiebt-Quartalsbericht-Trump-distanziert-sich-11550708.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Nvidia-verschiebt-Quartalsbericht-Trump-distanziert-sich-11550708.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/5/4/2/jensen-huang-nvidia-0e5a3795258af86f.jpeg\" alt=\"Ein Mann mit grauen Haaren und Brille blickt leicht nach rechts.\"></a></p><p>Die Unterlagen für das letzte Quartal will Nvidia erst später bei der Börsenaufsicht abgeben. Auch vergangenen Berichten könne man nicht mehr trauen.</p>",
+   "date_published": "2026-12-05T12:45:15+00:00",
+   "authors": [
+    {
+     "name": "Nico Ernst"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764c01ad9c",
+   "_first_seen": "2026-12-05T12:56:32+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764c01ef34": {
+   "title": "In-flight entertainment chickens out halfway to Doha",
+   "url": "https://www.theregister.com/offbeat/2026/12/05/in-flight-entertainment-chickens-out-halfway-to-doha/5314332",
+   "content_html": "There are several forbidden words on aircraft. \"Crash\" is frowned upon, which can create problems for makers of in-flight entertainment systems. We'd call it the c-bomb, but that also has unfortunate connotations. Luckily, there are workarounds. Meg Kamiya, an eagle-eyed pal of Register reader Toby Howard, spotted this on a flight from Istanbul to Doha. An app had crashed – or, in language less alarming at 38,000 feet: \"Unfortunately, Chicken Jump has stopped.\" We couldn't find the app in the airline's catalog, though we suspect it's a game where the player has limited control of a chicken character, probably jabbing the screen or controller when the avatar needs to evade an obstacle. It's one way of passing the time on a long flight for sure. Certainly better than staring at the moving map and willing the destination into sight. In-flight entertainment has improved by leaps and bounds over the years – a long way from the days of a projector subjecting a cabin to a wobbly showing of an old film and the charge to the bathroom as the end credits began to roll. This unit, we suspect, is Oryx One, Qatar Airways' entertainment offering. In addition to a selection of games to keep passengers amused, a wide variety of media are on offer, depending on the route and the airline's decisions. Tapping OK should dismiss the error and leave the moving map. We can only hope that limited progress was made in the game, although at least starting again would give the passenger something to think about that doesn't involve sitting in an aluminum tube several miles above the ground. The in-flight entertainment system is kept isolated from the aircraft's avionics (it would be less than ideal if someone jabbed a button to jump and induced a surprise altitude gain), but a game does not require the same software assurance as flight controls. Hence the occasional crash stop. ®",
+   "date_published": "2026-12-05T12:42:12+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5314336&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764c01ef34",
+   "_first_seen": "2026-12-05T12:56:32+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764c02a3c0": {
+   "title": "E195-E2: Embraer-Jet darf autonom starten",
+   "url": "https://www.golem.de/news/e195-e2-embraer-jet-darf-autonom-starten-2612-216046.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216046-612471-612469_rc.jpg\" width=\"416\" height=\"234\" alt=\"216046-612471-612469_rc.jpg\">Brasilien zertifiziert ein automatisches Startsystem für das Flugzeug Embraer E195-E2. Das könnte Crews im Alltag spürbar entlastet. (<a href=\"https://www.golem.de/specials/flugzeug/\">Flugzeug</a>, <a href=\"https://www.golem.de/specials/luftfahrt/\">Luftfahrt</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216046&amp;page=1&amp;ts=1796473862\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-05T12:34:34+00:00",
+   "authors": [
+    {
+     "name": "Andreas Donath"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764c02a3c0",
+   "_first_seen": "2026-12-05T12:56:32+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764c037470": {
+   "title": "40C3: Weitere Ticket-Verkaufsrunde angekündigt",
+   "url": "https://www.heise.de/news/40C3-Weitere-Ticket-Verkaufsrunde-angekuendigt-11550696.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/40C3-Weitere-Ticket-Verkaufsrunde-angekuendigt-11550696.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/5/3/6/39C3_10-e70998241d65af4f.jpeg\" alt=\"Der 39C3 hatte am 27. Dezember in Hamburg begonnen.\"></a></p><p>Der CCC wendet sich mit einer weiteren 40C3-Ticketverkaufsrunde an die Community – und einer Entschuldigung.</p>",
+   "date_published": "2026-12-05T12:25:22+00:00",
+   "authors": [
+    {
+     "name": "Niklas Engelking"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764c037470",
+   "_first_seen": "2026-12-05T12:56:32+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764c0c93ae": {
+   "title": "Stummes Diktieren: Kopfhörer lesen die Lippen",
+   "url": "https://www.golem.de/news/stummes-diktieren-kopfhoerer-lesen-die-lippen-2612-216045.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216045-612459-612457_rc.jpg\" width=\"416\" height=\"234\" alt=\"216045-612459-612457_rc.jpg\">Der Kopfhörer Tacit soll Lippen-, Zungen- und Kieferbewegungen in Text umwandeln. (<a href=\"https://www.golem.de/specials/kopfhoerer/\">Kopfhörer</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216045&amp;page=1&amp;ts=1796472361\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-05T12:13:05+00:00",
+   "authors": [
+    {
+     "name": "Andreas Donath"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764c0c93ae",
+   "_first_seen": "2026-12-05T12:56:32+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764c0d1c0c": {
+   "title": "heise-Angebot: c’t-Webinar –Wärmepumpen-Grundlagen",
+   "url": "https://www.heise.de/news/c-t-Webinar-Waermepumpen-Grundlagen-11547772.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/c-t-Webinar-Waermepumpen-Grundlagen-11547772.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/0/5/5/Waermepumpe-Ticker-Header-16-9-8e1f0ee726952f11.png\" alt=\"Wärmepumpe mit Außeneinheit und Steuergerät, ein rosa Sparschwein darauf, blauer Hintergrund, daneben ein Logo: c't Webinar\"></a></p><p>Viele zweifeln, ob sich eine Wärmepumpe für ihr Gebäude eignet. Das Webinar vermittelt notwendiges Grundlagenwissen und das herstellerunabhängig.</p>",
+   "date_published": "2026-12-05T12:07:13+00:00",
+   "authors": [
+    {
+     "name": "Anke Brandt"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764c0d1c0c",
+   "_first_seen": "2026-12-05T12:56:32+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764c0dfd10": {
+   "title": "Android 18: Google veröffentlicht überraschend erste Beta",
+   "url": "https://www.heise.de/news/Android-18-Google-veroeffentlicht-ueberraschend-erste-Beta-11550670.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Android-18-Google-veroeffentlicht-ueberraschend-erste-Beta-11550670.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/5/2/3/android-18-beta-1_overlay_verlauf_schwarz-c21c7abc555ec3d5.jpeg\" alt=\"Android Maskottchen und Text Android 18 Beta 1\"></a></p><p>Google überrascht am Freitag mit der Veröffentlichung der Beta 1 von Android 18. Neue Betaversionen sollen im 14-täglichen Rhythmus erscheinen.</p>",
+   "date_published": "2026-12-05T11:57:31+00:00",
+   "authors": [
+    {
+     "name": "Andreas Floemer"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764c0dfd10",
+   "_first_seen": "2026-12-05T12:56:32+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764c0dfd0f": {
+   "title": "„Absolute Ausverkaufsstimmung“: Bitcoin verliert weiter deutlich an Wert",
+   "url": "https://www.heise.de/news/Bitcoin-faellt-auf-tiefsten-Stand-seit-Januar-2024-11550678.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Bitcoin-faellt-auf-tiefsten-Stand-seit-Januar-2024-11550678.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/5/2/7/shutterstock_2155067343-8767c721105b37f7.jpeg\" alt=\"Schmelzende, güldene Münze mit Bitcoin-Logo, dahinter eine steil fallende Kurskurve\"></a></p><p>Der Bitcoin-Kurs ist in der Nacht vorübergehend unter 42.000 US-Dollar gesackt – der tiefste Stand seit fast zwei Jahren.</p>",
+   "date_published": "2026-12-05T11:57:31+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764c0dfd0f",
+   "_first_seen": "2026-12-05T12:56:32+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764c0e59eb": {
+   "title": "Atomforschungszentrum: Was zur Explosion bekannt ist, und was nicht",
+   "url": "https://www.golem.de/news/atomforschungszentrum-was-zur-explosion-bekannt-ist-und-was-nicht-2612-216051.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216051-612479-612477_rc.jpg\" width=\"416\" height=\"234\" alt=\"216051-612479-612477_rc.jpg\">Mindestens fünf Menschen starben bei dem Unfall in einer Forschungseinrichtung für Kernwaffen. Noch bleiben Fragen offen. (<a href=\"https://www.golem.de/specials/militaer/\">Militär</a>, <a href=\"https://www.golem.de/specials/politik-recht/\">Politik</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216051&amp;page=1&amp;ts=1796471102\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-05T11:53:09+00:00",
+   "authors": [
+    {
+     "name": "Mario Petzold"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764c0e59eb",
+   "_first_seen": "2026-12-05T12:56:32+00:00"
   }
  }
 }
