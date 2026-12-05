@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-05T15:15:21+00:00",
+ "updated": "2026-12-05T16:20:55+00:00",
  "last_snapshot": {
   "item_count": 100,
   "oldest": "2026-12-04T14:52:21+00:00",
-  "newest": "2026-12-05T15:14:47+00:00",
-  "new_items": 4
+  "newest": "2026-12-05T15:46:01+00:00",
+  "new_items": 1
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764ef9fbd4": {
@@ -4324,6 +4324,19 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764c198020",
    "_first_seen": "2026-12-05T15:15:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764c11f140": {
+   "title": "Innenminister beschließen Drohnenabwehrstrategie und fordern Tech-Souveränität",
+   "url": "https://www.heise.de/news/Innenminister-beschliessen-Drohnenabwehrstrategie-und-fordern-Tech-Souveraenitaet-11550766.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Innenminister-beschliessen-Drohnenabwehrstrategie-und-fordern-Tech-Souveraenitaet-11550766.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/5/7/1/shutterstock_1478759183-6e75bb6ac084cfdd.jpeg\" alt=\"\"></a></p><p>Bund und Länder verzahnen ihre Drohnenabwehr mit Anlagenbetreibern. Die Innenminister mahnen mehr Tempo beim Kritis-Dachgesetz und Tech-Unabhängigkeit an.</p>",
+   "date_published": "2026-12-05T15:46:01+00:00",
+   "authors": [
+    {
+     "name": "Stefan Krempl"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764c11f140",
+   "_first_seen": "2026-12-05T16:20:55+00:00"
   }
  }
 }
