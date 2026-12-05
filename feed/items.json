@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-05T19:28:55+00:00",
+ "updated": "2026-12-05T20:24:08+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-04T15:28:57+00:00",
-  "newest": "2026-12-05T19:24:25+00:00",
-  "new_items": 6
+  "oldest": "2026-12-04T15:46:38+00:00",
+  "newest": "2026-12-05T20:14:16+00:00",
+  "new_items": 2
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764ef9fbd4": {
@@ -4497,6 +4497,34 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764c27ae6c",
    "_first_seen": "2026-12-05T19:28:55+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764c3912bd": {
+   "title": "YouTube führt Stimmenabgleich gegen KI-Musik ein",
+   "url": "https://www.spiegel.de/netzwelt/youtube-plattform-fuehrt-stimmenabgleich-gegen-ki-musik-ein-a-48447fee-c26c-4288-80a6-6d15d3a30a25#ref=rss",
+   "content_html": "Mit einem Tool zur »Likeness-Erkennung« geht YouTube gegen Videos mit KI-kopierten Stimmen vor. So sollen das Werk von Künstlern und ihre Einnahmen von der Plattform besser geschützt werden.",
+   "date_published": "2026-12-05T20:14:16+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/03be8399-1d15-4c08-a5ed-68f63c3b471e_w520_r2.08_fpx48_fpy50.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764c3912bd",
+   "_first_seen": "2026-12-05T20:24:08+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764c3bf5a9": {
+   "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2022/05/12/ai-cybersecurity-hacker.jpg\" alt=\"ai-cybersecurity-hacker.jpg\"></p>Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+   "date_published": "2026-12-05T19:37:04+00:00",
+   "authors": [
+    {
+     "name": "Lawrence Abrams"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764c3bf5a9",
+   "_first_seen": "2026-12-05T20:24:08+00:00"
   }
  }
 }
