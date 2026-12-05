@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-05T09:51:59+00:00",
+ "updated": "2026-12-05T10:53:01+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-04T13:14:22+00:00",
-  "newest": "2026-12-05T09:42:46+00:00",
-  "new_items": 6
+  "oldest": "2026-12-04T13:22:36+00:00",
+  "newest": "2026-12-05T10:48:17+00:00",
+  "new_items": 3
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764ef9fbd4": {
@@ -3979,6 +3979,45 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764dfccb98",
    "_first_seen": "2026-12-05T09:51:59+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764df427cb": {
+   "title": "Bitcoin fällt auf tiefsten Stand seit Januar 2024",
+   "url": "https://www.heise.de/news/Bitcoin-faellt-auf-tiefsten-Stand-seit-Januar-2024-11550678.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Bitcoin-faellt-auf-tiefsten-Stand-seit-Januar-2024-11550678.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/5/2/7/shutterstock_2155067343-8767c721105b37f7.jpeg\" alt=\"Schmelzende, güldene Münze mit Bitcoin-Logo, dahinter eine steil fallende Kurskurve\"></a></p><p>Der Bitcoin-Kurs ist in der Nacht vorübergehend unter 42.000 US-Dollar gesackt – der tiefste Stand seit fast zwei Jahren.</p>",
+   "date_published": "2026-12-05T10:48:17+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764df427cb",
+   "_first_seen": "2026-12-05T10:53:01+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764df56f75": {
+   "title": "Autonomes Fahren: Musk räumt Chipfehler in Millionen Tesla-Autos ein",
+   "url": "https://www.golem.de/news/autonomes-fahren-musk-raeumt-chipfehler-in-millionen-tesla-autos-ein-2612-216042.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216042-612447-612445_rc.jpg\" width=\"416\" height=\"234\" alt=\"216042-612447-612445_rc.jpg\">Ein Designfehler bremst die Fahrcomputer von rund vier Millionen Elektroautos aus. Tesla hatte den Käufern autonomes Fahren versprochen. (<a href=\"https://www.golem.de/specials/tesla/\">Tesla</a>, <a href=\"https://www.golem.de/specials/elektroauto/\">Elektroauto</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216042&amp;page=1&amp;ts=1796466481\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-05T10:33:07+00:00",
+   "authors": [
+    {
+     "name": "Peter Steinlechner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764df56f75",
+   "_first_seen": "2026-12-05T10:53:01+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764df7ffa8": {
+   "title": "Kurs unter 45.000 US-Dollar: Bitcoin-Absturz geht ungebremst weiter",
+   "url": "https://www.golem.de/news/kurs-unter-45-000-us-dollar-bitcoin-absturz-geht-ungebremst-weiter-2612-216041.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216041-612443-612441_rc.jpg\" width=\"416\" height=\"234\" alt=\"216041-612443-612441_rc.jpg\">Die Kryptowährung Bitcoin fällt auf den niedrigsten Wert seit fast drei Jahren. Experten fordern eine schnellere Umstellung des Codes. (<a href=\"https://www.golem.de/specials/bitcoin/\">Bitcoin</a>, <a href=\"https://www.golem.de/specials/wirtschaft/\">Wirtschaft</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216041&amp;page=1&amp;ts=1796464742\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-05T10:02:33+00:00",
+   "authors": [
+    {
+     "name": "Friedhelm Greis"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764df7ffa8",
+   "_first_seen": "2026-12-05T10:53:01+00:00"
   }
  }
 }
