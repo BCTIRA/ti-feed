@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-05T06:23:50+00:00",
+ "updated": "2026-12-05T07:47:23+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-04T12:22:00+00:00",
-  "newest": "2026-12-05T05:55:49+00:00",
-  "new_items": 2
+  "oldest": "2026-12-04T13:00:15+00:00",
+  "newest": "2026-12-05T07:27:59+00:00",
+  "new_items": 7
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764ef9fbd4": {
@@ -3799,6 +3799,104 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764de3deb8",
    "_first_seen": "2026-12-05T06:23:50+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764de4180a": {
+   "title": "Developer-Häppchen: Laravel wagt Rust, Next.js legt beim Build-Tempo zu",
+   "url": "https://www.heise.de/news/Developer-Haeppchen-Laravel-wagt-Rust-Next-js-legt-beim-Build-Tempo-zu-11548021.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Developer-Haeppchen-Laravel-wagt-Rust-Next-js-legt-beim-Build-Tempo-zu-11548021.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/1/8/0/shutterstock_1308890458-62e2324ee1b8ebf8.jpeg\" alt=\"Verschiedene mexikanische Speisen und Zutaten auf einem Tisch\"></a></p><p>Kleine, aber interessante Meldungshäppchen vom News-Buffet zu Quarkus, Bio7, Next.js, Python Software Foundation, Rancher, Laravel, CMake, PyPy und Routebase.</p>",
+   "date_published": "2026-12-05T07:27:59+00:00",
+   "authors": [
+    {
+     "name": "Maika Möbus"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764de4180a",
+   "_first_seen": "2026-12-05T07:47:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764de41809": {
+   "title": "Nach OpenProject jetzt BlueSpice: Bund kann Jira und Confluence ablösen",
+   "url": "https://www.heise.de/news/BlueSpice-wird-Wiki-Plattform-des-Bundes-11550273.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/BlueSpice-wird-Wiki-Plattform-des-Bundes-11550273.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/3/1/9/shutterstock_580970338-46ec23de0a343356.jpeg\" alt=\"Eine Lupe im Vordergrund zeigt die Wikipedia Grafik aus Puzzlebausteinen vergrößert.\"></a></p><p>Confluence und Jira Data Center laufen im März 2029 aus. Das ITZBund baut beim Wissensmanagement der Behörden jetzt auf BlueSpice.</p>",
+   "date_published": "2026-12-05T07:27:59+00:00",
+   "authors": [
+    {
+     "name": "Kornelius Kindermann"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764de41809",
+   "_first_seen": "2026-12-05T07:47:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764de5c7b1": {
+   "title": "Dunst und Strukturen: Die Bilder der Woche 49",
+   "url": "https://www.heise.de/news/Dunst-und-Strukturen-Die-Bilder-der-Woche-49-11547246.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Dunst-und-Strukturen-Die-Bilder-der-Woche-49-11547246.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/7/8/6/2811_Wetterwechsel-51d9abe0fa38d720.jpeg\" alt=\"Felsen und Bäume im Nebel\"></a></p><p>Von vernebelten Deichen bis zu filigranen Mustern: Diese Woche beeindrucken Stille, Struktur und besondere Lichtstimmungen.</p>",
+   "date_published": "2026-12-05T07:06:38+00:00",
+   "authors": [
+    {
+     "name": "Hendrik Vatheuer"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764de5c7b1",
+   "_first_seen": "2026-12-05T07:47:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764de5c79b": {
+   "title": "BlueSpice wird Wiki-Plattform des Bundes",
+   "url": "https://www.heise.de/news/BlueSpice-wird-Wiki-Plattform-des-Bundes-11550273.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/BlueSpice-wird-Wiki-Plattform-des-Bundes-11550273.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/3/1/9/shutterstock_580970338-46ec23de0a343356.jpeg\" alt=\"Eine Lupe im Vordergrund zeigt die Wikipedia Grafik aus Puzzlebausteinen vergrößert.\"></a></p><p>Confluence und Jira Data Center laufen im März 2029 aus. Das ITZBund baut beim Wissensmanagement der Behörden jetzt auf BlueSpice.</p>",
+   "date_published": "2026-12-05T07:06:38+00:00",
+   "authors": [
+    {
+     "name": "Kornelius Kindermann"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764de5c79b",
+   "_first_seen": "2026-12-05T07:47:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764de6a89e": {
+   "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+   "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+   "content_html": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. \n \nThe spyware, dubbed UltraMob, was available on the app marketplace under the name MySupport and targeted iPhone users in Italy. Statistics",
+   "date_published": "2026-12-05T06:55:22+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3Ij24NZkLaPJ1UFRAK1MPoJWxxMRq3wKSkyEGv14iTp7BwITcBDXPnV_uazWpsc-rMCdxrqHAV60QepErGGJDmBGcIqn9eksw0BeyBBF3mD-w6TOPvemv1XSZgIzFb83IuVptoseaFd_6FlUKMMwfn978yS8uTIa99R5oCVLh3ulSNS0WIPiIQvPvtPmL/s1600/apple-spyware.png"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764de6a89e",
+   "_first_seen": "2026-12-05T07:47:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764de7bf32": {
+   "title": "Atomwaffentests: Plutoniumspuren in Gewässern als Datierungshilfe",
+   "url": "https://www.golem.de/news/atomwaffentests-plutoniumspuren-in-gewaessern-als-datierungshilfe-2612-216005.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216005-612410-612408_rc.jpg\" width=\"416\" height=\"234\" alt=\"216005-612410-612408_rc.jpg\">Weil die oberirdischen Atomwaffentests der letzten 80 Jahre große technische Unterschiede aufweisen, lassen sich die Spuren gut auseinanderhalten. (<a href=\"https://www.golem.de/specials/militaer/\">Militär</a>, <a href=\"https://www.golem.de/specials/fallout/\">Fallout</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216005&amp;page=1&amp;ts=1796452261\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-05T06:41:17+00:00",
+   "authors": [
+    {
+     "name": "Mario Petzold"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764de7bf32",
+   "_first_seen": "2026-12-05T07:47:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764de7bf21": {
+   "title": "Zu dunkel, zu pixelig, zu unergonomisch: Technik zum Abgewöhnen",
+   "url": "https://www.golem.de/news/zu-dunkel-zu-pixelig-zu-unergonomisch-technik-zum-abgewoehnen-2612-215982.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/215982-612153-612151_rc.jpg\" width=\"416\" height=\"234\" alt=\"215982-612153-612151_rc.jpg\">Vom Tamagotchi bis zur Magic Mouse: Über sinnlose Technik, die es zum Glück nicht mehr oder leider immer noch gibt. Von Andrea Maurer (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>, <a href=\"https://www.golem.de/specials/blu-ray/\">Blu-ray</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=215982&amp;page=1&amp;ts=1796452202\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-05T06:41:17+00:00",
+   "authors": [
+    {
+     "name": "Andrea Maurer"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764de7bf21",
+   "_first_seen": "2026-12-05T07:47:23+00:00"
   }
  }
 }
