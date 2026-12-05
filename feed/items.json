@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-05T18:17:22+00:00",
+ "updated": "2026-12-05T19:28:55+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-04T15:07:20+00:00",
-  "newest": "2026-12-05T18:14:27+00:00",
-  "new_items": 3
+  "oldest": "2026-12-04T15:28:57+00:00",
+  "newest": "2026-12-05T19:24:25+00:00",
+  "new_items": 6
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764ef9fbd4": {
@@ -4398,6 +4398,105 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764c2e8225",
    "_first_seen": "2026-12-05T18:17:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764c24f5a1": {
+   "title": "How Frontier Models Change Everything & Nothing About Cybersecurity",
+   "url": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
+   "content_html": "Exploring the paradoxes of how artificial intelligence advancement will change the face of cybersecurity. Amid all the changes, the fundamentals still stay the same.",
+   "date_published": "2026-12-05T19:24:25+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt8e3ea29edd5343d4/6b1462d0bf3c09806c1064a9/crossroads-gremlin-Getty2289528312.jpg?width=1600&amp;quality=80&amp;disable=upscale"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Ericka Chickowski"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764c24f5a1",
+   "_first_seen": "2026-12-05T19:28:55+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764c2608aa": {
+   "title": "Top 10: Bestes Mittelklasse-Smartphone im Test – Xiaomi vor Honor und Motorola",
+   "url": "https://www.heise.de/bestenlisten/testsieger/top-10-bestes-mittelklasse-smartphone-im-test-xiaomi-vor-honor-und-motorola/z2jyxsr?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p>Ein Flaggschiff ist zu teuer? Wir zeigen die besten Mittelklasse-Smartphones mit guter Kamera für 400 bis 700 Euro – von Samsung, Xiaomi, Motorola und Co.</p>",
+   "date_published": "2026-12-05T19:10:57+00:00",
+   "authors": [
+    {
+     "name": "heise online"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764c2608aa",
+   "_first_seen": "2026-12-05T19:28:55+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764c261b77": {
+   "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+   "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+   "content_html": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. \n \n\"The weaknesses are in the underlying mathematics and have always existed,\" the companies said. According to",
+   "date_published": "2026-12-05T19:10:00+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPGC5J3robxK_XGzjjg2Kmwcd2ZqzrYhoHpQkoRNe2xgvoECDk4_tj7z4Fvz0EdCWsWP_M8B7bea-e6Bw9QPk64SUwYU6ROjeTB-16fW5yyvgkiBki51w6g1i6Jz2iUE2r9QGvXKjyka9sWrgX3WMPuqpBYq1zMk9XPMGNL0ivjWLgyE4-24Zrwy93gc8/s1600/open-ai.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764c261b77",
+   "_first_seen": "2026-12-05T19:28:55+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764c2685c7": {
+   "title": "A Security Skeptic's Guide to Frontier Model Speculation",
+   "url": "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation",
+   "content_html": "A balanced look at some of the biggest cyber claims about the latest artificial intelligence models: More issues will surface, but don't panic.",
+   "date_published": "2026-12-05T19:04:50+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf3e675fe52a40e7e/6b145e6442ff3198155276f6/skeptic-ArmandBurger-Getty2067745860.jpg?width=1600&amp;quality=80&amp;disable=upscale"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Ericka Chickowski"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764c2685c7",
+   "_first_seen": "2026-12-05T19:28:55+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764c271f44": {
+   "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
+   "url": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
+   "content_html": "<p>She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions.</p> \n<p>The post <a href=\"https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/\">British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-05T18:57:27+00:00",
+   "authors": [
+    {
+     "name": "Associated Press"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764c271f44",
+   "_first_seen": "2026-12-05T19:28:55+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764c27ae6c": {
+   "title": "Hong Kong accounting body data breach exposes 110,000 people’s records",
+   "url": "https://databreaches.net/2026/12/05/hong-kong-accounting-body-data-breach-exposes-110000-peoples-records/",
+   "content_html": "Paul Parashchak reports: The Hong Kong Institute of Certified Public Accountants (HKICPA) has confirmed a cybersecurity breach exposing personal information belonging to approximately 110,000 current and former members. The stolen records have reportedly appeared for sale on the dark web for just $300, alongside alleged administrator credentials that could provide access to the institute’s website....",
+   "date_published": "2026-12-05T18:50:48+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764c27ae6c",
+   "_first_seen": "2026-12-05T19:28:55+00:00"
   }
  }
 }
