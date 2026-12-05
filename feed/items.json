@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-05T14:07:00+00:00",
+ "updated": "2026-12-05T15:15:21+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-04T14:33:12+00:00",
-  "newest": "2026-12-05T14:04:01+00:00",
-  "new_items": 5
+  "oldest": "2026-12-04T14:52:21+00:00",
+  "newest": "2026-12-05T15:14:47+00:00",
+  "new_items": 4
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764ef9fbd4": {
@@ -4272,6 +4272,58 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764c07ee21",
    "_first_seen": "2026-12-05T14:07:00+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764c1ccf38": {
+   "title": "ix-plore: Server-Racks aus Zellgewebe",
+   "url": "https://www.heise.de/hintergrund/ix-plore-Server-Racks-aus-Zellgewebe-11546893.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/ix-plore-Server-Racks-aus-Zellgewebe-11546893.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/6/0/8/ixplore_cotical_labs-9ea80782c46347d4.png\" alt=\"Mikroskopische Aufnahme von Zellen auf einer Leiterplatte mit Logo.\"></a></p><p>Lebende Nervenzellen als Rechenwerk: Amazon-CTO Werner Vogels hält Biocomputing von Cortical Labs für zukunftsträchtig. Was heutige Wetware schon kann.</p>",
+   "date_published": "2026-12-05T15:14:47+00:00",
+   "authors": [
+    {
+     "name": "Kornelius Kindermann"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764c1ccf38",
+   "_first_seen": "2026-12-05T15:15:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764c1ccf37": {
+   "title": "Heißluftfritteuse Cosori Iconic Dual im Test: Wenn Geld keine Rolle spielt",
+   "url": "https://www.heise.de/bestenlisten/testbericht/heissluftfritteuse-cosori-iconic-dual-im-test-wenn-geld-keine-rolle-spielt/gfy8sd9?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p>Die Heißluftfritteuse Cosori Iconic Dual bietet eine App und zwei gleich große Körbe – und ist einwandfrei verarbeitet. Wir haben den Premium-Airfryer getestet.</p>",
+   "date_published": "2026-12-05T15:14:47+00:00",
+   "authors": [
+    {
+     "name": "heise online"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764c1ccf37",
+   "_first_seen": "2026-12-05T15:15:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764c1d22fb": {
+   "title": "GL.iNet admits using reverse shells on routers during breach response",
+   "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/11/22/routers-kvms.jpg\" alt=\"routers-kvms.jpg\"></p>GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
+   "date_published": "2026-12-05T15:11:37+00:00",
+   "authors": [
+    {
+     "name": "Lawrence Abrams"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764c1d22fb",
+   "_first_seen": "2026-12-05T15:15:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764c198020": {
+   "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+   "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/posts/2026/12/04/ctm360-famebait.jpg\" alt=\"ctm360-famebait.jpg\"></p>[...]",
+   "date_published": "2026-12-05T14:20:20+00:00",
+   "authors": [
+    {
+     "name": "Sponsored by CTM360"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764c198020",
+   "_first_seen": "2026-12-05T15:15:21+00:00"
   }
  }
 }
