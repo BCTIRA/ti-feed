@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-05T20:24:08+00:00",
+ "updated": "2026-12-05T21:19:17+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-04T15:46:38+00:00",
-  "newest": "2026-12-05T20:14:16+00:00",
-  "new_items": 2
+  "oldest": "2026-12-04T15:56:24+00:00",
+  "newest": "2026-12-05T20:37:02+00:00",
+  "new_items": 1
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764ef9fbd4": {
@@ -4525,6 +4525,19 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764c3bf5a9",
    "_first_seen": "2026-12-05T20:24:08+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764c3f616f": {
+   "title": "Mixpanel discloses new security breach impacting customers",
+   "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/05/mixpanel-header.jpg\" alt=\"mixpanel-header.jpg\"></p>Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+   "date_published": "2026-12-05T20:37:02+00:00",
+   "authors": [
+    {
+     "name": "Lawrence Abrams"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764c3f616f",
+   "_first_seen": "2026-12-05T21:19:17+00:00"
   }
  }
 }
