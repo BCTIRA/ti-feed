@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-06T08:28:54+00:00",
+ "updated": "2026-12-06T09:27:48+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-04T16:05:13+00:00",
-  "newest": "2026-12-06T07:21:57+00:00",
-  "new_items": 1
+  "oldest": "2026-12-04T16:13:25+00:00",
+  "newest": "2026-12-06T09:14:22+00:00",
+  "new_items": 4
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764ef9fbd4": {
@@ -4590,6 +4590,62 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764c56f436",
    "_first_seen": "2026-12-06T08:28:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764c6e502d": {
+   "title": "heise-Angebot: iX-Workshop: Identitäten in Entra ID mit Conditional Access Policies schützen",
+   "url": "https://www.heise.de/news/iX-Workshop-Identitaeten-in-Entra-ID-mit-Conditional-Access-Policies-schuetzen-11540349.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/iX-Workshop-Identitaeten-in-Entra-ID-mit-Conditional-Access-Policies-schuetzen-11540349.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/9/2/9/7/Zugriffskontrolle-mit-Zero-Trust_ticker_1920x1080-0f14cfa7dbaad917.png\" alt=\"iX-Workshop Zugriffskontrolle mit Zero Trust\"></a></p><p>Erfahren Sie, wie Sie die Zero-Trust-Architektur mit Zugriffsrichtlinien in Entra ID umsetzen und so Ihr Unternehmensnetzwerk effektiv schützen.</p>",
+   "date_published": "2026-12-06T09:14:22+00:00",
+   "authors": [
+    {
+     "name": "Ilona Krause"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764c6e502d",
+   "_first_seen": "2026-12-06T09:27:48+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764c6f0322": {
+   "title": "Australien: Meta sperrt mehr als 1,5 Millionen Accounts von unter 16-Jährigen",
+   "url": "https://www.spiegel.de/netzwelt/netzpolitik/australien-meta-sperrt-mehr-als-1-5-millionen-accounts-von-unter-16-jaehrigen-a-78b2a1f3-08c1-44dc-b890-00af6eee40a8#ref=rss",
+   "content_html": "Seit Ende 2025 sind in Australien die meisten sozialen Medien für Menschen unter 16 Jahren gesperrt. Meta veröffentlichte zur Umsetzung nun einen Bericht. Es gibt Kritik, dass die Technologiekonzerne nicht genug tun.",
+   "date_published": "2026-12-06T09:05:41+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/4e025b55-8945-41c8-ab7a-ccbe365e6d8a_w520_r2.08_fpx35.32_fpy55.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764c6f0322",
+   "_first_seen": "2026-12-06T09:27:48+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764c6f3c0b": {
+   "title": "(g+) Wissensmanagement im Eigenbetrieb: Docmost im Praxistest - eine Alternative zu Notion und Confluence",
+   "url": "https://www.golem.de/news/wissensmanagement-im-eigenbetrieb-docmost-im-praxistest-eine-alternative-zu-notion-und-confluence-2612-216021.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216021-612340-612338_rc.jpg\" width=\"416\" height=\"234\" alt=\"216021-612340-612338_rc.jpg\">Mit Docmost können Teams ihr Wissen auf dem eigenen Server organisieren. Wir zeigen die Einrichtung und was die freie Community-Version bietet. Ein Ratgebertext von Ferdinand Thommes (<a href=\"https://www.golem.de/specials/linux/\">Linux</a>, <a href=\"https://www.golem.de/specials/web2.0/\">Web2.0</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216021&amp;page=1&amp;ts=1796547602\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-06T09:02:56+00:00",
+   "authors": [
+    {
+     "name": "Ferdinand Thommes"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764c6f3c0b",
+   "_first_seen": "2026-12-06T09:27:48+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764c6fe12e": {
+   "title": "Australien: Meta sperrt mehr als 1,5 Millionen Accounts von Unter-16-Jährigen",
+   "url": "https://www.spiegel.de/netzwelt/netzpolitik/australien-meta-sperrt-mehr-als-1-5-millionen-accounts-von-unter-16-jaehrigen-a-78b2a1f3-08c1-44dc-b890-00af6eee40a8#ref=rss",
+   "content_html": "Seit Ende 2025 sind in Australien die meisten sozialen Medien für Menschen unter 16 Jahren gesperrt. Meta veröffentlichte zur Umsetzung nun einen Bericht. Es gibt Kritik, dass die Technologiekonzerne nicht genug tun.",
+   "date_published": "2026-12-06T08:54:50+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/4e025b55-8945-41c8-ab7a-ccbe365e6d8a_w520_r2.08_fpx35.32_fpy55.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764c6fe12e",
+   "_first_seen": "2026-12-06T09:27:48+00:00"
   }
  }
 }
