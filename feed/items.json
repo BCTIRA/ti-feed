@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-06T16:44:39+00:00",
+ "updated": "2026-12-06T17:43:31+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-04T20:46:26+00:00",
-  "newest": "2026-12-06T16:05:27+00:00",
-  "new_items": 2
+  "oldest": "2026-12-04T21:18:19+00:00",
+  "newest": "2026-12-06T17:31:36+00:00",
+  "new_items": 3
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764ef9fbd4": {
@@ -4986,6 +4986,45 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764c8298e6",
    "_first_seen": "2026-12-06T16:44:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764c9a61bd": {
+   "title": "FBI urges automated defenses against AI-powered cyberattacks",
+   "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+   "content_html": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
+   "date_published": "2026-12-06T17:31:36+00:00",
+   "authors": [
+    {
+     "name": "Lawrence Abrams"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764c9a61bd",
+   "_first_seen": "2026-12-06T17:43:31+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764c9adf3b": {
+   "title": "Vodafone: Umbau in der Vorstandsetage",
+   "url": "https://www.heise.de/news/Vodafone-Umbau-in-der-Vorstandsetage-11550982.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Vodafone-Umbau-in-der-Vorstandsetage-11550982.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/6/7/9/shutterstock_1853055970-ee95c2fc1581bb23.jpeg\" alt=\"\"></a></p><p>Vodafones Deutschland-Chef steigt in die Konzernführung auf. Ein anderer Manager verliert deutlich an Verantwortung.</p>",
+   "date_published": "2026-12-06T17:26:10+00:00",
+   "authors": [
+    {
+     "name": "Niklas Engelking"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764c9adf3b",
+   "_first_seen": "2026-12-06T17:43:31+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764c9adf3a": {
+   "title": "Rätsel um Jensen Huangs Sicherheitsfreigabe und Meldepflichten",
+   "url": "https://www.heise.de/news/Raetsel-um-Jensen-Huangs-Sicherheitsfreigabe-und-Meldepflichten-11550986.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Raetsel-um-Jensen-Huangs-Sicherheitsfreigabe-und-Meldepflichten-11550986.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/6/8/1/shutterstock_2683764481-cffef471be194c75.jpeg\" alt=\"Nvidia Handy vor Börsenkursen\"></a></p><p>Jensen Huangs Sicherheitsfreigabe soll erloschen sein, und der Spionageverdacht gegen Alice Huang erhärtet sich.</p>",
+   "date_published": "2026-12-06T17:26:10+00:00",
+   "authors": [
+    {
+     "name": "Nico Ernst"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764c9adf3a",
+   "_first_seen": "2026-12-06T17:43:31+00:00"
   }
  }
 }
