@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-06T14:46:54+00:00",
+ "updated": "2026-12-06T15:43:21+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-04T19:11:23+00:00",
-  "newest": "2026-12-06T14:38:52+00:00",
-  "new_items": 5
+  "oldest": "2026-12-04T19:19:26+00:00",
+  "newest": "2026-12-06T15:37:30+00:00",
+  "new_items": 3
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764ef9fbd4": {
@@ -4921,6 +4921,45 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764c77b651",
    "_first_seen": "2026-12-06T14:46:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764c8d44f5": {
+   "title": "OpenAI, Anthropic say their nonpublic cryptography research presents no ‘immediate threat to the public’",
+   "url": "https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/",
+   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/openai-anthropic.jpeg\" alt=\"openai-anthropic.jpeg\"></p><p>Following a week of intense speculation and online rumors, OpenAI and Anthropic joined together to provide further details about their cryptography research, stressing that the findings don’t present “an immediate threat” to encryption or the broader public.</p> \n \n \n \n<p>In a joint <a href=\"https://www.anthropic.com/news/joint-statement-cryptography\">statement</a> released Saturday, the companies said they both independently discovered the flaws and reported them to the federal government, adding that the findings do not aren’t on the cusp of breaking encryption standards today and will not affect post-quantum cryptographic standards.</p> \n \n \n \n<p>“In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet,” the companies said. “The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.”</p> \n \n \n \n<p>The statement follows a messy and confusing disclosure process around <a href=\"https://cyberscoop.com/nist-post-quantum-encryption-standards-deprecation-timeline/\">two separate cryptographic findings</a> discovered with the use of AI systems. </p> \n \n \n \n<p>One paper, <a href=\"https://cyberscoop.com/anthropic-claude-post-quantum-encryption-research/\">already released</a> by Anthropic, purports to find theoretical weaknesses in two of the “post-quantum” algorithms that cryptographers are planning to implement to protect data and systems against quantum computers. </p> \n \n \n \n<p>No such computer exists, and it could be years before one emerges. While the past week has given rise to some questions about how much modern AI systems can close that gap, the statement from OpenAI and Anthropic suggest their technology isn’t close to completely breaking any form of modern cryptography. </p> \n \n \n \n<p>The findings suggest that the underlying mathematical foundations behind the algorithms may be weaker than expected, but not enough to discontinue their use. In fact, the NSA has not announced any plans to move off ML-KEM, one of the affected algorithms, in their own post-quantum migration. </p> \n \n \n \n<p>The second discovery, which has not been made public, is only known to affect some cryptographic standards in use today. However, neither the AI companies nor the <a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\">federal government</a> have identified those standards or provided details around whether the vulnerabilities merely weaken some of the mathematical assumptions behind them or crack them completely. </p> \n \n \n \n<p>The lack of details has provided an information vacuum that has been filled with increasingly dire speculation online, from concerns that RSA or elliptic curve encryption were badly compromised or completely broken, to fears that the financial and banking sectors along with major parts of the internet were days or weeks away from being vulnerable. </p> \n \n \n \n<p>The statements by OpenAI and Anthropic strongly suggest they do not view the threat as imminent, but also reflect uncertainty over how long that era may last. They endorsed moving to post-quantum cryptography and announced they would be speeding up their own migration timelines. </p> \n \n \n \n<p>They also pushed back against arguments in favor of restricting U.S. AI companies from engaging in cryptographic research.<br><br>“AI is advancing quickly, and American labs are not the only research labs,” the statement continued. “We and everyone else can address these challenges by taking the steps the NSA has laid out. Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier.”</p> \n<p>The post <a href=\"https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/\">OpenAI, Anthropic say their nonpublic cryptography research presents no ‘immediate threat to the public’</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
+   "date_published": "2026-12-06T15:37:30+00:00",
+   "authors": [
+    {
+     "name": "djohnson"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764c8d44f5",
+   "_first_seen": "2026-12-06T15:43:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764c8f10a1": {
+   "title": "Monash IVF data breach exposes fertility, patient data",
+   "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/04/monash.jpg\" alt=\"monash.jpg\"></p>Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
+   "date_published": "2026-12-06T15:18:13+00:00",
+   "authors": [
+    {
+     "name": "Bill Toulas"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764c8f10a1",
+   "_first_seen": "2026-12-06T15:43:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764c8f5876": {
+   "title": "Top 7: Der beste Hemdenbügler im Test – nie wieder von Hand bügeln",
+   "url": "https://www.heise.de/bestenlisten/testsieger/top-7-der-beste-hemdenbuegler-im-test-nie-wieder-von-hand-buegeln/f3wvxj6?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p>Hemdenbügler ersparen Bügelbrett und heißes Eisen. Wir haben sieben Bügelpuppen von 45 bis 140 Euro getestet, das günstigste Modell ist besser als manch teures.</p>",
+   "date_published": "2026-12-06T15:15:38+00:00",
+   "authors": [
+    {
+     "name": "heise online"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764c8f5876",
+   "_first_seen": "2026-12-06T15:43:21+00:00"
   }
  }
 }
