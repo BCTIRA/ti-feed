@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-06T19:52:04+00:00",
+ "updated": "2026-12-06T21:45:05+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-04T22:03:59+00:00",
-  "newest": "2026-12-06T19:10:33+00:00",
-  "new_items": 1
+  "oldest": "2026-12-04T23:19:54+00:00",
+  "newest": "2026-12-06T21:29:05+00:00",
+  "new_items": 2
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764ef9fbd4": {
@@ -5064,6 +5064,32 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764c91dfeb",
    "_first_seen": "2026-12-06T19:52:04+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764caf5998": {
+   "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+   "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/06/ArtexPot_hacks_ARTEX_AI.png\" alt=\"ArtexPot_hacks_ARTEX_AI.png\"></p>An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
+   "date_published": "2026-12-06T21:29:05+00:00",
+   "authors": [
+    {
+     "name": "Ionut Ilascu"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764caf5998",
+   "_first_seen": "2026-12-06T21:45:05+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764ca8ea85": {
+   "title": "Liberty Mutual investigates data breach after hackers email customers",
+   "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/06/liberty-header.jpg\" alt=\"liberty-header.jpg\"></p>Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
+   "date_published": "2026-12-06T21:07:16+00:00",
+   "authors": [
+    {
+     "name": "Lawrence Abrams"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764ca8ea85",
+   "_first_seen": "2026-12-06T21:45:05+00:00"
   }
  }
 }
