@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-06T07:13:35+00:00",
+ "updated": "2026-12-06T08:28:54+00:00",
  "last_snapshot": {
   "item_count": 100,
   "oldest": "2026-12-04T16:05:13+00:00",
-  "newest": "2026-12-06T06:38:35+00:00",
+  "newest": "2026-12-06T07:21:57+00:00",
   "new_items": 1
  },
  "items": {
@@ -4577,6 +4577,19 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764c520186",
    "_first_seen": "2026-12-06T07:13:35+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764c56f436": {
+   "title": "Emacs wird 50: Wie der Texteditor die Softwarewelt prägte",
+   "url": "https://www.heise.de/hintergrund/Emacs-wird-50-Wie-der-Texteditor-die-Softwarewelt-praegte-11545601.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Emacs-wird-50-Wie-der-Texteditor-die-Softwarewelt-praegte-11545601.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/1/9/6/1/ab23f33607f7b3f2_ausschnitt_gross_effekt_duotone-261b25d9e80ea6eb.jpeg\" alt=\"Ein alter Röhrenmonitor mit Systeminformationen auf dem Bildschirm\"></a></p><p>Emacs feiert seinen 50. Geburtstag und wird noch immer weiterentwickelt. Ein Rückblick auf die Geschichte des legendären Texteditors.</p>",
+   "date_published": "2026-12-06T07:21:57+00:00",
+   "authors": [
+    {
+     "name": "Manuel Masiero"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764c56f436",
+   "_first_seen": "2026-12-06T08:28:54+00:00"
   }
  }
 }
