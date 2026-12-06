@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-06T21:45:05+00:00",
+ "updated": "2026-12-06T23:41:34+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-04T23:19:54+00:00",
-  "newest": "2026-12-06T21:29:05+00:00",
+  "oldest": "2026-12-05T00:19:00+00:00",
+  "newest": "2026-12-06T23:37:37+00:00",
   "new_items": 2
  },
  "items": {
@@ -5090,6 +5090,32 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764ca8ea85",
    "_first_seen": "2026-12-06T21:45:05+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764ca6378b": {
+   "title": "TH: Bangkok Dusit Medical Services issues statement after cyberattacks on affiliated hospitals",
+   "url": "https://databreaches.net/2026/12/06/th-bangkok-dusit-medical-services-issues-statement-after-cyberattacks-on-affiliated-hospitals/",
+   "content_html": "Nuttapakron Ngamsopa reports: Bangkok Dusit Medical Services Public Company Limited (BDMS) issued a statement on Sunday (December 6, 2026) confirming that some affiliated hospitals had come under cyberattack in recent weeks. The company was responding to posts on several online platforms offering to sell what the sellers claimed was personal data belonging to people who...",
+   "date_published": "2026-12-06T23:37:37+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764ca6378b",
+   "_first_seen": "2026-12-06T23:41:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764ca63789": {
+   "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+   "url": "https://databreaches.net/2026/12/06/principal-financial-group-hit-by-cyberattack-takes-systems-offline/",
+   "content_html": "Lawrence Abrams reports: Insurance giant Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. Principal provides retirement plans, insurance, and investment management services to approximately 83 million customers worldwide. The outage affected the company’s website, online customer...",
+   "date_published": "2026-12-06T23:37:37+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764ca63789",
+   "_first_seen": "2026-12-06T23:41:34+00:00"
   }
  }
 }
