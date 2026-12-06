@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-05T22:16:48+00:00",
+ "updated": "2026-12-06T07:13:35+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-04T16:01:07+00:00",
-  "newest": "2026-12-05T22:16:36+00:00",
-  "new_items": 2
+  "oldest": "2026-12-04T16:05:13+00:00",
+  "newest": "2026-12-06T06:38:35+00:00",
+  "new_items": 1
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764ef9fbd4": {
@@ -4564,6 +4564,19 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764c30a3b8",
    "_first_seen": "2026-12-05T22:16:48+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764c520186": {
+   "title": "Notfall-Kommunikationsset: Die richtige Ausrüstung für den Ernstfall",
+   "url": "https://www.golem.de/news/notfall-kommunikationsset-die-richtige-ausruestung-fuer-den-ernstfall-2612-215851.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/215851-611541-611539_rc.jpg\" width=\"416\" height=\"234\" alt=\"215851-611541-611539_rc.jpg\">Wenn Strom und Mobilfunk ausfallen, hilft die richtige Ausrüstung. Wir stellen Notfallsets in drei Preisklassen zusammen. Ein Ratgebertext von Fabian Deitelhoff (<a href=\"https://www.golem.de/specials/blackout/\">Blackout</a>, <a href=\"https://www.golem.de/specials/mesh/\">Mesh</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=215851&amp;page=1&amp;ts=1796538602\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-06T06:38:35+00:00",
+   "authors": [
+    {
+     "name": "Fabian Deitelhoff"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764c520186",
+   "_first_seen": "2026-12-06T07:13:35+00:00"
   }
  }
 }
