@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-06T15:43:21+00:00",
+ "updated": "2026-12-06T16:44:39+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-04T19:19:26+00:00",
-  "newest": "2026-12-06T15:37:30+00:00",
-  "new_items": 3
+  "oldest": "2026-12-04T20:46:26+00:00",
+  "newest": "2026-12-06T16:05:27+00:00",
+  "new_items": 2
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764ef9fbd4": {
@@ -4960,6 +4960,32 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764c8f5876",
    "_first_seen": "2026-12-06T15:43:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764c8298e8": {
+   "title": "YouTube geht gegen KI-Klonstimmen und Musik-Spam vor",
+   "url": "https://www.heise.de/news/YouTube-geht-gegen-KI-Klonstimmen-und-Musik-Spam-vor-11550966.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/YouTube-geht-gegen-KI-Klonstimmen-und-Musik-Spam-vor-11550966.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/6/7/1/shutterstock_1511148329-f25ef0ee034231ab.jpeg\" alt=\"YouTube-Logo an einer Gebäudefront\"></a></p><p>KI-generierte Songs fluten die Streamingdienste und setzen Musiker zusätzlich unter Druck. YouTube führt nun neue Regeln und Werkzeuge ein.</p>",
+   "date_published": "2026-12-06T16:05:27+00:00",
+   "authors": [
+    {
+     "name": "Nico Ernst"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764c8298e8",
+   "_first_seen": "2026-12-06T16:44:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764c8298e6": {
+   "title": "Musk: „Drittanbieter“ soll an Teslas HW3-Debakel schuld sein",
+   "url": "https://www.heise.de/news/Musk-Drittanbieter-soll-an-Teslas-HW3-Debakel-schuld-sein-11550928.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Musk-Drittanbieter-soll-an-Teslas-HW3-Debakel-schuld-sein-11550928.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/6/5/2/shutterstock_704577799-723098fc51579f82.jpeg\" alt=\"Tesla-Schriftzug auf Ladestation\"></a></p><p>Probleme mit dem Fahrassistenten bei älteren Modellen seien der Fehler eines „Drittanbieters“ – Betroffene sollen Rabatt beim Kauf eines neuen Teslas bekommen.</p>",
+   "date_published": "2026-12-06T16:05:27+00:00",
+   "authors": [
+    {
+     "name": "Niklas Engelking"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764c8298e6",
+   "_first_seen": "2026-12-06T16:44:39+00:00"
   }
  }
 }
