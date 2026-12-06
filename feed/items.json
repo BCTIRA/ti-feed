@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-06T17:43:31+00:00",
+ "updated": "2026-12-06T18:46:46+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-04T21:18:19+00:00",
-  "newest": "2026-12-06T17:31:36+00:00",
-  "new_items": 3
+  "oldest": "2026-12-04T22:02:38+00:00",
+  "newest": "2026-12-06T18:42:07+00:00",
+  "new_items": 2
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764ef9fbd4": {
@@ -5025,6 +5025,32 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764c9adf3a",
    "_first_seen": "2026-12-06T17:43:31+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764c9c2ca7": {
+   "title": "Principal Financial Group cyberattack forces systems offline",
+   "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/06/principal.jpg\" alt=\"principal.jpg\"></p>Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
+   "date_published": "2026-12-06T18:42:07+00:00",
+   "authors": [
+    {
+     "name": "Lawrence Abrams"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764c9c2ca7",
+   "_first_seen": "2026-12-06T18:46:46+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764c98591f": {
+   "title": "HK: Hong Kong Baptist Hospital data breaches under investigation",
+   "url": "https://databreaches.net/2026/12/06/hk-hong-kong-baptist-hospital-data-breaches-under-investigation/",
+   "content_html": "The Hong Kong government reports: The Department of Health announced today (December 6)  that it is following up on an internet security incident reported by Hong Kong Baptist Hospital on December 4 involving unauthorised access to personal data on the hospital’s website. Expressing deep concern over the breach, the department immediately launched an investigation. According...",
+   "date_published": "2026-12-06T17:54:19+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764c98591f",
+   "_first_seen": "2026-12-06T18:46:46+00:00"
   }
  }
 }
