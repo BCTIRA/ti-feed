@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-07T21:30:04+00:00",
+ "updated": "2026-12-07T22:35:07+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-07T12:01:00+00:00",
-  "newest": "2026-12-07T20:57:59+00:00",
-  "new_items": 4
+  "oldest": "2026-12-07T12:11:06+00:00",
+  "newest": "2026-12-07T22:34:22+00:00",
+  "new_items": 3
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764ef9fbd4": {
@@ -7528,6 +7528,52 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764331e7ae",
    "_first_seen": "2026-12-07T21:30:04+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76434d6136": {
+   "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2022/09/03/data-theft.jpeg\" alt=\"data-theft.jpeg\"></p>Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
+   "date_published": "2026-12-07T22:34:22+00:00",
+   "authors": [
+    {
+     "name": "Lawrence Abrams"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76434d6136",
+   "_first_seen": "2026-12-07T22:35:07+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76434ecc4c": {
+   "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/07/cloud.jpg\" alt=\"cloud.jpg\"></p>Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
+   "date_published": "2026-12-07T22:19:41+00:00",
+   "authors": [
+    {
+     "name": "Bill Toulas"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76434ecc4c",
+   "_first_seen": "2026-12-07T22:35:07+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643488290": {
+   "title": "FBI: Artex Won't Wait for Human-Speed Containment Measures",
+   "url": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
+   "content_html": "A new FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed attacks.",
+   "date_published": "2026-12-07T22:02:30+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt978ef5e900651212/6b1716307f661730c30337c8/Blue_glowing_clock_ticking-BOTCookie-GettyImages-1410072132.jpg?width=1600&amp;quality=80&amp;disable=upscale"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Alexander Culafi"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643488290",
+   "_first_seen": "2026-12-07T22:35:07+00:00"
   }
  }
 }
