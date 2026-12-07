@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-07T08:11:59+00:00",
+ "updated": "2026-12-07T09:43:50+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-05T11:57:31+00:00",
-  "newest": "2026-12-07T08:04:06+00:00",
-  "new_items": 14
+  "oldest": "2026-12-05T15:14:47+00:00",
+  "newest": "2026-12-07T09:41:44+00:00",
+  "new_items": 15
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764ef9fbd4": {
@@ -5487,6 +5487,214 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764cc6d254",
    "_first_seen": "2026-12-07T08:11:59+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764ce88c5d": {
+   "title": "heise+ | Law as Code: Wie das Recht maschinenlesbar werden soll",
+   "url": "https://www.heise.de/hintergrund/Law-as-Code-Wie-das-Recht-maschinenlesbar-werden-soll-11534091.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Law-as-Code-Wie-das-Recht-maschinenlesbar-werden-soll-11534091.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/6/1/3/4/cwo.LawasCode-2038940329-uwei_ONLINE-d2634ed5b2398015.jpeg\" alt=\"\"></a></p><p>Bund und Länder wollen dem Law-as-Code-Ansatz mit der Rulemapping-Methode zum Durchbruch verhelfen. Ein Pilottest in Thüringen zeigt: Das wird schwierig.</p>",
+   "date_published": "2026-12-07T09:41:44+00:00",
+   "authors": [
+    {
+     "name": "Christian Wölbert"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764ce88c5d",
+   "_first_seen": "2026-12-07T09:43:50+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764ce93f57": {
+   "title": "Claude and chums' math-mangling antics will change, not kill encryption and mathematics itself",
+   "url": "https://www.theregister.com/columnists/2026/12/07/claude-and-chums-math-mangling-antics-will-change-not-kill-encryption-and-mathematics-itself/5314563",
+   "content_html": "As usual, Douglas Adams got it right 50 years ago in The Hitch-Hiker's Guide To The Galaxy, where the philosopher Majikthise protests the activation of Deep Thought, the supercomputer intended to calculate the Answer to the Ultimate Question of Life, the Universe, and Everything, fearing it will put philosophers out of work. \"I mean,\" he grumbled. \"What's the use of our sitting up half the night arguing that there may or may not be a God if this machine only goes and gives you his bleeding phone number the next morning?\" Welcome to being a mathematician in the year of our AI 2026. There is an urgent and apprehensive discussion going on within the math tribe. What problems do you spend your 50-year career on if AI can crack out proofs of hard problem solutions in the time it takes an intern to learn how to spell Lobachevsky? What do you even teach math graduates? There are plenty of reasons for the laity to pay close attention to this debate, not least because it prophesies the future of all professions. If even math, with its cadre of the most off-the-scale intellects on Earth, is vulnerable, resistance is futile. More immediately, this business of hard problems being nothing to the churning megabrains has direct and worrying consequences. At the time of writing the details are unclear, but something has been issued from the frontier labs that has scared the holy bejeezus out of numerous tech companies and not a few security agencies. It's something to do with online encryption, and organizations must move to post-quantum encryption as soon as they can. Encryption is the textbook case of a hard problem, being based on one-way functions that trivially create keys but are too computationally intensive to be used in reverse to reveal them. You can multiply very large prime numbers together to create another even larger number, but there's no reverse process except working through the options. Quantum computing (QC) can theoretically use physics to factor out the primes, so even though QC still does nothing useful, a whole new set of QC-proof cryptographic techniques have been evolved in the off-chance that one day they might. You can even create your own uncrackable encrypted messages by using a couple of dice, a pencil and a notebook to create a one-time pad. (The safe transfer of keys is left as an exercise for the reader.) Now, rumors have it, AI has found a way to bypass the number theory that stops conventional computers from factorizing large numbers. The more febrile say that they can actually do this quickly enough to blow the doors off internet secrecy overnight. The more sensible say it's more likely that a theoretical possibility has been uncovered, and it's not actually useful enough yet to be a danger right now. There are many nuances here, for example the new direction isn't just about factorization but is attacking more fundamental problems, such as P ≠ NP. P ≠ NP is the conjecture that there are two classes of problems, those that can be solved in polynomial time and those that cannot. That boils down to whether the time to solve a problem is set by a power of the size of the problem, a polynomial, or the exponential of that size, non-polynomial time. Modern encryption, famously, is NP, so if you make the size of the space you have to search big enough, the universe goes dark before you get there. The trouble is, nobody's proved any of this. If AI disproves it, the rules change in ways that can't be predicted. You don't need to do any such thing to outdate modern cryptography, as anyone at any time could come up with clever algorithms that push stuff considered NP into P. Perhaps that has happened for one or more current standards, instead of a wholesale freeform of number theory. That seems likely, given that post-QC cryptography is being pushed as the solution by those who know. Math hasn't been crumpled up like a used tissue. Whatever happens, the mathematicians are feeling the ground shift under their feet. There are plenty of reasons for the rest of us not to worry too much about the details. Cryptography standards get outdated all the time, sometimes predictably as when Moore's Law had a date in destiny to upend the old DES standard. If we have new machines that can upend accepted number theory, then those same machines can help us find new safe places in the new landscape. It could even be that some of our unproved problems get the thumbs-up. It's not even as if cryptography is the one thing keeping us safe. AI would be far more useful for security if it could find ways to force organizations to pay off technical debt, take patches seriously, and run proper security audits on their infrastructure. The next big breach will not be because 2048-bit RSA has been compromised. AI shows plenty of signs that it will reveal new territory in mathematics, even though we can't map that territory yet. New territories come with new dangers and new discoveries. Mathematics now accepts as barely remarkable new work produced by humans in conjunction with AI, much more so than machine-produced proofs that defy human analysis and teach us nothing. There is every chance that mathematics after the development of modern AI will be as marvelously different as astronomy became after the invention of the telescope. Not that the transition wasn't a bit bumpy, especially if you yelled \"Hey, look at this! You'll never guess what I've just seen\" to a passing 16th century cardinal. Not all red hats are open. In the end, it was Deep Thought itself that talked Majikthise around, pointing out that it was going to take some time to find The Answer, so philosophers could get on the talk show gravy train for life by just arguing amongst themselves what The Answer might be. Still works for columnists. As someone somewhere wrote in large, friendly letters: Don't Panic. ®",
+   "date_published": "2026-12-07T09:36:05+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5314566&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764ce93f57",
+   "_first_seen": "2026-12-07T09:43:50+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764ce9c3aa": {
+   "title": "Lücken in Azure, OpenEMR, PingIDM, TeamCity und Veeam attackiert",
+   "url": "https://www.heise.de/news/Luecken-in-Azure-OpenEMR-PingIDM-TeamCity-und-Veeam-attackiert-11551162.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Luecken-in-Azure-OpenEMR-PingIDM-TeamCity-und-Veeam-attackiert-11551162.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/7/6/9/shutterstock_680078968-630ceadbe35732f6.jpeg\" alt=\"Bildschirm mit Code und einem Fenster mit der Aufschrift Exploiting Vulnerability\"></a></p><p>Cyberangriffe auf zahlreiche Produkte laufen. Admins mit Azure, OpenEMR, PingIDM, TeamCity und Veeam müssen reagieren.</p>",
+   "date_published": "2026-12-07T09:32:04+00:00",
+   "authors": [
+    {
+     "name": "Dirk Knop"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764ce9c3aa",
+   "_first_seen": "2026-12-07T09:43:50+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764cea934b": {
+   "title": "Cyberangriffe auf US-Behörden: Verwendetes KI-Tool führt nach China",
+   "url": "https://www.golem.de/news/cyberangriffe-auf-us-behoerden-verwendetes-ki-tool-fuehrt-nach-china-2612-216070.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216070-612587-612585_rc.jpg\" width=\"416\" height=\"234\" alt=\"216070-612587-612585_rc.jpg\">Der Einsatz eines agentischen Pentesting-Werkzeugs bei den Cyberangriffen auf US‑Behörden deutet eine Verbindung der Hacker nach China an. (<a href=\"https://www.golem.de/specials/ki/\">KI</a>, <a href=\"https://www.golem.de/specials/sicherheitsluecke/\">Sicherheitslücke</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216070&amp;page=1&amp;ts=1796635322\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-07T09:25:32+00:00",
+   "authors": [
+    {
+     "name": "Mike Faust"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764cea934b",
+   "_first_seen": "2026-12-07T09:43:50+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764ceb0931": {
+   "title": "heise-Angebot: secIT 2027: „Pay or Pray – Live-Verhandlung mit einer Ransomware-Gang“",
+   "url": "https://www.heise.de/news/secIT-2027-Pay-or-Pray-Live-Verhandlung-mit-einer-Ransomware-Gang-11549174.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/secIT-2027-Pay-or-Pray-Live-Verhandlung-mit-einer-Ransomware-Gang-11549174.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/7/6/3/secit27_ho_ticker_1920x1080-25c4a7a94c79c79c.jpeg\" alt=\"\"></a></p><p>Das Programm der IT-Security-Konferenzmesse secIT 2027 ist größtenteils online. Redaktionell ausgewählte Inhalte helfen etwa gegen Attacken von KI-Agenten.</p>",
+   "date_published": "2026-12-07T09:21:52+00:00",
+   "authors": [
+    {
+     "name": "Dennis Schirrmacher"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764ceb0931",
+   "_first_seen": "2026-12-07T09:43:50+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764cd473ef": {
+   "title": "NSA: US-Geheimdienst erwägt strenge Regeln für KI-Firmen, die an Verschlüsselung forschen",
+   "url": "https://www.spiegel.de/netzwelt/netzpolitik/nsa-us-geheimdienst-erwaegt-strenge-regeln-fuer-ki-firmen-die-an-verschluesselung-forschen-a-9402bdd7-d8f6-4098-b4c3-6e309802fcb8#ref=rss",
+   "content_html": "Durch Fortschritte bei KI gelten einige kryptografische Verfahren als angezählt. Doch wie damit umgehen? Die NSA greift offenbar bereits aktiv in die Arbeit von KI-Firmen ein und will noch mehr Kontrolle.",
+   "date_published": "2026-12-07T09:10:08+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/99bd0960-4a5e-4bda-88d2-7f315e447695_w520_r2.08_fpx65.33_fpy50.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764cd473ef",
+   "_first_seen": "2026-12-07T09:43:50+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764cd4df81": {
+   "title": "Power isn't enough — the shift to AI inference means enterprises need to focus on maximum efficiency",
+   "url": "https://www.theregister.com/on-prem/2026/12/07/sponsored-power-isnt-enough-the-shift-to-ai-inference-means-enterprises-need-to-focus-on-maximum-efficiency/5314579",
+   "content_html": "For the last two years, the enterprise AI conversation has been dominated by one obsession: how many GPUs can you squeeze into a rack? It was an era defined by brute-force training and the frantic search for accelerator capacity. But that era was also relatively short-lived. That's all changing as the nature and location of AI workloads shifts. Today, inference is replacing training as the most common workload. McKinsey believes that it will become the dominant AI datacenter workload by 2030, accounting for more than half of all AI compute. Inference is less power intensive than the training workloads which led to the creation of the LLMs developed by AI frontier labs. That shift still impacts AI budgets. Inference models running continuously draw power for every query. Their cost arrives every month as an operating expense rather than a single capital event. So, when Gartner projects 55 percent of AI-optimized Infrastructure-as-a-Service spending as inference-based this year, FinOps folks should sit up and take notice. Running a single training job costs you dearly if your infrastructure isn't working at its best, but at least that cost ends with the training run. Inference loads never switch off, which means that every wasted watt is a constant cost that keeps eating into your bottom line, soaking up resources that could be directed towards innovation. Conversely, every efficiency gain you make is a cost saving that compounds for as long as the service runs. With this in mind, AI deployment and operations teams should ask themselves two questions. First, where is the always-on work running? And second, what silicon is it running on? Increasingly, the answer to the first question is \"on hardware that we control\". According to Fujitsu, more organizations are now prioritizing the repatriation of AI infrastructure to maintain control over their data stack and avoid the unpredictable costs of public cloud egress. Power, cooling, density, cost — and sovereignty It's more than budgets that determine how much AI capacity gets built these days. Upstream constraints play an important part as datacenters contend with other factors like EVs for power. The International Energy Agency (IEA) expects installed datacenter capacity in Europe to spike by about 70 percent on 2024 levels by 2030. The datacenter industry would like it to be more than that, with a projected growth of 130 percent based on the analysis of project pipelines, but there's only so much grid to go around. Delays and constraints are holding deployments back. The problems facing AI deployment teams aren't just about energy availability. They're also about red tape. Under the EU's Delegated Regulation 2024/1364, datacenters with at least 500 kilowatts of installed IT power must report their key performance indicators to a European database. Beyond that, in September the EU proposed a common rating scheme for datacenter energy use. So, for AI teams, parsimony - the quest to do more with less - is the order of the day. Why the CPU is back in the enterprise datacenter How do companies slash their energy costs? It starts with an eyebrow-raising proposal: avoid relying so heavily on GPU farms. GPUs are still great for training and fine-tuning jobs. Inference involving large models still belongs squarely on the accelerator. But according to Fujitsu, inference on small and medium-sized models of up  to around 70 billion parameters can do quite well on CPU servers alone. We've seen silicon vendors agree. Arm, for example, points to Arcee.ai running a 32 billion parameter model on an Arm CPU. What makes this possible is the move to agentic AI. This tends to involve smaller models (the agent you use to classify customer query emails needn't be a frontier model). Red Hat has explored the parts of an agent that never touch an accelerator. These include tool dispatch, code execution, and input/output control, along with the agent's own loop control. Small and medium models on CPUs alone, GPUs for the rest That 70 billion parameter ceiling for CPU-only LLM inference leaves plenty of room for maneuver. Aside from highly specific sub-10 billion parameter models designed for very narrow tasks, there are also some extremely capable models that don't even reach half that number of parameters. For example, Alibaba's Qwen3.8-27B is getting rave reviews online for reasoning tasks including coding. According to Fujitsu's own measurements, OpenAI's gpt-oss-20B delivers 307 tokens per second at batch size two (two requests processed at once) on the Fujitsu MONAKA Server's CPUs alone, while Gemma 4 31B reaches 55.2 tokens per second. If customers do need models over 70 billion parameters, then they can still add GPUs via PCIe Gen 6, while the CPUs take over RAG, orchestration, and pre-processing. The important thing for customers here is that they can deploy inference services without waiting on a GPU procurement cycle and the supply constraints that come with it. Inside the Fujitsu MONAKA Server  This efficiency, measured as useful performance per watt rather than raw performance alone, is a primary target for the Fujitsu MONAKA Server, which Fujitsu's hardware subsidiary Fsas Technologies sells in Europe. The server is built around FUJITSU-MONAKA, Fujitsu's Arm-based CPU. Unlike many Arm-based CPUs which integrate Arm's reference cores, Fujitsu developed its own Armv9 core microarchitecture for these chips. That came from its work on the K computer, the supercomputer it developed with RIKEN on its own SPARC chips, and its successor Fugaku, Fujitsu's first foray into Arm territory. The idea behind using its supercomputer heritage is to make these CPUs very fast. Agentic AI might be workable on CPUs, but only if they are high-performance chips. So, Fujitsu made some performance-minded decisions when designing this microarchitecture. It stacks 2nm core dies on top of 5nm SRAM dies that hold the last-level cache, alongside a separate I/O die. That shortens the paths between cores and cache, which raises bandwidth and lowers latency. It also has a high core count – up to 144 cores per socket, fed by 12 channels of DDR5 at up to 8,800 MT/s and clocked at up to 3.8 GHz, which Fujitsu says is the highest clock frequency among Arm CPUs. Fujitsu also focused on energy consumption with these chips. Its proprietary ultra-low-voltage technology lets the processor run stably at lower voltages. Fujitsu estimates 30 percent less voltage leads to 50 percent less power consumption. By Fujitsu's estimation, that delivers power savings comparable to a process generation beyond 2nm. The logic within the chip core itself also lends itself to efficient AI computing. The CPU accelerates AI inference with two 256-bit units per Core, of Arm's Scalable Vector Extension (SVE2), which processes many low-precision numbers with a single instruction. AI algorithms need to work on lots of numbers at once because they deal with groups of neural weights. They produce results by multiplying incoming numbers against those weights using billions of multiply-add steps. A scalar instruction handles one pair of numbers at a time. A vector instruction applies the same multiply-add to a whole row of numbers at once. SVE2 is the second version of Arm's scalable vector extension, which enables the same software to run on chips regardless of how wide their vector hardware is. Matrix math takes this even further by doing whole blocks of those rows-times-columns multiply-add calculations at once. Innovations like these come from the supercomputing world, which is why basing these chips on the K computer design principles is so important for these chips. The gains go beyond the silicon. More inference throughput per server means fewer servers for the same processing volume, which cuts the power needed for compute and cooling, and frees up rack space. Air cooling in the datacenter you already have But the challenge facing AI teams isn't just about compute power. They'",
+   "date_published": "2026-12-07T09:06:50+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5314592&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764cd4df81",
+   "_first_seen": "2026-12-07T09:43:50+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764cd51636": {
+   "title": "Cloudsysteme attackiert: Cyberangriff legt gesamte Batterieproduktion von LG lahm",
+   "url": "https://www.golem.de/news/cloudsysteme-attackiert-cyberangriff-legt-gesamte-batterieproduktion-von-lg-lahm-2612-216069.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216069-612582-612580_rc.jpg\" width=\"416\" height=\"234\" alt=\"216069-612582-612580_rc.jpg\">Bei LG Energy Solution stehen nach einem Cyberangriff weltweit alle Produktionsstätten still. Auch andere Zweige der LG-Gruppe sind betroffen. (<a href=\"https://www.golem.de/specials/security/\">Security</a>, <a href=\"https://www.golem.de/specials/lg-electronics/\">LG</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216069&amp;page=1&amp;ts=1796633942\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-07T09:05:11+00:00",
+   "authors": [
+    {
+     "name": "Marc Stöckel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764cd51636",
+   "_first_seen": "2026-12-07T09:43:50+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764cd654dd": {
+   "title": "Counter-Terrorists win: So sieht Counter-Strike 1.6 in AutoCAD aus",
+   "url": "https://www.golem.de/news/counter-terrorists-win-so-sieht-counter-strike-1-6-in-autocad-aus-2612-216068.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216068-612576-612574_rc.jpg\" width=\"416\" height=\"234\" alt=\"216068-612576-612574_rc.jpg\">Eine Runde de_dust2 in der Mittagspause? Mit AutoCAD-CS muss die Software dafür nicht einmal geschlossen werden. (<a href=\"https://www.golem.de/specials/cad/\">CAD</a>, <a href=\"https://www.golem.de/specials/server/\">Server</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216068&amp;page=1&amp;ts=1796633342\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-07T08:54:50+00:00",
+   "authors": [
+    {
+     "name": "Oliver Nickel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764cd654dd",
+   "_first_seen": "2026-12-07T09:43:50+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764cd784eb": {
+   "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+   "content_html": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
+   "date_published": "2026-12-07T08:44:35+00:00",
+   "authors": [
+    {
+     "name": "Sergiu Gatlan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764cd784eb",
+   "_first_seen": "2026-12-07T09:43:50+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764cd0367b": {
+   "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+   "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+   "content_html": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka. \n \nTargets of the spear-phishing attacks primarily include government entities, telecommunications",
+   "date_published": "2026-12-07T08:38:37+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghuJ3_xcf3JYVrqvVeZqgForrAV6X3qySPWBEL3Co1WYf1WlVqkqjddhLZGiao2QJxMgHVtKyoRpckZfXDGB2Yo3j8u0PXmJ5eKQ71CnGbmW7L0UA5E_wq6o06ByIbAHkU0ikGZIJSCWsSnTQ8O8xUNxR7DJw6_uTJ0DXtp1Mm4MfoGC-b9e5sW_EJbhBm/s1600/badnews.png"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764cd0367b",
+   "_first_seen": "2026-12-07T09:43:50+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764cd0a5c2": {
+   "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/10/19/0_Microsoft_Exchange_Server.jpg\" alt=\"0_Microsoft_Exchange_Server.jpg\"></p>On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
+   "date_published": "2026-12-07T08:34:49+00:00",
+   "authors": [
+    {
+     "name": "Sergiu Gatlan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764cd0a5c2",
+   "_first_seen": "2026-12-07T09:43:50+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764cd0cce9": {
+   "title": "Android: Google bringt erste Beta von Android 18 deutlich früher",
+   "url": "https://www.golem.de/news/android-google-bringt-erste-beta-von-android-18-deutlich-frueher-2612-216067.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216067-612572-612570_rc.jpg\" width=\"416\" height=\"234\" alt=\"216067-612572-612570_rc.jpg\">Die erste Beta-Version von Android 17 kam im Februar, jetzt erscheint bereits die erste Testversion von Android 18. (<a href=\"https://www.golem.de/specials/android/\">Android</a>, <a href=\"https://www.golem.de/specials/smartphone/\">Smartphone</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216067&amp;page=1&amp;ts=1796632202\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-07T08:33:56+00:00",
+   "authors": [
+    {
+     "name": "Tobias Költzsch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764cd0cce9",
+   "_first_seen": "2026-12-07T09:43:50+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764cd1f14e": {
+   "title": "Out of Time: Über 19 Millionen sehen Drake-Konzert in Fortnite",
+   "url": "https://www.golem.de/news/out-of-time-ueber-19-millionen-sehen-drake-konzert-in-fortnite-2612-216066.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216066-612568-612566_rc.jpg\" width=\"416\" height=\"234\" alt=\"216066-612568-612566_rc.jpg\">Laut Epic war das Finale mit Drake das größte Live-Event in Fortnite. Am selben Tag startet die neue Ära Fortnite Infinite. (<a href=\"https://www.golem.de/specials/fortnite/\">Fortnite</a>, <a href=\"https://www.golem.de/specials/games/\">Spiele</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216066&amp;page=1&amp;ts=1796631722\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-07T08:24:15+00:00",
+   "authors": [
+    {
+     "name": "Nils Matthiesen"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764cd1f14e",
+   "_first_seen": "2026-12-07T09:43:50+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764cd33f55": {
+   "title": "heise+ | Softwareentwicklung: Was NuGet Package Pruning seit .NET 10 bringt",
+   "url": "https://www.heise.de/hintergrund/Softwareentwicklung-Was-NuGet-Package-Pruning-seit-NET-10-bringt-11544023.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Softwareentwicklung-Was-NuGet-Package-Pruning-seit-NET-10-bringt-11544023.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/1/1/6/3/package_pruning_aufmacher_digital-d16463046edcf6a5.png\" alt=\",\"></a></p><p>Eingebundene NuGet-Pakete bringen Dopplungen und indirekte Abhängigkeiten mit. Das in .NET 10 erweiterte Package Pruning bereinigt sie im Dependency-Graphen.</p>",
+   "date_published": "2026-12-07T08:12:46+00:00",
+   "authors": [
+    {
+     "name": "Dr. Fabian Deitelhoff"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764cd33f55",
+   "_first_seen": "2026-12-07T09:43:50+00:00"
   }
  }
 }
