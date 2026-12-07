@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-07T17:45:51+00:00",
+ "updated": "2026-12-07T18:45:26+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-07T10:36:57+00:00",
-  "newest": "2026-12-07T17:39:43+00:00",
-  "new_items": 9
+  "oldest": "2026-12-07T11:06:45+00:00",
+  "newest": "2026-12-07T18:36:59+00:00",
+  "new_items": 8
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764ef9fbd4": {
@@ -7192,6 +7192,121 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764315f04e",
    "_first_seen": "2026-12-07T17:45:51+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764326bcf4": {
+   "title": "Microsoft adds aging Windows connectivity drivers to the retirement queue",
+   "url": "https://www.theregister.com/personal-tech/2026/12/07/microsoft-adds-aging-windows-connectivity-drivers-to-the-retirement-queue/5314961",
+   "content_html": "Microsoft's efforts to clean house ahead of the holidays continue with several Windows drivers and supporting frameworks added to the deprecated list, including the IEEE 1394 (FireWire) driver stack. Also on the list are legacy USB host controller drivers. Windows drivers for the Open Host Controller Interface (OHCI), Enhanced Host Controller Interface (EHCI), and Universal Host Controller Interface (UHCI) are no longer under active development. Those old USB 1.x and 2.0 devices will still carry on working, and Microsoft stated that the existing drivers aren't being removed, but the recommendation for new designs is to use the Extensible Host Controller Interface (xHCI), which was designed to replace the deprecated trio with something that could support all USB speeds (including USB 1.x and 2.0). The USB Type-C Port Controller Interface class extension is also deprecated, although Microsoft pointed out that this does not apply to USB Type-C or USB Power Delivery as a whole. New system designs should instead use the USB Type-C Connector System Software Interface (UCSI). Microsoft stated: \"Moving to UCSI requires a compatible hardware and firmware implementation; it is not a driver-only replacement.\" Finally wheezing its last, version 1 of the serial framework extension (SerCx) first appeared with Windows 8. Microsoft replaced it with version 2 (SerCx2), and serial controller drivers intended for Windows 8.1 or later should be using SerCx2. However, SerCx lingered on. As of this month, Microsoft says that active development has ceased. \"FireWire\" is a name all too familiar to tech users of a certain vintage. The design dates back to the 1980s, and it was standardized in the 1990s. Apple used the name for the technology, a high-speed serial bus and a faster alternative to the USB of the era. It was popular with vendors of audio and video devices and storage peripherals, and Apple added it to several Mac computers as the previous century drew to a close. By the end of the 2010s, other technologies had superseded FireWire (Apple dropped it from its hardware in favor of Thunderbolt), but major operating systems, including Windows, still supported it. December's deprecation confirms that active development has ceased. Although the drivers haven't been removed yet, Microsoft advises hardware makers to \"use a supported alternative interface that meets your device requirements.\" Deprecation does not mean a technology has been removed from Windows, but it clearly indicates that the tech in question does not have a bright future in the operating system. FireWire fans can also look to Linux, whose FireWire subsystem maintainer announced plans to continue development through 2029. For now, existing Windows devices can keep trundling on. ®",
+   "date_published": "2026-12-07T18:36:59+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=238116&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764326bcf4",
+   "_first_seen": "2026-12-07T18:45:26+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764326de36": {
+   "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+   "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+   "content_html": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" \n \nAccording to CrowdStrike Counter Adversary Operations (CAO), the \"human guided agentic attack\" took place between October 4 and 9, 2026, and involved the attacker compromising the Apereo",
+   "date_published": "2026-12-07T18:35:53+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgewxcrVW-hJrpw0hkl5c2F27rB6feo2_iN77ObcXHTCZQakmzUwsh6BZ4pc4s6Myt9AnAHtgPISIFLdK_QJ-wczfGZh-zcA9543OX1x8d1sqCTZiu_HOJwKtqUCcO_vxP4jS4JRGEJQ-OUCZXssE3k2YBIDldrh4lE72B1XJB5sp1fl720uZIrI_XKTR6W/s1600/apereo.png"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764326de36",
+   "_first_seen": "2026-12-07T18:45:26+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643278143": {
+   "title": "HashiCorp GitHub breach exposes keys used to publish software",
+   "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/07/key.jpg\" alt=\"key.jpg\"></p>Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]",
+   "date_published": "2026-12-07T18:30:50+00:00",
+   "authors": [
+    {
+     "name": "Bill Toulas"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643278143",
+   "_first_seen": "2026-12-07T18:45:26+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764327812e": {
+   "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/07/Microsoft-Azure.jpg\" alt=\"Microsoft-Azure.jpg\"></p>The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
+   "date_published": "2026-12-07T18:30:50+00:00",
+   "authors": [
+    {
+     "name": "Sergiu Gatlan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764327812e",
+   "_first_seen": "2026-12-07T18:45:26+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76432370bd": {
+   "title": "\"Operation Kahlschlag\": Audi-Vorstand will bis zu 12.500 Stellen streichen",
+   "url": "https://www.golem.de/news/operation-kahlschlag-audi-vorstand-will-bis-zu-12-500-stellen-streichen-2612-216102.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216102-612734-612732_rc.jpg\" width=\"416\" height=\"234\" alt=\"216102-612734-612732_rc.jpg\">Audi will eine neue Autofabrik in den USA bauen. Den Beschäftigten in Deutschland drohen aber harte Einschnitte. (<a href=\"https://www.golem.de/specials/audi/\">Audi</a>, <a href=\"https://www.golem.de/specials/technologie/\">Technologie</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216102&amp;page=1&amp;ts=1796666041\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-07T18:00:23+00:00",
+   "authors": [
+    {
+     "name": "Friedhelm Greis"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76432370bd",
+   "_first_seen": "2026-12-07T18:45:26+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764323fabc": {
+   "title": "KI-Security: „Die Schwachstellen sind nicht neu – neu ist die Geschwindigkeit“",
+   "url": "https://www.heise.de/hintergrund/KI-Security-Die-Schwachstellen-sind-nicht-neu-neu-ist-die-Geschwindigkeit-11552179.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/KI-Security-Die-Schwachstellen-sind-nicht-neu-neu-ist-die-Geschwindigkeit-11552179.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/2/9/1/shutterstock_2649976727_overlay_interview-8288d61a6fe56c38.jpeg\" alt=\"Malware (Symbolbild)\"></a></p><p>Sophos-CTO John Peterson über KI-Angriffe, Angst um unsere Daten und die neue Härte im Patch-Alltag.</p>",
+   "date_published": "2026-12-07T17:56:16+00:00",
+   "authors": [
+    {
+     "name": "Ben Schwan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764323fabc",
+   "_first_seen": "2026-12-07T18:45:26+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76432cd55b": {
+   "title": "Anzeige: Mobile Endgeräte mit Microsoft Intune zentral verwalten",
+   "url": "https://www.golem.de/news/anzeige-mobile-endgeraete-mit-microsoft-intune-zentral-verwalten-2612-216091.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216091-612684-612682_rc.jpg\" width=\"416\" height=\"234\" alt=\"216091-612684-612682_rc.jpg\">Die Verwaltung heterogener Geräte stellt IT-Administratoren vor Herausforderungen. Ein Workshop vermittelt den praktischen Einsatz von Microsoft Intune. (<a href=\"https://www.golem.de/specials/golemakademie/\">Golem Karrierewelt</a>, <a href=\"https://www.golem.de/specials/betriebssystem/\">Betriebssysteme</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216091&amp;page=1&amp;ts=1796665501\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-07T17:49:49+00:00",
+   "authors": [
+    {
+     "name": "Golem Karrierewelt"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76432cd55b",
+   "_first_seen": "2026-12-07T18:45:26+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76432d2608": {
+   "title": "DoorDash data haul tops 273M email addresses",
+   "url": "https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992",
+   "content_html": "Data linked to DoorDash's recently disclosed breach contains 273.9 million unique email addresses, according to Have I Been Pwned (HIBP). In an FAQ document published last week, DoorDash confirmed it was the victim of an AI-assisted cyberattack in November, and that customer details were accessed. DoorDash said most of the exposed information was contact data, including names, email addresses, phone numbers, and delivery or drop-off addresses. For a small subset of delivery drivers, known as Dashers, the exposed information may also include delivery counts, first delivery dates, and certain referral bonus amounts. The company said full bank account details, payment card information, and passwords were not accessed. A group calling itself The Cabal has claimed responsibility. HIBP's count represents unique email addresses, not necessarily individual victims. \"Our investigation indicates unauthorized actors used automated AI tools to gain access,\" DoorDash said in its disclosure. \"After identifying the incident, we responded immediately to contain it and quickly patched the affected systems. We're continuing to monitor our systems.\" The delivery company offered the usual post-breach advice: remain vigilant for potential phishing attempts via email, phone, and SMS, and to not share passwords or sign-in codes. It said that it \"closed the vulnerability\" and revoked the unauthorized access, notified law enforcement, engaged outside cybersecurity experts, and is expanding its existing work with AI so that its cyber defenses become more resilient to AI-assisted attacks. DoorDash said that it \"directly notified affected users as required,\" although some customers reported not receiving notifications despite having their data stolen. Troy Hunt, who runs HIBP, said his wife and son were both in the dataset but neither had received a notification from DoorDash. He also highlighted other customers who said they only learned of their exposure through HIBP. DoorDash did not respond to our request for comment. ®",
+   "date_published": "2026-12-07T17:47:24+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=234203&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76432d2608",
+   "_first_seen": "2026-12-07T18:45:26+00:00"
   }
  }
 }
