@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-07T10:56:31+00:00",
+ "updated": "2026-12-07T11:52:32+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-05T22:14:03+00:00",
-  "newest": "2026-12-07T10:54:38+00:00",
-  "new_items": 15
+  "oldest": "2026-12-06T11:54:22+00:00",
+  "newest": "2026-12-07T11:45:34+00:00",
+  "new_items": 16
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764ef9fbd4": {
@@ -5892,6 +5892,218 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764ce8064c",
    "_first_seen": "2026-12-07T10:56:31+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764cf83f12": {
+   "title": "Remember that week when the sky was falling because encryption was almost broken, only except it wasn't at all?",
+   "url": "https://www.theregister.com/security/2026/12/07/remember-that-week-when-the-sky-was-falling-because-encryption-was-almost-broken-only-except-it-wasnt-at-all/5314769",
+   "content_html": "Forgive us if we're feeling a bit like we've been listening to Chicken Little, but once again it seems like we need to dispel rumors that AI is destroying the world. You can listen to the latest episode of The Kettle right here on this page, as well as on Spotify, Apple Music, or YouTube. Those platforms also let you subscribe to The Kettle, so you are always notified when the latest episode goes live. No, the sky is not falling, and yes, encryption still works – but there is a \"but.\" Join Kettle host Brandon Vigliarolo, security editor Jessica Lyons, and senior reporter Tom Claburn, who this week are breaking down why all of us, and our encrypted stuff, are still safe, but why you should still probably get moving on post-quantum cryptography now before AI actually breaks it. What, you didn't think a quantum computer was going to be the thing to destroy cryptography, did you? A lightly edited transcript is included below: Brandon (00:06) Hey folks, welcome to another episode of The Register's Kettle podcast. I'm your host, Reg reporter Brandon Vigliarolo, and oh my gosh, wouldn't you know it? The sky is falling again. This time around, it's the cryptography apocalypse, with everyone freaking out and saying we all need to move to post-quantum crypto ASAP, but not because of quantum computers – it's all AI that's the source of fear now, unsurprisingly. With me to talk about the latest digital world-ending threat that we're facing is Reg cybersecurity editor Jessica Lyons. And our senior reporter Tom Claburn, thanks to you both for coming on. So I wrote a story earlier in the week about what I thought was going to be a one-off warning from the NSA about accelerating PQC adoption. But lo and behold, it turned out to be the start of a whole big hubbub this week. Jess, walk us through a bit about what just happened, because I felt like it was coming out of nowhere relative to the level of drama it's caused. Jessica Lyons (01:06) Right. I think also now in the age of X and social media, that kind of amplifies all of these world-ending crises. But we could go back 30 years, because fears of Q-day and quantum computers breaking cryptography have been around over the last three decades. These fears that eventually there is going to be a quantum computer that is going to break cryptography as we know it—that hasn't happened yet. Every time you talk to someone, they're like, \"Oh, it's ten years out. It's ten years out.\" And that's been going on for thirty years now. So now we have AI. Brandon (01:44) Modern current quantum computers aren't even really a threat to existing cryptographic models, right? Jessica Lyons (01:50) No, they're not. So again, this has been this theoretical threat for a really long time. And then now we have AI, which seems to threaten everything on the internet at any given week. And this week, it's cryptography. So over the weekend, there are these rumors and blog posts, and one of them titled \"Holy Shit, Holy Shit, Holy Shit,\" about groundbreaking mathematical work from the frontier labs, OpenAI and Anthropic. And then there's this really mysterious... well, they are called the Cryptography Incident Review Group. And they had this really ominous teaser on their new web page, and they were talking about a forthcoming statement. So there are these rumors, and then Monday, we start hearing rumors that Anthropic's going to announce something that is going to be this announcement that they've cracked encryption. So that's all swirling, comes to a head on Monday, and it kind of turns out to be a nothingburger, with Anthropic saying that some unreleased models have formulated theoretical papers on lattice cryptography. But it's not a real threat right now. Brandon ...It's basically a new way to break cryptography, but it's slower and more expensive. Jessica Lyons (03:40) Right. And still theoretical too at this point. So it wasn't encryption is out the window. Tom Claburn (03:45) Well, and what's noteworthy about all this is that the risk they're saying is not quantum computing, but regular classical computing being able to, with the help of AI, do more to weaken encryption. Essentially, some of the math that they thought was pretty strong is not as strong as they thought, and so now they are scrambling to adjust some key sizes and things while they figure out what the best algorithm is going forward. Brandon (04:16) I think one of the stories you wrote was basically saying a former NSA official was saying this is not an emergency. This is a strategy session, right? The NSA put out this thing right after the Anthropic news, basically saying, \"Look, we don't have any reason to believe that current generation AI is actually threatening existing encryption. But there's reason to believe that maybe it could eventually. So it behooves us all to think about this a little more quickly than we might.\" Everyone was assuming we weren't going to need PQC for fifteen years, right? Every year it's fifteen years. So no one's actually rushing to deploy this, but maybe we should is basically the message here, right? Tom Claburn (05:07) I'm sorry, there's some irony in all this then, that there's all this effort going into encryption when no one really even needs to crack encryption right now if they want to get into a computer system. There are just so many vulnerabilities out there, and they have gotten so much more accessible to people in terms of having the tools to find them and develop exploits. Thank you, AI. The idea that you have to decrypt stuff, that's a relatively limited set of things you have to go after if you can just sit inside a company and harvest everything. Brandon (05:42) That was kind of my thought too, right? You don't need AI to decrypt something if you can just use it to break into the system, because there are a million and one holes in everything that no one but us knows about, but AI seems to find one every time it pokes something. But no, I think one of the things that the NSA noted, and Jess, maybe you can speak more to this, is the fact that encrypted information regularly gets stolen and just warehoused to wait until encryption is breakable. Or someone finds a key somewhere and then you can decrypt it. Is that a serious threat? Do we need to really be worried about government secrets being stockpiled to wait for encryption to break? Or is that just one of those things where by the time that happens, it's irrelevant information at that point? Jessica Lyons (06:25) Well, it depends. It kind of depends on the information. So that's something that Western governments have been warning about. They've been saying specifically China's already doing this. The theory being, okay, you get forty years worth of government secrets and maybe we can crack encryption in ten years, and some of that's still going to be relevant at that time. So it's again another theoretical. We have heard from multiple sources that some governments, probably ours too, are doing this right now. But the jury's still out as to whether this information will be vulnerable once it's able to be cracked. Brandon (07:08) If and when, right? Because the thing, none of the people who've issued warnings about or who've been involved in this overblown issue, none of them have actually said we're here, right? Like this is the case now. It's always like, let's just get ready. I mean, the NSA put their thing out. I think some other agencies and tech companies too kind of got on the bandwagon and were like, \"Yeah, you should definitely do that.\" There were some other companies and agencies calling for— Jessica Lyons (07:37) Yeah, the UK, they're right. The UK's lead cyber agency too, similar to the NSA, said, \"Yes, this is a real threat. It is still theoretical at this point. There has been information that concerns us from the frontier labs, but keep following the advice that we've been giving you for the past several years in terms of how to prepare for this.\" So that's not ",
+   "date_published": "2026-12-07T11:45:34+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5314795&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764cf83f12",
+   "_first_seen": "2026-12-07T11:52:32+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764cf94845": {
+   "title": "Sadisten-Netzwerk: \"White Tiger\" zu Haftstrafe wegen Mordes verurteilt",
+   "url": "https://www.golem.de/news/sadisten-netzwerk-white-tiger-zu-haftstrafe-wegen-mordes-verurteilt-2612-216083.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216083-612650-612648_rc.jpg\" width=\"416\" height=\"234\" alt=\"216083-612650-612648_rc.jpg\">Shariar J. hat nach Auffassung des Hamburger Landgerichts einen Jugendlichen ermordet. Er soll Kopf eines sadistischen Online-Netzwerks gewesen sein. (<a href=\"https://www.golem.de/specials/cybercrime/\">Cybercrime</a>, <a href=\"https://www.golem.de/specials/politik-recht/\">Politik</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216083&amp;page=1&amp;ts=1796643361\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-07T11:37:29+00:00",
+   "authors": [
+    {
+     "name": "Tobias Költzsch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764cf94845",
+   "_first_seen": "2026-12-07T11:52:32+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764cf94843": {
+   "title": "Anzeige: Echo-Lautsprecher gibt es erneut zum Black-Friday-Tiefstpreis",
+   "url": "https://www.golem.de/news/anzeige-echo-lautsprecher-gibt-es-erneut-zum-black-friday-tiefstpreis-2612-216082.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216082-612646-612644_rc.jpg\" width=\"416\" height=\"234\" alt=\"216082-612646-612644_rc.jpg\">Die meisten aktuellen Echo-Lautsprecher gibt es wieder zum Amazon-Tiefstpreis. Alle neuen Echo-Lautsprecher bieten den Zugriff auf die neue KI-Version Alexa+. (<a href=\"https://www.golem.de/specials/amazon-echo-dot/\">Echo Dot</a>, <a href=\"https://www.golem.de/specials/amazon/\">Amazon</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216082&amp;page=1&amp;ts=1796643121\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-07T11:37:29+00:00",
+   "authors": [
+    {
+     "name": "Ingo Pakalski"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764cf94843",
+   "_first_seen": "2026-12-07T11:52:32+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764cf9483e": {
+   "title": "Werbung bleibt erlaubt: Youtube streicht Tantiemen für KI-generierte Musik",
+   "url": "https://www.golem.de/news/werbung-bleibt-erlaubt-youtube-streicht-tantiemen-fuer-ki-generierte-musik-2612-216080.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216080-612627-612625_rc.jpg\" width=\"416\" height=\"234\" alt=\"216080-612627-612625_rc.jpg\">Sollte sich ein KI-Titel in der Zukunft als Erfolg erweisen, behält sich Youtube eine erneute Änderung der Tantiemenregeln vor. (<a href=\"https://www.golem.de/specials/ki/\">KI</a>, <a href=\"https://www.golem.de/specials/youtube/\">Youtube</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216080&amp;page=1&amp;ts=1796642882\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-07T11:37:29+00:00",
+   "authors": [
+    {
+     "name": "Mike Faust"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764cf9483e",
+   "_first_seen": "2026-12-07T11:52:32+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764cfae119": {
+   "title": "NRG Energy discloses data breach exposing customer information",
+   "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/07/nrg--energy-headpic.jpg\" alt=\"nrg--energy-headpic.jpg\"></p>Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]",
+   "date_published": "2026-12-07T11:25:37+00:00",
+   "authors": [
+    {
+     "name": "Sergiu Gatlan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764cfae119",
+   "_first_seen": "2026-12-07T11:52:32+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764cfb6e85": {
+   "title": "Microsoft Exchange: Jetzt handeln! Angreifer nutzen Zero-Day-Lücke",
+   "url": "https://www.heise.de/news/Microsoft-Exchange-Jetzt-handeln-Angreifer-nutzen-Zero-Day-Luecke-11551449.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Microsoft-Exchange-Jetzt-handeln-Angreifer-nutzen-Zero-Day-Luecke-11551449.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/9/1/6/shutterstock_1017657610-d6b29ea9bb494593.jpeg\" alt=\"Ein Gang zwischen Serverracks in einem Rechenzentrum\"></a></p><p>Microsoft meldet als Nikolausgeschenk eine kritische Spoofing-Lücke in Exchange. Angreifer attackieren sie bereits. Ein Update fehlt.</p>",
+   "date_published": "2026-12-07T11:21:16+00:00",
+   "authors": [
+    {
+     "name": "Dirk Knop"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764cfb6e85",
+   "_first_seen": "2026-12-07T11:52:32+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764cfb6e78": {
+   "title": "heise-Angebot: Ethical Hacking für Fortgeschrittene – sich selbst hacken, bevor es andere tun",
+   "url": "https://www.heise.de/news/Ethical-Hacking-fuer-Fortgeschrittene-sich-selbst-hacken-bevor-es-andere-tun-11546779.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Ethical-Hacking-fuer-Fortgeschrittene-sich-selbst-hacken-bevor-es-andere-tun-11546779.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/5/5/1/fortgeschrittenes-ethical-hacking-admins_classroom-banner-ticker-1920x1080px-f552abab5f5fd004.png\" alt=\"\"></a></p><p>In fünf Terminen lernen Admins und IT-Security-Verantwortliche ab dem 16. Februar, ihre eigenen Systeme zu hacken, um sich effektiv vor Angriffen zu schützen.</p>",
+   "date_published": "2026-12-07T11:21:16+00:00",
+   "authors": [
+    {
+     "name": "Christoph Böttcher"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764cfb6e78",
+   "_first_seen": "2026-12-07T11:52:32+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764cfbd8f2": {
+   "title": "Canonical: Vier Konten überschwemmen Snap Store mit über 800 Apps",
+   "url": "https://www.golem.de/news/canonical-vier-konten-ueberschwemmen-snap-store-mit-ueber-800-apps-2612-216074.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216074-612623-612621_rc.jpg\" width=\"416\" height=\"234\" alt=\"216074-612623-612621_rc.jpg\">Eines der Konten hat in nur 24 Stunden über 114 neue Apps in den Snap Store von Canonical gebracht. (<a href=\"https://www.golem.de/specials/ki/\">KI</a>, <a href=\"https://www.golem.de/specials/linux/\">Linux</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216074&amp;page=1&amp;ts=1796641981\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-07T11:18:11+00:00",
+   "authors": [
+    {
+     "name": "Mike Faust"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764cfbd8f2",
+   "_first_seen": "2026-12-07T11:52:32+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764ce45785": {
+   "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
+   "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2025/07/CISA-KEV.jpg\" alt=\"CISA-KEV.jpg\"></p><p>Tracked as CVE-2026-139934, the flaw could allow a remote, unauthorized attacker to perform operations with admin privileges.</p> \n<p>The post <a href=\"https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/\">CISA Adds Exploited Azure API Management Vulnerability to KEV</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-07T11:14:27+00:00",
+   "authors": [
+    {
+     "name": "Ionut Arghire"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764ce45785",
+   "_first_seen": "2026-12-07T11:52:32+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764ce4df75": {
+   "title": "heise+ | 3D-Browser-Tools für Bastler: 3D-Modelle einfach zusammenklicken",
+   "url": "https://www.heise.de/ratgeber/3D-Browser-Tools-fuer-Bastler-3D-Modelle-einfach-zusammenklicken-11531357.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/ratgeber/3D-Browser-Tools-fuer-Bastler-3D-Modelle-einfach-zusammenklicken-11531357.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/4/7/5/5/Aufmacher__niwe_Kopie-1afe66b94853530a.jpeg\" alt=\",\"></a></p><p>Wir stellen Browser-Tools vor, mit denen man sich individuelle 3D-Modelle zusammenstellen kann – und das ganz ohne CAD-Kenntnisse.</p>",
+   "date_published": "2026-12-07T11:10:46+00:00",
+   "authors": [
+    {
+     "name": "Daniel Schwabe"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764ce4df75",
+   "_first_seen": "2026-12-07T11:52:32+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764ce4df72": {
+   "title": "Artex: KI-Angriffstool für Cyberangreifer hackt sich selbst",
+   "url": "https://www.heise.de/news/Artex-KI-Angriffstool-fuer-Cyberangreifer-hackt-sich-selbst-11551585.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Artex-KI-Angriffstool-fuer-Cyberangreifer-hackt-sich-selbst-11551585.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/9/8/5/shutterstock_2839481119-c4ec6fde56f92761.jpeg\" alt=\"Hände tippen auf einer Laptop-Tastatur, darüber ist ein digitales Schloss eingeblendet\"></a></p><p>Das KI-Tool Artex wird für Angriffe auf Institutionen verantwortlich gemacht. Doch Forscher zeigen: das Tool ist vor Angriffen auf sich selbst nicht gefeit.</p>",
+   "date_published": "2026-12-07T11:10:46+00:00",
+   "authors": [
+    {
+     "name": "Jörn Brien"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764ce4df72",
+   "_first_seen": "2026-12-07T11:52:32+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764ce53f0c": {
+   "title": "Leapmotor B03X im Praxistest: Ein ID.Cross aus China, der VW wehtun dürfte",
+   "url": "https://www.golem.de/news/leapmotor-b03x-im-praxistest-ein-id-cross-aus-china-der-vw-wehtun-duerfte-2612-215981.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/215981-612149-612147_rc.jpg\" width=\"416\" height=\"234\" alt=\"215981-612149-612147_rc.jpg\">Leapmotor bezeichnet den B03X als \"City-SUV\": Der Kleinwagen bietet viel Platz und kostet wesentlich weniger als der ID.Cross - hat aber ein Winterladeproblem. Ein Test von Tobias Költzsch (<a href=\"https://www.golem.de/specials/leapmotor/\">Leapmotor</a>, <a href=\"https://www.golem.de/specials/elektroauto/\">Elektroauto</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=215981&amp;page=1&amp;ts=1796641202\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-07T11:08:00+00:00",
+   "authors": [
+    {
+     "name": "Tobias Költzsch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764ce53f0c",
+   "_first_seen": "2026-12-07T11:52:32+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764ce56ad4": {
+   "title": "The FBI wants machine-speed defense. Can you trust the machine?",
+   "url": "https://cyberscoop.com/ai-cyber-defense-machine-speed-trust-fbi-countershift/",
+   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2284550595-1.jpg\" alt=\"GettyImages-2284550595-1.jpg\"></p><p>On Nov. 30, the <a href=\"https://cyberscoop.com/fbi-countershift-cyber-campaign-artex-ai/\">FBI launched Countershift</a>, a 90-day campaign helping companies, utilities and local governments prepare for AI-driven attacks. The FBI frames each of its six recommendations as a shift and a countershift. The first shift: “Attackers use automated tools to break into networks faster.” The countershift: defend at machine speed.</p> \n \n \n \n<p>This is a given for security leaders, but most teams aren’t set up to move that fast yet. Teams trying to close the gap by adding people are already hitting limits. Incident response firms are reportedly turning victims away because they’re fully booked. Even a fully staffed team can’t investigate, decide and act in the minutes an AI-driven attack allows.</p> \n \n \n \n<p>Defending at machine speed takes machines. Countershift asks whether you can trust them when they act.</p> \n \n \n \n<p>Speed is necessary, but speed alone isn’t the answer. A defense system has to make two calls quickly. First, is this an attack at all? Then, if it is, what’s the right action? A wrong answer to the first shuts down legitimate work. A wrong answer to the second—taking down a main server when blocking one session would do—costs your business an unnecessary outage.</p> \n \n \n \n<p>We just saw what outages cost at national scale. In one week last month, more than 6 million outage reports were logged across the U.S. as banks, air travel systems and major cloud services went down. Officials found no evidence of an attack in any of them. That’s the point. Downtime hurts the same whether it comes from an attacker, a system failure or your own defense.</p> \n \n \n \n<p>Today’s AI makes more wrong calls than most people assume. When my team ran leading frontier models on thousands of real security alerts, they got the call right between 51% and 72% of the time. These models are impressive, yet they still missed between one-quarter and one-half of the cases. At machine speed, that means many wrong decisions made very quickly.</p> \n \n \n \n<p>Critical decisions are being made without the full picture. After a warning, the FBI tells companies to check that every affected system is protected. But first, you have to know which systems those are. Most companies don’t. Every call gets made on partial information, and more of those calls now fall to machines. That’s why the rules have to be set in advance: when an agent can act on its own, and when it has to wait for a person.</p> \n \n \n \n<h4>Earning the machine’s trust</h4> \n \n \n \n<p>Trust in a machine should be earned the way trust in a new analyst is: through a track record. That means measuring accuracy as seriously as speed. It also means tracking how often each decision, whether made by a person or by AI, turns out to be right. Then give the machine more autonomy only where that record holds up. Small steps that are easy to undo, like blocking one session, can run on their own from day one. Anything you can’t take back waits for a person.</p> \n \n \n \n<p>Countershift runs until March 1. Ninety days is enough time to answer four questions honestly. Which actions are safe to take tonight without waiting for anyone? When a warning lands, how quickly can you tell which of your systems matter? When you cut an attacker off, how do you know they’re out and that nothing else broke? And if your systems had to act tonight without you, do you know how often they’d be right?</p> \n \n \n \n<p>The FBI is asking companies to defend at machine speed. The ones that do it safely will be those whose machines know what they’re defending and have the track record to prove it. Speed matters, but only when the action is right. The goal is the right action, at the right time.</p> \n<p>The post <a href=\"https://cyberscoop.com/ai-cyber-defense-machine-speed-trust-fbi-countershift/\">The FBI wants machine-speed defense. Can you trust the machine?</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
+   "date_published": "2026-12-07T11:06:45+00:00",
+   "authors": [
+    {
+     "name": "Greg Otto"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764ce56ad4",
+   "_first_seen": "2026-12-07T11:52:32+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764ce5ebab": {
+   "title": "Airbus builds a 'Plan B' for the day AI stops being cheap",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/07/airbus-builds-a-plan-b-for-the-day-ai-stops-being-cheap/5314655",
+   "content_html": "AI price inflation is something Airbus is factoring into its disaster recovery blueprint, according to the aerospace designer’s executive vice president of digital.  \"The price that we are currently paying for AI solutions is very low,\" Catherine Jestin told The Register. She said software vendors always try to ratchet up licensing bills when negotiating renewals and suspects \"the same mechanism with the AI providers.\"  Tokenomics, the economics of tokens (the currency of AI), is a major challenge for enterprises. Forrester warned in July that software budgets will expand next year as vendors raise their prices or add usage charges to \"pass on their AI costs.\" Gartner questioned in January whether the all-you-can eat AI buffet will last. Microsoft, OpenAI, Anthropic and GitHub all moved to usage-based billing this year, causing some concern for customers.  Airbus uses Anthropic's Claude for development, Google's Gemini alongside Google Workspace, and is creating 17 agents in various functions of the organization.  To protect itself against what seem like inevitable price rises, Airbus builds risk into every business case, Jestin said.  \"My business case needs to be resilient, even if the price of the AI engine is increasing by five times,\" she said. \"If we don't get there, then we start to be very, very cautious in the development.\" The second safeguard is a fallback. \"If the price of your agent is becoming too high, you need to have a B plan where you can go back to human.\"  Airbus already budgets for staff and contractors. \"Tomorrow we ask the business to say, 'okay, now you will have to budget for your agents, and it will be your decision to balance your workforce between humans internal, humans external, and the agents'.\" Keeping meatbags in the loop also maintains balance and means Airbus is not exposed if the AI goes down or becomes too expensive.  \"We build the disaster recovery plan from day one, which is much easier than to build it retrospectively,\" said Jestin. \"Just [to] make sure that we have this sensitivity analysis from day one to only build AI where it makes sense and not necessarily everywhere. Because we're saying that at some point, the price that we will have to pay for AI agents will be much higher than what we pay today.\"  Rising energy and water costs won’t help, and a combination of both could \"really hurt,\" she added. ®",
+   "date_published": "2026-12-07T11:03:15+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5314659&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764ce5ebab",
+   "_first_seen": "2026-12-07T11:52:32+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764ce636bd": {
+   "title": "Dank KI in Museums-Fledermäusen neue SARS-ähnliche Coronaviren aufgespürt",
+   "url": "https://www.heise.de/news/Dank-KI-in-Museums-Fledermaeusen-neue-SARS-aehnliche-Coronaviren-aufgespuert-11551206.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Dank-KI-in-Museums-Fledermaeusen-neue-SARS-aehnliche-Coronaviren-aufgespuert-11551206.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/7/9/1/shutterstock_2839701579-77bca790e4295108.jpeg\" alt=\"Zahlreiche Fledermäuse fliegen zwischen Bäumen am Himmel.\"></a></p><p>Naturkundemuseen sind ein immenses, weitgehend unangetastetes Archiv, meint eine Forschungsgruppe. Mit KI-Hilfe haben sie darin nach Coronaviren gesucht.</p>",
+   "date_published": "2026-12-07T11:01:13+00:00",
+   "authors": [
+    {
+     "name": "Martin Holland"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764ce636bd",
+   "_first_seen": "2026-12-07T11:52:32+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764ce6b16b": {
+   "title": "US-Geheimdienst: NSA will KI-gestützte Kryptografieforschung einschränken",
+   "url": "https://www.golem.de/news/us-geheimdienst-nsa-will-ki-gestuetzte-kryptografieforschung-einschraenken-2612-216077.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216077-612619-612617_rc.jpg\" width=\"416\" height=\"234\" alt=\"216077-612619-612617_rc.jpg\">KI-Modelle könnten gängige Verschlüsselungsverfahren schneller knacken als erwartet. Das hat auch die Geheimdienste aufgeschreckt. (<a href=\"https://www.golem.de/specials/verschluesselung/\">Verschlüsselung</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216077&amp;page=1&amp;ts=1796640541\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-07T10:57:30+00:00",
+   "authors": [
+    {
+     "name": "Friedhelm Greis"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764ce6b16b",
+   "_first_seen": "2026-12-07T11:52:32+00:00"
   }
  }
 }
