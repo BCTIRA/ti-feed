@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-07T22:35:07+00:00",
+ "updated": "2026-12-07T23:48:25+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-07T12:11:06+00:00",
-  "newest": "2026-12-07T22:34:22+00:00",
-  "new_items": 3
+  "oldest": "2026-12-07T12:16:22+00:00",
+  "newest": "2026-12-07T23:13:26+00:00",
+  "new_items": 1
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764ef9fbd4": {
@@ -7574,6 +7574,26 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7643488290",
    "_first_seen": "2026-12-07T22:35:07+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764341cba7": {
+   "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
+   "url": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
+   "content_html": "Microsoft already had issued a platform-side fix for the vulnerability in November, but key details remain unavailable.",
+   "date_published": "2026-12-07T23:13:26+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blta56d91b2f01dea3e/6b1720d4ac89dcacd6a2ca30/apicyber_Who_is_Danny_shutterstock.jpg?width=1600&amp;quality=80&amp;disable=upscale"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Jai Vijayan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764341cba7",
+   "_first_seen": "2026-12-07T23:48:25+00:00"
   }
  }
 }
