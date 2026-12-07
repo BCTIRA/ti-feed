@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-07T06:21:14+00:00",
+ "updated": "2026-12-07T08:11:59+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-05T09:13:39+00:00",
-  "newest": "2026-12-07T06:18:38+00:00",
-  "new_items": 8
+  "oldest": "2026-12-05T11:57:31+00:00",
+  "newest": "2026-12-07T08:04:06+00:00",
+  "new_items": 14
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764ef9fbd4": {
@@ -5287,6 +5287,206 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764ccc675f",
    "_first_seen": "2026-12-07T06:21:14+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764cdc3cfd": {
+   "title": "Dänisches Startup: Technikchef lässt Claude den kompletten Firmencode kopieren",
+   "url": "https://www.golem.de/news/daenisches-startup-technikchef-laesst-claude-den-kompletten-firmencode-kopieren-2612-216065.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216065-612564-612562_rc.jpg\" width=\"416\" height=\"234\" alt=\"216065-612564-612562_rc.jpg\">Ein CTO kopiert mit Claude heimlich Firmendaten auf private Konten. Float schaltet Gericht und Polizei ein. (<a href=\"https://www.golem.de/specials/datensicherheit/\">Datensicherheit</a>, <a href=\"https://www.golem.de/specials/security/\">Security</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216065&amp;page=1&amp;ts=1796630581\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-07T08:04:06+00:00",
+   "authors": [
+    {
+     "name": "Nils Matthiesen"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764cdc3cfd",
+   "_first_seen": "2026-12-07T08:11:59+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764cdc3cfc": {
+   "title": "Anzeige: Geschäftsreise planen: Praktische Tipps für mehr Effizienz",
+   "url": "https://www.golem.de/news/anzeige-geschaeftsreise-planen-praktische-tipps-fuer-mehr-effizienz-2612-215968.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/215968-612090-612088_rc.jpg\" width=\"416\" height=\"234\" alt=\"215968-612090-612088_rc.jpg\">Von der Buchung über Versicherung und Lounge bis zu Mobilität und Reisekosten: So holst du aus einer Geschäftsreise das Beste für dein Business raus. (<a href=\"https://www.golem.de/specials/reisen/\">Reisen</a>, <a href=\"https://www.golem.de/specials/wirtschaft/\">Wirtschaft</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=215968&amp;page=1&amp;ts=1796630402\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-07T08:04:06+00:00",
+   "authors": [
+    {
+     "name": "American Express"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764cdc3cfc",
+   "_first_seen": "2026-12-07T08:11:59+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764cdd2799": {
+   "title": "Microsoft Warns of Exploited Exchange Zero-Day",
+   "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/05/Exchange.jpg\" alt=\"Exchange.jpg\"></p><p>The flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf.</p> \n<p>The post <a href=\"https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/\">Microsoft Warns of Exploited Exchange Zero-Day</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-07T07:56:01+00:00",
+   "authors": [
+    {
+     "name": "Ionut Arghire"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764cdd2799",
+   "_first_seen": "2026-12-07T08:11:59+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764cde56fd": {
+   "title": "Techie read the manual and learned how to anonymously troll a horrible boss",
+   "url": "https://www.theregister.com/software/2026/12/07/techie-read-the-manual-and-learned-how-to-anonymously-troll-a-horrible-boss/5314550",
+   "content_html": "Have you really gone back to work for another week? Before you resume your toil, ask another question: \"Who, Me?\" It's the name of the weekly reader-contributed column The Register runs each Monday morning to share your errors of judgement, fact, and execution. This week, meet a reader we'll Regomize as \"Gerald\" who told us he learned to program in C with an ancient Microsoft IDE called QuickC. \"I figured out how to make libraries on my own,\" Gerald wrote. \"Then, I got an itch to learn better, and I made the mistake of reading the Microsoft reference books that came with QuickC.\" \"After the books got done with me, I could no longer make a library,\" he wrote. We mention this because Gerald's career eventually saw him work with Novell’s Netware, a product he said offered vastly better and brilliantly clear documentation and a searchable database with which to explore it. \"I was be-bopping around through the documents, and then, me being me, I just had to search with the keywords 'security,' 'password',\" Gerald told The Register. \"Up came a number of references to guest accounts, which I thought would be irrelevant since we would of course have sealed those off.\" Gerald was wrong because when he tried to send a terminal message from a guest account to his own PC, it worked. At this point in his story, Gerald introduced his two managers who he urged us to call Bob 1 and Bob 2 in homage to members of DEVO. Your correspondent is totally cool with that and owns an Energy Dome to prove it! But we digress. The two Bobs sat in offices across from each other. Gerald found Bob 1 was a nasty paranoid bully. \"If you said good morning to him, he would squint and often respond with something like 'What are you trying to say?'\" Bob 1 was also very controlling. Gerald jumped through all the right hoops to arrange travel to another site for an important project. \"I scheduled production time, coworkers, and materials for a machine trial,\" he wrote. \"Bob 1 decided to set up a meeting for that week and told me I would have to reschedule everything, including flights.\" Gerald pushed back, and Bob 2 supported him. The incident left a bad taste in Gerald's mouth, until a few days later he remembered the Netware guest account and realized he could use it for evil. \"I sent 'We saw what you just did' to Bob 1,\" Gerald confessed. He then made a habit of sending similar anonymous missives to his annoying manager. \"Every week or so, I would send something like 'We're watching you' or 'Don't do that again.'\" After Gerald had sent a few of these messages, Bob 2 said he had seen Bob 1 occasionally flinging his door open and looking up and down the hallway in a nervous state. Gerald couldn't stop himself from reacting to that news, and Bob 2 picked up on that and demanded to know what was going on. A full confession followed. Bob 2 didn’t discipline Gerald and instead sometimes told him to send more messages after moments in which Bob 1 misbehaved. \"I would then send something like 'Put that book back on the shelf!'\" Gerald admitted. Eventually he realized that while this prank was amusing, it wasn’t \"nice or right.\" Gerald therefore stopped abusing the guest accounts. Have you used admin privileges to settle a score? If so, use your email privileges to click here and send your story to Who, Me? We'd love the chance to send your Regomized message on a future Monday. ®",
+   "date_published": "2026-12-07T07:44:46+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5314571&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764cde56fd",
+   "_first_seen": "2026-12-07T08:11:59+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764cde56f8": {
+   "title": "Hardware shortages saw Docusign shift 300TB from on-prem to the cloud",
+   "url": "https://www.theregister.com/off-prem/2026/12/07/hardware-shortages-saw-docusign-shift-300tb-from-on-prem-to-the-cloud/5314896",
+   "content_html": "Cloudy contracting-as-a-service platform Docusign has shifted its flagship eSignature service into Azure, largely because it couldn’t reliably procure the hardware needed to scale it on-prem. Docusign revealed its move in a December 4 post in which senior principal engineer Josh Meier points out that the company was founded in 2003 – “well before cloud infrastructure existed at enterprise scale, and until recently eSignature ran almost entirely on infrastructure we owned and operated ourselves.” That infrastructure was substantial: Meier said Docusign calls its core database the “DSDB”, runs it on Microsoft’s SQL Server, and stores over 300TB of data across five sites. The company has scaled the infrastructure supporting it for years. “For most of those two decades our answer to growth was a bigger machine,” Meier wrote. “More cores, more memory, faster storage, a new generation of hardware every few years. That worked well enough that we had no particular reason to revisit it.” But the company eventually reached a point at which scaling its infrastructure by adding more cores worsened performance problems. “The database engine itself was the limit,” Meier wrote. “We did the tuning work anyway, and it mattered. Index changes, query rewrites, moving some read workloads off the instance entirely. All of it bought us quarters rather than years. By that point we were tuning to hold steady rather than to grow.” The company eventually devised an architectural fix: decomposing DSDB and sharding the highest-volume data horizontally. “Sharding is an operating model more than a one-time split of a database into N pieces, and it assumes you can add a shard when one gets hot,” Meier explained, before revealing “That assumption is the part we couldn't satisfy on-prem.” “In our own data centers, a new shard is a purchase order. It's rack space, power, network, a hardware lead time measured in months, and a capacity forecast you have to commit to roughly a year ahead of when the load actually shows up,” he wrote. But Docusign has struggled to get the hardware it needed. “Supply chain conditions over the last several years made those lead times both longer and considerably less predictable. So we would have been building an architecture around a promise we couldn't keep: add capacity when you need it,” the engineer lamented. Customer demand was another factor behind Docusign’s cloudy choice. “Our customers increasingly want their data processed and stored inside a specific country rather than a specific region, and that trend shows no sign of reversing,” Meier wrote. “Operating a data center in every country we sell into is not a business we want to be in. Cloud regions make in-country presence a project measured in months instead of years.” The company also wanted to modernize other parts of its stack, including managed data services, Kubernetes, elastic capacity for test environments, plus modern identity and secrets handling. “On-prem, each one means standing up a team and funding it indefinitely to maintain something that isn't our product,” Meier wrote. Cloudy SaaS made more sense. Not automatically cheaper Cost control was an issue, too. “Licensing and managed hosting for the on-prem fleet is real money, and decommissioning those facilities is a meaningful line item,” Meier wrote. “This is the part of cloud migration stories that gets oversold. We did not do this because public cloud is automatically cheaper. It usually isn't, at least not if you move an enterprise application without changing it. The bill goes up.” “What we were paying for was the ability to change the architecture, and most of the savings sit in work we haven't finished.” Docusign decided that rebuilding its application on a different database was a recipe for disaster, but Microsoft’s Azure cloud didn’t have a SKU that met its needs. Microsoft built one just for Docusign, but even that couldn’t do the job. “The IOPS load DSDB was generating had to come down before a failover could be considered safe,” Meier wrote. Docusign therefore split DSDB by using vertical and envelope sharding, and a complex process explained in Meier’s post. His account of the project also reveals a complex two-step migration – first shifting DSDB into Azure and then into the new, sharded, systems. Once DSDB was in Azure, and split into separate databases, Docusign’s team had more to do. “Fifteen years of cross-table join assumptions had to be unwound,” Meier wrote. “Our engineers had written queries that joined envelope data with user data at the SQL level, because both tables had always lived in the same database and joining there was fast. Once those tables moved apart, every one of those joins had to move up into the application layer.” Such fun! Meier said Docusign gave itself the goal of just 15 minutes downtime for each migration. His post doesn’t say if the company hit that target, but he’s promised two sequels to the post – the first of which will cover “the cutover itself … and how five sites went live with zero production rollbacks.” So it seems like the project went well. ®",
+   "date_published": "2026-12-07T07:44:46+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=248518&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764cde56f8",
+   "_first_seen": "2026-12-07T08:11:59+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764cdf3d74": {
+   "title": "Kundendaten erbeutet: Hoster Webgo meldet Cyberangriff mit Datenklau",
+   "url": "https://www.golem.de/news/kundendaten-erbeutet-hoster-webgo-meldet-cyberangriff-mit-datenklau-2612-216064.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216064-612559-612557_rc.jpg\" width=\"416\" height=\"234\" alt=\"216064-612559-612557_rc.jpg\">Unbefugte sind unter anderem an Bank- und Vertragsdaten der Kundschaft von Webgo gelangt. Der Hoster rät zum Passwort-Wechsel. (<a href=\"https://www.golem.de/specials/datenleck/\">Datenleck</a>, <a href=\"https://www.golem.de/specials/cyberwar/\">Cyberwar</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216064&amp;page=1&amp;ts=1796628541\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-07T07:36:01+00:00",
+   "authors": [
+    {
+     "name": "Marc Stöckel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764cdf3d74",
+   "_first_seen": "2026-12-07T08:11:59+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764cd9e2ff": {
+   "title": "heise-Angebot: iX-Workshop: Make.com und n8n – Geschäftsprozesse mit KI-Agenten automatisieren",
+   "url": "https://www.heise.de/news/iX-Workshop-Make-com-und-n8n-Geschaeftsprozesse-mit-KI-Agenten-automatisieren-11546227.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/iX-Workshop-Make-com-und-n8n-Geschaeftsprozesse-mit-KI-Agenten-automatisieren-11546227.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/2/7/5/KI-gestuetzte-Prozessautomatisierung_ticker_1920x1080-b8b83afb7b6cec60.png\" alt=\"stilisierte Roboter stehen an einem Fließband und schweißen Teile zusammen; links oben ein gelber Kreis mit weißer Schrift &quot;iX-Workshop&quot;\"></a></p><p>Lernen Sie, wie Sie mit Make.com und n8n intelligente KI-Agenten für die Automatisierung Ihrer Geschäftsprozesse einsetzen, ohne selbst zu programmieren.</p>",
+   "date_published": "2026-12-07T07:11:10+00:00",
+   "authors": [
+    {
+     "name": "Ilona Krause"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764cd9e2ff",
+   "_first_seen": "2026-12-07T08:11:59+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764cdaae09": {
+   "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+   "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+   "content_html": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. \n \nA specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions are met. \n \nThe flaw, tracked as CVE-2026-145693 (CVSS score: 9.3), affects",
+   "date_published": "2026-12-07T07:03:38+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_Eq9Ew2YqiEzlAQzBjw3HO7SngSnxPAorkq_1QmyCzeZ3hMCAQ-OLRPRfkEBQ2nInb_IBXk58jNLTlW5Pf9r0APVnU2YOMQQcAf9RfGzntBrvf0aNw7fzsH1gSQxgpe41-bjtN1dcrSCugj9iFVICrl5PiGpsgYW0LH7kEyTjIisL9fPxy5IwrsLUjiE/s1600/ms-0day.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764cdaae09",
+   "_first_seen": "2026-12-07T08:11:59+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764cdaadff": {
+   "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+   "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+   "content_html": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. \n \nThe vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authentication. \n \nAt a high level, the issue allows authorization rules on the API to be bypassed,",
+   "date_published": "2026-12-07T07:03:38+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEOYtA9hgpCmluUuNpVZ1BvJGwDA-6RvMxtB9yUlKuFOVFkESHPVODpLSzMc0fGdKn8jO_xLj9s2xEesqlboju6QJoEohooEYPa-XUMLxYKCc11cAcF7NI19mtmIgjvGvwZiKT632uTbWMoDAOS14dYWjyMR_f20yawooClO456GvIuxYFSKZphr3pfIiH/s1600/apache-submarine.png"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764cdaadff",
+   "_first_seen": "2026-12-07T08:11:59+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764cdad971": {
+   "title": "Social-Media-Verbot: Meta hat in Australien 1,5 Millionen Konten gesperrt",
+   "url": "https://www.heise.de/news/Social-Media-Verbot-Meta-hat-in-Australien-1-5-Millionen-Konten-gesperrt-11551110.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Social-Media-Verbot-Meta-hat-in-Australien-1-5-Millionen-Konten-gesperrt-11551110.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/7/4/3/shutterstock_529918606-bf8d86faa8ef4a52.jpeg\" alt=\"Ein Smartphone mit geöffneter Social-Media-App auf einer dunklen Oberfläche.\"></a></p><p>Bei Meta in Australien gewinnt der Kampf gegen Konten von Minderjährigen auch dank KI an Fahrt: Die Zahl gesperrter Konten hat sich seit Ende Juni verdoppelt.</p>",
+   "date_published": "2026-12-07T07:01:59+00:00",
+   "authors": [
+    {
+     "name": "Martin Holland"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764cdad971",
+   "_first_seen": "2026-12-07T08:11:59+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764cdb2b8b": {
+   "title": "165 Server abgeschaltet: Razzia gegen illegales Pay-TV-Netzwerk mit Millioneneinnahmen",
+   "url": "https://www.golem.de/news/165-server-abgeschaltet-razzia-gegen-illegales-pay-tv-netzwerk-mit-millioneneinnahmen-2612-216063.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216063-612555-612553_rc.jpg\" width=\"416\" height=\"234\" alt=\"216063-612555-612553_rc.jpg\">Eine Gruppe soll mehrere Jahre lang illegal Pay-TV-Inhalte weiterverbreitet und damit schätzungsweise 28 Millionen Euro eingenommen haben. (<a href=\"https://www.golem.de/specials/streaming/\">Streaming</a>, <a href=\"https://www.golem.de/specials/politik-recht/\">Politik</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216063&amp;page=1&amp;ts=1796626561\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-07T06:58:54+00:00",
+   "authors": [
+    {
+     "name": "Ingo Pakalski"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764cdb2b8b",
+   "_first_seen": "2026-12-07T08:11:59+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764cc4d0a3": {
+   "title": "Sparkassenkarten in Google Pay: So muss das!",
+   "url": "https://www.heise.de/meinung/Sparkassenkarten-in-Google-Pay-So-muss-das-11550942.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/meinung/Sparkassenkarten-in-Google-Pay-So-muss-das-11550942.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/6/5/9/shutterstock_1609690723_overlay_kommentar-a764a19e442fe9db.jpeg\" alt=\"Eine Person hält ein Bezahlterminal am Handgelenk\"></a></p><p>Sparkassenkunden mit Android-Geräten können nun endlich mittels Google Pay zahlen, auch mit Smartwatch. Das Ende von viel Frust, findet Dirk Knop.</p>",
+   "date_published": "2026-12-07T06:42:30+00:00",
+   "authors": [
+    {
+     "name": "Dirk Knop"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764cc4d0a3",
+   "_first_seen": "2026-12-07T08:11:59+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764cc5c633": {
+   "title": "heise+ | ESP32 als Transceiver für zahlreiche Funktechniken einsetzen",
+   "url": "https://www.heise.de/ratgeber/ESP32-als-Transceiver-fuer-zahlreiche-Funktechniken-einsetzen-11536314.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/ratgeber/ESP32-als-Transceiver-fuer-zahlreiche-Funktechniken-einsetzen-11536314.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/7/2/5/8/aufmacher_esp_niwe_Kopie-40901fd56cccae0e.png\" alt=\",\"></a></p><p>Der in fast allen ESP32 eingebaute 2,4-GHz-Sender und -Empfänger kann für zahlreiche Funktechniken eingesetzt werden – bis hin zum DECT-Monitor für zu Hause.</p>",
+   "date_published": "2026-12-07T06:32:38+00:00",
+   "authors": [
+    {
+     "name": "Daniel Bachfeld"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764cc5c633",
+   "_first_seen": "2026-12-07T08:11:59+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764cc6d254": {
+   "title": "KI und Kryptografie: OpenAI und Anthropic äußern sich – nebulös",
+   "url": "https://www.heise.de/news/KI-und-Kryptografie-OpenAI-und-Anthropic-aeussern-sich-nebuloes-11551086.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/KI-und-Kryptografie-OpenAI-und-Anthropic-aeussern-sich-nebuloes-11551086.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/7/3/1/shutterstock_1873734748-cebe7ed9c849b558.jpeg\" alt=\"Ein leuchtendes Schlüsselloch über einem Feld aus Nullen und Einsen mit vertikalen Lichtstreifen.\"></a></p><p>Nach Spekulationen über angeblich von KI-Technik gefundene Schwächen der Verschlüsselung haben sich OpenAI und Anthropic geäußert. Klarer wird dadurch nichts.</p>",
+   "date_published": "2026-12-07T06:22:03+00:00",
+   "authors": [
+    {
+     "name": "Martin Holland"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764cc6d254",
+   "_first_seen": "2026-12-07T08:11:59+00:00"
   }
  }
 }
