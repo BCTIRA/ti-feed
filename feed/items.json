@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-07T20:27:37+00:00",
+ "updated": "2026-12-07T21:30:04+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-07T11:37:29+00:00",
-  "newest": "2026-12-07T20:05:16+00:00",
-  "new_items": 11
+  "oldest": "2026-12-07T12:01:00+00:00",
+  "newest": "2026-12-07T20:57:59+00:00",
+  "new_items": 4
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764ef9fbd4": {
@@ -7472,6 +7472,62 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76433b3050",
    "_first_seen": "2026-12-07T20:27:37+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764337261c": {
+   "title": "Under pressure from Australia, Meta says it has removed 1.5 million under-16 accounts",
+   "url": "https://therecord.media/australia-under-16-social-media-ban-meta",
+   "content_html": "A year into Australia's trailblazing ban of social media usage by children under 16, Meta says it's blocked more than a million accounts.",
+   "date_published": "2026-12-07T20:57:59+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/instagram_facebook_pexels_jibarofoto_2643f71ef2.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764337261c",
+   "_first_seen": "2026-12-07T21:30:04+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643306269": {
+   "title": "Fujitsu's new LLM architecture promises 10x speedup for context-heavy tasks",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/07/fujitsus-new-llm-architecture-promises-10x-speedup-for-context-heavy-tasks/5315120",
+   "content_html": "A new architecture for LLMs from Fujitsu promises to boost AI performance by 10x. Kozuchi Parallel Hierarchical Operation for Top-down Networks, or PHOTON for short, was unveiled alongside a new enterprise-focused model last week. PHOTON organizes the key value caches — which you can think of as the model's short term memory — hierarchically. From what we understand, it works a bit like a library card catalog where books are organized by fiction and non-fiction, topic, then by shelf, and finally the book itself. So, instead of having to read the entirety of the model's context each time a token is generated, PHOTON retrieves the key values the model actually needs. Cutting down on the amount of KV cache retrieved has a couple of benefits. It reduces data movement, which means less data that needs to be crunched by the GPUs. \"When applied to system development work, the technology can reduce a workload that previously required ten GPU servers to a single server,\" the company wrote in a press release last week. Alternatively, using the same hardware, Fujitsu says that it can achieve a 10-fold speedup, though there is one important caveat worth noting. Because PHOTON makes KV cache retrieval more efficient, its benefits are largely limited to large context workloads. \"Under conditions involving parallel processing of long texts of approximately one million tokens after converting advanced transformer-based models, inference throughput improved to approximately 10 times the pre-conversion baseline,\" the company explained. Until recently, this would have limited PHOTON's practicality to use cases like document search or retrieval augmented generation. But with the rise of agentic coding assistants like Claude Code, large contexts are now a necessity. In testing, Fujitsu claims that Poolside's Laguna S 2.1 and Thinking Machines Lab's Inkling 2 Small achieve between 9.3x and 11.4x higher throughput over baseline using the same hardware. More importantly, Fujitsu claims the technology can be applied to any open-weight transformer-based model, with comparable accuracy demonstrated in its evaluations. With that said, PHOTON is still in its infancy. Fujitsu says that it is working with customers on proof-of-concept trials involving both PHOTON and its LLM orchestrator, which routes requests to different LLMs based on the task. Fujitsu unveiled PHOTON alongside a new enterprise-focused LLM based on the tech. Kozuchi PHOTON 35B A3B was built from scratch to use the architecture. And as its name suggests, it's a small-to-medium-sized model with 35 billion total parameters, three billion of which are activated for each token generated. If Fujitsu is to be believed, the model delivers performance on par with Google's Gemma 4 26B A4B across a suite of 26 benchmarks. Unfortunately for anyone interested in taking it for a spin, the model, like the PHOTON architecture it's based on, is still in the PoC phase. ®",
+   "date_published": "2026-12-07T20:45:29+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=257169&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643306269",
+   "_first_seen": "2026-12-07T21:30:04+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643306f6d": {
+   "title": "New York Times übernimmt Letterboxd für 330 Millionen US-Dollar",
+   "url": "https://www.heise.de/news/New-York-Times-uebernimmt-Letterboxd-fuer-330-Millionen-US-Dollar-11552302.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/New-York-Times-uebernimmt-Letterboxd-fuer-330-Millionen-US-Dollar-11552302.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/3/5/3/Nytimes_hq-e9fcca1578fcc1ab.jpeg\" alt=\"HQ der New York Times\"></a></p><p>Die New York Times baut ihr Lifestyle-Angebot weiter aus und übernimmt die Film-Plattform Letterboxd. Die soll eigenständig und weiter kostenlos bleiben.</p>",
+   "date_published": "2026-12-07T20:45:00+00:00",
+   "authors": [
+    {
+     "name": "Andreas Knobloch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643306f6d",
+   "_first_seen": "2026-12-07T21:30:04+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764331e7ae": {
+   "title": "LG Energy Solution cyberattack disrupts global production",
+   "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/07/LG.jpg\" alt=\"LG.jpg\"></p>LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]",
+   "date_published": "2026-12-07T20:31:18+00:00",
+   "authors": [
+    {
+     "name": "Bill Toulas"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764331e7ae",
+   "_first_seen": "2026-12-07T21:30:04+00:00"
   }
  }
 }
