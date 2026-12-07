@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-07T16:41:24+00:00",
+ "updated": "2026-12-07T17:45:51+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-07T09:46:38+00:00",
-  "newest": "2026-12-07T16:37:39+00:00",
-  "new_items": 10
+  "oldest": "2026-12-07T10:36:57+00:00",
+  "newest": "2026-12-07T17:39:43+00:00",
+  "new_items": 9
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764ef9fbd4": {
@@ -7066,6 +7066,132 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76431f0606",
    "_first_seen": "2026-12-07T16:41:24+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76432e2a9f": {
+   "title": "RedWire: a new group that has been hitting health systems",
+   "url": "https://databreaches.net/2026/12/07/redwire-a-new-group-that-has-been-hitting-health-systems/",
+   "content_html": "RedWire is a new group that emerged this month. Although we have no idea how many victims may have paid them, we can see that they hit at least five entities in the U.S. healthcare sector. Data from three of the five have already been leaked. But what is RedWire doing, and how are they...",
+   "date_published": "2026-12-07T17:39:43+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76432e2a9f",
+   "_first_seen": "2026-12-07T17:45:51+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643294199": {
+   "title": "Mac-Netzwerkwächter Little Snitch 7: Update mit KI",
+   "url": "https://www.heise.de/news/Mac-Netzwerkwaechter-Little-Snitch-7-Update-mit-KI-11551719.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Mac-Netzwerkwaechter-Little-Snitch-7-Update-mit-KI-11551719.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/0/5/5/Screenshot_2026-12-07_at_13.03.32-d0ea92029618fec4.png\" alt=\"Little Snitch 7 mit „Research Assistant“\"></a></p><p>Objective Development aus Österreich hat seiner Application-Firewall neue Funktionen verpasst. Nutzer erhalten mehr Überblick – auch dank KI-Analysen.</p>",
+   "date_published": "2026-12-07T17:18:15+00:00",
+   "authors": [
+    {
+     "name": "Ben Schwan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643294199",
+   "_first_seen": "2026-12-07T17:45:51+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76432a6f30": {
+   "title": "RustScan – Fast Port Scanner That Hands Open Ports to Nmap",
+   "url": "https://www.darknet.org.uk/2026/12/rustscan-fast-port-scanner-nmap/",
+   "content_html": "<p><img src=\"https://www.darknet.org.uk/wp-content/uploads/2026/12/rustscan-fast-port-scanner.webp\" alt=\"rustscan-fast-port-scanner.webp\"></p>Install RustScan 2.4.1, scan all 65,535 ports, hand the open ones to Nmap, tune -b and --ulimit, and avoid the config file that silently overrides your flags.",
+   "date_published": "2026-12-07T17:10:33+00:00",
+   "authors": [
+    {
+     "name": "Darknet"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76432a6f30",
+   "_first_seen": "2026-12-07T17:45:51+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76432a8767": {
+   "title": "(g+) KI am Handgelenk: Apple und Amazon wollen, dass wir nichts mehr vergessen. Ob das eine gute Idee ist?",
+   "url": "https://www.golem.de/news/ki-am-handgelenk-apple-und-amazon-wollen-dass-wir-nichts-mehr-vergessen-ob-das-eine-gute-idee-ist-2612-216097.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216097-612713-612711_rc.jpg\" width=\"416\" height=\"234\" alt=\"216097-612713-612711_rc.jpg\">Einen Monat lang testeten zwei Reporter der New York Times die mithörenden KI-Geräte von Apple und Amazon. Zum großen Missfallen ihrer Mitmenschen. Von Brian X. Chen und Kalley Huang (<a href=\"https://www.golem.de/specials/ki/\">KI</a>, <a href=\"https://www.golem.de/specials/apple/\">Apple</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216097&amp;page=1&amp;ts=1796662802\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-07T17:09:56+00:00",
+   "authors": [
+    {
+     "name": "Brian X. Chen"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76432a8767",
+   "_first_seen": "2026-12-07T17:45:51+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76432aa758": {
+   "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+   "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+   "content_html": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week's security news. \n \nWhat's worth paying attention to is how little some of these attacks need from the victim. Even the software we use to get",
+   "date_published": "2026-12-07T17:09:06+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh242AdwWgCyamvgzeWG8k3Zhyphenhyphen7HU2BurN41I7C9TJiPyMLqlZFIo86vy-zNkYl_pFmctSaVnYrTKRmDCFFabXIIzcT3ViYU08YIrn_kySpatDIw9vF5bTwtXx48ziLoOsi-YOAN53p3EXGxNAZB7M26mlyvucQ3ye_3DpXhUniLh2UfeQ-owQ4w91DaazP/s1600/cyberrecap.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76432aa758",
+   "_first_seen": "2026-12-07T17:45:51+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76432ac3bd": {
+   "title": "Exchange gets another emergency workaround as attackers exploit unpatched flaw",
+   "url": "https://www.theregister.com/on-prem/2026/12/07/exchange-gets-another-emergency-workaround-as-attackers-exploit-unpatched-flaw/5314998",
+   "content_html": "Attackers are exploiting a cross-site scripting vulnerability in Exchange Server that can let them read or send email through a victim's Outlook on the web session. Tracked as CVE-2026-145693, the critical flaw affects Exchange Server Subscription Edition (SE) at every update level. An emergency mitigation is available, but there's no permanent patch yet. The attack starts with a specially crafted email. Opening it in Outlook on the web can allow malicious JavaScript to run in the user's session, although Microsoft says unspecified additional interaction conditions must also be met. The good news is that there is a mitigation available as part of the Exchange Emergency Mitigation (EM) Service, and it's the same mitigation used for CVE-2026-42897. The bad news is that the same side effects apply – OWA Print Calendar functionality won't work (you'll need to screenshot or use the Outlook Desktop client). Also, inline images might not work – the workaround is to use the Desktop client or send them as attachments. Published calendars may also return HTTP 500 errors, while the OWACalendar.Proxy health check may report an unhealthy state. Automatic application requires the EM Service to be enabled and servers updated to June 2026 or later. Admins should verify protection using Exchange Health Checker; those unable to use the service can apply it with the Exchange on-premises Mitigation Tool (EOMT). Exchange Server 2016 and 2019 are out of support and, in Microsoft's words, \"should be considered permanently vulnerable.\" The July update guidance advised admins to remove the earlier mitigation after installing the security updates. Now the same protection is being re-enabled for another flaw. The mitigation won't protect OWA sessions accessed through Internet Explorer or Edge's Internet Explorer mode. Exchange Online is not affected, although that has had its own problems recently. Microsoft hasn't given a release date for the permanent patch. ®",
+   "date_published": "2026-12-07T17:08:23+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=254769&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76432ac3bd",
+   "_first_seen": "2026-12-07T17:45:51+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76432aeac6": {
+   "title": "Neues Tool: Textverschleierung gegen KI-Scraping",
+   "url": "https://www.heise.de/news/Neues-Tool-Textverschleierung-gegen-KI-Scraping-11551867.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Neues-Tool-Textverschleierung-gegen-KI-Scraping-11551867.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/1/2/9/shutterstock_2396039939-2c8633721ac3d1f4.jpeg\" alt=\"Verzerrte und unscharfe Zeilen von Code auf einem Computerbildschirm\"></a></p><p>Eine Browser-Erweiterung will Texte vor dem Auslesen durch KI schützen: Für Menschen bleibt der Text lesbar, für scrapende KIs wird er unbrauchbar.</p>",
+   "date_published": "2026-12-07T17:07:25+00:00",
+   "authors": [
+    {
+     "name": "Carolin Riethmüller"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76432aeac6",
+   "_first_seen": "2026-12-07T17:45:51+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76431432e2": {
+   "title": "Kinderschutz-Vergleich: Trump-Regierung will Triumphbogen mit Tiktok-Geld bezahlen",
+   "url": "https://www.golem.de/news/kinderschutz-vergleich-trump-regierung-will-triumphbogen-mit-tiktok-geld-bezahlen-2612-216099.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216099-612702-612700_rc.jpg\" width=\"416\" height=\"234\" alt=\"216099-612702-612700_rc.jpg\">Die US-Regierung erwägt, 300 Millionen Dollar aus einem Vergleich mit Tiktok für Trumps Triumphbogen und andere Bauprojekte in Washington zu nutzen. (<a href=\"https://www.golem.de/specials/tiktok/\">Tiktok</a>, <a href=\"https://www.golem.de/specials/datenschutz/\">Datenschutz</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216099&amp;page=1&amp;ts=1796662682\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-07T16:59:10+00:00",
+   "authors": [
+    {
+     "name": "Michael Linden"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76431432e2",
+   "_first_seen": "2026-12-07T17:45:51+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764315f04e": {
+   "title": "G.Skill: Downloads schleusten eine Woche lang Backdoor-Trojaner ein",
+   "url": "https://www.heise.de/news/G-Skill-Downloads-schleusten-eine-Woche-lang-Backdoor-Trojaner-ein-11552157.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/G-Skill-Downloads-schleusten-eine-Woche-lang-Backdoor-Trojaner-ein-11552157.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/2/8/0/01-trident-z5-rgb-apex-6b765ac1ec25e187.jpeg\" alt=\"Arbeitsspeicher auf einem Mainboard\"></a></p><p>Angreifer haben die Download-Links beim RAM- und Peripherie-Hersteller G.Skill ausgetauscht. PCs sind gefährdet.</p>",
+   "date_published": "2026-12-07T16:47:43+00:00",
+   "authors": [
+    {
+     "name": "Mark Mantel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764315f04e",
+   "_first_seen": "2026-12-07T17:45:51+00:00"
   }
  }
 }
