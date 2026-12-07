@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-07T02:11:31+00:00",
+ "updated": "2026-12-07T03:29:36+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-05T05:45:28+00:00",
-  "newest": "2026-12-07T02:03:01+00:00",
-  "new_items": 2
+  "oldest": "2026-12-05T05:55:49+00:00",
+  "newest": "2026-12-07T02:17:28+00:00",
+  "new_items": 1
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764ef9fbd4": {
@@ -5151,6 +5151,19 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764cbe1304",
    "_first_seen": "2026-12-07T02:11:31+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764cb3215c": {
+   "title": "DeepSeek Could Limit Its Most Powerful Models, Citing Cyberattacks",
+   "url": "https://databreaches.net/2026/12/06/deepseek-could-limit-its-most-powerful-models-citing-cyberattacks/",
+   "content_html": "Elias Schisgall reports: DeepSeek said it may not release its most advanced artificial intelligence models as open-weight, citing cyber offenses, chemical or biological risks, harmful manipulation, and loss of control. The Chinese AI company outlined its policies around AI risk in a report released this month, saying that if the risks of its most powerful...",
+   "date_published": "2026-12-07T02:17:28+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764cb3215c",
+   "_first_seen": "2026-12-07T03:29:36+00:00"
   }
  }
 }
