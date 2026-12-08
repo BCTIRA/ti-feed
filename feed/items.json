@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-08T20:48:16+00:00",
+ "updated": "2026-12-08T21:44:29+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-08T13:03:49+00:00",
-  "newest": "2026-12-08T20:46:49+00:00",
-  "new_items": 3
+  "oldest": "2026-12-08T13:43:27+00:00",
+  "newest": "2026-12-08T21:44:13+00:00",
+  "new_items": 10
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764d4e5a95": {
@@ -904,65 +904,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764d1093d6",
-   "_first_seen": "2026-12-04T09:13:22+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d112fc3": {
-   "title": "American Bar Association battles AI-powered cyberattack",
-   "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/03/aba-attack.jpg\" alt=\"aba-attack.jpg\"></p>The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]",
-   "date_published": "2026-12-03T21:39:12+00:00",
-   "authors": [
-    {
-     "name": "Lawrence Abrams"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d112fc3",
-   "_first_seen": "2026-12-04T09:13:22+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d11fa22": {
-   "title": "HHS’ Office for Civil Rights Settles Ransomware Investigation of Electrostim Medical Services, Inc.",
-   "url": "https://databreaches.net/2026/12/03/hhs-office-for-civil-rights-settles-ransomware-investigation-of-electrostim-medical-services-inc/",
-   "content_html": "NOTE: This settlement marks OCR’s 23rd ransomware enforcement action. The enforcement action is based solely on the entity’s failure to conduct an accurate and thorough risk analysis. The resolution agreement does not mention whether the data were ever leaked by AlphV (aka BlackCat) or whether there was any reported and concrete harm or injury to...",
-   "date_published": "2026-12-03T21:32:15+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d11fa22",
-   "_first_seen": "2026-12-04T09:13:22+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d13862f": {
-   "title": "What We Missed: 1Password Breached Via GitHub Account",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
-   "content_html": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a series of high-profile breaches against US government networks.",
-   "date_published": "2026-12-03T21:18:23+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt19d196d95deb3a21/6b11e8a2d745ef3997767537/databreach-Just_Super-Getty-1472024368.jpg?width=1600&amp;quality=80&amp;disable=upscale"
-    }
-   ],
-   "authors": [
-    {
-     "name": "Rob Wright"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d13862f",
-   "_first_seen": "2026-12-04T09:13:22+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d1c957b": {
-   "title": "Critical vBulletin flaw lets attackers run commands without logging in",
-   "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/07/28/vbulletin.jpg\" alt=\"vbulletin.jpg\"></p>A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]",
-   "date_published": "2026-12-03T21:08:51+00:00",
-   "authors": [
-    {
-     "name": "Bill Toulas"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d1c957b",
    "_first_seen": "2026-12-04T09:13:22+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e764d618cc7": {
@@ -9650,6 +9591,151 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7643d7ce01",
    "_first_seen": "2026-12-08T20:48:16+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643ec630d": {
+   "title": "UK unveils rules to ban children under 16 from social media starting in May",
+   "url": "https://therecord.media/uk-unveils-rules-to-ban-children-under-16-from-social-media",
+   "content_html": "The newly submitted regulations are the result of months of work by the UK executive branch, which announced it was drawing up a proposal in June.",
+   "date_published": "2026-12-08T21:44:13+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/UK_parliament_ae050d0d4e.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643ec630d",
+   "_first_seen": "2026-12-08T21:44:29+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643ec7062": {
+   "title": "Deutscher Entwicklerpreis: „Anno 117“ ist das beste deutsche Spiel 2026",
+   "url": "https://www.heise.de/news/Deutscher-Entwicklerpreis-Anno-117-ist-das-beste-deutsche-Spiel-2026-11552542.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Deutscher-Entwicklerpreis-Anno-117-ist-das-beste-deutsche-Spiel-2026-11552542.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/4/7/4/ss_f18d3a7766264b7d2ad21e010852ada799db943c.1920x1080-0fc795c4bd450e0c.jpeg\" alt=\"Screenshot aus Anno 117\"></a></p><p>„Anno 117: Pax Romana“ von Ubisoft Mainz ist das beste deutsche Spiel 2026. Drei Preise gingen an den Berliner Solo-Entwickler Friedemann Allmenröder.</p>",
+   "date_published": "2026-12-08T21:43:42+00:00",
+   "authors": [
+    {
+     "name": "Daniel Herbig"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643ec7062",
+   "_first_seen": "2026-12-08T21:44:29+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643ec7061": {
+   "title": "KI an Hochschulen: Viele Regeln, kaum Studiengänge",
+   "url": "https://www.heise.de/news/KI-an-Hochschulen-Viele-Regeln-kaum-Studiengaenge-11553883.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/KI-an-Hochschulen-Viele-Regeln-kaum-Studiengaenge-11553883.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/1/5/9/shutterstock_2672608397-c4ceebb79a37f62c.jpeg\" alt=\"Reihen von Büchern in einer Bibliothek\"></a></p><p>Forscher haben den KI-Einsatz an 108 deutschen Hochschulen untersucht: Leitlinien sind verbreitet, doch es fehlen oft Strategien, Spitzenposten und KI-Kurse.</p>",
+   "date_published": "2026-12-08T21:43:42+00:00",
+   "authors": [
+    {
+     "name": "Stefan Krempl"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643ec7061",
+   "_first_seen": "2026-12-08T21:44:29+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643ec7060": {
+   "title": "Milliardenkauf gescheitert: Kanadische Ureinwohner wollten Netzbetreiber",
+   "url": "https://www.heise.de/hintergrund/Gescheitert-Kanadische-Indigene-wollten-Netzbetreiber-kaufen-11552857.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Gescheitert-Kanadische-Indigene-wollten-Netzbetreiber-kaufen-11552857.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/6/3/7/PXL_20210726_013039474-c046fe1398b53d3f.jpeg\" alt=\"Große Satellitenschüssel mit Aufschrift Northwestel in einer Wiese\"></a></p><p>Northwestel sollte der weltweit größte Netzbetreiber im Eigentum Indigener werden. Auf die freudige Ankündigung folgten zwei Jahre ohrenbetäubendes Schweigen.</p>",
+   "date_published": "2026-12-08T21:43:42+00:00",
+   "authors": [
+    {
+     "name": "Daniel AJ Sokolov"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643ec7060",
+   "_first_seen": "2026-12-08T21:44:29+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643ec7887": {
+   "title": "Deutscher Entwicklerpreis 2026: »Anno 117« als bestes deutsches Spiel ausgezeichnet",
+   "url": "https://www.spiegel.de/netzwelt/games/deutscher-entwicklerpreis-2026-anno-117-als-bestes-deutsches-spiel-ausgezeichnet-a-3ba24a6b-2c60-402d-a9e6-66212cb2b758#ref=rss",
+   "content_html": "Mit Aufbaustrategie im Römischen Reich gewinnt Ubisoft Mainz beim Deutschen Entwicklerpreises. Die meisten Auszeichnungen aber sahnt ein Ex-Praktikant genau dieses Studios ab.",
+   "date_published": "2026-12-08T21:43:25+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/5ebc8b1e-c578-476b-8d06-73609766a5b8_w520_r2.08_fpx48.57_fpy46.99.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643ec7887",
+   "_first_seen": "2026-12-08T21:44:29+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643ec9d5d": {
+   "title": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months",
+   "url": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
+   "content_html": "A sprawling Mops Stealer campaign spent months building up fake GitHub activity before unleashing more than 3,500 malicious repositories in less than a day.",
+   "date_published": "2026-12-08T21:42:04+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt8d9929efddb02cbd/6b186367ac89dc0975a2cd06/info_stealer_man_in_mask-Diy13-GettyImages-1494969238.jpg?width=1600&amp;quality=80&amp;disable=upscale"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Alexander Culafi"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643ec9d5d",
+   "_first_seen": "2026-12-08T21:44:29+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643ed3338": {
+   "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+   "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+   "content_html": "LibreOffice, a well-regarded FOSS productivity suite, has seen its popularity and donations surge as digital sovereignty gains momentum. \"The slow but steady growth in downloads and donations, which had been ongoing for years, experienced a surge that was in some ways unexpected, yet in others entirely consistent with the rising interest in open-source software, open standards and digital sovereignty sparked by the global geopolitical landscape,\" said Italo Vignoli, a founding member of The Document Foundation and the LibreOffice project, in a blog post. \"Forty years of mistakes – which left total control over the Western world’s digital infrastructure in the hands of a few US-based companies – have all come to light at once, leading an ever-wider audience to realize that those wrong choices could be rectified by moving in the very direction we have been consistently advocating for almost thirty years.\" Vignoli said that downloads of LibreOffice, which were close to 4 million per month in July and August, reached 4.5 million in September, 5.5 million in October, and nearly 6 million in November. That amounts to quarter-on-quarter growth of more than 45 percent if you compare the June-August quarter to September-November. Shortly after Trump's second administration took over in 2025, Europeans recognized that dependence on US technology companies could pose problems. That summer, Eurocrats announced an International Digital Strategy to address data sovereignty concerns. Since then, US sabre rattling, tariff threats, political bluster, and military action have accelerated efforts by Europe and other international buyers of American technology services to look for reliable, local alternatives. In June 2026, the European Commission adopted a Tech Sovereignty package containing specific legislative proposals to promote some measure of EU technical autonomy. And as if to highlight Europe's need to stand on its own digital platform, the US government later that month insisted on applying export controls to Anthropic's Mythos and Fable models. Against this backdrop, it's perhaps not surprising that demand for LibreOffice is surging. The productivity software has been adopted by the Austrian Armed Forces (ÖBH), the German state of Schleswig-Holstein, MIMO (France’s inter-ministerial working group on free software), and government agencies in Spain and Italy, among others. The challenge for LibreOffice remains the same as it has ever been: the fractious nature of the FOSS community and its tendency to stab itself with forks. ®",
+   "date_published": "2026-12-08T21:36:32+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=233237&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643ed3338",
+   "_first_seen": "2026-12-08T21:44:29+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643ed3336": {
+   "title": "DoJ adds Megaspeed associate to Supermicro chip smuggling case",
+   "url": "https://www.theregister.com/legal/2026/12/08/doj-adds-megaspeed-associate-to-supermicro-chip-smuggling-case/5315388",
+   "content_html": "Department of Justice prosecutors who initially charged three people, including a Supermicro cofounder, with conspiring to smuggle Nvidia GPU-equipped servers to China have now charged a fourth person linked to Megaspeed. The superseding indictment, unsealed today by the DoJ, adds Shuwei “Sam” Shao to the list of defendants. Shao, a Chinese citizen, has not been apprehended. Prosecutors allege Shao, an entrepreneur who owns and operates several companies, worked on behalf of Megaspeed to facilitate the illegal export of controlled chips to China. Shao, the DoJ alleges, worked hand-in-hand with Supermicro cofounder Yih-Shyan \"Wally\" Liaw and Ruei-Tsang \"Steven\" Chang, a former general manager in Supermicro's Taiwan office, to circumvent US export controls in violation of the Export Control Reform Act (ECRA). “Shao financed the procurement of servers with Nvidia GPUs for Megaspeed and its customers and coordinated their onward shipment to China,” the DoJ charged, adding that Shao and Liaw met in 2025. The pair allegedly began conspiring to export Supermicro servers equipped with Nvidia chips shortly afterward. Liaw and Shao continued communicating throughout 2025, the DoJ alleges, discussing Shao's interactions with a former Megaspeed executive identified in the indictment as \"Owner-1.\" In one text message, Liaw asked Shao for \"a picture of the beautiful boss.\" One former Megaspeed executive who might fit that description is Alice Huang, a suspected Chinese intelligence asset and Jensen Huang's affair partner. The indictment does not identify her by name or accuse her of wrongdoing. As Reg readers likely recall, Alice Huang is at the heart of Nvidia CEO Jensen Huang’s brief departure from his role heading the chip company he cofounded. Jensen Huang’s affair with Alice Huang has exposed him to criticism from around the US government, with some calling him and Nvidia potential national security threats. Both Nvidia and Supermicro imposed restrictions on dealings with Megaspeed, but the DoJ alleges Liaw continued to procure servers for Megaspeed despite Supermicro's restrictions. According to the DoJ, Supermicro placed a compliance hold on dealings with Megaspeed in late February 2025. Despite that, “Liaw continued to work with Shao to procure servers from the U.S. Manufacturer on behalf of Megaspeed and its customers in China.” With Shao’s addition to the case, which was originally filed in March, Liaw, Chang, and Shao each face one count of conspiring to violate the ECRA, one count of conspiring to smuggle goods out of the US, and one count of conspiring to defraud the US. If convicted on all three counts, each faces up to 30 years in prison. Liaw has been apprehended, while Chang and Shao remain fugitives. ®",
+   "date_published": "2026-12-08T21:36:32+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5315404&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643ed3336",
+   "_first_seen": "2026-12-08T21:44:29+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643e8851e": {
+   "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
+   "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/09/03/wordpress.jpg\" alt=\"wordpress.jpg\"></p>A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]",
+   "date_published": "2026-12-08T21:05:21+00:00",
+   "authors": [
+    {
+     "name": "Bill Toulas"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643e8851e",
+   "_first_seen": "2026-12-08T21:44:29+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643e9790d": {
+   "title": "Microsoft December Patch Tuesday covers 1,329 vulnerabilities, including two under active exploitation",
+   "url": "https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/",
+   "content_html": "<p>Microsoft’s December Patch Tuesday addresses 1,329 vulnerabilities across its product lines, including two that the company says show signs of active exploitation, according to its Security Response Center.</p> \n \n \n \n<p><a href=\"https://msrc.microsoft.com/update-guide/releaseNote/2026-Dec\">The release</a> also fixes two vulnerabilities that were publicly known before the patch cycle. Windows accounts for the largest share, with 811 of the 1,329 vulnerabilities addressed through 37 distinct updates. Office follows with 220, SQL Server with 104 and developer tools with 78.</p> \n \n \n \n<p>The exploitation cases involve Azure API Management and Exchange Server.</p> \n \n \n \n<p>CVE-2026-139934 is an elevation-of-privilege flaw in Azure API Management; CVE-2026-145693 is a spoofing vulnerability in Exchange Server. The release notes do not describe who exploited the flaws, against whom, or by what methods, only that exploitation was detected.</p> \n \n \n \n<p>The publicly known flaws are CVE-2026-135312, an elevation-of-privilege vulnerability in Windows Narrator, and CVE-2026-20961, a similar flaw in Microsoft Entra Connect. Entra Connect synchronizes on-premises directories with Microsoft’s cloud identity platform, a position that places identity infrastructure among this month’s affected components.</p> \n \n \n \n<p>Jack Bicer, director of vulnerability research at Action1, said CVE-2026-20961 “turns on-premises account rights into cloud admin control.”</p> \n \n \n \n<p>“The flaw sits in hard matching, the process that links an on-premises Active Directory account to a cloud account,” Bicer said. “An attacker who can edit an unsynced account and delete a synced one can steer the match. Their account then takes over a privileged cloud identity, a trick called Syncjacking. This is a privilege escalation step that bridges the on-premises network and the cloud tenant. The attacker needs high privileges, but needs no help from a user. A successful attack could give full administrator control of Entra ID. From there, an attacker could create backdoor accounts, read sensitive data, change security settings, and lock out real admins.”</p> \n \n \n \n<p>“The vulnerability was publicly disclosed before a patch became available, but there is no known exploitation to date,” he said.</p> \n \n \n \n<p>The release also fixes CVE-2026-142748, a critical remote code execution flaw in .NET Framework that Microsoft scores 9.8 out of 10.</p> \n \n \n \n<p>Found by Adam Kues of <a href=\"https://www.slcyber.io/research/nemesiis\">Searchlight Cyber’s research team</a>, the vulnerability affects Microsoft’s IIS web server together with ASP.NET Framework, allowing an unauthenticated attacker to execute code with a single HTTP request. Searchlight Cyber said the flaw is logic-based rather than a memory corruption bug, that it confirmed the issue on a fresh Windows installation with default settings unchanged, and that IIS instances running ASP.NET Framework are vulnerable from Windows Server 2012 through 2025. Searchlight Cyber and OpenAI, whose models assisted the research, said it will withhold its detailed technical writeup for now and shared mitigation options with Cloudflare and Akamai.</p> \n \n \n \n<p>Searchlight also released a video that further explains how the exploit works.</p> \n \n \n \n<figure><div> \n<div><div><iframe allowfullscreen=\"allowfullscreen\" title=\"NemesIIS: Pre-Authentication Remote Code Execution in Microsoft IIS and ASP.NET Framework\" width=\"500\" height=\"375\" src=\"https://www.youtube.com/embed/N_KuZiHbZE8?feature=oembed\" frameborder=\"0\"></iframe></div></div> \n</div></figure> \n \n \n \n<p>This month’s county month brings the 2026 annual Microsoft vulnerability total to 6,861, up more than 439% from 2025.</p> \n \n \n \n<p>“The record number of vulnerabilities Microsoft has disclosed this year, combined with the latest outages from Microsoft and other companies, shows how risky our dependence on a small number of companies for critical services has become,” said Andrew Grotto, a research scholar at Stanford University’s Center for International Security and Cooperation and former director for cybersecurity policy at the White House in both the Obama and Trump administrations.</p> \n \n \n \n<p>“As the number of disclosed vulnerabilities grows, so does the risk to our systems and the burden on the teams responsible for protecting them,” he continued. “Going forward, organizations need to take a closer look at how much they can rely on single vendors to ensure their defenses can keep up and they aren’t exposed to single points of failure.”</p> \n \n \n \n<p>You can find the full rundown on <a href=\"https://msrc.microsoft.com/update-guide/releaseNote/2026-Dec\">Microsoft’s Security Response Center</a>.</p> \n<p>The post <a href=\"https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/\">Microsoft December Patch Tuesday covers 1,329 vulnerabilities, including two under active exploitation</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
+   "date_published": "2026-12-08T20:56:44+00:00",
+   "authors": [
+    {
+     "name": "Greg Otto"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643e9790d",
+   "_first_seen": "2026-12-08T21:44:29+00:00"
   }
  }
 }
