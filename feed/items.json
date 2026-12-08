@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-08T21:44:29+00:00",
+ "updated": "2026-12-08T22:48:05+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-08T13:43:27+00:00",
-  "newest": "2026-12-08T21:44:13+00:00",
-  "new_items": 10
+  "oldest": "2026-12-08T14:05:30+00:00",
+  "newest": "2026-12-08T22:32:14+00:00",
+  "new_items": 5
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764d4e5a95": {
@@ -216,95 +216,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764d2eb9e7",
-   "_first_seen": "2026-12-04T05:47:18+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d29bce9": {
-   "title": "Game Consoles, Smartwatches Lurk on Critical Networks",
-   "url": "https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks",
-   "content_html": "A new study found tens of thousands of consumer devices on OT and healthcare networks, creating potential entry points for attackers.",
-   "date_published": "2026-12-03T22:47:02+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt45b48c80b89cdea8/6b11d34784aab383e2fc07d3/gaming_issaro_prakalung_shutterstock.jpg?width=1600&amp;quality=80&amp;disable=upscale"
-    }
-   ],
-   "authors": [
-    {
-     "name": "Jai Vijayan"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d29bce9",
-   "_first_seen": "2026-12-04T05:47:18+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d29d142": {
-   "title": "Bezahldienst Wero hält Einzug bei Adyen",
-   "url": "https://www.heise.de/news/Bezahldienst-Wero-haelt-Einzug-bei-Adyen-11548710.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Bezahldienst-Wero-haelt-Einzug-bei-Adyen-11548710.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/5/2/7/shutterstock_2662120995-a15674326e030c35.jpeg\" alt=\"Wero-Logo auf einem Smartphone\"></a></p><p>Der europäische Bezahldienst Wero hat einen großen Partner gewonnen: Den niederländischen Zahlungsdienstleister Adyen.</p>",
-   "date_published": "2026-12-03T22:46:14+00:00",
-   "authors": [
-    {
-     "name": "Daniel AJ Sokolov"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d29d142",
-   "_first_seen": "2026-12-04T05:47:18+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d29d139": {
-   "title": "Geldwäsche für Conti und Liebesbetrüger: Verdächtige Russen in Serbien verhaftet",
-   "url": "https://www.heise.de/news/BKA-gelingt-schwerer-Schlag-gegen-Geldwaesche-mit-Kryptowaehrungen-11548686.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/BKA-gelingt-schwerer-Schlag-gegen-Geldwaesche-mit-Kryptowaehrungen-11548686.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/5/1/5/shutterstock_1840858240-85b8ba1c286f8ec7.jpeg\" alt=\"Geldscheine mit Kluppen zum Trocknen aufgehängt\"></a></p><p>Mehr als 271 Millionen Euro, zwölf Millionen Chat-Nachrichten, und detaillierte Buchhaltung konnten Ermittler festmachen. Außerdem mehrere Verdächtige.</p>",
-   "date_published": "2026-12-03T22:46:14+00:00",
-   "authors": [
-    {
-     "name": "Daniel AJ Sokolov"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d29d139",
-   "_first_seen": "2026-12-04T05:47:18+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d14d1b7": {
-   "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
-   "url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/03/apple.jpg\" alt=\"apple.jpg\"></p>Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]",
-   "date_published": "2026-12-03T22:18:34+00:00",
-   "authors": [
-    {
-     "name": "Bill Toulas"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d14d1b7",
-   "_first_seen": "2026-12-04T05:47:18+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d15e1e2": {
-   "title": "If you're hiring junior devs, find ones who can use AI agents effectively",
-   "url": "https://www.theregister.com/devops/2026/12/03/if-youre-hiring-junior-devs-find-ones-who-can-use-ai-agents-effectively/5314426",
-   "content_html": "As AI coding tools proliferate, junior developers are facing a tougher job market, raising concerns about the software engineering talent pipeline. Without them, who will grow into tomorrow's senior leaders? Speaking at Amazon Web Services’ re:Invent conference this week, former Block VP Angie Jones presented a novel hiring approach she experimented with at the financial services firm. She set up a fellowship designed specifically to identify and recruit candidates best at getting results from agents. “I saw all of the companies shutting down their junior roles. No one was hiring junior talent anymore,” she said. Ironically, it is the up-and-coming talent who probably best knows how to wield agents, she noted. Agent-focused interviews Earlier this year, Jones took on the vice president role at the Agentic AI Foundation, but before that, she was a VP of Engineering at Block, where she led the company’s efforts to get its 3,500 engineers to adopt AI workflows. To bring more agentic talent to the force, Jones’s Builder Fellowship sought to recruit ten fellows for paid, six-month positions, which could lead to permanent employment with the company’s design or engineering teams. To screen candidates, she eschewed the typical interview process in favor of one better suited for the work developers and software engineers would be doing in the AI age. Candidates needn’t have fretted over their resumes, diplomas, LeetCode exploits, or job experience. Instead, each candidate received a budget of tokens from their model provider of choice. They were then assigned to solve a generic problem using AI. “I didn't want a resume. I didn’t feel like that was going to give me the signal that I needed,” she said. “I don't care what job you've worked before. I don't need you to have a degree.” Rather than putting candidates through conventional coding tests, Jones wanted to answer one central question: “Do you know how to use AI agents to produce software?” Jones looked at a different set of skills supporting this mastery: What were their prompts? How did they validate the results? If things went awry, how did they get the agents back on track? The agent-first approach continued for the candidates who won the fellowship. On their first day of work, they were paired with disgruntled customers who described what they most disliked about the service. The junior devs were given a day and a half to fix the issue, agentically. They got tokens and access to the codebase. After appeasing the customers, the new hires were embedded into their respective units. Jones feels that this agent-based approach more closely resembles the work software engineers will be doing. And she argues that orchestrating agents, for the engineering mind anyway, can be as fulfilling as delicately hand-tooling code. “In building agents, I'm finding the same satisfaction that I did in writing code. Go up a level, and the fun is there. The joy is there because you have these brand new problems,” she told the audience. Paging Dr. House Others have tackled the question of how to develop tomorrow's senior engineers as AI takes on more routine coding work. Earlier this year, Microsoft’s VP of Developer Community Scott Hanselman and Azure CTO Mark Russinovich floated the idea of the software engineering field borrowing a practice from nursing called a preceptorship. Under the proposed model, junior developers would work alongside senior engineers for a year or more. Each pair works together to solve software problems. Ideally, the young bucks can watch how senior engineers triage issues, soaking up all they can from the well-practiced masters. The preceptorship model could be a good way to train the agent-savvy candidates identified in Jones’ suggested hiring process, Hanselman noted in an email with El Reg. “For someone to be a true agentic software engineer, I think that they need to have some grasp of the software engineering development lifecycle. That’s something that takes time and experience.” For Hanselman, the value of Jones’ approach may be that it exposes developers to customers early. “Software engineering only makes sense when it improves a human being’s life, so not only does [Jones’] model give them experience in using AI, but it also gives them experience thinking about real customer problems and solving real issues for real human beings. This grows empathy,” he said. Hiring agent-savvy juniors might also motivate senior engineers to look into this AI thing, Jones suggested. A greybeard may see that some upstart filed ten pull requests in a single day and start wondering how they themselves could better use this newfangled technology. “Hopefully, they can learn from each other,” she told the audience. ®",
-   "date_published": "2026-12-03T22:09:23+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5314430&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d15e1e2",
-   "_first_seen": "2026-12-04T05:47:18+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d15e1d4": {
-   "title": "CPU collab releases sovereign server for European AI",
-   "url": "https://www.theregister.com/systems/2026/12/03/cpu-collab-releases-sovereign-server-for-european-ai/5314408",
-   "content_html": "European AI users and developers are about to be less dependent on US hardware. French CPU designer SiPearl and Dutch chip startup Axelera AI announced on Thursday the delivery of what they claim will be Europe's first truly sovereign AI server. Announced at the Tech Creators Summit at the Élysée Palace in Paris this week, the system [PDF] will be powered by a combination of SiPearl's Rhea1 CPUs and Axelera's Europa AI accelerators. The new system, the companies claim, will help to reduce the continent's dependence on non-European technology. “It gives European governments, research centers, cloud services providers and enterprises a trusted choice for sensitive AI workloads, keeps expertise and value creation in Europe, and lays the foundation for a full European AI stack, from silicon to software.” Access to AI infrastructure, the vast majority of which is designed by US companies, has become a growing concern among many. The US has on several occasions restricted access to high-end accelerators to countries, mostly China and the Middle East, often with little if any notice. According to SiPearl and Axelera, the collaboration shows that Europe can build a competitive AI platform using its own tech, though \"competitive\" may be stretching things a bit. As we previously reported, Axelera's Europa AI accelerators, while by no means slow, are roughly equivalent to a now six-year-old Nvidia A100, while delivering 80 percent of the memory, and a tenth of the memory bandwidth. But Europa achieves this at just 45 watts, which is a tenth of the power of an A100. We're told the system will feature four of these accelerators in a PCIe form factor. A sovereign generative AI powerhouse to challenge Nvidia, Europa is not, at least not yet. While Europa can run large language models, we suspect the accelerators will end up running more traditional machine learning algorithms like computer vision, which are less sensitive to memory bandwidth constraints. SiPearl's Rhea1 CPUs aren't the fastest processors out there either. You may recall the part, which powers the CPU partition of Europe's most powerful supercomputer, is based on an Arm CPU core launched all the way back in 2020. Having said that, Axelera and SiPearl are only getting started. Axelera detailed its upcoming Titania accelerators last month. These chips should deliver significantly better performance density than Europa. In a recent blog post, Axelera revealed it expects its eight socket Titania systems to deliver roughly 20 petaFLOPS of dense FP8 performance, 1 TB of memory, and about 20 TB/s of memory bandwidth. In terms of compute and bandwidth, that'd make the eight-way Titania system roughly comparable to a single Nvidia Rubin GPU but with 3.5x the memory and nearly twice the power. However, Axelera argues that for inference, mixture of experts (MoE) models have shifted some of the burden away from FLOPS and memory bandwidth to memory capacity. “One Axelera server will hold a 1.6 trillion-parameter model at FP4 with the headroom for KV cache,” the company claims. And assuming Titania can really use 88 percent of its memory bandwidth performance, it shouldn't be all that bad. For a model with 35 billion active parameters and the help of speculative decoding, 200 tok/s wouldn't be an unreasonable single-batch target for the system. The first deliveries of the joint SiPearl and Axelera servers will take place over the next week, with wider availability across Europe and internationally from 2027. ®",
-   "date_published": "2026-12-03T22:09:23+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5237766&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d15e1d4",
    "_first_seen": "2026-12-04T05:47:18+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e764d45d468": {
@@ -801,109 +712,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764d5bb587",
-   "_first_seen": "2026-12-04T09:13:22+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d15e1c5": {
-   "title": "Nvidia ransomed again, crew claims execs didn’t care",
-   "url": "https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398",
-   "content_html": "Nvidia is facing fresh data theft claims from another ransomware crew, which says most of the executives and employees it purportedly contacted showed little or no interest in addressing the matter. This time, Inc Ransomware claims to have stolen about 650 GB of confidential information from the AI chipmaker. According to the extortionists – The Register has not verified any of these claims, which are posted on the Ransomware.Live website – the data includes a ton of sensitive files. Some of it is, purportedly, chip-related software and documentation, drivers, configurations, and NDA-protected software packages, technology roadmaps, joint projects with Oracle, Meta and other customers, and prototype projects involving Vera Rubin, Nvidia’s datacenter AI computing platform for large-scale AI training, reasoning models, and agentic AI workloads. “The projects cover the period from 2019 to 2026,” the ransomware criminals said in a Thursday post on their data leak site. Inc, a ransomware-as-a-service crew believed to be based in Russia or the broader Commonwealth of Independent States (CIS) region, also claimed to have called several senior Nvidia executives and employees about the purportedly stolen files. The crew listed phone numbers purportedly belonging to CEO Jensen Huang's wife and son, among others, and said, “most of them showed little or no interest in addressing this serious matter.” The miscreants also posted multiple screenshots to support their claims and threatened to leak the files in 20 days. “We look forward to your feedback – it’s all in your hands!” they wrote. Nvidia did not respond to The Register’s request for comment. Inc’s claims follow earlier data-theft-and-leak allegations from another extortion group, The Gentlemen, which last month also said that it hacked the AI giant and stole sensitive information. At the time, an Nvidia spokesperson told The Register that it was investigating a possible third-party data breach. “We have found no indication that Nvidia systems or networks were affected,” a spokesperson said. “We continue to monitor the situation.” After apparently not receiving a ransom payment by the original November 28 deadline, The Gentlemen released more samples of purportedly stolen data. “I wouldn’t classify this as a ‘National Security Threat’ like they are trying but they have to say that to try and get paid,” security researcher Dominic Alvieri said on social media. It’s unclear whether the data that Inc claims to have stolen is separate from the earlier incident or just a duplicate of The Gentlemen’s files. ®",
-   "date_published": "2026-12-03T22:09:23+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5314415&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d15e1c5",
-   "_first_seen": "2026-12-04T09:13:22+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d15e1be": {
-   "title": "Socket polishes RubyGems to make packages nearly flawless",
-   "url": "https://www.theregister.com/security/2026/12/03/socket-polishes-rubygems-to-make-packages-nearly-flawless/5314385",
-   "content_html": "Security biz Socket says it has developed fixes for all known patchable vulnerabilities in the RubyGems ecosystem. The company has developed an automated vulnerability remediation platform called Socket Zero that handles dependency upgrades and applies code patches to packages that don't yet have a fixed version available. This represents an extension of Socket's work last month that delivered free patches for 100 percent of the patchable critical CVEs afflicting the RubyGems ecosystem. Socket's coverage now extends to high-, medium-, and low-severity vulnerabilities for CVE-associated RubyGems advisories published before December 1, 2026. Only critical patches are free, however. Non-critical security patches are available through Socket Zero, which is offered as an add-on for self-service customers. Enterprise pricing is available on request. Socket engineer Mikola Lysenko, who helped develop the automated patching system, told The Register in an email that the cost of developing these patches varies depending on the complexity of the package, the number of relevant CVEs, and other factors. \"For some of the more complicated packages, we've spent tens of thousands of dollars developing fixes across their CVEs and affected versions,\" Lysenko said. \"It doesn't make sense to have thousands of engineering teams independently investigating and fixing the same vulnerabilities. We can do that work once, validate the fixes, and make them available to everyone using those affected package versions.\" Lysenko said the biggest challenge in developing the patches was the testing and validation, not to mention the human review for each one. \"We need to establish that vulnerable behavior exists before patching and is eliminated afterward,\" he said. \"Our validation process includes running original and downstream dependency tests and analyzing changes in behavior, performance, and memory usage. \"Even the AI models can get in the way. Frontier models sometimes refuse security-related tasks in our patching workflow, despite the work being part of defensive security research. That's an additional complication when trying to automate vulnerability testing and verification.\" The initiative, which Socket aims to extend to other software ecosystems, represents an attempt to address the asymmetry that AI has exacerbated for security practitioners – finding and weaponizing flaws can be easier than fixing them due to the interrelated nature of dependencies and the testing required before deployment. Vulnerability discovery can be easier to automate than reliable remediation. Socket has developed an AI-augmented engineering system that investigates vulnerabilities, generates patches, and validates the fixes before human review. Not every vulnerability is immediately patchable – applications may incorporate an unsafe dependency that needs to be replaced or may lose some functionality with a patch. \"Approximately 12 percent of affected package versions fall outside our current patching scope,\" said Lysenko. \"That's a percentage of affected versions, not distinct CVEs.\" \"Some vulnerabilities cannot be fixed without breaking existing functionality, or the security fix cannot be separated from unrelated changes. Other exclusions include malware-related advisories, broken published artifacts, pre-release versions, and vulnerabilities originating in components outside the ecosystems we support.\" Socket's goal is to automate as much of the remediation process as possible. \"AI has made it possible to discover vulnerabilities at a scale we couldn't have imagined a few years ago,\" said Feross Aboukhadijeh, founder and CEO of Socket, in a statement. \"We believe it should also be possible to fix them at that scale. RubyGems is our first demonstration of what that looks like. Our ambition is to make this level of remediation coverage available across every major open source ecosystem.\" That will require further effort. Lysenko said, \"Maven and NuGet introduce additional challenges because packages are often distributed as compiled artifacts. Patching them may require decompiling and recompiling the published files. \"We expect the overall workflow to generalize to other ecosystems, but each package registry has its own quirks that require additional work.\" Defensive improvements are sorely needed. In September, Google Threat Intelligence Group reported that the number of vulnerabilities disclosed per month doubled between January 2026 and July 2026, from 5,045 to 10,477. And vulnerability exploitation, averaging around 18 per month during the period between January and August 2026, is up from an average of 10.5 per month in 2025. AI-based detection is helping, but defenders need further assistance. As noted earlier this year by CERT-EU, \"The traditional cycle of discover, disclose, patch, deploy was designed for a slower adversary. That adversary no longer exists.\" ®",
-   "date_published": "2026-12-03T22:09:23+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5314401&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d15e1be",
-   "_first_seen": "2026-12-04T09:13:22+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d1777b2": {
-   "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
-   "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
-   "content_html": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. \n \nThe bug, tracked as CVE-2026-139281, is rated 9.1 out of 10 by Red Hat and requires no credentials or user interaction. It comes into play only where fragmented IPv6 traffic reaches a vulnerable kernel.",
-   "date_published": "2026-12-03T21:55:00+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhyzkqit10wnjIYN9r2jj3RvuNP8d3isRXMgr9nPD-ZHV4W_5vCTzlNQkaQsAhR06lHw_YlmKeO0KqY0oGn7DHRFMRo-6CHfN5W__7a-SvOr-c5lvNoRphlpAEyIgqcy3Ba29CZbhwMa5KtaMEDqhd0KmKqb_yITC88XTz5cXPoA8c-l07zKmZ1HXw2_ds/s1600/linux-hack.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d1777b2",
-   "_first_seen": "2026-12-04T09:13:22+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d1777a3": {
-   "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
-   "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
-   "content_html": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it. \n \nSome are using AI to collect and sort stolen credentials. Others are hiding malicious code in places few people think to check. Even security checks are being used as bait,",
-   "date_published": "2026-12-03T21:55:00+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhtVfNUl91zB3QEu8A2vK-bLtDmIVSYtumiIGKH2HmMY4albxVGbd4rOYpZ7BTpFHpIylel6YUHN-DcSLJlrLD9a6_LdKPm6qYZ-FbMAGLHJcbeAGli2vE3apXn1xIh5FGtWWyTdNLL3sHLWRsUGnNmykfNnH4mQW2MYJ0DD3PUKBLySs4SugiNAGUBKBX/s1600/threatsday-dec.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d1777a3",
-   "_first_seen": "2026-12-04T09:13:22+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d102918": {
-   "title": "UK to Ban Ransom Payments & Mandate Incident Reporting",
-   "url": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting",
-   "content_html": "Long heralded as a good idea in theory, Britain will be the first to test whether banning ransom payments actually works.",
-   "date_published": "2026-12-03T21:48:28+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt27397d0711598317/6b11be3c73ceac02636ecd82/UK_cabinet-Yau_Ming_Low-Getty.jpg?width=1600&amp;quality=80&amp;disable=upscale"
-    }
-   ],
-   "authors": [
-    {
-     "name": "Nate Nelson"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d102918",
-   "_first_seen": "2026-12-04T09:13:22+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d1093d6": {
-   "title": "BKA gelingt „schwerer Schlag gegen Geldwäsche” mit Kryptowährungen",
-   "url": "https://www.heise.de/news/BKA-gelingt-schwerer-Schlag-gegen-Geldwaesche-mit-Kryptowaehrungen-11548686.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/BKA-gelingt-schwerer-Schlag-gegen-Geldwaesche-mit-Kryptowaehrungen-11548686.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/5/1/5/shutterstock_1840858240-85b8ba1c286f8ec7.jpeg\" alt=\"Geldscheine mit Kluppen zum Trocknen aufgehängt\"></a></p><p>Mehr als 271 Millionen Euro, zwölf Millionen Chat-Nachrichten, und detaillierte Buchhaltung konnten Ermittler festmachen. Außerdem mehrere Verdächtige.</p>",
-   "date_published": "2026-12-03T21:44:39+00:00",
-   "authors": [
-    {
-     "name": "Daniel AJ Sokolov"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d1093d6",
    "_first_seen": "2026-12-04T09:13:22+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e764d618cc7": {
@@ -9736,6 +9544,78 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7643e9790d",
    "_first_seen": "2026-12-08T21:44:29+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643e75f5b": {
+   "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/10/09/robot-hacker.jpg\" alt=\"robot-hacker.jpg\"></p>A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]",
+   "date_published": "2026-12-08T22:32:14+00:00",
+   "authors": [
+    {
+     "name": "Bill Toulas"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643e75f5b",
+   "_first_seen": "2026-12-08T22:48:05+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643e13fad": {
+   "title": "Uber investiert 114 Millionen Euro in das brasilianische Start-up Mottu",
+   "url": "https://www.heise.de/news/Uber-investiert-114-Millionen-Euro-in-das-brasilianische-Start-up-Mottu-11553937.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Uber-investiert-114-Millionen-Euro-in-das-brasilianische-Start-up-Mottu-11553937.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/1/8/6/shutterstock_1489253882-4bf25145f8da7457.jpeg\" alt=\"Uber-Logo an Firmenniederlassung\"></a></p><p>Mit der Vereinbarung expandiert der US-Fahrdienstvermittler in Brasilien und Mexiko. Uber-Kuriere erhalten Zugang zu Motorrädern und Wartungsdiensten.</p>",
+   "date_published": "2026-12-08T22:14:09+00:00",
+   "authors": [
+    {
+     "name": "Andreas Knobloch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643e13fad",
+   "_first_seen": "2026-12-08T22:48:05+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643e13fac": {
+   "title": "Entwicklerpreis 2026: „Anno 117“ siegt, Solo-Entwickler holt drei Preise",
+   "url": "https://www.heise.de/news/Deutscher-Entwicklerpreis-Anno-117-ist-das-beste-deutsche-Spiel-2026-11552542.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Deutscher-Entwicklerpreis-Anno-117-ist-das-beste-deutsche-Spiel-2026-11552542.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/4/7/4/ss_f18d3a7766264b7d2ad21e010852ada799db943c.1920x1080-0fc795c4bd450e0c.jpeg\" alt=\"Screenshot aus Anno 117\"></a></p><p>„Anno 117: Pax Romana“ von Ubisoft Mainz ist das beste deutsche Spiel 2026. Drei Preise gingen an den Berliner Solo-Entwickler Friedemann Allmenröder.</p>",
+   "date_published": "2026-12-08T22:14:09+00:00",
+   "authors": [
+    {
+     "name": "Daniel Herbig"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643e13fac",
+   "_first_seen": "2026-12-08T22:48:05+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643e28f3c": {
+   "title": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
+   "url": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
+   "content_html": "Researchers found more than 100 vulnerabilities in widely used MCP servers, which can give threat actors the ability to manipulate AI systems and infiltrate corporate networks.",
+   "date_published": "2026-12-08T22:01:47+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt1de639cb6b7e8ba2/6b185e3725d1960360cfa7b2/mcp-Narong_Rammanee-Getty-2300887422.jpg?width=1600&amp;quality=80&amp;disable=upscale"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Rob Wright"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643e28f3c",
+   "_first_seen": "2026-12-08T22:48:05+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643e2d51f": {
+   "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+   "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/08/agco.jpg\" alt=\"agco.jpg\"></p>AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. [...]",
+   "date_published": "2026-12-08T21:59:38+00:00",
+   "authors": [
+    {
+     "name": "Bill Toulas"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643e2d51f",
+   "_first_seen": "2026-12-08T22:48:05+00:00"
   }
  }
 }
