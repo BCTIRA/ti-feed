@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-08T16:27:34+00:00",
+ "updated": "2026-12-08T17:29:52+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-08T10:43:00+00:00",
-  "newest": "2026-12-08T16:13:34+00:00",
-  "new_items": 18
+  "oldest": "2026-12-08T11:08:08+00:00",
+  "newest": "2026-12-08T17:23:05+00:00",
+  "new_items": 12
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764d0f2a48": {
@@ -212,88 +212,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764ef7d116",
-   "_first_seen": "2026-12-03T18:42:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764ef13e19": {
-   "title": "heise+ | Volvo XC60 T8 im Fahrbericht: Plug-in-Hybrid mit riesiger E-Reichweite",
-   "url": "https://www.heise.de/tests/Volvo-XC60-T8-mit-Plug-in-Hybrid-im-Fahrbericht-Grosser-Akku-kleiner-Haken-11544276.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "content_html": "<p><a href=\"https://www.heise.de/tests/Volvo-XC60-T8-mit-Plug-in-Hybrid-im-Fahrbericht-Grosser-Akku-kleiner-Haken-11544276.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/1/2/9/8/01-f0bf6cc056ae870f.jpeg\" alt=\"Volvo XC60 T8\"></a></p><p>Mit einem großen Akku kann der XC60 Plug-in-Hybrid elektrisch weit fahren. Doch er lädt nur langsam und ist teurer als das E-SUV EX60</p>",
-   "date_published": "2026-12-03T17:22:43+00:00",
-   "authors": [
-    {
-     "name": "Thomas Majchrzak"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764ef13e19",
-   "_first_seen": "2026-12-03T18:42:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764ef13e12": {
-   "title": "Technik für Kinder: Makey & Friends geht in die zweite Runde",
-   "url": "https://www.heise.de/news/Technik-fuer-Kinder-Makey-Friends-geht-in-die-zweite-Runde-11548295.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Technik-fuer-Kinder-Makey-Friends-geht-in-die-zweite-Runde-11548295.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/3/1/8/MaF_5Freunde-dd6ece7f686229b9.jpeg\" alt=\"Makey und seine Freunde: Fünf Roboter\"></a></p><p>Die zweite Ausgabe von „Makey &amp; Friends“ lädt Kinder von fünf bis zehn Jahren mit Comics, Rätseln und Bastelprojekten zum Entdecken von Technik ein.</p>",
-   "date_published": "2026-12-03T17:22:43+00:00",
-   "authors": [
-    {
-     "name": "Alexander Preczek"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764ef13e12",
-   "_first_seen": "2026-12-03T18:42:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764ef21141": {
-   "title": "Europe's bit barn builders face six-year wait for grid connections",
-   "url": "https://www.theregister.com/off-prem/2026/12/03/europes-bit-barn-builders-face-six-year-wait-for-grid-connections/5314274",
-   "content_html": "European datacenter developers face grid connection waits averaging more than six years, forcing projects to shrink, move, or be canceled, according to power equipment supplier AVK. The firm claims that the time to get a grid connection has become the most important concern when seeking a server farm site in Europe, followed by availability of sufficient electrical energy. This has become such an issue that it has displaced availability of suitable land, which is scarce in the key datacenter markets, and even sustainability. AVK says that nearly 60 percent of respondents in its survey believe that speedy access to power will become a more important consideration than reducing greenhouse gas emissions. The report, \"European data centre power review 2026-27,\" is based on a survey and interviews with senior industry executives in the five leading European markets: Germany, UK, Netherlands, France, and Ireland. However, the sample was relatively small at just 152 individuals. AVK says that the estimated average wait for a grid connection for projects of 100 MW or more is now over six years, and even where a connection has been agreed, only 13 percent of developer respondents are confident the power will be delivered on time. Only one in three utility respondents expects to meet delivery schedules five years from now, the report says. The problem can be illustrated by Microsoft's reported cancellation of a deal to use capacity at a datacenter planned by Nscale in Loughton, Essex, when it emerged that the site may not receive enough electricity from the grid until the early to mid-2030s. AVK calls for coordinated action to address the delays, with investment in expansion of the grid infrastructure and better forecasting of demand required. Lengthy grid delays are pushing developers toward on-site generation. AVK predicts that 42 percent of new capacity will use behind-the-meter power within five years. Interestingly, AVK finds a difference of opinion among its survey respondents over what will be the most prevalent form of on-site energy generation. More than half of data campus developers believe it will be natural gas reciprocating engines, while respondents as a whole favor solid oxide fuel cells followed by on-site solar for environmental reasons. In a broader look at the market, the report states that Europe currently has just over 20 GW of datacenter capacity, and this is forecast to hit 37 GW by 2030. More than half of this is found in the romantically named FLAP-D hubs – Frankfurt, London, Amsterdam, Paris, and Dublin. But other regions are growing faster, such that by 2035 the FLAP-D centers will account for 40 percent of total capacity. By 2035, Spain and Finland will be the close contenders behind the UK and Germany, while the Netherlands and Ireland will drop out of the top five due to constraints on growth there. Ireland's power constraints have long been apparent: a 2024 forecast suggested datacenters could consume roughly a third of its electricity by 2026. Investment in electricity grids across Europe is the most important single change that needs to be made if Europe is to achieve its AI targets, the report says. It also suggests integrating regional demand forecasting with planning, including alignment of load forecasts with developers and utilities. Respondents to the survey said they would like to see faster permitting and approvals, reforms to connection queueing, and measures to encourage the creation of new energy assets. ®",
-   "date_published": "2026-12-03T17:17:10+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5285618&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764ef21141",
-   "_first_seen": "2026-12-03T18:42:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764ef23947": {
-   "title": "Made in Europe: Nur jedes dritte E-Auto in der EU derzeit förderfähig",
-   "url": "https://www.golem.de/news/made-in-europe-nur-jedes-dritte-e-auto-in-der-eu-derzeit-foerderfaehig-2612-215994.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/215994-612220-612218_rc.jpg\" width=\"416\" height=\"234\" alt=\"215994-612220-612218_rc.jpg\">Die EU will die Förderung von E-Autos an eine lokale Produktion knüpfen. Doch nur die wenigsten Autos erfüllen die Bedingungen. (<a href=\"https://www.golem.de/specials/elektroauto/\">Elektroauto</a>, <a href=\"https://www.golem.de/specials/akku/\">Akku</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=215994&amp;page=1&amp;ts=1796317921\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-03T17:16:12+00:00",
-   "authors": [
-    {
-     "name": "Friedhelm Greis"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764ef23947",
-   "_first_seen": "2026-12-03T18:42:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764ef29955": {
-   "title": "„Marvel’s Iron Man“: EA zeigt erstmals sein neues Superheldenspiel",
-   "url": "https://www.heise.de/news/Marvel-s-Iron-Man-EA-zeigt-erstmals-sein-neues-Superheldenspiel-11548487.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Marvel-s-Iron-Man-EA-zeigt-erstmals-sein-neues-Superheldenspiel-11548487.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/4/1/4/EA-Marvel-Iron-Man-Trailer-5d11f57d84f8ba52.jpeg\" alt=\"Nahaufnahme des rot-goldenen Kampfanzugs mit leuchtenden Augenpartien im Action-Adventure Marvel’s Iron Man von EA und Motive Studio.\"></a></p><p>Vier Jahre nach der Ankündigung zeigt Electronic Arts erste Spielszenen aus „Marvel’s Iron Man“. 2027 soll der Held durch Chicagos Häuserschluchten gleiten.</p>",
-   "date_published": "2026-12-03T17:13:40+00:00",
-   "authors": [
-    {
-     "name": "Josef Erl"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764ef29955",
-   "_first_seen": "2026-12-03T18:42:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764ef377a3": {
-   "title": "PC and phone buyers face another two years of memory misery",
-   "url": "https://www.theregister.com/personal-tech/2026/12/03/pc-and-phone-buyers-face-another-two-years-of-memory-misery/5314342",
-   "content_html": "IDC sees no relief from the AI-driven memory crunch before the second half of 2028, with higher prices expected to drive further steep falls in PC and smartphone shipments. The market intelligence firm expects that memory supplies will stay constrained through 2027, and warns that shortages and rising prices for other components are adding to manufacturers' costs. Anyone who needs a new device should buy now, it says, as prices are only going in one direction. IDC also warns there are signs of demand destruction, where there is a permanent or sustained decline in demand for certain goods in response to persistent high prices or limited supplies. But while memory prices continue to rise, the pace of increase is already slowing, according to the firm. That means \"only\" a 20 to 30 percent rise for the fourth quarter of 2026, compared with the triple-digit increases the industry has just lived through. Hardware vendors must either absorb further cost increases or pass them on to buyers. For this reason, IDC does not expect prices to stabilize so long as supplies remain tight, and that means not before the second half of 2028 at the earliest. This is when new memory capacity is expected from the big three suppliers – Samsung, Micron, and SK Hynix – as well as Chinese firms like ChangXin Memory Technologies (CXMT) that are ramping up production. IDC expects that much of the new capacity will also be prioritized for AI and servers, which earn the memory makers higher margins, so chips for other devices will be at the back of the queue again. The increased capacity should at least slow memory price rises, easing the cost pressures. The market watcher's latest estimates are that smartphone shipments will fall 14 percent this year – which matches figures from others – to 1.09 billion units. Another massive fall of 12.6 percent is predicted for 2027, down to 953 million. If that proves to be accurate, it will be the first time since 2012 that the smartphone market ships fewer than a billion devices. On prices, IDC expects the worldwide average selling price (ASP) will be up 28.7 percent in 2026 to $586, with another 16.5 percent rise to $682 coming in 2027. That average also rises as cheaper models disappear from the market, not just because individual devices cost more. The PC market is on a similar trajectory, with total shipments (desktops, laptops, and workstations) shrinking by 13.9 percent to 255 million units in 2026, with a further drop of 11.2 percent to 227 million expected during next year. As far as prices go, IDC says its figures show that ASPs for Windows laptops sold through North American distributors were up 60 percent in the last four weeks, compared with the same period last year. IDC forecasts global PC average selling prices will rise 34.8 percent year on year in the final quarter of 2026, followed by a 15.7 percent increase in 2027. And don't expect things to return to 2025 levels, IDC warns – pricing and shipment volumes will reset at a new normal level. ®",
-   "date_published": "2026-12-03T17:08:08+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=263134&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764ef377a3",
    "_first_seen": "2026-12-03T18:42:30+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e764d4e5a95": {
@@ -1362,86 +1280,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764d0d6bd3",
-   "_first_seen": "2026-12-04T09:13:22+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764ef3779d": {
-   "title": "CTO at UK cyber-agency: There IS an undisclosed issue with current cryptography, but no immediate threat",
-   "url": "https://www.theregister.com/security/2026/12/03/cto-at-uk-cyber-agency-there-is-an-undisclosed-issue-with-current-cryptography-but-no-immediate-threat/5314346",
-   "content_html": "UK cybersecurity officials have confirmed the existence of a previously undisclosed discovery affecting cryptography currently in use, but say there is \"no immediate threat,\" despite the urgency of the NSA's advisory. Ollie Whitehouse, CTO at the UK's NCSC, made the comments to reporters on Thursday, but declined to disclose details of the discovery, including which algorithms were affected. \"There has been a discovery, and that discovery is new, and that discovery is valid,\" he said. Whitehouse's comments clear up the confusion derived from security messaging issued by the NSA and certain high-profile figures in tech on Wednesday evening. As The Register reported at the time, the NSA was the first to issue an advisory claiming that frontier AI labs responsibly disclosed nonpublic issues \"that impact the security of some cryptographic systems currently in use.\" The same advisory urged an \"immediate transition to post-quantum cryptography to protect national security systems.\" It also noted that the discoveries, alongside existing concerns regarding quantum computing, posed \"a significant threat to cryptographic systems protecting sensitive information.\" The urgency in the NSA's wording prompted much tumult in the cybersecurity community, with many speculating that there was an imminent threat to the cryptographic algorithms on which the entire world relies. Offering no help whatsoever was Cloudflare CEO Matthew Prince, whose alarmist words followed the NSA's advisory and a joint statement from major tech companies and have since been quoted extensively. He said, linking to the companies' joint statement, which made no such remarks: \"Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it's a big deal. No, we can't give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards.\" Prince's Xeets, which also suggested that systems relying on RSA and elliptic curve cryptography (ECC) could be affected by recent discoveries, did little to quell the speculation, which has also been echoed by Elon Musk, of all people. Further, Prince responded to one user who questioned if RSA-2048 was broken, in a now-deleted post, saying that \"there are things worse than that.\" Whitehouse's confirmation of there being no immediate threat on Thursday offers additional credence to what CISA came out with after the NSA published its advisory. A statement co-signed by the NSA and the Office of the National Cyber Director said that recent AI advances did not present an immediate and widespread threat to today's cryptography. However, despite the differing emphasis in the two US government statements, the comments from the NCSC's CTO lend weight to the calmer voices in the cybersecurity industry that tried to assuage early panic. Whitehouse also echoed NCSC CEO Richard Horne’s statement that confirmed the agency's January 2031 PQC migration deadline remained unchanged. The NCSC set the deadline for organizations to complete the \"highest priority actions\" in their PQC migrations in March 2025, and that deadline has remained unchanged since then. Whitehouse told reporters that the deadline continues to apply, but remains under ongoing review. Before organizations reach that 2031 deadline, Horne said that interim measures are available to build PQC resilience today, which include configuring TLS for PQC and understanding cloud providers’ plans for the future. Offering a sense of the UK's current PQC migration status, Whitehouse said that \"about 70 percent\" of UK internet traffic is post-quantum protected. \"If we look at internet traffic at the moment in the UK, about 70 percent of it is post-quantum protected, which sounds like a good spot to kind of be in,\" he said. \"However, I think we would all recognize that there are going to be a set of internal networks in some very large and complex organizations which are going to require work and focus.\" Toward PQC The correct interpretation of the situation is that organizations should continue with their PQC migrations as planned, in line with the 2031 deadline the NCSC set almost two years ago. The recent scares should serve as a useful jolt for those not giving their PQC migrations the attention they deserve, but the NCSC's migration timetable remains unchanged, despite the urgency of the NSA's advisory on Wednesday. Nor has the research published by Anthropic earlier in the week prompted the NCSC to revise its timetable. The rumor mill whirred especially loudly over the weekend when the infosec community was awash with people peddling supposed insider information about frontier AI labs having the answers to break modern encryption standards. What followed was Anthropic publishing a collection of research papers on lattice cryptography, which underpins PQC standards such as ML-KEM and ML-DSA, but not traditional public-key algorithms such as RSA and ECC. Crucially, however, none of the four papers outlined any methods that could be used to threaten any of the PQC algorithms in any practical sense. ®",
-   "date_published": "2026-12-03T17:08:08+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5314340&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764ef3779d",
-   "_first_seen": "2026-12-04T09:13:22+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764efc2187": {
-   "title": "heise+ | Atombombe im All: Welche Kettenreaktion eine Explosion auslösen würde",
-   "url": "https://www.heise.de/hintergrund/Atombombe-im-All-Welche-Kettenreaktion-eine-Explosion-ausloesen-wuerde-11547603.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Atombombe-im-All-Welche-Kettenreaktion-eine-Explosion-ausloesen-wuerde-11547603.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/9/6/8/shutterstock_2799122933-b0ca2edf071a8425.jpeg\" alt=\"Eine digitale Weltkugel mit Netzstrukturen und Satellitenbahnen im Weltraum.\"></a></p><p>Westliche Militärs und Geheimdienste verdächtigen Russland, eine Atombombe im Orbit stationieren zu wollen. Würde sie gezündet, hätte das immense Auswirkungen.</p>",
-   "date_published": "2026-12-03T17:03:51+00:00",
-   "authors": [
-    {
-     "name": "Werner Pluta"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764efc2187",
-   "_first_seen": "2026-12-04T09:13:22+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764efc217b": {
-   "title": "ZVEI-Studie: Elektroindustrie braucht bis 2035 deutlich mehr Rohstoffe",
-   "url": "https://www.heise.de/news/ZVEI-Studie-Elektroindustrie-braucht-bis-2035-deutlich-mehr-Rohstoffe-11548407.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/ZVEI-Studie-Elektroindustrie-braucht-bis-2035-deutlich-mehr-Rohstoffe-11548407.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/3/7/4/SelteneErden-bbb397c43878e566.jpeg\" alt=\"Eine Hand hält einen Silberklumpen vor einer Ansammlung weiterer Klumpen.\"></a></p><p>Die Elektrifizierung wird den Rohstoffbedarf der deutschen Elektro- und Digitalindustrie bis 2035 deutlich ansteigen lassen. Der ZVEI warnt vor Engpässen.</p>",
-   "date_published": "2026-12-03T17:03:51+00:00",
-   "authors": [
-    {
-     "name": "Stefan Krempl"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764efc217b",
-   "_first_seen": "2026-12-04T09:13:22+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764efc2176": {
-   "title": "Von Kindeswohlgefährdung bis Gefahrenlagen: KI darf in Bayern jetzt entscheiden",
-   "url": "https://www.heise.de/news/Bayern-erlaubt-KI-auch-fuer-Entscheidungen-wie-Kindeswohlgefaehrdung-11531630.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Bayern-erlaubt-KI-auch-fuer-Entscheidungen-wie-Kindeswohlgefaehrdung-11531630.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/4/8/9/2/Verwaltung-21309cd3dda4d8ec.jpeg\" alt=\"Verschwommene Silhouetten vor einem Schreibtisch\"></a></p><p>In Bayern darf KI künftig auch Entscheidungen in der Verwaltung treffen, bei denen es keine eindeutige Antwort gibt. Der Landtag hat das Gesetz verabschiedet.</p>",
-   "date_published": "2026-12-03T17:03:51+00:00",
-   "authors": [
-    {
-     "name": "Carolin Riethmüller"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764efc2176",
-   "_first_seen": "2026-12-04T09:13:22+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764efca6b7": {
-   "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
-   "url": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/05/Foxconn.jpeg\" alt=\"Foxconn.jpeg\"></p><p>The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom.</p> \n<p>The post <a href=\"https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/\">Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-03T17:00:43+00:00",
-   "authors": [
-    {
-     "name": "Eduard Kovacs"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764efca6b7",
-   "_first_seen": "2026-12-04T09:13:22+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764efeb510": {
-   "title": "Electronic Arts: Iron Man hebt 2027 in Chicago für Einzelspieler ab",
-   "url": "https://www.golem.de/news/electronic-arts-iron-man-hebt-2027-in-chicago-fuer-einzelspieler-ab-2612-215992.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/215992-612208-612203_rc.jpg\" width=\"416\" height=\"234\" alt=\"215992-612208-612203_rc.jpg\">Im Kampf wechselt der Marvel-Superheld zwischen Schwebeflug, schnellen Ausweichmanövern und Nahkampf. (<a href=\"https://www.golem.de/specials/marvel/\">Marvel</a>, <a href=\"https://www.golem.de/specials/electronic-arts/\">Electronic Arts</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=215992&amp;page=1&amp;ts=1796315821\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-03T16:47:24+00:00",
-   "authors": [
-    {
-     "name": "Peter Steinlechner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764efeb510",
    "_first_seen": "2026-12-04T09:13:22+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e764d618cc7": {
@@ -9517,6 +9355,164 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7643bdaacb",
    "_first_seen": "2026-12-08T16:27:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643c3ee9a": {
+   "title": "„Gothic 2“ für iOS: Rollenspielklassiker samt Add-on erschienen",
+   "url": "https://www.heise.de/news/Gothic-2-fuer-iOS-Rollenspielklassiker-samt-Add-on-erschienen-11553687.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Gothic-2-fuer-iOS-Rollenspielklassiker-samt-Add-on-erschienen-11553687.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/0/6/1/Gothic_2-iOS-HEADER-5a4a6fc1bc7b4faa.jpeg\" alt=\"Ein Kämpfer in roter Rüstung tritt in Gothic II Complete Classic auf einem Waldweg gegen mehrere Schwertkämpfer an\"></a></p><p>THQ Nordic bringt den zweiten Teil der beliebten Rollenspielreihe „Gothic“ auf Apples Mobilgeräte und bietet ihn günstiger an als auf Konsolen.</p>",
+   "date_published": "2026-12-08T17:23:05+00:00",
+   "authors": [
+    {
+     "name": "Josef Erl"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643c3ee9a",
+   "_first_seen": "2026-12-08T17:29:52+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643cf1c1f": {
+   "title": "Flex-Platine für 18650: Ladestandsanzeige direkt auf der Akkuzelle",
+   "url": "https://www.heise.de/news/Flex-Platine-fuer-18650-Ladestandsanzeige-direkt-auf-der-Akkuzelle-11553669.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Flex-Platine-fuer-18650-Ladestandsanzeige-direkt-auf-der-Akkuzelle-11553669.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/0/5/2/bild_01_Power_check_for_18650_Battery-3deba922ebab96ba.jpeg\" alt=\"Eine Hand hält eine elektronische Komponente mit LEDs\"></a></p><p>Eine 5 mm schmale Flex-Platine verhilft einer 18650-Zelle zu ihrem eigenen Ladestandanzeiger. Mittels Taster, vier LEDs und einem einzigen Chip.</p>",
+   "date_published": "2026-12-08T17:02:15+00:00",
+   "authors": [
+    {
+     "name": "Carsten Wartmann"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643cf1c1f",
+   "_first_seen": "2026-12-08T17:29:52+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643cf1c1d": {
+   "title": "Tencent will mit offenem KI-Modell 52 mathematische Probleme gelöst haben",
+   "url": "https://www.heise.de/news/Tencent-will-mit-offenem-KI-Modell-52-mathematische-Probleme-geloest-haben-11553581.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Tencent-will-mit-offenem-KI-Modell-52-mathematische-Probleme-geloest-haben-11553581.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/0/0/8/shutterstock_2476899523-2b5599567ec7c71d.jpeg\" alt=\"Hand schreibt mathematische Formeln an die Tafel\"></a></p><p>Tencent will mit einer Untersuchung zeigen, dass mathematische Entdeckungen auch mit öffentlich verfügbaren KI-Modellen und begrenztem Budget möglich sind.</p>",
+   "date_published": "2026-12-08T17:02:15+00:00",
+   "authors": [
+    {
+     "name": "Tomislav  Bezmalinović"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643cf1c1d",
+   "_first_seen": "2026-12-08T17:29:52+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643cf9de7": {
+   "title": "Anzeige: Govee-RGBIC-Stehlampe mit 16. Mio. Farben und App jetzt unter 54 Euro bei Amazon",
+   "url": "https://www.golem.de/news/anzeige-govee-rgbic-stehlampe-mit-16-mio-farben-und-app-jetzt-unter-54-euro-bei-amazon-2612-216144.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216144-612928-612926_rc.jpg\" width=\"416\" height=\"234\" alt=\"216144-612928-612926_rc.jpg\">Die Govee-RGBIC-Stehlampe leuchtet in mehreren Farben gleichzeitig, spricht dank Matter auch mit Apple Home und ist wieder auf Tiefpreis. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>, <a href=\"https://www.golem.de/specials/smarthome/\">Smart Home</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216144&amp;page=1&amp;ts=1796748901\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-08T16:58:59+00:00",
+   "authors": [
+    {
+     "name": "Boris Connemann"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643cf9de7",
+   "_first_seen": "2026-12-08T17:29:52+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643cff6d5": {
+   "title": "Fortra pulls Cobalt Strike licenses after suspected AI-powered intrusion",
+   "url": "https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353",
+   "content_html": "Security vendor Fortra has revoked every Cobalt Strike license key after falling victim to what it describes as an \"AI-driven cybersecurity event,\" the nature of which remains a mystery more than a week after the company started pulling services offline. The US biz said in a status update that it took the Cobalt Strike download server offline on November 30. As of Tuesday afternoon, the server remained out of action and the incident was still under investigation. The disruption extends beyond Cobalt Strike. Fortra has also temporarily disabled internet-facing services associated with its Brand Protection, Suspicious Email Analysis (SEA), and Cloud Email Protection (CEP) products after detecting unusual activity on its systems. Fortra has enlisted the help of an external incident response firm and says it has yet to find evidence that customer information was compromised. In a separate update published Monday, the Cobalt Strike team confirmed it had revoked all existing license keys and was preparing a new version of the software, 4.13.1, that won't accept the old ones. There's no change in functionality between the two versions, and Fortra says customers in the middle of a penetration testing engagement can continue using version 4.13 until their existing license expires. The company has already begun distributing replacement licenses and hopes to have new keys in the hands of all customers by the end of the week. Fortra believes neither Cobalt Strike customer information nor the software packages available for download were affected by the incident, though it hasn't explained why it felt it necessary to invalidate every customer's license. There's some irony in the maker of Cobalt Strike finding itself on the receiving end of a cyberattack. Originally developed by Raphael Mudge in 2012 and acquired by Fortra, then known as HelpSystems, in 2020, the software is designed to help security professionals simulate attacks against corporate networks. It's also a firm favorite among ransomware gangs and state-sponsored hackers, many of whom use pirated copies of the software. Fortra's characterization of the incident as AI-driven is particularly interesting given the growing number of warnings from national cybersecurity agencies about the use of AI agents in real-world attacks. The company hasn't said whether the intruders used AI to find a way into its systems, automate parts of the attack, or carry out the intrusion with minimal human involvement. The Register has asked Fortra what evidence it has to support claims about AI, how the attackers gained access to systems, and whether any source code, signing keys, or other IP was compromised. We've yet to hear back. ®",
+   "date_published": "2026-12-08T16:56:30+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5294333&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643cff6d5",
+   "_first_seen": "2026-12-08T17:29:52+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643c8b393": {
+   "title": "EU-Kommission: Amazons und Microsofts Clouddienste sind „Gatekeeper“",
+   "url": "https://www.heise.de/news/EU-Kommission-Amazons-und-Microsofts-Clouddienste-sind-Gatekeeper-11553585.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/EU-Kommission-Amazons-und-Microsofts-Clouddienste-sind-Gatekeeper-11553585.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/0/1/0/P-071007_00-02_01-ORIGINAL-899027-2316eac9351f0c19.jpeg\" alt=\"Teresa Ribera steht an einem Rednerpult der Europäischen Kommission\"></a></p><p>Erstmals unterfallen Cloudangebote dem Digital Markets Act. AWS und Azure sollen Kunden den Anbieterwechsel erleichtern.</p>",
+   "date_published": "2026-12-08T16:51:14+00:00",
+   "authors": [
+    {
+     "name": "Falk Steiner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643c8b393",
+   "_first_seen": "2026-12-08T17:29:52+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643c8b37b": {
+   "title": "heise+ | Mobiles Bezahlen oder Google Pay: Sparkassen-Kunden haben die Wahl",
+   "url": "https://www.heise.de/news/Girocard-der-Sparkassen-jetzt-im-Google-Wallet-nutzbar-11550044.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Girocard-der-Sparkassen-jetzt-im-Google-Wallet-nutzbar-11550044.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/2/0/4/bild_pos_smartphone_s_pos_cube_google_pay_marktstart_2026_s_payment-ae32679ff19719b4.jpeg\" alt=\"\"></a></p><p>Sparkassen-Kunden können ihre Girocard jetzt im Google Wallet hinterlegen. Wir zeigen die Einrichtung und erklären, warum der Schritt überrascht.</p>",
+   "date_published": "2026-12-08T16:51:14+00:00",
+   "authors": [
+    {
+     "name": "Markus Montz"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643c8b37b",
+   "_first_seen": "2026-12-08T17:29:52+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643c9d9d9": {
+   "title": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
+   "url": "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2025/12/cybersecurity-funding.jpeg\" alt=\"cybersecurity-funding.jpeg\"></p><p>The cybersecurity startup combines forward-deployed engineers with a specialized AI agent builder and evaluation infrastructure.</p> \n<p>The post <a href=\"https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/\">Kora Security Emerges From Stealth Mode With $20 Million in Funding</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-08T16:43:22+00:00",
+   "authors": [
+    {
+     "name": "Ionut Arghire"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643c9d9d9",
+   "_first_seen": "2026-12-08T17:29:52+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643ca05de": {
+   "title": "Nestlé investigates cyberattack claimed by two hacking groups",
+   "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/08/nestle-header.jpg\" alt=\"nestle-header.jpg\"></p>Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]",
+   "date_published": "2026-12-08T16:42:10+00:00",
+   "authors": [
+    {
+     "name": "Lawrence Abrams"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643ca05de",
+   "_first_seen": "2026-12-08T17:29:52+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643ca0b41": {
+   "title": "heise+ | Autonome Dokumentenscanner mit Touchbedienung im Test: Scannen ohne PC-Hilfe",
+   "url": "https://www.heise.de/tests/Autonome-Dokumentenscanner-mit-Touchbedienung-im-Test-Scannen-ohne-PC-Hilfe-11492310.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/tests/Autonome-Dokumentenscanner-mit-Touchbedienung-im-Test-Scannen-ohne-PC-Hilfe-11492310.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/1/8/4/9/2/6/rop.Auto_Doku-2037576767-ONLINE-wod-0b423fed3fc480d5.jpeg\" alt=\"Zwei Dokumentenscanner mit Displays stehen auf einem Tisch und scannen Dokumente ein.\"></a></p><p>Abends schnell noch scannen, obwohl der PC schon runtergefahren ist? Autonome Dokumentenscanner digitalisieren direkt aufs NAS, sogar mit Texterkennung.</p>",
+   "date_published": "2026-12-08T16:42:03+00:00",
+   "authors": [
+    {
+     "name": "Rudolf Opitz"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643ca0b41",
+   "_first_seen": "2026-12-08T17:29:52+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643ca0b40": {
+   "title": "Nothing bringt erstes KI-natives Gadget mit Aufnahme- und Transkriptionsfunktion",
+   "url": "https://www.heise.de/news/Nothing-Ear-Note-KI-Ohrhoerer-zeichnen-Gespraeche-auf-und-transkribieren-sie-11553482.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Nothing-Ear-Note-KI-Ohrhoerer-zeichnen-Gespraeche-auf-und-transkribieren-sie-11553482.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/9/5/6/nothing-ear-note_1-1dcbdee0195c55a2.png\" alt=\"Ein Mann mit Ohrhörer hält ein kleines Gerät vor den Mund\"></a></p><p>Nothing hat mit dem Ear (Note) sein erstes „KI-natives“ Gadget vorgestellt. Case und Ohrstöpsel zeichnen Gespräche auf, transkribieren sie und mehr.</p>",
+   "date_published": "2026-12-08T16:42:03+00:00",
+   "authors": [
+    {
+     "name": "Andreas Floemer"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643ca0b40",
+   "_first_seen": "2026-12-08T17:29:52+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643ca7c93": {
+   "title": "Vorbild Australien: Großbritannen plant Social-Media-Verbot für unter 16-Jährige",
+   "url": "https://www.golem.de/news/vorbild-australien-grossbritannen-plant-social-media-verbot-fuer-unter-16-jaehrige-2612-216149.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216149-612951-612949_rc.jpg\" width=\"416\" height=\"234\" alt=\"216149-612951-612949_rc.jpg\">Großbritannien will seine Jugendlichen besser vor sozialen Medien schützen. \"Äußerst wirksame Altersüberprüfungen\" sind geplant. (<a href=\"https://www.golem.de/specials/social-media-verbot/\">Social-Media-Verbot</a>, <a href=\"https://www.golem.de/specials/socialnetwork/\">Soziales Netz</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216149&amp;page=1&amp;ts=1796747642\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-08T16:38:46+00:00",
+   "authors": [
+    {
+     "name": "Friedhelm Greis"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643ca7c93",
+   "_first_seen": "2026-12-08T17:29:52+00:00"
   }
  }
 }
