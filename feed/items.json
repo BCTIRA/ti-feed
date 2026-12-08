@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-08T04:37:15+00:00",
+ "updated": "2026-12-08T05:57:23+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-07T12:41:40+00:00",
-  "newest": "2026-12-08T04:31:19+00:00",
-  "new_items": 2
+  "oldest": "2026-12-07T12:50:51+00:00",
+  "newest": "2026-12-08T05:22:27+00:00",
+  "new_items": 4
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764ef9fbd4": {
@@ -7695,6 +7695,58 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7643688d1d",
    "_first_seen": "2026-12-08T04:37:15+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643621fb6": {
+   "title": "Dienstag: Fusion von SpaceX und Tesla vom Tisch, Datendiebstahl bei DoorDash",
+   "url": "https://www.heise.de/news/Dienstag-Fusion-von-SpaceX-und-Tesla-vom-Tisch-Datendiebstahl-bei-DoorDash-11552352.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Dienstag-Fusion-von-SpaceX-und-Tesla-vom-Tisch-Datendiebstahl-bei-DoorDash-11552352.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/3/7/8/Wochentage-source-sans-6d61f8c906426cf0.png\" alt=\"Elon Musk, dazu Text: DIENSTAG Tesla/SpaceX-Fusion, Cyberattacke, KI-Agent Muse, Letterboxd &amp; Spaltung des Internets\"></a></p><p>Rückschlag für Elon Musk + DoorDash mit Datenleck + KI-Agent Muse startet in Deutschland + New York Times kauft Letterboxd + USA sperren Netzbetreiber RETN</p>",
+   "date_published": "2026-12-08T05:22:27+00:00",
+   "authors": [
+    {
+     "name": "Andreas Knobloch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643621fb6",
+   "_first_seen": "2026-12-08T05:57:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764363128a": {
+   "title": "Soziale Netze und Livestreaming im Vereinigten Königreich nur mit Altersnachweis",
+   "url": "https://www.heise.de/news/Soziale-Netze-und-Livestreaming-im-Vereinigten-Koenigreich-nur-mit-Altersnachweis-11552412.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Soziale-Netze-und-Livestreaming-im-Vereinigten-Koenigreich-nur-mit-Altersnachweis-11552412.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/4/0/8/shutterstock_1805538853-e32c1f9f1abc1bce.jpeg\" alt=\"5 Kinder mit Mundmaske\"></a></p><p>Soziale Netze und Livestreaming-Dienste müssen das Alter fast jeden Nutzers im Vereinigten Königreich feststellen. Ein VPN-Verbot wird vorbereitet.</p>",
+   "date_published": "2026-12-08T05:12:15+00:00",
+   "authors": [
+    {
+     "name": "Daniel AJ Sokolov"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764363128a",
+   "_first_seen": "2026-12-08T05:57:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76436383d1": {
+   "title": "Meta debuts WhatsApp scam alerts, powered by machine learning",
+   "url": "https://cyberscoop.com/meta-whatsapp-scam-alert-on-device-machine-learning/",
+   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/English_WhatsApp_scam-alert-1-1.png\" alt=\"English_WhatsApp_scam-alert-1-1.png\"></p><p>Meta is rolling out a scam alert feature for the encrypted messaging application WhatsApp that relies on machine learning to point out to users that the messages they received aren’t legitimate.</p> \n \n \n \n<p>The feature, which is debuting Tuesday on a limited basis for beta testing, is optional, and can be turned on at Settings &gt; Account &gt; Scam Alert.</p> \n \n \n \n<p>“Scam Alert will pause the chat and give you more information, like where they’re messaging you from, and any groups you have in common with the sender,” Meta, the company that owns WhatsApp, said in a blog post. “From there, you decide what happens next: block and report, or mark it as a chat you want to continue having.”</p> \n \n \n \n<p>The feature, Meta took pains to note, doesn’t send any messages outside a user’s device. There have been <a href=\"https://cyberscoop.com/signal-blocks-apple-google-ai-screenshots/\">multiple reports</a> recently of artificial intelligence accessing messages from another encrypted messaging app, Signal.</p> \n \n \n \n<p>Meta said the three key design principles are “on-device only,” “no automatic reporting” and “user control.”</p> \n \n \n \n<p>“No message content leaves the device for classification or is auto-reported to WhatsApp, Meta, or anyone else,” Meta explained in an <a href=\"https://engineering.fb.com/2026/08/12/security/how-were-building-scam-alert-whatsapp/\">accompanying note</a> on how it built the feature. “The feature complements end-to-end encryption while enabling a user-controlled, optional scam alert when the model believes there’s a likely scam.”</p> \n \n \n \n<p>When flagged, a message gets a note that says “This may be a scam. Scam Alert found common scam patterns in this chat. See Scam Alert details.”</p> \n \n \n \n<p>“When Scam Alert fires off, it’ll give you more information about the sender, why it might be a scam, and will ask you if you want to block and report — all before you can even start typing,” the blog post reads. “If you mark the chat as trusted, you can choose to send it to WhatsApp to help make Scam Alert better for everyone.”</p> \n \n \n \n<p>Some scammers have sought to target victims with <a href=\"https://lifehacker.com/money/fake-fraud-alerts-apple-amazon-scam\">fake fraud alerts,</a> as tech companies take steps to protect users with <a href=\"https://www.droid-life.com/2026/10/14/google-brings-powerful-scam-alert-shields-to-millions-more-android-users/\">authentic alerts</a>.</p> \n \n \n \n<p>The WhatsApp feature will begin being offered in countries where English is widely spoken, then expand from there. During beta testing, it will work with the bug bounty community to kick the tires on the system.</p> \n<p>The post <a href=\"https://cyberscoop.com/meta-whatsapp-scam-alert-on-device-machine-learning/\">Meta debuts WhatsApp scam alerts, powered by machine learning</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
+   "date_published": "2026-12-08T05:07:40+00:00",
+   "authors": [
+    {
+     "name": "Tim Starks"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76436383d1",
+   "_first_seen": "2026-12-08T05:57:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76436cee49": {
+   "title": "YouTube-Videos auf KI-Wasserzeichen prüfen",
+   "url": "https://www.heise.de/news/YouTube-Videos-auf-KI-Wasserzeichen-pruefen-11552400.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/YouTube-Videos-auf-KI-Wasserzeichen-pruefen-11552400.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/4/0/2/shutterstock_1428809732-22ef529f543d6a21.jpeg\" alt=\"Wortbildmarke &quot;Youtube&quot; in Weiß auf rosafarbenem Hintergrund, um rankt von grünem Klettergewächs\"></a></p><p>Seit August 2026 müssen KI-generierte Inhalte gekennzeichnet werden. Nicht alle halten sich daran. Ein YouTube-Script legt nun Wasserzeichen offen.</p>",
+   "date_published": "2026-12-08T04:51:02+00:00",
+   "authors": [
+    {
+     "name": "Daniel AJ Sokolov"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76436cee49",
+   "_first_seen": "2026-12-08T05:57:23+00:00"
   }
  }
 }
