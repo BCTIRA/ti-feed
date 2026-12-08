@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-08T07:07:28+00:00",
+ "updated": "2026-12-08T08:35:04+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-07T13:24:11+00:00",
-  "newest": "2026-12-08T06:53:30+00:00",
-  "new_items": 9
+  "oldest": "2026-12-07T14:25:53+00:00",
+  "newest": "2026-12-08T08:28:51+00:00",
+  "new_items": 12
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764ef9fbd4": {
@@ -7868,6 +7868,162 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76436552a1",
    "_first_seen": "2026-12-08T07:07:28+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643767bf9": {
+   "title": "Cyberattacke auf Berlin: Was die neue Regierung für mehr Cybersicherheit tun sollte",
+   "url": "https://www.golem.de/news/cyberattacke-auf-berlin-was-die-neue-regierung-fuer-mehr-cybersicherheit-tun-sollte-2612-216092.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216092-612799-612797_rc.jpg\" width=\"416\" height=\"234\" alt=\"216092-612799-612797_rc.jpg\">Mehrere Terabyte vertraulicher Daten wurden in Berlin erbeutet. Sicherheitsexperte Manuel Atug erklärt, was die nächste Landesregierung anders machen muss. Ein Interview von Friedhelm Greis (<a href=\"https://www.golem.de/specials/security/\">Security</a>, <a href=\"https://www.golem.de/specials/server/\">Server</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216092&amp;page=1&amp;ts=1796718362\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-08T08:28:51+00:00",
+   "authors": [
+    {
+     "name": "Friedhelm Greis"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643767bf9",
+   "_first_seen": "2026-12-08T08:35:04+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643775525": {
+   "title": "Flug MH370: Suche nach über zwölf Jahre verschollenem Flugzeug geht weiter",
+   "url": "https://www.heise.de/news/Flug-MH370-Suche-nach-ueber-zwoelf-Jahre-verschollenem-Flugzeug-geht-weiter-11552472.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Flug-MH370-Suche-nach-ueber-zwoelf-Jahre-verschollenem-Flugzeug-geht-weiter-11552472.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/4/3/9/shutterstock_2681340505-a70a4b289bde7c00.jpeg\" alt=\"Flugzeug vor blauem Himmel mit Kondensstreifen\"></a></p><p>Das Robotikunternehmen Ocean Infinity hat eine neue Suche mit dem Roboterschiff „Armada 86-05“ begonnen, um die Passagiermaschine des Flugs MH370 zu finden.</p>",
+   "date_published": "2026-12-08T08:21:48+00:00",
+   "authors": [
+    {
+     "name": "Oliver Bünte"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643775525",
+   "_first_seen": "2026-12-08T08:35:04+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643775520": {
+   "title": "Google verteilt Dezember-Update für Play-Systemdienste – inklusive Tap to Share",
+   "url": "https://www.heise.de/news/Google-verteilt-Dezember-Update-fuer-Play-Systemdienste-inklusive-Tap-to-Share-11552522.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Google-verteilt-Dezember-Update-fuer-Play-Systemdienste-inklusive-Tap-to-Share-11552522.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/4/6/4/android-quick-share-tap-to-share-54e31989ee82ebc8-fb9f21b5e3d10fb8.jpeg\" alt=\"Zwei Smartphones liegen horizontal vor einem hellen Hintergrund\"></a></p><p>Google verteilt mit dem ersten Dezember-Update der Play-Systemdienste neue Features für Android-Geräte. Unter anderem landet Tap to Share auf weiteren Modellen.</p>",
+   "date_published": "2026-12-08T08:21:48+00:00",
+   "authors": [
+    {
+     "name": "Andreas Floemer"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643775520",
+   "_first_seen": "2026-12-08T08:35:04+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764377c5e4": {
+   "title": "Klage in den USA: Delta soll individuelle Flugpreise per KI berechnen",
+   "url": "https://www.golem.de/news/klage-in-den-usa-delta-soll-individuelle-flugpreise-per-ki-berechnen-2612-216114.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216114-612787-612785_rc.jpg\" width=\"416\" height=\"234\" alt=\"216114-612787-612785_rc.jpg\">Acht Personen verklagen Delta. Die Airline soll persönliche Daten in KI-Preissysteme eingespeist haben. (<a href=\"https://www.golem.de/specials/ki/\">KI</a>, <a href=\"https://www.golem.de/specials/datenschutz/\">Datenschutz</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216114&amp;page=1&amp;ts=1796717762\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-08T08:17:58+00:00",
+   "authors": [
+    {
+     "name": "Nils Matthiesen"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764377c5e4",
+   "_first_seen": "2026-12-08T08:35:04+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764371baeb": {
+   "title": "heise+ | Finder-Alternativen: Sechs Dateimanager für den Mac im Test",
+   "url": "https://www.heise.de/tests/Finder-Alternativen-Sechs-Dateimanager-fuer-den-Mac-im-Test-11550451.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/tests/Finder-Alternativen-Sechs-Dateimanager-fuer-den-Mac-im-Test-11550451.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/4/1/1/mi_27_01_wre_little_finder_guy_apps_magnific_70322_aufmacher_digital_kopie_2-b0c39b1f165b52d6.jpeg\" alt=\"Der Finder – und seine Alternativen\"></a></p><p>Wem der Finder zu beschränkt ist, der benötigt eine Alternative – oder zumindest eine gute Ergänzung. Wir haben sechs Dateimanager für macOS getestet.</p>",
+   "date_published": "2026-12-08T08:01:19+00:00",
+   "authors": [
+    {
+     "name": "Wolfgang Kreutz"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764371baeb",
+   "_first_seen": "2026-12-08T08:35:04+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643731f40": {
+   "title": "Interoperable Context: KI-Agenten sollen ihr Wissen teilen",
+   "url": "https://www.golem.de/news/interoperable-context-ki-agenten-sollen-ihr-wissen-teilen-2612-216113.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216113-612783-612781_rc.jpg\" width=\"416\" height=\"234\" alt=\"216113-612783-612781_rc.jpg\">Arbeitswissen soll von einem KI-Agenten zum anderen wandern. Chatverläufe zählen allerdings nicht dazu. (<a href=\"https://www.golem.de/specials/ki/\">KI</a>, <a href=\"https://www.golem.de/specials/microsoft/\">Microsoft</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216113&amp;page=1&amp;ts=1796715721\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-08T07:48:38+00:00",
+   "authors": [
+    {
+     "name": "Nils Matthiesen"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643731f40",
+   "_first_seen": "2026-12-08T08:35:04+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764373e5da": {
+   "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/08/Fortra.jpg\" alt=\"Fortra.jpg\"></p>Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" [...]",
+   "date_published": "2026-12-08T07:41:38+00:00",
+   "authors": [
+    {
+     "name": "Sergiu Gatlan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764373e5da",
+   "_first_seen": "2026-12-08T08:35:04+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764373ea73": {
+   "title": "software-architektur.tv: Prompt oder Praxis – Wer hats gesagt? Das KI-Quiz",
+   "url": "https://www.heise.de/news/software-architektur-tv-Prompt-oder-Praxis-Wer-hats-gesagt-Das-KI-Quiz-11549092.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/software-architektur-tv-Prompt-oder-Praxis-Wer-hats-gesagt-Das-KI-Quiz-11549092.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/7/2/2/KI-Quiz-thumbnail-dunkel-0aee8a0ae5b823d2.png\" alt=\"Logo von software-architektur.tv\"></a></p><p>Mensch oder KI? Eine kritische Meta-Diskussion über die Zukunft der Softwareentwicklung, live von den IT-Tagen in Frankfurt.</p>",
+   "date_published": "2026-12-08T07:41:28+00:00",
+   "authors": [
+    {
+     "name": "Manuel Masiero"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764373ea73",
+   "_first_seen": "2026-12-08T08:35:04+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76437c37fa": {
+   "title": "Keine Anmeldung nötig: Kritische Teamviewer-Lücke ermöglicht Schadcodeausführung",
+   "url": "https://www.golem.de/news/keine-anmeldung-noetig-kritische-teamviewer-luecke-ermoeglicht-schadcodeausfuehrung-2612-216111.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216111-612770-612768_rc.jpg\" width=\"416\" height=\"234\" alt=\"216111-612770-612768_rc.jpg\"> Alle gängigen Teamviewer-Clients für Windows, Linux, MacOS, iOS und Android gelten als anfällig. Der Hersteller rät dringend zum Update. (<a href=\"https://www.golem.de/specials/sicherheitsluecke/\">Sicherheitslücke</a>, <a href=\"https://www.golem.de/specials/fernwartung/\">Fernwartung</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216111&amp;page=1&amp;ts=1796715121\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-08T07:38:48+00:00",
+   "authors": [
+    {
+     "name": "Marc Stöckel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76437c37fa",
+   "_first_seen": "2026-12-08T08:35:04+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76437cfe55": {
+   "title": "DOSB: Sportvereine sollen bei E-Sport-Angeboten auf Shooter verzichten",
+   "url": "https://www.heise.de/news/DOSB-Sportvereine-sollen-bei-E-Sport-Angeboten-auf-Shooter-verzichten-11552480.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/DOSB-Sportvereine-sollen-bei-E-Sport-Angeboten-auf-Shooter-verzichten-11552480.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/4/4/3/0000000135.1920x1080-6cd03169e71908ac.jpeg\" alt=\"Screenshot aus Counter-Strike\"></a></p><p>Der Deutsche Olympische Sportbund hat seine E-Sport-Position erneuert und rät Sportvereinen von Shootern ab. Viel ändern dürfte das nicht.</p>",
+   "date_published": "2026-12-08T07:31:41+00:00",
+   "authors": [
+    {
+     "name": "Daniel Herbig"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76437cfe55",
+   "_first_seen": "2026-12-08T08:35:04+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76437d4b1d": {
+   "title": "Megaspeed-Affäre: Nvidia-Chef Huang und Chefjustiziar widersprechen sich bei Chipsperre",
+   "url": "https://www.golem.de/news/megaspeed-affaere-nvidia-chef-huang-und-chefjustiziar-widersprechen-sich-bei-chipsperre-2612-216110.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216110-612766-612764_rc.jpg\" width=\"416\" height=\"234\" alt=\"216110-612766-612764_rc.jpg\">Nach der Anhörung des Nvidia-Justiziars Tim Teter gibt es widersprüchliche Aussagen, ab wann Jensen Huang über Megspeed informiert war. (<a href=\"https://www.golem.de/specials/nvidia/\">Nvidia</a>, <a href=\"https://www.golem.de/specials/politik-recht/\">Politik</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216110&amp;page=1&amp;ts=1796714462\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-08T07:28:58+00:00",
+   "authors": [
+    {
+     "name": "Mike Faust"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76437d4b1d",
+   "_first_seen": "2026-12-08T08:35:04+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76437f282e": {
+   "title": "heise-Angebot: iX-Workshop: Schritt für Schritt – VMware zu Proxmox VE",
+   "url": "https://www.heise.de/news/iX-Workshop-Schritt-fuer-Schritt-VMware-zu-Proxmox-VE-11546877.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/iX-Workshop-Schritt-fuer-Schritt-VMware-zu-Proxmox-VE-11546877.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/6/0/0/Hands-on-Migration-VMware_Proxmox____Ticker-Header-16-9-50e51fe1bf432fdd.jpeg\" alt=\"Workshop Azure AD als zentralen Verzeichnisdienst inrichten\"></a></p><p>Praktische Schritte, Fallstricke vermeiden: Lernen Sie, wie Sie Ihre VMware-Infrastruktur effizient und sicher auf Proxmox VE umstellen.</p>",
+   "date_published": "2026-12-08T07:11:43+00:00",
+   "authors": [
+    {
+     "name": "Ilona Krause"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76437f282e",
+   "_first_seen": "2026-12-08T08:35:04+00:00"
   }
  }
 }
