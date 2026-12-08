@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-08T02:16:22+00:00",
+ "updated": "2026-12-08T04:37:15+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-07T12:32:21+00:00",
-  "newest": "2026-12-08T01:35:42+00:00",
-  "new_items": 5
+  "oldest": "2026-12-07T12:41:40+00:00",
+  "newest": "2026-12-08T04:31:19+00:00",
+  "new_items": 2
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764ef9fbd4": {
@@ -7667,6 +7667,34 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76435d5091",
    "_first_seen": "2026-12-08T02:16:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76436ea062": {
+   "title": "EU-Rat einigt sich auf digitalen Sozialversicherungsausweis Esspass",
+   "url": "https://www.heise.de/news/EU-Rat-einigt-sich-auf-digitalen-Sozialversicherungsausweis-Esspass-11552378.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/EU-Rat-einigt-sich-auf-digitalen-Sozialversicherungsausweis-Esspass-11552378.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/3/9/1/eGK21_blue-c9dd49b8aa30b0a9.jpeg\" alt=\"Deutsche Gesundheitskarten\"></a></p><p>Bürger und Firmen sollen Nachweise wie die Europäische Krankenversicherungskarte künftig in der Brieftasche für die digitale Identität (EUDI) speichern können.</p>",
+   "date_published": "2026-12-08T04:31:19+00:00",
+   "authors": [
+    {
+     "name": "Stefan Krempl"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76436ea062",
+   "_first_seen": "2026-12-08T04:37:15+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643688d1d": {
+   "title": "Großbritannien verbietet soziale Medien für unter 16-Jährige",
+   "url": "https://www.spiegel.de/netzwelt/grossbritannien-verbietet-soziale-medien-fuer-unter-16-jaehrige-a-ce512cbd-1500-4b98-9a22-3876829ceb9a#ref=rss",
+   "content_html": "»Wir stellen Kinder über die Profite der Tech-Giganten«: Ab kommendem Jahres soll in Großbritannien für Plattformen wie YouTube und TikTok ein Mindestalter von 16 Jahren gelten. Vorbild ist Australien.",
+   "date_published": "2026-12-08T04:08:01+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/7ebaae94-ebfd-45f4-926d-a83c681f3264_w520_r2.08_fpx58_fpy55.01.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643688d1d",
+   "_first_seen": "2026-12-08T04:37:15+00:00"
   }
  }
 }
