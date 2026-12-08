@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-08T05:57:23+00:00",
+ "updated": "2026-12-08T07:07:28+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-07T12:50:51+00:00",
-  "newest": "2026-12-08T05:22:27+00:00",
-  "new_items": 4
+  "oldest": "2026-12-07T13:24:11+00:00",
+  "newest": "2026-12-08T06:53:30+00:00",
+  "new_items": 9
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764ef9fbd4": {
@@ -7747,6 +7747,127 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76436cee49",
    "_first_seen": "2026-12-08T05:57:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643791040": {
+   "title": "Sorgen um Verschlüsselung: Bitcoin massenhaft auf neue Adressen verschoben",
+   "url": "https://www.heise.de/news/Sorgen-um-Verschluesselung-Bitcoin-massenhaft-auf-neue-Adressen-verschoben-11552440.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Sorgen-um-Verschluesselung-Bitcoin-massenhaft-auf-neue-Adressen-verschoben-11552440.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/4/2/2/shutterstock_2633539361-e4f799db32b8e42e.jpeg\" alt=\"Ein Haufen goldener Bitcoin-Münzen liegt unordentlich übereinander.\"></a></p><p>Nach den vagen Andeutungen über angeblich per KI entdeckte Schwächen in Verschlüsselungsverfahren werden massenhaft Bitcoin transferiert – um sie zu schützen.</p>",
+   "date_published": "2026-12-08T06:53:30+00:00",
+   "authors": [
+    {
+     "name": "Martin Holland"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643791040",
+   "_first_seen": "2026-12-08T07:07:28+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764379103e": {
+   "title": "Wireshark Foundation veröffentlicht Wireshark 5.0 und Stratoshark 1.0",
+   "url": "https://www.heise.de/news/Netz-und-Systemdiagnose-Neue-Major-Versionen-von-Wireshark-und-Stratoshark-11552256.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Netz-und-Systemdiagnose-Neue-Major-Versionen-von-Wireshark-und-Stratoshark-11552256.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/3/3/0/screenshot_2026-12-07_18-25-19-d546b3acca698d84.png\" alt=\"\"></a></p><p>Wireshark kann in Version 5.0 Netzwerkverkehr Prozessen zuordnen und verbessert die Arbeit mit Profilen. Stratoshark 1.0 kennt mehr Log-Quellen.</p>",
+   "date_published": "2026-12-08T06:53:30+00:00",
+   "authors": [
+    {
+     "name": "Benjamin Pfister"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764379103e",
+   "_first_seen": "2026-12-08T07:07:28+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764379103c": {
+   "title": "Galaxien, Sterne und so viele Farben: Erste Bilder des Weltraumteleskops Roman",
+   "url": "https://www.heise.de/news/Riesige-Aufnahmen-unzaehlige-Details-Erste-Bilder-des-Weltraumteleskops-Roman-11552428.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Riesige-Aufnahmen-unzaehlige-Details-Erste-Bilder-des-Weltraumteleskops-Roman-11552428.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/4/1/6/Roman_Carina_Planetary_Nebula-da673cea03577fcc.jpeg\" alt=\"Ein helles Sternenfeld mit gleißendem Licht im oberen linken Bereich\"></a></p><p>Das Nancy Grace Roman Space Telescope ist das jüngste große Weltraumteleskop der NASA. Die ersten Aufnahmen unterstreichen jetzt, wozu es in der Lage ist.</p>",
+   "date_published": "2026-12-08T06:53:30+00:00",
+   "authors": [
+    {
+     "name": "Martin Holland"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764379103c",
+   "_first_seen": "2026-12-08T07:07:28+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643798eb1": {
+   "title": "Nvidia-Skandal: Nvidia-Chefjurist widerspricht Huangs vereidigten Aussagen",
+   "url": "https://www.golem.de/news/nvidia-skandal-nvidia-chefjurist-widerspricht-huangs-vereidigten-aussagen-2612-216107.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216107-612754-612752_rc.jpg\" width=\"416\" height=\"234\" alt=\"216107-612754-612752_rc.jpg\">Der Nvidia-Chefjurist Tim Teter widerspricht dem Nvidia-CEO Jensen Huang bei den Themen China-Reisen, Megaspeed und Chiplieferungen. (<a href=\"https://www.golem.de/specials/nvidia/\">Nvidia</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216107&amp;page=1&amp;ts=1796712181\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-08T06:48:38+00:00",
+   "authors": [
+    {
+     "name": "Ingo Pakalski"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643798eb1",
+   "_first_seen": "2026-12-08T07:07:28+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76437b2114": {
+   "title": "heise+ | openDECTcell: So haben wir Fritz’ DECT-Treiber mit KI nachgebaut",
+   "url": "https://www.heise.de/hintergrund/openDECTcell-So-haben-wir-Fritz-DECT-Treiber-mit-KI-nachgebaut-11525977.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/openDECTcell-So-haben-wir-Fritz-DECT-Treiber-mit-KI-nachgebaut-11525977.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/2/0/2/5/amo.KI_Bastel-2038653485-mbr_ONLINE-6eb1d15191dffb4c.jpeg\" alt=\"Ein FRITZ!Box-Router, Telefone und eine Lupe mit Binärcode.\"></a></p><p>KI-Reverse-Engineering von verschlossener Hardware ist derzeit im Trend. Wir haben den Selbstversuch mit DECT auf Fritzboxen gemacht – der etwas eskaliert ist.</p>",
+   "date_published": "2026-12-08T06:33:25+00:00",
+   "authors": [
+    {
+     "name": "Andrijan Möcker"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76437b2114",
+   "_first_seen": "2026-12-08T07:07:28+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764364b768": {
+   "title": "NASA’s Nancy Grace Roman Space Telescope already works really, really, well",
+   "url": "https://www.theregister.com/science/2026/12/08/nasas-nancy-grace-roman-space-telescope-already-works-really-really-well/5315189",
+   "content_html": "NASA has released some of the first images captured by the Nancy Grace Roman Space Telescope and has already cranked up its instruments to capture ten-billion-pixel images that bring us a new view of the universe. The observatory launched atop a SpaceX Falcon Heavy on September 30 and then spent around three months making its way to the L2 point, some 1.2 million kilometers from Earth. L2 is a fine spot because it’s possible to place a craft so that the Sun, Earth, and Moon are all on one side of an orbiting observatory. That means orbiters need a heat shield on only one side, which makes for simpler designs and helps to keep scientific instruments cool. The Nancy Grace Roman Space Telescope’s (NGRST’s) main instrument is the Wide Field Instrument (WFI), a ~300-megapixel camera capable of detecting visible and near-infrared light. The WFI can capture images that are about as precise as those taken by the 1990-vintage Hubble Space Telescope, but the newer observatory’s field of view is about 100 times larger. The NGRST can also survey large areas of the sky quickly, thanks to its 18 onboard detectors. NASA has used some of the ‘scope’s instruments during its journey to L2 but is yet to complete testing and commence formal science operations. That should happen in January 2027. On Monday, NASA released the images captured during testing and calibration. Here’s the core of the Milky Way, with a monster black hole in the middle. Other images show Abell 3128, a cluster of galaxies over 800 million light-years away, and stars being born in the Orion Nebula. Another shows just 99 percent of the light from Beta Carinae, a star just 113 light-years away. NASA is chuffed at having captured so little light because that shows the NGRST can capture images of dust and planets close to stars. NASA has also published a video to show off the images. We’re going to see a lot more of that sort of thing, for a lot longer than NASA first planned, because the launch and subsequent maneuvers that put the observatory in place used less fuel than planned. The aerospace agency has therefore predicted that NGRST can operate for 22 years, 12 years more than first hoped. ®",
+   "date_published": "2026-12-08T06:18:00+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5315195&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764364b768",
+   "_first_seen": "2026-12-08T07:07:28+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764364b75e": {
+   "title": "Korea’s national AI datacenter cracked through an insecure Nvidia driver",
+   "url": "https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179",
+   "content_html": "Add another item to your pre-holiday to-do list: updating Nvidia drivers, which just offered an attacker a way into South Korea’s NHN Cloud. The company owned up to the incident on Sunday with a post that reveals unknown attackers accessed its systems, installed malware, and compromised a hypervisor in ways that mean customer VMs have sent traffic to the open internet for unknown reasons. It appears that NHN Cloud hadn't updated drivers known to be insecure. NHN Cloud’s incident report says data leaked – but not personal information – and that it is in the process of informing customers about their losses. The company thinks the attack happened early on November 29 but is still trying to nail down the details. Among the actions NHN Cloud has taken in response to the attacks is deleting leaked credentials, but the outfit hasn’t said if attackers grabbed that info during their raids or stole it before their infiltration runs. The company has also powered off and isolated some nodes it says were “used as attack relay points,” suggesting whoever targeted the company thoroughly p0wned some of its infrastructure. The company advised customers that if their cloudy resources are communicating with the IP addresses 84.32.70.155 and/or 66.165.226.43, that’s a sign of trouble. The breach took place at a datacenter cluster in the Gwangju Region, at a facility designated as South Korea’s national AI datacenter and intended as a sovereign resource that local companies can use to train models or run other AI workloads. South Korea aims to create its own models trained on local content, to ensure that local AIs use Korean content and to offer users an alternative to models trained elsewhere. Seoul outsourced operation of the facility to NHN Cloud, which is part of the sprawling NHN Corporation that started life as a gaming company before spinning out Naver – South Korea’s equivalent of Google, both for search and cloud services. Naver is a co-owner of Line, the messaging app that fills a WhatsApp-shaped niche in South Korea and Japan, and therefore also has a large interest in Yahoo! Japan – but not so much of a stake that The Register felt this story was a moment to break out our traditional Exclamatory! Yahoo! Headline! Style! This incident will, however, make headlines in South Korea for weeks to come because Seoul has become intolerant of security incidents, and it’s a tad embarrassing when the national AI datacenter gets popped. ®",
+   "date_published": "2026-12-08T06:18:00+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5315184&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764364b75e",
+   "_first_seen": "2026-12-08T07:07:28+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764364d63c": {
+   "title": "Anzeige: KI-Souveränität bei Modellwahl und Betrieb",
+   "url": "https://www.golem.de/news/anzeige-ki-souveraenitaet-bei-modellwahl-und-betrieb-2612-216105.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216105-612746-612744_rc.jpg\" width=\"416\" height=\"234\" alt=\"216105-612746-612744_rc.jpg\">KI-Souveränität verlangt Entscheidungen über Daten, Modelle und Infrastruktur. Ein Online-Workshop zeigt, wie Unternehmen Lizenzen und Betriebsmodelle bewerten. (<a href=\"https://www.golem.de/specials/golemakademie/\">Golem Karrierewelt</a>, <a href=\"https://www.golem.de/specials/serverapps/\">Server-Applikationen</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216105&amp;page=1&amp;ts=1796710502\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-08T06:16:50+00:00",
+   "authors": [
+    {
+     "name": "Golem Karrierewelt"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764364d63c",
+   "_first_seen": "2026-12-08T07:07:28+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76436552a1": {
+   "title": "Riesige Aufnahmen, unzählige Details: Erste Bilder des Weltraumteleskops Roman",
+   "url": "https://www.heise.de/news/Riesige-Aufnahmen-unzaehlige-Details-Erste-Bilder-des-Weltraumteleskops-Roman-11552428.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Riesige-Aufnahmen-unzaehlige-Details-Erste-Bilder-des-Weltraumteleskops-Roman-11552428.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/4/1/6/Roman_Carina_Planetary_Nebula-da673cea03577fcc.jpeg\" alt=\"Ein helles Sternenfeld mit gleißendem Licht im oberen linken Bereich\"></a></p><p>Das Nancy Grace Roman Space Telescope ist das jüngste große Weltraumteleskop der NASA. Die ersten Aufnahmen unterstreichen jetzt, wozu es in der Lage ist.</p>",
+   "date_published": "2026-12-08T06:12:06+00:00",
+   "authors": [
+    {
+     "name": "Martin Holland"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76436552a1",
+   "_first_seen": "2026-12-08T07:07:28+00:00"
   }
  }
 }
