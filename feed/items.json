@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-08T14:09:45+00:00",
+ "updated": "2026-12-08T15:15:34+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-08T07:28:58+00:00",
-  "newest": "2026-12-08T14:05:30+00:00",
-  "new_items": 20
+  "oldest": "2026-12-08T09:07:16+00:00",
+  "newest": "2026-12-08T15:15:09+00:00",
+  "new_items": 21
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764ef9fbd4": {
@@ -182,97 +182,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764ee3c2b0",
-   "_first_seen": "2026-12-03T16:42:38+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764eed2c2b": {
-   "title": "Reolink OMVI 2i Ultra im Test: 4K-Überwachungskamera mit Akku & Home Assistant",
-   "url": "https://www.heise.de/bestenlisten/testbericht/reolink-omvi-2i-ultra-im-test-4k-ueberwachungskamera-mit-akku-und-home-assistant/e8ybk1g?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p>Zwei Linsen, Solarbetrieb und native Home-Assistant-Integration: Die OMVI 2i Ultra verspricht smarte Überwachung ohne Abo. Der Test klärt auf.</p>",
-   "date_published": "2026-12-03T15:15:23+00:00",
-   "authors": [
-    {
-     "name": "heise online"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764eed2c2b",
-   "_first_seen": "2026-12-03T16:42:38+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764eee6621": {
-   "title": "Europäische KI-Souveränität: Vodafone und Ionos lassen deutschen Gigafactory-Plan platzen",
-   "url": "https://www.golem.de/news/europaeische-ki-souveraenitaet-vodafone-und-ionos-lassen-deutschen-gigafactory-plan-platzen-2612-215985.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/215985-612165-612163_rc.jpg\" width=\"416\" height=\"234\" alt=\"215985-612165-612163_rc.jpg\">Kurz vor Ablauf der Bewerbungsfrist für die geplanten europäischen KI-Rechenzentren verliert der Baukonzern Hochtief seine zentralen Telekommunikations- und Cloud-Partner. (<a href=\"https://www.golem.de/specials/digitalesouveraenitaet/\">Souveränität</a>, <a href=\"https://www.golem.de/specials/vodafone/\">Vodafone</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=215985&amp;page=1&amp;ts=1796310302\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-03T15:07:15+00:00",
-   "authors": [
-    {
-     "name": "Achim Sawall"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764eee6621",
-   "_first_seen": "2026-12-03T16:42:38+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764eee8c4a": {
-   "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
-   "url": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/posts/2026/11/27/20261125_Bleeping-Computer-Article.png\" alt=\"20261125_Bleeping-Computer-Article.png\"></p>ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]",
-   "date_published": "2026-12-03T15:06:12+00:00",
-   "authors": [
-    {
-     "name": "Sponsored by Huntress Labs"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764eee8c4a",
-   "_first_seen": "2026-12-03T16:42:38+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764eeeb87b": {
-   "title": "AWS Continuum prüft Softwarepakete und erfasst KI-Agenten",
-   "url": "https://www.heise.de/news/AWS-Continuum-prueft-Softwarepakete-und-erfasst-KI-Agenten-11548121.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/AWS-Continuum-prueft-Softwarepakete-und-erfasst-KI-Agenten-11548121.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/2/3/0/ai-nerosymbo-hero1-amazon-news-1-adcc391d4dd7f210.jpeg\" alt=\"Abstrakte Illustration mit verschiedenen Fenstern, Diagrammen und Kurven\"></a></p><p>Lieferkette, eigener Code und KI-Agenten: AWS erweitert seinen Sicherheitsdienst Continuum und stellt mit Project C2 ein Werkzeug zur Fehlersuche vor.</p>",
-   "date_published": "2026-12-03T15:05:08+00:00",
-   "authors": [
-    {
-     "name": "Vincent  Rittner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764eeeb87b",
-   "_first_seen": "2026-12-03T16:42:38+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764ee83634": {
-   "title": "Microsoft erleichtert die Spieleentwicklung auf der Xbox",
-   "url": "https://www.heise.de/news/Microsoft-erleichtert-die-Spieleentwicklung-auf-der-Xbox-11548097.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Microsoft-erleichtert-die-Spieleentwicklung-auf-der-Xbox-11548097.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/2/1/8/shutterstock_2507081119-c91c2d215ebe201a.jpeg\" alt=\"Beleuchtetes Xbox-Logo an einer dunklen Wand.\"></a></p><p>Studios im ID@Xbox-Programm können reguläre Konsolen nun als GDK-Devkits freischalten. Auch Einreichung und Spieltests werden einfacher.</p>",
-   "date_published": "2026-12-03T14:55:20+00:00",
-   "authors": [
-    {
-     "name": "Alexander Preczek"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764ee83634",
-   "_first_seen": "2026-12-03T16:42:38+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764ee8360f": {
-   "title": "Apple kürt beste Apps und Spiele 2026 – drei deutsche Sieger",
-   "url": "https://www.heise.de/news/App-Store-Awards-2026-Drei-Auszeichnungen-gehen-nach-Deutschland-11547846.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/App-Store-Awards-2026-Drei-Auszeichnungen-gehen-nach-Deutschland-11547846.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/0/9/2/appstoreaward-b2566f6e2f1aa3fb.jpeg\" alt=\"Das App-Store-Logo als dreidimensionales weißes Objekt vor blauem Hintergrund.\"></a></p><p>Apple hat die besten Apps und Spiele des Jahres gekürt. Unter den 17 Gewinnern sind drei Titel aus Deutschland, darunter ein alter Bekannter auf dem Mac.</p>",
-   "date_published": "2026-12-03T14:55:20+00:00",
-   "authors": [
-    {
-     "name": "Malte Kirchner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764ee8360f",
-   "_first_seen": "2026-12-03T16:42:38+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764ee83600": {
-   "title": "Milliardenschaden durch Betrug: Brüssel nimmt Facebook und Instagram ins Visier",
-   "url": "https://www.heise.de/news/Fake-Werbung-EU-Kommission-sieht-Instagram-und-Facebook-in-der-Pflicht-11547963.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Fake-Werbung-EU-Kommission-sieht-Instagram-und-Facebook-in-der-Pflicht-11547963.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/1/5/1/shutterstock_2620925129-920427af373681fe.jpeg\" alt=\"Smartphone-Display mit Instagram-Logo, auf einer Tastatur liegend.\"></a></p><p>Die beiden Meta-Plattformen gehen laut EU-Kommission nicht entschlossen genug gegen Betrugsanzeigen vor. Es geht um Milliarden.</p>",
-   "date_published": "2026-12-03T14:55:20+00:00",
-   "authors": [
-    {
-     "name": "Falk Steiner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764ee83600",
    "_first_seen": "2026-12-03T16:42:38+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e764d0f2a48": {
@@ -9249,6 +9158,293 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7643a9cf2b",
    "_first_seen": "2026-12-08T14:09:45+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643be75af": {
+   "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/06/shield-zero-day.jpg\" alt=\"shield-zero-day.jpg\"></p>[...]",
+   "date_published": "2026-12-08T15:15:09+00:00",
+   "authors": [
+    {
+     "name": "Sponsored by Acronis"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643be75af",
+   "_first_seen": "2026-12-08T15:15:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643beb83c": {
+   "title": "SAP Patches Critical Flaws on December 2026 Patch Day",
+   "url": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2024/02/SAP.jpeg\" alt=\"SAP.jpeg\"></p><p>The software maker has released 38 new and updated security notes and advisories addressing 58 vulnerabilities.</p> \n<p>The post <a href=\"https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/\">SAP Patches Critical Flaws on December 2026 Patch Day</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-08T15:13:21+00:00",
+   "authors": [
+    {
+     "name": "Ionut Arghire"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643beb83c",
+   "_first_seen": "2026-12-08T15:15:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643befea1": {
+   "title": "Elektromobilität: Polizei zieht E-Scooter mit Tempo 99 aus dem Verkehr",
+   "url": "https://www.golem.de/news/elektromobilitaet-polizei-zieht-e-scooter-mit-tempo-99-aus-dem-verkehr-2612-216141.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216141-612913-612911_rc.jpg\" width=\"416\" height=\"234\" alt=\"216141-612913-612911_rc.jpg\">Die Polizei stoppt einen 15-Jährigen mit manipuliertem E-Scooter. In Bochum erreichte ein getunter E-Scooter sogar Tempo 119. (<a href=\"https://www.golem.de/specials/mobilitaet/\">Mobilität</a>, <a href=\"https://www.golem.de/specials/elektromobilitaet/\">Elektromobilität</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216141&amp;page=1&amp;ts=1796742421\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-08T15:11:37+00:00",
+   "authors": [
+    {
+     "name": "Peter Steinlechner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643befea1",
+   "_first_seen": "2026-12-08T15:15:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643bf3434": {
+   "title": "Dieser Fotodrucker schneidet Sticker aus: Cricut Stickerpix Print + Cut im Test",
+   "url": "https://www.heise.de/bestenlisten/testbericht/dieser-fotodrucker-schneidet-sticker-aus-cricut-stickerpix-print-cut-im-test/83xglk6?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p>Der Fotodrucker Cricut Stickerpix Print + Cut druckt Sticker per Thermosublimation und schneidet sie mit eingebautem Messer entlang der Kontur aus.</p>",
+   "date_published": "2026-12-08T15:10:53+00:00",
+   "authors": [
+    {
+     "name": "heise online"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643bf3434",
+   "_first_seen": "2026-12-08T15:15:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643b886ef": {
+   "title": "FR: Suspected ransomware attack forces Paris clinic to cancel nearly 150 operations",
+   "url": "https://databreaches.net/2026/12/08/fr-suspected-ransomware-attack-forces-paris-clinic-to-cancel-nearly-150-operations/",
+   "content_html": "Alexander Martin reports: A private clinic in Paris has canceled two days of surgeries and is transferring patients requiring urgent operations to other facilities following a reported ransomware attack. Clinique Bizet said in a notice to patients that all surgeries scheduled for Monday and Tuesday had been canceled, although consultations were still going ahead. The...",
+   "date_published": "2026-12-08T15:01:59+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643b886ef",
+   "_first_seen": "2026-12-08T15:15:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643b8c549": {
+   "title": "Atari Gamestation Go: Arcade-Handheld mit Trackball startet in Europa",
+   "url": "https://www.heise.de/news/Atari-Gamestation-Go-Arcade-Handheld-mit-Trackball-startet-in-Europa-11553423.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Atari-Gamestation-Go-Arcade-Handheld-mit-Trackball-startet-in-Europa-11553423.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/9/2/5/DGUNL-7189_Gamestation_Go_03_intl-992dca58078b91b2.jpeg\" alt=\"Hände bedienen den Atari Gamestation Go. Auf dem Display läuft ein Weltraumspiel, während der Daumen eine orange beleuchtete Taste drückt.\"></a></p><p>My Arcade liefert seinen Atari-Handheld mit Spezialsteuerung nun auch in weiteren Teilen der EU und Großbritannien aus. </p>",
+   "date_published": "2026-12-08T15:00:25+00:00",
+   "authors": [
+    {
+     "name": "Josef Erl"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643b8c549",
+   "_first_seen": "2026-12-08T15:15:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643b8c546": {
+   "title": "Neues Gesetz in USA: Schluss mit Hotlines ohne Menschen und versteckten Nummern",
+   "url": "https://www.heise.de/news/Neues-Gesetz-in-USA-Schluss-mit-Hotlines-ohne-Menschen-und-versteckten-Nummern-11552945.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Neues-Gesetz-in-USA-Schluss-mit-Hotlines-ohne-Menschen-und-versteckten-Nummern-11552945.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/6/8/3/shutterstock_2501777569-7bd5f488851fc2ec.jpeg\" alt=\"Weißes Schnurtelefon\"></a></p><p>Ein Gesetz in Kalifornien verpflichtet Firmen ab Januar, Kunden auf Wunsch mit einem menschlichen Servicemitarbeiter zu verbinden.</p>",
+   "date_published": "2026-12-08T15:00:25+00:00",
+   "authors": [
+    {
+     "name": "Carolin Riethmüller"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643b8c546",
+   "_first_seen": "2026-12-08T15:15:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643b9ab2d": {
+   "title": "South Africa port operator declares Force Majeure after cyberattack",
+   "url": "https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack",
+   "content_html": "Transnet Port Terminals (TPT) said in a statement that malicious software discovered on Friday prompted them to take the NAVIS terminal operating system offline.",
+   "date_published": "2026-12-08T14:54:36+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/cape_town_65f9e0b51e.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643b9ab2d",
+   "_first_seen": "2026-12-08T15:15:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643b9ab2a": {
+   "title": "NYC pension fund says vendor incident exposed member data",
+   "url": "https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data",
+   "content_html": "NYCERS, the largest municipal public employee retirement system in the U.S., confirmed claims made over the weekend by a ransomware gang.",
+   "date_published": "2026-12-08T14:54:36+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/nyc_new_york_bbdeddcba2.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643b9ab2a",
+   "_first_seen": "2026-12-08T15:15:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643bae4bb": {
+   "title": "Oak Ridge motor gives rare earth magnets the brush-off",
+   "url": "https://www.theregister.com/science/2026/12/08/oak-ridge-motor-gives-rare-earth-magnets-the-brush-off/5315276",
+   "content_html": "The US Department of Energy's Oak Ridge National Laboratory (ORNL) says its magnet-free brushless electric motor design could reduce reliance on rare earth elements, many of which are sourced from China. Developed with engineering firm BorgWarner, the system uses a rotary transformer to transfer electrical power wirelessly to the motor's rotor. That eliminates the brushes and slip rings normally used to supply the current, removing components that wear out over time. The design won an R&amp;D 100 Award last year, but ORNL says there were still challenges to solve. In traditional designs, brushes or wired excitation systems (a fancy label for applying the electrical current) also give the motor controller a way to monitor the field current, which governs torque and speed. Instead, the development team chose to produce an algorithm capable of accurately predicting the rotor current, allowing for smooth torque control and responsiveness. ORNL's chief pitch is that this design eliminates permanent magnets. Those made from rare earth elements, such as neodymium-iron-boron, have long been favored for delivering better performance, enabling smaller, lighter, and more energy-efficient electric motors. China is the largest global source of neodymium and its dominance extends to finished magnets: it produced more than 90 percent of the world's supply of neodymium magnets in 2024, according to the International Energy Agency. The same is true for other elements such as erbium and yttrium. In August, Beijing placed restrictions on their export, such as laws requiring companies to obtain a license before they can ship certain goods containing controlled rare earth materials, including some manufactured outside China. Alternatives to permanent-magnet motors have long been sought, such as wound rotor synchronous motor (WRSM) designs that create the rotor magnetic field using electrically energized windings. But these rely on brushes and slip rings to deliver the power, which have a shelf life. Another advantage of doing away with those components is that it reduces the motor size by 15 to 20 percent compared to the same motor using brushes, according to ORNL. This makes it closer in size and power density to more conventional permanent magnet motors, while WRSM designs tend to be bulkier. ORNL isn't the first to try and supply motors that don't need rare earth elements. Others have had a go, including Hitachi way back in 2012. The research lab says the technology directly addresses a primary cost driver in electric motor manufacturing by not using costly, price-volatile critical minerals such as neodymium and dysprosium, which can represent up to 60 percent of a motor's total material cost. It could also strengthen US domestic manufacturing. The research effort was funded through a cooperative agreement with BorgWarner and supported by the Department of Energy's Transportation Technologies Office in the Office of Critical Minerals and Energy Innovation. ®",
+   "date_published": "2026-12-08T14:45:38+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5294457&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643bae4bb",
+   "_first_seen": "2026-12-08T15:15:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643bb06d5": {
+   "title": "Cyber insurance giant Munich Re goes offline worldwide after attacks",
+   "url": "https://therecord.media/munich-re-cyber-insurance-offline",
+   "content_html": "Munich Re said it detected and managed cyberattacks targeting “several group entities” last week, and that it took their systems offline as a precaution. It has initiated a \"controlled restart\" this week.",
+   "date_published": "2026-12-08T14:44:38+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/Aerial_image_of_the_headquarters_of_Munich_Re_view_from_the_southeast_521223822c.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643bb06d5",
+   "_first_seen": "2026-12-08T15:15:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643bb988c": {
+   "title": "Iranian hacking group displays bomb threats on US jail inmates’ tablets",
+   "url": "https://databreaches.net/2026/12/08/iranian-hacking-group-displays-bomb-threats-on-us-jail-inmates-tablets/",
+   "content_html": "Graham Cluley reports: Inmates held in several US county jails have found themselves the unwitting recipients of bomb threats, after a hacking group linked to Iran targeted their tablet devices. The Handala Team hacking group, which security researchers and US government have previously linked to Iran’s Ministry of Intelligence and Security, emailed journalists at Reuters...",
+   "date_published": "2026-12-08T14:42:03+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643bb988c",
+   "_first_seen": "2026-12-08T15:15:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643a4a614": {
+   "title": "Suspected ransomware attack forces Paris clinic to cancel nearly 150 operations",
+   "url": "https://therecord.media/cyberattack-forces-paris-clinic-cancel-operations",
+   "content_html": "Clinique Bizet said in a notice to patients that all surgeries scheduled for Monday and Tuesday had been canceled. Reports said ransomware was the cause.",
+   "date_published": "2026-12-08T14:34:23+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/png",
+     "url": "http://cms.therecord.media/uploads/Clinique_Bizet_ae58ec5c61.png"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643a4a614",
+   "_first_seen": "2026-12-08T15:15:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643a526cb": {
+   "title": "Airbag-Fehlauslösung möglich: Rückruf für Porsche 911 und Panamera",
+   "url": "https://www.heise.de/news/Airbag-Fehlausloesung-moeglich-Rueckruf-fuer-Porsche-911-und-Panamera-11553341.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Airbag-Fehlausloesung-moeglich-Rueckruf-fuer-Porsche-911-und-Panamera-11553341.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/8/8/4/Porsche_911_GTS-a77a7ca4bac33928.jpeg\" alt=\"Ein Porsche 911 GTS steht am Straßenrand\"></a></p><p>Ein bei der Lenkradmontage eingeklemmtes Kabel kann den Fahrerairbag zur Unzeit auslösen. Porsche ruft weltweit über 51.000 Fahrzeuge zurück.</p>",
+   "date_published": "2026-12-08T14:30:51+00:00",
+   "authors": [
+    {
+     "name": "Florian Pillau"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643a526cb",
+   "_first_seen": "2026-12-08T15:15:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643a5d2c2": {
+   "title": "Nestlé spricht von Cybersicherheitsvorfall – Kriminelle fordern offenbar 80 Millionen Dollar",
+   "url": "https://www.spiegel.de/netzwelt/nestle-spricht-von-cybersicherheitsvorfall-kriminelle-fordern-offenbar-80-millionen-dollar-a-ee7ef7b3-c99a-4e03-88b2-223d6d3d6f69#ref=rss",
+   "content_html": "Der ​Schweizer Nahrungsmittelkonzern Nestlé untersucht Hinweise auf einen Cybersicherheitsvorfall. Einem Bericht zufolge soll eine Ransomware-Gruppe damit drohen, Hunderttausende interne Dateien zu veröffentlichen.",
+   "date_published": "2026-12-08T14:26:11+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/60b16be9-b2b9-443e-a483-15d5d73ac6ed_w520_r2.08_fpx30_fpy45.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643a5d2c2",
+   "_first_seen": "2026-12-08T15:15:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643a61a88": {
+   "title": "Nach Wahl in Sachsen-Anhalt: IT-Wirtschaft warnt vor Medien-Plänen der AfD",
+   "url": "https://www.golem.de/news/nach-wahl-in-sachsen-anhalt-it-wirtschaft-warnt-vor-medien-plaenen-der-afd-2612-216139.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216139-612900-612898_rc.jpg\" width=\"416\" height=\"234\" alt=\"216139-612900-612898_rc.jpg\">Erstmals seit 1945 ist wieder ein Rechtsextremer zum Ministerpräsidenten gewählt worden. Der IT-Verband Eco warnt vor den Folgen. (<a href=\"https://www.golem.de/specials/ard/\">ARD</a>, <a href=\"https://www.golem.de/specials/breko/\">Breko</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216139&amp;page=1&amp;ts=1796739362\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-08T14:24:13+00:00",
+   "authors": [
+    {
+     "name": "Friedhelm Greis"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643a61a88",
+   "_first_seen": "2026-12-08T15:15:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643a65f33": {
+   "title": "TeamViewer urges customers to patch max severity RCE chain",
+   "url": "https://databreaches.net/2026/12/08/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+   "content_html": "Sergiu Gatlan reports: Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. Tracked as CVE-2026-125690, this maximum-severity vulnerability affects TeamViewer Remote, TeamViewer Tensor, and TeamViewer ONE, and unauthenticated threat actors can exploit it in low-complexity attacks that don’t...",
+   "date_published": "2026-12-08T14:22:21+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643a65f33",
+   "_first_seen": "2026-12-08T15:15:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643a67dca": {
+   "title": "Viele Konzernteile betroffen: So massiv war der Cyberangriff auf Ionos",
+   "url": "https://www.heise.de/news/Viele-Konzernteile-betroffen-So-massiv-war-der-Cyberangriff-auf-Ionos-11550329.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Viele-Konzernteile-betroffen-So-massiv-war-der-Cyberangriff-auf-Ionos-11550329.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/3/4/7/shutterstock_1159844176-9086596253090e3c.jpeg\" alt=\"Washington Post: Trump bestätigt Cyberangriff gegen Russland 2018\"></a></p><p>Eine Pressemitteilung ließ bereits das Ausmaß der Attacke erahnen, Stück für Stück kommen neue Details ans Licht.</p>",
+   "date_published": "2026-12-08T14:21:32+00:00",
+   "authors": [
+    {
+     "name": "Dr. Christopher Kunz"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643a67dca",
+   "_first_seen": "2026-12-08T15:15:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643a67dc4": {
+   "title": "Satelliten könnten Nachthimmel extrem verändern",
+   "url": "https://www.heise.de/news/Satelliten-koennten-Nachthimmel-extrem-veraendern-11553331.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Satelliten-koennten-Nachthimmel-extrem-veraendern-11553331.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/8/7/9/shutterstock_2148291709-e4ce5f7e99b26bcc.jpeg\" alt=\"Langzeitbelichtung von Sternspuren über einer dunklen Landschaft mit einem Gewässer\"></a></p><p>Ein Satellitenunternehmen will nachts Sonnenlicht auf die Erde lenken und SpaceX darf eine Million weitere Satelliten ins All senden. Forschende warnen.</p>",
+   "date_published": "2026-12-08T14:21:32+00:00",
+   "authors": [
+    {
+     "name": "Simone Humml"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643a67dc4",
+   "_first_seen": "2026-12-08T15:15:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643a79122": {
+   "title": "Fortra revokes all Cobalt Strike licenses after ‘AI-driven’ security incident",
+   "url": "https://therecord.media/fortra-revokes-cobalt-strike-licenses-ai-driven-incident",
+   "content_html": "Fortra said it “took our download server offline and revoked all current license keys,” while releasing a new version of the Cobalt Strike that is “functionally the same” but rejects the old licenses.",
+   "date_published": "2026-12-08T14:14:22+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/fortra_black_hat_2026_80707737d1.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643a79122",
+   "_first_seen": "2026-12-08T15:15:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643a0249e": {
+   "title": "heise+ | Prozessor-Leistung richtig messen: Was CPU-Benchmarks wirklich verraten",
+   "url": "https://www.heise.de/hintergrund/Prozessor-Leistung-richtig-messen-Was-CPU-Benchmarks-wirklich-verraten-11532718.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Prozessor-Leistung-richtig-messen-Was-CPU-Benchmarks-wirklich-verraten-11532718.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/5/4/4/2/chh.CPU_Bench-2038867911-jnac_ONLINE-77a5fe8326cf60ba.jpeg\" alt=\"Ein Mainboard mit angeschlossenem Messgeraet auf blauem Hintergrund.\"></a></p><p>Viele Kerne und hoher Takt sind nicht alles: Wir erklären anhand unserer Benchmarks, wie Caches, Power-Limits und Architekturen die Rechenleistung beeinflussen.</p>",
+   "date_published": "2026-12-08T14:11:25+00:00",
+   "authors": [
+    {
+     "name": "Christian Hirsch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643a0249e",
+   "_first_seen": "2026-12-08T15:15:34+00:00"
   }
  }
 }
