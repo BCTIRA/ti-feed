@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-08T22:48:05+00:00",
+ "updated": "2026-12-08T23:50:02+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-08T14:05:30+00:00",
-  "newest": "2026-12-08T22:32:14+00:00",
-  "new_items": 5
+  "oldest": "2026-12-08T14:14:22+00:00",
+  "newest": "2026-12-08T23:20:17+00:00",
+  "new_items": 3
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764d4e5a95": {
@@ -168,54 +168,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764d3b42a5",
-   "_first_seen": "2026-12-04T05:47:18+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d2de43e": {
-   "title": "Nvidia-CEO: Jensen Huang gesteht, dass Nvidia-Chips nach China geschmuggelt wurden",
-   "url": "https://www.golem.de/news/nvidia-ceo-jensen-huang-gesteht-dass-nvidia-chips-nach-china-geschmuggelt-wurden-2612-215998.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/215998-612237-612235_rc.jpg\" width=\"416\" height=\"234\" alt=\"215998-612237-612235_rc.jpg\">In der Anhörung vor dem US-Senat musste sich der Nvidia-CEO mehr als drei Stunden lang verantworten. Dabei kommen einige Geständnisse. (<a href=\"https://www.golem.de/specials/jensenhuang/\">Jensen Huang</a>, <a href=\"https://www.golem.de/specials/nvidia/\">Nvidia</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=215998&amp;page=1&amp;ts=1796340061\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-03T23:24:00+00:00",
-   "authors": [
-    {
-     "name": "Oliver Nickel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d2de43e",
-   "_first_seen": "2026-12-04T05:47:18+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d2e69a7": {
-   "title": "Upgrading encryption is Y2K without a deadline – but even more painful",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/03/upgrading-encryption-is-y2k-without-a-deadline-but-even-more-painful/5314456",
-   "content_html": "When the world became aware of the Year 2000 bug, we had years to prepare and a hard deadline to meet. We’ve been given no such luxury by the urgent call on Wednesday to hurry up and move to post-quantum cryptography. Those who remember the push to remediate the Y2K bug will tell you it was easy to identify the most likely sources of Y2K trouble, but finding all the potential risks was far harder and the rewards for finding every flaw were uncertain. Harder still was explaining why your IT team needed extra funds for what might be a snipe hunt. Every organization now gets to play this game again but without a deadline to focus their attention, and in a more-connected world in which errors or omissions will have greater consequences. With most major economies currently sputtering, plenty of boards will push back when asked for big cryptography remediation budgets. They should also push back against timid regulation of AI, which has now given organizations two giant headaches in a year. The first was coping with the beyond-exponential increase discovery of software flaws and the subsequent flood of patches, a combination that has left every IT estate on rickety foundations. Now comes the need to upgrade cryptography with urgency, but without a deadline. The AI industry promised effortless efficiency and insight, followed by fat profits, and abundance for all in a world freed from disease and strife. Instead, it’s giving us rolling crises, pervasive anxiety, and Y2K all over again. ®",
-   "date_published": "2026-12-03T23:18:54+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=1684142&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d2e69a7",
-   "_first_seen": "2026-12-04T05:47:18+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d2eb9e7": {
-   "title": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",
-   "url": "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought",
-   "content_html": "Recent attacks on water and sewer systems are putting pressure on government officials to act, but desperately needed expertise and funding are likely to be slow to arrive.",
-   "date_published": "2026-12-03T23:15:49+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltb0f38534a7fbde65/6b09fb329a352d89bff89079/industrial-water-system-Contributor_4045-shutterstock.jpg?width=1600&amp;quality=80&amp;disable=upscale"
-    }
-   ],
-   "authors": [
-    {
-     "name": "Robert Lemos"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d2eb9e7",
    "_first_seen": "2026-12-04T05:47:18+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e764d45d468": {
@@ -9616,6 +9568,54 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7643e2d51f",
    "_first_seen": "2026-12-08T22:48:05+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643fa6600": {
+   "title": "Final Patch Tuesday of 2026 puts Microsoft on the naughty list with 1,329 CVEs, 2 zero-days",
+   "url": "https://www.theregister.com/patches/2026/12/08/final-patch-tuesday-of-2026-puts-microsoft-on-the-naughty-list-with-1329-cves-2-zero-days/5315419",
+   "content_html": "Microsoft’s final Patch Tuesday of the year won’t bring any holiday cheer to patch managers with yet another month of bugs topping the 1,000 mark, two zero-days under attack – one with no permanent fix – and two other vulnerabilities listed as publicly known. Bah humbug indeed. Redmond disclosed 1,329 Microsoft CVEs for December, and while it’s not a record-breaking month – that dubious distinction goes to October, with 1,474 vulnerabilities – it does push the total CVE count for 2026 above 6,600, setting a record for the most Microsoft security flaws disclosed in any year. As Trend Micro’s Zero Day Initiative bug-hunting boss Dustin Childs noted, the previous yearly record was 1,250 CVEs, and this was back in 2020. This comes less than a month after the total number of CVEs disclosed across all vendors' products in 2026 surpassed 100,000. That's more than double 2025’s total, and we can all thank AI for this gift that keeps on giving. To add more coal to Microsoft admins’ stockings: Redmond still doesn’t have a fix for the critical Exchange zero-day it warned about over the weekend. There’s also a critical Azure vulnerability that’s under active exploitation, plus two other CVEs listed as publicly known, meaning information about these security holes was already available to potential attackers before Microsoft's December security release. 0-days under attack Topping this month’s remediation priority list is a critical spoofing vulnerability in Exchange Server. It’s tracked as CVE-2026-145693, and Microsoft sounded the alarm on this bug on Sunday, warning it was under attack. It still doesn’t have a permanent patch, just an emergency mitigation. We don’t know how widespread exploitation is, but on Monday, the US Cybersecurity and Infrastructure Security Agency (CISA) told federal agencies they need to mitigate by Thursday. Next up: CVE-2026-139934, a critical, 9.8 CVSS rated Azure API Management elevation of privilege vulnerability that both Microsoft and CISA warn is under active exploitation. It’s due to an authorization flaw in Azure API Management, and an unauthorized attacker can abuse this to elevate privileges over a network and perform unauthorized administrative operations, including secrets-management operations. Because it’s a cloud issue, there’s no patch for customers to download. But they still do need to take action and rotate credentials and secrets stored in Azure API Management (APIM) and in Azure Key Vault that are referenced by APIM. If you rotated after the November 21 or 24 Azure Service Health notifications, no need to rotate again. But if you haven’t, do this asap. Publicly known CVEs The two bugs listed as publicly known are CVE-2026-135312, a Windows Narrator elevation of privilege vulnerability, and CVE-2026-20961, a Microsoft Entra Connect elevation of privilege bug. CVE-2026-135312 can be exploited by an “unauthenticated attacker with physical access to an affected device by using Windows Narrator from the lock screen to bypass sign-in restrictions and run code in the context of the account used by the Windows sign-in experience,” Redmond said. No interaction by another user is required. CVE-2026-20961 allows miscreants to escalate from write privileges on a synced on-premises Entra account to administrator privileges in the Entra cloud tenant. “This attack, often referred to as Syncjacking, leverages the synchronization process between on-premises and cloud environments to achieve full account takeover,” according to Microsoft. RCEs everywhere In addition to the above-mentioned four flaws, Childs lists a handful of remote code execution (RCE) bugs as \"severe and interesting,” starting with CVE-2026-135353. This is a Windows OLE out-of-bounds write vulnerability that allows unauthenticated, remote attackers to execute code. “That adds up to wormable, and the exploit vector is about as bad as it gets, and OLE is deeply embedded across Windows. Microsoft also says Exploitation More Likely on this one, so if you’re not running Exchange on prem, this is your top priority,” Childs said. You should also prioritize CVE-2026-130196 and CVE-2026-136562, two critical SharePoint Server vulnerabilities that allow unauthenticated remote code execution. CVE-2026-142748 is a .NET Framework RCE that Microsoft describes as “Exploitation More Likely.” “The critical detail here is the blast radius: Exchange Server and SharePoint Server are also vulnerable through this bug, since both use the ASP.NET compilation pipeline,” Childs wrote. “The good news is you don't need separate patches for them. Installing the .NET Framework update on the underlying Windows/Windows Server system covers all three.” And finally, yet another Exchange Server flaw, tracked as CVE-2026-132569, allows RCE on the server itself, and without any user interaction. “An unauthenticated attacker could exploit this vulnerability over the network by sending a specially crafted email attachment to an affected Exchange server,” Redmond explained. At least this Exchange bug isn’t under active exploitation. Yet. “The caveat here is that exploitation depends on the affected Exchange server having specific runtime components for attachment processing installed,” according to Childs. “If those components aren't present, the vulnerable code path isn't reachable. Still, I wouldn’t ignore this one or hope those mitigations hold.” ®",
+   "date_published": "2026-12-08T23:20:17+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5315423&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643fa6600",
+   "_first_seen": "2026-12-08T23:50:02+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643e47350": {
+   "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2022/10/09/cyber-key.jpg\" alt=\"cyber-key.jpg\"></p>Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC). [...]",
+   "date_published": "2026-12-08T23:01:12+00:00",
+   "authors": [
+    {
+     "name": "Lawrence Abrams"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643e47350",
+   "_first_seen": "2026-12-08T23:50:02+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643e556e5": {
+   "title": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
+   "url": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
+   "content_html": "December's release included patches for two zero-days under active exploitation and a critical .Net flaw dubbed \"NemesIIS.\"",
+   "date_published": "2026-12-08T22:52:27+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt09633e78c3468188/6b18793b03909e1724e67e09/bugs_TSViPhoto_shutterstock.jpg?width=1600&amp;quality=80&amp;disable=upscale"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Jai Vijayan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643e556e5",
+   "_first_seen": "2026-12-08T23:50:02+00:00"
   }
  }
 }
