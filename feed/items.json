@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-08T17:29:52+00:00",
+ "updated": "2026-12-08T18:21:08+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-08T11:08:08+00:00",
-  "newest": "2026-12-08T17:23:05+00:00",
-  "new_items": 12
+  "oldest": "2026-12-08T11:37:28+00:00",
+  "newest": "2026-12-08T18:19:00+00:00",
+  "new_items": 10
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764d0f2a48": {
@@ -31,187 +31,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764d0f2a41",
-   "_first_seen": "2026-12-03T18:42:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d09f5ee": {
-   "title": "Thailand confirms cyberattack on Prime Minister’s Office and consular data",
-   "url": "https://databreaches.net/2026/12/03/thailand-confirms-cyberattack-on-prime-ministers-office-and-consular-data/",
-   "content_html": "Paul Parashchak reports: Thailand’s government has confirmed a cybersecurity incident involving information systems at the Prime Minister’s Office and data belonging to the Department of Consular Affairs. Authorities have launched an urgent investigation to determine what information may have been stolen and prevent further unauthorized disclosures, according to Thai Enquirer on December 3, 2026. […]...",
-   "date_published": "2026-12-03T18:12:30+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d09f5ee",
-   "_first_seen": "2026-12-03T18:42:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d09f5eb": {
-   "title": "‘Do Not Ignore This’: Big Tech Warns World To Adopt Advanced Encryption As AI Advances",
-   "url": "https://databreaches.net/2026/12/03/do-not-ignore-this-big-tech-warns-world-to-adopt-advanced-encryption-as-ai-advances/",
-   "content_html": "Raphael Satter reports: A coalition of U.S. tech companies on Wednesday issued an extraordinary late-night call for organizations to urgently adopt an advanced form of encryption “as soon as possible,” with one executive saying online, “Do not ignore this. Do not underestimate it.” In nearly identical messages, OpenAI, Anthropic, Cloudflare and Alphabet’s Google said they...",
-   "date_published": "2026-12-03T18:12:30+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d09f5eb",
-   "_first_seen": "2026-12-03T18:42:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764ef4c5f2": {
-   "title": "KI-Rechenzentren in Deutschland: Greenpeace-Liste schreckt Betreiber auf",
-   "url": "https://www.heise.de/news/KI-Rechenzentren-in-Deutschland-Greenpeace-Liste-schreckt-Betreiber-auf-11548495.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/KI-Rechenzentren-in-Deutschland-Greenpeace-Liste-schreckt-Betreiber-auf-11548495.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/4/1/8/Equnix-Ffm-2024-d9459a1e68e2a502.jpeg\" alt=\"Blick auf Rechenzentren und Baukräne\"></a></p><p>Greenpeace bewertet 22 von 33 Projekten für KI-Rechenzentren als „mangelhaft“ oder „untragbar“. Branchenverbände halten dagegen, fordern aber auch Transparenz.</p>",
-   "date_published": "2026-12-03T17:53:11+00:00",
-   "authors": [
-    {
-     "name": "Christof Windeck"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764ef4c5f2",
-   "_first_seen": "2026-12-03T18:42:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764ef4ca2f": {
-   "title": "Port of Rotterdam investigating theft of employee data",
-   "url": "https://therecord.media/rotterdam-port-cyberattack-data",
-   "content_html": "The Port of Rotterdam said it recently suffered a cyberattack that gave hackers access to the personal information of its employees.",
-   "date_published": "2026-12-03T17:53:03+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/Port_of_Rotterdam_afc8f1f67e.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764ef4ca2f",
-   "_first_seen": "2026-12-03T18:42:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764ef4ecee": {
-   "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
-   "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
-   "content_html": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action. \n \nThe one requirement is network access to the controller's online services, the interface used to program and manage it. \n \nThirteen of the 26 affected products have a fixed version",
-   "date_published": "2026-12-03T17:52:04+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEix8Ig7r0TqBGEuWxq9zvl9R_J_6uk11m1PtHoA8dUTyszn_U7G7rrWmvfdeKln900CYbjGFh_oJ4KFr_YObq87Ype9_9uA0SMA-FRJO31xec54M6nrzdK901ZFRlE6y6751ohY3J5wfxz2oEmPVGP2ckobpP0Sh5mRlbfAUyrpJaPHvXgzqkmYoP9MpQY/s1600/plc2shell.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764ef4ecee",
-   "_first_seen": "2026-12-03T18:42:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764ef4ece4": {
-   "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
-   "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
-   "content_html": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the payload. \n \nThe campaign, according to Island, has been active since September 25, 2026, and spans four waves and eight packages, with the attacker progressively iterating its evasion",
-   "date_published": "2026-12-03T17:52:04+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjsKZXZf1fBFdpwOjOmxFOto4WQ2oR_dMCxfX7A4q2E8F718AOsm-afRDHWZIDVlYKrFBsGtwDsYe7UUtfOHxF5VhaFxkKq4XlRwBIudqUeESVOOIL_y9DVp8wLcUDX-opYZczM_dAMGnHZsqLKVqm2X4WomHof2gks_3Isn557fZYrZCScVDDXjYsphHM/s1600/pypi.png"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764ef4ece4",
-   "_first_seen": "2026-12-03T18:42:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764ef4eccd": {
-   "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
-   "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
-   "content_html": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. \n \nThe servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and point an agent such as Claude, Cursor, or Cline at it before it runs. In an isolated test, the",
-   "date_published": "2026-12-03T17:52:04+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPXboQzgJndDBASR9_y_dpp9gVyWZ4H8SymCSkjDVfuS0Oflz5YRkEjrqNewUTt6_K6qNlrFrxxhosUaMCwz_s2wEp4VViPAyyPpi5mjYouV_0YaHGBwRGux7RtUn5hnflQ3hkDKOCZn4odU6fWKdtgFh1PRLi2dgMSwLuOpx4NcJwQZQzZQ3wsQ1Uxwk/s1600/mcp-ai.png"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764ef4eccd",
-   "_first_seen": "2026-12-03T18:42:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764ef577c9": {
-   "title": "Anzeige: Reverse Engineering mit KI: Software ohne Coding nachbauen",
-   "url": "https://www.golem.de/news/anzeige-reverse-engineering-mit-ki-software-ohne-coding-nachbauen-2612-215885.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/215885-611690-611688_rc.jpg\" width=\"416\" height=\"234\" alt=\"215885-611690-611688_rc.jpg\">Reverse Engineering mit KI ermöglicht den Nachbau von Softwarefunktionen ohne Programmierkenntnisse. Ein Workshop vermittelt die Methode anhand praktischer Beispiele. (<a href=\"https://www.golem.de/specials/golemakademie/\">Golem Karrierewelt</a>, <a href=\"https://www.golem.de/specials/programmiersprache/\">Programmiersprachen</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=215885&amp;page=1&amp;ts=1796319903\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-03T17:48:17+00:00",
-   "authors": [
-    {
-     "name": "Golem Karrierewelt"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764ef577c9",
-   "_first_seen": "2026-12-03T18:42:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764ef577c4": {
-   "title": "Anzeige: DJIs neue 4K-Kamera mit Gimbal erreicht Amazons 90-Tage-Tiefpreis",
-   "url": "https://www.golem.de/news/anzeige-djis-neue-4k-kamera-mit-gimbal-erreicht-amazons-90-tage-tiefpreis-2612-215996.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/215996-612228-612226_rc.jpg\" width=\"416\" height=\"234\" alt=\"215996-612228-612226_rc.jpg\">Die DJI Osmo Pocket 4P Vlog Combo mit zwei Kameras, 4K/240 fps und reichlich Zubehör erreicht bei Amazon den 90-Tage-Tiefpreis. (<a href=\"https://www.golem.de/specials/dji/\">DJI</a>, <a href=\"https://www.golem.de/specials/digitalkamera/\">Kameras</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=215996&amp;page=1&amp;ts=1796319902\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-03T17:48:17+00:00",
-   "authors": [
-    {
-     "name": "Benjamin Gründken"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764ef577c4",
-   "_first_seen": "2026-12-03T18:42:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764ef6ed3d": {
-   "title": "Instagram und Facebook: Meta droht EU-Strafe wegen zu vieler betrügerischer Anzeigen",
-   "url": "https://www.spiegel.de/netzwelt/netzpolitik/instagram-und-facebook-meta-droht-eu-strafe-wegen-zu-vieler-betruegerischer-anzeigen-a-dcd580ce-7142-4b41-8eb4-faacf1193eaf#ref=rss",
-   "content_html": "Die EU-Kommission geht wegen problematischer Werbeanzeigen gegen Meta vor: Der US-Konzern tue nicht genug, um Betrugsmaschen aufzudecken und gefälschte Anzeigen zu entfernen. Meta widerspricht.",
-   "date_published": "2026-12-03T17:38:05+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://cdn.prod.www.spiegel.de/images/3d7187b3-db6b-4717-b9df-0ad890d65bf3_w520_r2.08_fpx43.33_fpy55.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764ef6ed3d",
-   "_first_seen": "2026-12-03T18:42:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764ef7d125": {
-   "title": "„Europarechner“: Lautloser Mini-PC mit EU-Hardware",
-   "url": "https://www.heise.de/news/Europarechner-Lautloser-Mini-PC-mit-EU-Hardware-11548479.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Europarechner-Lautloser-Mini-PC-mit-EU-Hardware-11548479.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/4/1/0/exone_Business_Mini_EUROPA_X15_L_fterlos-8a65d98152bb3f64.jpeg\" alt=\"Ein kompakter, silberner Mini-PC mit Anschlüssen an der Vorderseite auf schwarzen Standfüßen.\"></a></p><p>Extra Computer verwendet bei einem Mini-PC möglichst viele Komponenten aus Europa. Das Gehäuse wird in Deutschland gefräst.</p>",
-   "date_published": "2026-12-03T17:32:14+00:00",
-   "authors": [
-    {
-     "name": "Mark Mantel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764ef7d125",
-   "_first_seen": "2026-12-03T18:42:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764ef7d116": {
-   "title": "Gasspeicher nur noch halb voll: Keine Krise, aber der Puffer wird jetzt kleiner",
-   "url": "https://www.heise.de/news/Gasspeicher-nur-noch-halb-voll-Keine-Krise-aber-der-Puffer-wird-jetzt-kleiner-11548339.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Gasspeicher-nur-noch-halb-voll-Keine-Krise-aber-der-Puffer-wird-jetzt-kleiner-11548339.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/3/4/0/shutterstock_2190282411-e45d3edc65faf1df.jpeg\" alt=\"Zählwerk eines Gasmessgeräts der Marke Pipersberg mit Ziffern\"></a></p><p>Zu diesem Zeitpunkt so stark geleert waren Deutschlands Gasspeicher seit mindestens 15 Jahren nicht mehr. Ein Anlass für Wachsamkeit, sagen Experten.</p>",
-   "date_published": "2026-12-03T17:32:14+00:00",
-   "authors": [
-    {
-     "name": "Martin Holland"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764ef7d116",
    "_first_seen": "2026-12-03T18:42:30+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e764d4e5a95": {
@@ -9513,6 +9332,140 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7643ca7c93",
    "_first_seen": "2026-12-08T17:29:52+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643c43164": {
+   "title": "Australian postal service hack impacts 5 million, exposes employee salary and investment data",
+   "url": "https://therecord.media/australia-post-hacked-employee-customer-data-breached",
+   "content_html": "Australia Post's current and former employees fared worse in a recent data breach than customers did — their stolen information included salary information and retirement fund names.",
+   "date_published": "2026-12-08T18:19:00+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/australia_post_yujie_wang_unsplash_2a4d51ce81.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643c43164",
+   "_first_seen": "2026-12-08T18:21:08+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643c4b57a": {
+   "title": "Canva bündelt Gestaltungs-KI im Assistenten Cora",
+   "url": "https://www.heise.de/news/Canva-buendelt-Gestaltungs-KI-im-Assistenten-Cora-11552851.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Canva-buendelt-Gestaltungs-KI-im-Assistenten-Cora-11552851.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/6/3/4/Brand-e82e7bb23f76500e.png\" alt=\"Cora-Assistent in Canva\"></a></p><p>Der KI-Assistent Cora soll in der Design-App Canva aus Vorgaben Präsentationen, Webseiten und Werbematerial erstellen, die sich anschließend bearbeiten lassen.</p>",
+   "date_published": "2026-12-08T18:15:02+00:00",
+   "authors": [
+    {
+     "name": "Andre Kramer"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643c4b57a",
+   "_first_seen": "2026-12-08T18:21:08+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643c4b579": {
+   "title": "KI-Agenten sollen Kontext teilen: Neuer Vorstoß von OpenAI, Microsoft und Co.",
+   "url": "https://www.heise.de/news/KI-Agenten-OpenAI-Nvidia-und-Microsoft-fordern-Standards-fuer-Datenaustausch-11553699.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/KI-Agenten-OpenAI-Nvidia-und-Microsoft-fordern-Standards-fuer-Datenaustausch-11553699.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/0/6/7/shutterstock_781928653-07228929d1ae1e0b.jpeg\" alt=\"Aktenschrank\"></a></p><p>OpenAI, Microsoft, Nvidia und Notion wollen Standards etablieren, damit KI-Agenten gelernten Kontext nahtlos austauschen können.</p>",
+   "date_published": "2026-12-08T18:15:02+00:00",
+   "authors": [
+    {
+     "name": "Carolin Riethmüller"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643c4b579",
+   "_first_seen": "2026-12-08T18:21:08+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643c54f53": {
+   "title": "Anzeige: Zum Tiefstpreis - Xiaomi 18 Pro über 200 Euro günstiger für Prime-Mitglieder",
+   "url": "https://www.golem.de/news/anzeige-zum-tiefstpreis-xiaomi-18-pro-ueber-200-euro-guenstiger-fuer-prime-mitglieder-2612-216153.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216153-612966-612964_rc.jpg\" width=\"416\" height=\"234\" alt=\"216153-612966-612964_rc.jpg\">Im exklusiven Prime-Angebot verkauft Amazon das kürzlich erschienene Xiaomi 18 Pro in der 12+256-GByte-Variante zum Tiefstpreis. (<a href=\"https://www.golem.de/specials/handy/\">Handy</a>, <a href=\"https://www.golem.de/specials/smartphone/\">Smartphone</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216153&amp;page=1&amp;ts=1796752742\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-08T18:10:34+00:00",
+   "authors": [
+    {
+     "name": "Erik Körner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643c54f53",
+   "_first_seen": "2026-12-08T18:21:08+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643c01794": {
+   "title": "Anzeige: IT-Sicherheit: Bei Cyberangriffen richtig reagieren",
+   "url": "https://www.golem.de/news/anzeige-it-sicherheit-bei-cyberangriffen-richtig-reagieren-2612-216152.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216152-612962-612960_rc.jpg\" width=\"416\" height=\"234\" alt=\"216152-612962-612960_rc.jpg\">Bei Cyberangriffen sind die ersten Maßnahmen entscheidend. Ein Workshop der Golem Karrierewelt vermittelt Incident Response und IT-Forensik für den Ernstfall. (<a href=\"https://www.golem.de/specials/golemakademie/\">Golem Karrierewelt</a>, <a href=\"https://www.golem.de/specials/sicherheitsluecke/\">Sicherheitslücke</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216152&amp;page=1&amp;ts=1796751902\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-08T17:49:52+00:00",
+   "authors": [
+    {
+     "name": "Golem Karrierewelt"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643c01794",
+   "_first_seen": "2026-12-08T18:21:08+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643c01790": {
+   "title": "Anzeige: Wiederkehrende Aufgaben in Microsoft 365 automatisieren",
+   "url": "https://www.golem.de/news/anzeige-wiederkehrende-aufgaben-in-microsoft-365-automatisieren-2612-216106.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216106-612750-612748_rc.jpg\" width=\"416\" height=\"234\" alt=\"216106-612750-612748_rc.jpg\">Mit Microsoft Power Automate lassen sich Routineaufgaben in Microsoft 365 automatisieren. Ein Online-Workshop zeigt, wie Flows Daten einbinden und Freigaben anfordern. (<a href=\"https://www.golem.de/specials/golemakademie/\">Golem Karrierewelt</a>, <a href=\"https://www.golem.de/specials/serverapps/\">Server-Applikationen</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216106&amp;page=1&amp;ts=1796751901\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-08T17:49:52+00:00",
+   "authors": [
+    {
+     "name": "Golem Karrierewelt"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643c01790",
+   "_first_seen": "2026-12-08T18:21:08+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643c0d4b4": {
+   "title": "KI-Agenten: OpenAI, Nvidia und Microsoft fordern Standards für Datenaustausch",
+   "url": "https://www.heise.de/news/KI-Agenten-OpenAI-Nvidia-und-Microsoft-fordern-Standards-fuer-Datenaustausch-11553699.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/KI-Agenten-OpenAI-Nvidia-und-Microsoft-fordern-Standards-fuer-Datenaustausch-11553699.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/0/6/7/shutterstock_781928653-07228929d1ae1e0b.jpeg\" alt=\"Aktenschrank\"></a></p><p>OpenAI, Microsoft, Nvidia und Notion wollen Standards etablieren, damit KI-Agenten gelernten Kontext nahtlos austauschen können.</p>",
+   "date_published": "2026-12-08T17:44:20+00:00",
+   "authors": [
+    {
+     "name": "Carolin Riethmüller"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643c0d4b4",
+   "_first_seen": "2026-12-08T18:21:08+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643c0d4ac": {
+   "title": "Cloudriesen unter Aufsicht: AWS und Azure müssen sich öffnen",
+   "url": "https://www.heise.de/news/EU-Kommission-Amazons-und-Microsofts-Clouddienste-sind-Gatekeeper-11553585.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/EU-Kommission-Amazons-und-Microsofts-Clouddienste-sind-Gatekeeper-11553585.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/0/1/0/P-071007_00-02_01-ORIGINAL-899027-2316eac9351f0c19.jpeg\" alt=\"Teresa Ribera steht an einem Rednerpult der Europäischen Kommission\"></a></p><p>Erstmals unterfallen Cloudangebote dem Digital Markets Act. AWS und Azure sollen Kunden den Anbieterwechsel erleichtern.</p>",
+   "date_published": "2026-12-08T17:44:20+00:00",
+   "authors": [
+    {
+     "name": "Falk Steiner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643c0d4ac",
+   "_first_seen": "2026-12-08T18:21:08+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643c18819": {
+   "title": "Anzeige: Ankers praktisches Reise-Ladegerät gibt es bei Amazon zum Bestpreis",
+   "url": "https://www.golem.de/news/anzeige-ankers-praktisches-reise-ladegeraet-gibt-es-bei-amazon-zum-bestpreis-2612-216150.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216150-612955-612953_rc.jpg\" width=\"416\" height=\"234\" alt=\"216150-612955-612953_rc.jpg\">Das Reise-Ladegerät von Anker macht das Reisen komfortabler und ist mit Coupon für kurze Zeit zum Tiefstpreis bei Amazon zu bekommen. (<a href=\"https://www.golem.de/specials/anker/\">Anker</a>, <a href=\"https://www.golem.de/specials/amazon/\">Amazon</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216150&amp;page=1&amp;ts=1796750941\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-08T17:39:23+00:00",
+   "authors": [
+    {
+     "name": "Ingo Pakalski"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643c18819",
+   "_first_seen": "2026-12-08T18:21:08+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643c2bfa3": {
+   "title": "LLMs are driving Lisp OS experimentation",
+   "url": "https://www.theregister.com/software/2026/12/08/llms-are-driving-lisp-os-experimentation/5315291",
+   "content_html": "People have been trying to create Lisp-based OSes for x86 PCs for years, with interesting results. Thanks to Claude and other tools, though, new ones are sprouting everywhere. Since we wrote about the revival of the Symbolics family of Lisp OSes, we've seen considerable interest in this area, so we thought we'd cast our net a bit wider. There has long been interest in escaping the established model of separately compiled programs, rather than a live, interactive programming environment, as popularized by Unix and C. Indeed, we mentioned a couple of them in our article on the wild world of non-C operating systems back in early 2022, before ChatGPT's launch. Some of the earliest that we saw included Movitz, which started in 1999 at the University of Tromsø in Norway, as the code on GitHub shows. Yalo was a bold project back in 2014 with the goal of being a complete OS. In 2015, the Interim OS project aimed to build a whole Lisp OS too. Sadly, all seem to have gone quiet. Many others are thriving, though. The Mezzano project goes back over a decade, and development is still active. It's a bare-metal OS in Common Lisp for x86-64 PCs, with experimental support for Arm64. The last snapshot release was Demo 5 back in 2020, with SMP and improved USB support, hardware 3D, and Linux ext2 filesystem support. ChrysaLisp is also a pre-LLM veteran: version 1.0 came out exactly a decade ago, and it's now up to version 7.5. It's the brainchild of Chris Hinsley, lead developer of the astonishing Taos OS. One of our favorite articles about Taos is the great Dick Pountain's 1991 article for BYTE magazine. Taos binaries were CPU-neutral. Code was compiled for a Virtual Processor (or VP for short), and the OS translated into CPU-native code as binaries were loaded from disk. The Register mentioned it in 2013. Around the turn of the century, the second version of Tao Group's OS, now renamed Elate, nearly became the next generation of AmigaOS. The Reg reported on the new Amiga DE in 2001, but it was not to be. The original version disappeared when Tao Group went under in 2007, but Hinsley returned with this new, clean implementation, which embodies some of the same ideas, with a healthy admixture of Lisp. His YouTube Channel has some impressive demos. Lone is another impressive project, although it doesn't reach down quite as close to the metal. Lone is a Lisp interpreter for Linux, but as its name implies, it's perhaps the single most standalone programming language of any kind that we've seen for Linux. It has no dependencies whatsoever: it doesn't even depend on any standard C library (whether that means glibc, musl libc, or whatever.) No init or anything else required. Lone is entirely self-contained, but offers the combination of a native Linux system call interface and pure Lisp. For now, it's a programming language only, although in principle Lisp tools such as the StumpWM window manager, the scsh Scheme shell, and CLOG GUI construction toolkit could be adapted to fit. We're sure there must be a capable text editor in Lisp out there somewhere, too. In recent years, though, LLM bots are drastically lowering the barriers to entry, and that means new experimental Lisps and Lisp-based OSes. Modus‑Lisp started last year, and aims to build a complete, bare-metal PC OS in Common Lisp. It tests its compatibility against both Steel Bank Common Lisp and Armed Bear Common Lisp. The project tagged snapshots in August and October. Clara OS is even newer, and starts with a small kernel in C, which is itself a UEFI program. Higher-level components are written in Lisp. There are builds for both x86-64 and Arm64. There is quite a lot of documentation in the GitHub repo, including a roadmap, milestones, a user manual, and more. The repository also includes a CLAUDE.md file with instructions for Anthropic's coding assistant. Schevana is for now rather more modest in scope: the project page describes it as \"a Lisp Machine-style desktop written in Chez Scheme.\" It uses existing libraries such as SDL and Freetype, and draws its striking GUI using Vulkan on Linux or Metal on macOS. At least six of these are in active development, and we do wonder how much potential there may be for cross-fertilization, between them and also with other more established Lisps and Lisp tools. ®",
+   "date_published": "2026-12-08T17:31:02+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5315305&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643c2bfa3",
+   "_first_seen": "2026-12-08T18:21:08+00:00"
   }
  }
 }
