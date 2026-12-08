@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-08T19:57:11+00:00",
+ "updated": "2026-12-08T20:48:16+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-08T13:01:53+00:00",
-  "newest": "2026-12-08T19:36:18+00:00",
-  "new_items": 19
+  "oldest": "2026-12-08T13:03:49+00:00",
+  "newest": "2026-12-08T20:46:49+00:00",
+  "new_items": 3
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764d4e5a95": {
@@ -963,47 +963,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764d1c957b",
-   "_first_seen": "2026-12-04T09:13:22+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d186527": {
-   "title": "European Commission: Meta likely broke the law by allowing scam ads",
-   "url": "https://therecord.media/ec-says-meta-likely-broke-law-scam-ads",
-   "content_html": "An initial assessment by European authorities found that Meta repeatedly failed to protect users from scam ads on Instagram and Facebook.",
-   "date_published": "2026-12-03T20:34:13+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/dole777_g_Pet7_Pdx_I1_Q_unsplash_aa1f5e15fc.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d186527",
-   "_first_seen": "2026-12-04T09:13:22+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d18c4c8": {
-   "title": "The spies left the door open: two years of China-linked espionage commands against at least 23 countries, left readable on GitHub",
-   "url": "https://databreaches.net/2026/12/03/the-spies-left-the-door-open-two-years-of-china-linked-espionage-commands-against-at-least-23-countries-left-readable-on-github/",
-   "content_html": "Matan Giladi, Head of Research at Apiiro, contacted DataBreaches to alert us to some new research they have published. TL;DR: A Chinese-speaking espionage operation managed its implants from public GitHub repositories, and its activity was saved. Apiiro decoded 80,409 commands against victims in 23 countries. Apiiro found 92 C2 repositories on GitHub and 2,902 distinct...",
-   "date_published": "2026-12-03T20:31:04+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d18c4c8",
-   "_first_seen": "2026-12-04T09:13:22+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d1a685c": {
-   "title": "AOK zwingt Versicherte zu Smartphone-App für Portal-Login",
-   "url": "https://www.heise.de/news/AOK-zwingt-Versicherte-zu-Smartphone-App-fuer-Portal-Login-11548455.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/AOK-zwingt-Versicherte-zu-Smartphone-App-fuer-Portal-Login-11548455.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/3/9/8/Screenshot_2026-12-03_at_20-21-26_Screenshot_20260928_082210_AOK_Ident.jpg__JPEG-Grafik_1080____2340_Pixel__-_Skaliert__31__-f33e7a8379234858.png\" alt=\"AOK GesundheitsID\"></a></p><p>Wer „Meine AOK“ nutzen will, braucht jetzt zwingend ein Smartphone mit der App „AOK Ident“ und eine GesundheitsID.</p>",
-   "date_published": "2026-12-03T20:17:11+00:00",
-   "authors": [
-    {
-     "name": "Marie-Claire Koch"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d1a685c",
    "_first_seen": "2026-12-04T09:13:22+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e764d618cc7": {
@@ -9652,6 +9611,45 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7643dbe975",
    "_first_seen": "2026-12-08T19:57:11+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643ea7ee2": {
+   "title": "Gescheitert: Kanadische Indigene wollten Netzbetreiber kaufen",
+   "url": "https://www.heise.de/hintergrund/Gescheitert-Kanadische-Indigene-wollten-Netzbetreiber-kaufen-11552857.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Gescheitert-Kanadische-Indigene-wollten-Netzbetreiber-kaufen-11552857.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/6/3/7/PXL_20210726_013039474-c046fe1398b53d3f.jpeg\" alt=\"Große Satellitenschüssel mit Aufschrift Northwestel in einer Wiese\"></a></p><p>Northwestel sollte der weltweit größte Netzbetreiber im Eigentum Indigener werden. Auf die freudige Ankündigung folgten zwei Jahre ohrenbetäubendes Schweigen.</p>",
+   "date_published": "2026-12-08T20:46:49+00:00",
+   "authors": [
+    {
+     "name": "Daniel AJ Sokolov"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643ea7ee2",
+   "_first_seen": "2026-12-08T20:48:16+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643d4cd9d": {
+   "title": "Urheberrechtsverletzung: New York Times verklagt die KI-Sparte von SpaceX",
+   "url": "https://www.heise.de/news/Urheberrechtsverletzung-New-York-Times-verklagt-die-KI-Sparte-von-SpaceX-11553919.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Urheberrechtsverletzung-New-York-Times-verklagt-die-KI-Sparte-von-SpaceX-11553919.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/1/7/7/shutterstock_453303865-1a2a470815c93940.jpeg\" alt=\"Gebäude der New York Times\"></a></p><p>Die New York Times wirkft SpaceX „systematische“ Rechtsverletzungen im Zusammenhang mit KI-Training vor und sieht die Nachrichtenbranche insgesamt bedroht.</p>",
+   "date_published": "2026-12-08T20:25:47+00:00",
+   "authors": [
+    {
+     "name": "Andreas Knobloch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643d4cd9d",
+   "_first_seen": "2026-12-08T20:48:16+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643d7ce01": {
+   "title": "Microsoft releases Windows 10 KB5134642 extended security update",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2024/09/10/windows-10-gradient.jpg\" alt=\"windows-10-gradient.jpg\"></p>Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...]",
+   "date_published": "2026-12-08T19:59:13+00:00",
+   "authors": [
+    {
+     "name": "Lawrence Abrams"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643d7ce01",
+   "_first_seen": "2026-12-08T20:48:16+00:00"
   }
  }
 }
