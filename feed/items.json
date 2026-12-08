@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-08T10:43:54+00:00",
+ "updated": "2026-12-08T11:44:34+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-07T16:37:39+00:00",
-  "newest": "2026-12-08T10:43:00+00:00",
-  "new_items": 12
+  "oldest": "2026-12-07T19:14:17+00:00",
+  "newest": "2026-12-08T11:39:32+00:00",
+  "new_items": 21
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764ef9fbd4": {
@@ -8456,6 +8456,285 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764383f4ad",
    "_first_seen": "2026-12-08T10:43:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76439cfcdd": {
+   "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/01/CISA.jpg\" alt=\"CISA.jpg\"></p>The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
+   "date_published": "2026-12-08T11:39:32+00:00",
+   "authors": [
+    {
+     "name": "Sergiu Gatlan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76439cfcdd",
+   "_first_seen": "2026-12-08T11:44:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76439d42fc": {
+   "title": "Über TCP-Ports: Neun Jahre alte Linux-Lücke ermöglicht Lauschangriff",
+   "url": "https://www.golem.de/news/ueber-tcp-ports-neun-jahre-alte-linux-luecke-ermoeglicht-lauschangriff-2612-216127.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216127-612846-612844_rc.jpg\" width=\"416\" height=\"234\" alt=\"216127-612846-612844_rc.jpg\"> Im Linux-Kernel klafft seit 2017 eine Sicherheitslücke, mit der sich unter bestimmten Bedingungen unbemerkt TCP-Traffic mitschneiden lässt. (<a href=\"https://www.golem.de/specials/sicherheitsluecke/\">Sicherheitslücke</a>, <a href=\"https://www.golem.de/specials/linux-kernel/\">Linux-Kernel</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216127&amp;page=1&amp;ts=1796729581\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-08T11:37:28+00:00",
+   "authors": [
+    {
+     "name": "Marc Stöckel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76439d42fc",
+   "_first_seen": "2026-12-08T11:44:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76439ecb12": {
+   "title": "Solarförderung: Neuer Kompromiss soll Energiepaket retten",
+   "url": "https://www.golem.de/news/solarfoerderung-neuer-kompromiss-soll-energiepaket-retten-2612-216128.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216128-612855-612853_rc.jpg\" width=\"416\" height=\"234\" alt=\"216128-612855-612853_rc.jpg\">Im Streit um die Energiepolitik hat die Koalition ihren Kompromiss nachverhandelt. Das soll die Zustimmung der Union sichern. (<a href=\"https://www.golem.de/specials/energiewende/\">Energiewende</a>, <a href=\"https://www.golem.de/specials/solarenergie/\">Solarenergie</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216128&amp;page=1&amp;ts=1796728621\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-08T11:26:52+00:00",
+   "authors": [
+    {
+     "name": "Friedhelm Greis"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76439ecb12",
+   "_first_seen": "2026-12-08T11:44:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76439f6579": {
+   "title": "Jugendschutz: Reddit schätzt Alter anhand von Nutzeraktivitäten",
+   "url": "https://www.heise.de/news/Jugendschutz-Reddit-schaetzt-Alter-anhand-von-Nutzeraktivitaeten-11552997.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Jugendschutz-Reddit-schaetzt-Alter-anhand-von-Nutzeraktivitaeten-11552997.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/7/0/9/shutterstock_1531413947-ef9ff0d82a94741a.jpeg\" alt=\"Smartphone zeigt die App-Store-Seite von Reddit\"></a></p><p>Reddit weitet seinen Jugendschutz weltweit aus. Anhand von Kontodaten und Aktivitäten schätzt die Plattform das Alter ihrer Nutzenden.</p>",
+   "date_published": "2026-12-08T11:23:02+00:00",
+   "authors": [
+    {
+     "name": "Alexander Preczek"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76439f6579",
+   "_first_seen": "2026-12-08T11:44:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76439f6556": {
+   "title": "heise-Angebot: Product Owner Days 2027: 20 Vorträge und zwei Workshops in Köln",
+   "url": "https://www.heise.de/news/Product-Owner-Days-2027-20-Vortraege-und-zwei-Workshops-in-Koeln-11551294.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Product-Owner-Days-2027-20-Vortraege-und-zwei-Workshops-in-Koeln-11551294.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/8/3/7/ai-PODs-2027-Ticker-Header-16-9-neu-df3746a1314e0d2c.jpeg\" alt=\"Schmenhafte Personsn\"></a></p><p>Die Konferenz in Köln zeigt am 10. und 11. März 2027, wie zeitgemäßes Produktmanagement geht – von User Research über Strategie bis KI.</p>",
+   "date_published": "2026-12-08T11:23:02+00:00",
+   "authors": [
+    {
+     "name": "Rainald Menge-Sonnentag"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76439f6556",
+   "_first_seen": "2026-12-08T11:44:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76439f652c": {
+   "title": "Studie: Selbst 1000 Starship-Starts im Jahr zu wenig für KI-Rechenzentren im All",
+   "url": "https://www.heise.de/news/Studie-Selbst-1000-Starship-Starts-im-Jahr-zu-wenig-fuer-KI-Rechenzentren-im-All-11552748.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Studie-Selbst-1000-Starship-Starts-im-Jahr-zu-wenig-fuer-KI-Rechenzentren-im-All-11552748.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/5/8/0/shutterstock_1463607272-464b6dce946c2d65.jpeg\" alt=\"Blick aus dem Weltall auf die Erde mit Sonnenerufgang und Sternenhimmel.\"></a></p><p>Weil KI-Rechenzentren auf der Erde unbeliebt sind, wollen immer mehr Tech-Konzerne sie ins All verlegen. Das sei aber ein Irrweg, warnt eine Forschungsgruppe.</p>",
+   "date_published": "2026-12-08T11:23:02+00:00",
+   "authors": [
+    {
+     "name": "Martin Holland"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76439f652c",
+   "_first_seen": "2026-12-08T11:44:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76439f6505": {
+   "title": "Apple Watch mit Audio Intelligence: Juristischer Ärger droht in den USA",
+   "url": "https://www.heise.de/news/Mithoerende-Apple-Watch-US-Bundesstaat-beaeugt-Apples-KI-Funktion-11552881.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Mithoerende-Apple-Watch-US-Bundesstaat-beaeugt-Apples-KI-Funktion-11552881.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/6/4/9/sirirecap-98e3dc57b2937b70.png\" alt=\"Smartphone und Smartwatch mit Trainingsdaten auf gelbem Hintergrund\"></a></p><p>Apple Watches können bald Zusammenfassungen von Gesprächen in der Umgebung liefern. Ein US-Bundesstaat prüft die viel diskutierte Funktion juristisch.</p>",
+   "date_published": "2026-12-08T11:23:02+00:00",
+   "authors": [
+    {
+     "name": "Leo Becker"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76439f6505",
+   "_first_seen": "2026-12-08T11:44:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76439f64e5": {
+   "title": "SAP-Patchday: Sieben kritische Sicherheitslücken behandelt",
+   "url": "https://www.heise.de/news/SAP-Patchday-32-Sicherheitsnotizen-diverse-kritische-Luecken-11552586.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/SAP-Patchday-32-Sicherheitsnotizen-diverse-kritische-Luecken-11552586.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/4/9/6/2025-08-12-SAP-Patchday-ca0a771ff8da1c01.png\" alt=\"Das Logo der Softwarefirma SAP neben einem Warnschild mit Ausrufezeichen\"></a></p><p>SAP-Admins bekommen eine Menge zu tun. Das Unternehmen veröffentlicht 32 Sicherheitsmitteilungen zum Dezember-Patchday.</p>",
+   "date_published": "2026-12-08T11:23:02+00:00",
+   "authors": [
+    {
+     "name": "Dirk Knop"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76439f64e5",
+   "_first_seen": "2026-12-08T11:44:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76439f64c5": {
+   "title": "Angriff auf Hoster webgo: Kundendaten bei Cyberkriminellen gelandet",
+   "url": "https://www.heise.de/news/Sicherheitsvorfall-bei-webgo-Cyberkriminelle-gelangen-an-Kundendaten-11552770.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Sicherheitsvorfall-bei-webgo-Cyberkriminelle-gelangen-an-Kundendaten-11552770.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/5/9/1/shutterstock_2353324769-887aa05ef0606a59.jpeg\" alt=\"Mehrere Serverschranksysteme mit Hardware in einem Rechenzentrum\"></a></p><p>Unbefugte haben sich Anfang Dezember Zugang zu personenbezogenen Daten verschafft, Mail- und Hostingserver jedoch nicht übernommen. Betroffene sollten handeln.</p>",
+   "date_published": "2026-12-08T11:23:02+00:00",
+   "authors": [
+    {
+     "name": "Redaktion heise online"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76439f64c5",
+   "_first_seen": "2026-12-08T11:44:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76439884fb": {
+   "title": "USA: Cyberangriff auf System des US-Außenministeriums bestätigt",
+   "url": "https://www.spiegel.de/netzwelt/usa-cyberangriff-auf-system-des-us-aussenministeriums-bestaetigt-a-ccbed73b-bd32-478c-ac74-c75c5344634b#ref=rss",
+   "content_html": "Das U.S. State Department ist Opfer einer Cyberattacke geworden. Die Angreifer haben einem Bericht zufolge nur ein ganz bestimmtes System attackiert.",
+   "date_published": "2026-12-08T11:15:10+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/4cf69062-0d51-4977-a98e-0baa72745112_w520_r2.08_fpx47.32_fpy45.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76439884fb",
+   "_first_seen": "2026-12-08T11:44:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76439904a6": {
+   "title": "UK gives social media giants until May 26 to boot out under-16s",
+   "url": "https://www.theregister.com/public-sector/2026/12/08/uk-gives-social-media-giants-until-may-26-to-boot-out-under-16s/5315248",
+   "content_html": "The clock is ticking for social media giants to rid their platforms of British under-16s, with ministers setting a May 26, 2027, deadline for the long-trailed ban. The UK government confirmed the deadline ahead of laying regulations before Parliament on Tuesday, naming Discord and Pinterest for the first time among the services it expects the new rules to cover. YouTube, X, Facebook, Instagram, Snapchat, TikTok, Reddit, Threads, and Twitch are also expected to be covered. Whether a platform falls within the scope of the ban will depend on the features it offers. Any service that lets users view other people's posts and scroll through them endlessly will be caught by the rules. So too will platforms that combine prominent social interaction features with things like algorithmic recommendations, disappearing stories, and public like counts. That gives social media companies a potential way out of the ban, albeit one that could require some fairly fundamental changes to their products. The government suggests that a platform could replace its infinite scroll with a basic feed that users can read but not interact with, for example, provided it no longer meets the criteria for restriction. Messaging apps, educational services, and platforms primarily used for streaming music will be spared, with the government specifically naming Spotify, Duolingo, and fitness tracking app Strava as services children will still be able to use. \"Every child deserves the freedom to enjoy their childhood without being exposed to harmful content, online predators or the constant pressure of social media,\" said Prime Minister Andy Burnham. \"Big tech companies should not be allowed to shape children's lives without taking enough responsibility for their safety. \"We're putting children before the profits of tech giants, giving parents greater peace of mind and young people the freedom to grow up, get out into the world and make memories beyond their screens. This is about giving childhood back to children.\" It's not just kids who'll be affected. In October, Ofcom set out four ways social media firms could check whether their users are over 16, after ruling out three of the seven methods it had previously approved to keep under-18s away from adult content. These include matching selfies against photographic ID, banking-based checks, digital identity services, and facial age estimation. While platforms may be able to establish the age of some existing account holders based on their previous activity, the regulator has acknowledged that many adults will need to prove their age. Ofcom has also conceded that some determined youngsters will find ways around the checks, and they may not need much in the way of technical nous. Government research published in July found that lying about one's date of birth was more common than using a VPN, while a survey by Internet Matters in May found that nearly a third of children had already circumvented age checks. Some even reported fooling facial age estimation software by drawing on a mustache. Social media companies will initially be responsible for working out whether the regulations apply to them. Larger operators must notify Ofcom by April 29, with the watchdog due to publish its list of affected large services by May 7. Companies that fail to comply face fines of up to £18 million ($24 million) or 10 percent of qualifying worldwide revenue, whichever is greater. Ofcom is getting an additional £20 million in funding next year to help police the rules, with the industry picking up the tab. Whitehall isn't done tinkering with social media functionality, either. Ministers intend to introduce further regulations by May covering livestreaming and communication with strangers for under-16s, as well as default overnight curfews and disabled autoplay for 16 and 17-year-olds, which users can opt out of. The government also wants to stop platforms from getting around the account restrictions by making features such as infinite scrolling available to users who aren't logged in. ®",
+   "date_published": "2026-12-08T11:11:40+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=247910&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76439904a6",
+   "_first_seen": "2026-12-08T11:44:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764399866d": {
+   "title": "State Department confirms cyberattack on diplomat payment system",
+   "url": "https://therecord.media/state-department-confirms-cyberattack-on-diplomat-payment-system",
+   "content_html": "The State Department said it recently discovered a cyberattack on the SHIFTS system used by U.S. embassies to distribute funds for housing, transportation and pay.",
+   "date_published": "2026-12-08T11:08:08+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/State_Department_USA_edbca123cd.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764399866d",
+   "_first_seen": "2026-12-08T11:44:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764399e0f5": {
+   "title": "KI-Kennzeichnung im Praxistest: Warum wir uns auf KI-Labels nicht verlassen können",
+   "url": "https://www.golem.de/news/ki-kennzeichnung-im-praxistest-warum-wir-uns-auf-ki-labels-nicht-verlassen-koennen-2612-216118.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216118-612851-612849_rc.jpg\" width=\"416\" height=\"234\" alt=\"216118-612851-612849_rc.jpg\">180 Uploads auf 13 Plattformen zeigen: Fehlen Herkunftsdaten, verschwindet auch das KI-Label. Ein fehlender Hinweis beweist daher keine Echtheit. Eine Recherche von Oliver Jessner (<a href=\"https://www.golem.de/specials/aiact/\">AI Act</a>, <a href=\"https://www.golem.de/specials/socialnetwork/\">Soziales Netz</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216118&amp;page=1&amp;ts=1796727602\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-08T11:05:40+00:00",
+   "authors": [
+    {
+     "name": "Oliver Jessner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764399e0f5",
+   "_first_seen": "2026-12-08T11:44:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76439a4712": {
+   "title": "heise+ | Smarter Feldstecher: Augmented-Reality-Fernglas Unistellar Envision im Test",
+   "url": "https://www.heise.de/tests/Smarter-Feldstecher-Augmented-Reality-Fernglas-Unistellar-Envision-im-Test-11498190.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/tests/Smarter-Feldstecher-Augmented-Reality-Fernglas-Unistellar-Envision-im-Test-11498190.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/1/8/7/9/3/7/Envision-Produktfoto_goebserl_frei_digi-0f71352b74090de6.png\" alt=\"Ein schwarzes Fernglas vor hellem Hintergrund\"></a></p><p>Das Augmented-Reality-Fernglas Unistellar Envision blendet Namen von Sternen, Galaxien und Berggipfeln direkt ins Sichtfeld ein. Was bringt das in der Praxis?</p>",
+   "date_published": "2026-12-08T11:02:54+00:00",
+   "authors": [
+    {
+     "name": "Mario Keller"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76439a4712",
+   "_first_seen": "2026-12-08T11:44:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76439a470e": {
+   "title": "Vice City in VR: „GTA 6“ läuft mit Mod und PS5-Jailbreak auf der PS VR2",
+   "url": "https://www.heise.de/news/VR-Mod-macht-GTA-6-mit-PS-VR2-spielbar-allerdings-mit-hohen-Huerden-11552784.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/VR-Mod-macht-GTA-6-mit-PS-VR2-spielbar-allerdings-mit-hohen-Huerden-11552784.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/5/9/8/GTA_6-VR_Mod-HEADER-53d58ffb28a2c14a.jpeg\" alt=\"GTA 6 mit PS VR2: Eine Frau steht neben einem roten Auto, links ist Sonys Virtual-Reality-Headset eingeblendet.\"></a></p><p>Eine experimentelle Mod bringt „GTA 6“ in die PS VR2. Die Technik ist allerdings nicht unproblematisch und erfordert eine Manipulation der Konsole.</p>",
+   "date_published": "2026-12-08T11:02:54+00:00",
+   "authors": [
+    {
+     "name": "Josef Erl"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76439a470e",
+   "_first_seen": "2026-12-08T11:44:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76439a9393": {
+   "title": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack",
+   "url": "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/12/LG-Energy-Solution.jpeg\" alt=\"LG-Energy-Solution.jpeg\"></p><p>LG Energy Solution, which supplies major automakers such as Tesla and General Motors, said in proactively took systems offline after detecting an “external cyberattack”.</p> \n<p>The post <a href=\"https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/\">South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-08T11:00:59+00:00",
+   "authors": [
+    {
+     "name": "Associated Press"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76439a9393",
+   "_first_seen": "2026-12-08T11:44:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76439b7044": {
+   "title": "Quantenrisiko: Binance verschiebt Bitcoin im Wert von 15 Milliarden US-Dollar",
+   "url": "https://www.golem.de/news/quantenrisiko-binance-verschiebt-bitcoin-im-wert-von-15-milliarden-us-dollar-2612-216126.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216126-612838-612836_rc.jpg\" width=\"416\" height=\"234\" alt=\"216126-612838-612836_rc.jpg\">Binance überträgt Cold-Wallet-Bestände auf Segwit-Adressen und ein früher Bitcoin-Miner bewegt nach fast 17 Jahren erstmals wieder seine Coins. (<a href=\"https://www.golem.de/specials/bitcoin/\">Bitcoin</a>, <a href=\"https://www.golem.de/specials/verschluesselung/\">Verschlüsselung</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216126&amp;page=1&amp;ts=1796727122\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-08T10:54:48+00:00",
+   "authors": [
+    {
+     "name": "Mike Faust"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76439b7044",
+   "_first_seen": "2026-12-08T11:44:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76439bc410": {
+   "title": "Mithörende Apple Watch: US-Bundesstaat beäugt Apples KI-Funktion",
+   "url": "https://www.heise.de/news/Mithoerende-Apple-Watch-US-Bundesstaat-beaeugt-Apples-KI-Funktion-11552881.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Mithoerende-Apple-Watch-US-Bundesstaat-beaeugt-Apples-KI-Funktion-11552881.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/6/4/9/sirirecap-98e3dc57b2937b70.png\" alt=\"Smartphone und Smartwatch mit Trainingsdaten auf gelbem Hintergrund\"></a></p><p>Apple Watches können bald Zusammenfassungen von Gesprächen in der Umgebung liefern. Ein US-Bundesstaat prüft die viel diskutierte Funktion juristisch.</p>",
+   "date_published": "2026-12-08T10:52:22+00:00",
+   "authors": [
+    {
+     "name": "Leo Becker"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76439bc410",
+   "_first_seen": "2026-12-08T11:44:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76439bc407": {
+   "title": "SAP-Patchday: 32 Sicherheitsnotizen, diverse kritische Lücken",
+   "url": "https://www.heise.de/news/SAP-Patchday-32-Sicherheitsnotizen-diverse-kritische-Luecken-11552586.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/SAP-Patchday-32-Sicherheitsnotizen-diverse-kritische-Luecken-11552586.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/4/9/6/2025-08-12-SAP-Patchday-ca0a771ff8da1c01.png\" alt=\"Das Logo der Softwarefirma SAP neben einem Warnschild mit Ausrufezeichen\"></a></p><p>SAP-Admins bekommen eine Menge zu tun. Das Unternehmen veröffentlicht 32 Sicherheitsmitteilungen zum Dezember-Patchday.</p>",
+   "date_published": "2026-12-08T10:52:22+00:00",
+   "authors": [
+    {
+     "name": "Dirk Knop"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76439bc407",
+   "_first_seen": "2026-12-08T11:44:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76439bc405": {
+   "title": "Sicherheitsvorfall bei webgo: Cyberkriminelle gelangen an Kundendaten",
+   "url": "https://www.heise.de/news/Sicherheitsvorfall-bei-webgo-Cyberkriminelle-gelangen-an-Kundendaten-11552770.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Sicherheitsvorfall-bei-webgo-Cyberkriminelle-gelangen-an-Kundendaten-11552770.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/5/9/1/shutterstock_2353324769-887aa05ef0606a59.jpeg\" alt=\"Mehrere Serverschranksysteme mit Hardware in einem Rechenzentrum\"></a></p><p>Unbefugte haben sich Anfang Dezember Zugang zu personenbezogenen Daten verschafft, Mail- und Hostingserver jedoch nicht übernommen. Betroffene sollten handeln.</p>",
+   "date_published": "2026-12-08T10:52:22+00:00",
+   "authors": [
+    {
+     "name": "Redaktion heise online"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76439bc405",
+   "_first_seen": "2026-12-08T11:44:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643841165": {
+   "title": "Researcher Earns $75,000 for Google.com Vulnerability",
+   "url": "https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/02/API-security-risks.jpeg\" alt=\"API-security-risks.jpeg\"></p><p>A server-side template injection bug allowed the researcher to execute code and potentially access internal Google services.</p> \n<p>The post <a href=\"https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/\">Researcher Earns $75,000 for Google.com Vulnerability</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-08T10:50:02+00:00",
+   "authors": [
+    {
+     "name": "Ionut Arghire"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643841165",
+   "_first_seen": "2026-12-08T11:44:34+00:00"
   }
  }
 }
