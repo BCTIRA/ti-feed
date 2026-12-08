@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-08T08:35:04+00:00",
+ "updated": "2026-12-08T09:48:03+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-07T14:25:53+00:00",
-  "newest": "2026-12-08T08:28:51+00:00",
-  "new_items": 12
+  "oldest": "2026-12-07T15:26:46+00:00",
+  "newest": "2026-12-08T09:42:47+00:00",
+  "new_items": 19
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764ef9fbd4": {
@@ -8024,6 +8024,280 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76437f282e",
    "_first_seen": "2026-12-08T08:35:04+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76438d2df3": {
+   "title": "Neue Befugnisse: BND rüstet für Cyberoperationen in der Ukraine",
+   "url": "https://www.heise.de/news/Neue-Befugnisse-BND-ruestet-fuer-Cyberoperationen-in-der-Ukraine-11552728.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Neue-Befugnisse-BND-ruestet-fuer-Cyberoperationen-in-der-Ukraine-11552728.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/5/7/0/shutterstock_1016341867-05395344f4c3d106.jpeg\" alt=\"Bundesnachrichtendienst (Schriftzug am Gebäude)\"></a></p><p>Bald darf der BND selbst operativ tätig werden. Dafür plant der Auslandsgeheimdienst laut einem Bericht Einsätze mit ukrainischen Cyber- und Drohneneinheiten.</p>",
+   "date_published": "2026-12-08T09:42:47+00:00",
+   "authors": [
+    {
+     "name": "Stefan Krempl"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76438d2df3",
+   "_first_seen": "2026-12-08T09:48:03+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76438d6549": {
+   "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+   "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+   "content_html": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. \n \nThe move follows an attack late last week in which the infrastructure software maker's own automation accounts were used to run credential-stealing code in its repositories, researchers found. \n \nSo far, \"we have not identified evidence that",
+   "date_published": "2026-12-08T09:41:15+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimfTLr9hV2X7YqF1gNxzfb63YO0bKa8rn60R2Yzn_tzYAaxfMMu82-DHHi_qOKrzwfsodvGePX2kmDp7h_bZUkayYWSkulZStqwUc_tDnKbJ-SN_1nB8snsv7tpcvwuZEZA_V1hyUxURqfKwDQ0qAcWo2S92JyYweoRm-9X4EsFxgAxGLA02eelYsRT-w/s1600/hashicorp.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76438d6549",
+   "_first_seen": "2026-12-08T09:48:03+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76438dce8c": {
+   "title": "Doctor and open source advocate dumped from NHS project over critical social media posts",
+   "url": "https://www.theregister.com/public-sector/2026/12/08/doctor-and-open-source-advocate-dumped-from-nhs-project-over-critical-social-media-posts/5314278",
+   "content_html": "A doctor and open source software advocate is looking for answers after the NHS directed third-party providers to stop offering it his services following criticisms he made about the health service's technology strategy. According to documents seen by The Register, government quango NHS England directed employers to stop working with Marcus Baw, a freelance GP and health software developer, after it raised concerns about his social media posts. Baw worked as a subcontracter to an NHS subcontractor - The Register will not name either of these organizations. An accomplished software engineer who works on multiple health tech projects, Baw was forced to submit Subject Access Requests (SARs) under the Freedom of Information Act to employers to get a reason why his NHS work ended. The legal mechanism allows people to access information held about them. The SARs revealed an email between two intermediary companies in the NHS supply chain, dated in June, which said that Baw's employer had \"been informed that NHS England has taken the decision to offboard and terminate the work of … Marcus Baw. We were told that NHS England reviewed Marcus's social media posts (LinkedIn, YouTube) – which expressed quite strong opinions relating to NHS England and health digital policy in general – from before and since the start of his NHS England work, and deemed that his continued involvement would pose too high a risk of reputational damage for NHS England.\" Referring to Baw's work supporting a child vaccination project, the email said, \"I am not aware of any concerns raised about his actual performance or contributions to the project itself.\" Baw's access to NHS systems and code repositories was also ended at the time his contract was terminated in June. The details revealed by the SAR left the doctor unable to discern which \"strong opinions\" left NHS England no options other than to tell third parties to no longer work with him. Along with others, he has written online commentary critical of NHS England’s decision to appoint Palantir to provide the tech for the controversial £330 million Federated Data Platform (FDP). He was also among critics of NHS England's decision to remove open source policy pages from its websites as well as to shutter access to its GitHub open source repositories. Baw admitted that NHS England can legally take the action it took. Nonetheless, he questioned whether a contract should be discontinued by a third-party employer simply for expressing his opinions. \"We have no idea what the burden of proof was. We have no idea who took this decision. Are they allowed to take this decision? Are they senior enough?\" he asked. Baw added: \"NHS England won't tell me why,\" his work ended. The Register has contacted NHS England for comment and it promised a statement soon. Earlier this year, The Financial Times reported instances of NHS England apparently discouraging criticism of the FDP and its Palantir contract. An NHS analytics official, who publicly expressed concerns about the platform, told the publication he received a phone call saying, \"If you criticize the FDP one more time, you are going to lose your job.\" Baw claimed he was not the only one inside the NHS who had been warned off criticising the FDP publicly. An NHS spokesperson told the FT it took \"complaints of this nature from staff extremely seriously and would urge anyone with concerns to come forward and report them.\" In June, a Parliamentary select committee called on the government to end the FDP contract with Palantir because of concerns over supplier lock-in and the need to develop sovereign technology for a critical national resource. In February, the British Medical Association, a doctors' union, called on members not to use the platform. The UK's official statistics regulator also called on NHS England to be more balanced in its FDP claims. The quango later added caveats to the data on its website. NHS England says the FDP helps health teams connect existing information systems so they can make faster decisions, run services more efficiently, and improve patient care. ®",
+   "date_published": "2026-12-08T09:38:08+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5314911&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76438dce8c",
+   "_first_seen": "2026-12-08T09:48:03+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76438e0368": {
+   "title": "Anzeige: FRITZ!Smart Thermo 302 Thermostat zum Tiefpreis unter 45 Euro bei Amazon",
+   "url": "https://www.golem.de/news/anzeige-fritz-smart-thermo-302-thermostat-zum-tiefpreis-unter-45-euro-bei-amazon-2612-216119.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216119-612808-612806_rc.jpg\" width=\"416\" height=\"234\" alt=\"216119-612808-612806_rc.jpg\">Der FRITZ!Smart Thermo 302 Heizkörperregler ist jetzt auf Tiefpreis, regelt die Raumtemperatur automatisch und lässt sich per App steuern. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>, <a href=\"https://www.golem.de/specials/alexa/\">Amazon Alexa</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216119&amp;page=1&amp;ts=1796722382\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-08T09:36:42+00:00",
+   "authors": [
+    {
+     "name": "Boris Connemann"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76438e0368",
+   "_first_seen": "2026-12-08T09:48:03+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76438e0367": {
+   "title": "iPhone: Apple sperrt Apps bei ausbleibenden Finanzierungsraten",
+   "url": "https://www.golem.de/news/iphone-apple-sperrt-apps-bei-ausbleibenden-finanzierungsraten-2612-216120.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216120-612813-612811_rc.jpg\" width=\"416\" height=\"234\" alt=\"216120-612813-612811_rc.jpg\">Apple startet eine neue iPhone-Finanzierung: Bei ausbleibenden Raten können Kreditgeber Apps und Funktionen des Smartphones einschränken. (<a href=\"https://www.golem.de/specials/apple/\">Apple</a>, <a href=\"https://www.golem.de/specials/smartphone/\">Smartphone</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216120&amp;page=1&amp;ts=1796722142\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-08T09:36:42+00:00",
+   "authors": [
+    {
+     "name": "Tobias Költzsch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76438e0367",
+   "_first_seen": "2026-12-08T09:48:03+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76438ea6be": {
+   "title": "heise+ | UV-Druck für zu Hause: EufyMake E1 im Test",
+   "url": "https://www.heise.de/ratgeber/UV-Druck-fuer-zu-Hause-EufyMake-E1-im-Test-11534299.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/ratgeber/UV-Druck-fuer-zu-Hause-EufyMake-E1-im-Test-11534299.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/6/2/4/0/01_eufy_e1_niwe-30237644ae7e930a.png\" alt=\"UV-Drucker EufyMake E1\"></a></p><p>Der EufyMake E1 bringt bislang eher gewerblich genutzte Technik auf den Schreibtisch. Im Test zeigt er hervorragende Druckqualität, aber komplizierte Software.</p>",
+   "date_published": "2026-12-08T09:32:02+00:00",
+   "authors": [
+    {
+     "name": "Johannes Börnsen"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76438ea6be",
+   "_first_seen": "2026-12-08T09:48:03+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76438feccb": {
+   "title": "Interview mit Instrumentenbauer: Okarinas aus dem 3D-Drucker und mehr",
+   "url": "https://www.heise.de/hintergrund/Interview-mit-Instrumentenbauer-Okarinas-aus-dem-3D-Drucker-und-mehr-11550034.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Interview-mit-Instrumentenbauer-Okarinas-aus-dem-3D-Drucker-und-mehr-11550034.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/1/9/9/overlay-mixer-20261207-153046-89d32b6a44b7a7c8.png\" alt=\"Nicolas Bras\"></a></p><p>Lust auf Okarina? Dafür braucht es nicht Zelda, ein 3D-Drucker reicht. Doch nicht jedes gedruckte Instrument klingt gut. Nicolas Bras erklärt, warum.</p>",
+   "date_published": "2026-12-08T09:22:59+00:00",
+   "authors": [
+    {
+     "name": "Marie-Claire Koch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76438feccb",
+   "_first_seen": "2026-12-08T09:48:03+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643891f84": {
+   "title": "heise-Angebot: c’t-Workshop: Cybersicherheit für KMU",
+   "url": "https://www.heise.de/news/c-t-Workshop-Cybersicherheit-fuer-KMU-11551310.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/c-t-Workshop-Cybersicherheit-fuer-KMU-11551310.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/8/4/5/IT-Sicherheit-KMU_ticker_1920x1080-35be8dfcbc56a6d3.jpeg\" alt=\"3D-Illustration einer kleinen Stadt mit Gebäuden, Bäumen, einem Schlüssel und einem Wolken-Symbol mit Vorhängeschloss\"></a></p><p>KMU stehen vor wachsenden IT-Sicherheitsanforderungen. Der Workshop hilft, Risiken einzuschätzen und die richtigen Schritte zu planen.</p>",
+   "date_published": "2026-12-08T09:13:32+00:00",
+   "authors": [
+    {
+     "name": "Anke Brandt"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643891f84",
+   "_first_seen": "2026-12-08T09:48:03+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764389dc68": {
+   "title": "Südkorea: Großer Cloudanbieter über Lücke in Nvidia-Treiber gehackt",
+   "url": "https://www.golem.de/news/suedkorea-grosser-cloudanbieter-ueber-luecke-in-nvidia-treiber-gehackt-2612-216117.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216117-612803-612801_rc.jpg\" width=\"416\" height=\"234\" alt=\"216117-612803-612801_rc.jpg\">Ein Cyberangriff trifft NHN Cloud, einen der größten Cloud-Anbieter Südkoreas. Angriffspunkt war nach Unternehmensangaben ein GPU-Treiber von Nvidia. (<a href=\"https://www.golem.de/specials/sicherheitsluecke/\">Sicherheitslücke</a>, <a href=\"https://www.golem.de/specials/grafikhardware/\">Grafikkarten</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216117&amp;page=1&amp;ts=1796720342\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-08T09:07:16+00:00",
+   "authors": [
+    {
+     "name": "Marc Stöckel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764389dc68",
+   "_first_seen": "2026-12-08T09:48:03+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76438a12ff": {
+   "title": "Elon Musk: »New York Times« verklagt SpaceXSI wegen KI-Trainings",
+   "url": "https://www.spiegel.de/netzwelt/elon-musk-new-york-times-verklagt-spacexsi-wegen-ki-trainings-a-e741d7d0-6f4a-4f15-a928-13359dbff5b6#ref=rss",
+   "content_html": "Die »New York Times« geht juristisch gegen das Unternehmen SpaceXSI von Elon Musk vor. Demnach soll der KI-Chatbot Grok als Nachrichtenquelle beworben werden und Bezahlinhalte der US-Zeitung wörtlich wiedergeben.",
+   "date_published": "2026-12-08T09:05:31+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/1b593be8-41a7-4a3a-a8f6-6f07be4467ad_w520_r2.08_fpx57.99_fpy54.99.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76438a12ff",
+   "_first_seen": "2026-12-08T09:48:03+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76438a1e9c": {
+   "title": "Supermarket chain takes itself offline after seeing criminal activity ‘across additional systems’",
+   "url": "https://www.theregister.com/security/2026/12/08/supermarket-chain-takes-itself-offline-after-seeing-criminal-activity-across-additional-systems/5315202",
+   "content_html": "Australian retailer Woolworths Group has taken down all its e-tail sites, after detecting “potential unauthorised activity by cyber criminals across additional systems.” The chain last Friday suspended its loyalty program after detecting an attack that it said exposed up to 14 million members’ names, dates of birth, and addresses. On Monday, miscreants claimed to have that data for sale and phishing messages started to arrive. Woolworths said it was assessing a sample of the data posted to the dark web but has not yet confirmed its authenticity. Today, the group took down its online supermarkets across Australia and New Zealand, and also suspended e-commerce operations at its MilkRun digital convenience stores and Big W variety stores. Liquor brand BWS, which spun out from Woolworths several years ago, has also paused online ordering. Woolworths stores continue to operate. Cyber-criminals often try to gain access to an organization and then reach as many of its systems as they can find by moving laterally across networks. Woolworths hasn’t said if it is facing a single attacker or multiple entities. Australians will be hoping these are isolated attacks, because Woolworths represents around 40 percent of the Australian groceries market. A cyberattack that prevented it from operating stores for even a couple of days would be extraordinarily disruptive. It doesn’t bear thinking about the consequences of closures persisting until close to Christmas. The company’s response has drawn criticism because its loyalty scheme does not collect details of members credit cards or passport details, but emails and public statements have nonetheless mentioned that both are safe. This is a developing story and The Register will update it as the situation evolves. ®",
+   "date_published": "2026-12-08T09:05:10+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=250177&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76438a1e9c",
+   "_first_seen": "2026-12-08T09:48:03+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76438a643b": {
+   "title": "Android-Patchday: Kritische Lücke – Angriff über gekoppelte Geräte möglich",
+   "url": "https://www.heise.de/news/Android-Patchday-Kritische-Luecke-Angriff-ueber-gekoppelte-Geraete-moeglich-11552616.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Android-Patchday-Kritische-Luecke-Angriff-ueber-gekoppelte-Geraete-moeglich-11552616.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/5/1/1/android1-1d32508776ef85a3.png\" alt=\"Android-Figur neben einer aufgerissenen Papierwand mit Binärcode im Hintergrund\"></a></p><p>Mehrere Sicherheitslücken gefährden Geräte mit Android 14, 15, 16 und 17. Updates schaffen Abhilfe.</p>",
+   "date_published": "2026-12-08T09:02:58+00:00",
+   "authors": [
+    {
+     "name": "Dennis Schirrmacher"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76438a643b",
+   "_first_seen": "2026-12-08T09:48:03+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76438a6438": {
+   "title": "Roboterschiff Armada 86-05 sucht nach Wrack von Flug MH370",
+   "url": "https://www.heise.de/news/Flug-MH370-Suche-nach-ueber-zwoelf-Jahre-verschollenem-Flugzeug-geht-weiter-11552472.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Flug-MH370-Suche-nach-ueber-zwoelf-Jahre-verschollenem-Flugzeug-geht-weiter-11552472.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/4/3/9/shutterstock_2681340505-a70a4b289bde7c00.jpeg\" alt=\"Flugzeug vor blauem Himmel mit Kondensstreifen\"></a></p><p>Das Robotikunternehmen Ocean Infinity hat eine neue Suche mit dem Roboterschiff „Armada 86-05“ begonnen, um die Passagiermaschine des Flugs MH370 zu finden.</p>",
+   "date_published": "2026-12-08T09:02:58+00:00",
+   "authors": [
+    {
+     "name": "Oliver Bünte"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76438a6438",
+   "_first_seen": "2026-12-08T09:48:03+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76438af7c9": {
+   "title": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
+   "url": "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2025/11/Doordash.jpeg\" alt=\"Doordash.jpeg\"></p><p>A threat actor has published a sample of 6.9 million records allegedly stolen from DoorDash.</p> \n<p>The post <a href=\"https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/\">274 Million Emails Potentially Impacted by DoorDash Data Breach</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-08T08:58:28+00:00",
+   "authors": [
+    {
+     "name": "Ionut Arghire"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76438af7c9",
+   "_first_seen": "2026-12-08T09:48:03+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76438b0e64": {
+   "title": "Hetzner Inference API: Open-Weight-KI-Modelle aus europäischen Rechenzentren",
+   "url": "https://www.golem.de/news/hetzner-inference-api-open-weight-ki-modelle-aus-europaeischen-rechenzentren-2612-216115.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216115-612791-612789_rc.jpg\" width=\"416\" height=\"234\" alt=\"216115-612791-612789_rc.jpg\">Nach einem Testlauf im August macht Hetzner aus seinem KI-Inferenz-Experiment ein reguläres Produkt. (<a href=\"https://www.golem.de/specials/ki/\">KI</a>, <a href=\"https://www.golem.de/specials/api/\">API</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216115&amp;page=1&amp;ts=1796719621\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-08T08:57:41+00:00",
+   "authors": [
+    {
+     "name": "Mike Faust"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76438b0e64",
+   "_first_seen": "2026-12-08T09:48:03+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764374eaf2": {
+   "title": "Woolworths shuts down website, online shopping after new breach",
+   "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/04/Woolworths.jpg\" alt=\"Woolworths.jpg\"></p>Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]",
+   "date_published": "2026-12-08T08:41:57+00:00",
+   "authors": [
+    {
+     "name": "Sergiu Gatlan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764374eaf2",
+   "_first_seen": "2026-12-08T09:48:03+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643754e34": {
+   "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+   "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+   "content_html": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. \n \nScam Alert \"warns you when a message from someone you don't know might be a scam,\" WhatsApp said in a blog post. \"Scam Alert will pause the chat and give you more information, like where they're messaging you from, and any groups you have in",
+   "date_published": "2026-12-08T08:38:37+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgaYvApiNWZUFStiFnXfcnsLF_HMnfdj37RWGpN2GebqGyQS7zdMYAXCvs1Zgf3nP6Qz1i3JsW_1cCdormMFtLGC9r_oECQgC8KEi_dBeqHIuyuK6WL6AoYAUuxYvRpMKtHJxO67o-cFVooCgMK7Aowzhp0MBuNW9xIN0ghH3jsVT6mvWh5IZv_bM0KjpVm/s1600/whatsapp-scam.png"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643754e34",
+   "_first_seen": "2026-12-08T09:48:03+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643754e32": {
+   "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+   "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+   "content_html": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. \n \nThe vulnerability, tracked as CVE-2026-145693 (CVSS score: 9.3), has been described as a spoofing vulnerability impacting Exchange Server. \n \n\"Microsoft Exchange Server",
+   "date_published": "2026-12-08T08:38:37+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjczKcOw_f18-h0YDeAKCTW4W4qU7zNAIQ0Fm4dX3P6bzMqGRecHaHdkksO3ddGK2HQNh6RojZqYYOGR4WqUKtzN4xPKhGwZaSbBMs0qZQaUj96ksGa6_SVsV9vDpYq73F6ry7DA-sHSKQTYwVoqNyeQsOXVJJECfc6WOxPESuuSmPWN9OAiJx37JvkuoUT/s1600/cisa-ex.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643754e32",
+   "_first_seen": "2026-12-08T09:48:03+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643755e94": {
+   "title": "KI: New York Times verklagt Musks KI-Unternehmen wegen Grok",
+   "url": "https://www.golem.de/news/ki-new-york-times-verklagt-musks-ki-unternehmen-wegen-grok-2612-216116.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216116-612795-612793_rc.jpg\" width=\"416\" height=\"234\" alt=\"216116-612795-612793_rc.jpg\">Die New York Times wirft SpaceXSI vor, Millionen Artikel unerlaubt für Grok genutzt zu haben. Sie fordert Milliarden US-Dollar an Schadensersatz. (<a href=\"https://www.golem.de/specials/urheberrecht/\">Urheberrecht</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216116&amp;page=1&amp;ts=1796719021\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-08T08:38:07+00:00",
+   "authors": [
+    {
+     "name": "Tobias Költzsch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643755e94",
+   "_first_seen": "2026-12-08T09:48:03+00:00"
   }
  }
 }
