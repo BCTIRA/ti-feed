@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-08T12:50:44+00:00",
+ "updated": "2026-12-08T14:09:45+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-08T01:35:42+00:00",
-  "newest": "2026-12-08T12:48:01+00:00",
-  "new_items": 17
+  "oldest": "2026-12-08T07:28:58+00:00",
+  "newest": "2026-12-08T14:05:30+00:00",
+  "new_items": 20
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764ef9fbd4": {
@@ -8985,6 +8985,270 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76439c4c60",
    "_first_seen": "2026-12-08T12:50:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643a0fcd3": {
+   "title": "Brussels slaps AWS and Azure with cloud gatekeeper status",
+   "url": "https://www.theregister.com/paas-and-iaas/2026/12/08/brussels-slaps-aws-and-azure-with-cloud-gatekeeper-status/5315268",
+   "content_html": "Brussels has given Amazon and Microsoft six months to bring their cloud computing businesses into line with the Digital Markets Act (DMA), after concluding the two hyperscalers have too tight a grip on Europe's cloud market. The European Commission announced on Tuesday that Amazon Web Services (AWS) and Microsoft Azure would become the first cloud computing services subject to the bloc's gatekeeper rules, ending two investigations launched in November last year. The outcome will come as little surprise to either company. The Commission signaled its intentions in June, provisionally concluding that AWS and Azure should fall within the scope of the DMA despite neither meeting the usual numerical thresholds for designation. Amazon wasted little time in announcing plans to challenge the decision in court. \"The Commission's decision to designate AWS under the Digital Markets Act is wrong on the facts and the law,\" AWS told The Register. \"Cloud services are among the most competitive in the technology space, with over 70 percent of European customers using multiple providers and prices continually falling.\" AWS warned that the designation risks driving up costs for European businesses, delaying their access to new cloud and AI technologies, and discouraging investment in the region's infrastructure, adding: \"For these reasons, we intend to appeal this decision to the European Union courts.\" Amazon also questioned the need to bring cloud services under the DMA given that the sector is already subject to the EU's Data Act. The company argues that having two sets of rules, one of which applies to just two providers, risks creating conflicting obligations. The Commission describes the DMA obligations as complementing the Data Act, which applies to all cloud providers regardless of size. Microsoft, meanwhile, is none too pleased that Google has been given a pass. \"Today’s cloud market is innovative, highly competitive and an accelerator for growth across the European economy,\" a Microsoft spokesperson told The Register. \"The Commission's decision to designate Microsoft and AWS, while ignoring the growing power of Google Cloud and Gemini, risks distorting competition rather than strengthening it.\" Redmond pointed us to figures from Synergy Research Group for the third quarter of 2026, which put AWS's share of the global cloud infrastructure services market at 26 percent, Microsoft's at 19 percent, and Google's at 16 percent. In other words, Google is closer to Microsoft than Microsoft is to Amazon. Microsoft also cited the latest quarterly earnings from the three hyperscalers, noting that Google Cloud's revenue grew 103 percent year-on-year – albeit off a smaller base – compared with Azure's 48 percent and AWS's 39 percent. The Commission, however, points out that AWS and Azure have held leading positions in Europe's cloud market for nearly two decades, with businesses across healthcare, finance, retail, and travel relying on their services. Brussels' beef with the hyperscalers isn't simply their size, but how difficult it can be for customers to take their business elsewhere. The Commission reckons the breadth of their cloud offerings and use of proprietary technologies have made switching providers particularly difficult. \"By bringing the biggest cloud providers under the Digital Markets Act, we make sure cloud services compete on merit and that European businesses and users benefit from more choice and fairer prices,\" said Teresa Ribera, the Commission's executive vice president for clean, just and competitive transition. The billions being plowed into AI are only reinforcing that market power, according to the Commission, as businesses increasingly rely on the hyperscalers' AI offerings to deliver their own services. Amazon sees things rather differently, arguing in a blog post published on Tuesday that AI-powered migration tools and emerging industry standards such as the Model Context Protocol (MCP) are making it easier for customers to move between cloud providers. The company also pointed to the UK's Competition and Markets Authority (CMA), which is pursuing changes to cloud services without launching a formal strategic market status investigation, while keeping that option under review. The DMA gives Brussels two routes to designate companies as gatekeepers. The first is based on metrics such as revenue and user numbers, while the second gives regulators more wriggle room to consider factors such as switching costs, network effects, and the structure of the businesses themselves. The latter route landed AWS and Azure in Brussels' crosshairs. The Commission consulted customers, rival cloud providers, and independent software vendors during its investigations, which it conducted with help from the Netherlands' Authority for Consumers and Markets (ACM). Brussels hasn't spelled out what AWS and Azure will need to change about the way they do business in Europe, but said it would continue talks with both companies ahead of next June's compliance deadline. The EC isn't done with the cloud industry yet, either. When the Commission first set its sights on AWS and Azure last November, it opened a third investigation to determine whether the DMA, as currently written, goes far enough to tackle anticompetitive practices in the cloud market. That's another sticking point for Amazon, which says the third investigation isn't due to conclude until later in 2027, leaving AWS facing a compliance deadline before Brussels has finished working out whether the rules need rewriting. Nicky Stewart, senior adviser to the Open Cloud Coalition, which counts Google among its members, welcomed Tuesday's announcement but urged Brussels to tackle the licensing practices that make it difficult for customers to switch cloud providers. \"Designating Microsoft Azure and AWS as gatekeepers under the DMA is a welcome first step, but Europe can’t afford to stop here,\" Stewart said. \"The Commission must act quickly and decisively to end restrictive licensing and other anti-competitive practices that lead to customer lock-in so businesses have real choice in the cloud to best propel European innovation.\" ®",
+   "date_published": "2026-12-08T14:05:30+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5315283&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643a0fcd3",
+   "_first_seen": "2026-12-08T14:09:45+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643a0fcc1": {
+   "title": "Raspberry Pi can now enter suspended animation",
+   "url": "https://www.theregister.com/personal-tech/2026/12/08/raspberry-pi-can-now-enter-suspended-animation/5315242",
+   "content_html": "The Raspberry Pi 5 has gained suspend-to-RAM support in preview, opening up a new range of applications for the diminutive computer. The feature is also available in for the Compute Module 5, Pi 500, and Pi 500+. Alongside a hard shutdown and standby, users can now suspend the computer, powering down everything except the memory. Resume from that state, and everything should be exactly as you left it. Users of other operating systems might scoff at the concept, and Linux has long supported it, but the Pi's drivers weren't up to the job. Peter Bailey, a Raspberry Pi intern, was tasked with getting it working, which meant picking through the device's drivers to ensure each could handle suspend and resume before the preview went public. Suspending is no mean feat. According to Raspberry Pi: \"The kernel quiesces every driver and makes a call to the firmware, which puts the SDRAM into self-refresh mode and switches off the CPU and peripherals. \"All that's left running is a small, always-on corner of the chip whose only job is to preserve state and wake the system on demand. \"On wake, the firmware restores power and clocks, brings the SDRAM back, and resumes the CPU into a kernel that never left memory. Then every driver has to come back, and userspace has to not notice any of it happened.\" When in a suspended state, the computer sips power. The Raspberry Pi team writes, \"Paired with our USB-C power supplies, you can expect a mains draw of less than 600mW, typically only 450mW, for any mains voltage or frequency that’s within spec.\" With the Pi 5 now three years old, the team reckoned things were mature enough to tackle the feature. Tim Gover, a software engineering manager at Raspberry Pi, told The Register: \"The older models don't have the hardware support for the deep sleep state that we can use in BCM2712 (Raspberry Pi 5 family).\" Still, never say never. \"Once this is stable, I think some parts could be backported to older models to improve idle power or sleep, but not the switching off core power like we do on Raspberry Pi 5.\" \"The focus right now,\" he said, \"is on the OS side to give us a solid baseline to work from.\" Getting the preview running (or snoozing) is relatively straightforward, although not for the faint of heart. According to Raspberry Pi: \"First, update the bootloader using Raspberry Pi Imager: choose the bootloader recovery image, write it to a spare SD card, and boot from it once.\" Once done, enable beta software in raspi-config, and then perform an update. Suspend and resume should now work. The team noted, \"We're calling this a preview, but it already works well enough that we think people will find it useful; we're not releasing it to go bug hunting.\" There are other limitations to consider beyond the Pi 5 requirement. You'll need to use the latest 64-bit Raspberry Pi OS and boot from SD, eMMC, or NVMe. USB or network boot is not supported. When suspended, the Pi can be woken with a jab of the power button, or a real-time clock can wake it at a set time. It can also be woken on HDMI CEC or HDMI hot plug. Beyond convenience, we can imagine having a Pi wake up, take a picture, and then return to a suspended state could save an organization money on power bills. Is there scope to wake up the Pi upon motion detection? Gover said, \"It takes about 1 second from the wake-up signal before the CPU starts running, and probably 2–3 seconds for the camera stack to start running fully. The latter part (Arm side OS) may improve over time.\" Gover suggested that one way of making it work could be to \"have an RP2350 connected to motion sensors that wake up the Raspberry Pi 5 via J2.\" J2 is a jumper that allows a user to add their own power button. Briefly closing it does the same thing as the onboard power button. ®",
+   "date_published": "2026-12-08T14:05:30+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=237745&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643a0fcc1",
+   "_first_seen": "2026-12-08T14:09:45+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643a1ad7b": {
+   "title": "Angriff auf Nestlé: Zwei Erpresserbanden reklamieren Datenklau",
+   "url": "https://www.heise.de/news/Angriff-auf-Nestle-Zwei-Erpresserbanden-reklamieren-Datenklau-11553317.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Angriff-auf-Nestle-Zwei-Erpresserbanden-reklamieren-Datenklau-11553317.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/8/7/2/Ransomware_Erpressungstrojaner_Trojaner_Cybercrime_-734961a5e85e37fa.jpeg\" alt=\"Ein Laptop steht auf einem Schreibtisch neben einer Lampe und Büchern.\"></a></p><p>Die relativ neuen Gruppen Emperador und Cabal haben offenbar Zugangsdaten und weitere Informationen abgezogen; womöglich mit KI-Hilfe.</p>",
+   "date_published": "2026-12-08T14:00:49+00:00",
+   "authors": [
+    {
+     "name": "Dr. Christopher Kunz"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643a1ad7b",
+   "_first_seen": "2026-12-08T14:09:45+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643a1ad70": {
+   "title": "WhatsApp soll Betrugsversuche per KI direkt auf dem Smartphone erkennen",
+   "url": "https://www.heise.de/news/WhatsApp-soll-Betrugsversuche-per-KI-direkt-auf-dem-Smartphone-erkennen-11553353.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/WhatsApp-soll-Betrugsversuche-per-KI-direkt-auf-dem-Smartphone-erkennen-11553353.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/8/9/0/whatsapp-app-icon-shutterstock-b69010bbc7f6641a.jpeg\" alt=\"Ein Finger berührt das WhatsApp-Icon auf einem Smartphone-Bildschirm\"></a></p><p>WhatsApp soll Betrugsversuche mithilfe eines KI-Modells erkennen. Die Nachrichtenanalyse erfolgt laut dem Unternehmen ausschließlich auf dem Smartphone.</p>",
+   "date_published": "2026-12-08T14:00:49+00:00",
+   "authors": [
+    {
+     "name": "Alexander Preczek"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643a1ad70",
+   "_first_seen": "2026-12-08T14:09:45+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643a1ad6b": {
+   "title": "Nvidia-Skandal: Schmuggel von KI-Chips nach China angeblich nun über Europa",
+   "url": "https://www.heise.de/news/Schmuggel-von-KI-Chips-nach-China-angeblich-verstaerkt-ueber-Europa-11553161.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Schmuggel-von-KI-Chips-nach-China-angeblich-verstaerkt-ueber-Europa-11553161.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/7/9/3/shutterstock_170638406-189cd8475fc51d2c.jpeg\" alt=\"Blick über die Skyline einer Großstadt mit Wolkenkratzern und Bergen im Hintergrund\"></a></p><p>Seit Wochen wird immer deutlicher, dass China offenbar lange über Südostasien an Nvidia-Chips gelangen konnte. Angeblich verschieben sich die Schmuggelrouten.</p>",
+   "date_published": "2026-12-08T14:00:49+00:00",
+   "authors": [
+    {
+     "name": "Martin Holland"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643a1ad6b",
+   "_first_seen": "2026-12-08T14:09:45+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643a2be0f": {
+   "title": "Anzeige: X-Mas-Deal bei Media Markt - LG OLED über 50 Prozent günstiger als die UVP",
+   "url": "https://www.golem.de/news/anzeige-x-mas-deal-bei-media-markt-lg-oled-ueber-50-prozent-guenstiger-als-die-uvp-2612-216136.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216136-612891-612889_rc.jpg\" width=\"416\" height=\"234\" alt=\"216136-612891-612889_rc.jpg\">Kurz vor Weihnachten winken bei Media Markt spannende Angebote auf LG-OLED-TVs. Je nach Modell lassen sich bis zu 1.900 Euro sparen. (<a href=\"https://www.golem.de/specials/media-markt/\">Media Markt</a>, <a href=\"https://www.golem.de/specials/heimkino/\">Heimkino</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216136&amp;page=1&amp;ts=1796737802\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-08T13:53:01+00:00",
+   "authors": [
+    {
+     "name": "Simon Krebs"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643a2be0f",
+   "_first_seen": "2026-12-08T14:09:45+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643ac1091": {
+   "title": "Ubisoft: Rayman-Entwickler verstecken Protest gegen KI im Spiel",
+   "url": "https://www.golem.de/news/ubisoft-rayman-entwickler-verstecken-protest-gegen-ki-im-spiel-2612-216135.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216135-612887-612885_rc.jpg\" width=\"416\" height=\"234\" alt=\"216135-612887-612885_rc.jpg\">Mit einem Cheatcode lässt sich in Rayman Legends Retold eine ungewöhnliche Sprachnachricht freischalten. (<a href=\"https://www.golem.de/specials/rayman/\">Rayman</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216135&amp;page=1&amp;ts=1796736902\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-08T13:43:27+00:00",
+   "authors": [
+    {
+     "name": "Peter Steinlechner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643ac1091",
+   "_first_seen": "2026-12-08T14:09:45+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643ad4a4e": {
+   "title": "Video: Mehr Reichweite im Winter: 5 Tipps fürs E-Auto",
+   "url": "https://www.heise.de/ratgeber/Video-Mehr-Reichweite-im-Winter-5-Tipps-fuers-E-Auto-11553103.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/ratgeber/Video-Mehr-Reichweite-im-Winter-5-Tipps-fuers-E-Auto-11553103.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/7/6/4/Thumb_Winter_E-Auto_V15-6877df8aafb6e627.jpeg\" alt=\"Ein Auto, eine Batterieanzeige und ein Mann mit Mütze vor einer Winterlandschaft\"></a></p><p>Tipps für E-Autos im Winter: So spart Ihr Energie und schont die Reichweite trotz Kälte. Ein Videobeitrag.</p>",
+   "date_published": "2026-12-08T13:34:25+00:00",
+   "authors": [
+    {
+     "name": "Daniel Augustin"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643ad4a4e",
+   "_first_seen": "2026-12-08T14:09:45+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643ad4a49": {
+   "title": "Zahlen, bitte! 8.12. und der doppelte Meilenstein der Sonnenfleckenforschung",
+   "url": "https://www.heise.de/hintergrund/Zahlen-bitte-8-12-und-der-doppelte-Meilenstein-der-Sonnenfleckenforschung-11551797.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Zahlen-bitte-8-12-und-der-doppelte-Meilenstein-der-Sonnenfleckenforschung-11551797.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/0/9/4/Overlay_Zahlenbitte_1_141_-0fe1f42943ae45aa.png\" alt=\"Zahlenkombinationen und der Text Zahlen, bitte! auf blauem Hintergrund.\"></a></p><p>Zwei dunkle Flecken auf der Sonne hielt ein Mönch 1128 zeichnerisch fest. Seine Beobachtung liefert noch heute Hinweise auf die damalige Sonnenaktivität.</p>",
+   "date_published": "2026-12-08T13:34:25+00:00",
+   "authors": [
+    {
+     "name": "Alexander Preczek"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643ad4a49",
+   "_first_seen": "2026-12-08T14:09:45+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643ad6660": {
+   "title": "HashiCorp Restricts Software Releases Following Cyberattack",
+   "url": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/12/Hashicorp.jpeg\" alt=\"Hashicorp.jpeg\"></p><p>Attackers abused two HashiCorp bot accounts to steal secrets, including credentials that could be used to sign and ship releases.</p> \n<p>The post <a href=\"https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/\">HashiCorp Restricts Software Releases Following Cyberattack</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-08T13:33:36+00:00",
+   "authors": [
+    {
+     "name": "Eduard Kovacs"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643ad6660",
+   "_first_seen": "2026-12-08T14:09:45+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643aeaf17": {
+   "title": "Schmuggel von KI-Chips nach China angeblich verstärkt über Europa",
+   "url": "https://www.heise.de/news/Schmuggel-von-KI-Chips-nach-China-angeblich-verstaerkt-ueber-Europa-11553161.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Schmuggel-von-KI-Chips-nach-China-angeblich-verstaerkt-ueber-Europa-11553161.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/7/9/3/shutterstock_170638406-189cd8475fc51d2c.jpeg\" alt=\"Blick über die Skyline einer Großstadt mit Wolkenkratzern und Bergen im Hintergrund\"></a></p><p>Seit Wochen wird immer deutlicher, dass China offenbar lange über Südostasien an Nvidia-Chips gelangen konnte. Angeblich verschieben sich die Schmuggelrouten.</p>",
+   "date_published": "2026-12-08T13:24:31+00:00",
+   "authors": [
+    {
+     "name": "Martin Holland"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643aeaf17",
+   "_first_seen": "2026-12-08T14:09:45+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643aeced1": {
+   "title": "Anzeige: Kompakte Powerstation mit 300 W und 288 Wh reduziert bei Amazon",
+   "url": "https://www.golem.de/news/anzeige-kompakte-powerstation-mit-300-w-und-288-wh-reduziert-bei-amazon-2612-216134.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216134-612882-612880_rc.jpg\" width=\"416\" height=\"234\" alt=\"216134-612882-612880_rc.jpg\">Die Powerstation Anker Solix C300X mit 300 W, 288 Wh, sieben Anschlüssen und Notstromfunktion gibt es zum Aktionspreis bei Amazon. (<a href=\"https://www.golem.de/specials/powerstation/\">Powerstation</a>, <a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216134&amp;page=1&amp;ts=1796735822\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-08T13:23:39+00:00",
+   "authors": [
+    {
+     "name": "Antje Lüth"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643aeced1",
+   "_first_seen": "2026-12-08T14:09:45+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643aececb": {
+   "title": "Telekom Magenta TV Smart+: Netflix, Disney+ und HBO Max einmal pro Monat gratis wechseln",
+   "url": "https://www.golem.de/news/telekom-magenta-tv-smart-netflix-disney-und-hbo-max-einmal-pro-monat-gratis-wechseln-2612-216132.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216132-612873-612871_rc.jpg\" width=\"416\" height=\"234\" alt=\"216132-612873-612871_rc.jpg\">Der Ansatz der Telekom ist richtig. Viele Kunden werden Magenta TV Smart+ trotzdem nie buchen. (<a href=\"https://www.golem.de/specials/magentatv/\">MagentaTV</a>, <a href=\"https://www.golem.de/specials/telekom/\">Telekom</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216132&amp;page=1&amp;ts=1796735581\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-08T13:23:39+00:00",
+   "authors": [
+    {
+     "name": "Ingo Pakalski"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643aececb",
+   "_first_seen": "2026-12-08T14:09:45+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643a8319c": {
+   "title": "heise-Angebot:  iX-Workshop: Wireshark Deep Dive – Netzwerkprobleme gezielt lösen",
+   "url": "https://www.heise.de/news/iX-Workshop-Wireshark-Deep-Dive-Netzwerkprobleme-gezielt-loesen-11546663.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/iX-Workshop-Wireshark-Deep-Dive-Netzwerkprobleme-gezielt-loesen-11546663.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/4/9/3/wireshark-fuer-fortgeschrittene_ticker-1920x1080px-5af8538eb7f53362.png\" alt=\"Online-Workshop: Windows 10 und 11 im Unternehmen absichern\"></a></p><p>Erweitern Sie Ihre Wireshark-Kenntnisse, indem Sie reale Netzwerkprobleme analysieren und Sicherheitsbedrohungen aufdecken.</p>",
+   "date_published": "2026-12-08T13:13:40+00:00",
+   "authors": [
+    {
+     "name": "Ilona Krause"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643a8319c",
+   "_first_seen": "2026-12-08T14:09:45+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643a83197": {
+   "title": "3D-Druck bei Lego: Uhrturm erscheint mit additiv gefertigtem Bauteil",
+   "url": "https://www.heise.de/news/3D-Druck-bei-Lego-Uhrturm-erscheint-mit-additiv-gefertigtem-Bauteil-11553249.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/3D-Druck-bei-Lego-Uhrturm-erscheint-mit-additiv-gefertigtem-Bauteil-11553249.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/8/3/8/Lego_Clocktower_11391_lifestyle_shot-0c51cc127d323ea5.jpeg\" alt=\"Ein Mann baut den Lego Icons Clock Tower (11391) zusammen, einen modularen Gebäudekomplex mit Uhrturm und 3D-gedrucktem Zeigerwerk.\"></a></p><p>Nach einer Lokomotive und einem Miniaturklavier druckt Lego nun ein Zeigerwerk. Dahinter steht eine langfristige Fertigungsstrategie.</p>",
+   "date_published": "2026-12-08T13:13:40+00:00",
+   "authors": [
+    {
+     "name": "Josef Erl"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643a83197",
+   "_first_seen": "2026-12-08T14:09:45+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643a8403f": {
+   "title": "Anzeige: Nintendo Switch 2 mit Akku-Upgrade und Gratis-Spiel",
+   "url": "https://www.golem.de/news/anzeige-nintendo-switch-2-mit-akku-upgrade-und-gratis-spiel-2612-216133.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216133-612877-612875_rc.jpg\" width=\"416\" height=\"234\" alt=\"216133-612877-612875_rc.jpg\">Die Switch 2 mit leichter austauschbarem Akku kostet im Bundle mit Switch Sports Resort nur 469 Euro - genauso viel wie die Konsole allein. (<a href=\"https://www.golem.de/specials/nintendo-switch/\">Nintendo Switch</a>, <a href=\"https://www.golem.de/specials/nintendo/\">Nintendo</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216133&amp;page=1&amp;ts=1796734982\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-08T13:13:16+00:00",
+   "authors": [
+    {
+     "name": "Tobias Billmeier"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643a8403f",
+   "_first_seen": "2026-12-08T14:09:45+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643a98a33": {
+   "title": "11391 Uhrturm: Lego aus dem 3D-Drucker ist kein Lego mehr",
+   "url": "https://www.golem.de/news/11391-uhrturm-lego-aus-dem-3d-drucker-ist-kein-lego-mehr-2612-216125.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216125-612842-612840_rc.jpg\" width=\"416\" height=\"234\" alt=\"216125-612842-612840_rc.jpg\">Der neue Uhrturm von Lego ersetzt die namensgebende Uhr durch ein Teil aus dem 3D-Drucker. Für uns ist das nur eine weitere Sparmaßnahme. Ein IMHO von Oliver Nickel (<a href=\"https://www.golem.de/specials/lego/\">Lego</a>, <a href=\"https://www.golem.de/specials/imho/\">IMHO</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216125&amp;page=1&amp;ts=1796734802\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-08T13:03:49+00:00",
+   "authors": [
+    {
+     "name": "Oliver Nickel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643a98a33",
+   "_first_seen": "2026-12-08T14:09:45+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643a9cf3b": {
+   "title": "UK: East Midlands Ambulance Service investigates data breach following cybersecurity incident",
+   "url": "https://databreaches.net/2026/12/08/uk-east-midlands-ambulance-service-investigates-data-breach-following-cybersecurity-incident/",
+   "content_html": "Mark Bowens reports: East Midlands Ambulance Service (EMAS) confirmed on December 7 that it was investigating a data breach following a cybersecurity incident earlier in the month. The ambulance service said its operations had not been affected, with emergency ambulance services, 999 call handling and non-emergency patient transport services continuing to operate normally. EMAS was...",
+   "date_published": "2026-12-08T13:01:53+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643a9cf3b",
+   "_first_seen": "2026-12-08T14:09:45+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643a9cf2e": {
+   "title": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
+   "url": "https://databreaches.net/2026/12/08/battery-giant-lg-energy-solution-restarts-some-factories-after-cyberattack-halts-production/",
+   "content_html": "Daryna Antoniiuk reports: South Korean battery giant LG Energy Solution said Monday it is gradually resuming production at its factories after a cyberattack forced the company to halt manufacturing operations worldwide. In a regulatory filing, the company said it had taken steps to secure its systems and would restart production in stages as individual factories...",
+   "date_published": "2026-12-08T13:01:53+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643a9cf2e",
+   "_first_seen": "2026-12-08T14:09:45+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643a9cf2b": {
+   "title": "Imaging services remain suspended 5 weeks after cyber ‘incident’ at Monadnock Community Hospital",
+   "url": "https://databreaches.net/2026/12/08/imaging-services-remain-suspended-5-weeks-after-cyber-incident-at-monadnock-community-hospital/",
+   "content_html": "Hannah Murphy reports: Monadnock Community Hospital is continuing to suspend outpatient radiology and laboratory services as it works to restore information technology systems following a “cyber incident” that has disrupted operations for more than a month now. In a Dec. 6 update, the Peterborough, New Hampshire-based hospital said it is making progress in restoring its...",
+   "date_published": "2026-12-08T13:01:53+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643a9cf2b",
+   "_first_seen": "2026-12-08T14:09:45+00:00"
   }
  }
 }
