@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-08T11:44:34+00:00",
+ "updated": "2026-12-08T12:50:44+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-07T19:14:17+00:00",
-  "newest": "2026-12-08T11:39:32+00:00",
-  "new_items": 21
+  "oldest": "2026-12-08T01:35:42+00:00",
+  "newest": "2026-12-08T12:48:01+00:00",
+  "new_items": 17
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764ef9fbd4": {
@@ -8735,6 +8735,256 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7643841165",
    "_first_seen": "2026-12-08T11:44:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643abac73": {
+   "title": "USA: Hacker greifen Außenministerium an",
+   "url": "https://www.spiegel.de/netzwelt/usa-cyberangriff-auf-system-des-us-aussenministeriums-bestaetigt-a-ccbed73b-bd32-478c-ac74-c75c5344634b#ref=rss",
+   "content_html": "Das U.S. State Department ist Opfer einer Cyberattacke geworden. Die Angreifer haben einem Bericht zufolge nur ein ganz bestimmtes System attackiert.",
+   "date_published": "2026-12-08T12:48:01+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/4cf69062-0d51-4977-a98e-0baa72745112_w520_r2.08_fpx47.32_fpy45.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643abac73",
+   "_first_seen": "2026-12-08T12:50:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643abac6d": {
+   "title": "»New York Times« verklagt Elon-Musk-Firma wegen KI-Trainings",
+   "url": "https://www.spiegel.de/netzwelt/elon-musk-new-york-times-verklagt-spacexsi-wegen-ki-trainings-a-e741d7d0-6f4a-4f15-a928-13359dbff5b6#ref=rss",
+   "content_html": "Die »New York Times« geht juristisch gegen das Unternehmen SpaceXSI von Elon Musk vor. Demnach soll der KI-Chatbot Grok als Nachrichtenquelle beworben werden und Bezahlinhalte der US-Zeitung wörtlich wiedergeben.",
+   "date_published": "2026-12-08T12:48:01+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/1b593be8-41a7-4a3a-a8f6-6f07be4467ad_w520_r2.08_fpx57.99_fpy54.99.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643abac6d",
+   "_first_seen": "2026-12-08T12:50:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643952b63": {
+   "title": "Anzeige: Eneloop AA-Akkus im Viererpack jetzt nur 2,76 Euro pro Stück bei Amazon",
+   "url": "https://www.golem.de/news/anzeige-eneloop-aa-akkus-im-viererpack-jetzt-nur-2-76-euro-pro-stueck-bei-amazon-2612-216131.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216131-612868-612866_rc.jpg\" width=\"416\" height=\"234\" alt=\"216131-612868-612866_rc.jpg\">Die Eneloop AA-Akkus kommen vorgeladen aus der Packung, halten ihre Ladung jahrelang und sind im Viererpack befristet deutlich günstiger. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>, <a href=\"https://www.golem.de/specials/akku/\">Akku</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216131&amp;page=1&amp;ts=1796733302\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-08T12:36:29+00:00",
+   "authors": [
+    {
+     "name": "Boris Connemann"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643952b63",
+   "_first_seen": "2026-12-08T12:50:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643952b5f": {
+   "title": "(g+) KI in der IT-Ausbildung: Wie Ausbilder KI nutzen, ohne das Lernen zu verlernen",
+   "url": "https://www.golem.de/news/ki-in-der-it-ausbildung-wie-ausbilder-ki-nutzen-ohne-das-lernen-zu-verlernen-2612-216129.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216129-612859-612857_rc.jpg\" width=\"416\" height=\"234\" alt=\"216129-612859-612857_rc.jpg\">Wie lässt sich KI als Lernhilfe nutzen, ohne Wissenslücken zu fördern? Ein IT-Trainer gibt Ausbildern und Lehrkräften Empfehlungen aus der Praxis. Ein Ratgebertext von Frank Hofmann (<a href=\"https://www.golem.de/specials/ausbildung/\">Ausbildung</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216129&amp;page=1&amp;ts=1796733002\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-08T12:36:29+00:00",
+   "authors": [
+    {
+     "name": "Frank Hofmann"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643952b5f",
+   "_first_seen": "2026-12-08T12:50:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643952b88": {
+   "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+   "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+   "content_html": "TL;DR \n \n \n  AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. \n  Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real organizations. \n  See what your web app exposes. Start your 30-day free trial → \n \nThe systems in these attacks were familiar:",
+   "date_published": "2026-12-08T12:36:29+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj44PVwDpzZWjmN3He-CqVpQWJtW9uRH5gNGb3J32uWnemhLnfUbXd_RJp9Aelg0Hfo7KjroWBugthsAP7SwvsXmoTNrW7lLxSdZ4P8YGu77iZR34WW9uRmSohDSdF_20TPLWpEidZ0WuibAcDit7owanhYhgiWiqo1zQTqEJojiYKOC0SPkF84cOCS_fc/s1600/ref-main.png"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643952b88",
+   "_first_seen": "2026-12-08T12:50:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643952b72": {
+   "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+   "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+   "content_html": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. \n \nThe bug, tracked as CVE-2026-143532, was announced on the kernel's CVE list at the close of a two-week stretch, November 24 to December 7, in which the project issued more than",
+   "date_published": "2026-12-08T12:36:29+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVqVJgk4g3whXXHUXKPbOAYRQwefjb214gFQjE329-GVf56BtLzVjjLpcT0mcQnxRXL12l2k6z9IrGRQKNVkVi0B3z8zq_xwyzWNWIbsh0zKkIxCWCr9COgZ83PlXZvFhYzLpu-R1iuSf-hcPNKsPYdZ4BAMFwrM5NocmiYv3lix_nQpsIUUWwQomxT7A/s1600/linux-tcp.png"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643952b72",
+   "_first_seen": "2026-12-08T12:50:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643952b65": {
+   "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+   "url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+   "content_html": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. \n \nOne of the most significant upgrades coming to Android 18 is the introduction of protections against near-field communication (NFC) relay attacks, which are used to collect live card data and transmit it to cybercriminals in real-time",
+   "date_published": "2026-12-08T12:36:29+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg6TBFctNA0gx_Jl0UVoCPbtTxIP9IjujFLFJpHNa6kjBpt6K2aLmPPA7JI1y8m2D4KkwmrzFezNOKNu0QacTcXLd0qwpLwwu5NwXc6VgvzI_8rQhMbPqNPF5ZtPKixb-wJ8f3eRmLo2tRsAlK7LRSHsKIcQW8_9DVBs0nbVaxSDVa3NFuoZAt-IQPiOWEh/s1600/android-18.png"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643952b65",
+   "_first_seen": "2026-12-08T12:50:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764395431d": {
+   "title": "heise+ | Pragmatische Datenklassifizierung nach NIS2",
+   "url": "https://www.heise.de/hintergrund/Pragmatische-Datenklassifizierung-nach-NIS2-11544887.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Pragmatische-Datenklassifizierung-nach-NIS2-11544887.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/1/6/0/4/datenklassifizierung_nis_aufmacher_digital-e35c22714e69b775.png\" alt=\"\"></a></p><p>Zu viele Abstufungen überfordern, zu wenige schützen nicht. Wie man zu einem Klassifizierungsschema gelangt, das Mitarbeiter im Alltag tatsächlich anwenden.</p>",
+   "date_published": "2026-12-08T12:35:50+00:00",
+   "authors": [
+    {
+     "name": "Maik Wienströer"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764395431d",
+   "_first_seen": "2026-12-08T12:50:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76439552fd": {
+   "title": "Alpine Linux lets AI-assisted code climb aboard",
+   "url": "https://www.theregister.com/os-platforms/2026/12/08/alpine-linux-lets-ai-assisted-code-climb-aboard/5315100",
+   "content_html": "Alpine Linux 3.25 has arrived, followed by a potentially contentious addition: a policy explicitly allowing AI-assisted contributions. Contributors are told: \"Do not credit AI tools in commit messages through Co-authored-by, Assisted-by, or similar attribution.\" Comments on Mastodon are already highlighting the policy. While the broader Alpine ecosystem has vocal anti-AI factions, such as the AI-free FOSS OS AlpineBSD, Alpine Linux previously had no explicit policy either way. Across Alpine's mailing lists and its developer IRC/Matrix channels, maintainers and contributors have been fiercely debating over the correct stance to take as other projects draw their lines in the sand. Alpine and Nura developer Ariadne Conill posted on Mastodon back in May that if Alpine Linux didn't block LLM code, she might consider forking the distribution. The new release As for the latest update, the announcement for Alpine Linux 3.25 has a list of the major updated packages, such as PostgreSQL 19, with the release notes containing more detail about what to look out for. An interesting nuance is that the new release uses kernel 7.3, and the package containing the kernel has \"LTS\" in its name – even though kernel 7.3 hasn't been formally made the next LTS release yet. For now, the newest official LTS kernel is still 6.18, and that's what you'll get if you install Alpine on Raspberry Pi kit. Saying that, though, it is looking quite likely that 7.3 will soon be appointed the next long-term release. As we write, kernel 7.4 is at RC-6. Aside from its widespread use as a base for Docker container images, one of the most visible downstream distros of Alpine is smartphone Linux Nura, formerly known as postmarketOS. Nura differs from its Alpine base – for instance, a couple of years ago, postmarketOS adopted systemd, to make it easier to support phone-centric UIs that expect it. However, Nura's AI policy takes the opposite approach: it bans AI-generated contributions and recommending generative AI tools to solve problems within its community. ®",
+   "date_published": "2026-12-08T12:35:27+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5306598&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76439552fd",
+   "_first_seen": "2026-12-08T12:50:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764395ea16": {
+   "title": "Basketball: Humanoide Roboter treffen den Korb 50-mal in Folge",
+   "url": "https://www.heise.de/news/Basketball-Humanoide-Roboter-treffen-den-Korb-50-mal-in-Folge-11553077.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Basketball-Humanoide-Roboter-treffen-den-Korb-50-mal-in-Folge-11553077.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/7/5/1/Anyshot-e843261f6761e0f7.jpeg\" alt=\"Ein humanoider Unitree G1-Roboter wirft seitlich auf einen Basketballkorb.\"></a></p><p>Humanoide Roboter können immer wieder einen Basketballkorb treffen. Dies gelingt nun auch aus dynamischen Bewegungen und von verschiedenen Positionen.</p>",
+   "date_published": "2026-12-08T12:31:26+00:00",
+   "authors": [
+    {
+     "name": "Oliver Bünte"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764395ea16",
+   "_first_seen": "2026-12-08T12:50:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643903884": {
+   "title": "Linux-Kernel 5.10 und 5.15: RIP",
+   "url": "https://www.heise.de/news/Linux-Kernel-5-10-und-5-15-RIP-11552971.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Linux-Kernel-5-10-und-5-15-RIP-11552971.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/6/9/6/2025-05-26-Tux-by_Larry_Ewing_GIMP-Aufmacher-bc4cc43939f1ef46.png\" alt=\"Das Linux-Maskottchen Tux sitzt vor einem violetten Hintergrund\"></a></p><p>Die Linux-Kernel 5.10 und 5.15 haben ihr Support-Ende erreicht. Die Updates vom vergangenen Dienstag sind die letzten dafür.</p>",
+   "date_published": "2026-12-08T12:14:20+00:00",
+   "authors": [
+    {
+     "name": "Dirk Knop"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643903884",
+   "_first_seen": "2026-12-08T12:50:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643906b6b": {
+   "title": "Cybersecurity M&A Roundup: 31 Deals Announced in November 2026",
+   "url": "https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/02/MA-mergers-and-acquisitions.jpeg\" alt=\"MA-mergers-and-acquisitions.jpeg\"></p><p>CrowdStrike, Palo Alto Networks, IBM, Cogent and Cohere announced significant cybersecurity deals.</p> \n<p>The post <a href=\"https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/\">Cybersecurity M&amp;A Roundup: 31 Deals Announced in November 2026</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-08T12:12:50+00:00",
+   "authors": [
+    {
+     "name": "Eduard Kovacs"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643906b6b",
+   "_first_seen": "2026-12-08T12:50:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764390995b": {
+   "title": "What Apple Knows About Its Users",
+   "url": "https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html",
+   "content_html": "<p><a href=\"https://8rank.ai/game/apple-intelligence-personal-knowledge-graph\">Interesting</a>:</p> \n<blockquote><p>What if we told you that every Mac ships a pair of daemons whose only purpose in life is to build a graph about you and the people around you: who you are, whom you know, how those people are related to you and to each other, how you communicate with them, where you go, with whom, what you do and when. This graph is built on device by cross-referencing pretty much everything on the machine: Contacts, Calendar, Photos, Messages, Mail, location, Screen Time and a long tail of behavioral signals. And, more importantly, it is held as a queryable store that LLMs retrieve from (allegedly). Would you believe us?</p> \n<p>Well, that’s what is happening, and interestingly enough, there is little documentation of how this whole mechanism works on your Mac. </p></blockquote> \n<p>As far as we know, all of this information stays on the computer and is not shared with Apple.</p>",
+   "date_published": "2026-12-08T12:11:32+00:00",
+   "authors": [
+    {
+     "name": "Bruce Schneier"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764390995b",
+   "_first_seen": "2026-12-08T12:50:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764391b81a": {
+   "title": "ECC you later: SAP users prepare to sail past 2027 support deadline",
+   "url": "https://www.theregister.com/databases/2026/12/08/ecc-you-later-sap-users-prepare-to-sail-past-2027-support-deadline/5315236",
+   "content_html": "SAP users are ready to bust the 2027 deadline for moving off the \"rock-solid\" ECC ERP platform, paying a higher maintenance rate to get extended support until 2030 while they make the mammoth transition to a new platform. Tens of thousands of businesses worldwide continue to rely on the legacy version of SAP's ERP software – released 22 years ago – despite the vendor's efforts to promote the latest in-memory system (S/4HANA), itself launched more than ten years ago. \"For most companies running SAP ECC, it is a rock-solid platform,\" Conor Riordan, chair of the UK and Ireland SAP User Group (UKISUG), told The Register. \"It's like a big diesel BMW engine: it just works. No one's on a burning platform where they think, 'my God, we've got to get off this because our business doesn't work.'\" According to UKISUG's annual survey, 44 percent of respondents currently use ECC, compared with 56 percent on S/4HANA. In 2020, SAP extended the support deadline by two years to the end of 2027 and has stuck with that position ever since, despite some intransigence from the user base worldwide. A separate cloud transition offering can run until the end of 2035 for qualifying customers, subject to additional conditions. Evidence of users' reluctance to move is global. In 2025, Gartner found 61 percent of SAP customers using the legacy ECC ERP platform had yet to license S/4HANA software. Freeform Dynamics later found 95 percent of legacy users say building a positive case to migrate is genuinely challenging. Nonetheless, UKISUG found 95 percent of those still on ECC expect to move to S/4HANA within the next three years. Users are prepared to bite the bullet on extended support, since the cost is marginal compared to the size of the SAP project, or the risk of getting it wrong, Riordan told us. There is still pressure to adopt S/4HANA, as businesses want to modernize systems, particularly to prepare for the adoption of AI. \"The question is around modernization and moving to the next platform to enable future services. The biggest decision any company has to make going forward is whether they go to a public cloud or private cloud. That's a big decision. One of the strengths of going public cloud is that you remove a lot of the technical complexity because SAP is getting more and more complex,\" Riordan said. While customers in the public cloud avoid managing their own configuration, there is a price to pay in that they cannot migrate customizations – the ways they have adapted the software to support their own business needs. Companies moving to the public cloud must have a \"clean core,\" in SAP's language, and adapt their processes to SAP standards. Many small and medium-sized enterprises are looking to the public cloud in their SAP upgrade plans, Riordan said. While vendors including ServiceNow, Salesforce, Snowflake, and Databricks are promising technology to help organizations automate processes with AI agents, users running most of their processes in SAP should take the vendor up on its pledge to build most of the underlying elements for them, Riordan argued. \"It's easy building an agent but it's hard to scale it. It works with 1,000 data objects, but for 4 million, while being accurate? It's difficult. The hope with SAP is that they have the semantic layer. They have the knowledge graph. They have the knowledge of how the process works. So when customers use AI using SAP's technology, the level of accuracy is going to be significantly higher compared to building it yourself. \"With the best will in the world, no matter how good you are, when you're trying to build a knowledge graph and a semantic layer on a third-party software package for your data, are you going to get 99 percent accuracy? Probably not. It will be more like 85 percent, which, to be honest, doesn't scale.\" ®",
+   "date_published": "2026-12-08T12:03:35+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5310922&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764391b81a",
+   "_first_seen": "2026-12-08T12:50:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764391b9cc": {
+   "title": "Virtualisierung: Neue VMware-Alternative für kleinere Umgebungen von Nutanix",
+   "url": "https://www.heise.de/news/Virtualisierung-Neue-VMware-Alternative-fuer-kleinere-Umgebungen-von-Nutanix-11552830.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Virtualisierung-Neue-VMware-Alternative-fuer-kleinere-Umgebungen-von-Nutanix-11552830.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/6/2/3/shutterstock_2595527393-a7daa134d45bb229.jpeg\" alt=\"Nutanix-Schriftzug auf einem Smartphone-Display\"></a></p><p>Nutanix Element ist eine abgespeckte Variante der Virtualisierungsplattform für bis zu vier Nodes und 200 Kerne. Parallel öffnet Nutanix sein Partnerprogramm.</p>",
+   "date_published": "2026-12-08T12:03:32+00:00",
+   "authors": [
+    {
+     "name": "Sebastian Jung"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764391b9cc",
+   "_first_seen": "2026-12-08T12:50:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7643926b03": {
+   "title": "Anzeige: Referenz-Kopfhörer Sony WH-1000X The Collexion zum Amazon-Bestpreis",
+   "url": "https://www.golem.de/news/anzeige-referenz-kopfhoerer-sony-wh-1000x-the-collexion-zum-amazon-bestpreis-2612-216130.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216130-612863-612861_rc.jpg\" width=\"416\" height=\"234\" alt=\"216130-612863-612861_rc.jpg\">Kein anderer Sony-Kopfhörer setzt auf so hochwertige Materialien wie der WH-1000X The Collexion. Das Spitzenmodell gibt es zum Tiefstpreis. (<a href=\"https://www.golem.de/specials/sony/\">Sony</a>, <a href=\"https://www.golem.de/specials/amazon/\">Amazon</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216130&amp;page=1&amp;ts=1796730542\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-08T11:58:31+00:00",
+   "authors": [
+    {
+     "name": "Ingo Pakalski"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7643926b03",
+   "_first_seen": "2026-12-08T12:50:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76439c4c60": {
+   "title": "Google beendet Support für Pixel 6 und 6 Pro endgültig",
+   "url": "https://www.heise.de/news/Google-beendet-Support-fuer-Pixel-6-und-6-Pro-endgueltig-11552985.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Google-beendet-Support-fuer-Pixel-6-und-6-Pro-endgueltig-11552985.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/7/0/3/shutterstock_2073143198-49ffbabc37d4929c.jpeg\" alt=\"Google Pixel 6 Pro steht vor einer Pflanze\"></a></p><p>Google beendet den Support für Pixel 6 und 6 Pro: Es gibt weder Android- noch Sicherheitsupdates mehr. Das Pixel 6a wird noch bis Juli 2027 versorgt.</p>",
+   "date_published": "2026-12-08T11:44:38+00:00",
+   "authors": [
+    {
+     "name": "Andreas Floemer"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76439c4c60",
+   "_first_seen": "2026-12-08T12:50:44+00:00"
   }
  }
 }
