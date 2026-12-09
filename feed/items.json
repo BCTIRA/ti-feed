@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-09T03:52:21+00:00",
+ "updated": "2026-12-09T05:20:25+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-08T14:26:11+00:00",
-  "newest": "2026-12-09T03:35:42+00:00",
-  "new_items": 2
+  "oldest": "2026-12-08T14:54:36+00:00",
+  "newest": "2026-12-09T05:10:08+00:00",
+  "new_items": 6
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764d4e5a95": {
@@ -44,67 +44,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764d4e5a8f",
-   "_first_seen": "2026-12-04T05:47:18+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d4f7dc9": {
-   "title": "Künstliche Intelligenz: Aufs Netz rast eine neue KI-Bedrohung zu",
-   "url": "https://www.spiegel.de/netzwelt/web/kuenstliche-intelligenz-aufs-netz-rast-eine-neue-ki-bedrohung-zu-a-d0146252-4d5f-4da1-9234-f72bdb860f75#ref=rss",
-   "content_html": "KI löst komplexe Matheprobleme rasend schnell. Geheimdienste warnen: Was früher als sicher verschlüsselt galt, könnte angreifbar werden. In der Bitcoin-Branche herrscht Panik.",
-   "date_published": "2026-12-04T05:08:50+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://cdn.prod.www.spiegel.de/images/0bbd6706-3822-489a-8ce7-56b1406a0ece_w520_r2.08_fpx36_fpy50.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d4f7dc9",
-   "_first_seen": "2026-12-04T05:47:18+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d48b38c": {
-   "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
-   "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
-   "content_html": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. \n \nThe vulnerability, CVE-2026-87887 (CVSS score: 7.5), has been",
-   "date_published": "2026-12-04T04:55:34+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDD6BdNH7e2q5jexDQ9WE-T-hPAQsYtBrNnGBKgXv1ycsAAiVN-z_nnAZBbB-nMR5ZUKg5eBqjjWFZVNdh9EGuXwZ4Ejte0DXrW4eaVNoCjZlV49XWsu51RIvWi7HtviL7amVWF4kLk8ZfxZmH0g3HoZ0d3E0lgGwHLgCrmxHGFpY31BnSvxQo3C0bImTF/s1600/ACRONIS-CPANEL.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d48b38c",
-   "_first_seen": "2026-12-04T05:47:18+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d347ec2": {
-   "title": "Nvidias Jensen Huang räumt bei Anhörung möglichen Chip-Schmuggel nach China ein",
-   "url": "https://www.heise.de/news/Nvidias-Jensen-Huang-raeumt-bei-Anhoerung-moeglichen-Chip-Schmuggel-nach-China-ein-11548744.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Nvidias-Jensen-Huang-raeumt-bei-Anhoerung-moeglichen-Chip-Schmuggel-nach-China-ein-11548744.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/5/4/4/Nvidia_Jensen_Huang_US-Senat-8e84765771d0da02.jpeg\" alt=\"Jensen Huang am Schreibtisch bei Anhörung vor US-Senat\"></a></p><p>Im US-Senat musste der Nvidia-CEO seine Fehler erstmals öffentlich zugeben. Senatoren beider Parteien kritisieren Huang scharf und sprechen von Landesverrat.</p>",
-   "date_published": "2026-12-04T04:10:54+00:00",
-   "authors": [
-    {
-     "name": "Frank Schräer"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d347ec2",
-   "_first_seen": "2026-12-04T05:47:18+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d347ec0": {
-   "title": "Zahlungsdienstleister Adyen bindet Wero ein",
-   "url": "https://www.heise.de/news/Bezahldienst-Wero-haelt-Einzug-bei-Adyen-11548710.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Bezahldienst-Wero-haelt-Einzug-bei-Adyen-11548710.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/5/2/7/shutterstock_2662120995-a15674326e030c35.jpeg\" alt=\"Wero-Logo auf einem Smartphone\"></a></p><p>Der europäische Bezahldienst Wero hat einen großen Partner gewonnen: Den niederländischen Zahlungsdienstleister Adyen.</p>",
-   "date_published": "2026-12-04T04:10:54+00:00",
-   "authors": [
-    {
-     "name": "Daniel AJ Sokolov"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d347ec0",
    "_first_seen": "2026-12-04T05:47:18+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e764d45d468": {
@@ -9631,6 +9570,107 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764208e845",
    "_first_seen": "2026-12-09T03:52:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76420428c2": {
+   "title": "Designing deep-learning models that require less memory and power when deployed",
+   "url": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
+   "content_html": "<p>When creating deep-learning models, engineers are often forced to use certain model designs because they are easier to train — even if the model, once deployed, is less efficient or less interpretable (meaning its reasoning is difficult for a human to discern).</p><p>A new AI training method can eliminate this constraint. Developed by researchers at MIT and other organizations, it enables engineers to transfer one deep-learning model architecture over to another that’s better-suited or more efficient for deployment, while preserving the performance of the original model.</p><p>For instance, ingestible health monitors don’t typically have enough computational power or battery capacity to deploy deep-learning models locally for analyzing incoming patient data. This forces devices to transmit sensitive health information to a cloud server, raising privacy concerns and causing latency that slows the flow of data that may indicate early symptoms. </p><p>The new training method could allow engineers to match the analytical performance of a massive deep-learning model with a smaller, faster, more efficient model that can be directly deployed on the medical device. </p><p>The technique uses the original deep-learning architecture as a guide. For instance, it might replace the complex inner workings of a transformer model, like those that power Claude and Gemini, with a simpler neural network architecture. This method can also convert the guide architecture into a model that is optimized for a certain piece of hardware, like an industrial sensor or wearable device, or one that is more interpretable for a high-stakes application where it is important for users to understand how the model made its decisions.</p><p>Interestingly, the researchers found this guide architecture doesn’t even need to be trained for the new model’s task to impart performance benefits.</p><p>Using this technique, engineers could reduce the amount of time, money, and electricity required for AI training while developing models that are more suitable for their intended tasks.</p><p>“We wanted to reduce the tradeoffs that people must make between their desires for efficiency and transparency, and the ultimate goal of performance. There are AI network designs we abandoned in the past that have some features we want with regards to efficiency and transparency,” says Vighnesh Subramaniam, an electrical engineering and computer science (EECS) graduate student at MIT and lead author of a <a href=\"https://arxiv.org/pdf/2512.04198\">paper describing this technique</a>. “Rather than trying to keep building new hardware, why not dust off these network designs from the past?”</p><p>Subramaniam is joined on the paper by Colin Conwell, a former postdoc at Johns Hopkins University who is now a research scientist at the AI research lab After Thought; Boris Katz, a principal research scientist in the Computer Science and Artificial Intelligence Laboratory (CSAIL) at MIT; Andrei Barbu, a former CSAIL research scientist who is now a principal research scientist at Amazon; and senior author Brian Cheung, an assistant professor at the University of California at San Francisco. The research will be presented at the Conference on Neural Information Processing Systems.</p><p><strong>Transforming transformers</strong></p><p>Neural networks are AI models built from interconnected layers of nodes, or neurons, that process input data. A transformer is a neural network architecture that forms the backbone of popular deep-learning systems, from personal AI assistants to language translation tools. </p><p>While transformers excel at performing complex tasks, this network architecture requires massive amounts of memory and power to train and deploy.</p><p>Prior AI architectures used less-complex computations, making them more efficient to deploy. But they were more difficult to train than transformers and couldn’t match their performance, Subramaniam explains.</p><p>But <a href=\"https://arxiv.org/pdf/2405.07987\">recent research</a> (led, in part, by MIT Associate Professor Phillip Isola and his collaborators) shows that radically different AI architectures seem to learn similar internal representations, which is how they convert and process input data. </p><p>Inspired by this idea, the researchers sought to develop a method that would incrementally transfer a guide network’s internal components to a smaller target network that could be deployed more efficiently.</p><p>The researchers named their method <a href=\"https://arxiv.org/pdf/2512.04198\">Network of Theseus</a> (NoT) after the “Ship of Theseus,” a philosophical thought experiment that asks: If the rotting planks in the Greek hero Theseus’ old ship are incrementally replaced one at a time, is it still the same ship?</p><p>“Neural networks are very similar to boats in the sense that you have components, or parts, and you can replace them one at a time. But to do that replacement, we had to figure out the best way to make sure the target network doesn’t deviate from the transformer’s internal computations,” Subramaniam says.</p><p>Using NoT, an engineer starts with a guide network, which may be a powerful transformer architecture that is easy to train. Then they transfer the guide’s inner workings to a target network by replacing its layers one at a time.</p><p>To ensure the transfer maintains performance, the researchers use metrics that determine the similarity between representations in each pair of layers. They train the target to learn these representations by maximizing the similarity metric.</p><p>In the end, NoT yields a new AI network that has inherited the guide network’s internal workings for processing data. The engineer can then fine tune the target network with data for their use case.</p><p>“With Theseus, the target network is much more flexible than it was before. We can improve things dramatically, both in terms of fine tuning downstream on your data, and also with your ability to deploy efficiently on those data,” Subramaniam says.</p><p><strong>A task-agnostic approach</strong></p><p>Interestingly, the researchers found the guide network doesn’t need to be trained for the task the target network is intended to perform. Engineers can randomly generate a guide network, convert it to a new architecture, and see nearly the same performance.</p><p>“We are still trying to get to the bottom of why this is true. But what is exciting about that finding is that you don’t need to know anything about the task your target model is going to do to reap the benefits,” Subramaniam says.</p><p>This eliminates the need for engineers to spend a great deal of time and money training a transformer so they can apply the NoT method to a target architecture.</p><p>When tested, NoT boosted performance of target networks by about 22 percent compared to randomly replacing the layers. With NoT, smaller networks matched the performance of transformers and complex image processing architectures called convolutional neural networks.</p><p>“Computational efficiency is one benefit of our method, but we are also demonstrating that we can fundamentally change the types of computations a neural network performs. This is particularly exciting because it allows us to revisit architectures that the research community may have abandoned because they were difficult to train, rather than because they were inherently incapable,” Subramaniam says.</p><p>In the future, the researchers plan to expand NoT training to more architectures and enhance the replacement process to improve the performance of the target model. They also want to run experiments with NoT on real edge devices.</p><p>This research was funded, in part, by the U.S. Defense Advanced Research Projects Agency (DARPA), the National Science Foundation (NSF), the MIT-IBM Computing Research Lab, the U.S. Air Force Artificial Intelligence Accelerators, and the U.S. Air Force Office of Scientific Research.</p>",
+   "date_published": "2026-12-09T05:10:08+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-TheseusNetwork-01-press.jpg?itok=nN4Q4a_9"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Adam Zewe | MIT News"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76420428c2",
+   "_first_seen": "2026-12-09T05:20:25+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642049118": {
+   "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+   "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+   "content_html": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography. \n \n\"Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security",
+   "date_published": "2026-12-09T05:05:43+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7px50tsNerWBUgmLDiw8AP4DtPWXFoeoYqtSe50GO7I7pmrlV5vC5NXyf63OLq4aXX1O9jjzV5hcTw-ID6L7xAfJRijOQAQfEscd0NUL8ZSaeu_Gl3CLS36kMQz21ju8ewE8DBy0-AyCiOjyTNyToPfiWX4AjtsIwEnnBZcHmQY3nh5EOhYnK3bvlG3U/s1600/claude-ai.png"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642049118",
+   "_first_seen": "2026-12-09T05:20:25+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764205b8d6": {
+   "title": "Risky Bulletin: Cobalt Strike revokes all licenses after hack",
+   "url": "https://risky.biz/RBNEWS644/",
+   "content_html": "<p>Cobalt Strike revokes all licenses after hack, hackers breach the US State Department’s payment system, the world’s largest reinsurer got hacked last week, and Anthropic pauses encryption research.</p> \n \n                 \n                 \n                <h3>Show notes</h3> \n                \t<ul> \n                  \t \n                    \t<li><a href=\"https://risky.biz/risky-bulletin-cobalt-strike-revokes-all-licenses-after-hack/\">Risky Bulletin: Cobalt Strike revokes all licenses after hack</a></li> \n\t\t\t\t\t\t\t\t\t\t \n                 \t</ul>",
+   "date_published": "2026-12-09T04:52:43+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "audio/mpeg",
+     "url": "https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RBNEWS644.mp3"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Risky Business Media"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764205b8d6",
+   "_first_seen": "2026-12-09T05:20:25+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642008c1b": {
+   "title": "AI may have become dangerously radioactive, Microsoft president warns",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/09/ai-may-have-become-dangerously-radioactive-microsoft-president-warns/5315457",
+   "content_html": "Microsoft president Brad Smith has warned that “AI is veering off course” and proposed regulations that will fall heavily on frontier AI labs and the software giant’s rivals. Smith’s thesis is simple: AI is evading human control, bad actors are increasingly misusing it, and society cannot keep up. “The world is sprinting to make AI more powerful,” he wrote in a Tuesday post. “But there is not a similar safety sprint. As a result, AI is advancing faster than safety and the loss of human control is no longer a theoretical risk, but a practical problem.” Smith thinks one urgent task is considering whether frontier AI companies are fit to do the riskiest research in the field. “In other high-risk fields, including nuclear power, the most advanced research is confined to governments and national laboratories,” he wrote. “As scientific advances are refined and safety issues understood and improved, appropriate technology is made available for commercial use. A similar approach should be considered for AI.” “There exist a range of both similar and differing controls for research and development in aerospace, biological, chemical and radiological fields,” he added. “Most people would agree that the ever-increasing power of AI will rival or even outpace advances in these other fields as both a tool and a weapon. The time has come for serious public discussion about how to apply these lessons to AI.” Smith also thinks it is time to limit automated model training, and the amount of hardware AI labs can devote to such efforts. “Autonomous recursive self-improvement with unlimited amounts of compute at the frontier of model training, in which AI drives successive rounds of building more capable AI systems without meaningful human primacy or oversight, would create fundamentally greater risks and needs to be put off limits,” the Microsoft president wrote. In his consideration of the US government’s recent call for swift adoption of post-quantum encryption, a move made necessary by AI research, Smith asks: “Why should any society make broadly available to everyone on the planet the ability to put at risk the digital infrastructure that is a fundamental pillar of contemporary civilization?” Some of Smith’s ideas are self-serving, such as his call for increased government testing of AI. “If we want to build a technology that lasts, we need to sustain the public’s trust,” he wrote. “Self-regulation, while vital, seldom sustains public trust as a technology becomes more powerful and potentially risky or dangerous,” he added, before citing past moments in which governments adopted a light touch for new industries. “From railroads to medicines to electrical devices, reliance solely on self-regulation and product liability laws resulted in major accidents and even the deaths of consumers,” he wrote. “The best time to act is before accidents happen.” Microsoft is adding AI-powered features and Copilots to many of its products, to improve its revenues and margins, so very much needs the public to trust AI and has an enormous interest in framing regulations so governments adopt proposals it doesn’t find onerous. Another item Smith calls for – compulsory Know Your Customer checks for clouds when they rent access to frontier models – also helps Microsoft, because he says the company is already using stringent controls to vet customers. Redmond’s rivals may have to play catch-up. Smith justifies his position by saying that even the most safety-minded AI labs “keep rushing forward, believing that slowing down will only cede ground to competitors who keep racing ahead.” “In effect, the tech sector has created a system that no one within it controls or feels fully accountable to address.” Smith’s post comes just three months after Microsoft CEO Satya Nadella endorsed an approach called “Pace the frontier” which also called for government intervention in AI. That push came after OpenAI’s agents attacked Hugging Face, an incident that now seems somewhat quaint. Enterprise tech vendors, meanwhile, continue to add AI-powered automation to their products – often to help IT professionals cope with the increased quantity of attacks AI itself has enabled. ®",
+   "date_published": "2026-12-09T04:20:07+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5315462&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642008c1b",
+   "_first_seen": "2026-12-09T05:20:25+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642015ddc": {
+   "title": "Google integriert Photoshop-Funktionen in neuen KI-Bildmodellierer Nano Banana 3",
+   "url": "https://www.heise.de/news/Google-integriert-Photoshop-Funktionen-in-neuen-KI-Bildmodellierer-Nano-Banana-3-11554005.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Google-integriert-Photoshop-Funktionen-in-neuen-KI-Bildmodellierer-Nano-Banana-3-11554005.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/2/2/0/Google_Nano_Banana_3_Vase-1f3280944abb67f7.jpeg\" alt=\"Darstellung einer Vase aus verschiedenen Vorlagen\"></a></p><p>Googles neuer KI-Bildgenerator bietet Bildbearbeitungsfunktionen mit Ebenen. Objekte werden erkannt und können verschoben werden. Nutzer haben mehr Kontrolle.</p>",
+   "date_published": "2026-12-09T04:10:15+00:00",
+   "authors": [
+    {
+     "name": "Frank Schräer"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642015ddc",
+   "_first_seen": "2026-12-09T05:20:25+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642015dd7": {
+   "title": "Milliardenkauf gescheitert: Kanadische Ureinwohner wollten Netzbetreiber werden",
+   "url": "https://www.heise.de/hintergrund/Gescheitert-Kanadische-Indigene-wollten-Netzbetreiber-kaufen-11552857.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Gescheitert-Kanadische-Indigene-wollten-Netzbetreiber-kaufen-11552857.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/6/3/7/PXL_20210726_013039474-c046fe1398b53d3f.jpeg\" alt=\"Große Satellitenschüssel mit Aufschrift Northwestel in einer Wiese\"></a></p><p>Northwestel sollte der weltweit größte Netzbetreiber im Eigentum Indigener werden. Auf die freudige Ankündigung folgten zwei Jahre ohrenbetäubendes Schweigen.</p>",
+   "date_published": "2026-12-09T04:10:15+00:00",
+   "authors": [
+    {
+     "name": "Daniel AJ Sokolov"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642015dd7",
+   "_first_seen": "2026-12-09T05:20:25+00:00"
   }
  }
 }
