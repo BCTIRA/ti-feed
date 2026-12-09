@@ -1,175 +1,12 @@
 {
- "updated": "2026-12-09T16:16:54+00:00",
+ "updated": "2026-12-09T17:51:42+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-09T09:54:23+00:00",
-  "newest": "2026-12-09T16:07:32+00:00",
+  "oldest": "2026-12-09T11:03:06+00:00",
+  "newest": "2026-12-09T17:42:52+00:00",
   "new_items": 21
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e764da8d35a": {
-   "title": "(g+) KI: Die \"Intelligenzexplosion\" muss eingedämmt werden",
-   "url": "https://www.golem.de/news/ki-die-intelligenzexplosion-muss-eingedaemmt-werden-2612-216026.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216026-612370-612368_rc.jpg\" width=\"416\" height=\"234\" alt=\"216026-612370-612368_rc.jpg\">KI könnte sich bald ohne menschliches Zutun weiterentwickeln. Die Meinungsredaktion der Financial Times erklärt, warum die Selbstregulierung der KI-Konzerne nicht ausreicht. Von The Editorial Board (<a href=\"https://www.golem.de/specials/ki/\">KI</a>, <a href=\"https://www.golem.de/specials/software/\">Software</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216026&amp;page=1&amp;ts=1796403602\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-04T17:06:10+00:00",
-   "authors": [
-    {
-     "name": "The Editorial Board"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764da8d35a",
-   "_first_seen": "2026-12-04T17:10:56+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764da92a9c": {
-   "title": "Google, Mozilla kicking out P-256 in wake of mystery cryptographic algo weakness",
-   "url": "https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707",
-   "content_html": "Both Google and Mozilla are turning their backs on P-256 amid rampant speculation about which of the widely used modern cryptographic algorithms is weakened by recent AI discoveries. The two companies issued statements on Thursday saying they are moving away from the P-256 algorithm, although neither company has drawn an explicit link between these moves and the weakness disclosed by intelligence agencies this week. In Google's case, it said by March 15, 2027, Chrome will stop trusting certificate chains that contain root or intermediate certificate authority (CA) keys using P-256, a widely used algorithm based on elliptic curve cryptography (ECC). The Chocolate Factory advised all web operators to request new certificates from their CA that are CNSA 1.0-compliant, which means opting for P-384, RSA-3072, or stronger. Separately, Google recommends enabling a hybrid scheme - those that combine classical and post-quantum cryptography (PQC) - such as X25519MLKEM768 for TLS key exchange, If web operators and CAs fail to upgrade from P-256 by Google’s deadline, Chrome users will be served a full-page warning that their intended destination’s TLS cert is unsafe. The Register asked Google if the announcement was in any way related to this week's disclosures by intelligence agencies, but it did not respond. Mozilla, meanwhile, hinted a little more strongly at the motivation behind its shift in mentality. Its blog cited the recent discoveries related to modern cryptographic systems as a reason for accelerating its PQC deployment timeline. \"The nature of the discoveries has not been disclosed to Mozilla, but we understand there has been a substantial advance in classical cryptanalysis of at least one widely deployed public-key cryptosystem,\" said Dennis Jackson and John Schanck, two of Mozilla's cryptography engineers. \"A joint statement from NSA and other US agencies notes that the cryptanalytic advances do not present an immediate and widespread threat. \"While we do not want to speculate on the exact form of the threat, Mozilla’s cryptography engineering team assumes at least one widely deployed asymmetric cryptosystem could now be within reach of well-resourced state actors. Such a capability would present an ‘immediate but narrow threat’ to high-value targets.\" Instead of taking a hard-line stance on the matter with TLS certs, as Google is doing by setting a three-month deadline to oust P-256, the Firefox team is still looking to move away from the algorithm in TLS key shares and its Web PKI. As with Google, for key exchange, Mozilla's preference is for the hybrid scheme X25519MLKEM768, or failing that, P-384 - the stronger ECC algorithm. Mozilla acknowledged that some Firefox components remain reliant on weaker algos, including P-256, Curve25519, and RSA-2048, but the company is still deciding whether to dedicate resources to transitioning to stronger classical algos in the interim, or go all in on PQC. In Firefox, Mozilla enabled support for post-quantum TLS certs last month, but because there are no publicly trusted post-quantum CAs at present, these are only available to organizations running private certs on their own networks. In the long run, it believes Merkle Tree Certificates, a proposed redesign of TLS certs, are the way forward to keep handshakes fast and post-quantum-secure. But until then, Mozilla suggests server operators support protocols such as ACME, so websites can automatically issue secure certificates without having to track them manually. P-256: The work ahead Elliptic Curve Digital Signature Algorithm (ECDSA) P-256 is one of the most prevalent algorithms used to protect internet traffic currently in use, so a large proportion of website operators will be working on moving away from it in the coming months. Experts say, however, that web operators should get to work on meeting Google's three-month deadline now, rather than engaging their CA in February, leaving little time to complete the migration. \"When Google says Chrome will stop trusting certificate authorities using it from March 2027, that's not a niche technical adjustment,\" said Muhammad Yahya Patel, vCISO and cybersecurity advisor for EMEA at Huntress. \"It has practical implications for website operators, certificate authorities, and anyone running infrastructure that depends on TLS certificates signed with that algorithm. \"The practical takeaway for security leaders is the same regardless of the specific connection: audit which certificates and cryptographic implementations in your environment use P-256, understand your certificate authority's migration plans, and treat March 2027 as a hard deadline rather than a distant horizon. For website operators specifically, this means engaging with your certificate provider now rather than in February 2027. \"The honest answer on how significant this is: it's meaningful for web certificate infrastructure but manageable with adequate lead time.\" Beyond meeting Google's deadline, Mozilla highlighted the importance of supporting PQC in TLS to protect users against harvest now, decrypt later (HNDL) attacks. The threat of HNDL attacks is widely documented, and nation-states are suspected of having engaged in this kind of activity for years. It involves collecting encrypted data today and sitting on it until the computational power required to break the underlying key exchange becomes available, allowing it to decrypt the data. The previous assumption was that HNDL wouldn't prove useful until fault-tolerant quantum computers are available. However, with the recent discoveries from AI labs about a weakness(es) in modern classical algos, the threat may be a little more acute than what was thought a week ago. We won't really know how big of a deal it is until more details about that weakness are released, if ever. ®",
-   "date_published": "2026-12-04T17:03:47+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=258201&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764da92a9c",
-   "_first_seen": "2026-12-04T17:10:56+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764da9b83c": {
-   "title": "November's Outages Are a Resilience Wake-Up Call",
-   "url": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
-   "content_html": "From the FAA to Microsoft, a month of major outages traces back to authorized changes gone wrong, exposing how fragile networks remain against their own upgrades.",
-   "date_published": "2026-12-04T17:00:10+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltb829cbabdc2b8c60/6b11c66fe29fa87e84c3193e/Aircraft_landing_at_sunrise-Jetlinerimages-GettyImages-1303030943.jpg?width=1600&amp;quality=80&amp;disable=upscale"
-    }
-   ],
-   "authors": [
-    {
-     "name": "Alexander Culafi"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764da9b83c",
-   "_first_seen": "2026-12-04T17:10:56+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764daa1ef9": {
-   "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
-   "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
-   "content_html": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. \n \nThe plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published by Kaspersky. The exact initial infection vector remains unknown. \n \nEAGERBEE (",
-   "date_published": "2026-12-04T16:57:11+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjaC7l3zA0QzkGwodAHQgzT6NMqeEm2uF7E4P4c9OqyQCF8gx1clVdhobOGbmJ_BDuIXt7m6z23lpbE5L4UQrcfqwy9PP8lYp1DCyIkmCTeZ1-bWc9Vu3OGe3-qS-iE5K1sj25KZT5ru6ZF7X18IP4vudY_2Hm1XMGhS89z2mpQngAmRTrE9a07fYFOE520/s1600/malware-here.png"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764daa1ef9",
-   "_first_seen": "2026-12-04T17:10:56+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764daa3d64": {
-   "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
-   "url": "https://databreaches.net/2026/12/04/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
-   "content_html": "Zack Whittaker reports: When you apply for a U.S. bank account, you might expect to have to share your Social Security number (SSN) for background checks. What you might not realize is that some American banks also share your SSN with advertising giants like Reddit and X in real time. Security researchers say they have...",
-   "date_published": "2026-12-04T16:56:20+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764daa3d64",
-   "_first_seen": "2026-12-04T17:10:56+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764daa6f50": {
-   "title": "DoorDash says AI tools used to steal user data",
-   "url": "https://therecord.media/doordash-data-breach-used-ai-tools",
-   "content_html": "DoorDash said cybercriminals stole names, phone numbers and addresses of customers but did not gain access to “full” bank account details, payment card information or passwords.",
-   "date_published": "2026-12-04T16:54:59+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/doordash_grocery_delivery_7b55e2b9a7.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764daa6f50",
-   "_first_seen": "2026-12-04T17:10:56+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764daaa432": {
-   "title": "Ausfall bei Handyticket.de dauert an: Nun sollen PDFs verschickt werden",
-   "url": "https://www.heise.de/news/Ausfall-bei-Handyticket-de-dauert-an-Nun-sollen-PDFs-verschickt-werden-11549653.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Ausfall-bei-Handyticket-de-dauert-an-Nun-sollen-PDFs-verschickt-werden-11549653.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/0/0/5/ditcketapp_effekt_glitch-63b353e58a241989.png\" alt=\"Gerade weder schnell noch ein Weg zur Fahrkarte: Deutschlandticket-App von Init Cloud Solutions\"></a></p><p>Seit letzter Woche ist das Angebot der Init Cloud Solutions, vormals HanseCom, nicht zu nutzen. Nun ist ein Workaround geplant. Ungeklärt bleiben Kündigungen.</p>",
-   "date_published": "2026-12-04T16:53:29+00:00",
-   "authors": [
-    {
-     "name": "Ben Schwan"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764daaa432",
-   "_first_seen": "2026-12-04T17:10:56+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d942570": {
-   "title": "19.830 Euro Schadenersatz wegen reiner TLS-Verschlüsselung bei Rechnungs-E-Mail",
-   "url": "https://www.heise.de/news/19-830-Euro-Schadenersatz-wegen-reiner-TLS-Verschluesselung-bei-Rechnungs-E-Mail-11550243.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/19-830-Euro-Schadenersatz-wegen-reiner-TLS-Verschluesselung-bei-Rechnungs-E-Mail-11550243.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/3/0/4/shutterstock_2291389825-5b8220fc2c20325a.jpeg\" alt=\"Hände tippen auf einer Laptop-Tastatur, darüber schweben digitale E-Mail-Symbole.\"></a></p><p>Das Landgericht Frankenthal hat entschieden, dass TLS-Verschlüsselung bei fünfstelligen Rechnungsbeträgen nicht ausreicht. Das Unternehmen haftet.</p>",
-   "date_published": "2026-12-04T16:42:45+00:00",
-   "authors": [
-    {
-     "name": "Stefan Krempl"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d942570",
-   "_first_seen": "2026-12-04T17:10:56+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d950aed": {
-   "title": "Anzeige: ANC-Kopfhörer nie günstiger - Legendärer Sony WH-1000XM4 als neues C-Modell",
-   "url": "https://www.golem.de/news/anzeige-anc-kopfhoerer-nie-guenstiger-legendaerer-sony-wh-1000xm4-als-neues-c-modell-2612-216038.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216038-612433-612431_rc.jpg\" width=\"416\" height=\"234\" alt=\"216038-612433-612431_rc.jpg\">Den ausgezeichneten ANC-Kopfhörer Sony WH-1000XM4 gibt es als neues C-Modell mit etlichen Verbesserungen - und zum Bestpreis bei Amazon. (<a href=\"https://www.golem.de/specials/active-noise-cancellation/\">ANC</a>, <a href=\"https://www.golem.de/specials/sony/\">Sony</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216038&amp;page=1&amp;ts=1796402041\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-04T16:36:47+00:00",
-   "authors": [
-    {
-     "name": "Claus Ludewig"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d950aed",
-   "_first_seen": "2026-12-04T17:10:56+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d969e00": {
-   "title": "Autonomes Taxi: Cybercab-Start und Musks Wette mit MKBHD",
-   "url": "https://www.golem.de/news/autonomes-taxi-cybercab-start-und-musks-wette-mit-mkbhd-2612-216025.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216025-612360-612358_rc.jpg\" width=\"416\" height=\"234\" alt=\"216025-612360-612358_rc.jpg\">Die ersten Cybercab-Verkäufe sollen auch eine Wette mit einem Youtuber entscheiden. Fragen zu Versicherung und Flottenbetrieb lässt Elon Musk offen. (<a href=\"https://www.golem.de/specials/cybercab/\">Cybercab</a>, <a href=\"https://www.golem.de/specials/elektroauto/\">Elektroauto</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216025&amp;page=1&amp;ts=1796401022\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-04T16:26:31+00:00",
-   "authors": [
-    {
-     "name": "Michael Linden"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d969e00",
-   "_first_seen": "2026-12-04T17:10:56+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d96fb72": {
-   "title": "Microsoft updates Teams with unexpected meeting avoidance feature",
-   "url": "https://www.theregister.com/saas/2026/12/04/microsoft-updates-teams-with-unexpected-meeting-avoidance-feature/5314612",
-   "content_html": "Microsoft has admitted that a Teams client update has left some users unable to join meetings. The Windows giant began looking into reports of problems early this morning. Users attempting to enter meetings through the desktop client or browser encountered \"intermittent failures.\" The advice for affected customers is \"to start a new Teams meeting if their meeting isn't joinable.\" It took Microsoft just under an hour to find the culprit, although we suspect users accustomed to the company's somewhat creative approach to \"quality\" beat them to it: \"We've determined that a code issue introduced by a recent Microsoft Teams client update is resulting in intermittent impact.\" Microsoft says it expects the fix to take effect by its next status update, scheduled for 0300 GMT on December 9. The incident is tracked as TM1578723. No rush, then. In the meantime, Microsoft suggests creating a new meeting – presumably hoping the next one proves more joinable. Microsoft has a bit of a habit of making updates that break things in its cloud. A bug that stops users from joining online meetings strikes at the very heart of what Teams does. Then again, it also allows those users to skip gatherings that could have been an email. Redmond reportedly declared a \"code red\" after an outage that disrupted Exchange Online and laid bare shortcomings in the company's engineering and crisis management. The quality problems aren't confined to the cloud. Windows updates have long needed emergency fixes of their own, and now the Redmond bork fairy has paid the Teams client a visit. ®",
-   "date_published": "2026-12-04T16:24:09+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=254434&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d96fb72",
-   "_first_seen": "2026-12-04T17:10:56+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e764da21faa": {
    "title": "Anzeige: Microsoft 365 Copilot sicher integrieren und administrieren",
    "url": "https://www.golem.de/news/anzeige-microsoft-365-copilot-sicher-integrieren-und-administrieren-2612-215887.html",
@@ -181,86 +18,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764da21faa",
-   "_first_seen": "2026-12-04T18:16:09+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764da3d003": {
-   "title": "NIST mulls more ‘aggressive’ timeline on PQC migration as Google phases out older forms of encryption ",
-   "url": "https://cyberscoop.com/nist-post-quantum-encryption-standards-deprecation-timeline/",
-   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/padlock.jpeg\" alt=\"padlock.jpeg\"></p><p>As the public continues to sift through a series of cryptic announcements from <a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\">government</a> and <a href=\"https://x.com/Cloudflare/status/2128331729010115041/photo/1\">industry</a> urging faster implementation of newer, “post-quantum” forms of encryption, the National Institute for Standards and Technology stood behind its security vetting process and said it was mulling a more “aggressive” timeline in response. </p> \n \n \n \n<p>In a statement sent to CyberScoop Thursday, the agency <a href=\"https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security\">said</a> it had reviewed research by AI company Anthropic alleging new theoretical weaknesses in two algorithms, ML-KEM and ML-DSA, that NIST has endorsed for post-quantum encryption and “remains confident in the security of our post-quantum cryptography standards.” </p> \n \n \n \n<p>However, the agency said it is also planning to release a “more aggressive depreciation timeline” for older encryption assets that require migrating to new post-quantum standards.</p> \n \n \n \n<p>As AI is “providing ever more capable analytic tools, it is both prudent and urgent that NIST and the cryptography community re-evaluate projections about how long quantum-vulnerable encryption algorithms and standards will continue to adequate to protect our information-based society,” the NIST statement reads. </p> \n \n \n \n<p>Successfully exploiting the attack described in the Anthropic paper would almost certainly require a quantum computer and nearly unimaginable computing power. While it’s <a href=\"https://cyberscoop.com/quantum-computing-industry-timeline-threat-accelerating/\">impossible to predict</a> when or where a quantum computer will eventually emerge that can break classic encryption, U.S. national security officials have warned for years that intelligence agencies from China, Russia and other adversarial countries are hoarding encrypted data today in the hopes of breaking it with a quantum computer in the future. </p> \n \n \n \n<p>This is not the first time NIST has had to confront security holes in their post-quantum algorithms. In fact, Dustin Moody, who leads the agency’s post-quantum work, told CyberScoop that every single round of evaluation NIST has conducted thus far has resulted in at least one algorithm being removed due to newly-discovered flaws.</p> \n \n \n \n<p>But this kind of rigorous vetting, performed over almost a decade, is one of the reasons NIST remains confident in its overall approach to post-quantum encryption. It’s also why the agency has pushed to identify and support multiple algorithms and standards, to avoid putting all of society’s encryption risk into one algorithm or standard that could be broken. </p> \n \n \n \n<p>The federal government recently sped up its own timelines for switching to post-quantum encryption, from 2035 to 2030, while companies like Google and Cloudflare have set similar or shorter timeframes for migrating their tech. </p> \n \n \n \n<p>Meanwhile Google also <a href=\"https://blog.google/security/keeping-https-connections-safe-in-chrome/\">announced</a> it will stop automatically trusting website certification authorities relying on certain forms of classical encryption next year.</p> \n \n \n \n<p>Starting on Mar. 15, 2027, the Google Chrome browser will stop accepting certification authority keys signed with ECDSA P-256, and will start serving visitors to those websites a “full-page interstitial” notification about the expired encryption protocol. </p> \n \n \n \n<p>“We’ve communicated with all [certificate authorities] using impacted keys,” Google said in a statement. Website operators can check if any certificate in their chain has an [affected] key. If so, they should work with their [certificate authority] or hosting provider to acquire and install a replacement certificate before March 15, 2027. We strongly encourage website operators to migrate their own server’s keys away from ECDSA P-256 and to adopt hybrid ML-KEM key agreement to ensure your website’s traffic is secure from emerging attacks.” </p> \n \n \n \n<p>Google did not cite any other encryption standards, nor provide an explanation for why users should move away from ECDSA P-256. The announcement follows a week of intense rumors and speculation among cryptographers, academics and industry leaders on social media that frontier AI models have identified a flaw that puts the security of elliptic curve encryption at risk. </p> \n \n \n \n<p>But while the NSA has said that AI companies have recently disclosed additional findings that “impact the security of some cryptographic systems currently in use” other agencies like the Cybersecurity and Infrastructure Security Agency have said “our current assessment, in consultation with these technology companies, is that recent SI advances do not present an immediate and widespread threat to that cryptography.” </p> \n \n \n \n<p>The research affecting current cryptographic systems remains non-public, but a similar round of panic gripped the same community leading up to release of a recent Anthropic paper, including fears that core elements of modern cryptography, like RSA-2048 and elliptic curve encryption, had been broken or significantly weakened. </p> \n \n \n \n<p>The reality turned out to be <a href=\"https://cyberscoop.com/anthropic-claude-post-quantum-encryption-research/\">substantially less urgent</a>, having no impact on current encryption and a modest impact on future algorithms. <a href=\"https://www.scworld.com/analysis/how-the-nsa-is-getting-ready-for-the-coming-quantum-codebreaking-revolution\">As an example</a>, the NSA is implementing the ML-KEM, the same lattice-based post-quantum algorithm described in the Anthropic paper to encrypt their national security systems, and has not pivoted to a new approach in the wake of the research. </p> \n \n \n \n<p>In the past few days, some former U.S. officials have issued statements suggesting that the problems identified, while real and requiring action, do not warrant the kind of apocalyptic panic and fear that has gripped parts of the public. </p> \n \n \n \n<p>Rob Joyce, who spent three decades as cybersecurity director at the NSA and later served as White House cyber coordinator, said bluntly: “People are reading too much into the government advisories and listening to conjecture.” </p> \n \n \n \n<p> “There is no break of RSA. Elliptic curve crypt is still solid. Use modern key lengths. Avoid already deprecated crypt,” Joyce <a href=\"https://www.linkedin.com/feed/update/urn:li:share:7534248929639444480/\">wrote</a> on LinkedIn.</p> \n \n \n \n<p>For most organizations transitioning to post-quantum cryptography will be a <a href=\"https://cyberscoop.com/quantum-computing-industry-timeline-threat-accelerating/\">years-long process</a>, so they shouldn’t wait for a quantum computer to emerge or some other technology to break something before they start migrating their systems and data. </p> \n \n \n \n<p>The NSA’s messaging is designed to spur those organizations into quicker action, not necessarily to sound the alarm about a specific vulnerability in a specific algorithm. </p> \n \n \n \n<p>“This is a strategic call to arms,” Joyce wrote. “It is not a tactical emergency. Heed the warning. Get moving toward quantum resistance. Don’t cancel your evening and weekend plans.”</p> \n \n \n \n<p>Chris Krebs, former director of the Cybersecurity and Infrastructure Security Agency, said he interpreted the NSA’s advisory as “a starting point, not necessarily a list of what’s ‘broken.’”</p> \n \n \n \n<p>“From what I gather, both discovering and exploiting these weaknesses require capabilities available to (very?) few actors today: cutting-edge AI to find them, substantial co",
-   "date_published": "2026-12-04T17:41:50+00:00",
-   "authors": [
-    {
-     "name": "djohnson"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764da3d003",
-   "_first_seen": "2026-12-04T18:16:09+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764dac6708": {
-   "title": "DOJ issues guidance on use of AI, saying it will not be a ‘general regulator’ of its deployment",
-   "url": "https://therecord.media/artificial-intelligence-doj-regulation",
-   "content_html": "The Department of Justice issued guidance on how it expects corporations to handle use of artificial intelligence and comply with existing laws while also making clear that it will not act as a “general regulator” of AI development or deployment.",
-   "date_published": "2026-12-04T17:37:23+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/png",
-     "url": "http://cms.therecord.media/uploads/doj_seal_ebc5e5c5b7.png"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764dac6708",
-   "_first_seen": "2026-12-04T18:16:09+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764dac8f59": {
-   "title": "Anzeige: Starthilfe-Powerbank mit Kompressor reduziert bei Amazon",
-   "url": "https://www.golem.de/news/anzeige-starthilfe-powerbank-mit-kompressor-reduziert-bei-amazon-2612-216036.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216036-612419-612417_rc.jpg\" width=\"416\" height=\"234\" alt=\"216036-612419-612417_rc.jpg\">Eine Starthilfe-Powerbank mit 6.000 A, 23.800 mAh, 150-PSI-Kompressor und LED-Licht ist bei Amazon zum Aktionspreis erhältlich. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216036&amp;page=1&amp;ts=1796405702\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-04T17:36:12+00:00",
-   "authors": [
-    {
-     "name": "Antje Lüth"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764dac8f59",
-   "_first_seen": "2026-12-04T18:16:09+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764daee3d3": {
-   "title": "Nach NSA-Warnung: Zahlreiche Projekte beschleunigen PQC-Migration erheblich",
-   "url": "https://www.heise.de/news/Nach-NSA-Warnung-Zahlreiche-Projekte-beschleunigen-PQC-Migration-erheblich-11549890.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Nach-NSA-Warnung-Zahlreiche-Projekte-beschleunigen-PQC-Migration-erheblich-11549890.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/1/2/6/shutterstock_1873734748-cebe7ed9c849b558.jpeg\" alt=\"Ein leuchtendes Schlüsselloch auf einem digitalen Raster aus Binärcodes mit vertikalen Lichtstrahlen\"></a></p><p>Aus akutem Misstrauen gegenüber gängigen kryptografischen Verfahren forcieren viele Projekte ihren Umstieg auf quantensichere Alternativen.</p>",
-   "date_published": "2026-12-04T17:19:25+00:00",
-   "authors": [
-    {
-     "name": "Sylvester Tremmel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764daee3d3",
-   "_first_seen": "2026-12-04T18:16:09+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764daee3c4": {
-   "title": "19.830 Euro Schaden: DSGVO-Urteil zu E-Mail-Verschlüsselung bei Rechnungen",
-   "url": "https://www.heise.de/news/19-830-Euro-Schadenersatz-wegen-reiner-TLS-Verschluesselung-bei-Rechnungs-E-Mail-11550243.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/19-830-Euro-Schadenersatz-wegen-reiner-TLS-Verschluesselung-bei-Rechnungs-E-Mail-11550243.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/3/0/4/shutterstock_2291389825-5b8220fc2c20325a.jpeg\" alt=\"Hände tippen auf einer Laptop-Tastatur, darüber schweben digitale E-Mail-Symbole.\"></a></p><p>Das Landgericht Frankenthal hat entschieden, dass TLS-Verschlüsselung bei fünfstelligen Rechnungsbeträgen nicht ausreicht. Das Unternehmen haftet.</p>",
-   "date_published": "2026-12-04T17:19:25+00:00",
-   "authors": [
-    {
-     "name": "Stefan Krempl"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764daee3c4",
-   "_first_seen": "2026-12-04T18:16:09+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764dafa27e": {
-   "title": "Twitter Hacked – The Forum Alias That Led to a Real Name",
-   "url": "https://www.darknet.org.uk/2026/12/twitter-hacked-forum-alias-that-stickler/",
-   "content_html": "<p><img src=\"https://www.darknet.org.uk/wp-content/uploads/2026/11/twitter-hacked-forum-alias-that-stickler.webp\" alt=\"twitter-hacked-forum-alias-that-stickler.webp\"></p>In July 2020 callers posing as Twitter's IT help desk reached the company's internal tools, and famous accounts posted a bitcoin scam. A summary of the Stickler Files episode, following the charging papers from two forum nicknames to the two adults charged.",
-   "date_published": "2026-12-04T17:14:16+00:00",
-   "authors": [
-    {
-     "name": "Darknet"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764dafa27e",
    "_first_seen": "2026-12-04T18:16:09+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e764da6ed36": {
@@ -9743,6 +9500,315 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764253c03c",
    "_first_seen": "2026-12-09T16:16:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764278299a": {
+   "title": "International Bank of Commerce says hackers stole customer data before extortion threat",
+   "url": "https://therecord.media/texas-bank-cyberattack-ransomware",
+   "content_html": "The Texas-based parent company of International Bank of Commerce said hackers stole Social Security numbers and account details of troves of its customers during a cybersecurity incident in November.",
+   "date_published": "2026-12-09T17:42:52+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/cash_f097a2d770.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764278299a",
+   "_first_seen": "2026-12-09T17:51:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764278302d": {
+   "title": "Mercedes-AMG C 53 vorgestellt: Elektrische C-Klasse von AMG kommt mit 680 PS",
+   "url": "https://www.golem.de/news/mercedes-amg-c-53-vorgestellt-elektrische-c-klasse-von-amg-kommt-mit-680-ps-2612-216196.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216196-613165-613163_rc.jpg\" width=\"416\" height=\"234\" alt=\"216196-613165-613163_rc.jpg\">Die AMG-Version der elektrischen C-Klasse von Mercedes verfügt über deutlich mehr Leistung. Das macht sich am Preis bemerkbar. (<a href=\"https://www.golem.de/specials/mercedes-benz/\">Mercedes Benz</a>, <a href=\"https://www.golem.de/specials/elektroauto/\">Elektroauto</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216196&amp;page=1&amp;ts=1796837702\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-09T17:42:40+00:00",
+   "authors": [
+    {
+     "name": "Friedhelm Greis"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764278302d",
+   "_first_seen": "2026-12-09T17:51:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764279ce35": {
+   "title": "Anzeige: Biib Multitool-Kuli mit LED als Geschenk jetzt für unter 14 Euro bei Amazon",
+   "url": "https://www.golem.de/news/anzeige-biib-multitool-kuli-mit-led-als-geschenk-jetzt-fuer-unter-14-euro-bei-amazon-2612-216189.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216189-613134-613132_rc.jpg\" width=\"416\" height=\"234\" alt=\"216189-613134-613132_rc.jpg\">Der Multitool-Kuli vereint Lampe, Glasbrecher und Flaschenöffner im Aluminiumgehäuse und ist als Weihnachtsgeschenk gerade reduziert. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>, <a href=\"https://www.golem.de/specials/led-lampe/\">LED</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216189&amp;page=1&amp;ts=1796837401\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-09T17:31:52+00:00",
+   "authors": [
+    {
+     "name": "Boris Connemann"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764279ce35",
+   "_first_seen": "2026-12-09T17:51:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764279ec15": {
+   "title": "Most workers say babysitting AI agents is more hassle than just doing the job",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/09/most-workers-say-babysitting-ai-agents-is-more-hassle-than-just-doing-the-job/5315621",
+   "content_html": "Almost six in ten workers say that verifying the work completed by AI agents wastes more effort than just doing the task themselves in the first place, according to consultancy EY. This, we're told by the company, challenges \"assumptions that greater AI adoption automatically translates into productivity gains.\" Though plenty of studies have cast doubt on how effective our bot underlords actually are. Here and here for instance. At the same time, fewer than half (46 percent) of employees understand their organization’s AI vision and strategy, according to a survey of 21,500 staff in more than 70 countries and 19 sectors. The research suggests that despite widespread AI adoption, organizations still struggle to manage the risks and realize its value. The EY study found that 95 percent of employees use AI in their work, up from 75 percent in 2024. However, only 35 percent say their organizations have redesigned workflows to accommodate AI. As even AI advocates point out, the technology is fallible, and keeping a human in the loop can help mitigate the risks should AI go wrong. Hence that 58 percent figure. \"AI value will be defined by how organizations build confidence around its use. AI is already embedded in the workplace, but adoption alone does not equate to sustainable business growth,\" said Kim Billeter, EY's global and Americas people consulting leader. \"Employees are moving quickly and organizations now need to move with them by redesigning work and giving people the clear guardrails, team support and access to the right tools and training they need to use AI effectively.\" The findings contrast with the more upbeat picture painted by EY in July 2024, when, based on a survey of 500 US senior executives, it said AI \"investments are delivering positive returns, especially in areas like operational efficiencies (77 percent), employee productivity (74 percent) and customer satisfaction (72 percent).\" There might be reasons consultancies like EY want to convince businesses there is more work to do to squeeze value from AI. Reports suggest the Big Four consultancies are being challenged by AI in their markets. Some consultancies are weighing job cuts, others are making them, while smaller rivals can use AI to challenge the dominance of larger firms. Redesigning workflows might offer big consultancies another source of revenue, at least until AI can do that too. ®",
+   "date_published": "2026-12-09T17:31:07+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5306604&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764279ec15",
+   "_first_seen": "2026-12-09T17:51:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76427abf15": {
+   "title": "'Dolos' AI Attack Hides Malicious Instructions Inside Images",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
+   "content_html": "The steganographic threat vector represents the next, obfuscated phase of prompt-injection-style attacks that can derail AI agents.",
+   "date_published": "2026-12-09T17:25:49+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltef09da4381758fc0/6b1959446aff0b4affc02b37/rogue_AO_bot_Chris_Light_Alamy.png?width=1600&amp;quality=80&amp;disable=upscale"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Elizabeth Montalbano"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76427abf15",
+   "_first_seen": "2026-12-09T17:51:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76427b5eb3": {
+   "title": "Astronomie: Claude sucht Planet Neun und findet einen Zwergplaneten",
+   "url": "https://www.golem.de/news/astronomie-claude-sucht-planet-neun-und-findet-einen-zwergplaneten-2612-216195.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216195-613161-613159_rc.jpg\" width=\"416\" height=\"234\" alt=\"216195-613161-613159_rc.jpg\">Ein Doktorand ließ Claude nach Planet Neun suchen. Die KI fand stattdessen einen unbekannten Zwergplaneten-Kandidaten. (<a href=\"https://www.golem.de/specials/astronomie/\">Astronomie</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216195&amp;page=1&amp;ts=1796836442\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-09T17:22:05+00:00",
+   "authors": [
+    {
+     "name": "Nils Matthiesen"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76427b5eb3",
+   "_first_seen": "2026-12-09T17:51:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642651928": {
+   "title": "Datenschutzvorfall bei Parteitag der Grünen",
+   "url": "https://www.heise.de/news/Datenschutzvorfall-bei-Parteitag-der-Gruenen-11555297.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Datenschutzvorfall-bei-Parteitag-der-Gruenen-11555297.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/8/8/3/praesenz-92c34be2683db3fb.jpeg\" alt=\"Versammlung der IG Metall im Jahr 2023\"></a></p><p>Die Grünen melden einen Vorfall bei ihrem Bundesparteitag, bei dem sich ein Delegierter Zugriff auf persönliche Daten Dritter verschafft hat.</p>",
+   "date_published": "2026-12-09T17:11:26+00:00",
+   "authors": [
+    {
+     "name": "Volker Briegleb"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642651928",
+   "_first_seen": "2026-12-09T17:51:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642667515": {
+   "title": "(g+) Wirtschaft: Europa wird zur Drehscheibe für chinesischen KI-Chip-Schmuggel",
+   "url": "https://www.golem.de/news/wirtschaft-europa-wird-zur-drehscheibe-fuer-chinesischen-ki-chip-schmuggel-2612-216194.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216194-613157-613155_rc.jpg\" width=\"416\" height=\"234\" alt=\"216194-613157-613155_rc.jpg\">Die Financial Times hat mit Insidern des Chip-Schwarzmarkts gesprochen und zeigt auch, welche Rolle Deutschland hier spielt. Unsere Leseempfehlung. Von Eleanor Olcott, Cheng Leng und Zijing Wu (<a href=\"https://www.golem.de/specials/nvidia/\">Nvidia</a>, <a href=\"https://www.golem.de/specials/cloud-computing/\">Cloud Computing</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216194&amp;page=1&amp;ts=1796835602\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-09T17:03:19+00:00",
+   "authors": [
+    {
+     "name": "Eleanor Olcott"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642667515",
+   "_first_seen": "2026-12-09T17:51:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764266e4fe": {
+   "title": "DLR lässt Tragschrauber automatisch landen",
+   "url": "https://www.heise.de/news/DLR-laesst-Tragschrauber-automatisch-landen-11555225.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/DLR-laesst-Tragschrauber-automatisch-landen-11555225.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/8/4/7/hp-785e8d31dfdbf3f3.jpeg\" alt=\"DLR-Tragschrauber S2TOL-Prop im Landeanflug\"></a></p><p>Das DLR hat einen unbemannten Tragschrauber vollautomatisch landen lassen. Auf Basis des Prototyps will das DLR einen vielseitigen Tragschrauber entwickeln.</p>",
+   "date_published": "2026-12-09T17:00:49+00:00",
+   "authors": [
+    {
+     "name": "Werner Pluta"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764266e4fe",
+   "_first_seen": "2026-12-09T17:51:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764266e4f6": {
+   "title": "Waveshare bringt ESP32-S3-Board mit rundem Farbdisplay",
+   "url": "https://www.heise.de/news/Waveshare-bringt-ESP32-S3-Board-mit-rundem-Farbdisplay-11555141.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Waveshare-bringt-ESP32-S3-Board-mit-rundem-Farbdisplay-11555141.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/8/0/3/Circle-4c3fda4ddb11aba0.jpeg\" alt=\"E-Paper-Display in einem weißen, runden Gehäuse mit einer farbigen Illustration eines Mädchens am Strand, das neben einem Surfbrett im Sand sitzt.\"></a></p><p>Waveshares ESP32-S3-Board kombiniert ein rundes Farb-E-Paper mit zwei Mikrofonen, einem Bewegungssensor und einer Echtzeituhr.</p>",
+   "date_published": "2026-12-09T17:00:49+00:00",
+   "authors": [
+    {
+     "name": "Daniel Schwabe"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764266e4f6",
+   "_first_seen": "2026-12-09T17:51:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764266e4f3": {
+   "title": "Quantencomputer: BaFin fordert Finanzunternehmen zum Handeln auf",
+   "url": "https://www.heise.de/news/Post-Quanten-Kryptografie-BaFin-draengt-Finanzbranche-zur-Umstellung-11555151.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Post-Quanten-Kryptografie-BaFin-draengt-Finanzbranche-zur-Umstellung-11555151.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/8/0/8/shutterstock_1317572711-40b2783dc766191c.jpeg\" alt=\"\"></a></p><p>Die BaFin drängt Finanzunternehmen zur Umstellung auf quantenresistente Kryptografie. Einen ersten Migrationsfahrplan erwartet sie bis Mitte 2027.</p>",
+   "date_published": "2026-12-09T17:00:49+00:00",
+   "authors": [
+    {
+     "name": "Alexander Preczek"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764266e4f3",
+   "_first_seen": "2026-12-09T17:51:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764260ada6": {
+   "title": "AI appetite pushes colocation revenue past $20B a quarter",
+   "url": "https://www.theregister.com/off-prem/2026/12/09/ai-appetite-pushes-colocation-revenue-past-20b-a-quarter/5315615",
+   "content_html": "Hyperscalers' appetite for AI capacity pushed global colocation revenue to $20.3 billion in the third quarter of 2026, up 18 percent year-on-year, according to Synergy Research Group. Year-on-year growth averaged 17 percent across the past four quarters, compared with 11 percent over the preceding four. Hyperscale customers, including AWS, Microsoft, Meta, and Google, now account for 42 percent of colocation revenue, Synergy says. Previously, the company forecast that hyperscalers are on track to represent more than 60 percent of all datacenter capacity by 2029, a stark reversal from a decade or so ago when the majority of capacity was found in enterprises' own on-premises facilities. Leasing capacity from a colo provider is perhaps a less risky bet than building and operating every datacenter facility yourself, but Synergy chief analyst John Dinsdale told us that hyperscalers are not cutting back on bit barn capex burn. \"Their spending is increasing across all aspects of datacenter investment. They continue to aggressively build out their own facilities,\" he said. Those hyperscalers primarily want long-term leases of entire data halls or large suites within them, but they also make up the largest customer group in the retail sector of the colocation market. Retail remains the larger segment, but wholesale colocation revenues are growing much more rapidly, according to Synergy. \"With annual growth rates averaging 10 percent over the last ten years, the colocation market has been relatively stable and predictable. That is now changing,\" Dinsdale said. \"Not only has the overall growth rate increased markedly in the last four quarters, but the market's composition and geographic distribution are also changing. The wholesale share of the total market is now increasing by over a percentage point per quarter, driven by insatiable demand for expensive, AI-oriented datacenter capacity.\" Revenue over the 12 months ending in September totaled $67.3 billion. Equinix and Digital Realty lead the market with revenue shares of 12 percent and 11 percent respectively, including their joint ventures. NTT comes next with a 5 percent share, followed by six companies with 2 percent each and then a long tail of smaller providers. AI-focused datacenter operators such as Core Scientific, Crusoe, Applied Digital, and TeraWulf are also expanding the market. Synergy groups these firms as neoclouds: businesses leasing AI datacenter space rather than selling cloud computing services. None yet ranks among the top 20 colocation providers. The US remains the largest colocation market, and even increased its share of the global total in each of the last four quarters. It is followed by China, Japan, the UK, Germany, Singapore, and India. ®",
+   "date_published": "2026-12-09T16:49:47+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5225242&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764260ada6",
+   "_first_seen": "2026-12-09T17:51:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642619ad4": {
+   "title": "Anzeige: Samsung Galaxy Book 6 mit 14'' reduziert bei Amazon",
+   "url": "https://www.golem.de/news/anzeige-samsung-galaxy-book-6-mit-14-reduziert-bei-amazon-2612-216191.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216191-613144-613142_rc.jpg\" width=\"416\" height=\"234\" alt=\"216191-613144-613142_rc.jpg\">Das Samsung Galaxy Book mit 14''-IPS-Display, Intel-Core-5-Prozessor und Galaxy AI gibt es zum Aktionspreis bei Amazon! (<a href=\"https://www.golem.de/specials/samsung-galaxy/\">Samsung Galaxy</a>, <a href=\"https://www.golem.de/specials/notebook/\">Notebook</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216191&amp;page=1&amp;ts=1796834102\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-09T16:43:46+00:00",
+   "authors": [
+    {
+     "name": "Antje Lüth"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642619ad4",
+   "_first_seen": "2026-12-09T17:51:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642625047": {
+   "title": "Kodak brings microfilm back into the picture",
+   "url": "https://www.theregister.com/off-prem/2026/12/09/kodak-brings-microfilm-back-into-the-picture/5315609",
+   "content_html": "Kodak is returning to microfilm manufacturing, pitching the analog format as a long-term backup for digital archives vulnerable to cyberattacks and data loss. The company announced that the technology \"provides organizations such as government agencies, universities, and libraries a secure way to preserve critical records for centuries.\" Pages of text and images are shrunk to fit on a strip of microfilm, requiring specialist equipment to read and write them. Kodak was one of the pioneers almost a century ago, although the idea predates the company's involvement by several decades. It was a hugely popular medium. Libraries could make rare and fragile books available without worrying about borrowers damaging the originals, designs and blueprints could be stored in far less space and made easily available for reference, documents could be preserved and archived, and so on. However, it also had downsides – retrieval of information was a cumbersome process and specialist equipment was needed to record and conveniently view material. The coming of the digital age signaled a fall in the medium's popularity. As digital storage densities increased and costs fell, the need for microfilm declined. According to Kodak, \"the industry's last remaining major supplier exited in 2025.\" Kodak says its new range will go on sale worldwide in 2027 through UK-based microfilm specialist Genus. The move is a response to organizations pondering hybrid archive strategies that combine both the analog approach of microfilm and digital technologies. Kodak says its microfilm is designed to last 500 years when processed and stored to archival standards. Its images can be read optically without relying on a particular file format or software package, making it ideal for long-term record archival. Paul Negus, managing director at Genus, said: \"The future of preservation is a hybrid approach, and it's built in part on a technology trusted for generations. We and our customers applaud the return of Kodak microfilm.\" Those archival standards matter. Film can degrade, and long-term preservation requires controlled storage conditions and suitable containers. Microfilm avoids some digital archiving headaches, but it isn't a case of putting a reel in a cupboard and forgetting it for five centuries. The challenge of preserving data is not new – ask anyone having to deal with the reams of paper and magnetic tape from decades ago, or even relatively modern optical media. This writer had to dump a database's contents to paper for long-term storage many years ago, amid fears that the digital format would not be readable in a few decades. Combine that with concerns about cyberattacks on digital data, and microfilm becomes a more attractive option. A technology whose time has come. Again. ®",
+   "date_published": "2026-12-09T16:39:37+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=262007&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642625047",
+   "_first_seen": "2026-12-09T17:51:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642633737": {
+   "title": "An AI sensor can tell from thin air when someone is taking an antidepressant",
+   "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
+   "content_html": "<p dir=\"ltr\">Taking a pill each day sounds simple. For someone living with depression, it can be anything but. The illness can drain motivation, disrupt memory, and make everyday routines difficult — including the routine intended to help them recover.</p><p dir=\"ltr\">Roughly half of people with major depression are no longer taking their medication as prescribed within six months of starting. Some struggle with side effects; others feel better and question whether treatment is still necessary. Stopping prematurely can increase the risk of relapse, and a severe return of depression can bring debilitating symptoms and even suicidal thoughts. Yet recognizing a lapse often depends on patients remembering and reporting the very routine they are struggling to maintain.</p><p dir=\"ltr\">Now researchers at MIT’s Computer Science and Artificial Intelligence Laboratory (CSAIL) have developed an AI model that could help close that gap. In an open-access paper <a href=\"https://www.nature.com/articles/s41551-026-01830-4\">published Dec. 1 in <em>Nature Biomedical Engineering</em></a>, they report that their system can detect signs of antidepressant use from breathing during sleep, which could help clinicians recognize changes in treatment without adding another task to a patient’s day. Breathing is recorded by a contactless sensor that sits in the bedroom, using wireless signals to monitor breathing during sleep. The patient doesn't have to log anything, open an app, or remember to do anything at all.</p><p dir=\"ltr\"><strong>Breathing through the brain</strong></p><p dir=\"ltr\">The new approach builds on a well-known observation: Antidepressants change how people sleep, including their patterns of brain activity and when they enter rapid eye movement (REM), the dream-heavy stage of sleep. Those changes are usually measured with EEG, which records brain activity through electrodes on the scalp — impractical to wear at home night after night. So the team trained its model to do something more ambitious: reconstruct patterns of brain activity from breathing alone. </p><p dir=\"ltr\">During training, the model was given breathing and EEG recordings collected at the same time, and it learned to predict brain activity from breathing. The researchers then trained a second component to use what the model had learned to detect antidepressant use. Once trained, the model needs nothing but breathing, which the contactless sensor captures by tracking the subtle rise and fall of a person's chest using radio waves. </p><p dir=\"ltr\">The researchers then put the model to the test, examining whether breathing alone could reveal changes in antidepressant use. In the team's in-home dataset, where some participants were monitored nightly for a year or more, the model tracked real changes in treatment over time. </p><p dir=\"ltr\">“We ran the model on every single night and could see a very clear trend,” says Ali Mirzazadeh, MIT PhD student in electrical engineering and computer science, CSAIL affiliate, and lead author on the project. “Someone starting an antidepressant went from low to high model score. Someone stopping showed a gradual taper. Someone who wasn't taking their medication consistently rose and fell. For one participant with detailed dosing records, about four consecutive nights of data were enough to reliably detect a change in dose.” </p><p dir=\"ltr\">The team tested the model on 62,606 nights of sleep from 20,552 people across six datasets, including about 1,800 people taking antidepressants. Shown two nights of sleep, one with antidepressant use and one without, the model correctly tells them apart about 84 percent of the time. On a separate dataset it never saw during training, that figure rose to 87 percent.</p><p dir=\"ltr\">Performance was strongest for the most widely prescribed antidepressants. For selective serotonin reuptake inhibitors (SSRIs) such as sertraline and fluoxetine, it was around 90 percent, and for serotonin and norepinephrine reuptake inhibitors (SNRIs) such as venlafaxine, around 95 percent. It was lower for older tricyclic antidepressants, and lowest for atypical drugs like bupropion. Those drugs work through different mechanisms and were less common in the data.</p><p dir=\"ltr\">The team also ran a series of checks to make sure the model was detecting antidepressants specifically, not something that tends to travel with them. It wasn't fooled by other psychiatric medications such as benzodiazepines, antipsychotics, or anticonvulsants, or by sleep apnea, body weight, or depression itself. The signal also grew stronger as doses increased, suggesting the model is picking up the drug's actual effect on the body rather than simply flagging that a prescription exists.</p><p dir=\"ltr\"><strong>Following treatment at home</strong></p><p dir=\"ltr\">Today, adherence monitoring mostly comes down to asking patients. The alternatives each have drawbacks. Pill counts and pharmacy refill records show that medication was picked up, not that it was taken. Smart pill bottles only record that a lid was opened. Blood tests and brain imaging can confirm a drug is present, but they’re costly, and mean lots of clinic visits. </p><p dir=\"ltr\">“Right now, you ask the patient, or in the best case you use a pillbox that counts how many times it's been opened,” says Mirzazadeh. “Those are all proxies, and they each have their own set of problems.”</p><p dir=\"ltr\">So what can we do with this information, exactly? The researchers see two near-term uses. In clinical care, a psychiatrist could get an early signal that a patient might have stopped their medication, prompting potential intervention before a relapse. In clinical trials, where patients who quietly stop taking a drug can make it look less effective than it is, the tool could provide an objective check on who is actually taking it.</p><p dir=\"ltr\">Mirzazadeh also points to a longer-term possibility. Finding the right antidepressant often involves months of trial and error, because it takes weeks to tell whether a drug is working. A future version that could help gauge how strongly a medication is affecting someone might shorten that process. That would require further study.</p><p dir=\"ltr\">The researchers note that this study was retrospective, drawing on existing sleep data, and that medication use in those datasets was largely self-reported. </p><p dir=\"ltr\">“To claim a causal relationship, it needs a prospective study,” Mirzazadeh says. </p><p dir=\"ltr\">The team also stresses that because the system infers sensitive health information, it should be used only with patients' explicit informed consent, as a supporting signal for a conversation with their doctor or pharmacist, and with safeguards against misuse.</p><p dir=\"ltr\">“Sleep offers a window into how our bodies respond to disease and treatment. Our goal is to turn that information into useful health measurements that can be collected at home, without adding another task to a patient’s day,” says Dina Katabi, the Thuan (1990) and Nicole Pham Professor in the MIT Department of Electrical Engineering and Computer Science, CSAIL principal investigator, and senior author on the paper.</p><p dir=\"ltr\">“Unfortunately, while there have been many efforts to improve antidepressant adherence, they have tended to require more expensive or intrusive strategies,” says Roy Perlis, associate chief for research in the Department of Psychiatry and director of the Center for Quantitative Health at Massachusetts General Hospital (MGH), who wasn’t involved in the research. “This study cleverly uses consumer fitness technology to estimate whether people are taking antidepressants. While not ready for real-world application, it shows the potential promise of standard machine learning methods applied to passive sensors to improve health.”</p><p dir=\"ltr\">“In psychiatry, we often lack objective information about our patients' medication usage and experience. Measuring blood levels of ps",
+   "date_published": "2026-12-09T16:34:04+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-CSAIL-sleep-01-press.jpg?itok=LxKU_p4_"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Rachel Gordon | MIT CSAIL"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642633737",
+   "_first_seen": "2026-12-09T17:51:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642637474": {
+   "title": "heise+ | So verbessert Apple die Hörgeräteunterstützung in iOS 27.2",
+   "url": "https://www.heise.de/hintergrund/So-verbessert-Apple-die-Hoergeraeteunterstuetzung-in-iOS-27-2-11536218.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/So-verbessert-Apple-die-Hoergeraeteunterstuetzung-in-iOS-27-2-11536218.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/7/2/0/9/shutterstock_2149375315-6486d65d259f985f.jpeg\" alt=\"Hörgerät im Ohr einer älteren Person\"></a></p><p>Apple hat die Hörgeräteunterstützung in iOS/iPadOS 27.2 verbessert. Wir haben die Bedienung und Handoff zwischen iPhone und iPad in der Praxis getestet.</p>",
+   "date_published": "2026-12-09T16:32:36+00:00",
+   "authors": [
+    {
+     "name": "Mirko Dölle"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642637474",
+   "_first_seen": "2026-12-09T17:51:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642637469": {
+   "title": "EPI tritt Fido Alliance bei und will agentisches Zahlen mitgestalten",
+   "url": "https://www.heise.de/news/EPI-tritt-Fido-Alliance-bei-und-will-agentisches-Zahlen-mitgestalten-11554996.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/EPI-tritt-Fido-Alliance-bei-und-will-agentisches-Zahlen-mitgestalten-11554996.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/7/2/9/shutterstock_2662120995-a15674326e030c35.jpeg\" alt=\"Wero-Logo auf einem Smartphone\"></a></p><p>Die European Payments Initiative (EPI) tritt der Fido Alliance bei, um Spezifikationen für Zahlungen durch KI-Agenten mitzugestalten – auch für Wero. </p>",
+   "date_published": "2026-12-09T16:32:36+00:00",
+   "authors": [
+    {
+     "name": "Andreas Floemer"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642637469",
+   "_first_seen": "2026-12-09T17:51:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642637468": {
+   "title": "heise+ | Schilde hoch: Webserver und SSH auf (quanten-)sichere Verschlüsselung umstellen",
+   "url": "https://www.heise.de/ratgeber/Schilde-hoch-Webserver-und-SSH-auf-quanten-sichere-Verschluesselung-umstellen-11551192.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/ratgeber/Schilde-hoch-Webserver-und-SSH-auf-quanten-sichere-Verschluesselung-umstellen-11551192.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/7/8/4/ndi.PraxisWeb-2039521187-jnac_ONLINE-cf67fe7f0fec446e.jpeg\" alt=\"Eine Hand tauscht ein altes, rostiges Vorhängeschloss gegen ein neues aus\"></a></p><p>Nach einer NSA-Warnung sortieren Browser, CAs und Softwareprojekte 256-Bit-Kurven aus. Wir zeigen, wie Sie Nginx, Caddy, Traefik und OpenSSH absichern.</p>",
+   "date_published": "2026-12-09T16:32:36+00:00",
+   "authors": [
+    {
+     "name": "Niklas Dierking"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642637468",
+   "_first_seen": "2026-12-09T17:51:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76426c38d1": {
+   "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+   "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+   "content_html": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday. \n \nglibc ships with major Linux distributions, and fixed packages are already out for Ubuntu and Debian. Tracked as CVE-2026-136270 (CVSS score: 7.8), the issue affects glibc versions 2.2 through",
+   "date_published": "2026-12-09T16:27:40+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJAhYLzBQVYDWFr8f2uJpzJcTiruzZ3BmpluViBYqkJESxSsMtOVTPiJURZ9YIMVctlztWFsd_RkoSJrmsnrkZHjuG4H7BBBKCfXyFSrC31fl_nqkNxhadRQK2Ss082peYqDiQ_7t4yDTOQhutZZ69gX7SwdCksTPjlPssqVIW4txMDEHChYDx8H-WLabN/s1600/ubuntu-bug.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76426c38d1",
+   "_first_seen": "2026-12-09T17:51:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76426c389b": {
+   "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+   "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+   "content_html": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil and gas, and manufacturing sites at scale. \n \nThe malware has been codenamed TURNTAG by Dragos, which attributed the artifact to a threat group it calls",
+   "date_published": "2026-12-09T16:27:40+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhUG_xek8cCnr0nRLa3qwv5EKQmanyB_EOG4_RJjR_3pI_E41GcX2bvJT7pa-kXmVKoKzqqNFJMSJwFKQnOWGVjecff5PEM9B155SILVVCYoYClQSY9EIWrQCOogLExIIIUDKzo88jeFyQopzxdp_8y7WrcHqK2Kd9uOzojphhLZ4Mkqg5zO7SCaxuQ_nVN/s1600/rockwell.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76426c389b",
+   "_first_seen": "2026-12-09T17:51:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76426ce832": {
+   "title": "Post-Quanten-Kryptografie: BaFin drängt Finanzbranche zur Umstellung",
+   "url": "https://www.heise.de/news/Post-Quanten-Kryptografie-BaFin-draengt-Finanzbranche-zur-Umstellung-11555151.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Post-Quanten-Kryptografie-BaFin-draengt-Finanzbranche-zur-Umstellung-11555151.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/8/0/8/shutterstock_1317572711-40b2783dc766191c.jpeg\" alt=\"\"></a></p><p>Die BaFin drängt Finanzunternehmen zur Umstellung auf quantenresistente Kryptografie. Einen ersten Migrationsfahrplan erwartet sie bis Mitte 2027.</p>",
+   "date_published": "2026-12-09T16:23:32+00:00",
+   "authors": [
+    {
+     "name": "Alexander Preczek"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76426ce832",
+   "_first_seen": "2026-12-09T17:51:42+00:00"
   }
  }
 }
