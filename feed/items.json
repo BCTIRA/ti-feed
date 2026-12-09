@@ -1,25 +1,12 @@
 {
- "updated": "2026-12-09T22:58:29+00:00",
+ "updated": "2026-12-09T23:57:41+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-09T12:10:08+00:00",
-  "newest": "2026-12-09T22:21:04+00:00",
+  "oldest": "2026-12-09T12:12:58+00:00",
+  "newest": "2026-12-09T23:14:44+00:00",
   "new_items": 3
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e764dc6db22": {
-   "title": "Attackers exploit OpenEMR vulnerabilities that CISA KEV doesn’t even mention?",
-   "url": "https://databreaches.net/2026/12/04/attackers-exploit-openemr-vulnerabilities-that-cisa-kev-doesnt-even-mention/",
-   "content_html": "Jessica Lyons reports: OpenEMR, an open source electronic medical record system, contained multiple bugs that attackers are exploiting in unpatched versions to steal database credentials and plant webshells. The attacks began just a day after the first vulnerabilities were disclosed. OpenEMR is a free electronic health record (EHR) and medical practice management platform used by...",
-   "date_published": "2026-12-04T23:19:54+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764dc6db22",
-   "_first_seen": "2026-12-04T23:46:46+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e764dd9f24a": {
    "title": "ZA: Regulator Orders SASSA to Destroy 7.15 Million Records",
    "url": "https://databreaches.net/2026/12/04/za-regulator-orders-sassa-to-destroy-7-15-million-records/",
@@ -9911,6 +9898,54 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76429aa60f",
    "_first_seen": "2026-12-09T22:58:29+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764290f796": {
+   "title": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
+   "url": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
+   "content_html": "CVE-2026-142748, a remote code execution flaw affecting Microsoft's Internet Information Services (IIS), could have a broad reach across the tech ecosystem.",
+   "date_published": "2026-12-09T23:14:44+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt820c354d5ca573ee/6b19ca54fa3103a339eb80f2/webservers-primeimages-Getty-2273302968.jpg?width=1600&amp;quality=80&amp;disable=upscale"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Rob Wright"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764290f796",
+   "_first_seen": "2026-12-09T23:57:41+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764290fc2b": {
+   "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+   "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/09/hashicorp.jpg\" alt=\"hashicorp.jpg\"></p>IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week. [...]",
+   "date_published": "2026-12-09T23:14:36+00:00",
+   "authors": [
+    {
+     "name": "Lawrence Abrams"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764290fc2b",
+   "_first_seen": "2026-12-09T23:57:41+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76429147d9": {
+   "title": "From space, cloud computing looks like cloud polluting",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/09/from-space-cloud-computing-looks-like-cloud-polluting/5315712",
+   "content_html": "Peering down from the darkness of Earth orbit, researchers have demonstrated that they can measure datacenter emissions, and the picture is not a pretty one, at least for the SpaceX facility they looked at. In a paper published in the Proceedings of the National Academy of Sciences, scientists from MIT and emissions tracking nonprofit Carbon Mapper say that with individual AI datacenters approaching 5 GW under development and an estimated 143 GW of gas-fired generating capacity proposed to power datacenters [PDF] in just the US, the gas turbines likely to power many of those facilities could become a growing source of air pollution. That proved to be the case with SpaceX's Colossus 2 datacenter in the Memphis, Tennessee area. Using NASA's TEMPO satellite instrument, Kevin Dn the area of. Gauld (MIT), Daniel J. Varon (MIT), Nicholas Balasus (Carbon Mapper), and Daniel H. Cusworth (Carbon Mapper) analyzed the emissions of Colossus 2 from August 2025 through August 2026 and found a significant surge. Nitrogen oxide (NOx) emissions from the datacenter's power plant increased through August 2026, they said, averaging 870 kg per hour after February 2026 - about 19 times the rate expected from 41 turbines operating with the pollution controls specified in the facility's March 2026 permit. Had emissions been at the expected rate of 47 kg per hour, they would have been too low for the researchers' TEMPO analysis to detect. \"Our study demonstrates that satellites can detect and quantify NOx emissions from AI datacenters powered by non-SCR-equipped gas turbines, enabling independent monitoring of air pollution and compliance with environmental regulations,\" the authors state in their paper. Kevin Gauld, an MIT AeroAstro graduate student, and Daniel Varon, assistant professor of aeronautics and astronautics at MIT, told The Register in an email that their approach isn't predictive as it focuses on the observation of operational datacenters, where emissions are heavily dependent on specific deployed turbines. \"We hope to extend this to other facilities globally using several Earth-observing satellites, allowing us to track how emissions from a site change over time, including as installed equipment changes,\" they said. TEMPO, which stands for Tropospheric Emissions: Monitoring of Pollution, is a UV-visible spectrometer designed to measure gases in Earth's atmosphere. It does not appear to be among the 54 NASA missions that the Trump administration hopes to cancel, reflecting what critics contend is an animus against climate science. NASA says TEMPO operation will continue through September 2029. The deployment of datacenters around the US has become a fraught political issue, in part because of the potential pollution from power generation. Gas-powered turbines in particular have alarmed communities because of the harmful emissions. In April, the NAACP sued [PDF] SpaceX's xAI subsidiary – now referred to as SpaceXSI in an obsequious nod to the Trump administration's euphemistic rebranding of artificial intelligence (AI) as super intelligence (SI) – alleging that the gas turbines powering the company's Colossus datacenters near Memphis, Tennessee, endanger public health by spewing nitrogen oxides (NOx) and formaldehyde. SpaceX did not respond to a request for comment. ®",
+   "date_published": "2026-12-09T23:11:45+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5315719&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76429147d9",
+   "_first_seen": "2026-12-09T23:57:41+00:00"
   }
  }
 }
