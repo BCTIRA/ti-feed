@@ -1,51 +1,12 @@
 {
- "updated": "2026-12-09T17:51:42+00:00",
+ "updated": "2026-12-09T18:50:42+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-09T11:03:06+00:00",
-  "newest": "2026-12-09T17:42:52+00:00",
-  "new_items": 21
+  "oldest": "2026-12-09T11:12:37+00:00",
+  "newest": "2026-12-09T18:40:26+00:00",
+  "new_items": 7
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e764da21faa": {
-   "title": "Anzeige: Microsoft 365 Copilot sicher integrieren und administrieren",
-   "url": "https://www.golem.de/news/anzeige-microsoft-365-copilot-sicher-integrieren-und-administrieren-2612-215887.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/215887-611698-611696_rc.jpg\" width=\"416\" height=\"234\" alt=\"215887-611698-611696_rc.jpg\">Microsoft 365 Copilot stellt IT-Administratoren vor neue technische und sicherheitsbezogene Aufgaben. Ein Online-Workshop vermittelt Grundlagen für den produktiven Betrieb. (<a href=\"https://www.golem.de/specials/golemakademie/\">Golem Karrierewelt</a>, <a href=\"https://www.golem.de/specials/serverapps/\">Server-Applikationen</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=215887&amp;page=1&amp;ts=1796406302\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-04T17:55:04+00:00",
-   "authors": [
-    {
-     "name": "Golem Karrierewelt"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764da21faa",
-   "_first_seen": "2026-12-04T18:16:09+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764da6ed36": {
-   "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
-   "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2021/09/23/Chrome.jpg\" alt=\"Chrome.jpg\"></p>Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",
-   "date_published": "2026-12-04T18:19:34+00:00",
-   "authors": [
-    {
-     "name": "Lawrence Abrams"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764da6ed36",
-   "_first_seen": "2026-12-04T18:53:05+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764da7562c": {
-   "title": "Anzeige: Drehbarer Heizlüfter mit Fernbedienung zum Tiefstpreis bei Amazon",
-   "url": "https://www.golem.de/news/anzeige-drehbarer-heizluefter-mit-fernbedienung-zum-tiefstpreis-bei-amazon-2612-216039.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216039-612438-612436_rc.jpg\" width=\"416\" height=\"234\" alt=\"216039-612438-612436_rc.jpg\">2.000 W, Thermostat und automatische Temperaturregelung: Dreos Solaris Slim H3 ist bei Amazon für unter 64 Euro erhältlich. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>, <a href=\"https://www.golem.de/specials/amazon/\">Amazon</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216039&amp;page=1&amp;ts=1796407501\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-04T18:16:18+00:00",
-   "authors": [
-    {
-     "name": "Erik Körner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764da7562c",
-   "_first_seen": "2026-12-04T18:53:05+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e764dbdf507": {
    "title": "Attackers move swiftly to exploit flaws in OpenEMR, open-source tool that serves 200 million patients",
    "url": "https://cyberscoop.com/openemr-vulnerabilities-exploited-vulncheck-cisa-kev/",
@@ -9809,6 +9770,110 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76426ce832",
    "_first_seen": "2026-12-09T17:51:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764270315f": {
+   "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+   "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+   "content_html": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. \n \nThe activity, tracked by Check Point Research (CPR) under the moniker Caspian Raven, is assessed to be a Russian state-aligned operation targeting Kazakhstan, Uzbekistan, Armenia, Azerbaijan, Georgia, and Türkiye.",
+   "date_published": "2026-12-09T18:40:26+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjmoXesenWihUnB8-2Psb66QUlnuKoaTj6aSZcdRZ7EmioPPSGqW5drJl3JLRbM1jU5j1y1AfS71DZA4xwlcHP84fD7xatyL5U0E_VO1UMF4hR5wV_kvxwxKhQFGdAwfl5ngcuKfGw5PjizO6DU5bHkr8kpGjjfAocTw70EUhJ1Pt5sLccIXOWODvVPwpru/s1600/raven.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764270315f",
+   "_first_seen": "2026-12-09T18:50:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642713e6f": {
+   "title": "NASA bids farewell to Mars Odyssey after a quarter-century in orbit",
+   "url": "https://www.theregister.com/science/2026/12/09/nasa-bids-farewell-to-mars-odyssey-after-a-quarter-century-in-orbit/5315629",
+   "content_html": "NASA has ended Mars Odyssey's mission after more than 25 years orbiting the Red Planet, with a failed reaction wheel forcing the spacecraft to burn through its dwindling fuel supply. The orbiter entered safe mode in November after the malfunction. There was initial hope things could be saved because the wheel moved when commanded. However, the agency reported this week it was \"no longer viable for mission operations.\" The failure left Odyssey with two working reaction wheels, one short of the three needed to orient the spacecraft. Engineers turned to its hydrazine thrusters instead, consuming the remaining propellant. The team calculated in November they had enough fuel for one or two months more of operations, but that estimate proved optimistic. On December 6, they noted a pressure drop in the spacecraft's propellant tanks and revised the estimate to one or two days of fuel. The end-of-mission sequence was sent on December 7. The 2001 Mars Odyssey spacecraft was launched on April 7, 2001, and was expected to last for three years. It spent more than 25 years in orbit around Mars, enjoying extension after extension, and serving as a relay for communications between rovers on the planet's surface and Earth. The end of Odyssey means the Mars Relay Network now consists of the European Space Agency's Mars Express and ExoMars Trace Gas Orbiter, and NASA's Mars Reconnaissance Orbiter. The latter two spacecraft perform most of the relay work. NASA lost contact with fellow relay orbiter MAVEN in December 2025 and formally ended its mission in June 2026. Meanwhile, Perseverance resumed science operations on December 1 using its backup UHF radio at about half its expected power. NASA says it can still transmit roughly 70 to 80 percent of the rover's normal data volume. Engineers are also testing the primary radio, which successfully completed a relay test with Mars Reconnaissance Orbiter on December 3. Enough to keep the imagery flowing from the Martian surface. ®",
+   "date_published": "2026-12-09T18:32:15+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=230751&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642713e6f",
+   "_first_seen": "2026-12-09T18:50:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642713e6a": {
+   "title": "2026 was the year open-weight models won the battle for tokens",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/09/2026-was-the-year-open-weight-models-won-the-battle-for-tokens/5315656",
+   "content_html": "A year's worth of AI token usage data from OpenRouter suggests that open-weight models are increasingly eating into their closed-weight brethren's share of token traffic. OpenRouter, which lets users route their AI workloads to various models through a single API and billing portal, examined some 209 billion requests and 3.13 quadrillion tokens to arrive at its conclusions about the state of the AI industry. Two trends stand out on OpenRouter: AI usage is growing rapidly, and open-weight models are winning the battle for token volume. “In every full week since September 28, OpenRouter has processed more tokens than in the entire year from December 2024 through November 2025,” OpenRouter said in the introduction to the report. It attributes the surge in token usage to several factors, chief among them agentic AI. It was early 2026 when agentic traffic overtook human-driven traffic in token volume on OpenRouter. API keys classified as agentic accounted for 79 percent of tokens flowing through the platform in November, up from 19 percent in December 2025. The explosion in agentic AI through 2026 has, in turn, been a contributor to the rise of open-weight AI: Agents, OpenRouter explained, consume substantially more tokens than human users, making cheaper models particularly appealing to those making heavy use of agents. “Agentic use of open-weight models rewrote our token leaderboard,” OpenRouter said. Open-weight models accounted for just 31 percent of token volume on OpenRouter at the beginning of December 2025. By the week of November 23, 2026, they were handling 78 percent. The shift toward open-weight models has helped drive down average token prices, OpenRouter explained – though it wasn't the biggest factor. According to OpenRouter, prompt caching accounted for the largest share of the decline in token costs, with the shift to open-weight models being the second-largest contributor. Prompt caching is a practice whereby previously processed portions of a prompt are cached so that the same input doesn't have to be processed from scratch with every request. Still, open-weight tokens have decreased in cost this year too, OpenRouter noted, while the usage of both types of tokens has actually increased substantially. “Between early January and late November, paid open-weight tokens exploded 123×, compared with 15× for closed-weight models,” OpenRouter explained. To put the price disparity between closed-weight and open-weight models in perspective, that shift still didn't result in open-weight models accounting for the bulk of spending on OpenRouter: Closed-weight models still account for nearly three-quarters of every dollar spent on the platform. Singers change, but the song stays the same While open-weight models may be starting to dominate usage on OpenRouter, the battle for model supremacy over the past year has turned into a game of king of the hill where no one stays on top for long. Open or closed, 84 percent of tokens consumed in November 2026 went to models that were less than three months old, OpenRouter said. In February, Kimi K2.5 was the hotness, and then it was Xiaomi’s MiMo-V2-Pro and Qwen3.6 Plus. Open-weight and closed-weight models took turns dominating token traffic on OpenRouter until late April, when open-weight models reclaimed the majority of token volume and have held onto it since. All told, some models spend barely two weeks at the top of the leaderboard before being knocked off by a newer model. While open-weight models do have the advantage of not being deprecated in the same way proprietary models do, the bottom line is that it doesn’t seem to matter what kind of model you are - digital or human: Youth reigns supreme. “Most traffic on OpenRouter now runs on models that didn't exist a quarter ago,” OpenRouter said. “This combined with the increased pace of model launches means that each model has a narrower window in which to win and retain new users.” In other words, things might be settling into a cheap-tokens-and-open-models paradigm, but that doesn’t mean the competition is any less fierce. “More impressive and cheaper intelligence has unlocked new use cases well beyond what was possible a year ago,” OpenRouter said. Who knows what we’ll see in 2027? ®",
+   "date_published": "2026-12-09T18:32:15+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5315687&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642713e6a",
+   "_first_seen": "2026-12-09T18:50:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76427d4dc9": {
+   "title": "Eve Energy: Rennakku vom BMW-Zulieferer soll in 36 Sekunden voll sein",
+   "url": "https://www.golem.de/news/eve-energy-rennakku-vom-bmw-zulieferer-soll-in-36-sekunden-voll-sein-2612-216197.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216197-613169-613167_rc.jpg\" width=\"416\" height=\"234\" alt=\"216197-613169-613167_rc.jpg\">Eve Energy stellt einen Rennakku vor, der in 36 Sekunden voll sein soll. Unabhängige Tests fehlen allerdings bislang. (<a href=\"https://www.golem.de/specials/akku/\">Akku</a>, <a href=\"https://www.golem.de/specials/elektroauto/\">Elektroauto</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216197&amp;page=1&amp;ts=1796838842\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-09T18:02:39+00:00",
+   "authors": [
+    {
+     "name": "Nils Matthiesen"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76427d4dc9",
+   "_first_seen": "2026-12-09T18:50:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76427d553c": {
+   "title": "Europäische Patente: Deutschland führt in Europa, Asien holt stark auf",
+   "url": "https://www.heise.de/news/Europaeische-Patente-Deutschland-fuehrt-in-Europa-Asien-holt-stark-auf-11555303.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Europaeische-Patente-Deutschland-fuehrt-in-Europa-Asien-holt-stark-auf-11555303.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/8/8/6/shutterstock_2192967049-a4dc516019b5c4bc.jpeg\" alt=\"Ein Stempel steht auf einem Tisch vor einem Schriftzug und Aktenordnern.\"></a></p><p>Laut einer Auswertung der IFA belegt Deutschland bei erteilten europäischen Patenten weltweit Platz 2 hinter den USA, verliert aber bei Neuanmeldungen an Boden.</p>",
+   "date_published": "2026-12-09T18:02:29+00:00",
+   "authors": [
+    {
+     "name": "Stefan Krempl"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76427d553c",
+   "_first_seen": "2026-12-09T18:50:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76427d8277": {
+   "title": "Hargreaves Lansdown breach exposes investor details and holdings balances",
+   "url": "https://www.theregister.com/security/2026/12/09/hargreaves-lansdown-breach-exposes-investor-details-and-holdings-balances/5315649",
+   "content_html": "Hargreaves Lansdown has warned clients that intruders stole personal and financial information, but says their money and investments are safe. In a notification seen by The Register, the investment platform said it had investigated with support from cybersecurity specialists and the incident \"has been contained and resolved.\" \"We have found no evidence of any ongoing unauthorised access, have put in place further protections, and have notified the relevant authorities,\" the notification added. Hargreaves Lansdown has not disclosed how many clients were affected or how the intruders gained access. The stolen information included names, dates of birth, National Insurance numbers, contact details, and account information such as holdings balances, according to the email. Reports suggest the attack may have stemmed from miscreants targeting the company's AI chatbot, although the company has not confirmed this. Hargreaves Lansdown said it had found no evidence that intruders obtained bank account details, copies of identity documents, passwords, or Secure Numbers used for authentication. \"Client money and investments are safe,\" the email added. Hargreaves Lansdown advised those affected to remain vigilant to phishing attempts and to question messages claiming to come from the company, especially those that quote personal information which may have been stolen. Stolen personal details can make phishing messages more convincing by giving scammers information victims expect only the company to know. UK clients were offered free access to TransUnion's TrueIdentity credit and identity monitoring service. As of June 2026, Hargreaves Lansdown reported more than 2.2 million private investor clients on its books, managing £205 billion in assets. The Register contacted Hargreaves Lansdown for more information, but it did not immediately respond. ®",
+   "date_published": "2026-12-09T18:01:21+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5315653&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76427d8277",
+   "_first_seen": "2026-12-09T18:50:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76427eca5a": {
+   "title": "Samsungs teuerstes Übernahmeziel ist ein Kühlungsspezialist",
+   "url": "https://www.heise.de/news/Samsungs-teuerstes-Uebernahmeziel-ist-ein-Kuehlungsspezialist-11555307.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Samsungs-teuerstes-Uebernahmeziel-ist-ein-Kuehlungsspezialist-11555307.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/8/8/8/Airedale-36-Fan-Chiller_ausschnitt-b5b8bd4f895c1a13.png\" alt=\"Zwei Personen stehen vor einer Airedale-Kühlanlage.\"></a></p><p>14,5 Milliarden US-Dollar lässt sich Samsung die Übernahme von Modexus kosten. Der Konzern könnte damit stärker am Bau von Rechenzentren verdienen.</p>",
+   "date_published": "2026-12-09T17:52:22+00:00",
+   "authors": [
+    {
+     "name": "Mark Mantel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76427eca5a",
+   "_first_seen": "2026-12-09T18:50:42+00:00"
   }
  }
 }
