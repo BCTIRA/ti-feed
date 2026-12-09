@@ -1,77 +1,12 @@
 {
- "updated": "2026-12-09T18:50:42+00:00",
+ "updated": "2026-12-09T20:04:57+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-09T11:12:37+00:00",
-  "newest": "2026-12-09T18:40:26+00:00",
-  "new_items": 7
+  "oldest": "2026-12-09T11:22:30+00:00",
+  "newest": "2026-12-09T20:04:10+00:00",
+  "new_items": 4
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e764dbdf507": {
-   "title": "Attackers move swiftly to exploit flaws in OpenEMR, open-source tool that serves 200 million patients",
-   "url": "https://cyberscoop.com/openemr-vulnerabilities-exploited-vulncheck-cisa-kev/",
-   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2227572984.jpg\" alt=\"GettyImages-2227572984.jpg\"></p><p>Hackers began exploiting vulnerabilities in an open-source electronic health record and medical practice management platform that serves hundreds of millions of patients within 24 hours of the flaws’ disclosures, VulnCheck said Friday.</p> \n \n \n \n<p>An estimated 100,000 medical providers use the free platform, <a href=\"https://www.open-emr.org/\">OpenEMR</a>. Last month, more than 100 CVEs covering OpenEMR vulnerabilities were published.</p> \n \n \n \n<p>Attackers began hitting VulnCheck’s honeypots almost immediately to steal database credentials and deploy webshells over the course of November.</p> \n \n \n \n<p>“This wasn’t background noise or unfocused scanning,” <a href=\"https://www.vulncheck.com/blog/openemr-under-siege\">wrote Jacob Baines</a>, chief technology officer for VulnCheck. “We observed targeted exploitation by a small number of actors with purpose-built (or AI-built) tools.”</p> \n \n \n \n<p>The company said it wasn’t in touch with the maintainers of OpenEMR, since the vulnerabilities are patched. But they aren’t on the known exploited vulnerabilities list that the Cybersecurity and Infrastructure Security Agency keeps.</p> \n \n \n \n<p>“As of November 30, 2026, not a single OpenEMR CVE [Common Vulnerabilities and Exposures] appears in the CISA <a href=\"https://cyberscoop.com/cisa-kev-catalog-must-patch-list/\">Known Exploited Vulnerabilities</a> (KEV) catalog,” Baines said. “This includes the eight vulnerabilities discussed in this post and the more than 200 OpenEMR CVEs cataloged over the past decade. Despite the exploitation documented here, organizations relying solely on CISA KEV for patch prioritization would have no indication that these vulnerabilities are being actively exploited.”</p> \n \n \n \n<p>Open-source projects endured a wave of attacks earlier this year, even as U.S. government efforts to <a href=\"https://cyberscoop.com/open-source-software-security-crisis/\">secure open-source</a> flagged. </p> \n \n \n \n<p>OpenEMR is used for things like patient scheduling, prescriptions, medical billing and more.</p> \n \n \n \n<p>The attackers “came equipped with private exploit tooling, multi-stage attack chains, and clear objectives: steal database credentials, plant webshells, and establish persistent access,” Baines wrote. “One particularly interesting actor hosted their own payload delivery infrastructure, attempted to download shell scripts onto targets, and self-identified as an ‘authorised lab’ while attacking honeypots across five countries.”</p> \n \n \n \n<p>VulnCheck urged OpenEMR users to take action.</p> \n \n \n \n<p>“If you run OpenEMR, update it or apply mitigations,” he said. “If you expose it to the internet, reconsider that decision.”</p> \n<p>The post <a href=\"https://cyberscoop.com/openemr-vulnerabilities-exploited-vulncheck-cisa-kev/\">Attackers move swiftly to exploit flaws in OpenEMR, open-source tool that serves 200 million patients</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
-   "date_published": "2026-12-04T19:32:43+00:00",
-   "authors": [
-    {
-     "name": "Tim Starks"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764dbdf507",
-   "_first_seen": "2026-12-04T19:59:45+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764dbf981b": {
-   "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-   "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/09/24/TeamCity.jpg\" alt=\"TeamCity.jpg\"></p>Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
-   "date_published": "2026-12-04T19:19:26+00:00",
-   "authors": [
-    {
-     "name": "Bill Toulas"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764dbf981b",
-   "_first_seen": "2026-12-04T19:59:45+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764dbfac90": {
-   "title": "Privacy Commissioner of Canada receives commitment from Meta to improve how it addresses Canadians’ concerns related to hacked or disabled accounts",
-   "url": "https://databreaches.net/2026/12/04/privacy-commissioner-of-canada-receives-commitment-from-meta-to-improve-how-it-addresses-canadians-concerns-related-to-hacked-or-disabled-accounts/",
-   "content_html": "From the Privacy Commissioner of Canada: O December 3, 2026 – Gatineau, Quebec In the context of an investigation initiated by Privacy Commissioner of Canada Philippe Dufresne, Meta Platforms, Inc. (Meta) has signed a compliance letter in which it has committed to improve its response to users who are seeking to recover a disabled or...",
-   "date_published": "2026-12-04T19:18:51+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764dbfac90",
-   "_first_seen": "2026-12-04T19:59:45+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764db890aa": {
-   "title": "Vögel beobachten vom Sofa: Die besten Futterhäuser & Nistkästen mit Kamera",
-   "url": "https://www.heise.de/bestenlisten/testsieger/voegel-beobachten-vom-sofa-die-besten-futterhaeuser-und-nistkaesten-mit-kamera/1zfv3b1?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p>Ein Vogelhaus oder Futterhaus mit Kamera bringt das Gartenleben live aufs Smartphone: mit Livestream, KI-Vogelerkennung oder zum Selberbauen.</p>",
-   "date_published": "2026-12-04T19:11:23+00:00",
-   "authors": [
-    {
-     "name": "heise online"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764db890aa",
-   "_first_seen": "2026-12-04T19:59:45+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764db890a8": {
-   "title": "Quantensichere Kryptografie: Projekte beschleunigen Umstieg",
-   "url": "https://www.heise.de/news/Nach-NSA-Warnung-Zahlreiche-Projekte-beschleunigen-PQC-Migration-erheblich-11549890.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Nach-NSA-Warnung-Zahlreiche-Projekte-beschleunigen-PQC-Migration-erheblich-11549890.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/1/2/6/shutterstock_1873734748-cebe7ed9c849b558.jpeg\" alt=\"Ein leuchtendes Schlüsselloch auf einem digitalen Raster aus Binärcodes mit vertikalen Lichtstrahlen\"></a></p><p>Aus akutem Misstrauen gegenüber gängigen kryptografischen Verfahren forcieren viele Projekte ihren Umstieg auf quantensichere Alternativen.</p>",
-   "date_published": "2026-12-04T19:11:23+00:00",
-   "authors": [
-    {
-     "name": "Sylvester Tremmel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764db890a8",
-   "_first_seen": "2026-12-04T19:59:45+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e764db5a930": {
    "title": "FyshOS 0.1: A first glimpse of Tyde's all-new, all Go desktop",
    "url": "https://www.theregister.com/os-platforms/2026/12/04/fyshos-01-a-first-glimpse-of-tydes-all-new-all-go-desktop/5314728",
@@ -9874,6 +9809,62 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76427eca5a",
    "_first_seen": "2026-12-09T18:50:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76428ddebc": {
+   "title": "Defenders warn of ‘NemesIIS’ as Microsoft breaks another Patch Tuesday record",
+   "url": "https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record",
+   "content_html": "A severe vulnerability in web server software for Windows known as Internet Information Services (IIS) is top of mind for incident response firms.",
+   "date_published": "2026-12-09T20:04:10+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/Microsoft_2e121dcbbb.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76428ddebc",
+   "_first_seen": "2026-12-09T20:04:57+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76428e2ed6": {
+   "title": "Windows Subsystem for macOS: A cheeky new way to run Mac apps on Windows",
+   "url": "https://www.theregister.com/os-platforms/2026/12/09/windows-subsystem-for-macos-a-cheeky-new-way-to-run-mac-apps-on-windows/5315676",
+   "content_html": "Clever new FOSS apps create a modern miracle of integration that lets you violate two, possibly three trademarks, and one or two software licenses, all simultaneously. Microsoft's name for its tool to run Linux apps on the Windows desktop is confusing: Windows Subsystem for Linux, or WSL. A cheeky FOSS developer known as \"Leminos\" is riffing on this with his new tool WSM, which stands for Windows Subsystem for macOS – as his subtitle explains, \"Like WSL — but for macOS apps.\" The original WSL, now retroactively renamed WSL1, was an API translation layer that converted Linux kernel API calls into Windows ones. It worked, but was slow on some things, so Microsoft replaced it with WSL2, for which the name is a little less accurate. WSL2 is not a Windows subsystem any more: it runs an entire real Linux kernel in a VM, so you get the real thing. Conveniently for its facetious name, WSM works the same way: it runs a real, but hidden, instance of macOS 26 \"Tahoe\" on a Windows machine, letting you open individual Mac apps on your Windows desktop. This is a native x86-64 Windows app, and it runs the latest, and final, x86-64 edition of macOS. You can run it on top of Windows on Arm, but in that case it uses Windows’s built-in x86-64 CPU emulation. We've seen a couple of other similar projects in this direction, including Xnulinux, which we looked at last week, and in general conceptual terms, WinApps and WinBoat. WSM aims to simplify macOS installation into the VM, and arrange things so that you don't need to see or interact with macOS itself. The setup program fetches macOS from Apple's download site, you can open Mac application installers from the Windows Explorer, and pin Mac app icons to the Windows taskbar. Naturally there's cut-and-paste and drag-and-drop file exchange. The macOS VM has hardware GPU acceleration, so Mac apps should remain responsive. WSM is still quite young and experimental: at the time of writing, it's up to version 0.2.6 and the initial 0.2.0 release was only a week ago. The demo screenshots include Logic Pro, Garageband, XCode, and Apple's own iOS Simulator, which may be a significant draw for Mac-averse iOS app developers. It’s not the only project developer \"Leminos\" has done in the area of OS-on-OS virtualization, either. Slightly more mature is his LinuxRunner tool, which lets you install any of over a dozen different Arm Linux distros inside a hardware-accelerated VM on an iPhone or iPad. Similarly, it offers a hardware-accelerated VM complete with GPU acceleration, so you can run a choice of graphical Linux desktops on your iDevice and even display them on an external screen. LinuxRunner doesn't need a jailbroken iThingy, although you do need a way to sideload .ipa packages. Its README claims significantly better performance than the UTM hypervisor that we looked at in 2023. LinuxRunner is based on the older command-line-only iSH app and ios-linuxkit Linux environments. LinuxRunner 1.0 appeared back in October, and the current version 1.1.3 came out last week. In these days of LLM-hastened development, that's almost a seasoned veteran. ®",
+   "date_published": "2026-12-09T20:01:37+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5315683&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76428e2ed6",
+   "_first_seen": "2026-12-09T20:04:57+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642740c4b": {
+   "title": "Top 10: Bester Akku-Staubsauger im Test – schon ab 50 Euro gut kabellos saugen",
+   "url": "https://www.heise.de/bestenlisten/testsieger/top-10-bester-akku-staubsauger-im-test-schon-ab-50-euro-gut-kabellos-saugen/4lep6zm?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p>Der beste Akku-Staubsauger ist der teuerste – doch auch günstigere Modelle überzeugen, wie unsere Bestenliste zeigt.</p>",
+   "date_published": "2026-12-09T19:13:11+00:00",
+   "authors": [
+    {
+     "name": "heise online"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642740c4b",
+   "_first_seen": "2026-12-09T20:04:57+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764276679a": {
+   "title": "KI-Nutzung auf Notebooks: HP verteilt und sichert ab",
+   "url": "https://www.heise.de/news/KI-Nutzung-auf-Notebooks-HP-verteilt-und-sichert-ab-11553703.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/KI-Nutzung-auf-Notebooks-HP-verteilt-und-sichert-ab-11553703.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/0/6/9/hp_amplify_aufmacher-1864d97d3e9fd5e3.jpeg\" alt=\"Möblierter Arbeitsplatz mit mehreren Bildschirmen und Laptops\"></a></p><p>HP stattet seine Business-Notebooks mit Software aus, die KI-Agenten im Netzwerk verteilt. Wolf Security erkennt nun hingegen die unautorisierte KI-Nutzung.</p>",
+   "date_published": "2026-12-09T18:54:31+00:00",
+   "authors": [
+    {
+     "name": "Florian Müssig"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764276679a",
+   "_first_seen": "2026-12-09T20:04:57+00:00"
   }
  }
 }
