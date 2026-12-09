@@ -1,222 +1,12 @@
 {
- "updated": "2026-12-09T11:02:43+00:00",
+ "updated": "2026-12-09T12:42:21+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-08T21:43:42+00:00",
-  "newest": "2026-12-09T11:01:27+00:00",
-  "new_items": 35
+  "oldest": "2026-12-09T06:41:58+00:00",
+  "newest": "2026-12-09T12:41:27+00:00",
+  "new_items": 34
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e764d7886b9": {
-   "title": "Zimbra-Update stopft Nginx-Sicherheitslecks, lässt kritische Lücke offen",
-   "url": "https://www.heise.de/news/Zimbra-Update-stopft-Nginx-Sicherheitslecks-laesst-kritische-Luecke-offen-11549549.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Zimbra-Update-stopft-Nginx-Sicherheitslecks-laesst-kritische-Luecke-offen-11549549.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/9/5/3/shutterstock_1458873818-67aee12ac5f12202.jpeg\" alt=\"Hände tippen auf einer Laptop-Tastatur, überlagert mit Symbolen für Personen und E-Mail.\"></a></p><p>In der Zimbra Collaboration Suite klaffen teils kritische Sicherheitslücken. Ein Update schließt zumindest Nginx-Schwachstellen.</p>",
-   "date_published": "2026-12-04T11:33:04+00:00",
-   "authors": [
-    {
-     "name": "Dirk Knop"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d7886b9",
-   "_first_seen": "2026-12-04T11:37:22+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d7886b8": {
-   "title": "Apple Music: Neue Replay-Funktion – inklusive All-Time-Ansicht",
-   "url": "https://www.heise.de/news/Apple-Music-Neue-Replay-Funktion-inklusive-All-Time-Ansicht-11544538.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Apple-Music-Neue-Replay-Funktion-inklusive-All-Time-Ansicht-11544538.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/1/4/2/9/aufmacher-1796310989271-bab93fd8cc82d8a1.png\" alt=\"Apple-Music-Replay für das Jahr 2026\"></a></p><p>Passend zum Jahresausklang hat Apples Streamingdienst die diesjährigen persönlichen Hitlisten publiziert. 2026 gibt es ein neues Feature.</p>",
-   "date_published": "2026-12-04T11:33:04+00:00",
-   "authors": [
-    {
-     "name": "Ben Schwan"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d7886b8",
-   "_first_seen": "2026-12-04T11:37:22+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d7886b7": {
-   "title": "Der NASA gestohlen: Mann wollte Rad eines Mondrovers auf Facebook verkaufen",
-   "url": "https://www.heise.de/news/Der-NASA-gestohlen-Mann-wollte-Rad-eines-Mondrovers-auf-Facebook-verkaufen-11549553.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Der-NASA-gestohlen-Mann-wollte-Rad-eines-Mondrovers-auf-Facebook-verkaufen-11549553.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/9/5/5/Unbenannt-c920e2910dec8ae7.jpeg\" alt=\"Ein Roboter auf einer Oberfläche und ein einzelnes großes Rad daneben.\"></a></p><p>In Texas hat sich ein Mann schuldig bekannt, der NASA das Rad eines Mondrovers gestohlen zu haben. Das Rad hat er auf Facebook Marketplace angeboten.</p>",
-   "date_published": "2026-12-04T11:33:04+00:00",
-   "authors": [
-    {
-     "name": "Martin Holland"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d7886b7",
-   "_first_seen": "2026-12-04T11:37:22+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d79d7a7": {
-   "title": "Speicher für SSDs: Flash-Hersteller setzen erstmals 100 Milliarden US-Dollar um",
-   "url": "https://www.heise.de/news/Speicher-fuer-SSDs-Flash-Hersteller-setzen-erstmals-100-Milliarden-US-Dollar-um-11549565.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Speicher-fuer-SSDs-Flash-Hersteller-setzen-erstmals-100-Milliarden-US-Dollar-um-11549565.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/9/6/1/shutterstock_1965137614-7e232482cc75d2b4.jpeg\" alt=\"Nahaufnahme einer SSD auf dunklem Untergrund mit Spiegelung.\"></a></p><p>Gut für Samsung, SK Hynix &amp; Co., schlecht für Endkunden: Preiserhöhungen sorgen für Rekordumsätze mit NAND-Flash-Speicher.</p>",
-   "date_published": "2026-12-04T11:24:00+00:00",
-   "authors": [
-    {
-     "name": "Mark Mantel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d79d7a7",
-   "_first_seen": "2026-12-04T11:37:22+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d79d79f": {
-   "title": "Ransomware: Großbritannien plant Lösegeldverbot und neue Meldepflichten",
-   "url": "https://www.heise.de/news/Ransomware-Grossbritannien-plant-Loesegeldverbot-und-neue-Meldepflichten-11549483.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Ransomware-Grossbritannien-plant-Loesegeldverbot-und-neue-Meldepflichten-11549483.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/9/2/0/shutterstock_2602293623-21846d4f46c972bc.jpeg\" alt=\"Eine Hand tippt auf eine berührungsempfindliche Oberfläche mit einem Warnsymbol.\"></a></p><p>Großbritannien will Schulen, Krankenhäusern und Betreibern kritischer Infrastruktur Lösegeldzahlungen verbieten. Zudem sind neue Meldepflichten geplant.</p>",
-   "date_published": "2026-12-04T11:24:00+00:00",
-   "authors": [
-    {
-     "name": "Alexander Preczek"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d79d79f",
-   "_first_seen": "2026-12-04T11:37:22+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d79d79e": {
-   "title": "Rekordquartal: 65,4 Prozent des eingespeisten Stroms aus erneuerbaren Quellen",
-   "url": "https://www.heise.de/news/Rekordquartal-65-4-Prozent-des-eingespeisten-Stroms-aus-erneuerbaren-Quellen-11549411.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Rekordquartal-65-4-Prozent-des-eingespeisten-Stroms-aus-erneuerbaren-Quellen-11549411.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/8/8/4/strom2-736b30d6494eebbc.jpeg\" alt=\"Stromleitungsmasten\"></a></p><p>Wind- und Solaranlagen haben im Sommer 2026 so viel Strom eingespeist wie nie in einem dritten Quartal. Aber auch Kohlekraftwerke lieferten mehr Strom.</p>",
-   "date_published": "2026-12-04T11:24:00+00:00",
-   "authors": [
-    {
-     "name": "Florian Pillau"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d79d79e",
-   "_first_seen": "2026-12-04T11:37:22+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d79d79d": {
-   "title": "heise-Angebot: Nur im Dezember: Das heise security Webinar-Bundle zu „KI & Security“",
-   "url": "https://www.heise.de/news/Nur-im-Dezember-Das-heise-security-Webinar-Bundle-zu-KI-Security-11547834.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Nur-im-Dezember-Das-heise-security-Webinar-Bundle-zu-KI-Security-11547834.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/0/8/6/KI-Bundle_ticker_1920x1080-8b2d5f7119bfb3e3.png\" alt=\"\"></a></p><p>Zwei werbefreie heise security Webinare zeigen, wie KI-Angriffe ablaufen und wie IT-Verteidiger KI effektiv nutzen können. Jetzt zum reduzierten Jahresendpreis.</p>",
-   "date_published": "2026-12-04T11:24:00+00:00",
-   "authors": [
-    {
-     "name": "Jürgen Schmidt"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d79d79d",
-   "_first_seen": "2026-12-04T11:37:22+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d79d79c": {
-   "title": "Googlebook: Google verteilt großes Dezemberupdate mit neuen Funktionen",
-   "url": "https://www.heise.de/news/Googlebook-Google-verteilt-grosses-Dezemberupdate-mit-neuen-Funktionen-11549533.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Googlebook-Google-verteilt-grosses-Dezemberupdate-mit-neuen-Funktionen-11549533.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/9/4/5/googlebook-os-e3171a1d4b375b82-67e5fbdba0c99f25.jpeg\" alt=\"Ein Googlebook Laptop mit geöffneter Software, ein Smartphone und Ohrhörer auf einem Holztisch\"></a></p><p>Das Dezemberupdate für Googlebook OS bringt bessere virtuelle Desktops, SMB-Freigaben in der Dateien-App und frei belegbare Tasten.</p>",
-   "date_published": "2026-12-04T11:24:00+00:00",
-   "authors": [
-    {
-     "name": "Andreas Floemer"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d79d79c",
-   "_first_seen": "2026-12-04T11:37:22+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d79d797": {
-   "title": "iPhone 18 vs. 18e: Nutzerverwirrung im kommenden Frühjahr?",
-   "url": "https://www.heise.de/news/iPhone-18-vs-18e-Nutzerverwirrung-im-kommenden-Fruehjahr-11546933.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/iPhone-18-vs-18e-Nutzerverwirrung-im-kommenden-Fruehjahr-11546933.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/6/2/8/shutterstock_2307208793-6c87ff784c7b3e23.jpeg\" alt=\"Mensch mit iPhone-Verpackung\"></a></p><p>Im Februar oder März stehen die nächsten iPhone-Modelle an. Bei zwei Geräten streitet die Gerüchteküche darüber, welchen Ansatz Apple wählen wird.</p>",
-   "date_published": "2026-12-04T11:24:00+00:00",
-   "authors": [
-    {
-     "name": "Ben Schwan"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d79d797",
-   "_first_seen": "2026-12-04T11:37:22+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d7a172e": {
-   "title": "225.000 Personen betroffen: Riesiger Patientendatenklau in Bayern",
-   "url": "https://www.golem.de/news/225-000-personen-betroffen-riesiger-patientendatenklau-in-bayern-2612-216023.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216023-612349-612347_rc.jpg\" width=\"416\" height=\"234\" alt=\"216023-612349-612347_rc.jpg\">Ein Cyberangriff auf das Münchener Sonnen-Gesundheitszentrum betrifft fast eine Viertelmillion Menschen. Medizinische Unterlagen sind abgeflossen. (<a href=\"https://www.golem.de/specials/datenleck/\">Datenleck</a>, <a href=\"https://www.golem.de/specials/cyberwar/\">Cyberwar</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216023&amp;page=1&amp;ts=1796383202\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-04T11:22:16+00:00",
-   "authors": [
-    {
-     "name": "Marc Stöckel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d7a172e",
-   "_first_seen": "2026-12-04T11:37:22+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d7bb3e9": {
-   "title": "Ask Me Anything am 15. Dezember: Wer bestimmt unsere digitale Zukunft? Fragt Markus Beckedahl!",
-   "url": "https://www.golem.de/news/ask-me-anything-am-15-dezember-wer-bestimmt-unsere-digitale-zukunft-fragt-markus-beckedahl-2612-215974.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/215974-612115-612113_rc.jpg\" width=\"416\" height=\"234\" alt=\"215974-612115-612113_rc.jpg\">Big Tech, KI und digitale Souveränität: In unserer nächsten Live-Video-Fragerunde könnt ihr mit Markus Beckedahl über die Zukunft unserer digitalen Gesellschaft diskutieren. (<a href=\"https://www.golem.de/specials/digitalesouveraenitaet/\">Souveränität</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=215974&amp;page=1&amp;ts=1796382302\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-04T11:11:21+00:00",
-   "authors": [
-    {
-     "name": "Golem"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d7bb3e9",
-   "_first_seen": "2026-12-04T11:37:22+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d7bb3dc": {
-   "title": "Anzeige: Apple Macbook Neo günstig bei Back Market",
-   "url": "https://www.golem.de/news/anzeige-apple-macbook-neo-guenstig-bei-back-market-2612-216017.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216017-612322-612320_rc.jpg\" width=\"416\" height=\"234\" alt=\"216017-612322-612320_rc.jpg\">Das Apple Macbook Neo mit 13''-Liquid-Retina-Display und A18-Pro-Chip gibt es professionell erneuert zum Sparpreis bei Back Market. (<a href=\"https://www.golem.de/specials/macbookneo/\">Macbook Neo</a>, <a href=\"https://www.golem.de/specials/notebook/\">Notebook</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216017&amp;page=1&amp;ts=1796381702\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-04T11:11:21+00:00",
-   "authors": [
-    {
-     "name": "Antje Lüth"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d7bb3dc",
-   "_first_seen": "2026-12-04T11:37:22+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d7bb3d5": {
-   "title": "Auto: KI macht aus 32 Jahre altem Jeep ein vernetztes Fahrzeug mit Remote-Steuerung",
-   "url": "https://www.golem.de/news/auto-ki-macht-aus-32-jahre-altem-jeep-ein-vernetztes-fahrzeug-mit-remote-steuerung-2612-216018.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216018-612327-612325_rc.jpg\" width=\"416\" height=\"234\" alt=\"216018-612327-612325_rc.jpg\">Muhammad Zulali kann dank eines Mikrocontrollers, einer Menge Elektrobastelarbeit und Vibe-Coding per KI seinen alten Jeep bedienen. (<a href=\"https://www.golem.de/specials/ki/\">KI</a>, <a href=\"https://www.golem.de/specials/server/\">Server</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216018&amp;page=1&amp;ts=1796381161\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-04T11:11:21+00:00",
-   "authors": [
-    {
-     "name": "Tobias Költzsch"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d7bb3d5",
-   "_first_seen": "2026-12-04T11:37:22+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d7be590": {
-   "title": "Microsoft techie recreates 365 companion apps destined for the Redmond scrapheap",
-   "url": "https://www.theregister.com/offbeat/2026/12/04/microsoft-techie-recreates-365-companion-apps-destined-for-the-redmond-scrapheap/5314260",
-   "content_html": "Microsoft's Scott Hanselman has built unofficial, open source replacements for two Microsoft 365 companion apps the company is about to retire. The People, Calendar, and Files tools will stop working on December 16. They provided a quick way to find people in an organization, search for files, or see what was coming up on a calendar. They were handy, but also duplicated functionality elsewhere in Windows and Microsoft 365. In 2025, Microsoft announced it would be crowbarring Copilot into the experience. Less than a year later, the Windows behemoth decided that it didn't want to carry the companion apps forward and announced their retirement. Updates and fixes ended in September. Administrators were advised to stop deploying the apps and remove existing installations before December 16. The problem is that some users really liked these little applications. Hanselman, noted soda stasher and Member of Technical Staff, wrote: \"I loved the little Microsoft 365 Companion Apps, and I particularly use the little Calendar one all the time. Pin to your taskbar, one click, join Zoom or Teams meetings. I'm sad that they are being retired in a month.\" Rather than wait for retirement day, he built his own replacements. The result, which Hanselman admitted involved more than a little agentic assistance, recreates the Calendar and People tools Microsoft is about to ditch. The code is also open source and uses the MIT license. Open Calendar Companion shows upcoming events and meeting links; Open People Companion provides contact details and an organization chart. Both are read-only, with actions such as editing calendar entries opening Outlook on the web. Microsoft's axeman has been busy: the company announced last month that To Do would soon be Done. Hanselman also has form in software preservation, helping get the source code for Zork and 86-DOS 1.00 released – although these companion replacements are new projects, not rescued Microsoft code. The replacements are unofficial and unsupported by Microsoft. They depend on Outlook on the web, so changes to that service could break them. Organization policies also apply. The README warns: \"If you can't use Outlook on the web in Edge, this won't work either.\" ®",
-   "date_published": "2026-12-04T11:10:06+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=251452&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d7be590",
-   "_first_seen": "2026-12-04T11:37:22+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d64df84": {
-   "title": "heise+ | Obi Energy Tracker im Test: Stromverbrauch per App und Home Assistant auswerten",
-   "url": "https://www.heise.de/tests/Obi-Energy-Tracker-im-Test-Stromverbrauch-per-App-und-Home-Assistant-auswerten-11423481.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "content_html": "<p><a href=\"https://www.heise.de/tests/Obi-Energy-Tracker-im-Test-Stromverbrauch-per-App-und-Home-Assistant-auswerten-11423481.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/1/5/1/9/8/4/OBI-Geraete_auf_warmem_Parkett-51ef8064f5018bed.png\" alt=\"Zwei OBI Geräte stehen nebeneinander auf einem Holzboden\"></a></p><p>Kühlschrank, Router und TV knabbern auch nachts am Netto. Ein günstiger IR-Lesekopf vom Baumarkt bringt Daten und Analysen vom Stromzähler aufs Smartphone.</p>",
-   "date_published": "2026-12-04T11:04:02+00:00",
-   "authors": [
-    {
-     "name": "Sven Hansen"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d64df84",
-   "_first_seen": "2026-12-04T11:37:22+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d64df7b": {
-   "title": "Selbstreparatur: Apple liefert Ersatzteile für das iPhone Duo",
-   "url": "https://www.heise.de/news/Selbstreparatur-Apple-liefert-Ersatzteile-fuer-das-iPhone-Duo-11539867.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Selbstreparatur-Apple-liefert-Ersatzteile-fuer-das-iPhone-Duo-11539867.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/9/0/5/4/aufmacher-1795973974910-7414a3434c6caf69.png\" alt=\"Reparatur am iPhone Duo\"></a></p><p>Bastler und Selbstreparateure können nun Teile für Apples erstes Foldable bestellen. Auch ein Reparaturhandbuch liegt nun vor.</p>",
-   "date_published": "2026-12-04T11:04:02+00:00",
-   "authors": [
-    {
-     "name": "Ben Schwan"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d64df7b",
-   "_first_seen": "2026-12-04T11:37:22+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e764d76b211": {
    "title": "Bahnreisen zu Gerichtsterminen: Anwalt müssen für Bahnfahrten ausreichend Zeitpuffer einplanen",
    "url": "https://www.golem.de/news/bahnreisen-zu-gerichtsterminen-anwalt-muessen-fuer-bahnfahrten-ausreichend-zeitpuffer-einplanen-2612-216027.html",
@@ -228,198 +18,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764d76b211",
-   "_first_seen": "2026-12-04T12:46:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d770ef4": {
-   "title": "heise+ | Modernisierungsstau auflösen: Wie Asset-based Modernization Systeme bewertet",
-   "url": "https://www.heise.de/hintergrund/Modernisierungsstau-aufloesen-Wie-Asset-based-Modernization-Systeme-bewertet-11544173.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Modernisierungsstau-aufloesen-Wie-Asset-based-Modernization-Systeme-bewertet-11544173.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/1/2/4/6/AdobeStock_1765125821__1_-d152cc92295d883c.jpeg\" alt=\"Hände über einem Schreibtisch der universumsgleich 3 dimensional ist und Apps aufweist.\"></a></p><p>Effektive IT-Modernisierung erfordert ganzheitliche Ansätze, die Technologie, Organisation und Prozesse integrieren und messbaren Geschäftswert liefern.</p>",
-   "date_published": "2026-12-04T12:41:10+00:00",
-   "authors": [
-    {
-     "name": "Uwe Barthel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d770ef4",
-   "_first_seen": "2026-12-04T12:46:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d7021a1": {
-   "title": "(g+) Zentralisiertes Logging: Mit Loki und SeaweedFS Logs ressourcenschonend verwalten",
-   "url": "https://www.golem.de/news/zentralisiertes-logging-mit-loki-und-seaweedfs-logs-ressourcenschonend-verwalten-2612-216016.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216016-612318-612316_rc.jpg\" width=\"416\" height=\"234\" alt=\"216016-612318-612316_rc.jpg\">Mit Loki lassen sich Logs großer Plattformen zentral verwalten. Wir zeigen, wie der Aufbau mit SeaweedFS und Grafana gelingt. Eine Anleitung von Martin Loschwitz (<a href=\"https://www.golem.de/specials/linux/\">Linux</a>, <a href=\"https://www.golem.de/specials/posix/\">POSIX</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216016&amp;page=1&amp;ts=1796387402\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-04T12:33:32+00:00",
-   "authors": [
-    {
-     "name": "Martin Loschwitz"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d7021a1",
-   "_first_seen": "2026-12-04T12:46:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d7102c4": {
-   "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-   "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
-   "content_html": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed. \n \nOperation ShadowCloud is the moniker assigned to a cyber attack cluster that has targeted government sectors in Asia and Africa using backdoors",
-   "date_published": "2026-12-04T12:27:11+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhAUAwYTyuQ6tFeY10Yrxn72_bN7DsrrLJcTi8hIlskE3ipF1pXdp_-07O9zxs9BXS7WBIgrotcjPewdZFuf1I_qXfi1uNDUaqcf7XI1a_p9p146fhwP7S_b3vMZARZAQWjeIuCHDxIlPgZkSAmCo8-KmL1AA489-bJbXiaGh6CKMXM7iU1-sULrwO7zEA/s1600/chinese-github.png"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d7102c4",
-   "_first_seen": "2026-12-04T12:46:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d71bcbe": {
-   "title": "Qwen4 öffnet sich: Alibaba veröffentlicht Modell mit offenen Gewichten",
-   "url": "https://www.heise.de/news/Qwen4-oeffnet-sich-Alibaba-veroeffentlicht-Modell-mit-offenen-Gewichten-11549647.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Qwen4-oeffnet-sich-Alibaba-veroeffentlicht-Modell-mit-offenen-Gewichten-11549647.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/0/0/2/chinese-chatbot-21ffa6f71e81abeb.png\" alt=\"Roboter mit chineischer Flagge\"></a></p><p>Das erste Modell der Qwen4-Serie mit offenen Gewichten nutzt Mixture of Experts und ein anpassbares Reasoning, das standardmäßig viele Token verbraucht.</p>",
-   "date_published": "2026-12-04T12:22:00+00:00",
-   "authors": [
-    {
-     "name": "Dr. Christian Winkler"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d71bcbe",
-   "_first_seen": "2026-12-04T12:46:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d731187": {
-   "title": "KI bei Apple: FileMaker mit Coding-Agenten, Online-Laden mit Agenten-Shopping",
-   "url": "https://www.heise.de/news/KI-bei-Apple-FileMaker-mit-Coding-Agenten-Online-Laden-mit-Agenten-Shopping-11547053.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/KI-bei-Apple-FileMaker-mit-Coding-Agenten-Online-Laden-mit-Agenten-Shopping-11547053.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/6/8/8/DocZet_a_roboter_surrounded_by_speech_bubbles_022169d6-a311-4a93-b14a-44b5ee161b23-4751dfa30530ccc8.png\" alt=\"Roboter umrundet von Sprechblasen\"></a></p><p>Auch bei Apple ist der Hype um agentische KI ausgebrochen. Erste Umsetzungen gibt es in Filemaker, im E-Commerce-Sektor sucht Apple noch Experten.</p>",
-   "date_published": "2026-12-04T12:12:33+00:00",
-   "authors": [
-    {
-     "name": "Ben Schwan"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d731187",
-   "_first_seen": "2026-12-04T12:46:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d731183": {
-   "title": "Zimbra: Kritische Lücke bleibt offen, Nginx-Lücken mit Update geschlossen",
-   "url": "https://www.heise.de/news/Zimbra-Update-stopft-Nginx-Sicherheitslecks-laesst-kritische-Luecke-offen-11549549.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Zimbra-Update-stopft-Nginx-Sicherheitslecks-laesst-kritische-Luecke-offen-11549549.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/9/5/3/shutterstock_1458873818-67aee12ac5f12202.jpeg\" alt=\"Hände tippen auf einer Laptop-Tastatur, überlagert mit Symbolen für Personen und E-Mail.\"></a></p><p>In der Zimbra Collaboration Suite klaffen teils kritische Sicherheitslücken. Ein Update schließt zumindest Nginx-Schwachstellen.</p>",
-   "date_published": "2026-12-04T12:12:33+00:00",
-   "authors": [
-    {
-     "name": "Dirk Knop"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d731183",
-   "_first_seen": "2026-12-04T12:46:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d731181": {
-   "title": "SSDs: Chinas YMTC arbeitet am stärksten gegen den Speichermangel",
-   "url": "https://www.heise.de/news/Speicher-fuer-SSDs-Flash-Hersteller-setzen-erstmals-100-Milliarden-US-Dollar-um-11549565.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Speicher-fuer-SSDs-Flash-Hersteller-setzen-erstmals-100-Milliarden-US-Dollar-um-11549565.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/9/6/1/shutterstock_1965137614-7e232482cc75d2b4.jpeg\" alt=\"Nahaufnahme einer SSD auf dunklem Untergrund mit Spiegelung.\"></a></p><p>Gut für Samsung, SK Hynix &amp; Co., schlecht für Endkunden: Preiserhöhungen sorgen für Rekordumsätze mit NAND-Flash-Speicher.</p>",
-   "date_published": "2026-12-04T12:12:33+00:00",
-   "authors": [
-    {
-     "name": "Mark Mantel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d731181",
-   "_first_seen": "2026-12-04T12:46:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d7c656a": {
-   "title": "Detecting Police Cars Using Wi-Fi and Bluetooth",
-   "url": "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
-   "content_html": "<p>SØPHIA is an Android app that <a href=\"https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth\">detects</a> undercover police cars by their electromagnetic broadcasting:</p> \n<blockquote><p>More details from the dev:</p> \n<p>“SØPHIA observes wireless information available to your phone. Some drones, cameras, vehicles, and other equipment may be observable when they emit supported signals within range. Not every device broadcasts a detectable signal.”</p> \n<p>“A signal or manufacturer match is context, not proof of who owns a device or what it’s being used for. SØPHIA does not read private messages or pinpoint a transmitter’s location.?</p> \n<p>For spotting police cars, this could be a great companion to a radar detector. A modern police car is loaded with electronics: body cams, dash cams, in-car routers, laptops, fleet telematics, and all the docks and gateways that tie it together. Plenty of that gear is constantly announcing itself over Bluetooth and Wi-Fi so it can pair with everything else. An unmarked Charger can look like any other Charger, but it can’t easily hide that it’s broadcasting like a rolling IT closet.</p></blockquote>",
-   "date_published": "2026-12-04T12:03:40+00:00",
-   "authors": [
-    {
-     "name": "Bruce Schneier"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d7c656a",
-   "_first_seen": "2026-12-04T12:46:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d7c9ea7": {
-   "title": "DoorDash User Information Compromised in AI-Assisted Attack",
-   "url": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2025/11/Doordash.jpeg\" alt=\"Doordash.jpeg\"></p><p>The attackers accessed names, email addresses, phone numbers, and delivery locations.</p> \n<p>The post <a href=\"https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/\">DoorDash User Information Compromised in AI-Assisted Attack</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-04T12:02:16+00:00",
-   "authors": [
-    {
-     "name": "Ionut Arghire"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d7c9ea7",
-   "_first_seen": "2026-12-04T12:46:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d7d2e29": {
-   "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-   "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
-   "content_html": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. \n \nThe company says it will stop sending prompts like these. It described the responses on Wednesday as a security countermeasure against suspected automated abuse. \n \nIts",
-   "date_published": "2026-12-04T11:58:14+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhLK_HY32yFzqhiGmMeKoXuozXiOaPNrOX0V3mKLZYGr4TCFJbY570jXejqSsVByALf0cLeUs3ihER-ZpBLlSNBCrJRCFbTpOlWWH_ZdOuGZlagJCwjmRu4VExHFB-cGMTGTctcHG0D9Vz_YlVZ_YZ627r5nVR6_Xavf129GUfeQ3F8Utbil1qEPr1ce7g/s1600/alibaba-prompt.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d7d2e29",
-   "_first_seen": "2026-12-04T12:46:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d7d2e03": {
-   "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
-   "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
-   "content_html": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down. \n \nThe opposite happened. Researchers tracking the framework counted every publicly exposed ARTEX console in Validin crawl",
-   "date_published": "2026-12-04T11:58:14+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1lhzM9gvAcqTP2VDEeMEavw4YIyevSCWgMsZXCPtHvQuusE_PuootsjsZD48hi1Ribh1612M50OlRLXxPMZfFgjo9DQhkKUQXa7TQ9lZFuBLe5AC9n8yTeTJB98Bu_cap2ks_WWC9TODtv1OtZXZwD-BD39uzkPgKumOvrCTErYt_T2vrNJggsBPZ75s/s1600/MAIN.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d7d2e03",
-   "_first_seen": "2026-12-04T12:46:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d7e0ba6": {
-   "title": "Acquia Data Breach Puts Customer Credentials at Risk",
-   "url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2025/11/website-system-security-hacked.jpeg\" alt=\"website-system-security-hacked.jpeg\"></p><p>The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines.</p> \n<p>The post <a href=\"https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/\">Acquia Data Breach Puts Customer Credentials at Risk</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-04T11:51:28+00:00",
-   "authors": [
-    {
-     "name": "Ionut Arghire"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d7e0ba6",
-   "_first_seen": "2026-12-04T12:46:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d7e2685": {
-   "title": "Project Gutenberg stuck offline after vandal turns book pages into smut link farm",
-   "url": "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326",
-   "content_html": "Project Gutenberg has been offline for more than two weeks after an intruder used credentials belonging to its late CEO to pepper popular book pages with links to porn sites. Founded in 1971, Project Gutenberg is the oldest digital library and offers tens of thousands of free ebooks, the vast majority of which are works whose US copyrights have expired. Its collection is available without registration or payment. Eric Hellman, executive director of the Project Gutenberg Literary Archive Foundation, told The Register that the incident occurred on November 15 and was discovered by a staffer a few hours later. Hellman confirmed that internal systems had been compromised but reported no data theft, deletion, or encryption. It's not yet clear how the miscreant got hold of the credentials or how many book pages they managed to deface. Perhaps the most frustrating chapter in this particular tale is that Project Gutenberg says it could have been back online a fortnight ago. Hellman told us the website was ready to return three days after the incident, but the Information Security Office at the University of North Carolina, which hosts the website, has yet to sign off on its return. \"The website has not been turned on because the Information Security Office at the University of North Carolina, a unit of which hosts our website, has apparently not had time to review our security checklist,\" Hellman told The Register. \"I'm sure they have bigger fish to fry.\" We've asked the university what's taking so long and will update this story if we hear back. In an update posted to Facebook over the weekend, Project Gutenberg assured readers that its books would be available to search, read, and download as usual once its web servers were back online. Some of the project's internal tools, including those used to administer its catalog, upload new books, and handle copyright clearance, will take a little longer to return. Its internal book-building tool is already back in action. As for who was responsible, Hellman offered a two-word assessment: \"Claude kiddies.\" In the meantime, anyone hoping to get stuck into a bit of Dickens will have to wait for the university's security team to finish its reading. ®",
-   "date_published": "2026-12-04T11:50:39+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=229795&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d7e2685",
    "_first_seen": "2026-12-04T12:46:19+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e764d8cec59": {
@@ -9834,6 +9432,473 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764221a064",
    "_first_seen": "2026-12-09T11:02:43+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76424cd0de": {
+   "title": "Anzeige: Raclette oder Fondue? Mit diesem Kombigerät geht beides!",
+   "url": "https://www.golem.de/news/anzeige-raclette-oder-fondue-mit-diesem-kombigeraet-geht-beides-2612-216183.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216183-613105-613103_rc.jpg\" width=\"416\" height=\"234\" alt=\"216183-613105-613103_rc.jpg\">Raclette und Fondue gelten als Klassiker für die Feiertage. Ein Kombigerät erspart die Entscheidung und bereitet beides gleichzeitig zu. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216183&amp;page=1&amp;ts=1796819881\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-09T12:41:27+00:00",
+   "authors": [
+    {
+     "name": "Antje Lüth"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76424cd0de",
+   "_first_seen": "2026-12-09T12:42:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76424cd494": {
+   "title": "This elevator is headed for a kernel panic",
+   "url": "https://www.theregister.com/offbeat/2026/12/09/this-elevator-is-headed-for-a-kernel-panic/5315064",
+   "content_html": "We all know the feeling. You're standing in an elevator. The lights flicker. An ominous grinding noise comes from somewhere. One option is to panic. Or, in the case of this Raspberry Pi, to have a kernel panic. Windows has its blue screen of death; Linux and other Unix-like operating systems have the kernel panic. A hardware fault, buggy driver, or other serious problem can leave the OS unable to continue, so it stops. Spotted by eagle-eyed Register reader Jon in a hotel in London Docklands, the Raspberry Pi-based digital signage in the elevator has had a bit of a whoopsie instead of showing what we expect: advertisements or floor information for the building. The sight did little for Jon's confidence: \"I was somewhat uneasy getting in a lift at a fairly nice hotel in the London Docklands to see the lift was having a kernel panic. \"Fortunately on closer inspection it was a built-in advertising screen rather than the lift controls themselves. I hope nobody's been silly enough to use a Pi for that quite just yet... Anyway looks like the SD card wear finally peaked and the filesystem went on Christmas vacation without telling the init process.\" We'd rather diagnose a kernel panic than sit through another hotel advert. The restaurant? No thanks. The spa? Not for us. Repeated storage errors followed by a fatal crash? Now you're talking. If, as our reader suspects, the problem lies in the SD card, then we might also be seeing firsthand the result of the memory and storage crisis. SD card prices have surged over the last year, and the Raspberry Pi 4 is no longer the bargain it once was as supply constraints bite. Replacing faulty kit might have therefore become more expensive, but if one consequence is learning a bit more about the Raspberry Pi boot process, who are we to complain? There are certainly far worse things to do during an elevator ride. ®",
+   "date_published": "2026-12-09T12:41:22+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5315068&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76424cd494",
+   "_first_seen": "2026-12-09T12:42:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76424cd485": {
+   "title": "UK plans new powers to keep suspected hackers on a tight leash",
+   "url": "https://www.theregister.com/security/2026/12/09/uk-plans-new-powers-to-keep-suspected-hackers-on-a-tight-leash/5315534",
+   "content_html": "The UK government plans to introduce cyber risk orders (CROs) that would restrict activities of suspected hackers while they are under investigation, aiming to prevent further criminal offending. The CROs, initially teased in the King's Speech earlier this year, were confirmed on Wednesday as part of multiple proposed Computer Misuse Act (CMA) reforms outlined in the UK's new National Cyber Action Plan. The government pitched the plan as a first-of-its-kind centralized guide for key cybersecurity advice and tools. Paul Foster, head of the National Crime Agency's National Cyber Crime Unit, said in July that such orders could have helped officers investigating the Transport for London attackers restrict their activities and prevent further offenses. He likened them to the existing sexual risk orders, which in the UK can be slapped on suspected sex offenders, imposing restrictions on various activities, including internet and device use, visiting specific locations, overseas travel, and more. Foster said existing powers leave gaps: serious crime prevention orders cannot be imposed on under-18s, and some CMA offenses do not meet the serious-crime criteria. One of the TfL attackers, Thala Jubair, was previously investigated for his role in the cybercrime group Lapsus$. Under the age of 18 at the time, he was handed an 18-month youth rehabilitation order, which included a ban on using a VPN, but he quickly began reoffending. Fellow Lapsus$ member Arion Kurtaj, who last month pleaded guilty to hacking Rockstar Games and leaking footage of flagship title Grand Theft Auto VI years before its release, is another young cybercriminal known for reoffending. After he was placed under police protection at a hotel for breaching bail conditions related to different offenses, he infamously broke into Rockstar Games' systems from that hotel using an Amazon Fire Stick connected to a Bluetooth keyboard and mouse. Additionally, CROs could have enabled an earlier arrest of Owen Flowers, the other convicted TfL attacker, based on intelligence provided to the UK by Australia and the US, Foster said. Others, however, are less convinced that CROs will have the desired effect. Jake Moore, global cybersecurity advisor at ESET and former computer forensics expert at Dorset Police, likened CROs to antisocial behavior orders (ASBOs), antiquated measures to prevent people from harassing, distressing, or alarming communities. \"It's highly unlikely cyber risk orders will deter serious hackers,\" he said. \"We've seen with ASBOs that repeat offenses continue, especially for young people. \"We need to solve the problem at the root and that means making it harder for cybercriminals to breach our businesses and offering more opportunities in the UK for people with an interest in technology and security. Let's recruit them to be part of our future cyber defences instead.\" The full details about how CROs will work are set to be revealed later today when security minister Dan Jarvis officially unveils the National Cyber Action Plan at an event in London. The introduction of CROs will form part of the wider and long-awaited reforms to the CMA. In the full National Cyber Action Plan document published today, the government committed to increasing sentences for certain types of cyber offenses and expanding data retention powers for law enforcement. The proposed reforms also include a statutory defense for legitimate security research, addressing the risk of prosecution for activities that would otherwise breach the CMA. Introducing a protection for researchers like this was one of the core tenets of CMA reform, and Jarvis committed to exploring it in December 2025. The reforms are expected to be delivered as part of a National Security Bill, which will enter Parliament next year. The broader plan brings together key pieces of government guidance on cybersecurity matters, and encompasses previously announced measures including the ban on ransom payments made by public sector and critical national infrastructure organizations, which was announced last week. Jarvis is expected to say at the launch event that the plan's publication comes \"at a time of national reckoning,\" a reference to the recent spate of AI-assisted cyberattacks across the globe, including the one that affected the UK's Department for Work and Pensions. \"AI is exposing chronic vulnerabilities that have existed for far too long,\" Jarvis will say. \"Those vulnerabilities are not fixed through greater guardrails on AI alone. \"They are fixed through driving up our collective cyber standards, across government and industry, to make us a much harder target for those who seek to do us harm.\" The plan also includes the UK's Cyber Shield, an agentic cyber defense capability expected to roll out over the course of five years. The government has earmarked an initial £60 million for this project, the remit of which, as outlined by the NCSC in July, is to develop cyber defense solutions that \"scale and execute at the pace we need.\" The plan also announces funding for a new AI Cyber Security Centre of Excellence based in Manchester, which will develop national expertise on AI cyber threats, alongside £2.5 billion over four years for the Ministry of Defence's cyber capabilities. The government states in the plan that it will \"take a more assertive posture against malicious cyber actors,\" imposing \"meaningful costs against state and non-state actors who threaten the UK in cyberspace.\" It vowed to strengthen and scale up the UK's offensive cyber capacity, led by the UK's largely secretive offensive security unit, the National Cyber Force (NCF). Created in 2020 as a successor to the National Offensive Cyber Programme, the NCF is responsible for carrying out offensive cyber operations against targets overseas, including those that disrupt and destroy adversarial data and systems. The NCF will receive part of this new £2.5 billion funding, to be delivered over four years. So too will the Defence Cyber and Electromagnetic Force, which combines military capabilities to counter threats across the electromagnetic spectrum. The Defence Cyber and Electromagnetic Force sits within Cyber and Specialist Operations Command (CSOC), while the NCF's commander reports jointly to CSOC's commander and the director of GCHQ. Other measures include shaping international norms around the responsible use of cyber power. The NCF published a document in 2023, Responsible Cyber Power in Practice, that explains how the UK conducts itself in offensive operations, in line with international law and ethical guardrails. Going further, the UK will deliver the Pall Mall Process Industry Guidelines, which center around the irresponsible use of spyware, and push for increased adoption of the Pall Mall Process Code of Practice for States. ®",
+   "date_published": "2026-12-09T12:41:22+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5265729&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76424cd485",
+   "_first_seen": "2026-12-09T12:42:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76424dd9c2": {
+   "title": "EU-Gericht bestätigt Verbot gezielter Werbung auf Facebook und Instagram",
+   "url": "https://www.heise.de/news/EU-Gericht-bestaetigt-Verbot-gezielter-Werbung-auf-Facebook-und-Instagram-11554753.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/EU-Gericht-bestaetigt-Verbot-gezielter-Werbung-auf-Facebook-und-Instagram-11554753.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/6/0/3/shutterstock_1431125372-fe3cd8f4503bfd13.jpeg\" alt=\"Zwei Smartphones mit Instagram- und Facebook-Schriftzug\"></a></p><p>Das Gericht der EU hat Metas Klage gegen einen Dringlichkeitsbeschluss der EU-Datenschützer abgewiesen und stärkt so Eingriffe der Aufsichtsbehörden.</p>",
+   "date_published": "2026-12-09T12:33:57+00:00",
+   "authors": [
+    {
+     "name": "Stefan Krempl"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76424dd9c2",
+   "_first_seen": "2026-12-09T12:42:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76424dd9c0": {
+   "title": "Claude entdeckt nach fünf Stunden einen Himmelskörper am Rand des Sonnensystems",
+   "url": "https://www.heise.de/news/Anthropic-KI-sucht-Planet-9-und-findet-stattdessen-einen-neuen-Zwergplaneten-11554089.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Anthropic-KI-sucht-Planet-9-und-findet-stattdessen-einen-neuen-Zwergplaneten-11554089.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/2/6/9/65040097c167a95bbee8c126debe898ffd59cbc6-b16eec2625be2012.jpeg\" alt=\"Astronomie-Grafik mit Teleskopaufnahmen verschiedener Jahre und Bahnbeschreibung.\"></a></p><p>Um eine neue KI von Anthropic zu testen, hat ein Doktorand sie nach dem neunten Planeten suchen lassen. Den hat sie zwar nicht entdeckt, aber etwas anderes.</p>",
+   "date_published": "2026-12-09T12:33:57+00:00",
+   "authors": [
+    {
+     "name": "Martin Holland"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76424dd9c0",
+   "_first_seen": "2026-12-09T12:42:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76424e3b15": {
+   "title": "(g+) Softwareentwicklung: KI-Code ist schnell geschrieben, aber nicht schnell geprüft",
+   "url": "https://www.golem.de/news/softwareentwicklung-ki-code-ist-schnell-geschrieben-aber-nicht-schnell-geprueft-2612-216174.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216174-613065-613063_rc.jpg\" width=\"416\" height=\"234\" alt=\"216174-613065-613063_rc.jpg\"> Wer beim Programmieren Zeit spart, kann sie bei der Fehlersuche wieder verlieren. Was aktuelle Studien Entwicklern über die Qualität von KI-Code verraten. Eine Analyse von Klaus Manhart (<a href=\"https://www.golem.de/specials/softwareentwicklung/\">Softwareentwicklung</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216174&amp;page=1&amp;ts=1796819402\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-09T12:31:12+00:00",
+   "authors": [
+    {
+     "name": "Klaus Manhart"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76424e3b15",
+   "_first_seen": "2026-12-09T12:42:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764248bf45": {
+   "title": "Festplatten der Zukunft: KI beschleunigt Materialsuche für Speicherschichten",
+   "url": "https://www.heise.de/news/Festplatten-der-Zukunft-KI-beschleunigt-Materialsuche-fuer-Speicherschichten-11554735.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Festplatten-der-Zukunft-KI-beschleunigt-Materialsuche-fuer-Speicherschichten-11554735.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/5/9/4/Harddrive-668efd306f34c143.jpeg\" alt=\"Blick in das Innere einer Festplatte mit Lesekopf und rotierender Scheibe\"></a></p><p>Die generierten Datenmengen steigen an, aber die Optimierung der Speicherdichte gestaltet sich schwierig. Haben japanische Forscher jetzt eine Lösung gefunden?</p>",
+   "date_published": "2026-12-09T12:12:58+00:00",
+   "authors": [
+    {
+     "name": "Noëlle Bölling"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764248bf45",
+   "_first_seen": "2026-12-09T12:42:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764248bf43": {
+   "title": "Lokale Sicherung: Audible streicht Download-Funktion",
+   "url": "https://www.heise.de/news/Audible-Hoerbuecher-lassen-sich-nicht-mehr-per-Website-herunterladen-11554597.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Audible-Hoerbuecher-lassen-sich-nicht-mehr-per-Website-herunterladen-11554597.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/5/2/4/shutterstock_1136293778-e97ac76278634158.jpeg\" alt=\"Eine liegende Person nutzt ein Smartphone und trägt Kopfhörer.\"></a></p><p>Gekaufte Hörbücher lassen sich bei Audible in Deutschland nicht mehr über die Website herunterladen. Am PC bleibt offiziell nur die Windows-App AudibleSync.</p>",
+   "date_published": "2026-12-09T12:12:58+00:00",
+   "authors": [
+    {
+     "name": "Daniel Herbig"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764248bf43",
+   "_first_seen": "2026-12-09T12:42:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764248d3d1": {
+   "title": "AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity",
+   "url": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
+   "content_html": "<p><em>This essay originally appeared in <a href=\"https://www.theguardian.com/commentisfree/2026/dec/08/ai-cryptography-digital-security\">The Guardian</a>.</em></p> \n<p>It’s been a crazy week for cryptography and AI.</p> \n<p>For those who aren’t following the details, cryptography is the complex mathematics of modern secret codes. It’s what lets us do email, banking and other transactions knowing our messages won’t be intercepted in transit.</p> \n<p>Getting that math right underpins pretty much all of computer security, which affects every aspect of our digital lives. And the same AI systems that have been producing fundamental advances in mathematics have suddenly gotten really good at breaking cryptographic algorithms: cryptanalysis. They’ve done it at least twice in the last week.</p> \n<p>This sounds alarming, but—as a cryptographer—I want you to know that it’s not. Cryptanalytic advances happen all the time, and cryptographers design algorithms anticipating that computers will get faster and that cryptanalysis will get better, and that exceptionally clever people will spend considerable portions of their lives trying to break them.</p> \n<p>We welcome that, even from AI. Every improvement in cryptanalysis informs how we design the next generation of cryptographic systems. AI is increasing the pace. In response, we need to increase the pace with which we deploy these advances. We know what to do; actually doing it is what’s hard.</p> \n<p>Cryptographers are a careful bunch. We overengineer our algorithms. And by this, I mean we regularly say things like: “It’ll take four times the age of the universe” for an attacker to reverse this financial transaction. Or: “It requires more atoms than there are in the universe” to build a computer that makes an attack feasible. I’m not exaggerating; these are real safety margins.</p> \n<p>When cryptographers talk about something being broken, we have a rather peculiar definition of the word. It sounds bad, but to us, it’s not. When someone discovers an attack that, say, requires a computer that’s only the size of the planet and takes one-tenth the age of the universe, we consider that a significant cryptographic break. It’s not enabling anyone to read your emails, empty your bank account, or impersonate you on WhatsApp, but it means the mathematics have moved forward—and we use that knowledge to improve the next algorithms we design.</p> \n<p>An example is Anthropic’s recent cryptanalytic <a href=\"https://x.com/AnthropicAI/status/2127538548119339339\">result</a> against a lattice-based algorithm.</p> \n<p>Lattice algorithms aren’t new, but they have resurged in the last decade because we’re trying to design algorithms that are secure against a still nonexistent quantum computer. Anthropic’s theoretical attack requires a computer we don’t know how to build, at a size that would be impossible to build—and is slower than existing attacks. Even so, it advances the science, meaning cryptographers can design better algorithms in the future.</p> \n<p>Another reason we err on the side of caution is that we always assume that someone else got there first. Cryptography is inherently adversarial, with much of it happening in secret. When academics discover a new attack, we have no way of knowing that it hasn’t already been discovered by NSA mathematicians, or their counterparts in Russia, China or another secret spy organization around the world.</p> \n<p>That may be the case with a new AI-discovered attack against elliptic-curve algorithms.</p> \n<p>These algorithms are in wide usage, and underpin the security of things such as internet communications and blockchains. We <a href=\"https://gizmodo.com/here-are-the-best-guesses-about-the-undisclosed-encryption-flaws-found-by-anthropic-and-openai-2000849470\">don’t know</a> the details of what the AI discovered, but there’s <a href=\"https://www.linkedin.com/feed/update/urn:li:activity:7534562438206275584/\">evidence</a> that the NSA knew about this type of attack a decade ago. And that the attack isn’t practical enough to subvert any real-world security—yet. Still, it’s why many applications use encryption whose keys are larger than the ones the NSA is sounding the alarm about.</p> \n<p>Any new mathematics of attack also becomes a mathematics of defense. Cryptographers are constantly learning from breakthroughs in cryptanalysis to improve algorithm design. AI-fueled discoveries can help us design new cryptography. Or maybe AI systems will develop new algorithms with our help.</p> \n<p>This is what excites me the most about AI-assisted advances in cryptography—we’re going to learn a lot.</p> \n<p>Right now, it’s impossible to prove mathematically that an algorithm is secure. All we can say is: “A lot of really smart people have tried, over a long period of time, and none of us can break it.” This is why we prefer older and public—well-studied—algorithms over something new or secret. And another reason why AIs in this space will help security in the long run.</p> \n<p>Because cryptographers are so careful, the math is almost never the weakest part of any system. We’re much better at designing secure cryptographic algorithms than we are at writing secure software, or building secure networks, or convincing people to behave securely. AI’s advances in hacking are much more dangerous to real-world security than its advances in cryptanalysis.</p> \n<p>Sometimes, though, we still have to update our systems with new cryptography. This also isn’t new; the cryptographic community has done it repeatedly in previous decades with new cryptographic algorithms.</p> \n<p>The DES algorithm from the 1970s was replaced with algorithms such as Idea in the 1990s and then AES in the 2000s. We updated our hash functions over the decades, from MD4 to MD5 to SHA, SHA-1, and SHA-256. We increased the parameter sizes of our public-key algorithms such as RSA and Diffie-Hellman, and also elliptic-curve systems. We have post-quantum cryptography standards: algorithms we believe are secure against a quantum computer, something that only exists today as a toy prototype in a few research labs.</p> \n<p>Because we prioritize caution, we like to make these transitions before it’s a crisis.</p> \n<p>We’re not great at it. Cryptography is embedded deep into the systems we use every day. It’s in our phones and computers. It secures interbank transfer systems and consumer purchasing. It protects everything. When we had to switch hash functions from MD5 to SHA in the late 1990s, it took companies like Microsoft a decade to do it.</p> \n<p>That isn’t going to cut it any more. It’s heartening to see both Google and Mozilla <a href=\"https://www.reuters.com/technology/google-mozilla-move-ditch-widely-used-cryptographic-standard-after-nsa-warning-2026-12-05/\">announce</a> that they are updating their algorithms quickly.</p> \n<p><a href=\"https://cybernews.com/ai-news/openai-anthropic-encryption-research/\">Pauses</a> on cryptoanalytic research by the frontier AI companies are not a solution. Smaller, open-source models are just a few months behind the state of the art. A few days ago, MiniMax, an AI lab based in Shanghai that makes its models free for anyone to download and use, released a <a href=\"https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf\">report</a> describing several new AI-discovered cryptanalytic attacks. If there is new math to be discovered by AI, it will be—and soon.</p> \n<p>What cryptographic researchers have been agitating for for decades is crypto agility: the ability to update our cryptographic algorithms as easily as we patch our computers.</p> \n<p>This is not a cryptography problem; it’s an infrastructure problem. Fixing it all is hard, but it’s something we need to get better at as the pace of cryptographic breakthrough increases. And it’s something that will help secure our systems, whether those breakthroughs are due to a quantum computer, an AI, or a brilliant graduate student",
+   "date_published": "2026-12-09T12:12:26+00:00",
+   "authors": [
+    {
+     "name": "Bruce Schneier"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764248d3d1",
+   "_first_seen": "2026-12-09T12:42:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76424925e6": {
+   "title": "Sicherheitsupdates für Router: OpenWRT schränkt Security-Support ein",
+   "url": "https://www.golem.de/news/sicherheitsupdates-fuer-router-openwrt-schraenkt-security-support-ein-2612-216182.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216182-613100-613098_rc.jpg\" width=\"416\" height=\"234\" alt=\"216182-613100-613098_rc.jpg\">Bei Routern mit OpenWRT bleibt nur noch wenig Zeit für den Wechsel auf neue Releases. Der Support für ältere Versionen soll künftig immer sofort enden. (<a href=\"https://www.golem.de/specials/openwrt/\">OpenWRT</a>, <a href=\"https://www.golem.de/specials/firmware/\">Firmware</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216182&amp;page=1&amp;ts=1796818082\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-09T12:10:08+00:00",
+   "authors": [
+    {
+     "name": "Marc Stöckel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76424925e6",
+   "_first_seen": "2026-12-09T12:42:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642499523": {
+   "title": "Microsoft resolves SQL Server issues caused by Windows updates",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/09/Windows-headpic.jpg\" alt=\"Windows-headpic.jpg\"></p>Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]",
+   "date_published": "2026-12-09T12:07:06+00:00",
+   "authors": [
+    {
+     "name": "Sergiu Gatlan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642499523",
+   "_first_seen": "2026-12-09T12:42:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76424ab37a": {
+   "title": "WIzards of the Coast: Magic the Gathering bekommt Star-Wars-Karten",
+   "url": "https://www.golem.de/news/wizards-of-the-coast-magic-the-gathering-bekommt-star-wars-karten-2612-216180.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216180-613091-613089_rc.jpg\" width=\"416\" height=\"234\" alt=\"216180-613091-613089_rc.jpg\">Erst Star Trek, nun Star Wars: Magic the Gathering ist schnell dabei, wenn es um Lizenzen mit populären Marken geht. (<a href=\"https://www.golem.de/specials/star-wars/\">Star Wars</a>, <a href=\"https://www.golem.de/specials/disney/\">Disney</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216180&amp;page=1&amp;ts=1796817121\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-09T11:59:17+00:00",
+   "authors": [
+    {
+     "name": "Oliver Nickel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76424ab37a",
+   "_first_seen": "2026-12-09T12:42:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76424ba9b8": {
+   "title": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
+   "url": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2024/04/Vulnerability-Databases.jpg\" alt=\"Vulnerability-Databases.jpg\"></p><p>Tracked as CVE-2026-142748, the security defect could allow unauthenticated attackers to execute code remotely.</p> \n<p>The post <a href=\"https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/\">Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-09T11:52:28+00:00",
+   "authors": [
+    {
+     "name": "Ionut Arghire"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76424ba9b8",
+   "_first_seen": "2026-12-09T12:42:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76424bb93f": {
+   "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
+   "url": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+   "content_html": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between discovery and exploitation narrows to three days or less, that mismatch shows why security teams need greater validation capabilities and continual",
+   "date_published": "2026-12-09T11:52:05+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhQRxRqvETkLk5RdYeVQAySzpiv4gKKNQPGYgtTZ4A4Yg1QfksbeISaCIlIQjMLTNsUtVDGEqpcTbcX3C_rmD9eEIilp0n7wPgozlKKbODmOXVJsx-IgzXVSsnqXUymOLxogv1ZkxMiR-twTBoi-wURRIGsSZk3br1L5kkMRJS9plVmVyV6T1OXHBVfuUg/s1600/breach.png"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76424bb93f",
+   "_first_seen": "2026-12-09T12:42:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76424bb922": {
+   "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+   "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+   "content_html": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. \n \nThe vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execution affecting Microsoft Internet Information Services (IIS) servers that have ASP.NET enabled. .NET 5+ and .NET Core",
+   "date_published": "2026-12-09T11:52:05+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgde0a8wYbVxv2usSkFMfZE7UvStXoedDnMZBZ-p_8V4gC3Cme_W2LagGhGgZ0Z5LfHpGRoHxh9Su7lW98tfGRslbnhY7sIuPj3lAIegBFbj5t7jX4UU62oIDoarLVb1fiPEDzqcwwj_AKYs_otF48qU-lqVb9wMS7_SqWdtJops0gWAH1eeDcQ_ADh-ypT/s1600/nemesiis.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76424bb922",
+   "_first_seen": "2026-12-09T12:42:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76424bb914": {
+   "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+   "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+   "content_html": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts. \n \n\"The attackers did not modify plugin source code on WordPress.org. Instead, the threat actors poisoned the remote notification feeds",
+   "date_published": "2026-12-09T11:52:05+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZshEfPyxHN4-MxlQJ7qpYTO-GL9oKzciSCLRCP88-inlqO_3pNsi3FhRpSg763k7dFA9SFN94yzaSxv9pGeDTS8WlNWl-j1BY2NFHZ0rT5zRiQ3hxOsRCBCJ-rVKOUVYGKwSKM7lBH4Y8xLjxlFdWjJnCThEipPj34KjWZ0rAsWF2YCRAiWHtSIuIueY/s1600/wp-admin.png"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76424bb914",
+   "_first_seen": "2026-12-09T12:42:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76423505fd": {
+   "title": "Chrome, Firefox Updates Patch 387 Vulnerabilities",
+   "url": "https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2025/01/Chrome-Firefox.jpeg\" alt=\"Chrome-Firefox.jpeg\"></p><p>The browser updates resolve nearly 170 critical and high-severity flaws. None of them have been exploited in the wild.</p> \n<p>The post <a href=\"https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/\">Chrome, Firefox Updates Patch 387 Vulnerabilities</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-09T11:42:16+00:00",
+   "authors": [
+    {
+     "name": "Ionut Arghire"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76423505fd",
+   "_first_seen": "2026-12-09T12:42:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764235925d": {
+   "title": "Webbrowser: 273 Sicherheitslücken in Google Chrome entdeckt",
+   "url": "https://www.golem.de/news/webbrowser-273-sicherheitsluecken-in-google-chrome-entdeckt-2612-216177.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216177-613081-613079_rc.jpg\" width=\"416\" height=\"234\" alt=\"216177-613081-613079_rc.jpg\"> Google hat ein wichtiges Chrome-Update veröffentlicht. Es schließt zahlreiche Sicherheitslücken in wichtigen Komponenten des Webbrowsers. (<a href=\"https://www.golem.de/specials/sicherheitsluecke/\">Sicherheitslücke</a>, <a href=\"https://www.golem.de/specials/google/\">Google</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216177&amp;page=1&amp;ts=1796816041\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-09T11:38:14+00:00",
+   "authors": [
+    {
+     "name": "Marc Stöckel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764235925d",
+   "_first_seen": "2026-12-09T12:42:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642359252": {
+   "title": "Anzeige: Amazon-Bestseller: Sonoff Zigbee Dongle Max mit PoE für Home Assistant für nur noch 33 Euro",
+   "url": "https://www.golem.de/news/anzeige-amazon-bestseller-sonoff-zigbee-dongle-max-mit-poe-fuer-home-assistant-fuer-nur-noch-33-euro-2612-216178.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216178-613086-613084_rc.jpg\" width=\"416\" height=\"234\" alt=\"216178-613086-613084_rc.jpg\">Der Sonoff Dongle Max funkt Zigbee und Thread, hängt per PoE, WLAN oder USB am Netz und ist als Bestseller befristet günstiger zu haben. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>, <a href=\"https://www.golem.de/specials/smarthome/\">Smart Home</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216178&amp;page=1&amp;ts=1796815922\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-09T11:38:14+00:00",
+   "authors": [
+    {
+     "name": "Boris Connemann"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642359252",
+   "_first_seen": "2026-12-09T12:42:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76423678fe": {
+   "title": "Bitkom-Umfrage: Smartphonenutzung bei 6- bis 9-Jährigen stark rückläufig",
+   "url": "https://www.heise.de/news/Bitkom-Umfrage-Smartphonenutzung-bei-6-bis-9-Jaehrigen-stark-ruecklaeufig-11554461.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Bitkom-Umfrage-Smartphonenutzung-bei-6-bis-9-Jaehrigen-stark-ruecklaeufig-11554461.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/4/5/6/shutterstock_2647884909-8addd3ad861b82dc.jpeg\" alt=\"Kind am Smartphone\"></a></p><p>Nach einer Umfrage des Bitkom nutzen deutlich weniger 6- bis 9-Jährige ein Smartphone als noch 2024. Warum, ist unklar.</p>",
+   "date_published": "2026-12-09T11:31:40+00:00",
+   "authors": [
+    {
+     "name": "Marie-Claire Koch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76423678fe",
+   "_first_seen": "2026-12-09T12:42:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76423678f9": {
+   "title": "Vattenfall plant Windkraftanlage auf einem Holzturm",
+   "url": "https://www.heise.de/news/Vattenfall-plant-Windkraftanlage-auf-einem-Holzturm-11554643.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Vattenfall-plant-Windkraftanlage-auf-einem-Holzturm-11554643.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/5/4/8/hp_ausschnitt-76bb55d2a487a4c8.jpeg\" alt=\"Holzmodul für den Turm einer Windkraftanlage\"></a></p><p>Bei der Herstellung des Stahls für den Turm von Windkraftanlagen werden Treibhausgase emittiert. Vattenfall plant den Bau eines Turms aus Holz.</p>",
+   "date_published": "2026-12-09T11:31:40+00:00",
+   "authors": [
+    {
+     "name": "Werner Pluta"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76423678f9",
+   "_first_seen": "2026-12-09T12:42:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764237cd1f": {
+   "title": "heise+ | Expertentalk: Lokale KI einrichten",
+   "url": "https://www.heise.de/ratgeber/Expertentalk-Lokale-KI-einrichten-11553325.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/ratgeber/Expertentalk-Lokale-KI-einrichten-11553325.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/8/7/6/Thumbnail_Exp_Lokale_KI_V2-81d50773f414e067.jpeg\" alt=\"\"></a></p><p>KI lokal auf dem eigenen Rechner einrichten: Im Live-Expertentalk am Mittwoch, 16. Dezember 2026, beantworten wir ab 17.30 Uhr Ihre Fragen. Schalten Sie ein!</p>",
+   "date_published": "2026-12-09T11:22:30+00:00",
+   "authors": [
+    {
+     "name": "Daniel Augustin"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764237cd1f",
+   "_first_seen": "2026-12-09T12:42:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764237cd18": {
+   "title": "Audible: Hörbücher lassen sich nicht mehr per Website herunterladen",
+   "url": "https://www.heise.de/news/Audible-Hoerbuecher-lassen-sich-nicht-mehr-per-Website-herunterladen-11554597.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Audible-Hoerbuecher-lassen-sich-nicht-mehr-per-Website-herunterladen-11554597.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/5/2/4/shutterstock_1136293778-e97ac76278634158.jpeg\" alt=\"Eine liegende Person nutzt ein Smartphone und trägt Kopfhörer.\"></a></p><p>Gekaufte Hörbücher lassen sich bei Audible in Deutschland nicht mehr über die Website herunterladen. Am PC bleibt offiziell nur die Windows-App AudibleSync.</p>",
+   "date_published": "2026-12-09T11:22:30+00:00",
+   "authors": [
+    {
+     "name": "Daniel Herbig"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764237cd18",
+   "_first_seen": "2026-12-09T12:42:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764237cd14": {
+   "title": "Anonymisierendes Linux: Tails 7.19 warnt vor vollem persistentem Speicher",
+   "url": "https://www.heise.de/news/Anonymisierendes-Linux-Tails-7-19-warnt-vor-vollem-persistentem-Speicher-11554451.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Anonymisierendes-Linux-Tails-7-19-warnt-vor-vollem-persistentem-Speicher-11554451.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/4/5/1/2026-12-09-Tails-7.19-Desktop-auf-Laptop-ed75897760e6571d.jpeg\" alt=\"Tails-Desktop der Version 7.19 auf einem Notebook, das auf einem Holztisch steht. Auf dem Bildschirm ist ein Webbrowser geöffnet.\"></a></p><p>Version 7.19 der anonymisierenden Linux-Distribution Tails bringt eine Warnung vor vollem persistentem Speicher mit. </p>",
+   "date_published": "2026-12-09T11:22:30+00:00",
+   "authors": [
+    {
+     "name": "Dirk Knop"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764237cd14",
+   "_first_seen": "2026-12-09T12:42:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642303cfe": {
+   "title": "Megaspeed-Affäre: Nvidia-Aktionär klagt wegen Wiedereinsetzung von Jensen Huang",
+   "url": "https://www.golem.de/news/megaspeed-affaere-nvidia-aktionaer-klagt-wegen-wiedereinsetzung-von-jensen-huang-2612-216175.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216175-613073-613071_rc.jpg\" width=\"416\" height=\"234\" alt=\"216175-613073-613071_rc.jpg\">Der Kläger stellt auch ein Aktienrückkaufprogramm von Nvidia im Wert von 290 Milliarden US-Dollar infrage. (<a href=\"https://www.golem.de/specials/nvidia/\">Nvidia</a>, <a href=\"https://www.golem.de/specials/politik-recht/\">Politik</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216175&amp;page=1&amp;ts=1796815022\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-09T11:19:24+00:00",
+   "authors": [
+    {
+     "name": "Mike Faust"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642303cfe",
+   "_first_seen": "2026-12-09T12:42:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76423130fd": {
+   "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+   "url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/11/03/Hacker-ransomware.jpg\" alt=\"Hacker-ransomware.jpg\"></p>A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
+   "date_published": "2026-12-09T11:12:37+00:00",
+   "authors": [
+    {
+     "name": "Bill Toulas"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76423130fd",
+   "_first_seen": "2026-12-09T12:42:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642315a9f": {
+   "title": "heise-Angebot: Public IT 2027: Vortragseinreichung endet am Sonntag",
+   "url": "https://www.heise.de/news/Public-IT-2027-Vortragseinreichung-endet-am-Sonntag-11554465.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Public-IT-2027-Vortragseinreichung-endet-am-Sonntag-11554465.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/4/5/8/Public-IT-26_ticker_1920x1080-746aa475844466b1-09c75428bb3eeea9-a5a0395c9c3c000c.jpeg\" alt=\"\"></a></p><p>Wer im öffentlichen Sektor IT-Projekte umsetzt, kann noch bis zum 13. Dezember einen Vortrag für die c’t-Konferenz Public IT einreichen.</p>",
+   "date_published": "2026-12-09T11:11:57+00:00",
+   "authors": [
+    {
+     "name": "Jo Bager"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642315a9f",
+   "_first_seen": "2026-12-09T12:42:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642315a9c": {
+   "title": "heise+ | Was wirklich fehlt, damit Datenarbeit in Unternehmen skalierbar wird",
+   "url": "https://www.heise.de/hintergrund/Was-wirklich-fehlt-damit-Datenarbeit-in-Unternehmen-skalierbar-wird-11547617.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Was-wirklich-fehlt-damit-Datenarbeit-in-Unternehmen-skalierbar-wird-11547617.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/9/7/6/aufmacher-betriebssystem-datenarbeit-8f487108b6038da2.jpeg\" alt=\"\"></a></p><p>Trotz moderner Technologien scheitern viele Unternehmen daran, Daten tief in ihre Arbeitsabläufe zu integrieren. Ein Betriebssystem für Datenarbeit hilft.</p>",
+   "date_published": "2026-12-09T11:11:57+00:00",
+   "authors": [
+    {
+     "name": "Sven Zech"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642315a9c",
+   "_first_seen": "2026-12-09T12:42:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642315a96": {
+   "title": "Union und SPD wollen Tankstellen-Preisregel kippen: Was Autofahrer wissen müssen",
+   "url": "https://www.heise.de/news/Spritpreise-Koalition-will-12-Uhr-Regel-an-Tankstellen-wieder-abschaffen-11554557.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Spritpreise-Koalition-will-12-Uhr-Regel-an-Tankstellen-wieder-abschaffen-11554557.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/5/0/4/Tanken_fpi-b135b5839983d11d.jpeg\" alt=\"Tanken\"></a></p><p>Seit April dürfen Tankstellen Preise nur einmal täglich um 12 Uhr anheben. Union und SPD wollen das Gesetz zum Jahreswechsel wieder kippen.</p>",
+   "date_published": "2026-12-09T11:11:57+00:00",
+   "authors": [
+    {
+     "name": "Florian Pillau"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642315a96",
+   "_first_seen": "2026-12-09T12:42:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76423176be": {
+   "title": "Post-quantum cryptography is not the finish line",
+   "url": "https://cyberscoop.com/post-quantum-cryptography-crypto-agility-virtru-op-ed/",
+   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2244257210.jpg\" alt=\"GettyImages-2244257210.jpg\"></p><p>If you’ve scrolled through LinkedIn, X or another social platform this past week, you’ve likely seen the speculation and fear around recent encryption warnings. Many are asking whether it’s time to panic.</p> \n \n \n \n<p>Panic doesn’t help. Security leaders should instead ask a practical question: How quickly can we adapt?</p> \n \n \n \n<p>A recent joint statement from the <a href=\"https://cyberscoop.com/tag/national-security-agency-nsa\">National Security Agency</a>, the <a href=\"https://cyberscoop.com/tag/cybersecurity-and-infrastructure-security-agency-cisa\">Cybersecurity and Infrastructure Security Agency</a> and the Office of the National Cyber Director deserves a careful read. Frontier <a href=\"https://cyberscoop.com/tag/artificial-intelligence-ai\">AI</a> companies have disclosed discoveries that affect some cryptography in use today. However, the agencies also concluded that those advances do not pose an immediate, widespread threat.</p> \n \n \n \n<p>The memo calls for faster cryptographic modernization across government and industry. Security leaders should treat it as a mandate to move faster and to plan beyond the next migration. Replacing vulnerable algorithms is the right next step. But swapping them for new algorithms that are just as hard to change would repeat the architectural mistake that made this transition so difficult.</p> \n \n \n \n<h4>Plan beyond the next algorithm</h4> \n \n \n \n<p>Every algorithm has a shelf life. From the Babington plot in 1586 to the Enigma machine in 1932, history is full of ciphers that were eventually broken as technology advanced. The <a href=\"https://cyberscoop.com/tag/national-institute-of-standards-and-technology-nist\">National Institute of Standards and Technology</a> warns that the post-quantum migration won’t be the last. NIST finalized its first three post-quantum standards in 2024 and recommends starting adoption now. But “<a href=\"https://cyberscoop.com/tag/post-quantum-encryption\">post-quantum</a>” should not be mistaken for “permanently secure.” These standards are the next step in an ongoing process shaped by advances in AI and quantum computing.</p> \n \n \n \n<p>The broader goal is crypto agility: the ability to replace cryptographic algorithms while maintaining security and operations, without rebuilding the systems that depend on them.</p> \n \n \n \n<h4>Pay down the technical debt</h4> \n \n \n \n<p><a href=\"https://cyberscoop.com/tag/cryptography\">Cryptography</a> is often embedded so deeply in applications and infrastructure that changing it amounts to a system redesign. Reducing that technical debt requires deliberate architectural choices that accommodate change.</p> \n \n \n \n<p>One approach starts with the data itself. The Trusted Data Format (TDF), an open standard, cryptographically binds policy and access controls to each piece of data, so those controls travel with the data wherever it goes.</p> \n \n \n \n<p>Separating data <a href=\"https://cyberscoop.com/tag/encryption\">encryption</a> from key protection adds another layer of flexibility. When the algorithm protecting the keys needs to change, a well-designed system can upgrade that layer while preserving existing workflows and access controls. An extensible data format also lets teams introduce new protections as requirements evolve.</p> \n \n \n \n<p>This flexibility can reduce the cost and engineering time of each migration. Teams still need to inventory dependencies, test replacements and decide how to handle previously encrypted data. Those tasks are far more manageable when the architecture is built to accommodate change.</p> \n \n \n \n<h4>Make adaptability measurable</h4> \n \n \n \n<p>Start with the information that must stay confidential the longest. Adversaries can collect encrypted data today and hold it until they can decrypt it. Consider how long your most sensitive data must remain protected, and prioritize accordingly.</p> \n \n \n \n<p>Then ask every vendor for specifics:</p> \n \n \n \n<ul> \n<li>Which cryptographic dependencies exist in your product?</li> \n \n \n \n<li>When will supported post-quantum protections be available?</li> \n \n \n \n<li>What must customers change to adopt them?</li> \n \n \n \n<li>What happens to previously encrypted data?</li> \n \n \n \n<li>How will the next algorithm change work?</li> \n</ul> \n \n \n \n<p>Ask for dates, documented procedures and demonstrations. Vendors should be able to explain the cost and timeline of a transition, the work required from your team and any disruption to existing workflows or access controls. Those answers expose the technical debt you need to address and guide your next investment.</p> \n \n \n \n<h4>Build the ability to migrate again</h4> \n \n \n \n<p>A one-time fix is not a durable security strategy. The goal isn’t to predict which algorithm will last forever. It’s to ensure that when cryptography must change, your organization can change with it.</p> \n \n \n \n<p></p> \n<p>The post <a href=\"https://cyberscoop.com/post-quantum-cryptography-crypto-agility-virtru-op-ed/\">Post-quantum cryptography is not the finish line</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
+   "date_published": "2026-12-09T11:11:17+00:00",
+   "authors": [
+    {
+     "name": "Greg Otto"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76423176be",
+   "_first_seen": "2026-12-09T12:42:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76423176b7": {
+   "title": "Emerging ransomware gang uses custom tool to take out security software",
+   "url": "https://cyberscoop.com/systemkiller-byovd-tool-emperador-ransomware-symantec/",
+   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2205056178.jpg\" alt=\"GettyImages-2205056178.jpg\"></p><p>A newer ransomware gang is using a customized tool designed to terminate security software in one step instead of what’s normally a two-step process, Symantec said in <a href=\"https://www.security.com/threat-intelligence/emperador-ransomware-pivots-to-affiliate\">research published Wednesday</a>.</p> \n \n \n \n<p>SystemKiller is the tool used by Emperador, a ransomware gang that has been active only since August and recently claimed to <a href=\"https://www.foodbev.com/news/nestl%C3%A9-confirms-investigation-of-potential-cyber-attack\">attack Nestle</a> with an $80 million demand. SystemKiller seeks to disable security software from more than 30 vendors, according to Symantec.</p> \n \n \n \n<p>It’s a Bring Your Own Vulnerability Driver (BYOVD) tool, a kind that has seen a rise in usage in recent years. It loads a Microsoft-signed kernel driver to terminate the security software. SystemKiller is a little more clever than a variety seen available on GitHub, <a href=\"https://flashpoint.io/blog/defenderkiller-how-vulnerable-drivers-are-being-abused-to-disable-endpoint-security/\">DefenderKiller</a>, Symantec said.</p> \n \n \n \n<p>SystemKiller is “very much of the the template that you would see from from these BYOBD tools, in that they have the vulnerable driver and then they have a little bit of code, usually an executable to control it, and it’s usually just to issue the command to go and and kill the security software,” Dick O’Brien, principal intelligence analyst on the Semantic Threat Hunter Team. “This one is a bit more interesting in that the vulnerable driver is encoded and bundled within the executable itself.”</p> \n \n \n \n<p>The vendors it targets include Microsoft Defender, Symantec, CrowdStrike Falcon, SentinelOne, Sophos, ESET, Kaspersky, McAfee, Trellix, Trend Micro and Bitdefender, as well as Chinese vendors such as Qihoo 360, Tencent and Huorong.</p> \n \n \n \n<p>O’Brien said Symantec has gotten better at countering the “<a href=\"https://www.security.com/threat-intelligence/byovd-vulnerable-drivers\">epidemic” of such tools</a>, but didn’t want to discuss its methods.</p> \n \n \n \n<p>“It’s hard to do because drivers operate at the kernel level,” he said. “We’ve spent a lot of time working on it ourselves, and I know a lot of our peers have been trying to crack this one, too.”</p> \n \n \n \n<p>The Symantec blog also details how Emperador breached a financial services firm in Asia, then used that access to target a related high-tech manufacturer and prepare both organizations for ransomware encryption almost simultaneously. Emperador has claimed more than 60 victims worldwide since it emerged.</p> \n \n \n \n<p>Some of the attacker’s scripts showed patterns consistent with AI-assisted development, Symantec said.</p> \n<p>The post <a href=\"https://cyberscoop.com/systemkiller-byovd-tool-emperador-ransomware-symantec/\">Emerging ransomware gang uses custom tool to take out security software</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
+   "date_published": "2026-12-09T11:11:17+00:00",
+   "authors": [
+    {
+     "name": "Tim Starks"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76423176b7",
+   "_first_seen": "2026-12-09T12:42:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764231c32f": {
+   "title": "Nvidia-Krise: Mitgehuangen, mitgefangen",
+   "url": "https://www.golem.de/news/nvidia-krise-mitgehuangen-mitgefangen-2612-216138.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216138-612896-612894_rc.jpg\" width=\"416\" height=\"234\" alt=\"216138-612896-612894_rc.jpg\">Der Kursanstieg nach Jensen Huangs Rückkehr ist weitgehend verpufft. Statt Nvidias Krise zu beenden, hat Donald Trump sie bis ins Weiße Haus getragen. Ein IMHO von Tobias Költzsch (<a href=\"https://www.golem.de/specials/jensenhuang/\">Jensen Huang</a>, <a href=\"https://www.golem.de/specials/nvidia/\">Nvidia</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216138&amp;page=1&amp;ts=1796814002\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-09T11:09:15+00:00",
+   "authors": [
+    {
+     "name": "Tobias Költzsch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764231c32f",
+   "_first_seen": "2026-12-09T12:42:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642329e9f": {
+   "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
+   "url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/10/14/Ivanti.jpg\" alt=\"Ivanti.jpg\"></p>​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]",
+   "date_published": "2026-12-09T11:03:06+00:00",
+   "authors": [
+    {
+     "name": "Sergiu Gatlan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642329e9f",
+   "_first_seen": "2026-12-09T12:42:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764232a63e": {
+   "title": "Cyberattacks Hit Several Munich Re Group Companies",
+   "url": "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/12/Munich-Re.jpeg\" alt=\"Munich-Re.jpeg\"></p><p>The reinsurance giant took its internet-facing systems offline worldwide and is investigating whether customer data was compromised.</p> \n<p>The post <a href=\"https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/\">Cyberattacks Hit Several Munich Re Group Companies</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-09T11:02:54+00:00",
+   "authors": [
+    {
+     "name": "Eduard Kovacs"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764232a63e",
+   "_first_seen": "2026-12-09T12:42:21+00:00"
   }
  }
 }
