@@ -1,296 +1,12 @@
 {
- "updated": "2026-12-09T14:36:21+00:00",
+ "updated": "2026-12-09T16:16:54+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-09T08:51:26+00:00",
-  "newest": "2026-12-09T14:34:27+00:00",
-  "new_items": 25
+  "oldest": "2026-12-09T09:54:23+00:00",
+  "newest": "2026-12-09T16:07:32+00:00",
+  "new_items": 21
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e764d842b00": {
-   "title": "Reaktion auf Kritik: Bei Amazon gibt es kein KI-Spielzeug mehr",
-   "url": "https://www.golem.de/news/reaktion-auf-kritik-bei-amazon-gibt-es-kein-ki-spielzeug-mehr-2612-216033.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216033-612406-612404_rc.jpg\" width=\"416\" height=\"234\" alt=\"216033-612406-612404_rc.jpg\">KI-fähiges Spielzeug ist bisher nicht reguliert. Mit Amazon reagiert ein erster Onlinehändler auf Kritik und nimmt solche Produkte aus dem Sortiment. (<a href=\"https://www.golem.de/specials/amazon/\">Amazon</a>, <a href=\"https://www.golem.de/specials/onlineshop/\">Onlineshop</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216033&amp;page=1&amp;ts=1796395562\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-04T14:55:07+00:00",
-   "authors": [
-    {
-     "name": "Ingo Pakalski"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d842b00",
-   "_first_seen": "2026-12-04T15:01:54+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d8482af": {
-   "title": "PowerSchool Breach Puts Subcontractor Security in Focus",
-   "url": "https://databreaches.net/2026/12/04/powerschool-breach-puts-subcontractor-security-in-focus/",
-   "content_html": "Roma Patel of Robinson + Cole writes: In a previous blog post, we covered the 2024 PowerSchool data breach and the court’s decision to let a medical-privacy claim against PowerSchool proceed. On November 23, 2026, the court allowed school districts to pursue negligence, negligent training, and negligent supervision claims against Movate, PowerSchool’s technical support subcontractor....",
-   "date_published": "2026-12-04T14:52:37+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d8482af",
-   "_first_seen": "2026-12-04T15:01:54+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d848ebd": {
-   "title": "AI-wielding crooks help themselves to DoorDash user data",
-   "url": "https://www.theregister.com/cyber-crime/2026/12/04/ai-wielding-crooks-help-themselves-to-doordash-user-data/5314694",
-   "content_html": "Food delivery giant DoorDash says hackers armed with AI tools helped themselves to users' personal information in a cyberattack discovered last month. The US company disclosed the breach on Thursday, confirming that the attackers got their hands on names, email addresses, phone numbers, and delivery locations. DoorDash says its investigation points to the use of \"automated AI tools\" by the intruders, though the company hasn't said which tools the miscreants used or how much of the attack was automated. For some of the company's delivery drivers, known as Dashers, the crooks may also have accessed information about their delivery history and referral bonuses. DoorDash says the intruders didn't get hold of passwords, payment card details, or full bank account information, and that drivers' government-issued ID numbers and driving license details weren't exposed either. The company has plugged the security hole, brought in an outside cybersecurity firm, and alerted law enforcement. It hasn't disclosed how many people were affected, nor has it identified the perpetrators or established what they were after. As for how DoorDash plans to fend off future AI-assisted attacks, the answer is apparently more AI. The delivery giant said it was already using the technology to hunt for security flaws in its own systems and intends to expand those efforts following the intrusion. DoorDash says it has notified those affected and has no evidence their information has been used to cause harm. However, it warned that scammers could use the exposed information to lend legitimacy to phishing attempts, and reminded users that its staff will never ask them to hand over their passwords or login codes. DoorDash is the latest in a growing list of organizations to finger AI in the aftermath of a cyberattack. Earlier this week, UK Prime Minister Andy Burnham told MPs that AI tools were likely used in the attack that knocked out the Department for Work and Pensions' online services. DoorDash is keeping schtum about the security hole the crooks exploited, making it difficult to gauge how much of a helping hand AI gave them. The company hasn't said whether the attackers used AI to uncover a previously unknown vulnerability or whether they simply put the technology to work automating an attack they already knew how to carry out. The Register has asked DoorDash for more details, including the scale of the breach and whether users of its UK delivery business, Deliveroo, were affected. ®",
-   "date_published": "2026-12-04T14:52:21+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5314698&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d848ebd",
-   "_first_seen": "2026-12-04T15:01:54+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d848ea9": {
-   "title": "Microsoft 365 phishers make themselves at home in hundreds of corporate networks",
-   "url": "https://www.theregister.com/security/2026/12/04/microsoft-365-phishers-make-themselves-at-home-in-hundreds-of-corporate-networks/5314595",
-   "content_html": "More than 300 organizations had some unwelcome additions to their Microsoft 365 environments in November: devices registered by phishers intent on sticking around. Researchers at Huntress said on Thursday they'd spotted 468 instances of miscreants registering their own devices in victims' Microsoft Entra ID environments, giving themselves persistent access to corporate cloud services. The researchers traced the activity to 326 compromised user accounts across 305 organizations in November alone, and say the campaign is ongoing. The attackers are exploiting Microsoft's device code authentication mechanism, which lets users sign in on devices that lack a suitable interface for entering credentials. Victims are tricked into authorizing a login on Microsoft's legitimate authentication page, handing hackers session tokens without needing to steal passwords. One lure was a bogus non-disclosure agreement supposedly protected by Adobe, which victims were told they needed to authenticate with Microsoft to access. Rather than simply hijack an account, the crooks appear to be using the publicly available ROADtools toolkit to register their own Windows devices in victims' Entra ID tenants. That means they can keep access even if the victim changes their password. That's thanks to Microsoft's Primary Refresh Token (PRT), which facilitates single sign-on across applications. In the attacks observed by Huntress, the crooks used their newfound access to get into Microsoft Office and, in some cases, OneDrive, SharePoint, and Exchange. \"Microsoft invalidates a PRT on a password change only when the token was obtained with the password, and here it comes from a phished token instead,\" the researchers explained. The attackers have left some fairly conspicuous clues for sysadmins. Their purported Windows machines report a build number associated with a version of Windows 10 that Microsoft stopped servicing in 2021. It's also the default build number used by ROADtools. Most rogue device names also began with MH- followed by 16 uppercase hexadecimal characters. The crooks appear to keep office hours, with Huntress recording little activity over weekends. Most initial suspicious sign-ins came from US and UK home and business broadband connections, though that tells us little about the attackers' actual location. The crooks are making liberal use of residential proxies too, but huntress didn't see any residential proxy IP used against more than two victims, limiting the usefulness of IP blocklists. Huntress hasn't attributed the campaign to a known threat group, although the researchers noted similarities to a device code phishing operation documented by Microsoft in February 2025 and attributed to a crew it tracks as Storm-2372. The Register asked Microsoft whether it's aware of the latest campaign and whether it plans to change its authentication mechanisms to prevent this type of abuse, but hasn't received a response. The availability of the tools used in these attacks makes attribution difficult. Huntress is tracking two additional clusters of suspicious device registrations, though it's unclear whether the same miscreants are responsible. The security firm is urging admins to scrutinize Entra audit logs for suspicious device registrations, review authentication methods and mailbox rules on compromised accounts, and restrict who can enroll new devices. Those paying for Microsoft's Conditional Access capabilities can block device code authentication altogether. For those who've already fallen victim, add another item to the incident response checklist: alongside revoking sessions and resetting credentials, admins need to delete the offending device from Entra ID. ®",
-   "date_published": "2026-12-04T14:52:21+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=225057&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d848ea9",
-   "_first_seen": "2026-12-04T15:01:54+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d91a4e5": {
-   "title": "Mitmach-Aktion: Ersetzt KI eure Arbeit?",
-   "url": "https://www.golem.de/news/mitmach-aktion-ersetzt-ki-eure-arbeit-2612-215988.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/215988-612197-612195_rc.jpg\" width=\"416\" height=\"234\" alt=\"215988-612197-612195_rc.jpg\">Von der willkommenen Entlastung bis zur Angst um den eigenen Job: Erzählt uns, welche Aufgaben KI bereits übernimmt und wie sich das für euch anfühlt. (<a href=\"https://www.golem.de/specials/ki/\">KI</a>, <a href=\"https://www.golem.de/specials/wirtschaft/\">Wirtschaft</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=215988&amp;page=1&amp;ts=1796400062\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-04T16:06:45+00:00",
-   "authors": [
-    {
-     "name": "Mike Faust"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d91a4e5",
-   "_first_seen": "2026-12-04T16:08:05+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d91e024": {
-   "title": "Your coding agents are burying you in pull requests. Now what?",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/04/partner-content-your-coding-agents-are-burying-you-in-pull-requests-now-what/5312571",
-   "content_html": "AI coding agents are helping developers take on more features and fixes, but what happens after the agent finishes its turn? Does a colleague still have to read every pull request (PR), check what changed, and manually test each new flow? If so, the time you saved writing code gets spent waiting for someone to validate it. Asking senior engineers to work through a bigger pile of PRs will only get your team so far. How much bigger is the pile getting? CodeRabbit tracked the same 20,000 developers for a year and found their PR volume increased 128 percent, as The Pragmatic Engineer reported. DX’s Q3 2026 research shows the same strain on review. Organizations generating at least 80 percent of their code with AI waited a median of 82 minutes for a first review, compared with a 40-minute wait at organizations in the 20 percent to 40 percent range. You could ask the coding agent to review its own work, but that amounts to self-review, without the independent scrutiny you'd expect before shipping a colleague's code. Specialized code review agents typically produce better reviews because they use a dedicated harness, the system around a model that controls its instructions, tools, context, and workflow. A coding agent's harness is built to write and change code, while a review agent's is built to investigate the implementation and check findings before reporting them. CodeRabbit is the governance layer for agentic software, built around a dedicated review agent that fixes bugs before they reach production. You can keep using your preferred coding agents while CodeRabbit helps you understand and prioritize their work, then review, test and secure it. Today’s agentic SDLC workflows need an agentic loop from code gen → review → fix → verify → fix again, without making a developer relay every finding between tools. CodeRabbit delivers that workflow in your developers’ local coding agent app and in pull requests. In this article, we will cover two offerings from CodeRabbit: ● CodeRabbit Review, which checks whether the implementation holds up against your codebase and standards. ● CodeRabbit Verify, which checks whether the application works by simulating an end-user journey in a sandbox. Pair your coding agent with an adversarial review An adversarial review gives your coding agent a separate reviewer whose job is to challenge the implementation. Where does it break, what requirement did it miss and does it fit the codebase? CodeRabbit's coding-agent integrations let you build that review into your local workflow. The coding agent writes code, CodeRabbit reviews it and the coding agent works through the findings before the PR enters your colleagues' queue. The CLI’s agent mode returns structured findings the coding agent can investigate and fix. Your workflow can then request a fresh review of the corrected code. A configurable severity gate can stop the handoff on serious findings or an incomplete review, while you decide which unresolved issues need an engineer. Review your PRs in the context of the codebase Suppose your coding agent changes what a shared function returns. The new implementation can look correct while another part of the application still expects the old data structure. To catch that problem, the reviewer needs to follow the commit into the code that is impacted by it. CodeRabbit follows where changed code is used, examines dependencies, and looks at files that changed together in the past. Its semantic search and codebase indexing help it find related implementations and tests even when they use different names, so the review reaches beyond the edited lines. Swiggy put CodeRabbit ahead of senior developers as its first reviewer and reports 70 percent lower average PR merge time and 30 percent fewer review cycles. The team found the feedback useful because CodeRabbit understood repository context, dependencies, and even Swiggy's internal logging conventions: “AI-assisted code generation increased our output, but it also increased risk. CodeRabbit became the stabilizing force, accelerating merges while preserving platform standards.” Vivek Garg, VP Platform Engineering, Swiggy Your team should not have to explain its standards every time another agent opens a PR. CodeRabbit uses supported instruction files such as AGENTS.md and CLAUDE.md as review criteria, while Learnings carry guidance from review conversations into future reviews. Recording why a convention exists makes that guidance more useful. Before you get a review comment, a separate verification agent challenges it against the code, guidelines, and repository configuration. A warning about a missing check might turn out to be unnecessary because a caller already enforces it. Following that path helps avoid asking you to fix a problem the application already handles. You need the reviewer to catch real bugs without burying you in false alarms. CodeRabbit’s model evaluation checks precision (whether reported findings are correct) and recall (how many real problems it catches), alongside false positives and latency. Test complete user workflows with CodeRabbit Verify More agent-generated code also means more behavior for QA tests to cover. If someone has to write those tests by hand after every change, you have moved the bottleneck again. CodeRabbit Verify acts as your QA agent. CodeRabbit’s unit-test generation feature examines PR changes and your existing testing framework and conventions, then generates tests for relevant behavior, edge cases, and error conditions. You can request tests by invoking “@coderabbit verify” in the PR and receive them as a commit on the current branch. CodeRabbit can use CI feedback to fix integration problems such as broken imports or missing dependencies, so those corrections do not become another round of manual back-and-forth. CodeRabbit Verify uses the PR and repository context to plan scenarios, then runs the application in an isolated environment. For regression testing across the repository, Verify automatically proposes user journeys from your codebase for your team to review and save. You can run those journeys on demand or on a schedule to check that existing functionality keeps working as developers and agents add more code. When a check fails, you can inspect the expected and observed behavior, reproduction steps, recordings, screenshots, and logs, then hand the finding off for repair. You can watch Verify run each user journey in its built-in browser. Any bugs or blockers can be fixed using the CodeRabbit Agent. Ship software faster with an agentic SDLC Faster code generation does little for your team if every change still waits for someone to review it, test it, and relay fixes back to the coding agent. Getting the full benefit means building independent review and functional testing into the workflow, so agents can work through routine corrections without your developers coordinating every handoff. That is how an agentic SDLC turns faster coding into faster software delivery. Your team should see the difference in shorter review queues, less manual testing, and more working features reaching production. Start a free CodeRabbit Review trial and pair your coding agent with an independent reviewer. Supplied by CodeRabbit",
-   "date_published": "2026-12-04T16:05:13+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5312602&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d91e024",
-   "_first_seen": "2026-12-04T16:08:05+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d91e01c": {
-   "title": "Good news, everyone! Fortnite on Linux is in beta",
-   "url": "https://www.theregister.com/os-platforms/2026/12/04/good-news-everyone-fortnite-on-linux-is-in-beta/5314701",
-   "content_html": "The real news here is that Epic Games gets its anti-cheating tools working… with serious requirements in terms of Secure Boot, a digitally signed kernel, and much more. Epic Games titles its announcement that the Windows version of Fortnite is on its way to Linux to lead with the tech that enabled this: EAC Linux v2 Brings Fortnite to Linux in Beta. In other words, this isn't really about video games at all. It's really about the background tools that make sure you're not up to anything naughty – everyday reality on Windows, but coming soon to the OS that was once considered the hackers' playground. \"EAC\" stands for Easy Anti-Cheat, and that was the real bottleneck there. Back in mid-October, Epic Games announced that it was working on upgrading EAC for Windows games on Linux, and it started showing results earlier this week with a beta of Fortnite on Linux. We know, The Register says it's an enterprise tech news publication, and you might be wondering what Fornite is and how it's relevant – but it genuinely is. Fortnite is a free-to-play game, so it doesn't show up in the bestseller charts, but even so, it's pretty big: DemandSage reckons it's number seven in the top ten most-played games. CBR (which formerly stood for Comic Book Resources) puts it at number six. As we write, 1.6 million people are online playing. Fortnite may be free, but it is big business. (If you're wondering who or what Epic Games is, it's the company behind the infamous Unreal games engine; in 2013 The Reg looked back at its history. Unreal developer and now Epic boss Tim Sweeney is a long-time opponent of cheating in games, as The Reg reported 25 years ago. Nowadays, the company is very much in favor of FOSS.) This is more relevant than it seems to enterprise Linux adoption. The list of features that EAC2 for Linux requires is formidable: the October announcement mentioned \"using existing Linux features including signed kernel, signed kernel modules, and secure boot with attestation.\" That means you also need a TPM2 chip, and it also means these restrictions apply to third party device drivers, as well. (We're looking at Nvidia here.) You must have Secure Boot enabled (which in turn means UEFI firmware, and legacy BIOS boot disabled). Your PC must have an \"Input-Output Memory Management Unit (IOMMU),\" and it must be \"enabled in your system's BIOS, and the Linux kernel is configured with IOMMU enabled and passthrough disabled.\" The kernel lockdown feature must be on, which prevents processes from modifying the kernel image in memory. The Kexec tool which lets one kernel load another, without rebooting, must be disabled. (This vulture used to use this for much faster Linux restarts without going through the full reboot and POST, but it stopped working for that years ago.) It also needs an eBPF program that talks to the Linux Security Module to be present and running. In other words, this is some serious Linux security hardening. This is cranking all the security settings up to 11, and then ripping the knobs off. It includes, but goes way past, anything that Windows 11 requires. We're also strongly reminded of the security features of Lennart \"Agent P\" Poettering's new company Amutable, and Canonical is paying close attention to that too. Hilariously to us, the EAC2 requirements also mean that it excludes the single dominant Linux device for playing games: Valve's Steam Deck handheld, launched in 2021. Valve doesn't disclose numbers, but we have seen estimates of over 5.5 million units shifted, although this year's RAM famine is making it dearer, which has to hurt sales. Even so, as we've previously written, the Steam Deck's custom Steam OS 3 distro is noticeably speeding up the evolution of Linux interoperability. We have described before how the Steam Deck runs Windows games via a layer called Proton, which includes WINE but goes much further. That's part of Linux's ever-improving ability to run Windows binaries. Another example is the NTsync API call the kernel gained – just to make WINE faster. To many a business – or home hobbyist user – running Windows games on Linux may sound like harmless fun, but this is a measurable commercial market now. Even free-to-play games like Fortnite matter, and their developers are paying attention. This is already driving the evolution of Linux, and if the ability to enable all these security bells, whistles, and water-powered whirling knives will bring paying users to Linux, then the popular Linux distros are going to start enabling all this stuff by default. The days of compiling your own kernel are long gone for 99 percent of Linux users, but stuff like this confiscates your permission to do it. You had your fun, but that stuff is gone. But never mind: you can distract yourself with some fun games instead. ®",
-   "date_published": "2026-12-04T16:05:13+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=233232&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d91e01c",
-   "_first_seen": "2026-12-04T16:08:05+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d927cf5": {
-   "title": "EU-Kommission will Zölle auf E-Autos im Handel mit Großbritannien abwenden",
-   "url": "https://www.heise.de/news/EU-Kommission-will-Zoelle-auf-E-Autos-im-Handel-mit-Grossbritannien-abwenden-11550124.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/EU-Kommission-will-Zoelle-auf-E-Autos-im-Handel-mit-Grossbritannien-abwenden-11550124.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/2/4/4/shutterstock_1745559233-75ba59ee87539fa5.jpeg\" alt=\"Hände halten ein Smartphone mit einer Ladeanzeige und einem Auto-Symbol vor einem Auto\"></a></p><p>Ab Januar drohen zehn Prozent Zoll auf E-Autos zwischen EU und UK. Die Kommission will Herstellern den Nachweis der Batterieherkunft befristet erleichtern.</p>",
-   "date_published": "2026-12-04T16:01:07+00:00",
-   "authors": [
-    {
-     "name": "Florian Pillau"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d927cf5",
-   "_first_seen": "2026-12-04T16:08:05+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d92f816": {
-   "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
-   "url": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
-   "content_html": "US government agencies, tech companies, and cybersecurity experts warn of new weaknesses in widespread encryption standards, though the details remain unclear.",
-   "date_published": "2026-12-04T15:57:44+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blta1290a8592d6a570/6b11b242c9e8619dbc3f961f/AI-hands-keyboard-quantum-crypto-Taris_Tonsa-shutterstock.jpg?width=1600&amp;quality=80&amp;disable=upscale"
-    }
-   ],
-   "authors": [
-    {
-     "name": "Robert Lemos"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d92f816",
-   "_first_seen": "2026-12-04T16:08:05+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d932cd0": {
-   "title": "Nvidia-Skandal: Trump gibt Huang nur noch bedingt Rückendeckung",
-   "url": "https://www.golem.de/news/nvidia-skandal-trump-gibt-huang-nur-noch-bedingt-rueckendeckung-2612-216024.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216024-612366-612364_rc.jpg\" width=\"416\" height=\"234\" alt=\"216024-612366-612364_rc.jpg\">Der US-Präsident knüpft seine Unterstützung für Jensen Huang an den Ausgang neuer Prüfungen zu Nvidia und Exportkontrollen. (<a href=\"https://www.golem.de/specials/jensenhuang/\">Jensen Huang</a>, <a href=\"https://www.golem.de/specials/nvidia/\">Nvidia</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216024&amp;page=1&amp;ts=1796399642\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-04T15:56:24+00:00",
-   "authors": [
-    {
-     "name": "Michael Linden"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d932cd0",
-   "_first_seen": "2026-12-04T16:08:05+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d9c9464": {
-   "title": "EU Kids Act: Irischer Kompromiss plant nächtliche Sperre für Jugendliche",
-   "url": "https://www.heise.de/news/EU-Kids-Act-Irischer-Kompromiss-plant-naechtliche-Sperre-fuer-Jugendliche-11550128.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/EU-Kids-Act-Irischer-Kompromiss-plant-naechtliche-Sperre-fuer-Jugendliche-11550128.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/2/4/6/shutterstock_2229886135-8f575ba92b1abfad.jpeg\" alt=\"Ein Mensch liegt im Bett und schaut auf ein Smartphone.\"></a></p><p>Die irische Ratspräsidentschaft legt einen Kompromiss zum EU Kids Act vor: nächtliche Sperrstunde für soziale Medien und strengere KI-Regeln.</p>",
-   "date_published": "2026-12-04T15:46:38+00:00",
-   "authors": [
-    {
-     "name": "Stefan Krempl"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d9c9464",
-   "_first_seen": "2026-12-04T16:08:05+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d9e1c66": {
-   "title": "Ultranet: Deutschlands erste große Gleichstromtrasse geht in Betrieb",
-   "url": "https://www.golem.de/news/ultranet-deutschlands-erste-grosse-gleichstromtrasse-geht-in-betrieb-2612-216032.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216032-612402-612400_rc.jpg\" width=\"416\" height=\"234\" alt=\"216032-612402-612400_rc.jpg\">Die rund 340 Kilometer lange Stromtrasse Ultranet kann bis zu zwei Gigawatt übertragen und soll die Kosten für Eingriffe ins Stromnetz senken. (<a href=\"https://www.golem.de/specials/energiewende/\">Energiewende</a>, <a href=\"https://www.golem.de/specials/energie-und-klima/\">Energie &amp; Klima</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216032&amp;page=1&amp;ts=1796398261\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-04T15:35:59+00:00",
-   "authors": [
-    {
-     "name": "Peter Steinlechner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d9e1c66",
-   "_first_seen": "2026-12-04T16:08:05+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d9f27ac": {
-   "title": "Texas investigating cyberattack on state environmental agency",
-   "url": "https://therecord.media/texas-cyberattack-environmental-outage",
-   "content_html": "Texas cybersecurity officials are investigating a cyberattack on the Texas Commission on Environmental Quality that has caused outages at the agency’s offices.",
-   "date_published": "2026-12-04T15:28:57+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/Texas_flag_db543fbc20.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d9f27ac",
-   "_first_seen": "2026-12-04T16:08:05+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d9fa052": {
-   "title": "Anzeige: Revell F-14A Tomcat aus 2.687 Klemmbausteinen zum Black-Friday-Preis",
-   "url": "https://www.golem.de/news/anzeige-revell-f-14a-tomcat-aus-2-687-klemmbausteinen-zum-black-friday-preis-2612-216034.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216034-612424-612422_rc.jpg\" width=\"416\" height=\"234\" alt=\"216034-612424-612422_rc.jpg\">Die F-14A Tomcat mit offizieller Top-Gun-Lizenz ist noch immer zum Black-Friday-Preis zu haben. (<a href=\"https://www.golem.de/specials/lego/\">Lego</a>, <a href=\"https://www.golem.de/specials/unterhaltung-und-hobby/\">Unterhaltung &amp; Hobby</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216034&amp;page=1&amp;ts=1796397421\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-04T15:25:35+00:00",
-   "authors": [
-    {
-     "name": "Benjamin Gründken"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d9fa052",
-   "_first_seen": "2026-12-04T16:08:05+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d9fddc0": {
-   "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
-   "url": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
-   "content_html": "<p>Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI, Perplexity fends off AI attacker, OpenEMR exploitation, Gemini CLI flaw.</p> \n<p>The post <a href=\"https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/\">In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-04T15:24:07+00:00",
-   "authors": [
-    {
-     "name": "SecurityWeek News"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d9fddc0",
-   "_first_seen": "2026-12-04T16:08:05+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d98fa57": {
-   "title": "Microsoft: Directstorage 1.4 soll PC-Spiele schrumpfen lassen",
-   "url": "https://www.golem.de/news/microsoft-directstorage-1-4-soll-pc-spiele-schrumpfen-lassen-2612-216019.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216019-612331-612329_rc.jpg\" width=\"416\" height=\"234\" alt=\"216019-612331-612329_rc.jpg\">Bei Texturdaten sind Einsparungen von bis zu 50 Prozent möglich. Mit verlustfreier Kompression sind die Werte niedriger. (<a href=\"https://www.golem.de/specials/directx/\">DirectX</a>, <a href=\"https://www.golem.de/specials/microsoft/\">Microsoft</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216019&amp;page=1&amp;ts=1796396882\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-04T15:16:26+00:00",
-   "authors": [
-    {
-     "name": "Peter Steinlechner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d98fa57",
-   "_first_seen": "2026-12-04T16:08:05+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d993de4": {
-   "title": "Aufschub beim CO2-Faktor für PHEV könnte Marken aus Deutschland und China nützen",
-   "url": "https://www.heise.de/news/Aufschub-beim-CO2-Faktor-fuer-PHEV-koennte-Marken-aus-Deutschland-und-China-nuetzen-11549928.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Aufschub-beim-CO2-Faktor-fuer-PHEV-koennte-Marken-aus-Deutschland-und-China-nuetzen-11549928.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/1/4/5/Opel_Astra_PHEV-06f190640709f5b7.jpeg\" alt=\"Opel Astra PHEV\"></a></p><p>Dass für PHEV ab 80 km E-Reichweite der Utility-Factor bis 2030 gelten soll, könnte vor allem deutschen Premiummarken und chinesischen Autoherstellern nützen.</p>",
-   "date_published": "2026-12-04T15:14:39+00:00",
-   "authors": [
-    {
-     "name": "Florian Pillau"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d993de4",
-   "_first_seen": "2026-12-04T16:08:05+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d993ddf": {
-   "title": "Motorola Edge 70 Plus im Test: 200-MP-Kamera und großer Akku für 399 Euro",
-   "url": "https://www.heise.de/bestenlisten/testbericht/motorola-edge-70-plus-im-test-200-mp-kamera-und-grosser-akku-fuer-399-euro/nkp27vd?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p>Das Edge 70 Plus überzeugt mit hellem Display und guten Fotos. Doch Ultraweitwinkel, Telekamera und Schutz vor Untertauchen fehlen. Lohnt es sich trotzdem?</p>",
-   "date_published": "2026-12-04T15:14:39+00:00",
-   "authors": [
-    {
-     "name": "heise online"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d993ddf",
-   "_first_seen": "2026-12-04T16:08:05+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d9a602e": {
-   "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
-   "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/posts/2026/12/03/gendigital-can-you-hack-this.jpg\" alt=\"gendigital-can-you-hack-this.jpg\"></p>AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]",
-   "date_published": "2026-12-04T15:07:20+00:00",
-   "authors": [
-    {
-     "name": "Sponsored by Gen Digital"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d9a602e",
-   "_first_seen": "2026-12-04T16:08:05+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d9aba60": {
-   "title": "Who's Responsible for the AI Agents Running in Your Network?",
-   "url": "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
-   "content_html": "If no one can explain who authorized an agent, what it can change, how to stop it, and who owns the consequences, it's not ready to deploy.",
-   "date_published": "2026-12-04T15:05:05+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt2af591c5bd6c4586/6abbc44b643a94805c0c2f8c/restrict-ai-Andrii-Yalanskyi-Getty-2257906560.jpg?width=1600&amp;quality=80&amp;disable=upscale"
-    }
-   ],
-   "authors": [
-    {
-     "name": "Justin Henkel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d9aba60",
-   "_first_seen": "2026-12-04T16:08:05+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e764da8d35a": {
    "title": "(g+) KI: Die \"Intelligenzexplosion\" muss eingedämmt werden",
    "url": "https://www.golem.de/news/ki-die-intelligenzexplosion-muss-eingedaemmt-werden-2612-216026.html",
@@ -452,45 +168,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764d96fb72",
-   "_first_seen": "2026-12-04T17:10:56+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d909c99": {
-   "title": "iPhone Duo: 400.000 optimierte Apps – kommt jetzt Bewegung rein?",
-   "url": "https://www.heise.de/news/iPhone-Duo-400-000-optimierte-Apps-kommt-jetzt-Bewegung-rein-11550120.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/iPhone-Duo-400-000-optimierte-Apps-kommt-jetzt-Bewegung-rein-11550120.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/2/4/2/teamsbalken-c2b90a39be386655.jpeg\" alt=\"Ein iPhone Duo zeigt eine geöffnete App mit diversen Symbolen und Menüpunkten auf dem Bildschirm.\"></a></p><p>400.000 Apps sollen für Apples faltbares iPhone Duo optimiert sein, doch wichtige Apps wie Microsoft Teams zeigen weiterhin schwarze Balken.</p>",
-   "date_published": "2026-12-04T16:13:25+00:00",
-   "authors": [
-    {
-     "name": "Malte Kirchner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d909c99",
-   "_first_seen": "2026-12-04T17:10:56+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d909c95": {
-   "title": "heise+ | Kryptografie im KI-Zeitalter: Was hinter der aktuellen Panik steckt",
-   "url": "https://www.heise.de/hintergrund/Kryptografie-im-KI-Zeitalter-Was-hinter-der-aktuellen-Panik-steckt-11547702.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Kryptografie-im-KI-Zeitalter-Was-hinter-der-aktuellen-Panik-steckt-11547702.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/0/2/0/2024-03-15-Bing_Designer-Schutz-2-2160px-0af24aa655f5550d.png\" alt=\"Ein Laptop mit einem Schutzschild auf dem Bildschirm\"></a></p><p>In der Welt der Kryptografie herrscht gerade Chaos, Gerüchte um geknackte Verfahren machen die Runde. Wir geben einen Überblick über die ungewöhnliche Lage.</p>",
-   "date_published": "2026-12-04T16:13:25+00:00",
-   "authors": [
-    {
-     "name": "Wilhelm Drehling"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d909c95",
-   "_first_seen": "2026-12-04T17:10:56+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764d909c93": {
-   "title": "Wie findet man das beste lokale KI-Modell? | c't 3003",
-   "url": "https://www.heise.de/news/Wie-findet-man-das-beste-lokale-KI-Modell-c-t-3003-11550142.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Wie-findet-man-das-beste-lokale-KI-Modell-c-t-3003-11550142.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/2/5/3/3003_Thumb_Giraffenbench_v3-59166a31cba76a70.png\" alt=\"Jan-Keno und ein paar Giraffen und giraffen-ähnliche Wesen\"></a></p><p>Immer mehr (lokale) Modelle, immer weniger Überblick: GiraffeBench 1.0 von c’t 3003 hilft bei der schnellen Qualitätseinschätzung.</p>",
-   "date_published": "2026-12-04T16:13:25+00:00",
-   "authors": [
-    {
-     "name": "Jan-Keno Janssen"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764d909c93",
    "_first_seen": "2026-12-04T17:10:56+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e764da21faa": {
@@ -9780,6 +9457,292 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76424c8655",
    "_first_seen": "2026-12-09T14:36:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76426f6022": {
+   "title": "Scale Across the New Era of AI Networking",
+   "url": "https://www.theregister.com/networks/2026/12/09/sponsored-scale-across-the-new-era-of-ai-networking/5314742",
+   "content_html": "Linking data centers is not new. Data center interconnect, or DCI, has carried traffic between sites for years, and the industry has long treated it as a solved problem. What is new is the job it is being asked to do. The largest AI clusters now need more power than one site can supply, Cisco argues, so a single training run has to span several sites at once. Cisco calls the network that joins them Scale-Across and describes it as a new category of routing. In The Register’s Hot Seat, Tim Phillips asked Rakesh Chopra, SVP, Silicon and Systems Architecture, Cisco Fellow, whether that is genuinely new or “just a data center interconnect with an AI rebrand.” In this clip, Chopra answers. Why AI traffic changes the rules Chopra starts with what each network carries. Traditional DCI connects general-purpose computing, “where you send lots of small asynchronous lossy flows together.” Scale-Across carries traffic from GPUs, “which sends huge synchronous lossless flows.” The two connect, as he puts it, “different things with radically different profiles.” The difference matters because GPUs in a training run work in lockstep. “If you drop a packet, the entire training job has to stop, restore, and restart,” Chopra says. “Because these AI jobs are actually synchronous, one GPU stalling means that all the GPUs stall.” That leaves no room for the occasional lost packet that general-purpose traffic shrugs off. The network between sites has to be, in Chopra’s words, “deterministic and reliable,” and Cisco’s goal is “to make the physical distance between these sites completely disappear, so cluster spanning sites behave as one single deterministic machine.” In the full Hot Seat interview, Chopra goes on to explain how Cisco sets out to do that, from Silicon One’s deep on-chip buffers to coherent optics, and what it means for power and security. Watch the full interview here. Sponsored by Cisco.",
+   "date_published": "2026-12-09T16:07:32+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5314745&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76426f6022",
+   "_first_seen": "2026-12-09T16:16:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76426f6010": {
+   "title": "SMS blaster operator busted after phishing texts hit the cops who pulled him over",
+   "url": "https://www.theregister.com/cyber-crime/2026/12/09/sms-blaster-operator-busted-after-phishing-texts-hit-the-cops-who-pulled-him-over/5315603",
+   "content_html": "A man whose SMS blaster sent phishing text messages to nearby devices, including those of police officers, was handed a 28-month prison sentence on Wednesday, suspended for two years. Officers from the City of London’s Dedicated Card and Payment Crime Unit (DCPCU) stopped Theodotus Theodotou, 47, of Leyland Avenue, St Albans, in March while driving in Waltham Cross. Inside the car, officers found multiple mobile phones and electronic equipment, including an SMS blaster used to ping SMS messages to nearby phones. Police officers’ own phones began receiving the messages after stopping Theodotou’s car, confirming the equipment was running at the time. SMS blasters are devices that act as mobile base stations. Sometimes referred as cell site simulators, they imitate genuine mobile networks, tricking nearby devices into connecting to them by emitting a stronger signal. In many cases, once a phone connects, the blaster downgrades the cell service to 2G and exploits weaknesses in the older network standard. Not every current handset supports 2G connections, so not every smartphone in range is affected, but those that do are vulnerable. Because 2G does not enforce authentication or encryption between the device and network, operators can bypass the network’s modern anti-phishing mechanisms so that connected devices receive any message the operator crafts. In Theodotou’s case, police said the messages purportedly represented trusted brands with the end goal of encouraging victims to reply, revealing personal and sensitive information that could be monetized via follow-on frauds. Officials did not comment on the number of victims or devices, but evidence found on Theodotou’s phone suggested he was working with at least one accomplice, together planning to drive the blaster around London, Hertfordshire, and the Thames Valley. It’s thought the scheme, and planned follow-on frauds using the illegally acquired data, could have netted Theodotou and co around £100,000 ($130,000). Theodotou was sentenced at London Crown Court on Wednesday to 28 months’ imprisonment, suspended for two years. “Theodotou admitted his role in trying to deceive innocent members of the public and will now have a criminal record as a result of his own greed,” said detective chief inspector Andrew Little, of the DCPCU. “We will continue to help prevent others from being targeted by criminals by closely working with partners across the banking and telecommunications industries to identify, pursue, and bring those responsible for committing fraud to justice.” SMS blasters are relatively new technology for scammers. The technology itself isn’t novel, and is somewhat similar to IMSI catchers, or Stingrays, although these are used to transmit spam instead of collect data for surveillance. The first case of an SMS blaster deployed in the UK came in 2024, when police arrested two individuals, one in London - Huayong Xu, 32, from Croydon, and another unidentified person in Manchester. The City of London Police described it as a “homemade mobile antenna,” \"an illegitimate telephone mast,\" a \"text message blaster,\" and a “first-of-its-kind” device for the UK at the time, although officials did'nt provide much technical detail Since then, numerous cases have led to law enforcement intervention. A year after Xu’s case, Chinese student Ruichen Xiong was sentenced to more than a year in prison in 2025 after being caught driving around North London with an SMS blaster, pinging fraudulent messages to nearby devices. Police secured sentences for three additional cases in 2026, including one of the key organizers behind the operation for which Xiong was working. Di Li, 43, of Wentworth Park, Finchley, was sentenced in June to 48 months in prison for arranging access to SMS blasters and 24 months for conspiring to commit fraud by false representation, with the sentences to be served concurrently. Mohammed Faiyaz Iqbal, 43, of Maple Crescent, Preston, was sentenced in August to more than three and a half years after being arrested while sitting in his van, parked up at the Trafford Centre in Manchester, loaded with an SMS blaster. Police said his messages imitated trusted brands, including Royal Mail, and an analysis of his devices revealed 7,859 compromised payment card details. Following searches of his home, officers found more \"banking material\" and three fake driving licenses used to set up bank accounts and launder the criminal proceeds. Earlier this month, Xiong Ng, 52, a Malaysian national residing in Withington, was sentenced for similar offences, the Manchester Evening News reported. Ng came to the UK in May, and according to his solicitor, did so under the auspices of securing legal driving work to support his son’s engineering education in Germany. He claimed he only realised the work was illegal after time had passed, but continued the job after, despite knowing it was used for fraud. Ng was jailed for 27 weeks, but because he had spent six months on remand, he was released after the hearing and is expected to return to Malaysia, where he worked as a legitimate car salesman for the previous 20 years. ®",
+   "date_published": "2026-12-09T16:07:32+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5309719&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76426f6010",
+   "_first_seen": "2026-12-09T16:16:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76426fc5bb": {
+   "title": "Linux Bug Enables Sandbox Escape in Claude Cowork",
+   "url": "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
+   "content_html": "Your AI agent can be just as useful to an attacker as it is to you, allowing them to quietly run code on your machine while you're not looking.",
+   "date_published": "2026-12-09T16:04:55+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt17f350586c47015e/6b08dd2ca1bdf122378f3672/Sandbox_escape-Paha_L-Getty.jpg?width=1600&amp;quality=80&amp;disable=upscale"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Nate Nelson"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76426fc5bb",
+   "_first_seen": "2026-12-09T16:16:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76426fc8f4": {
+   "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+   "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+   "content_html": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]",
+   "date_published": "2026-12-09T16:04:50+00:00",
+   "authors": [
+    {
+     "name": "Bill Toulas"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76426fc8f4",
+   "_first_seen": "2026-12-09T16:16:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764268102b": {
+   "title": "EPRIS: Polizei kann Aktenhinweise EU-weit abfragen",
+   "url": "https://www.heise.de/news/EPRIS-Polizei-kann-Aktenhinweise-EU-weit-abfragen-11554988.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/EPRIS-Polizei-kann-Aktenhinweise-EU-weit-abfragen-11554988.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/7/2/5/shutterstock_428294329-484141581dbf8945.jpeg\" alt=\"Keyboard\"></a></p><p>Seit dem 9. Dezember 2026 läuft EPRIS. Damit können Polizeibehörden abfragen, ob ein anderer EU-Staat Akten zu einer Person führt – ohne direkten Aktenzugriff.</p>",
+   "date_published": "2026-12-09T16:02:59+00:00",
+   "authors": [
+    {
+     "name": "Marie-Claire Koch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764268102b",
+   "_first_seen": "2026-12-09T16:16:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642696b54": {
+   "title": "IIS2Bleed Windows flaw lets hackers steal ASP.NET keys, achieve RCE",
+   "url": "https://www.bleepingcomputer.com/news/security/iis2bleed-windows-flaw-lets-hackers-steal-aspnet-keys-achieve-rce/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/09/IIS.jpg\" alt=\"IIS.jpg\"></p>A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]",
+   "date_published": "2026-12-09T15:54:06+00:00",
+   "authors": [
+    {
+     "name": "Bill Toulas"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642696b54",
+   "_first_seen": "2026-12-09T16:16:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76426ada08": {
+   "title": "Tetris-Effekt: Wenn der Nachbar zur Nebenmission in GTA 6 wird",
+   "url": "https://www.golem.de/news/tetris-effekt-wenn-der-nachbar-zur-nebenmission-in-gta-6-wird-2612-216193.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216193-613153-613151_rc.jpg\" width=\"416\" height=\"234\" alt=\"216193-613153-613151_rc.jpg\">GTA 6 beeinflusst bei manchen Spielern offenbar die Wahrnehmung des Alltags. Das Phänomen hat mitunter erfreuliche Folgen. (<a href=\"https://www.golem.de/specials/gta-6/\">GTA 6</a>, <a href=\"https://www.golem.de/specials/rockstar/\">Rockstar</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216193&amp;page=1&amp;ts=1796830741\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-09T15:44:18+00:00",
+   "authors": [
+    {
+     "name": "Peter Steinlechner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76426ada08",
+   "_first_seen": "2026-12-09T16:16:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642544ece": {
+   "title": "Personalisierte Anzeigen: EU-Gericht bestätigt Datenschutzauflagen gegen Meta",
+   "url": "https://www.golem.de/news/personalisierte-anzeigen-eu-gericht-bestaetigt-datenschutzauflagen-gegen-meta-2612-216192.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216192-613149-613147_rc.jpg\" width=\"416\" height=\"234\" alt=\"216192-613149-613147_rc.jpg\">Facebook und Instagram dürfen personalisierte Anzeigen weiterhin nicht ohne Einwilligung der Nutzer ausspielen. (<a href=\"https://www.golem.de/specials/eu-dsgvo/\">DSGVO</a>, <a href=\"https://www.golem.de/specials/socialnetwork/\">Soziales Netz</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216192&amp;page=1&amp;ts=1796830022\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-09T15:34:14+00:00",
+   "authors": [
+    {
+     "name": "Friedhelm Greis"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642544ece",
+   "_first_seen": "2026-12-09T16:16:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76425458ea": {
+   "title": "Datadog gibt seinen Connection-Pooler für PostgreSQL als Open Source frei",
+   "url": "https://www.heise.de/news/Datadog-gibt-seinen-Connection-Pooler-fuer-PostgreSQL-als-Open-Source-frei-11554887.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Datadog-gibt-seinen-Connection-Pooler-fuer-PostgreSQL-als-Open-Source-frei-11554887.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/6/7/3/ff700daeff61b73e817d930393d1fc3b_edited_104575289_0736737d47-d410aeafa3e2ffba.jpeg\" alt=\"Analyse: Microsoft kündigt SQL Server für Linux an\"></a></p><p>Der in Go geschriebene Proxy vereint Connection Pooling und Lese-Routing für PostgreSQL. Bei Datadog hat er PgBouncer, HAProxy und Envoy abgelöst.</p>",
+   "date_published": "2026-12-09T15:33:59+00:00",
+   "authors": [
+    {
+     "name": "Kornelius Kindermann"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76425458ea",
+   "_first_seen": "2026-12-09T16:16:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76425563bd": {
+   "title": "US satellites sneak a peek inside China's secretive spaceplane",
+   "url": "https://www.theregister.com/offbeat/2026/12/09/us-satellites-sneak-a-peek-inside-chinas-secretive-spaceplane/5315575",
+   "content_html": "China's secretive spaceplane has been photographed with its payload bay open, giving a rare glimpse inside – although the hardware on show remains unidentified. Vantor satellites collected the images on November 23 and November 30, 2026, showing the spaceplane with its payload bay doors open and a solar array deployed. They follow other images published by the US Defense Intelligence Agency (DIA) in October, which were captured in 2024. WorldView-2 photographed the craft from a distance of 196 km on November 23. WorldView-3 captured it from 121 km on November 30. Vantor estimates the payload bay is about 1 meter deep and 2.5 meters long, with an unidentified component inside. The deployed solar array measures about 2.8 meters square and appears designed to fold into the bay. As with the 2024 images, the spaceplane bears a distinct resemblance to the similarly secretive US Space Force's X-37B, which can spend years in orbit conducting classified activities. Vantor also released a sequence of images showing China's SHIYAN-33 satellite in motion. According to Vantor, the vehicle was \"reportedly involved in a weapons test in October.\" Vantor, formerly Maxar Intelligence, specializes in satellite imagery and spatial intelligence. The images were shared as part of the launch of the company's Space Sentry platform, which allows government and commercial users to keep a continuous eye on objects in space (such as China's vehicles). Will Cocos, executive veep and general manager of Vantor's US government business, said: \"Space is getting more crowded, and we're seeing increasingly concerning behavior from adversaries. China tested a weapon in space, and a Russian satellite came within a kilometer of a U.S. commercial satellite. \"One image only tells you so much. You need to understand how a spacecraft is behaving over time. Space Sentry connects those observations and automates much of the analysis so operators can assess potential threats faster and focus on what to do next.\" That doesn't mean keeping a camera trained on each target continuously. The system combines tracking information, images of other spacecraft, and additional sensor data to identify changes and plan follow-up observations. As for what the spaceplane, Shenlong, might be doing in orbit, it's hard to tell. Vantor reported that the vehicle released an object on both its 2024 and 2026 missions, suggesting it may be testing spacecraft deployment and close maneuvering. Vantor says its May 2024 images also show the spaceplane attached to another satellite. ®",
+   "date_published": "2026-12-09T15:26:51+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=1683582&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76425563bd",
+   "_first_seen": "2026-12-09T16:16:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76425739d3": {
+   "title": "Soundbar Cinebar Pro 2 mit Subwoofer im Test: Teufels Meisterstück",
+   "url": "https://www.heise.de/bestenlisten/testbericht/soundbar-cinebar-pro-2-mit-subwoofer-im-test-teufels-meisterstueck/4jkjg95?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p> Teufels Flaggschiff Cinebar Pro 2 hat erstmals eigene Höhentreiber für Dolby Atmos. Im Test glänzt das 5.1.2-Set bei Filmen, bei Musik braucht es Feintuning.</p>",
+   "date_published": "2026-12-09T15:14:25+00:00",
+   "authors": [
+    {
+     "name": "heise online"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76425739d3",
+   "_first_seen": "2026-12-09T16:16:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764257ae7c": {
+   "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
+   "url": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/posts/2026/12/06/specops-email.jpg\" alt=\"specops-email.jpg\"></p>Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how organizations can strengthen identity security across onboarding and account recovery. [...]",
+   "date_published": "2026-12-09T15:11:31+00:00",
+   "authors": [
+    {
+     "name": "Sponsored by Specops Software"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764257ae7c",
+   "_first_seen": "2026-12-09T16:16:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764251e04d": {
+   "title": "How Do Attackers Get In? What 20,000+ Public Breaches Say About Initial Access",
+   "url": "https://databreaches.net/2026/12/09/how-do-attackers-get-in-what-20000-public-breaches-say-about-initial-access/",
+   "content_html": "Dan Green writes: Read three breach reports and you’ll get at least three different answers about which techniques and tradecraft belong at the top of your priority list. Most of those conclusions are based on private datasets that can’t be checked. Push Security took a different approach. We pulled more than 100,000 records from regulators,...",
+   "date_published": "2026-12-09T14:57:00+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764251e04d",
+   "_first_seen": "2026-12-09T16:16:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764251e047": {
+   "title": "Cyber incident blocks new prescriptions at Waianae Coast Comprehensive Health Center in Hawaii",
+   "url": "https://databreaches.net/2026/12/09/cyber-incident-blocks-new-prescriptions-at-waianae-coast-comprehensive-health-center-in-hawaii/",
+   "content_html": "DysruptionHub reports: Waianae Coast Comprehensive Health Center in Hawaii said Tuesday afternoon it could no longer issue new prescriptions because of a cyber incident. Hours earlier, the center reported an outage affecting all its phone and computer systems. Its clinics and emergency department stayed open, but it warned patients to expect longer waits and difficulty...",
+   "date_published": "2026-12-09T14:57:00+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764251e047",
+   "_first_seen": "2026-12-09T16:16:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764251e044": {
+   "title": "One Hold Fixed This Cybersecurity Law. Senate Democrats May Make That Harder.",
+   "url": "https://databreaches.net/2026/12/09/one-hold-fixed-this-cybersecurity-law-senate-democrats-may-make-that-harder/",
+   "content_html": "Christopher Soghoian writes: Last week, the President quietly signed one of the toughest cybersecurity laws on the books. The Safe Cloud Storage Act shields cloud computing companies that store child sexual abuse evidence for police from lawsuits and prosecution. They get that protection only if they encrypt the material end-to-end, lock down employee access and...",
+   "date_published": "2026-12-09T14:57:00+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764251e044",
+   "_first_seen": "2026-12-09T16:16:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764251e042": {
+   "title": "UK plans new powers to keep suspected hackers on a tight leash",
+   "url": "https://databreaches.net/2026/12/09/uk-plans-new-powers-to-keep-suspected-hackers-on-a-tight-leash/",
+   "content_html": "Connor Jones reports: The UK government plans to introduce cyber risk orders (CROs) that would restrict activities of suspected hackers while they are under investigation, aiming to prevent further criminal offending. The CROs, initially teased in the King’s Speech earlier this year, were confirmed on Wednesday as part of multiple proposed Computer Misuse Act (CMA)...",
+   "date_published": "2026-12-09T14:57:00+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764251e042",
+   "_first_seen": "2026-12-09T16:16:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764251e040": {
+   "title": "Dragos says Iran’s water utility malware was simple and likely AI-written",
+   "url": "https://databreaches.net/2026/12/09/dragos-says-irans-water-utility-malware-was-simple-and-likely-ai-written/",
+   "content_html": "Judith  Murphy reports: The code that disrupted US water systems was reportedly crude, and a security firm thinks a language model helped write it. If you run industrial systems, the worry is how little skill it took. Wired‘s Andy Greenberg reported on December 9 that Dragos, an industrial security firm, has identified the malware behind...",
+   "date_published": "2026-12-09T14:57:00+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764251e040",
+   "_first_seen": "2026-12-09T16:16:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642525784": {
+   "title": "Intel verspricht BIOS-Updates gegen Hyper-Threading-Bug",
+   "url": "https://www.heise.de/news/Intel-verspricht-BIOS-Updates-gegen-Hyper-Threading-Bug-11554953.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Intel-verspricht-BIOS-Updates-gegen-Hyper-Threading-Bug-11554953.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/7/0/6/DSC05395-d35fc1ba855e40b0.jpeg\" alt=\"Ein Intel Core i9-12900K Prozessor in einem Sockel auf einer Hauptplatine\"></a></p><p>In zahlreichen Intel-Prozessoren kann Hyper-Threading einen Fehler auslösen. Intel stellt BIOS-Updates in Aussicht.</p>",
+   "date_published": "2026-12-09T14:53:50+00:00",
+   "authors": [
+    {
+     "name": "Mark Mantel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642525784",
+   "_first_seen": "2026-12-09T16:16:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642525779": {
+   "title": "Tirol-Urlaub: Was Fahrverbote und neue Navi-Regeln für Reisende bedeuten",
+   "url": "https://www.heise.de/news/Tirol-Fahrverbote-gegen-Ausweichverkehr-gelten-ab-19-Dezember-laenger-11554935.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Tirol-Fahrverbote-gegen-Ausweichverkehr-gelten-ab-19-Dezember-laenger-11554935.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/6/9/7/Wipptal_Bernhard_Geiler_ASFINAG-d8900838e5f2771b.jpeg\" alt=\"Wipptal\"></a></p><p>Tirol sperrt Nebenstraßen für Stau-Umfahrer künftig bis November 2027 an Wochenenden. Nicht alle Navis beachten die Änderung. </p>",
+   "date_published": "2026-12-09T14:53:50+00:00",
+   "authors": [
+    {
+     "name": "Florian Pillau"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642525779",
+   "_first_seen": "2026-12-09T16:16:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764253c043": {
+   "title": "Tirol: Fahrverbote gegen Ausweichverkehr gelten ab 19. Dezember länger",
+   "url": "https://www.heise.de/news/Tirol-Fahrverbote-gegen-Ausweichverkehr-gelten-ab-19-Dezember-laenger-11554935.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Tirol-Fahrverbote-gegen-Ausweichverkehr-gelten-ab-19-Dezember-laenger-11554935.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/6/9/7/Wipptal_Bernhard_Geiler_ASFINAG-d8900838e5f2771b.jpeg\" alt=\"Wipptal\"></a></p><p>Tirol sperrt Nebenstraßen für Stau-Umfahrer künftig bis November 2027 an Wochenenden. Nicht alle Navis beachten die Änderung. </p>",
+   "date_published": "2026-12-09T14:43:46+00:00",
+   "authors": [
+    {
+     "name": "Florian Pillau"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764253c043",
+   "_first_seen": "2026-12-09T16:16:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764253c03c": {
+   "title": "Landgericht Karlsruhe weist Klage gegen dm-med ab",
+   "url": "https://www.heise.de/news/Gericht-erlaubt-dm-Versandapotheke-11554963.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Gericht-erlaubt-dm-Versandapotheke-11554963.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/7/1/1/bilddm-14eb9ecadcbdee5b.jpeg\" alt=\"dm shop\"></a></p><p>Darf eine Drogeriemarktkette eine Online-Apotheke eröffnen? Die Wettbewerbszentrale klagte wegen des Patientenschutzes. Nun hat ein Landgericht geurteilt.</p>",
+   "date_published": "2026-12-09T14:43:46+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764253c03c",
+   "_first_seen": "2026-12-09T16:16:54+00:00"
   }
  }
 }
