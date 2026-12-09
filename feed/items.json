@@ -1,77 +1,12 @@
 {
- "updated": "2026-12-09T20:04:57+00:00",
+ "updated": "2026-12-09T21:34:10+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-09T11:22:30+00:00",
-  "newest": "2026-12-09T20:04:10+00:00",
-  "new_items": 4
+  "oldest": "2026-12-09T11:52:28+00:00",
+  "newest": "2026-12-09T21:33:53+00:00",
+  "new_items": 9
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e764db5a930": {
-   "title": "FyshOS 0.1: A first glimpse of Tyde's all-new, all Go desktop",
-   "url": "https://www.theregister.com/os-platforms/2026/12/04/fyshos-01-a-first-glimpse-of-tydes-all-new-all-go-desktop/5314728",
-   "content_html": "If you want to try Tyde, a new Linux desktop built entirely in Go – and not based on Wayland — FyshOS is for you. FyshOS 0.1 is the first shipping version of a desktop whose development this vulture has been watching for several years. It's an all-new desktop environment that runs on good old X.org, and unlike any other Linux desktop environment that we’ve seen so far, it's built in the Go programming language. Specifically, the environment is built using a Go GUI toolkit called Fyne. As the Fyne GitHub repository shows, its development has commits going back seven years, and it reached version 2.8 in July. Appropriately enough, the desktop environment built on Fyne used to be called FyneDesk, but last month it reached version 0.5 and was renamed Tyde. We’re going into the version numbers for two reasons. Firstly, because while the distro is only at its initial 0.1 release, some of the components underneath are rather more mature, and work has been underway for at least six years – indeed it got to the stage of a demo LiveCD back in 2021. Secondly, it long predates ChatGPT and the rise of LLM coding assistants. FyshOS does include support for an AI assistant called Fathom, which defaults to using Claude as its provider, but while the developers may use LLM assistance, this isn’t another project that’s been prompted into existence. Indeed, the release announcement itself says that there's one main thing in this release that is not in Go or part of the project: The installation program. It uses the ordinary Debian installer. We couldn't get installation to complete in VirtualBox – it consistently froze with a black screen at the stage of installing the GRUB bootloader – but it ran fine, if rather slowly, in the QEMU-based UTM hypervisor. Right now, Tyde and FyshOS are still quite rough and feel rather unfinished. It is quite functionally complete – more so, for example, than the Lumina Desktop which is nearly twice as old. Tyde has its own text editor, file manager, login screen, screensaver, settings app, terminal emulator, and so on. It even has a web browser, called Surfy, and an app store. It also includes a standalone presentation app, Slydes, by the main author Andrew Williams. His blog mentions that he was recently in a severe road accident, and as the veteran of a couple of those, we can report that they do tend to focus your mind very effectively. Perhaps it felt like a good time to release something, even it is not yet all the way there. It's relatively rare to see completely new independent desktops appear, and rarer still that they're in relatively new languages – but we found the rapid development of System76's new COSMIC, built in Rust in about four years, rather inspiring. Tyde joins good company. ®",
-   "date_published": "2026-12-04T20:46:26+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5314755&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764db5a930",
-   "_first_seen": "2026-12-04T20:49:52+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764db5a92e": {
-   "title": "Latest brain-reading LLM can see into your mind's eye with startling accuracy",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/04/latest-brain-reading-llm-can-see-into-your-minds-eye-with-startling-accuracy/5314721",
-   "content_html": "We've seen AIs that can pick out a few sentences from brain scans. But now one promises to identify aspects of what someone is perceiving. Researchers at AI startup Sabi say that they’ve developed an AI model that can, with a feed of electroencephalogram (EEG) data, identify 40 categories of concepts from electrical activity in the brain. No implants needed, either - the system uses electrodes positioned on the scalp. Dubbed Brain-LLM, the specially trained model uses 10-second snippets of EEG data to infer what a person is perceiving at a given moment. It builds on a foundation model trained on 60,000 hours' worth of EEG recordings, with its concept-decoding experiments involving people reading text and watching videos. New data is acquired from electrode caps, and Sabi's EEG codec compresses the brain data into a 4 kbps stream that's then piped into the model for interpretation. To understand how we can intuit particular thoughts from EEGs, it helps to understand a bit about how the brain works. It’s well established that different elements of thought come from different parts of the brain. “A concept like coffee is a pattern of small patches in many regions that light up together, covering what it looks like, how it smells, what you do with it and the word itself,” the researchers gave as one example in their writeup. Greater electrode coverage across a person's scalp can provide a more detailed picture of brain activity, improving the model's ability to decode concepts. And interpret it did: According to the report, Brain-LLM correctly identifies concept categories around 36 percent of the time from individual 10-second recordings, rising to around 76 percent when combining 12 trials. The EEG decoder outputs data in a form best described as a JSON object, where the different attributes the model has sussed out are presented with predicted values and confidence scores. This is the second time we've written about brain-reading AI in as many days, with The Register covering news on Thursday about a pretrained version of Qwen served data gathered from implanted brain electrodes via a specially trained adapter. That model, as we reported, was able to suss out particular sentences a person was thinking within a single word nearly half the time. A demo consisting of several examples of EEG readings from Sabi’s experiment is available to interrogate on its research website. As for why Sabi did this experiment, it’s directly related to the company’s main business, which is creating beanies, watch caps, and other hats that include embedded EEG sensors that can be used to connect to an AI agent you can control by thinking about what you want. It’s not clear how far along Sabi is on the development of its EEG hats, or whether its brain scanning tech can actually control AI in any meaningful way yet - the capability is already there, though. According to the report, LLMs can use decoded thoughts as “guidance for subsequent prompts,” and Sabi already has a “series of open-source LLMs post-trained for agentic actions and tool and computer use.” “As models carry out longer and more complex tasks on their own, the limiting factor shifts to how fully we can tell them what we want,” the company said. “A typed prompt captures a small part of the intent and leaves the rest for the model to guess.” AI that reads your mind, in other words, is inevitable. What a brave new world. ®",
-   "date_published": "2026-12-04T20:46:26+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5314739&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764db5a92e",
-   "_first_seen": "2026-12-04T20:49:52+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764dca5fad": {
-   "title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
-   "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
-   "content_html": "The ABA said its website has been subject to 'a high volume of AI-powered malicious activity\" since November 24, and has no time frame for restoration.",
-   "date_published": "2026-12-04T21:18:19+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/aba_logo_969f7e0831.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764dca5fad",
-   "_first_seen": "2026-12-04T21:44:05+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764dcb9e7f": {
-   "title": "Millions of PLCs At Risk From 40 New CODESYS Bugs",
-   "url": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
-   "content_html": "Vulnerabilities in programmable logic controllers (PLCs) could expose safety-critical machinery to attacks, and patching isn't a simple solution.",
-   "date_published": "2026-12-04T21:06:37+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt47b5184e7fe8f437/6b131828dd731effcf53e4a9/PLC-piyaset-Getty.jpg?width=1600&amp;quality=80&amp;disable=upscale"
-    }
-   ],
-   "authors": [
-    {
-     "name": "Nate Nelson"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764dcb9e7f",
-   "_first_seen": "2026-12-04T21:44:05+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e764dcd9b5b": {
    "title": "Friday Squid Blogging: Giant Squid in Newfoundland",
    "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
@@ -9865,6 +9800,132 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764276679a",
    "_first_seen": "2026-12-09T20:04:57+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76429bbf65": {
+   "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
+   "content_html": "The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack with an AI-assisted component.",
+   "date_published": "2026-12-09T21:33:53+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltba2ee27213c7f2cc/6b19b8ccf517c33a2d11fa83/robot_peeking_through_blinds-Moor_Studio-GettyImages-1746666469.jpg?width=1600&amp;quality=80&amp;disable=upscale"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Alexander Culafi"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76429bbf65",
+   "_first_seen": "2026-12-09T21:34:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764284ebef": {
+   "title": "Critical Microsoft NemesIIS bug under widespread attack just hours after disclosure",
+   "url": "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704",
+   "content_html": "Attackers have exploited a critical, unauthenticated remote code execution vulnerability dubbed NemesIIS, affecting Microsoft's IIS and .NET Framework, to compromise more than 700 organizations within 24 hours of its disclosure, according to Huntress. Redmond disclosed the code-injection vulnerability, tracked as CVE-2026-142748, during December’s massive Patch Tuesday CVE dump, initially labeling it as “exploitation more likely.” Searchlight Cyber and OpenAI jointly reported the vulnerability to Microsoft on December 2. IIS is Microsoft's web server software for Windows, hosting websites and applications, including ASP.NET apps. The vulnerability allows attackers to execute code on affected servers without authenticating. It’s also “trivial” to exploit, security analysts tell us. “A single web request containing a specially crafted path is all that is required for exploitation,” watchTowr threat-intel analysts said on Wednesday. Because the issue exists in the ASP.NET runtime compilation pipeline - not in a specific application - third-party apps and frameworks that use this pipeline may also be affected. “It’s hard to overstate just how large the attack surface is for a vulnerability like this,” Jake Knott, head of threat intelligence at exposure management firm watchTowr, told The Register. “ASP.NET on the .NET Framework is everywhere and has been for decades, powering everything from bespoke internal web applications and hobby deployments to some of the largest enterprise applications and software out there.” Soon after Microsoft published its Patch Tuesday fix, VulnCheck released a root-cause analysis with a basic proof-of-concept exploit, and Searchlight Cyber published a full technical write-up a day later. Also on Wednesday, both the US Cybersecurity and Infrastructure Security Agency (CISA) and the UK’s National Cyber Security Centre (NCSC) warned that the bug was under attack. The NCSC “strongly urges” defenders to follow Microsoft’s upgrade guidance, and where possible, isolate affected systems and replace them with fully patched versions. Organizations should also restart affected servers after patching and investigate for signs of compromise, as applying the updates alone will not remove attackers who have already gained access. CISA set a Saturday deadline for American federal agencies to update their systems to fixed versions. Within a day of the flaw's disclosure, private security firms began reporting widespread exploitation. As of 1900 UTC, Huntress analysts told The Register that they have observed 877 compromised IIS servers across 788 organizations. So far, no one has attributed these attacks to a specific criminal group or multiple named groups. Post-exploitation activity includes enumeration commands, cryptominers, privilege escalation tools, credential harvesting - specifically AWS credentials and secrets - webshells, and Cobalt Strike beacons. “The window where attackers were just running whoami and poking around closed fast,” Ben Bernstein, Huntress cybersecurity advisors manager, told The Register. “Our SOC is now seeing active post-exploitation across these incidents, including webshells, XMRig cryptominers, GodPotato for privilege escalation to SYSTEM, and targeted searches for AWS keys and ASP.NET machine keys inside web directories.” GodPotato is a Windows privilege escalation tool that allows attackers with existing service-level account privileges to elevate to SYSTEM control. “In several incidents, actors are also pulling down NukeRAT, an open-source C2 framework, to maintain access,” Bernstein added. “Given how trivial it is to fire off an exploit for NemesIIS, we are likely looking at a mix of automated scanners, AI-assisted tools, and human operators rushing to claim footholds before organizations patch, setting the stage for follow-on attacks like ransomware.” Mandiant CTO Charles Carmakal also weighed in on Wednesday, warning that the Google-owned incident response biz is aware of active exploitation, and urging organizations to apply Microsoft's .NET Framework patches “as soon as possible” and also restart affected servers. “Given the active exploitation, even if you patch your systems today, please examine your IIS systems for evidence of compromise and unexpected files on disk,” Carmakal said on LinkedIn. “Some incidents involve the theft of the ASP.NET machineKey. You may need to rotate the machine keys and any exposed application secrets after patching. Patching alone will not eradicate post-exploitation access or prevent attackers from using stolen machine keys to regain code execution via ViewState.” Microsoft did not immediately respond to The Register’s inquiries, including how many organizations have been compromised. We will update this story as we learn more. ®",
+   "date_published": "2026-12-09T21:23:13+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5299596&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764284ebef",
+   "_first_seen": "2026-12-09T21:34:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76428613df": {
+   "title": "NemesIIS is living up to its name: Hackers are scanning servers for latest Microsoft vulnerability",
+   "url": "https://cyberscoop.com/nemesiis-cve-2026-142748-microsoft-aspnet-vulnerability-exploited/",
+   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2305359426-1.jpg\" alt=\"GettyImages-2305359426-1.jpg\"></p><p>Security researchers said Wednesday that attackers began exploiting a critical, newly patched vulnerability in Microsoft’s ASP.NET software within hours of its disclosure, reaching hundreds of servers before many administrators had a chance to install the patch.</p> \n \n \n \n<p>The flaw, tracked as CVE-2026-142748 and dubbed “NemesIIS,” carries a 9.8 on the CVSS scale. Microsoft and the security firm Searchlight Cyber <a href=\"https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/\">disclosed it Tuesday</a> as part of the company’s December security updates. It allows an unauthenticated attacker to run code on a server with a single crafted web request, no login required. Affected systems run ASP.NET applications on the .NET Framework and Windows Server versions dating to 2012. Newer .NET platforms are not affected. Searchlight described the bug as a chain of logic errors rather than memory corruption, exploitable in default configurations.</p> \n \n \n \n<p>Cybersecurity firm Huntress said <a href=\"https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet\">it observed exploitation</a> in the hours after the patch was released, affecting at least 400 servers across 200 organizations in its telemetry. Researchers said the activity appeared to be early-stage reconnaissance: basic commands testing whether servers could be compromised, with no evidence of lateral movement, credential access or data theft. Requests came from multiple internet addresses, and Huntress said it had not attributed them to a named group.</p> \n \n \n \n<p>VulnCheck detected exploitation Wednesday morning, estimating that at least 2.2 million internet-facing hosts run Microsoft products that use IIS, the affected Windows web server software. Its data showed roughly 245,000 hosts advertising ASP.NET version 4.0 and more than 111,000 running Exchange.</p> \n \n \n \n<p>Coalition, a cyber insurance provider, said its honeypot network recorded 6,251 requests attempting to exploit the vulnerability from 61 addresses in 22 countries between 7 a.m. and 3 p.m. UTC Wednesday. The company began notifying more than 15,000 policyholders it considered potentially at risk.</p> \n \n \n \n<p>“The threat is not theoretical; it is real,” said Joe Toomey, vice president of underwriting security at Coalition. “Mark my words, this is going to be significant and dramatic. Ransomware, data exfiltration, and extortion… the whole boat. This will be the most impactful vulnerability we’ve seen this year. Patching this is on a different level of urgency.”</p> \n \n \n \n<p>WatchTowr and ThreatLocker, two other security firms, also reported exploitation attempts matching public exploit code. ThreatLocker said it saw activity within three minutes of the announcement, mostly attackers running simple commands such as “whoami” to test exploitability.</p> \n \n \n \n<p>Researchers noted that successful exploitation leaves unusual traces. Huntress said standard HTTP status codes are unreliable indicators of a successful attack and identified a distinct footprint left by code compilation: 182 Visual Basic compiler processes across 91 compilation events on systems it examined.</p> \n \n \n \n<p>The speed of the activity reflects broader changes in the vulnerability landscape, said Danny Jenkins, CEO of ThreatLocker. He said artificial intelligence tools are helping identify flaws faster than humans can, compressing the time between disclosure and attack.</p> \n \n \n \n<p>“Every disclosure starts a timer,” he said.</p> \n \n \n \n<p>Huntress warned that patching alone will not remove attackers who have already gained access to a server.</p> \n \n \n \n<p>No data theft or ransomware linked to the flaw has been reported so far.</p> \n<p>The post <a href=\"https://cyberscoop.com/nemesiis-cve-2026-142748-microsoft-aspnet-vulnerability-exploited/\">NemesIIS is living up to its name: Hackers are scanning servers for latest Microsoft vulnerability</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
+   "date_published": "2026-12-09T21:12:38+00:00",
+   "authors": [
+    {
+     "name": "Greg Otto"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76428613df",
+   "_first_seen": "2026-12-09T21:34:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764287b1d4": {
+   "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+   "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/10/21/cloud-servers.jpg\" alt=\"cloud-servers.jpg\"></p>Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
+   "date_published": "2026-12-09T20:58:20+00:00",
+   "authors": [
+    {
+     "name": "Bill Toulas"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764287b1d4",
+   "_first_seen": "2026-12-09T21:34:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642808ee0": {
+   "title": "Dark Web History – Why the US Navy Gave Away Onion Routing",
+   "url": "https://www.darknet.org.uk/2026/12/dark-web-history-why-us-navy-stickler/",
+   "content_html": "<p><img src=\"https://www.darknet.org.uk/wp-content/uploads/2026/12/dark-web-history-why-us-navy-stickler.webp\" alt=\"dark-web-history-why-us-navy-stickler.webp\"></p>Onion routing began in a US Navy lab in 1995, and Tor grew out of it. A summary of the Stickler Files episode on dark web history: why a network only the Navy used would have pointed back at the Navy, and who came to share it.",
+   "date_published": "2026-12-09T20:50:31+00:00",
+   "authors": [
+    {
+     "name": "Darknet"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642808ee0",
+   "_first_seen": "2026-12-09T21:34:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642815fa8": {
+   "title": "Kansas attorney general settles data breach lawsuit with Baker University for $50,000",
+   "url": "https://databreaches.net/2026/12/09/kansas-attorney-general-settles-data-breach-lawsuit-with-baker-university-for-50000/",
+   "content_html": "Tim Carpenter reports: Attorney General Kris Kobach said Wednesday a lawsuit against Baker University for unreasonably delaying notice of a 2024 ransomware attack affecting more than 34,000 people has been settled for a minimum penalty of $50,000. Kobach said the sanction could grow to $75,000 if a court found the Baldwin City college failed to...",
+   "date_published": "2026-12-09T20:43:14+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642815fa8",
+   "_first_seen": "2026-12-09T21:34:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76428c0792": {
+   "title": "Google: Unternehmen weltweit erhalten Zugang zu „Gemini for business“",
+   "url": "https://www.heise.de/news/Google-Unternehmen-weltweit-erhalten-Zugang-zu-Gemini-for-business-11555400.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Google-Unternehmen-weltweit-erhalten-Zugang-zu-Gemini-for-business-11555400.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/9/3/5/google-gemini-shutterstock-8ca59f6731c08865.jpeg\" alt=\"Finger schwebt über Gemini-App-Icon auf dem Smartphone-Bildschirm.\"></a></p><p>Googles KI-Agent Gemini für Unternehmen ist ab sofort weltweit verfügbar und erhält neue Funktionen. Firmen können KI-Modelle der Wettbewerber einbinden.</p>",
+   "date_published": "2026-12-09T20:19:56+00:00",
+   "authors": [
+    {
+     "name": "Andreas Knobloch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76428c0792",
+   "_first_seen": "2026-12-09T21:34:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76428c513f": {
+   "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+   "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/10/21/robot.jpg\" alt=\"robot.jpg\"></p>A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
+   "date_published": "2026-12-09T20:17:34+00:00",
+   "authors": [
+    {
+     "name": "Bill Toulas"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76428c513f",
+   "_first_seen": "2026-12-09T21:34:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76428d93eb": {
+   "title": "Congress races to act on CISA 2015 extension, defense cyber provisions, surveillance powers",
+   "url": "https://cyberscoop.com/fisa-section-702-reauthorization-congress-jay-clayton-trump/",
+   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2308889913.jpg\" alt=\"GettyImages-2308889913.jpg\"></p><p>The two chief legislative priorities for Congress during its current lame-duck session address important cyber policy matters: Extension of an expiring cybersecurity threat data sharing law, renewal of expired surveillance authorities and an array of defense-related cyber provisions.</p> \n \n \n \n<p>But with the House and Senate taking different tacks to those two priorities — lawmakers late Tuesday unveiled the texts for the House <a href=\"https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/bill-text-further-continuing-appropriations-legislative-branch-military-construction-and-veterans-affairs-and-extensions-act-2027.pdf\">continuing resolution</a> (CR) to keep the government going, and two <a href=\"https://rules.house.gov/sites/evo-subsites/republicans-rules.house.gov/files/documents/ndaa27_hr_xml.pdf\">competing versions</a> of the <a href=\"https://www.armed-services.senate.gov/imo/media/doc/fy27_ndaa_text.pdf\">fiscal 2027</a> National Defense Authorization Act (NDAA) — the methods by which each chamber is trying to advance those proposals are scattered.</p> \n \n \n \n<h4>Continuing resolution</h4> \n \n \n \n<p>The Cybersecurity Information Sharing Act of 2015 (CISA 2015) is set to expire Friday, the same time the government would run out of money if a CR isn’t passed. The 2015 law provides protection from lawsuits for companies that share cyber threat information with the government and each other. It’s been extended numerous times since its first expiration in September of last year.</p> \n \n \n \n<p>The CISA 2015 extension would go through March 19 under the House CR, identical to the timeframe of the government funding continuation.</p> \n \n \n \n<p>Business groups had <a href=\"https://cyberscoop.com/business-groups-cisa-2015-renewal-ndaa-cybersecurity/\">sought to attach</a> a 10-year extension of CISA 2015 to the NDAA this year. And both versions of the NDAA include just that, in the form of a version of House Homeland Security Chairman Andrew Garbarino’s legislation that his panel approved last year. The New York Republican wrote an extension that includes <a href=\"https://cyberscoop.com/house-panel-approves-cyber-information-sharing-grant-legislation-as-expiration-deadlines-loom/\">some updates</a>.</p> \n \n \n \n<p>The chances for the CR to pass and avert a government shutdown are complicated by a variety of factors, such as funding for the <a href=\"https://x.com/justfp/status/2130711732532437267\">Iran war</a> and a differing approach in the Senate, which is seeking to combine a CR with <a href=\"https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/\">other proposals</a>.</p> \n \n \n \n<h4>NDAA</h4> \n \n \n \n<p>This year’s NDAA also includes some additional cyber language. <a href=\"https://breakingdefense.com/2026/12/in-1-1t-defense-policy-bill-no-defense-department-renaming-or-iran-restrictions/\">It’s rare</a> for <a href=\"https://rules.house.gov/sites/evo-subsites/republicans-rules.house.gov/files/documents/ndaa27_hr_xml.pdf\">the House</a> and <a href=\"https://www.armed-services.senate.gov/press-releases/senate-armed-services-committee-releases-ndaa-text\">the Senate</a> to release competing versions of the legislation this late in the process, although the major cyber provisions are found in both iterations.</p> \n \n \n \n<p>One provision would mandate that contractors develop an <a href=\"https://cyberscoop.com/ai-bill-of-materials-policy-roadmap/\">artificial intelligence bill of materials</a> for AI products they sell to the Defense Department, to give the Pentagon a better sense of the components of those products.</p> \n \n \n \n<p>Another AI provision would require the department to develop guidance to identify and remove AI products developed by companies deemed national security risks. And yet another AI provision would require DOD to report, analyze and fix vulnerabilities and incidents that arise from development or operation of AI systems within the department.</p> \n \n \n \n<p>Also under the legislation, DOD would have to adopt timelines for post quantum cryptographic solutions.</p> \n \n \n \n<p>One significant provision that didn’t make the cut, though, is Senate language that would have <a href=\"https://securityandtechnology.org/event/contractors-at-the-keyboard-private-offensive-cyber-operations-authorities-in-the-fy2027-senate-ndaa/\">provided authorization</a> for contractors to conduct cyber operations.</p> \n \n \n \n<h4><strong>S</strong>ection 702</h4> \n \n \n \n<p>The Senate version of the NDAA would extend warrantless surveillance powers under Section 702 of the Foreign Intelligence Surveillance Act that are currently expired for three years. The House is moving to consider the extension of Section 702 separately.</p> \n \n \n \n<p>The bills differ in how they handle Section 702, under which the government can query a database of communications with foreign targets using U.S. citizens’ personal information. The Senate bill would <a href=\"https://cyberscoop.com/section-702-reauthorization-ndaa-debate/\">extend those powers</a>, but the House bill would not.</p> \n \n \n \n<p>Leadership in both chambers is ultimately trying to win passage for a version of the extension that makes some changes to those spying powers, the <a href=\"https://rules.house.gov/bill/119/hr-11245\">Foreign Intelligence Accountability Act</a>. The House Rules Committee is setting up a floor procedure for the bill, which the Senate Armed Services Committee folded into its version of the NDAA.</p> \n \n \n \n<p>While advocates of that legislation have touted new protections, a significant number of lawmakers from both parties have long indicated they will oppose any extension to the spying powers that doesn’t include a warrant requirement.</p> \n \n \n \n<p>“Don’t sell out Americans’ rights. Don’t rubber stamp warrantless mass-surveillance,” Sen. Ron Wyden, D-Ore., said in a statement. “It would be unconscionable for any Democrat to hand Trump powerful spying powers, a month after Americans overwhelmingly told Congress to stand up to Donald Trump’s abuses. Congress must put guardrails on FISA and AI-powered surveillance, or members will be responsible when Trump abuses spying authorities for his own benefit.”</p> \n \n \n \n<p>The Trump administration has been pressing Congress to act on an extension of the powers, which are currently continuing under a court order.</p> \n \n \n \n<p>The surveillance program is “vital to America’s national security,” Director of National Intelligence Jay Clayton <a href=\"https://x.com/Undercovermcx/status/2130514427786997802\">said Tuesday</a>. “It has helped save thousands of lives by protecting Americans at home and our personnel serving overseas from terrorism.”</p> \n<p>The post <a href=\"https://cyberscoop.com/fisa-section-702-reauthorization-congress-jay-clayton-trump/\">Congress races to act on CISA 2015 extension, defense cyber provisions, surveillance powers</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
+   "date_published": "2026-12-09T20:06:42+00:00",
+   "authors": [
+    {
+     "name": "Tim Starks"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76428d93eb",
+   "_first_seen": "2026-12-09T21:34:10+00:00"
   }
  }
 }
