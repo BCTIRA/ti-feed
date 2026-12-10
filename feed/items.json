@@ -1,45 +1,12 @@
 {
- "updated": "2026-12-10T05:14:56+00:00",
+ "updated": "2026-12-10T07:19:39+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-09T12:56:46+00:00",
-  "newest": "2026-12-10T05:11:13+00:00",
-  "new_items": 3
+  "oldest": "2026-12-09T14:23:46+00:00",
+  "newest": "2026-12-10T07:13:50+00:00",
+  "new_items": 16
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e764de32a71": {
-   "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-   "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-   "content_html": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them. \n \nThe vulnerabilities are listed below - \n \n \n  CVE-2026-80325 (CVSS score: 9.3)",
-   "date_published": "2026-12-05T05:55:49+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJHtrZ34R5gZH2s3YhEhnJjtm0f-ReoFEdQyikh2JamXW-nbW_HBSFfBiiqXWZZxnF0gVLOxCmr-21hv21UCpYaP_Vq8F1ORrHmnZka5rmvJU8kqVySq9-fYtKNBZKRDmfqdHQY8YGzWicMyRSon0zqoGVYuvLVW8oNNaiy-3jL4OCPv5sStpq7JRGu2rs/s1600/cisaa.png"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764de32a71",
-   "_first_seen": "2026-12-05T06:23:50+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764de3deb8": {
-   "title": "Smart-TVs: So sammeln die Geräte Daten, so verhindern Sie es | c’t uplink",
-   "url": "https://www.heise.de/news/Smart-TVs-So-sammeln-die-Geraete-Daten-so-verhindern-Sie-es-c-t-uplink-11549198.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Smart-TVs-So-sammeln-die-Geraete-Daten-so-verhindern-Sie-es-c-t-uplink-11549198.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/7/7/6/Zeichenfla__che_3.3.1-e14601883d0ab564.jpeg\" alt=\"Aufmacherbild c't uplink zeigt Redakteur mit externen Datenträgern in der Hand\"></a></p><p>Smart TVs sind bequeme Streaming-Zentralen und gierige Datenkraken zugleich. Im c’t uplink diskutieren wir, wie man das Beste aus aktuellen Modellen herausholt.</p>",
-   "date_published": "2026-12-05T05:45:28+00:00",
-   "authors": [
-    {
-     "name": "Greta Friedrich"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764de3deb8",
-   "_first_seen": "2026-12-05T06:23:50+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e764de4180a": {
    "title": "Developer-Häppchen: Laravel wagt Rust, Next.js legt beim Build-Tempo zu",
    "url": "https://www.heise.de/news/Developer-Haeppchen-Laravel-wagt-Rust-Next-js-legt-beim-Build-Tempo-zu-11548021.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -64,78 +31,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764de41809",
-   "_first_seen": "2026-12-05T07:47:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764de5c7b1": {
-   "title": "Dunst und Strukturen: Die Bilder der Woche 49",
-   "url": "https://www.heise.de/news/Dunst-und-Strukturen-Die-Bilder-der-Woche-49-11547246.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Dunst-und-Strukturen-Die-Bilder-der-Woche-49-11547246.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/7/8/6/2811_Wetterwechsel-51d9abe0fa38d720.jpeg\" alt=\"Felsen und Bäume im Nebel\"></a></p><p>Von vernebelten Deichen bis zu filigranen Mustern: Diese Woche beeindrucken Stille, Struktur und besondere Lichtstimmungen.</p>",
-   "date_published": "2026-12-05T07:06:38+00:00",
-   "authors": [
-    {
-     "name": "Hendrik Vatheuer"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764de5c7b1",
-   "_first_seen": "2026-12-05T07:47:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764de5c79b": {
-   "title": "BlueSpice wird Wiki-Plattform des Bundes",
-   "url": "https://www.heise.de/news/BlueSpice-wird-Wiki-Plattform-des-Bundes-11550273.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/BlueSpice-wird-Wiki-Plattform-des-Bundes-11550273.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/3/1/9/shutterstock_580970338-46ec23de0a343356.jpeg\" alt=\"Eine Lupe im Vordergrund zeigt die Wikipedia Grafik aus Puzzlebausteinen vergrößert.\"></a></p><p>Confluence und Jira Data Center laufen im März 2029 aus. Das ITZBund baut beim Wissensmanagement der Behörden jetzt auf BlueSpice.</p>",
-   "date_published": "2026-12-05T07:06:38+00:00",
-   "authors": [
-    {
-     "name": "Kornelius Kindermann"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764de5c79b",
-   "_first_seen": "2026-12-05T07:47:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764de6a89e": {
-   "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-   "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-   "content_html": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. \n \nThe spyware, dubbed UltraMob, was available on the app marketplace under the name MySupport and targeted iPhone users in Italy. Statistics",
-   "date_published": "2026-12-05T06:55:22+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3Ij24NZkLaPJ1UFRAK1MPoJWxxMRq3wKSkyEGv14iTp7BwITcBDXPnV_uazWpsc-rMCdxrqHAV60QepErGGJDmBGcIqn9eksw0BeyBBF3mD-w6TOPvemv1XSZgIzFb83IuVptoseaFd_6FlUKMMwfn978yS8uTIa99R5oCVLh3ulSNS0WIPiIQvPvtPmL/s1600/apple-spyware.png"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764de6a89e",
-   "_first_seen": "2026-12-05T07:47:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764de7bf32": {
-   "title": "Atomwaffentests: Plutoniumspuren in Gewässern als Datierungshilfe",
-   "url": "https://www.golem.de/news/atomwaffentests-plutoniumspuren-in-gewaessern-als-datierungshilfe-2612-216005.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216005-612410-612408_rc.jpg\" width=\"416\" height=\"234\" alt=\"216005-612410-612408_rc.jpg\">Weil die oberirdischen Atomwaffentests der letzten 80 Jahre große technische Unterschiede aufweisen, lassen sich die Spuren gut auseinanderhalten. (<a href=\"https://www.golem.de/specials/militaer/\">Militär</a>, <a href=\"https://www.golem.de/specials/fallout/\">Fallout</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216005&amp;page=1&amp;ts=1796452261\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-05T06:41:17+00:00",
-   "authors": [
-    {
-     "name": "Mario Petzold"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764de7bf32",
-   "_first_seen": "2026-12-05T07:47:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764de7bf21": {
-   "title": "Zu dunkel, zu pixelig, zu unergonomisch: Technik zum Abgewöhnen",
-   "url": "https://www.golem.de/news/zu-dunkel-zu-pixelig-zu-unergonomisch-technik-zum-abgewoehnen-2612-215982.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/215982-612153-612151_rc.jpg\" width=\"416\" height=\"234\" alt=\"215982-612153-612151_rc.jpg\">Vom Tamagotchi bis zur Magic Mouse: Über sinnlose Technik, die es zum Glück nicht mehr oder leider immer noch gibt. Von Andrea Maurer (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>, <a href=\"https://www.golem.de/specials/blu-ray/\">Blu-ray</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=215982&amp;page=1&amp;ts=1796452202\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-05T06:41:17+00:00",
-   "authors": [
-    {
-     "name": "Andrea Maurer"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764de7bf21",
    "_first_seen": "2026-12-05T07:47:23+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e764df187fc": {
@@ -10033,6 +9928,223 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7642b9ed1c",
    "_first_seen": "2026-12-10T05:14:56+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642ccc490": {
+   "title": "heise-Angebot: iX-Workshop: Sichere Softwareentwicklung – Schwachstellen erkennen und vermeiden",
+   "url": "https://www.heise.de/news/iX-Workshop-Sichere-Softwareentwicklung-Schwachstellen-erkennen-und-vermeiden-11546819.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/iX-Workshop-Sichere-Softwareentwicklung-Schwachstellen-erkennen-und-vermeiden-11546819.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/5/7/1/Sichere-Softwareentwicklung_ticker_1920x1080-1261a0ddbc36e68e.png\" alt=\"Schiff auf einem Fluss mit beleuchteten Ufern\"></a></p><p>Lernen Sie praxisnah, wie Sie Schwachstellen in Anwendungen gezielt vorbeugen und einen sicheren Entwicklungsprozess in Ihrem Unternehmen verankern.</p>",
+   "date_published": "2026-12-10T07:13:50+00:00",
+   "authors": [
+    {
+     "name": "Ilona Krause"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642ccc490",
+   "_first_seen": "2026-12-10T07:19:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642ccc48b": {
+   "title": "EU macht Weg frei für digitalen Euro",
+   "url": "https://www.heise.de/news/EU-macht-Weg-frei-fuer-digitalen-Euro-11555512.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/EU-macht-Weg-frei-fuer-digitalen-Euro-11555512.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/9/9/1/shutterstock_1765835408-476ff53e3f65ccca.jpeg\" alt=\"Ein Euro-Symbol als dreidimensionale Struktur aus vielen vertikalen Stäben auf einer unebenen Oberfläche\"></a></p><p>Der digitale Euro rückt näher: EU-Parlament und Mitgliedstaaten haben sich auf einen Rechtsrahmen geeinigt. Wann er kommt, ist noch unklar.</p>",
+   "date_published": "2026-12-10T07:13:50+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642ccc48b",
+   "_first_seen": "2026-12-10T07:19:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642ccc48a": {
+   "title": "Australiens Social-Media-Verbot: TikTok muss Strafe zahlen",
+   "url": "https://www.heise.de/news/Australiens-Social-Media-Verbot-TikTok-muss-Strafe-zahlen-11555526.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Australiens-Social-Media-Verbot-TikTok-muss-Strafe-zahlen-11555526.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/9/9/8/shutterstock_2525864709-d3c5c3072c7968b2.jpeg\" alt=\"Ein Smartphone zeigt eine App-Übersicht mit verschiedenen Social-Media-Logos.\"></a></p><p>Zum Jahrestag der Altersbeschränkung muss TikTok als erster Konzern eine Strafe zahlen. Die Aufsichtsbehörde ermittelt auch gegen andere Plattformen.</p>",
+   "date_published": "2026-12-10T07:13:50+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642ccc48a",
+   "_first_seen": "2026-12-10T07:19:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642cdeed0": {
+   "title": "BMW Designworks:: KI-Rollstuhl soll Treppen überwinden können",
+   "url": "https://www.golem.de/news/bmw-designworks-ki-rollstuhl-soll-treppen-ueberwinden-koennen-2612-216200.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216200-613179-613177_rc.jpg\" width=\"416\" height=\"234\" alt=\"216200-613179-613177_rc.jpg\">Pixelwerks plant einen elektrischen Rollstuhl mit KI-Navigation, teilautonomer Steuerung und Treppenfunktion. (<a href=\"https://www.golem.de/specials/barrierefreiheit/\">Barrierefreiheit</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216200&amp;page=1&amp;ts=1796885941\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-10T07:03:36+00:00",
+   "authors": [
+    {
+     "name": "Andreas Donath"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642cdeed0",
+   "_first_seen": "2026-12-10T07:19:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642cdef3d": {
+   "title": "Steam-Kartellklage: Valve muss sich ab Mai 2027 vor einer Jury verantworten",
+   "url": "https://www.heise.de/news/Steam-Kartellklage-Valve-muss-sich-ab-Mai-2027-vor-einer-Jury-verantworten-11555508.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Steam-Kartellklage-Valve-muss-sich-ab-Mai-2027-vor-einer-Jury-verantworten-11555508.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/9/8/9/shutterstock_2678565633-0ff912c31ae06dc8.jpeg\" alt=\"Ein Bildschirm zeigt den digitalen Steam-Store.\"></a></p><p>Die Kartellklage von Spieleentwicklern gegen Valve geht in die Hauptverhandlung. Ab Mai 2027 entscheidet eine Jury über Steams Geschäftspraktiken.</p>",
+   "date_published": "2026-12-10T07:03:35+00:00",
+   "authors": [
+    {
+     "name": "Daniel Herbig"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642cdef3d",
+   "_first_seen": "2026-12-10T07:19:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642cf9cea": {
+   "title": "Jensen Huang kissed $189 million goodbye when he quit as CEO, embraced $1 salary to return",
+   "url": "https://www.theregister.com/legal/2026/12/10/jensen-huang-kissed-189-million-goodbye-when-he-quit-as-ceo-embraced-1-salary-to-return/5315772",
+   "content_html": "Nvidia’s compensation committee determined that returning CEO Jensen Huang’s salary should be just $1, down from $1.5 million, a condition he agreed to before rejoining the company. That nugget of news appeared in a quarterly Form 8-K filing Nvidia lodged on Wednesday, a few days past the usual deadline for such regulatory niceties because the GPU giant needed to make sure it delivered a faithful account of the recent turbulence at the company. The Form 8-K also reveals that Huang forfeited around $189 million of unvested equity awards when he resigned his post, and that Nvidia’s board won’t compensate him with stock or cash rewards until FY 2029. Huang won’t need to sell his leather jacket collection to pay the bills as he’s earned billions in stock and cash during his time at Nvidia and still owns around 3.5 percent of Nvidia’s shares. Selling a fraction of that would set him up for life, making the changes in his compensation plan a slap on the wrist. But Nvidia has warned investors it may take other hits soon. In its Form 10-Q, the company noted it’s the subject of several lawsuits arising from Huang’s relationship with Alice Huang, a former executive at neocloud Megapseed, and a suspected Chinese intelligence operative. The filing also reveals Nvidia is still reviewing some deliveries of its products to Taiwan and believes “potential fines and penalties related to this export control compliance matter are reasonably possible and could be material.” That mention of materiality suggests Nvidia believes it could pay fines that impact its net income by several percent. The company is on track to record over $200 billion in net income in its current financial year, so is telling investors that a future quarter might include a big dent in profits. Another item of note in the Form 10-Q is that Huang will on Thursday again appear before the U.S. House Select Committee on Intelligence. His last testimony did not go brilliantly as he was unable to recall his role in many incidents lawmakers wished to investigate, causing indignation among committee members and mirth for meme-makers. Investors seem to think these filings are good news, because Nvidia’s share price rose a couple of percent in after-hours trading. ®",
+   "date_published": "2026-12-10T06:48:05+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=260128&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642cf9cea",
+   "_first_seen": "2026-12-10T07:19:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642c811f5": {
+   "title": "heise+ | Ikeas Liljebagge im Test: Für wen sich das günstige, smarte Thermostat lohnt",
+   "url": "https://www.heise.de/tests/Ikeas-Liljebagge-im-Test-Fuer-wen-sich-das-guenstige-smarte-Thermostat-lohnt-11542445.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/tests/Ikeas-Liljebagge-im-Test-Fuer-wen-sich-das-guenstige-smarte-Thermostat-lohnt-11542445.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/0/3/6/5/liljebagge_4-a9a7e84583fb45bb.jpeg\" alt=\"\"></a></p><p>Ikea krempelt den Smart-Home-Markt mit dem günstigsten Matter-Thermostat um. Im Test finden wir heraus, ob Liljebagge nicht nur günstig, sondern auch gut ist.</p>",
+   "date_published": "2026-12-10T06:43:37+00:00",
+   "authors": [
+    {
+     "name": "Daniel Ziegener"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642c811f5",
+   "_first_seen": "2026-12-10T07:19:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642c81e21": {
+   "title": "Next Level ICE: Mehr Platz und besseres WLAN für den ICE",
+   "url": "https://www.golem.de/news/next-level-ice-mehr-platz-und-besseres-wlan-fuer-den-ice-2612-216198.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216198-613173-613171_rc.jpg\" width=\"416\" height=\"234\" alt=\"216198-613173-613171_rc.jpg\">Die Deutsche Bahn will Familienbereiche erweitern, zahlreiche ICE 4 modernisieren und Satelliteninternet erproben. (<a href=\"https://www.golem.de/specials/deutsche-bahn/\">Deutsche Bahn</a>, <a href=\"https://www.golem.de/specials/wlan/\">WLAN</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216198&amp;page=1&amp;ts=1796884861\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-10T06:43:08+00:00",
+   "authors": [
+    {
+     "name": "Andreas Donath"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642c81e21",
+   "_first_seen": "2026-12-10T07:19:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642c9071d": {
+   "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+   "content_html": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. \n \nThe vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway that could allow an unauthenticated, remote attacker to",
+   "date_published": "2026-12-10T06:34:20+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjZoJhobYJQkVJXSqArpK25o5AlCHYMEJEKr46Y41tIa8nz-Y_1BOA7W3O2dfcoar9kfnbJDu0W0h7DEUV8Zfr5O8qemU4m1ATf4CW0gRkQHPxhGD4ZjbqowXz2oAHyC2-iHfdEIonwyAgCOJp8BLyy8TSA4OQ4u5KSwnlDDSfwKjiCmcMpttCV9WlfT2Td/s1600/cisco-email.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642c9071d",
+   "_first_seen": "2026-12-10T07:19:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642c925d1": {
+   "title": "Vantage Data Centers: Aus für Milliarden-Rechenzentrum in Groß-Gerau",
+   "url": "https://www.golem.de/news/vantage-data-centers-aus-fuer-milliarden-rechenzentrum-in-gross-gerau-2612-216201.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216201-613190-613188_rc.jpg\" width=\"416\" height=\"234\" alt=\"216201-613190-613188_rc.jpg\">Vantage zieht das 2,5-Milliarden-Euro-Projekt zurück. Auch Zugeständnisse bei Bauhöhe, Steuereinnahmen und Klimaschutz nutzten nichts. (<a href=\"https://www.golem.de/specials/rechenzentrum/\">Rechenzentrum</a>, <a href=\"https://www.golem.de/specials/greenit/\">GreenIT</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216201&amp;page=1&amp;ts=1796883781\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-10T06:33:10+00:00",
+   "authors": [
+    {
+     "name": "Andreas Donath"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642c925d1",
+   "_first_seen": "2026-12-10T07:19:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642c93639": {
+   "title": "Amazon plant Rechenzentrum – Baruth berät über Großprojekt",
+   "url": "https://www.heise.de/news/Amazon-plant-Rechenzentrum-Baruth-beraet-ueber-Grossprojekt-11555496.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Amazon-plant-Rechenzentrum-Baruth-beraet-ueber-Grossprojekt-11555496.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/9/8/3/shutterstock_1626983506-3ee56ded4ab8229c.jpeg\" alt=\"AWS-Schriftzug mit dem lächelnden Amazon-Pfeil darunter\"></a></p><p>Amazon will in Baruth/Mark ein großes Rechenzentrum bauen. Das Baurecht wurde noch nicht erteilt. Es gibt Bedenken wegen Wasser, Strom und Wald. </p>",
+   "date_published": "2026-12-10T06:32:37+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642c93639",
+   "_first_seen": "2026-12-10T07:19:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642c93635": {
+   "title": "EU-Verhandlungsrunde ringt um Verbrenner-Zukunft",
+   "url": "https://www.heise.de/news/EU-Verhandlungsrunde-ringt-um-Verbrenner-Zukunft-11555480.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/EU-Verhandlungsrunde-ringt-um-Verbrenner-Zukunft-11555480.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/9/7/5/DI26_000474110-3139e664fce8b64e.jpeg\" alt=\"Blick auf den BMW-Sechszylinder-Motorraum unter einer Motorhaube\"></a></p><p>Wie viele Autos mit Verbrennungsmotor dürfen künftig noch neu zugelassen werden? Über das „Verbrenner-Aus“ wird seit Monaten verhandelt. Und es geht weiter.</p>",
+   "date_published": "2026-12-10T06:32:37+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642c93635",
+   "_first_seen": "2026-12-10T07:19:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642ca48e1": {
+   "title": "Anzeige: Lokales KI-Labor für Cybersecurity aufbauen",
+   "url": "https://www.golem.de/news/anzeige-lokales-ki-labor-fuer-cybersecurity-aufbauen-2612-216103.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216103-612738-612736_rc.jpg\" width=\"416\" height=\"234\" alt=\"216103-612738-612736_rc.jpg\">Ein lokales KI-Labor für Cybersecurity braucht passende Hardware und Modelle. Ein Online-Workshop zeigt die Einrichtung mit Ollama und Open WebUI. (<a href=\"https://www.golem.de/specials/golemakademie/\">Golem Karrierewelt</a>, <a href=\"https://www.golem.de/specials/serverapps/\">Server-Applikationen</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216103&amp;page=1&amp;ts=1796883301\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-10T06:22:29+00:00",
+   "authors": [
+    {
+     "name": "Golem Karrierewelt"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642ca48e1",
+   "_first_seen": "2026-12-10T07:19:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642cb60b0": {
+   "title": "Milliarden-Vermögen vorhanden: Jahresgehalt von Nvidia-Chef Jensen Huang sinkt auf einen US-Dollar",
+   "url": "https://www.golem.de/news/milliarden-vermoegen-vorhanden-jahresgehalt-von-nvidia-chef-jensen-huang-sinkt-auf-einen-us-dollar-2612-216202.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216202-613202-613200_rc.jpg\" width=\"416\" height=\"234\" alt=\"216202-613202-613200_rc.jpg\">Der Nvidia-Chef Jensen Huang kann auch ohne Boni-Zahlungen im Luxus leben: Sein Vermögen wird auf 111 Milliarden US-Dollar geschätzt. (<a href=\"https://www.golem.de/specials/nvidia/\">Nvidia</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216202&amp;page=1&amp;ts=1796882941\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-10T06:12:17+00:00",
+   "authors": [
+    {
+     "name": "Ingo Pakalski"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642cb60b0",
+   "_first_seen": "2026-12-10T07:19:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642b42ed5": {
+   "title": "Intelligente Switches: HPE CX 7300 mit eingebauter KI",
+   "url": "https://www.heise.de/news/Intelligente-Switches-HPE-CX-7300-mit-eingebauter-KI-11555211.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Intelligente-Switches-HPE-CX-7300-mit-eingebauter-KI-11555211.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/8/4/0/screenshot_2026-12-09_16-47-47-a3c69d409c52c7a6.png\" alt=\"Produktbild der neuen HPE CX 7300 Switches\"></a></p><p>Das integrierte Small Language Model soll Fehleranalysen und Anomalieerkennung bereits am Eintrittspunkt ins Netzwerk bereitstellen.</p>",
+   "date_published": "2026-12-10T06:04:54+00:00",
+   "authors": [
+    {
+     "name": "Benjamin Pfister"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642b42ed5",
+   "_first_seen": "2026-12-10T07:19:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642b07836": {
+   "title": "Donnerstag: Nvidia-Nachmeldung zeigt Skandalfolgen, Rückkehr des Mikrofilms",
+   "url": "https://www.heise.de/news/Donnerstag-Nvidia-Nachmeldung-zeigt-Skandalfolgen-Rueckkehr-des-Mikrofilms-11555472.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Donnerstag-Nvidia-Nachmeldung-zeigt-Skandalfolgen-Rueckkehr-des-Mikrofilms-11555472.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/9/7/1/thursday-328dc374a2c147fc.jpeg\" alt=\"Handy mit Nvidia-Logo vor Börsenkursen; Donnerstag: Nvidia-Untersuchungen, Mikrofilm-Comeback, Dune-3-Kinostart, Business-Gemini &amp; Claude-Astronom\"></a></p><p>Nvidia-Ermittlungen &amp; -Klagen + Mikrofilm-Wiederanlauf bei Kodak + „Dune 3“ als Roman-Neuerzählung + „Gemini for Business“ ist KI-offen + KI als Planeten-Sucher</p>",
+   "date_published": "2026-12-10T05:24:17+00:00",
+   "authors": [
+    {
+     "name": "Frank Schräer"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642b07836",
+   "_first_seen": "2026-12-10T07:19:39+00:00"
   }
  }
 }
