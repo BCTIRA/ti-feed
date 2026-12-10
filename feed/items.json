@@ -1,64 +1,12 @@
 {
- "updated": "2026-12-10T14:49:44+00:00",
+ "updated": "2026-12-10T16:25:37+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-10T09:29:48+00:00",
-  "newest": "2026-12-10T14:48:00+00:00",
-  "new_items": 31
+  "oldest": "2026-12-10T10:19:48+00:00",
+  "newest": "2026-12-10T16:21:45+00:00",
+  "new_items": 16
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e764c1ccf38": {
-   "title": "ix-plore: Server-Racks aus Zellgewebe",
-   "url": "https://www.heise.de/hintergrund/ix-plore-Server-Racks-aus-Zellgewebe-11546893.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/ix-plore-Server-Racks-aus-Zellgewebe-11546893.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/6/0/8/ixplore_cotical_labs-9ea80782c46347d4.png\" alt=\"Mikroskopische Aufnahme von Zellen auf einer Leiterplatte mit Logo.\"></a></p><p>Lebende Nervenzellen als Rechenwerk: Amazon-CTO Werner Vogels hält Biocomputing von Cortical Labs für zukunftsträchtig. Was heutige Wetware schon kann.</p>",
-   "date_published": "2026-12-05T15:14:47+00:00",
-   "authors": [
-    {
-     "name": "Kornelius Kindermann"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764c1ccf38",
-   "_first_seen": "2026-12-05T15:15:21+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764c1ccf37": {
-   "title": "Heißluftfritteuse Cosori Iconic Dual im Test: Wenn Geld keine Rolle spielt",
-   "url": "https://www.heise.de/bestenlisten/testbericht/heissluftfritteuse-cosori-iconic-dual-im-test-wenn-geld-keine-rolle-spielt/gfy8sd9?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p>Die Heißluftfritteuse Cosori Iconic Dual bietet eine App und zwei gleich große Körbe – und ist einwandfrei verarbeitet. Wir haben den Premium-Airfryer getestet.</p>",
-   "date_published": "2026-12-05T15:14:47+00:00",
-   "authors": [
-    {
-     "name": "heise online"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764c1ccf37",
-   "_first_seen": "2026-12-05T15:15:21+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764c1d22fb": {
-   "title": "GL.iNet admits using reverse shells on routers during breach response",
-   "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/11/22/routers-kvms.jpg\" alt=\"routers-kvms.jpg\"></p>GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
-   "date_published": "2026-12-05T15:11:37+00:00",
-   "authors": [
-    {
-     "name": "Lawrence Abrams"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764c1d22fb",
-   "_first_seen": "2026-12-05T15:15:21+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764c11f140": {
-   "title": "Innenminister beschließen Drohnenabwehrstrategie und fordern Tech-Souveränität",
-   "url": "https://www.heise.de/news/Innenminister-beschliessen-Drohnenabwehrstrategie-und-fordern-Tech-Souveraenitaet-11550766.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Innenminister-beschliessen-Drohnenabwehrstrategie-und-fordern-Tech-Souveraenitaet-11550766.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/5/7/1/shutterstock_1478759183-6e75bb6ac084cfdd.jpeg\" alt=\"\"></a></p><p>Bund und Länder verzahnen ihre Drohnenabwehr mit Anlagenbetreibern. Die Innenminister mahnen mehr Tempo beim Kritis-Dachgesetz und Tech-Unabhängigkeit an.</p>",
-   "date_published": "2026-12-05T15:46:01+00:00",
-   "authors": [
-    {
-     "name": "Stefan Krempl"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764c11f140",
-   "_first_seen": "2026-12-05T16:20:55+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e764c2958f3": {
    "title": "China will soziale Interaktion mit Humanoiden regulieren",
    "url": "https://www.heise.de/news/China-will-soziale-Interaktion-mit-Humanoiden-regulieren-11550756.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -11415,6 +11363,225 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7642fe26a2",
    "_first_seen": "2026-12-10T14:49:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76411ff423": {
+   "title": "BepiColombo: Erstmals umkreisen zwei Raumsonden den Merkur",
+   "url": "https://www.heise.de/news/BepiColombo-Erstmals-umkreisen-zwei-Raumsonden-den-Merkur-11556596.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/BepiColombo-Erstmals-umkreisen-zwei-Raumsonden-den-Merkur-11556596.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/5/3/9/bepicolombo-mpo-simbio-sys-first-mercury-image-2026-10-18.ded0b972-c3c16321ca0316cd.jpeg\" alt=\"Die Merkursichel vor dunklem Nachthimmel\"></a></p><p>Nach acht Jahren gemeinsamer Reise haben sich die beiden BepiColombo-Sonden getrennt. Erstmals umkreisen zwei Raumsonden gleichzeitig den Merkur.</p>",
+   "date_published": "2026-12-10T16:21:45+00:00",
+   "authors": [
+    {
+     "name": "Alexander Preczek"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76411ff423",
+   "_first_seen": "2026-12-10T16:25:37+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76411ff41e": {
+   "title": "Fairphone verteuert Gen-6-Serie wegen Speicherpreisen",
+   "url": "https://www.heise.de/news/Speicherkrise-Fairphone-erhoeht-Preise-fuer-Fairphone-6-und-6-um-100-Euro-11556484.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Speicherkrise-Fairphone-erhoeht-Preise-fuer-Fairphone-6-und-6-um-100-Euro-11556484.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/4/8/3/fairphone-6_hero-b9c659c43c97d2f6-2a7e847f32e14ebe.jpeg\" alt=\"Eine Hand hält ein weißes Smartphone vor einem blauen Himmel\"></a></p><p>Wegen der Speicherkrise sieht sich das niederländische Unternehmen gezwungen, die Preise seiner Modelle 6 und 6+ um jeweils 100 Euro anzuheben.</p>",
+   "date_published": "2026-12-10T16:21:45+00:00",
+   "authors": [
+    {
+     "name": "Andreas Floemer"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76411ff41e",
+   "_first_seen": "2026-12-10T16:25:37+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764119cbe3": {
+   "title": "Top House Dem accuses FBI director of cover-up in NCIC breach, demands testimony",
+   "url": "https://cyberscoop.com/jamie-raskin-accuses-kash-patel-fbi-ncic-breach-cover-up/",
+   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2292913894.jpg\" alt=\"GettyImages-2292913894.jpg\"></p><p>The top Democrat on the House Judiciary Committee accused FBI Director Kash Patel on Thursday of “trying to cover up” a “gross cybersecurity failure” after a breach of the National Crime Information Center last month.</p> \n \n \n \n<p>Rep. Jamie Raskin, D-Md., <a href=\"https://democrats-judiciary.house.gov/media-center/press-releases/ranking-member-raskin-demands-fbi-director-patel-testify-before-year-s-end-on-two-fbi-cybersecurity-breaches\">demanded that Patel testify</a> before the year ends about that cyberattack and another, a ShinyHunters attack on FBIJobs.gov., that hit the agency in September. He said that the panel has learned that the <a href=\"https://cyberscoop.com/fbi-data-breach-shinyhunters-agent-safety-risk/\">FBIJobs.gov attack</a> compromised the personal information of at least 100,000 people, a number the FBI expects to grow.</p> \n \n \n \n<p>Raskin wrote in his letter to Patel that while the <a href=\"https://cyberscoop.com/kash-patel-fbi-ncic-database-hack/\">NCIC breach</a> was underway, “you were partying at Mar-a-Lago,” but that his actions went beyond negligence.</p> \n \n \n \n<p>“The Committee has learned that, instead of ensuring a thorough investigation, you instructed FBI personnel not to put anything in writing about the investigation,” he wrote. “You have similarly limited the FBI’s disclosures to law enforcement entities affected by the hack, including state and local agencies and U.S. Attorneys’ Offices. Your instruction not to document the hack, if followed, would only serve to undermine the FBI’s incident response — which should require reconstructing how the attackers accessed vulnerable systems and sharing detailed written analyses, logs, and findings across response teams.”</p> \n \n \n \n<p>Raiskin said that ShinyHunters breached FBIJobs.gov by exploiting a critical vulnerability in Oracle software used by the website, a vulnerability that Oracle warned about and patched in June, and that the Cybersecurity and Infrastructure Security Agency ordered agencies to patch within three days.</p> \n \n \n \n<p>“The FBI and its contractor quickly took the affected systems offline — and then, a month later, put the systems back online running a different version of the software. Inexplicably, that version did not fix the vulnerability or include Oracle’s patch,” Raskin wrote. “As a result, this security gap stayed open for more than two months and was closed only after the FBI discovered it had been hacked. In short, the FBI left some of its most sensitive personnel files on a system with a well-known, easily exploited vulnerability for months, where they sat unprotected until a group of cyber extortionists walked in and collected them.”</p> \n \n \n \n<p>The FBI did not immediately respond to a request for comment on Raskin’s letter. Patel recently declined to comment on the NCIC breach, citing a pending investigation.</p> \n \n \n \n<p>Raskin said the FBI’s withholding of information extends to its own personnel, many of whom had yet to receive a breach notification at the time his panel was briefed weeks after the FBIJobs.gov incident.</p> \n<p>The post <a href=\"https://cyberscoop.com/jamie-raskin-accuses-kash-patel-fbi-ncic-breach-cover-up/\">Top House Dem accuses FBI director of cover-up in NCIC breach, demands testimony</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
+   "date_published": "2026-12-10T16:09:50+00:00",
+   "authors": [
+    {
+     "name": "Tim Starks"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764119cbe3",
+   "_first_seen": "2026-12-10T16:25:37+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764119dc3e": {
+   "title": "Fraunhofer-Studie: EU braucht für Klimaneutralität keine Wundertechnik",
+   "url": "https://www.golem.de/news/fraunhofer-studie-eu-braucht-fuer-klimaneutralitaet-keine-wundertechnik-2612-216245.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216245-613401-613399_rc.jpg\" width=\"416\" height=\"234\" alt=\"216245-613401-613399_rc.jpg\">Die EU kann laut Fraunhofer ISI allein mit erprobter Technik klimaneutral werden. KI oder neue Reaktoren sind dafür nicht nötig. (<a href=\"https://www.golem.de/specials/energiewende/\">Energiewende</a>, <a href=\"https://www.golem.de/specials/greenit/\">GreenIT</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216245&amp;page=1&amp;ts=1796918342\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-10T16:09:25+00:00",
+   "authors": [
+    {
+     "name": "Nils Matthiesen"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764119dc3e",
+   "_first_seen": "2026-12-10T16:25:37+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764119fdc2": {
+   "title": "Dario Amodei: »Time«-Magazin kürt Anthropic-Chef als »Person des Jahres«",
+   "url": "https://www.spiegel.de/netzwelt/dario-amodei-time-magazin-kuert-anthropic-chef-als-person-des-jahres-a-198d957c-0916-42f2-88f9-994a8a502cae#ref=rss",
+   "content_html": "Wer hat das Jahr besonders geprägt, die gesellschaftliche Debatte bestimmt? 2026 war das Anthropic-Chef Dario Amodei, meint zumindest das US-Magazin »Time«. Begründung: Er gebe den Verheißungen von KI eine Stimme, aber auch den Risiken.",
+   "date_published": "2026-12-10T16:08:35+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/f9495d7b-58ba-4140-bfe3-6c5e32a3a96c_w520_r2.08_fpx49.95_fpy49.95.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764119fdc2",
+   "_first_seen": "2026-12-10T16:25:37+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76411b71f4": {
+   "title": "Speicherkrise: Fairphone erhöht Preise für Fairphone 6 und 6+ um 100 Euro",
+   "url": "https://www.heise.de/news/Speicherkrise-Fairphone-erhoeht-Preise-fuer-Fairphone-6-und-6-um-100-Euro-11556484.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Speicherkrise-Fairphone-erhoeht-Preise-fuer-Fairphone-6-und-6-um-100-Euro-11556484.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/4/8/3/fairphone-6_hero-b9c659c43c97d2f6-2a7e847f32e14ebe.jpeg\" alt=\"Eine Hand hält ein weißes Smartphone vor einem blauen Himmel\"></a></p><p>Wegen der Speicherkrise sieht sich das niederländische Unternehmen gezwungen, die Preise seiner Modelle 6 und 6+ um jeweils 100 Euro anzuheben.</p>",
+   "date_published": "2026-12-10T15:59:27+00:00",
+   "authors": [
+    {
+     "name": "Andreas Floemer"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76411b71f4",
+   "_first_seen": "2026-12-10T16:25:37+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641062d81": {
+   "title": "Exploitation of NemesIIS .NET Framework Flaw Surges",
+   "url": "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2025/12/Code-3rd-Party-Risk.jpg\" alt=\"Code-3rd-Party-Risk.jpg\"></p><p>More than 2,200 servers across over 2,000 organizations have been affected as attackers diversify their payloads.</p> \n<p>The post <a href=\"https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/\">Exploitation of NemesIIS .NET Framework Flaw Surges</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-10T15:41:18+00:00",
+   "authors": [
+    {
+     "name": "Ionut Arghire"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641062d81",
+   "_first_seen": "2026-12-10T16:25:37+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641004cae": {
+   "title": "Investitionen, Verträge, Personal: Nvidia sieht deutlich mehr Risiken für sein Geschäft",
+   "url": "https://www.golem.de/news/investitionen-vertraege-personal-nvidia-sieht-deutlich-mehr-risiken-fuer-sein-geschaeft-2612-216238.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216238-613378-613376_rc.jpg\" width=\"416\" height=\"234\" alt=\"216238-613378-613376_rc.jpg\">Die Auflistung von Risiken ist fast dreimal so lang wie zuvor. Die langfristigen Kapazitätsreservierungen könnten für Nvidia zum Problem werden. (<a href=\"https://www.golem.de/specials/nvidia/\">Nvidia</a>, <a href=\"https://www.golem.de/specials/server/\">Server</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216238&amp;page=1&amp;ts=1796916302\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-10T15:27:39+00:00",
+   "authors": [
+    {
+     "name": "Johannes Hiltscher"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641004cae",
+   "_first_seen": "2026-12-10T16:25:37+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641034116": {
+   "title": "Heißluftfritteuse Severin S-Fry Digital AI im Test: KI schlägt Garzeit vor",
+   "url": "https://www.heise.de/bestenlisten/testbericht/heissluftfritteuse-severin-s-fry-digital-ai-im-test-schlaegt-garzeit-mit-ki-vor/mlnzb4p?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p>Die Severin S-Fry Digital AI erkennt Gargut per Kamera und bietet 8 l Garraum samt Sichtfenster für rund 100 Euro. Wie viel bringt die KI im Alltag?</p>",
+   "date_published": "2026-12-10T15:08:12+00:00",
+   "authors": [
+    {
+     "name": "heise online"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641034116",
+   "_first_seen": "2026-12-10T16:25:37+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641034110": {
+   "title": "Xpanceo: Kontaktlinse mit Glukosemessung und Display",
+   "url": "https://www.heise.de/news/Xpanceo-Kontaktlinse-mit-Glukosemessung-und-Display-11556307.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Xpanceo-Kontaktlinse-mit-Glukosemessung-und-Display-11556307.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/3/9/3/Communication_Module_for_Smart_Contact_Lenses-4613035fac922551.jpeg\" alt=\"Schaufensterpuppe mit Gerät am Kopf\"></a></p><p>Auf der Gitex Dubai zeigt Xpanceo sein Konzept einer smarten Kontaktlinse, die auch den Blutzuckerspiegel messen können soll. Ein Prototyp ist in Arbeit.</p>",
+   "date_published": "2026-12-10T15:08:12+00:00",
+   "authors": [
+    {
+     "name": "Andreas Sebayang"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641034110",
+   "_first_seen": "2026-12-10T16:25:37+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764103410b": {
+   "title": "Geld zurück für 1&1-Internetkunden? Sammelklage startet",
+   "url": "https://www.heise.de/news/Geld-zurueck-fuer-1-1-Internetkunden-Sammelklage-startet-11556349.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Geld-zurueck-fuer-1-1-Internetkunden-Sammelklage-startet-11556349.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/4/1/4/United_Internet_7-30343ad2d12f274c-345c78d41a816802.jpeg\" alt=\"Ein Firmengebäude mit einem 1&amp;1-Logo auf dem Dach und einem Platz davor\"></a></p><p>1&amp;1 erhöhte bei laufenden Internetverträgen 2023 und 2026 die Preise – nach Ansicht von Verbraucherschützern unzulässig. Der vzbv reicht Sammelklage ein.</p>",
+   "date_published": "2026-12-10T15:08:12+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764103410b",
+   "_first_seen": "2026-12-10T16:25:37+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641038e71": {
+   "title": "Preise von Playstation und Xbox: GTA 6 macht Spielekonsolen für viele unbezahlbar",
+   "url": "https://www.golem.de/news/preise-von-playstation-und-xbox-gta-6-macht-spielekonsolen-fuer-viele-unbezahlbar-2612-216239.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216239-613373-613371_rc.jpg\" width=\"416\" height=\"234\" alt=\"216239-613373-613371_rc.jpg\">Die meisten Playstations sind sogar fast 50 Prozent teurer geworden, seitdem GTA 6 veröffentlicht wurde. Eine Analyse von Oliver Nickel (<a href=\"https://www.golem.de/specials/playstation-5/\">Playstation 5</a>, <a href=\"https://www.golem.de/specials/sony/\">Sony</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216239&amp;page=1&amp;ts=1796914742\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-10T15:06:10+00:00",
+   "authors": [
+    {
+     "name": "Oliver Nickel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641038e71",
+   "_first_seen": "2026-12-10T16:25:37+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76410cd6ad": {
+   "title": "Pro Bahn kritisiert Hyperloop-Pläne der Bundesregierung",
+   "url": "https://www.heise.de/news/Pro-Bahn-kritisiert-Hyperloop-Plaene-der-Bundesregierung-11556319.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Pro-Bahn-kritisiert-Hyperloop-Plaene-der-Bundesregierung-11556319.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/3/9/9/hp-0cd95b6509365f56.jpeg\" alt=\"Hyperloop-Teststrecke bei Groningen in den Niederlanden\"></a></p><p>Die Bundesregierung will eine Hyperloop-Teststrecke bauen lassen. Pro Bahn kritisiert die Finanzierung des Projekts aus dem Sondervermögen Infrastruktur.</p>",
+   "date_published": "2026-12-10T14:57:44+00:00",
+   "authors": [
+    {
+     "name": "Werner Pluta"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76410cd6ad",
+   "_first_seen": "2026-12-10T16:25:37+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76410d0c89": {
+   "title": "Anzeige: Anycubic Kobra X 3D-Drucker für Vierfarbdruck zum Tiefstpreis bei Amazon",
+   "url": "https://www.golem.de/news/anzeige-anycubic-kobra-x-3d-drucker-fuer-vierfarbdruck-zum-tiefstpreis-bei-amazon-2612-216240.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216240-613366-613364_rc.jpg\" width=\"416\" height=\"234\" alt=\"216240-613366-613364_rc.jpg\">Beim 3D-Druck entsteht bei jedem Farbwechsel Kunststoffabfall. Der Anycubic Kobra X soll ihn reduzieren und kostet bei Amazon jetzt unter 280 Euro. (<a href=\"https://www.golem.de/specials/3d-drucker/\">3D-Drucker</a>, <a href=\"https://www.golem.de/specials/drucker/\">Drucker</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216240&amp;page=1&amp;ts=1796914142\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-10T14:56:18+00:00",
+   "authors": [
+    {
+     "name": "Erik Körner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76410d0c89",
+   "_first_seen": "2026-12-10T16:25:37+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76410d59f8": {
+   "title": "ChatGPT und sein Strom- und Wasserverbrauch: Neue Zahlen von OpenAI",
+   "url": "https://www.spiegel.de/netzwelt/web/chatgpt-und-sein-strom-und-wasserverbrauch-neue-zahlen-von-openai-a-ba5dd876-767a-4da0-8ddc-dbc4efdf6d70#ref=rss",
+   "content_html": "Wie sehr schadet es der Umwelt, wenn Menschen KI-Chatbots und Agenten nutzen? Darüber wird hitzig diskutiert, auch weil die großen KI-Firmen sich selten dazu äußern. OpenAI liefert nun neue Schätzungen.",
+   "date_published": "2026-12-10T14:54:14+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/13998fcd-28e6-4f5e-a154-bdf92bbfc228_w520_r2.08_fpx51.99_fpy50.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76410d59f8",
+   "_first_seen": "2026-12-10T16:25:37+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76410d844d": {
+   "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
+   "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
+   "content_html": "A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure. \n \nThe vulnerability, tracked as CVE-2026-142748 (CVSS score: 9.8), was discovered by Searchlight Cyber researcher Adam Kues in the ASP.NET Framework and Microsoft's Internet Information Services (IIS) web server. It was",
+   "date_published": "2026-12-10T14:53:08+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhFml9jAowMO56nuqSTdxo67vLoHOAAYZmBVhRRe-6pFk0NCBxe3Sz-dyYvzGrcTAyaggINoGOvQi-LcyfYgVqm9_IDWrVghiQCB_-icN6Y51a2beYl4t-sjqdDvvf5X3-fNcXhDj6RnvINg9GB0UPfwwiKgAesJsU6M51sbWtT-k-HyEa0ypglSJogQmM/s1600/asp.net.png"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76410d844d",
+   "_first_seen": "2026-12-10T16:25:37+00:00"
   }
  }
 }
