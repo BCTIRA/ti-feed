@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-10T03:14:53+00:00",
+ "updated": "2026-12-10T05:14:56+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-09T12:41:27+00:00",
-  "newest": "2026-12-10T02:49:51+00:00",
+  "oldest": "2026-12-09T12:56:46+00:00",
+  "newest": "2026-12-10T05:11:13+00:00",
   "new_items": 3
  },
  "items": {
@@ -9987,6 +9987,52 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7642ac96c1",
    "_first_seen": "2026-12-10T03:14:53+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642b1b8f6": {
+   "title": "Dune - Part Three: Beim Finale ist der Wurm drin",
+   "url": "https://www.golem.de/news/dune-part-three-beim-finale-ist-der-wurm-drin-2612-216176.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216176-613069-613067_rc.jpg\" width=\"416\" height=\"234\" alt=\"216176-613069-613067_rc.jpg\">Dune 3 ist nur gut geworden - und das ist enttäuschend. Ausgerechnet beim großen Finale verliert Denis Villeneuves Trilogie einen Teil ihrer Magie. Eine Rezension von Daniel Pook (<a href=\"https://www.golem.de/specials/filmkritik/\">Filmkritik</a>, <a href=\"https://www.golem.de/specials/film/\">Film</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216176&amp;page=1&amp;ts=1796878802\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-10T05:11:13+00:00",
+   "authors": [
+    {
+     "name": "Daniel Pook"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642b1b8f6",
+   "_first_seen": "2026-12-10T05:14:56+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642be78bf": {
+   "title": "Kodak bringt den Mikrofilm zurück",
+   "url": "https://www.heise.de/news/Kodak-bringt-den-Mikrofilm-zurueck-11555458.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Kodak-bringt-den-Mikrofilm-zurueck-11555458.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/9/6/4/Kodak_Mikrofilm-c819cdaccdf5aa81.jpeg\" alt=\"\"></a></p><p>Mikrofilm soll hybride Backup-Strategien unterstützen und ist vor Cyberangriffen sicher. Kodak nimmt deshalb die Produktion des analogen Mediums wieder auf.</p>",
+   "date_published": "2026-12-10T04:16:26+00:00",
+   "authors": [
+    {
+     "name": "Frank Schräer"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642be78bf",
+   "_first_seen": "2026-12-10T05:14:56+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642b9ed1c": {
+   "title": "Srsly Risky Biz: Kneecapping its own crypto research won’t save the USA",
+   "url": "https://risky.biz/SRB194/",
+   "content_html": "<p>Tom Uren and Amberleigh Jack talk about the US government’s knee jerk reaction to OpenAI and Anthropic making significant discoveries undermining the security of encryption used to protect the web. NSA wants to slow down this research and lock it up behind classification barriers. That’s simply an opportunity for China’s researchers to catch up as their latest AI models improves. You don’t win a race by slowing down.</p> \n \n<p>They also discuss new research into how effective America’s AI chip export controls have been.  They’ve worked, but not as well as they could or should have.</p> \n \n<p>This episode is also available on <a href=\"https://youtu.be/rlUqJyigJU0\">YouTube</a></p> \n \n                 \n                 \n                <h3>Show notes</h3> \n                \t",
+   "date_published": "2026-12-10T03:34:01+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "audio/mpeg",
+     "url": "https://dts.podtrac.com/redirect.mp3/media3.risky.biz/SRB194.mp3"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Risky Business Media"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642b9ed1c",
+   "_first_seen": "2026-12-10T05:14:56+00:00"
   }
  }
 }
