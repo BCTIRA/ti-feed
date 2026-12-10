@@ -1,126 +1,12 @@
 {
- "updated": "2026-12-10T19:04:32+00:00",
+ "updated": "2026-12-10T20:48:30+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-10T11:49:17+00:00",
-  "newest": "2026-12-10T18:59:53+00:00",
+  "oldest": "2026-12-10T11:59:50+00:00",
+  "newest": "2026-12-10T20:48:22+00:00",
   "new_items": 7
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e764c24f5a1": {
-   "title": "How Frontier Models Change Everything & Nothing About Cybersecurity",
-   "url": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
-   "content_html": "Exploring the paradoxes of how artificial intelligence advancement will change the face of cybersecurity. Amid all the changes, the fundamentals still stay the same.",
-   "date_published": "2026-12-05T19:24:25+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt8e3ea29edd5343d4/6b1462d0bf3c09806c1064a9/crossroads-gremlin-Getty2289528312.jpg?width=1600&amp;quality=80&amp;disable=upscale"
-    }
-   ],
-   "authors": [
-    {
-     "name": "Ericka Chickowski"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764c24f5a1",
-   "_first_seen": "2026-12-05T19:28:55+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764c2608aa": {
-   "title": "Top 10: Bestes Mittelklasse-Smartphone im Test – Xiaomi vor Honor und Motorola",
-   "url": "https://www.heise.de/bestenlisten/testsieger/top-10-bestes-mittelklasse-smartphone-im-test-xiaomi-vor-honor-und-motorola/z2jyxsr?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p>Ein Flaggschiff ist zu teuer? Wir zeigen die besten Mittelklasse-Smartphones mit guter Kamera für 400 bis 700 Euro – von Samsung, Xiaomi, Motorola und Co.</p>",
-   "date_published": "2026-12-05T19:10:57+00:00",
-   "authors": [
-    {
-     "name": "heise online"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764c2608aa",
-   "_first_seen": "2026-12-05T19:28:55+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764c261b77": {
-   "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-   "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-   "content_html": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. \n \n\"The weaknesses are in the underlying mathematics and have always existed,\" the companies said. According to",
-   "date_published": "2026-12-05T19:10:00+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPGC5J3robxK_XGzjjg2Kmwcd2ZqzrYhoHpQkoRNe2xgvoECDk4_tj7z4Fvz0EdCWsWP_M8B7bea-e6Bw9QPk64SUwYU6ROjeTB-16fW5yyvgkiBki51w6g1i6Jz2iUE2r9QGvXKjyka9sWrgX3WMPuqpBYq1zMk9XPMGNL0ivjWLgyE4-24Zrwy93gc8/s1600/open-ai.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764c261b77",
-   "_first_seen": "2026-12-05T19:28:55+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764c2685c7": {
-   "title": "A Security Skeptic's Guide to Frontier Model Speculation",
-   "url": "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation",
-   "content_html": "A balanced look at some of the biggest cyber claims about the latest artificial intelligence models: More issues will surface, but don't panic.",
-   "date_published": "2026-12-05T19:04:50+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf3e675fe52a40e7e/6b145e6442ff3198155276f6/skeptic-ArmandBurger-Getty2067745860.jpg?width=1600&amp;quality=80&amp;disable=upscale"
-    }
-   ],
-   "authors": [
-    {
-     "name": "Ericka Chickowski"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764c2685c7",
-   "_first_seen": "2026-12-05T19:28:55+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764c3912bd": {
-   "title": "YouTube führt Stimmenabgleich gegen KI-Musik ein",
-   "url": "https://www.spiegel.de/netzwelt/youtube-plattform-fuehrt-stimmenabgleich-gegen-ki-musik-ein-a-48447fee-c26c-4288-80a6-6d15d3a30a25#ref=rss",
-   "content_html": "Mit einem Tool zur »Likeness-Erkennung« geht YouTube gegen Videos mit KI-kopierten Stimmen vor. So sollen das Werk von Künstlern und ihre Einnahmen von der Plattform besser geschützt werden.",
-   "date_published": "2026-12-05T20:14:16+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://cdn.prod.www.spiegel.de/images/03be8399-1d15-4c08-a5ed-68f63c3b471e_w520_r2.08_fpx48_fpy50.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764c3912bd",
-   "_first_seen": "2026-12-05T20:24:08+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764c3bf5a9": {
-   "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-   "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2022/05/12/ai-cybersecurity-hacker.jpg\" alt=\"ai-cybersecurity-hacker.jpg\"></p>Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
-   "date_published": "2026-12-05T19:37:04+00:00",
-   "authors": [
-    {
-     "name": "Lawrence Abrams"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764c3bf5a9",
-   "_first_seen": "2026-12-05T20:24:08+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764c3f616f": {
-   "title": "Mixpanel discloses new security breach impacting customers",
-   "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/05/mixpanel-header.jpg\" alt=\"mixpanel-header.jpg\"></p>Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
-   "date_published": "2026-12-05T20:37:02+00:00",
-   "authors": [
-    {
-     "name": "Lawrence Abrams"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764c3f616f",
-   "_first_seen": "2026-12-05T21:19:17+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e764c30790e": {
    "title": "Empath Health Remains Silent After Daixin Leaks 191,000 Purported Patient Records",
    "url": "https://databreaches.net/2026/12/05/empath-health-remains-silent-after-daixin-leaks-191000-purported-patient-records/",
@@ -11909,6 +11795,104 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764128ed52",
    "_first_seen": "2026-12-10T19:04:32+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76413c99a2": {
+   "title": "Senators grill national cyber director nominee on post-quantum cryptography, conflicts of interest, federal staffing levels",
+   "url": "https://cyberscoop.com/kirsten-davies-confirmation-hearing-stock-trades-cmmc-pause/",
+   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2309211901.jpg\" alt=\"GettyImages-2309211901.jpg\"></p><p>A 2024 government estimate that it will cost $7.1 billion over 10 years to migrate federal systems to post-quantum cryptography is too low, according to President Donald Trump’s pick to serve as national cyber director, who addressed the issue with senators at her nomination hearing Thursday</p> \n \n \n \n<p>Kirsten Davies, who has been serving as chief information officer at the Defense Department, told the Senate Homeland Security and Governmental Affairs Committee that her experience there suggests <a href=\"https://bidenwhitehouse.archives.gov/wp-content/uploads/2024/07/REF_PQC-Report_FINAL_Send.pdf\">that figure</a> is wrong, and she’s been pushing in budget discussions in the administration for more funding on the matter.</p> \n \n \n \n<p>“Looking at … the encryption inventory that’s needed, I think the number is higher than that,” she said in response to a question from Maggie Hassan, the New Hampshire Democrat set to take the gavel of the panel next year. “And here’s why: We have not been investing in infrastructure modernization the way that we have needed to. I see across [the] private sector as well as across the public sector that often the mundane, seemingly benign task of modernizing IT has been seen as a back-office function. It’s been a backdoor thing that the nerds go and do behind the scenes.”</p> \n \n \n \n<p>Davies said the situation also demands that the United States stay ahead of competitors on artificial intelligence.</p> \n \n \n \n<p>‘We’re peering down the lens of trying to get to a post-quantum reality much faster because the speed is of the essence, and I think it’s absolutely critical that we continue to maintain high standards, as has been directed by the president, in order to ensure that America dominates the technology race,” she said.</p> \n \n \n \n<h4>Some static for Davies</h4> \n \n \n \n<p>Davies is scheduled for a committee vote on her nomination Friday, alongside the nomination of <a href=\"https://cyberscoop.com/michael-losapio-cisa-confirmation-hearing/\">Michael LoSapio</a> to lead the Cybersecurity and Infrastructure Security Agency. Some senators probed her with confrontational questions, including Republicans.</p> \n \n \n \n<p>Sen. Joni Ernst, R-Iowa, led off the questioning by asking her about potential conflicts of interest between her personal investments and contracting at the Pentagon.</p> \n \n \n \n<p>Davies said the “fake news media” was doing what it could to “blow that out of proportion.”</p> \n \n \n \n<p>“I have used no insider information whatsoever,” she said. “I use a money manager who directs stock purchases for me in complete coherence with my ethics agreements. I have abided by my ethics agreements both to the letter and the spirit of the law.”</p> \n \n \n \n<p>But Ernst said that “I am extremely concerned that your transactions appear to be a conflict of interest, even if they’re compliant with the law.” She said she was glad Davies was now moving to divest, but wasn’t sure why it took the national cyber director nomination for her to do so. Davies said it was asked of her for the position.</p> \n \n \n \n<p>Similar to all of Trump’s nominees, Davies wouldn’t say under questioning from Richard Blumenthal, D-Conn., that Joe Biden won the 2020 election or that Jan. 6 was an attack on the Capitol.</p> \n \n \n \n<p>She also didn’t explain to Blumenthal what she meant by a Truth Social post in 2022, where she linked to an article about the death of the Senate Sergeant-at-Arms in charge of security during Jan. 6 and commented, “I have never believed in ‘coincidence.’” She said the comment was too long ago and she’d have to review it.</p> \n \n \n \n<p>Blumenthal wasn’t happy with any of her answers. “You are disqualified from this role,” he said.</p> \n \n \n \n<p>The top Democrat on the panel, Michigan’s Gary Peters, asked Davies about <a href=\"https://defensescoop.com/2026/07/13/dod-halts-cmmc-cybersecurity-requirements-phase-2/\">her decision</a> in July as DOD CIO to “unilaterally pause” the Cybersecurity Maturity Model Certification framework for defense contractors, a decision he said would weaken defenses against countries like China and Russia stealing defense information.</p> \n \n \n \n<p>“The national cyber director, however, is in charge of actually strengthening our cyber defense posture,” Peters said. “If confirmed, do you commit to making consequential decisions like you did earlier to weaken our cyber defenses, to do it in a well-researched manner, with appropriate agency input, so that we can see exactly why things are happening?”</p> \n \n \n \n<p>Davies countered that she wouldn’t characterize it that way, and said “my intent with the CMMC changes is to focus more broadly and dynamically across something that is different than a point-in-time, check-the-box exercise, but instead, dynamic cybersecurity posture.</p> \n \n \n \n<p>Peters and Sen. Andy Kim, D-N.J., sought to get Davies’ views on cybersecurity personnel cutbacks in the federal government, but she either pointed to hiring efforts at CISA or noted she wasn’t around for some of the cuts.</p> \n \n \n \n<p>“But that’s certainly a role of the national cyber director, is to work interagency and collaborate to see if we are appropriately resourced and staffed,” Davies said.</p> \n<p>The post <a href=\"https://cyberscoop.com/kirsten-davies-confirmation-hearing-stock-trades-cmmc-pause/\">Senators grill national cyber director nominee on post-quantum cryptography, conflicts of interest, federal staffing levels</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
+   "date_published": "2026-12-10T20:48:22+00:00",
+   "authors": [
+    {
+     "name": "Tim Starks"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76413c99a2",
+   "_first_seen": "2026-12-10T20:48:30+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76413f0aec": {
+   "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2024/01/26/microsoft-red-header.jpg\" alt=\"microsoft-red-header.jpg\"></p>Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
+   "date_published": "2026-12-10T20:27:01+00:00",
+   "authors": [
+    {
+     "name": "Lawrence Abrams"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76413f0aec",
+   "_first_seen": "2026-12-10T20:48:30+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764139ee30": {
+   "title": "Sechster Toter beim Unfall in russischem Atomforschungszentrum",
+   "url": "https://www.heise.de/news/Sechster-Toter-beim-Unfall-in-russischem-Atomforschungszentrum-11556782.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Sechster-Toter-beim-Unfall-in-russischem-Atomforschungszentrum-11556782.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/6/3/2/hp-dcf3002df091f9fe.jpeg\" alt=\"Flagge der russischen Föderation\"></a></p><p>Bei dem Unfall in der Atomforschungsanlage in Sarow in Russland sind laut Betreiber Rosatom sechs Menschen gestorben. Bislang war von fünf Toten die Rede. \n</p>",
+   "date_published": "2026-12-10T20:02:12+00:00",
+   "authors": [
+    {
+     "name": "Werner Pluta"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764139ee30",
+   "_first_seen": "2026-12-10T20:48:30+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76413a6a8e": {
+   "title": "Sharing Isn't Caring: Break One System, Chill a Whole Industry",
+   "url": "https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk",
+   "content_html": "Entire industries are increasingly relying on the same operational technology and software supply chains, which is driving up the economic impact of cyberattacks, experts warn.",
+   "date_published": "2026-12-10T19:58:07+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt7349de8308dd0406/6b1825147b8473f137ea6062/jenga-tower-pulling-one-piece-Black_Salmon-shutterstock.jpg?width=1600&amp;quality=80&amp;disable=upscale"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Robert Lemos"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76413a6a8e",
+   "_first_seen": "2026-12-10T20:48:30+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76413ba47d": {
+   "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+   "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/05/27/FBI.jpg\" alt=\"FBI.jpg\"></p>The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will likely be significantly higher. [...]",
+   "date_published": "2026-12-10T19:47:24+00:00",
+   "authors": [
+    {
+     "name": "Lawrence Abrams"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76413ba47d",
+   "_first_seen": "2026-12-10T20:48:30+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764127b118": {
+   "title": "Canon, Polaroid oder Instax: Welcher Fotodrucker fürs Handy am schönsten druckt",
+   "url": "https://www.heise.de/bestenlisten/testsieger/canon-polaroid-oder-instax-welcher-fotodrucker-fuers-handy-am-schoensten-druckt/z6575c1?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p>Ein Fotodrucker fürs Handy macht aus Smartphone-Fotos wieder echte Bilder zum Anfassen. Wir haben 17 Modelle getestet und zeigen die zehn besten.</p>",
+   "date_published": "2026-12-10T19:13:38+00:00",
+   "authors": [
+    {
+     "name": "heise online"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764127b118",
+   "_first_seen": "2026-12-10T20:48:30+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764127d9bc": {
+   "title": "At least 7 state unemployment systems remain offline after cyberattacks leveraged by AI",
+   "url": "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/",
+   "content_html": "<p><img src=\"https://statescoop.com/wp-content/uploads/sites/6/2022/02/GettyImages-172752359-1.jpg\" alt=\"GettyImages-172752359-1.jpg\"></p><p>The post <a href=\"https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/\">At least 7 state unemployment systems remain offline after cyberattacks leveraged by AI</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
+   "date_published": "2026-12-10T19:12:26+00:00",
+   "authors": [
+    {
+     "name": "Greg Otto"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764127d9bc",
+   "_first_seen": "2026-12-10T20:48:30+00:00"
   }
  }
 }
