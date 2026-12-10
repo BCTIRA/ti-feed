@@ -1,40 +1,12 @@
 {
- "updated": "2026-12-09T23:57:41+00:00",
+ "updated": "2026-12-10T01:23:13+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-09T12:12:58+00:00",
-  "newest": "2026-12-09T23:14:44+00:00",
+  "oldest": "2026-12-09T12:33:57+00:00",
+  "newest": "2026-12-10T00:03:45+00:00",
   "new_items": 3
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e764dd9f24a": {
-   "title": "ZA: Regulator Orders SASSA to Destroy 7.15 Million Records",
-   "url": "https://databreaches.net/2026/12/04/za-regulator-orders-sassa-to-destroy-7-15-million-records/",
-   "content_html": "Wisevoter reports: The Information Regulator of South Africa issued an enforcement notice to the South African Social Security Agency (SASSA) on 3 December 2026, requiring destruction of a backlog of 7.15 million social grant holder records from all nine provinces. The Regulator found SASSA breached the Protection of Personal Information Act (POPIA) by failing to...",
-   "date_published": "2026-12-05T00:19:00+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764dd9f24a",
-   "_first_seen": "2026-12-05T01:15:56+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764dda5233": {
-   "title": "Tool Artex: Hacker sollen mit KI in Systeme von US-Behörden eingedrungen sein",
-   "url": "https://www.spiegel.de/netzwelt/tool-artex-hacker-sollen-mit-ki-in-systeme-von-us-behoerden-eingedrungen-sein-a-2c5cfa94-c8e1-4072-87de-83d479de4473#ref=rss",
-   "content_html": "Netzwerke von CIA und FBI sind offenbar mit dem frei verfügbaren KI-Werkzeug Artex angegriffen worden. Laut einem US-Medienbericht sollen die Hacker einen China-Bezug haben.",
-   "date_published": "2026-12-05T00:14:19+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://cdn.prod.www.spiegel.de/images/12e57ecb-0001-0004-0000-000000755563_w520_r2.08_fpx35.84_fpy49.98.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764dda5233",
-   "_first_seen": "2026-12-05T01:15:56+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e764dd7630b": {
    "title": "DOJ Moves to Weaken Journalists’ Protections",
    "url": "https://databreaches.net/2026/12/04/doj-moves-to-weaken-journalists-protections/",
@@ -9946,6 +9918,45 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76429147d9",
    "_first_seen": "2026-12-09T23:57:41+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764294201f": {
+   "title": "Nachgereichte Zahlen: Nvidia zieht den Kopf vorerst aus der Schlinge",
+   "url": "https://www.heise.de/news/Nachgereichte-Zahlen-Nvidia-zieht-den-Kopf-vorerst-aus-der-Schlinge-11555442.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Nachgereichte-Zahlen-Nvidia-zieht-den-Kopf-vorerst-aus-der-Schlinge-11555442.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/9/5/6/gtc25-keynote-bm-xl770-d_2x-838883b165386e5f-18580bdcdec0eef4-932dc7f074a9b3b9.jpeg\" alt=\"Ein Mann steht vor einer Wand aus Technikkomponenten\"></a></p><p>Nvidia hat seinen Quartalsfinanzbericht kurz vor knapp eingereicht. Die Firma gibt Fehler zu, aber die bisherigen Zahlen sollen korrekt sein.</p>",
+   "date_published": "2026-12-10T00:03:45+00:00",
+   "authors": [
+    {
+     "name": "Mark Mantel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764294201f",
+   "_first_seen": "2026-12-10T01:23:13+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764294201a": {
+   "title": "Dune 3 im Kino: Paul Atreides und der Preis der Macht",
+   "url": "https://www.heise.de/news/Dune-Part-Three-Paul-Atreides-und-der-Preis-der-Macht-11549906.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Dune-Part-Three-Paul-Atreides-und-der-Preis-der-Macht-11549906.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/1/3/4/rev-1-DUN3-FP-0193_High_Res_JPEG-81746c8f202fc34a.jpeg\" alt=\"Szenenbild aus Dune: Part Three mit Personen in einer monumentalen Halle vor einem Thron.\"></a></p><p>Fanatismus und Führerkult fordern ihren Preis: Durch Imperator Paul Atreides starben Milliarden von Menschen. Wie „Dune 3“ Frank Herberts Roman neu erzählt.</p>",
+   "date_published": "2026-12-10T00:03:45+00:00",
+   "authors": [
+    {
+     "name": "Andre Kramer"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764294201a",
+   "_first_seen": "2026-12-10T01:23:13+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764294900b": {
+   "title": "The Hidden Cost of Bias in Cybersecurity",
+   "url": "https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2024/01/Cybersecurity-Teams.jpg\" alt=\"Cybersecurity-Teams.jpg\"></p><p>Incomplete telemetry, untested controls, and headline-driven priorities can give security teams false confidence and divert resources from the risks their organizations actually face.</p> \n<p>The post <a href=\"https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/\">The Hidden Cost of Bias in Cybersecurity</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-09T23:59:14+00:00",
+   "authors": [
+    {
+     "name": "Joshua Goldfarb"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764294900b",
+   "_first_seen": "2026-12-10T01:23:13+00:00"
   }
  }
 }
