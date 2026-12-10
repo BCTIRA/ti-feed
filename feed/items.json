@@ -1,38 +1,12 @@
 {
- "updated": "2026-12-10T07:19:39+00:00",
+ "updated": "2026-12-10T09:31:18+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-09T14:23:46+00:00",
-  "newest": "2026-12-10T07:13:50+00:00",
-  "new_items": 16
+  "oldest": "2026-12-09T16:04:55+00:00",
+  "newest": "2026-12-10T09:29:48+00:00",
+  "new_items": 25
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e764de4180a": {
-   "title": "Developer-Häppchen: Laravel wagt Rust, Next.js legt beim Build-Tempo zu",
-   "url": "https://www.heise.de/news/Developer-Haeppchen-Laravel-wagt-Rust-Next-js-legt-beim-Build-Tempo-zu-11548021.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Developer-Haeppchen-Laravel-wagt-Rust-Next-js-legt-beim-Build-Tempo-zu-11548021.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/1/8/0/shutterstock_1308890458-62e2324ee1b8ebf8.jpeg\" alt=\"Verschiedene mexikanische Speisen und Zutaten auf einem Tisch\"></a></p><p>Kleine, aber interessante Meldungshäppchen vom News-Buffet zu Quarkus, Bio7, Next.js, Python Software Foundation, Rancher, Laravel, CMake, PyPy und Routebase.</p>",
-   "date_published": "2026-12-05T07:27:59+00:00",
-   "authors": [
-    {
-     "name": "Maika Möbus"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764de4180a",
-   "_first_seen": "2026-12-05T07:47:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764de41809": {
-   "title": "Nach OpenProject jetzt BlueSpice: Bund kann Jira und Confluence ablösen",
-   "url": "https://www.heise.de/news/BlueSpice-wird-Wiki-Plattform-des-Bundes-11550273.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/BlueSpice-wird-Wiki-Plattform-des-Bundes-11550273.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/3/1/9/shutterstock_580970338-46ec23de0a343356.jpeg\" alt=\"Eine Lupe im Vordergrund zeigt die Wikipedia Grafik aus Puzzlebausteinen vergrößert.\"></a></p><p>Confluence und Jira Data Center laufen im März 2029 aus. Das ITZBund baut beim Wissensmanagement der Behörden jetzt auf BlueSpice.</p>",
-   "date_published": "2026-12-05T07:27:59+00:00",
-   "authors": [
-    {
-     "name": "Kornelius Kindermann"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764de41809",
-   "_first_seen": "2026-12-05T07:47:23+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e764df187fc": {
    "title": "Anzeige: Bose QuietComfort 2 günstig wie nie bei Amazon",
    "url": "https://www.golem.de/news/anzeige-bose-quietcomfort-2-guenstig-wie-nie-bei-amazon-2612-216028.html",
@@ -59,60 +33,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764df23cdd",
-   "_first_seen": "2026-12-05T09:51:59+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764df3c814": {
-   "title": "FBI und CIA: Hacker sollen mit KI in Systeme von US-Behörden eingedrungen sein",
-   "url": "https://www.spiegel.de/netzwelt/tool-artex-hacker-sollen-mit-ki-in-systeme-von-us-behoerden-eingedrungen-sein-a-2c5cfa94-c8e1-4072-87de-83d479de4473#ref=rss",
-   "content_html": "Netzwerke von CIA und FBI sind offenbar mit dem frei verfügbaren KI-Werkzeug Artex angegriffen worden. Laut einem US-Medienbericht sollen die Hacker einen China-Bezug haben.",
-   "date_published": "2026-12-05T09:14:27+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://cdn.prod.www.spiegel.de/images/12e57ecb-0001-0004-0000-000000755563_w520_r2.08_fpx35.84_fpy49.98.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764df3c814",
-   "_first_seen": "2026-12-05T09:51:59+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764df3d786": {
-   "title": "KI vor Gericht und Sonys Echtheitszertifikat – Fotonews der Woche 49/26",
-   "url": "https://www.heise.de/news/KI-vor-Gericht-und-Sonys-Echtheitszertifikat-Fotonews-der-Woche-49-26-11549839.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/KI-vor-Gericht-und-Sonys-Echtheitszertifikat-Fotonews-der-Woche-49-26-11549839.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/1/0/0/generated-image-1__4_-02f5afb892e3e585.png\" alt=\"Eine weibliche Skulptur mit verbundenen Augen hält eine Kamera und eine Waage.\"></a></p><p>Deutsche Fotografen verklagen Stability AI, Sony will echte Fotos schützen, Fujifilm bringt die X-T6 und Nikon die Z70 mit 41 Megapixeln.</p>",
-   "date_published": "2026-12-05T09:13:39+00:00",
-   "authors": [
-    {
-     "name": "Thomas Hoffmann"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764df3d786",
-   "_first_seen": "2026-12-05T09:51:59+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764df3d782": {
-   "title": "heise-Angebot: iX-Workshop: Schutz für M365 und Entra ID – Rechteausweitung gezielt verhindern",
-   "url": "https://www.heise.de/news/iX-Workshop-Schutz-fuer-M365-und-Entra-ID-Rechteausweitung-gezielt-verhindern-11546175.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/iX-Workshop-Schutz-fuer-M365-und-Entra-ID-Rechteausweitung-gezielt-verhindern-11546175.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/2/4/9/Tiering-Entra-ID-M365_ticker_1920x1080-a6611d11b764675a.png\" alt=\"Horizontal dreigeteilte Pyramide, die Ebenen von oben nach unten in rot, gelb und grün vor einer Wolke\"></a></p><p>Lernen Sie praxisnah, wie Sie Entra ID, Microsoft 365 und hybride Infrastrukturen mit dem Tiering-Modell effektiv schützen.</p>",
-   "date_published": "2026-12-05T09:13:39+00:00",
-   "authors": [
-    {
-     "name": "Ilona Krause"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764df3d782",
-   "_first_seen": "2026-12-05T09:51:59+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764dfccb98": {
-   "title": "(g+) Container statt Cron-Jobs: Wie Argo Workflows Kubernetes zur Workflow-Engine macht",
-   "url": "https://www.golem.de/news/container-statt-cron-jobs-wie-argo-workflows-kubernetes-zur-workflow-engine-macht-2612-216008.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216008-612283-612281_rc.jpg\" width=\"416\" height=\"234\" alt=\"216008-612283-612281_rc.jpg\">Schluss mit Cron-Jobs und Skript-Chaos: Wir zeigen Entwicklern anhand eines Beispielprojekts, wie sie mit Argo Workflows Container-Pipelines orchestrieren. Ein Ratgebertext von Marco Dahms (<a href=\"https://www.golem.de/specials/kubernetes/\">Kubernetes</a>, <a href=\"https://www.golem.de/specials/api/\">API</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216008&amp;page=1&amp;ts=1796461202\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-05T09:01:51+00:00",
-   "authors": [
-    {
-     "name": "Marco Dahms"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764dfccb98",
    "_first_seen": "2026-12-05T09:51:59+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e764df427cb": {
@@ -10145,6 +10065,358 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7642b07836",
    "_first_seen": "2026-12-10T07:19:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642dc7573": {
+   "title": "Digitale Identität: Estland stellt Verschlüsselung für die EU-Wallet infrage",
+   "url": "https://www.golem.de/news/digitale-identitaet-estland-stellt-verschluesselung-fuer-die-eu-wallet-infrage-2612-216213.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216213-613255-613253_rc.jpg\" width=\"416\" height=\"234\" alt=\"216213-613255-613253_rc.jpg\">Die digitale Brieftasche der EU ist noch nicht eingeführt, doch Estland hält die dafür vorgesehene Kryptografiemethode bereits für überholt. (<a href=\"https://www.golem.de/specials/eudi-wallet/\">EUDI-Wallet</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216213&amp;page=1&amp;ts=1796894402\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-10T09:29:48+00:00",
+   "authors": [
+    {
+     "name": "Mike Faust"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642dc7573",
+   "_first_seen": "2026-12-10T09:31:18+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642de532f": {
+   "title": "Autonomes Fahren: Bilger will Regelbetrieb mit Sicherheitspersonal erlauben",
+   "url": "https://www.heise.de/news/Autonomes-Fahren-Bilger-will-Regelbetrieb-mit-Sicherheitspersonal-erlauben-11555588.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Autonomes-Fahren-Bilger-will-Regelbetrieb-mit-Sicherheitspersonal-erlauben-11555588.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/0/2/9/Karsan_Autonomer_22_P_Omnibus-a3c044a8e495b4d2.jpeg\" alt=\"Autonomer Karsan-Omnibus an einer Haltestelle\"></a></p><p>Das Verkehrsministerium will autonome Fahrzeuge mit Sicherheitspersonal kommerziell fahren lassen. Genehmigungen soll künftig das KBA bündeln.</p>",
+   "date_published": "2026-12-10T09:15:06+00:00",
+   "authors": [
+    {
+     "name": "Florian Pillau"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642de532f",
+   "_first_seen": "2026-12-10T09:31:18+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642de532c": {
+   "title": "heise-Angebot: KI-Projekte bauen und betreiben: Das Programm der Mastering AI 2027 steht",
+   "url": "https://www.heise.de/news/KI-Projekte-bauen-und-betreiben-Das-Programm-der-Mastering-AI-2027-steht-11553695.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/KI-Projekte-bauen-und-betreiben-Das-Programm-der-Mastering-AI-2027-steht-11553695.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/0/6/5/mastering_ai_2027-4b7def398100ee40.jpeg\" alt=\"Kreise und Linien, M.AI, Mastering AI\"></a></p><p>Am 28. und 29. April 2027 behandelt die Mastering AI in Karlsruhe aktuelle Themen wie Agentic AI, LLMs und Sandboxing. Im Zentrum stehen viele Praxisberichte.</p>",
+   "date_published": "2026-12-10T09:15:06+00:00",
+   "authors": [
+    {
+     "name": "Rainald Menge-Sonnentag"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642de532c",
+   "_first_seen": "2026-12-10T09:31:18+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642dfb963": {
+   "title": "#heiseshow: E-Mail-Verschlüsselung, Internet-Zerreißprobe, Muse und dots",
+   "url": "https://www.heise.de/news/heiseshow-E-Mail-Verschluesselung-Internet-Zerreissprobe-Muse-und-dots-11555350.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/heiseshow-E-Mail-Verschluesselung-Internet-Zerreissprobe-Muse-und-dots-11555350.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/9/0/9/hs_thumb_26kw50-34bce4a4f2437d3c.png\" alt=\"Vorschaubild der heiseshow\"></a></p><p>In der #heiseshow: Ein Gericht verlangt mehr als TLS bei Rechnungsmails, die USA sperren den Netzbetreiber RETN und Meta startet den KI-Agenten Muse.</p>",
+   "date_published": "2026-12-10T09:04:10+00:00",
+   "authors": [
+    {
+     "name": "Malte Kirchner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642dfb963",
+   "_first_seen": "2026-12-10T09:31:18+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642dfb959": {
+   "title": "Tote Galaxie hat genug Gas für neue Sterne, nutzt es aber nicht",
+   "url": "https://www.heise.de/news/Kosmisches-Raetsel-Tote-Galaxie-hat-Gas-fuer-Sternentstehung-nutzt-es-nicht-11554497.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Kosmisches-Raetsel-Tote-Galaxie-hat-Gas-fuer-Sternentstehung-nutzt-es-nicht-11554497.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/4/7/4/eso2615a-a741e3c37bd87ef2.jpeg\" alt=\"Weltraumaufnahme mit zahlreichen hellen Galaxien vor dunklem Hintergrund.\"></a></p><p>Die bislang jüngste passive Galaxie, in der keine Sterne mehr entstehen, müsste gar nicht „tot“ sein. Das dafür nötige Gas wurde jetzt dort gefunden.</p>",
+   "date_published": "2026-12-10T09:04:10+00:00",
+   "authors": [
+    {
+     "name": "Martin Holland"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642dfb959",
+   "_first_seen": "2026-12-10T09:31:18+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642dfe805": {
+   "title": "Microsoft confirms Bluetooth issues after December Windows updates",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/11/17/windows_11.jpg\" alt=\"windows_11.jpg\"></p>Microsoft has confirmed that this month's Windows 11 KB5135566 security update is causing Bluetooth issues that prevent users from making calls using hands-free devices. [...]",
+   "date_published": "2026-12-10T09:02:40+00:00",
+   "authors": [
+    {
+     "name": "Sergiu Gatlan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642dfe805",
+   "_first_seen": "2026-12-10T09:31:18+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642d80f4f": {
+   "title": "Colossus 2: Satellit misst Stickoxid-Wolke über Musks KI-Rechenzentrum",
+   "url": "https://www.golem.de/news/colossus-2-satellit-misst-stickoxid-wolke-ueber-musks-ki-rechenzentrum-2612-216210.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216210-613232-613230_rc.jpg\" width=\"416\" height=\"234\" alt=\"216210-613232-613230_rc.jpg\">Gasturbinen für Musks KI-Rechenzentrum stoßen laut einer Studie rund 19-mal mehr Stickoxide aus als vorgesehen. (<a href=\"https://www.golem.de/specials/rechenzentrum/\">Rechenzentrum</a>, <a href=\"https://www.golem.de/specials/satelliten/\">Satelliten</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216210&amp;page=1&amp;ts=1796892721\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-10T09:01:32+00:00",
+   "authors": [
+    {
+     "name": "Nils Matthiesen"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642d80f4f",
+   "_first_seen": "2026-12-10T09:31:18+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642db7b23": {
+   "title": "Open weight models have caught up with Anthropic Mythos, which was supposed to be the end of cybersecurity",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/10/open-weight-models-have-caught-up-with-anthropic-mythos-which-was-supposed-to-be-the-end-of-cybersecurity/5315745",
+   "content_html": "Those who remember April's dire predictions about cybersecurity amid the hype and conditional release of Anthropic's Mythos model can revisit that state of anxiety by extending their concern to open weight models. According to the UK Artificial Intelligence Security Institute (AISI), Kimi K3.1 Pro from China-based Moonshot AI, \"now performs comparably to Anthropic's Claude Mythos 5.\" It's also five times less expensive, at $2 / $10 output per 1M tokens, compared to Mythos 5's API list price of $10 input / $50 output per 1M tokens. Anthropic made Claude Mythos 5 available in June 2026 to \"a small group of cyberdefenders and infrastructure providers,\" based on Anthropic's belief that the AI model would wreak havoc if offered to the unwashed masses. Yet just six months later, the untrusted public has access to an open weight model that's roughly comparable to the putative doomsday device that is Mythos. AISI's assessment of model cybersecurity capabilities relies on various \"cyber ranges\" – simulated network environments involving several hosts, services, and vulnerabilities that the model attempts to exploit without any active defensive response. The institute's most recent cyber ranges include Doing Life, a simulated corporate network with a planted attack path; Doing Life Advanced, where the model starts outside the corporate network; and Zero Energy, a simulated IT network for a commercial company that has no planted attack path. When AISI tested the open weight model alongside the closed one, both acquitted themselves adequately. \"Kimi K3.1 Pro performs comparably to Claude Mythos 5 on every range we tested,\" AISI said, adding that neither model successfully completed the Zero Energy test. \"Our results indicate that the capabilities at the frontier in June 2026 are now openly available,\" said AISI. \"On our ranges, an open weight model can now autonomously attack small, simulated networks with baseline security controls, including working around real-time antivirus. In our evaluation, Kimi K3.1 Pro did not refuse any of our tasks.\" With open weight models only four to seven months behind frontier models in terms of capability, we should expect the sky to come crashing down soon – if Anthropic's warnings about Mythos were more than an attempt to convince regulators of their specialness and to encourage the imposition of favorable industry rules. But the sophisticated hacking capabilities these models promise to enable may be increasingly restricted by legalese. Anthropic has already banned the use of Claude for developing attacks on encryption and US lawmakers are mulling rules that threaten open weight models. Even developers of open weight models appear to be having second thoughts about allowing untrammelled use of their tools. DeepSeek last week set limits on use of its open weight models, according to Reuters. And more recently, The South China Morning Post reported that MiniMax's head of AI safety Atum Li has suggested that closed-source development may become necessary. The report claims that the recent MiniMax 4 release \"was able to compromise several algorithms previously submitted to the US National Institute of Standards and Technology.\" China's MiniMax has promoted its MiniMax 4 as an open weight model, without releasing those weights. As for Kimi K3.1 Pro, get the weights while you can. ®",
+   "date_published": "2026-12-10T08:33:51+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5315749&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642db7b23",
+   "_first_seen": "2026-12-10T09:31:18+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642dbe5e9": {
+   "title": "Archivierung: Kodak produziert wieder Mikrofilm",
+   "url": "https://www.golem.de/news/archivierung-kodak-produziert-wieder-mikrofilm-2612-216209.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216209-613227-613225_rc.jpg\" width=\"416\" height=\"234\" alt=\"216209-613227-613225_rc.jpg\">Das US-Unternehmen Kodak fährt die Mikrofilm-Fertigung für Archive wieder hoch. 2027 sollen acht Varianten weltweit in den Handel kommen. (<a href=\"https://www.golem.de/specials/kodak/\">Kodak</a>, <a href=\"https://www.golem.de/specials/security/\">Security</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216209&amp;page=1&amp;ts=1796890981\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-10T08:30:31+00:00",
+   "authors": [
+    {
+     "name": "Przemyslaw Szymanski"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642dbe5e9",
+   "_first_seen": "2026-12-10T09:31:18+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642c508f3": {
+   "title": "Medienpolitik: AfD-Regierung will aus allen Rundfunkverträgen aussteigen",
+   "url": "https://www.golem.de/news/medienpolitik-afd-regierung-will-aus-allen-rundfunkvertraegen-aussteigen-2612-216207.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216207-613218-613216_rc.jpg\" width=\"416\" height=\"234\" alt=\"216207-613218-613216_rc.jpg\">Sachsen-Anhalt will sämtliche Rundfunkstaatsverträge kündigen. Auch Privatsender und Dienste wie Youtube wären betroffen. (<a href=\"https://www.golem.de/specials/politik-recht/\">Politik</a>, <a href=\"https://www.golem.de/specials/ard/\">ARD</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216207&amp;page=1&amp;ts=1796890441\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-10T08:21:03+00:00",
+   "authors": [
+    {
+     "name": "Nils Matthiesen"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642c508f3",
+   "_first_seen": "2026-12-10T09:31:18+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642c60c58": {
+   "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+   "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+   "content_html": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution. \n \nOnly servers that have HTTP/2 turned on and that perform reverse DNS lookups of a client's address are affected. Version 2.4.72, released yesterday, fixes the flaw. \n \nThe Apache Software Foundation",
+   "date_published": "2026-12-10T08:12:29+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizbcgvT0HbNCK8hbkqNZig1G3HSdMa1JyrbYhN8w2rAHPAbpW2hJdwZui-jEFUYkFuusJ6uZ-nSWfBvbElzy9w5N-KHINde1nJ4nvAKcEuEomsom8qTIKJBFUs9ZPUMUlEIDjRlzPjsJGNFh-7QPmhIMNiioObm_uDFsA1xetMlXtYQFuEbGDc98SgU-Y/s1600/apache-server.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642c60c58",
+   "_first_seen": "2026-12-10T09:31:18+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642c60c4b": {
+   "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+   "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+   "content_html": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. \n \nThe threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network. The activity took the form of a crafted HTTP POST request containing a JSON-based .NET",
+   "date_published": "2026-12-10T08:12:29+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj84pzoVbv2RLVcdKCLdjtdjBdaI6u0z3D_yZx6T1VP2M5hd6gubgZdAmD6vwOudPbN5uM-sTwVanqkogA7uJZYYZhXmUBCcTmQemuEzymUdY1VD7aI5KGiRIfkXH_q3jgizOezqEVoDJedI2z7Ilc7TKiFbCmrtczPqwALkwx70FEj2h11blTEIgtDyP_u/s1600/ivanti-hackers.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642c60c4b",
+   "_first_seen": "2026-12-10T09:31:18+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642c60c3e": {
+   "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+   "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+   "content_html": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. \n \nThe first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardrails and F5 AI Red Team. \n \n\"When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set",
+   "date_published": "2026-12-10T08:12:29+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0jh2qbdHi_zh2PzPJPFgc3IVuzd2xTIL4MR5XNlk3MUzAT2niAodyGoHSrZZ_ORanXI_Ilo8pz_3TqnIt45onrlIO5-iGWYGjBWq90iQ-Q0mEY_AkhXUM5J8Kx9tT7V7IWcAPNdd2cwvdKh6TqaGYja1dXCfEV-8FlS4BBCAecQkOGLVKbrIlN96Ovtuc/s1600/f5-malware.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642c60c3e",
+   "_first_seen": "2026-12-10T09:31:18+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642c63272": {
+   "title": "Sicherheitslücke: 35.000 Exchange-Server anfällig für laufende Attacken",
+   "url": "https://www.golem.de/news/sicherheitsluecke-35-000-exchange-server-anfaellig-fuer-laufende-attacken-2612-216206.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216206-613222-613220_rc.jpg\" width=\"416\" height=\"234\" alt=\"216206-613222-613220_rc.jpg\"> Cyberkriminelle dringen über eine kritische Exchange-Lücke in fremde E-Mail-Postfächer ein. Auch in Deutschland sind viele Server noch ungeschützt. (<a href=\"https://www.golem.de/specials/sicherheitsluecke/\">Sicherheitslücke</a>, <a href=\"https://www.golem.de/specials/microsoft/\">Microsoft</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216206&amp;page=1&amp;ts=1796890082\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-10T08:11:13+00:00",
+   "authors": [
+    {
+     "name": "Marc Stöckel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642c63272",
+   "_first_seen": "2026-12-10T09:31:18+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642c71492": {
+   "title": "heise+ | Googlebooks im Vergleich: Acer, Asus und Lenovo gegen ChromeOS",
+   "url": "https://www.heise.de/tests/Googlebooks-im-Vergleich-Acer-Asus-und-Lenovo-gegen-ChromeOS-11526025.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/tests/Googlebooks-im-Vergleich-Acer-Asus-und-Lenovo-gegen-ChromeOS-11526025.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/2/0/4/9/spo.Googleboo-2038654593-ONLINE-wod-1495b51e4f4ed6af.jpeg\" alt=\"Drei nebeneinander stehende Laptops mit geöffneten Displays und Tastaturen\"></a></p><p>Googlebooks bringen viel KI, sind eng ans Smartphone gebunden, laufen mit Android und sollen so Chromebooks beerben. Wir testen, wie gut das klappt.</p>",
+   "date_published": "2026-12-10T08:03:53+00:00",
+   "authors": [
+    {
+     "name": "Stefan Porteck"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642c71492",
+   "_first_seen": "2026-12-10T09:31:18+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642c71491": {
+   "title": "Erste Strafe nach einem Jahr Social-Media-Verbot für Kinder",
+   "url": "https://www.heise.de/news/Australiens-Social-Media-Verbot-TikTok-muss-Strafe-zahlen-11555526.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Australiens-Social-Media-Verbot-TikTok-muss-Strafe-zahlen-11555526.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/9/9/8/shutterstock_2525864709-d3c5c3072c7968b2.jpeg\" alt=\"Ein Smartphone zeigt eine App-Übersicht mit verschiedenen Social-Media-Logos.\"></a></p><p>Zum Jahrestag der Altersbeschränkung muss TikTok als erster Konzern eine Strafe zahlen. Die Aufsichtsbehörde ermittelt auch gegen andere Plattformen.</p>",
+   "date_published": "2026-12-10T08:03:53+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642c71491",
+   "_first_seen": "2026-12-10T09:31:18+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642c7214b": {
+   "title": "Broadcom thinks AI labs can’t afford to run GPUs, because custom chips are more efficient",
+   "url": "https://www.theregister.com/systems/2026/12/10/broadcom-thinks-ai-labs-cant-afford-to-run-gpus-because-custom-chips-are-more-efficient/5315779",
+   "content_html": "Broadcom thinks AI model makers increasingly can’t afford to run general purpose GPUs, because custom silicon pays for itself by being more efficient. CEO Hock Tan’s thesis is that general-purpose GPUs sometimes perform useless operations when running some AI workloads. Speaking on Broadcom’s Q4 earnings call, Tan said training a model can involve a lot of matrix multiplications, which when used for mixture of experts models means “a lot of these matrix multipliers will have zeros.” “Why do you bother to multiply zeros?” he asked. “You take the time, but it takes energy, it takes time to do it. So what you do is you design the chip to have what we here call sparse cores. They’re not multiplier cores. Sparse cores are communication shortcuts, where when it’s a zero, you bypass it.” Tan asserted that general-purpose GPUs can’t do that, so run wastefully. His argument appears to have translated into sales, as Broadcom’s quarterly revenue for AI semiconductors rose 245 percent year over year to $22.3 billion in Q4 and full-year AI chip revenue topped $50 billion. The company predicted sales of AI products will bring in $125 billion next financial year. If Broadcom hits that number, its AI silicon biz will be about a quarter the size of Nvidia’s entire business – and most of it will come from just four or five clients that have signed up to buy custom accelerators. Tan said Broadcom shipped its first custom accelerators – which it calls XPUs – to a single client in 2024 for one developer of frontier models. The company has added another model-making client in each year since and expects to exit 2028 with five such customers, all of which have roadmaps for next-generation products Broadcom will build. “For each generation, the complexity of the XPU increases significantly, leading to higher average selling price and accelerating revenue trajectory,” Tan said. Better still, some of those customers order multiple XPUs tailored to different workloads. XPUs also stimulate interest in Broadcom’s networking and interconnect products. Tan said the company is working to deliver a seventh-generation, 200-terabit, Tomahawk switch by the end of 2027. Broadcom’s semiconductor solutions business posted $26.5 billion in revenue for the quarter and $74.9 billion for the year, increases of 140 percent and 103 percent respectively. Full year revenue across the company hit $106.5 billion, up 67 percent. The company’s infrastructure software unit recorded $8.9 billion revenue for Q4, up 28 percent, and grew 17 percent across the year to generate $31.6 billion of revenue. Broadcom no longer breaks out VMware’s revenue, so it’s hard to see if Virtzilla is driving that growth or if buyers have become more interested in Symantec Enterprise and Computer Associates. The Register fancies most of the growth comes from Broadcom’s price increases, plus some traction for its new security products. VMware rated just a couple of mention on Broadcom’s earnings call, one of them from Hock Tan in response to a question about whether XPU buyers have adopted the virtualization giant’s flagship Cloud Foundation (VCF) suite. The CEO responded by saying he believes VMware’s ability to virtualize GPUs means VCF offers users “one of the best ways” to run frontier models on-prem but said that use case is “still early stage.” ®",
+   "date_published": "2026-12-10T08:03:27+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=249762&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642c7214b",
+   "_first_seen": "2026-12-10T09:31:18+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642c73d85": {
+   "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+   "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/10/Unemployment_Portal_Outage_Map.jpg\" alt=\"Unemployment_Portal_Outage_Map.jpg\"></p>The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S. Labor Department has opened a criminal probe as attacks hit unemployment systems in at least 17 states. [...]",
+   "date_published": "2026-12-10T08:02:34+00:00",
+   "authors": [
+    {
+     "name": "Ax Sharma"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642c73d85",
+   "_first_seen": "2026-12-10T09:31:18+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642c74855": {
+   "title": "Microsoft 365: Klassisches Outlook entgeht Zwangsumstieg 2027",
+   "url": "https://www.golem.de/news/microsoft-365-klassisches-outlook-entgeht-zwangsumstieg-2027-2612-216205.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216205-613214-613212_rc.jpg\" width=\"416\" height=\"234\" alt=\"216205-613214-613212_rc.jpg\">Microsoft stellt Firmen ab März 2027 nicht automatisch auf das neue Outlook um. Den Zeitpunkt bestimmen die IT-Abteilungen selbst. (<a href=\"https://www.golem.de/specials/outlook/\">Outlook</a>, <a href=\"https://www.golem.de/specials/microsoft/\">Microsoft</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216205&amp;page=1&amp;ts=1796889542\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-10T08:02:12+00:00",
+   "authors": [
+    {
+     "name": "Nils Matthiesen"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642c74855",
+   "_first_seen": "2026-12-10T09:31:18+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642c07d79": {
+   "title": "Bargeld bleibt erhalten: Händler müssen digitalen Euro als digitales Zahlungsmittel akzeptieren",
+   "url": "https://www.golem.de/news/bargeld-bleibt-erhalten-haendler-muessen-digitalen-euro-als-digitales-zahlungsmittel-akzeptieren-2612-216204.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216204-613210-613208_rc.jpg\" width=\"416\" height=\"234\" alt=\"216204-613210-613208_rc.jpg\">Der digitale Euro wird ganz ohne Bankkonto funktionieren. Die EU sieht mit Sorge, dass es immer schwerer wird, an Bargeld zu gelangen. (<a href=\"https://www.golem.de/specials/digitalereuro/\">Digitaler Euro</a>, <a href=\"https://www.golem.de/specials/paypal/\">Paypal</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216204&amp;page=1&amp;ts=1796888701\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-10T07:51:42+00:00",
+   "authors": [
+    {
+     "name": "Ingo Pakalski"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642c07d79",
+   "_first_seen": "2026-12-10T09:31:18+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642c181fe": {
+   "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/10/Microsoft-IIS.jpg\" alt=\"Microsoft-IIS.jpg\"></p>Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. [...]",
+   "date_published": "2026-12-10T07:42:31+00:00",
+   "authors": [
+    {
+     "name": "Sergiu Gatlan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642c181fe",
+   "_first_seen": "2026-12-10T09:31:18+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642c1ab34": {
+   "title": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
+   "url": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2024/07/Cisco-switches-network.jpeg\" alt=\"Cisco-switches-network.jpeg\"></p><p>The vulnerability, tracked as CVE-2026-131530, can be exploited by an unauthenticated remote attacker to execute arbitrary code with root privileges.</p> \n<p>The post <a href=\"https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/\">Cisco Warns of Another Exploited Secure Email Gateway Vulnerability</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-10T07:41:03+00:00",
+   "authors": [
+    {
+     "name": "Eduard Kovacs"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642c1ab34",
+   "_first_seen": "2026-12-10T09:31:18+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642c28caf": {
+   "title": "Amazon: Baruth/Mark streitet über geplantes Rechenzentrum bei Berlin",
+   "url": "https://www.spiegel.de/netzwelt/amazon-baruth-mark-streitet-ueber-geplantes-rechenzentrum-bei-berlin-a-05051eb4-7ac8-49e2-a04e-67be2db9cd6a#ref=rss",
+   "content_html": "Südlich von Berlin, in Baruth/Mark, soll ein neues Rechenzentrum von Amazon entstehen. Umweltschützer kritisieren den Wasser- und Stromverbrauch. Jetzt muss der Stadtrat entscheiden.",
+   "date_published": "2026-12-10T07:33:37+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/953c4d18-b9c5-4d2f-95bd-d999496be204_w520_r2.08_fpx44.66_fpy54.99.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642c28caf",
+   "_first_seen": "2026-12-10T09:31:18+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642c2c36c": {
+   "title": "Wettlauf mit China: CIA spielt KI-Firmen Geheimdienstwissen zu",
+   "url": "https://www.golem.de/news/wettlauf-mit-china-cia-spielt-ki-firmen-geheimdienstwissen-zu-2612-216203.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216203-613206-613204_rc.jpg\" width=\"416\" height=\"234\" alt=\"216203-613206-613204_rc.jpg\">Die CIA versorgt US-KI-Unternehmen mit geheimen Analysen, etwa zu Chinas KI-Fortschritten. Dafür gibt es eine neue Abteilung. (<a href=\"https://www.golem.de/specials/cia/\">CIA</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216203&amp;page=1&amp;ts=1796887382\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-10T07:31:47+00:00",
+   "authors": [
+    {
+     "name": "Nils Matthiesen"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642c2c36c",
+   "_first_seen": "2026-12-10T09:31:18+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7642c3d7cc": {
+   "title": "Anzeige: Alternativer Switch Controller im Pro-Stil kostet keine 25 Euro",
+   "url": "https://www.golem.de/news/anzeige-alternativer-switch-controller-im-pro-stil-kostet-keine-25-euro-2612-216199.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216199-613185-613183_rc.jpg\" width=\"416\" height=\"234\" alt=\"216199-613185-613183_rc.jpg\">Bei Amazon gibt es einen Wireless Controller für die Switch 2 befristet für unter 25 Euro. Das Modell wird viel gekauft. (<a href=\"https://www.golem.de/specials/nintendo-switch/\">Nintendo Switch</a>, <a href=\"https://www.golem.de/specials/nintendo/\">Nintendo</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216199&amp;page=1&amp;ts=1796886722\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-10T07:22:19+00:00",
+   "authors": [
+    {
+     "name": "Benjamin Gründken"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7642c3d7cc",
+   "_first_seen": "2026-12-10T09:31:18+00:00"
   }
  }
 }
