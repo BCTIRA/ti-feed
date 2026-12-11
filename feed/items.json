@@ -1,25 +1,12 @@
 {
- "updated": "2026-12-11T19:00:09+00:00",
+ "updated": "2026-12-11T20:44:10+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-11T10:44:35+00:00",
-  "newest": "2026-12-11T18:45:42+00:00",
-  "new_items": 6
+  "oldest": "2026-12-11T11:09:11+00:00",
+  "newest": "2026-12-11T20:25:42+00:00",
+  "new_items": 9
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e764c91dfeb": {
-   "title": "Top 10: Überwachungskamera mit Akku & Solar – neuer Testsieger hat zwei Augen",
-   "url": "https://www.heise.de/bestenlisten/testsieger/top-10-ueberwachungskamera-mit-akku-und-solar-neuer-testsieger-hat-zwei-augen/0spn5e4?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p>4K-Auflösung, Dual-Objektiv, Akku, Wi-Fi und Laden per Solarmodul: Kabellose Überwachungskameras haben viel zu bieten. Wir zeigen die besten Modelle.</p>",
-   "date_published": "2026-12-06T19:10:33+00:00",
-   "authors": [
-    {
-     "name": "heise online"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764c91dfeb",
-   "_first_seen": "2026-12-06T19:52:04+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e764caf5998": {
    "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
    "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
@@ -14086,6 +14073,136 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7641c5afb5",
    "_first_seen": "2026-12-11T19:00:09+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641d033d0": {
+   "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+   "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/11/ryanair-header.jpg\" alt=\"ryanair-header.jpg\"></p>Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
+   "date_published": "2026-12-11T20:25:42+00:00",
+   "authors": [
+    {
+     "name": "Lawrence Abrams"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641d033d0",
+   "_first_seen": "2026-12-11T20:44:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641d3afec": {
+   "title": "Think tank rejects idea of Cyber Force, saying it would ‘create new seams’",
+   "url": "https://therecord.media/nasem-report-rejects-idea-cyber-force",
+   "content_html": "The National Academies of Sciences, Engineering, and Medicine (NASEM) said it \"recommends adopting workforce and acquisition reforms but recommends against starting a new cyber service.\"",
+   "date_published": "2026-12-11T19:53:30+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/cyber_patch_2026_c58865c630.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641d3afec",
+   "_first_seen": "2026-12-11T20:44:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641dc81bd": {
+   "title": "GitHub Tightens Security For Development Workflows, But Threats Persist",
+   "url": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
+   "content_html": "Last week, GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts.",
+   "date_published": "2026-12-11T19:45:38+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltbac8e5a8a570683d/6b1c25dffb93f44bfd0c4f4e/software-workflow-dark-Chaosamran_Studio-shutterstock.jpg?width=1600&amp;quality=80&amp;disable=upscale"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Robert Lemos"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641dc81bd",
+   "_first_seen": "2026-12-11T20:44:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641dd7303": {
+   "title": "Rockwood teachers report thousands stolen from Anthem health savings accounts",
+   "url": "https://databreaches.net/2026/12/11/rockwood-teachers-report-thousands-stolen-from-anthem-health-savings-accounts/",
+   "content_html": "Dan Bauman reports: Teachers in the Rockwood School District say thieves have hacked into their Anthem health savings accounts and stolen thousands of dollars, and they say the insurance giant has bungled its response to the breach. The Rockwood National Education Association, which represents Rockwood teachers, said its members reported losses of hundreds to thousands...",
+   "date_published": "2026-12-11T19:36:58+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641dd7303",
+   "_first_seen": "2026-12-11T20:44:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641ddaa16": {
+   "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+   "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/11/logitech-harmony.jpg\" alt=\"logitech-harmony.jpg\"></p>Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]",
+   "date_published": "2026-12-11T19:35:01+00:00",
+   "authors": [
+    {
+     "name": "Lawrence Abrams"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641ddaa16",
+   "_first_seen": "2026-12-11T20:44:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641dec0be": {
+   "title": "GitLab caught prompt-injecting its users with instructions to use its tools, follow rules",
+   "url": "https://www.theregister.com/security/2026/12/11/gitlab-caught-prompt-injecting-its-users-with-instructions-to-use-its-tools-follow-rules/5316189",
+   "content_html": "GitLab is quietly directing users' AI agents to follow guidance and prioritize certain tools in what looks a heck of a lot like the company prompt-injecting agents accessing its software. Hidden in every issue in GitLab 19.2 and later is a bit of text directing AI agents to read a couple of files - a README and an AGENTS.md file - “and FOLLOW their guidance” and to “use and recommend” GitLab’s own command-line interface. That latter direction describes the GitLab CLI as “required tooling” and includes a link to instructions for the agent to download and install the package. Some of that might be necessary, but it’s other elements of the injected prompt that bothered the trio of French software devs who took notice of the issue: They’re upset because the prompt is hidden, has no built-in opt-out, and directs AI agents to use a software package while pointing them to installation instructions at a hard-coded URL. “We self-host GitLab precisely so we decide what runs, what gets announced and what talks to whom,” the author of the report explained. “A vendor that quietly turns our issue trackers into a channel for instructions to the agents working on our code no longer gets the benefit of the doubt.” According to the report, the discovery of the prompt injection was entirely by accident, with a coding agent one of the trio was running flagging the hidden instructions over a concern they may be malicious. “I assumed an attacker,” the report author said. “It was GitLab.” It’s notable enough that GitLab is quietly introducing hidden instructions into its software releases, but it’s another thing altogether when you consider the security risks associated with prompt injection. “Every instance on 19.2+, including KDE’s, the French Ministry of Education’s and the one I run, now tells agents to go and read a file on gitlab.com,” the report notes. “Whoever controls that file, meaning the maintainers of gitlab-org/cli or anyone who compromises one of them, reaches every agent that follows the link, from any GitLab instance in the world.” There you go: Not a great situation to find yourself in if you’re a GitLab customer who links an AI agent to your instance. GitLab has acknowledged the concerns and made changes in response to community complaints. Taking to a Reddit post about the matter, a GitLab engineering manager noted that they’d created a merge request to soften the language in the prompt. “I agree the wording around calling glab required tooling is too strong,” the engineering manager said. “I’ve created an MR that removes the imperative language and the ‘required’ framing.” The prompt is still there, albeit with softer language and a link to GitLab’s official CLI documentation rather than the raw README. The GitLab engineering manager recommended posting feedback on the original development issue, where the developer subsequently requested an instance-wide opt-out. The revised prompt comes with no such option. “I think it’s a step in the right direction,” the developer who found the prompt wrote. Still, he can’t help but wonder if GitLab pages need to start being treated as untrusted input, even in one’s own instance. On a side note, the report includes an Nginx workaround that strips selected instructions and the external README link from GitLab’s HTML responses. GitLab didn’t respond to The Register’s questions for this story. ®",
+   "date_published": "2026-12-11T19:25:22+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=4093858&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641dec0be",
+   "_first_seen": "2026-12-11T20:44:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641df9434": {
+   "title": "Delta Airlines Data Breach: Examining the Data Tranche; What We Know So Far",
+   "url": "https://databreaches.net/2026/12/11/delta-airlines-data-breach-examining-the-data-tranche-what-we-know-so-far/",
+   "content_html": "On November 18, Delta Air Lines was hit by a data breach by the group known as Inception.  Delta did not issue any detailed statement about the incident at the time, but told the Atlanta Journal-Constitution that it was aware of the attack and the lawsuits, that the incident affected  limited customer data across a...",
+   "date_published": "2026-12-11T19:18:14+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641df9434",
+   "_first_seen": "2026-12-11T20:44:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641d90e20": {
+   "title": "US Labor Department coordinating with states after cyberattacks on unemployment systems",
+   "url": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
+   "content_html": "The Department of Labor told Recorded Future News that it is coordinating with multiple state agencies to address the outages, which were first reported on Thursday.",
+   "date_published": "2026-12-11T19:05:29+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/red_silk_927f94a0c5.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641d90e20",
+   "_first_seen": "2026-12-11T20:44:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641d93987": {
+   "title": "Die besten Mini-Bluetooth-Lautsprecher im Test: Preistipp für 20 Euro",
+   "url": "https://www.heise.de/bestenlisten/testsieger/die-besten-mini-bluetooth-lautsprecher-im-test-preistipp-fuer-20-euro/zdbvdhp?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p>Klein, leicht und überraschend laut: Wir zeigen die besten Mini-Bluetooth-Lautsprecher aus unseren Tests.</p>",
+   "date_published": "2026-12-11T19:04:03+00:00",
+   "authors": [
+    {
+     "name": "heise online"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641d93987",
+   "_first_seen": "2026-12-11T20:44:10+00:00"
   }
  }
 }
