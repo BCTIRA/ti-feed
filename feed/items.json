@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-10T23:44:56+00:00",
+ "updated": "2026-12-11T01:04:20+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-10T12:39:57+00:00",
-  "newest": "2026-12-10T23:23:15+00:00",
-  "new_items": 6
+  "oldest": "2026-12-10T12:40:12+00:00",
+  "newest": "2026-12-11T00:14:20+00:00",
+  "new_items": 2
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764c520186": {
@@ -12043,6 +12043,36 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76414b492b",
    "_first_seen": "2026-12-10T23:44:56+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764146d9e7": {
+   "title": "Acorn Computers co-founder Chris Curry ushered in the Arm processor",
+   "url": "https://www.theregister.com/systems/2026/12/10/acorn-computers-co-founder-chris-curry-ushered-in-the-arm-processor/5315952",
+   "content_html": "Prominent British technologist and entrepreneur Chris Curry, whose company Acorn Computers built the first Arm processor, has died at the age of 80. Curry’s contribution to the technology industry is hard to overstate. He worked alongside Clive Sinclair at Sinclair Radionics, where contributed heavily to the company’s “Executive” pocket calculator – the first device of its type that sold for a then-startlingly-low £79. After one of Sinclair’s regular corporate collapses, Curry created a build-it-yourself microcomputer kit called the MK14. Both machines helped to make digital devices mainstream and paved the way for more consumer-friendly personal computers to reach the market in the mid-to-late 1970s. In the UK, the BBC decided it should create educational programs about computers and that they would be most effective if viewers were all using the same machine. The Beeb therefore sought a supplier to build it a branded computer. Enter Curry, now at a company called Acorn Computers that he cofounded with Hermann Hauser. Acorn bid for the gig and won, creating the BBC Microcomputer powered by the 6502 processor. The machine went on sale in 1981 and shifted 1.5 million units. Acorn also created and sold computers under its own brand, and as it tried to develop those and create a next-gen BBC Micro, its engineers became frustrated with the processors of the day. So the company decided to develop its own processor architecture, and chips, based on the Reduced Instruction Set Computer (RISC) approach to chip design. The first Arm processor was the result of that effort and Acorn sold it as a co-processor for the BBC Micro. Acorn eventually refined its processor and in 1987 started selling it in a range of PCs called the Archimedes. By that time, clones of IBM PCs dominated the market and software developers started to shy away from rival platforms. Acorn then received a curious offer from Apple, which wanted a power-efficient chip to power its forthcoming Newton handheld device. Apple proposed to create a new entity that would license Acorn’s chip tech. In November 1990, the company now known as Arm came into being under the name Advanced RISC Machines Ltd, as a joint venture between Acorn, Apple, and chipmaker VLSI Technology (now NXP Semiconductors). The rest is history: Arm went from strength to strength and its processors now power many billions of devices. The modern smartphone is unimaginable without Arm processors, and the Arm architecture is an integral part of Nvidia's tech and therefore the AI boom. Curry therefore had a hand in creating one of the world’s most widely used technologies, giving him a technological and cultural footprint that few Britons – indeed, few people – can rival. Arm posted news of Curry’s death on Thursday. “We’re saddened by the passing of Chris Curry, a computing pioneer and co-founder of Acorn Computers,” the company wrote. “Chris helped build the company and engineering culture that gave rise to the first Arm processor. We’re grateful for the role he played in laying the foundations for the Arm compute platform as we know it today and for his lasting contribution to computing innovation.” ®",
+   "date_published": "2026-12-11T00:14:20+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=227990&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764146d9e7",
+   "_first_seen": "2026-12-11T01:04:20+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764146d9e5": {
+   "title": "Pour one out for TensorFlow as Google stops working on its groundbreaking ML library",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/10/pour-one-out-for-tensorflow-as-google-stops-working-on-its-groundbreaking-ml-library/5315937",
+   "content_html": "In case you need someone to call it: PyTorch just won the decade-long competitive battle with TensorFlow for the future of AI development. Wednesday's release of Google TensorFlow 2.22 came with the news that the math library will go into maintenance mode — meaning Google won't add new features. “For this and future releases, we will continue to focus our resources exclusively towards fixing critical bugs and updating dependencies,” Google Product Solutions Engineer Rodney Witcher wrote in the post announcing version 2.22. With Google winding down feature development, TensorFlow will join an infamously long list of projects sidelined or discontinued by the Chocolate Factory, including Google Reader (RIP), Chromecast, Picasa, Google Glass, Stadia, Google+, Google Wave, and many others. The bits are housed here if anyone cares to squirrel them away for safekeeping. Maintenance mode for current users Going forward, Google will keep TensorFlow alive to provide stability for instances currently running in production. This includes shipping critical bug and security fixes from Google and contributors in minor or patch releases. The software will also be refreshed as its dependencies are updated, most notably Python. Keeping to Google’s proclamation, this new release features minor, expected updates. The updated TensorFlow library now supports the second-to-latest version of Python, v3.14 (a tradition to give time for Python’s C extensions to catch up). The default package supports Nvidia’s CUDA 12.5 toolkit and cuDNN 9.10 deep learning library, while a separate package supports CUDA 13.0 and cuDNN 9.12. Google did not disclose how long it will keep the library updated. To write generative AI applications, users can code against the Keras API, which can distribute the work to JAX’s array operations and transformations—or even use the Linux Foundation’s PyTorch as an underlying backend. Or — no hard feelings — they can run PyTorch workloads on Google's Tensor Processing Units using TorchTPU. TensorFlow Lite users should migrate to LiteRT, Google’s cross-platform inference runtime, the company advised. Tensors, not matrices Originally an internal project to replace an earlier-generation ML library, TensorFlow was unveiled in November 2015 in a white paper by Martín Abadi, Jeff Dean, and Google colleagues. The paper laid out a unified architecture for running machine learning training and inference across distributed systems. With TensorFlow, data is represented as tensors (including scalars, vectors, matrices, and higher-dimensional arrays) that flow between operations in a portable computation graph, which Google designed to scale machine learning workloads across everything from mobile phones to entire datacenters. Google also developed its own custom-built hardware accelerators, the Tensor Processing Units (TPUs), to speed up neural network computations. Dynamic graphs killed the static prereq The following year, Facebook (now Meta) began developing its own ML library, PyTorch, which was publicly released in early 2017. Many data scientists and researchers gravitated toward it, thanks to its Pythonic orientation and the fact that it didn’t peskily demand entire computation graphs be defined up front (“dynamic graphs”). In 2019, Google overhauled TensorFlow, making eager execution the default, but by then PyTorch had already gained considerable traction among AI researchers. A Google Trends query roughly depicts how TensorFlow gained interest through the early 2020s, after which it leveled off while curiosity about PyTorch continued to grow. In January, Hugging Face dropped support for TensorFlow in its Transformers framework of pre-trained models. As a result, AI research company Elyadata moved TensorFlow from its “trial” to “hold” category, advising interested parties that “a migration to PyTorch should be costed and scheduled rather than deferred indefinitely.” Seeing the writing on the wall in 2025, Nanyang Technological University Assistant Professor Pan Xinghan wrote on Medium that “The future of deep learning is being written in PyTorch. TensorFlow isn’t the standard anymore. It’s the past.\" ®",
+   "date_published": "2026-12-11T00:14:20+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5315946&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764146d9e5",
+   "_first_seen": "2026-12-11T01:04:20+00:00"
   }
  }
 }
