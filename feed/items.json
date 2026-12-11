@@ -1,51 +1,12 @@
 {
- "updated": "2026-12-11T16:55:44+00:00",
+ "updated": "2026-12-11T18:18:11+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-11T09:19:21+00:00",
-  "newest": "2026-12-11T16:43:56+00:00",
-  "new_items": 17
+  "oldest": "2026-12-11T10:05:25+00:00",
+  "newest": "2026-12-11T17:58:22+00:00",
+  "new_items": 14
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e764c9a61bd": {
-   "title": "FBI urges automated defenses against AI-powered cyberattacks",
-   "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
-   "content_html": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
-   "date_published": "2026-12-06T17:31:36+00:00",
-   "authors": [
-    {
-     "name": "Lawrence Abrams"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764c9a61bd",
-   "_first_seen": "2026-12-06T17:43:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764c9adf3b": {
-   "title": "Vodafone: Umbau in der Vorstandsetage",
-   "url": "https://www.heise.de/news/Vodafone-Umbau-in-der-Vorstandsetage-11550982.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Vodafone-Umbau-in-der-Vorstandsetage-11550982.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/6/7/9/shutterstock_1853055970-ee95c2fc1581bb23.jpeg\" alt=\"\"></a></p><p>Vodafones Deutschland-Chef steigt in die Konzernführung auf. Ein anderer Manager verliert deutlich an Verantwortung.</p>",
-   "date_published": "2026-12-06T17:26:10+00:00",
-   "authors": [
-    {
-     "name": "Niklas Engelking"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764c9adf3b",
-   "_first_seen": "2026-12-06T17:43:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764c9adf3a": {
-   "title": "Rätsel um Jensen Huangs Sicherheitsfreigabe und Meldepflichten",
-   "url": "https://www.heise.de/news/Raetsel-um-Jensen-Huangs-Sicherheitsfreigabe-und-Meldepflichten-11550986.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Raetsel-um-Jensen-Huangs-Sicherheitsfreigabe-und-Meldepflichten-11550986.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/6/8/1/shutterstock_2683764481-cffef471be194c75.jpeg\" alt=\"Nvidia Handy vor Börsenkursen\"></a></p><p>Jensen Huangs Sicherheitsfreigabe soll erloschen sein, und der Spionageverdacht gegen Alice Huang erhärtet sich.</p>",
-   "date_published": "2026-12-06T17:26:10+00:00",
-   "authors": [
-    {
-     "name": "Nico Ernst"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764c9adf3a",
-   "_first_seen": "2026-12-06T17:43:31+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e764c9c2ca7": {
    "title": "Principal Financial Group cyberattack forces systems offline",
    "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
@@ -57,19 +18,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764c9c2ca7",
-   "_first_seen": "2026-12-06T18:46:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764c98591f": {
-   "title": "HK: Hong Kong Baptist Hospital data breaches under investigation",
-   "url": "https://databreaches.net/2026/12/06/hk-hong-kong-baptist-hospital-data-breaches-under-investigation/",
-   "content_html": "The Hong Kong government reports: The Department of Health announced today (December 6)  that it is following up on an internet security incident reported by Hong Kong Baptist Hospital on December 4 involving unauthorised access to personal data on the hospital’s website. Expressing deep concern over the breach, the department immediately launched an investigation. According...",
-   "date_published": "2026-12-06T17:54:19+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764c98591f",
    "_first_seen": "2026-12-06T18:46:46+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e764c91dfeb": {
@@ -13875,6 +13823,197 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7641b8263f",
    "_first_seen": "2026-12-11T16:55:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641c17a7b": {
+   "title": "Inspector General validates USPS whistleblower allegations on mail ballots",
+   "url": "https://cyberscoop.com/usps-inspector-general-report-mail-in-ballot-rejection-rules/",
+   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2020/09/5115761269_3057670449_k.jpg\" alt=\"5115761269_3057670449_k.jpg\"></p><p>The Inspector General for the U.S. Postal Service confirmed claims that postal officials were planning to monitor election mail and reject a huge number of ballots based on a single ballot error.</p> \n \n \n \n<p>The U.S. Postal Service planned to implement strict new regulations around the handling of mail-in voting ballots to reject large numbers of ballots based on a single, superficial error in the mailing, a new <a href=\"https://www.uspsoig.gov/reports/audit-reports/review-postal-service-federal-ballot-mail-portal-and-ballot-verification\">report</a> from the service’s Office of the Inspector General confirmed.</p> \n \n \n \n<p>The investigation started following an anonymous whistleblower complaint that USPS officials were allegedly rushing to implement new regulations before the 2026 mid-term elections in a way that would cause mass confusion and the disenfranchisement of legitimate voters.</p> \n \n \n \n<p>While the rule was <a href=\"https://cyberscoop.com/judge-strikes-down-trump-election-executive-order/\">blocked</a> by the courts, the agency <a href=\"https://cyberscoop.com/usps-mail-in-ballot-restrictions-trump-order/\">still planned</a> to use the regulations in the future.</p> \n \n \n \n<p>“If fully implemented in future federal elections, the Postal Service would review mailings the state identified as outgoing federal ballots prior to acceptance and refuse to accept non-compliant ballots,” the report stated. “This would include (1) ballot mailings that do not meet envelope design standards; and (2) ballots for voters not enrolled by states in the Postal Service’s new Portal. If a ballot is not accepted, it is returned to the sender, who may request further review.”</p> \n \n \n \n<p>Part of the broader complaint was a specific claim that the Postal Service planned to implement “a zero-percent failure rate requirement for ballot acceptance, meaning if one ballot in a mailing cannot be verified…all ballots in that mailing would be rejected.”</p> \n \n \n \n<p>The USPS rule included new uniform standards for mailing of absentee ballots, including new ballot envelope standards with unique barcodes, election mail logos and other changes that would allow the federal government unprecedented abilities to track – and halt – the movement of mail-in ballots.</p> \n \n \n \n<p>The complaint also alleged that IT officials rushed the software development for new systems meant to support the new rule and avoided normal testing protocols meant to find bugs or cybersecurity vulnerabilities.</p> \n \n \n \n<p>The IG report, released Thursday, said their review of the agency’s rule and interviews with USPS officials confirmed their intent to implement a zero failure rate for batches of mail-in votes, something that “deviates from current practices that permit a limited number of errors in mail preparation.”</p> \n \n \n \n<p>“Postal Service management stated that it intended to implement a zero-percent failure policy to comply with the [<a href=\"https://cyberscoop.com/white-house-elections-executive-order-limits-mail-voting-creates-federal-voter-lists/\">executive order</a>], which prohibits the Postal Service from transmitting any Federal Ballot mail to any individual not enrolled on the state list,” the report stated.</p> \n \n \n \n<p>“Management added that it wanted to prevent noncompliant mail from entering the system with minimal impact on the Postal Service or mailers. This would have allowed a mailer to know immediately if a ballot would not be sent and eliminated the challenge of locating non-compliant mail once in the system.”</p> \n \n \n \n<p>The report also “partially substantiated” whistleblower allegations around the <a href=\"https://cyberscoop.com/usps-whistleblower-ballot-system-2026-midterms/\">rushed IT implementation</a>.</p> \n \n \n \n<p>The Trump administration and USPS argued that the federal government’s role investigating and prosecuting voter fraud and noncitizen voting gives them authority to set new standards around elections, legal claims that courts have almost uniformly dismissed in lawsuits.</p> \n \n \n \n<p>Rep. Robert Garcia, D-Calif., incoming chair of the House Oversight Committee and a member of Congress who repeatedly spoke out against the USPS rule changes said in a statement that Postmaster General David Steiner “should be ashamed and he can expect oversight of the agency very soon.”</p> \n \n \n \n<p>“It’s deeply concerning that the top watchdog at the Postal Service confirmed credible whistleblower accusations: the agency was rushing an illegal, deeply flawed system to block mail ballot access for the midterms. If implemented, Americans across the country would not have received their mail-in ballot. Postmaster General David Steiner should be ashamed and he can expect oversight of the agency very soon,” said Garcia.</p> \n \n \n \n<p>CyberScoop has reached out to the White House for comment on the IG report.</p> \n<p>The post <a href=\"https://cyberscoop.com/usps-inspector-general-report-mail-in-ballot-rejection-rules/\">Inspector General validates USPS whistleblower allegations on mail ballots</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
+   "date_published": "2026-12-11T17:58:22+00:00",
+   "authors": [
+    {
+     "name": "djohnson"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641c17a7b",
+   "_first_seen": "2026-12-11T18:18:11+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641c197dd": {
+   "title": "Unpatched critical orjson Python library flaws allow code execution",
+   "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/11/Python_Package_Pipeline.jpg\" alt=\"Python_Package_Pipeline.jpg\"></p>Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code. [...]",
+   "date_published": "2026-12-11T17:57:28+00:00",
+   "authors": [
+    {
+     "name": "Bill Toulas"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641c197dd",
+   "_first_seen": "2026-12-11T18:18:11+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641c22b09": {
+   "title": "Vier Pro-iPhones 2027? Apple plant angeblich zwei Designlinien parallel",
+   "url": "https://www.heise.de/news/Vier-Pro-iPhones-2027-Apple-plant-angeblich-zwei-Designlinien-parallel-11558240.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Vier-Pro-iPhones-2027-Apple-plant-angeblich-zwei-Designlinien-parallel-11558240.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/3/7/3/ChatGPT_Image_24._Apr._2026__16_48_23-2302a2d6dd15dd6e-ba55da1a9a5ff1c9.png\" alt=\"Ein Smartphone liegt auf einer dunklen Oberfläche und zeigt den Sperrbildschirm.\"></a></p><p>Neue Berichte aus der Lieferkette deuten darauf hin, dass Apple 2027 gleich vier Pro-Modelle vorstellen könnte – zwei mit gebogenem, zwei mit flachem Display.</p>",
+   "date_published": "2026-12-11T17:53:04+00:00",
+   "authors": [
+    {
+     "name": "Malte Kirchner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641c22b09",
+   "_first_seen": "2026-12-11T18:18:11+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641c257dc": {
+   "title": "Anzeige: IT-Notfallmanagement: Unternehmen auf Krisen vorbereiten",
+   "url": "https://www.golem.de/news/anzeige-it-notfallmanagement-unternehmen-auf-krisen-vorbereiten-2612-216258.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216258-613456-613454_rc.jpg\" width=\"416\" height=\"234\" alt=\"216258-613456-613454_rc.jpg\">IT-Notfallmanagement ist entscheidend für die Aufrechterhaltung kritischer Geschäftsprozesse. Ein Workshop vermittelt Methoden zur Notfallplanung und Krisenvorsorge. (<a href=\"https://www.golem.de/specials/golemakademie/\">Golem Karrierewelt</a>, <a href=\"https://www.golem.de/specials/sicherheitsluecke/\">Sicherheitslücke</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216258&amp;page=1&amp;ts=1797011101\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-11T17:51:39+00:00",
+   "authors": [
+    {
+     "name": "Golem Karrierewelt"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641c257dc",
+   "_first_seen": "2026-12-11T18:18:11+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641c398af": {
+   "title": "Wie 1997: Diablo in Egoperspektive ist schon fertig",
+   "url": "https://www.golem.de/news/wie-1997-diablo-in-egoperspektive-ist-schon-fertig-2612-216305.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216305-613696-613694_rc.jpg\" width=\"416\" height=\"234\" alt=\"216305-613696-613694_rc.jpg\">Fans können den Klassiker von Blizzard in einer völlig neuen Perspektive erleben. Möglich macht es eine Mod. (<a href=\"https://www.golem.de/specials/diablo/\">Diablo</a>, <a href=\"https://www.golem.de/specials/blizzard/\">Blizzard</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216305&amp;page=1&amp;ts=1797010502\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-11T17:42:06+00:00",
+   "authors": [
+    {
+     "name": "Oliver Nickel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641c398af",
+   "_first_seen": "2026-12-11T18:18:11+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641c3c15a": {
+   "title": "EU-Parlament: Binnenmarktausschuss stärkt Routerfreiheit nur unverbindlich",
+   "url": "https://www.heise.de/news/EU-Parlament-Binnenmarktausschuss-staerkt-Routerfreiheit-nur-unverbindlich-11558284.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/EU-Parlament-Binnenmarktausschuss-staerkt-Routerfreiheit-nur-unverbindlich-11558284.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/3/9/5/testfritz_115870_ea_jg_pr2-6fcc01da5e5ded47.jpeg\" alt=\"Ein AVM-Router Fritzbox steht auf einer ebenen Fläche.\"></a></p><p>Der IMCO-Ausschuss des EU-Parlaments empfiehlt den passiven Netzabschlusspunkt im Digital Networks Act – die FSFE fordert eine verbindliche Verankerung.</p>",
+   "date_published": "2026-12-11T17:40:56+00:00",
+   "authors": [
+    {
+     "name": "Stefan Krempl"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641c3c15a",
+   "_first_seen": "2026-12-11T18:18:11+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641c3c151": {
+   "title": "Rohöl im Überfluss, Diesel knapp: Was die IEA für 2027 erwartet",
+   "url": "https://www.heise.de/news/IEA-senkt-Prognose-fuer-Oelueberschuss-2027-um-mehr-als-ein-Drittel-11558128.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/IEA-senkt-Prognose-fuer-Oelueberschuss-2027-um-mehr-als-ein-Drittel-11558128.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/3/1/5/Raffinerie_PCK_Schwedt-19dfe54efac759cb.jpeg\" alt=\"Raffinerie\"></a></p><p>Die Internationale Energieagentur rechnet 2027 mit deutlich weniger überschüssigem Öl. Angriffe auf Förderanlagen und Tanker bremsen das Angebot.</p>",
+   "date_published": "2026-12-11T17:40:56+00:00",
+   "authors": [
+    {
+     "name": "Florian Pillau"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641c3c151",
+   "_first_seen": "2026-12-11T18:18:11+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641ccc244": {
+   "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+   "content_html": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts. \n \nThe vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), an improper escaping vulnerability in Vite that could be exploited to achieve",
+   "date_published": "2026-12-11T17:33:32+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjHzLccaeMiFEydMi0zcLp1kFH1LYL2oJzw_RRfkejoztyiwIV68HPOBY46o3ixtGhyphenhyphenp3EUWGt8JJmFX4HZlfkBBWuIasCil4J_X7IVVSPVGx2qApUlLtgPuaVIu3wy2SMVibz_FBY_c2O_iclrSlTG7i-QHIYECES9LfpKP9mm3t2QcDnNiQEKBfYGxVzF/s1600/vite.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641ccc244",
+   "_first_seen": "2026-12-11T18:18:11+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641ccd2e6": {
+   "title": "Anzeige: Kaffeevollautomat De'Longhi Magnifica S bei Amazon im Angebot fast 190 Euro günstiger",
+   "url": "https://www.golem.de/news/anzeige-kaffeevollautomat-de-longhi-magnifica-s-bei-amazon-im-angebot-fast-190-euro-guenstiger-2612-216307.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216307-613704-613702_rc.jpg\" width=\"416\" height=\"234\" alt=\"216307-613704-613702_rc.jpg\">Kurz vor Weihnachten gibt es den beliebten Kaffeevollautomaten De'Longhi Magnifica S bei Amazon zeitlich befristet zum Jahresbestpreis. (<a href=\"https://www.golem.de/specials/haushaltsgeraete/\">Haushaltsgeräte</a>, <a href=\"https://www.golem.de/specials/amazon/\">Amazon</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216307&amp;page=1&amp;ts=1797009841\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-11T17:33:03+00:00",
+   "authors": [
+    {
+     "name": "Ingo Pakalski"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641ccd2e6",
+   "_first_seen": "2026-12-11T18:18:11+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641ccf3e5": {
+   "title": "FL Studio tells users 'please update' to fix code execution flaw",
+   "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/11/fl-studio-header.jpg\" alt=\"fl-studio-header.jpg\"></p>Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a user's computer. The company says it had never seen a malicious project file until late 2026. [...]",
+   "date_published": "2026-12-11T17:32:07+00:00",
+   "authors": [
+    {
+     "name": "Ax Sharma"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641ccf3e5",
+   "_first_seen": "2026-12-11T18:18:11+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641ce22ac": {
+   "title": "Anzeige: Beliebtes Universal-Akku-Ladegerät jetzt für unter 23 Euro bei Amazon",
+   "url": "https://www.golem.de/news/anzeige-beliebtes-universal-akku-ladegeraet-jetzt-fuer-unter-23-euro-bei-amazon-2612-216297.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216297-613661-613659_rc.jpg\" width=\"416\" height=\"234\" alt=\"216297-613661-613659_rc.jpg\">Das Bonai Universal-Ladegerät lädt Akkus von AAA bis D sowie 9-Volt-Blöcke, zeigt den Fortschritt pro Schacht und frischt alte Zellen auf. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216297&amp;page=1&amp;ts=1797009302\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-11T17:23:34+00:00",
+   "authors": [
+    {
+     "name": "Boris Connemann"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641ce22ac",
+   "_first_seen": "2026-12-11T18:18:11+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641ce9d99": {
+   "title": "GitHub 'deeply sorry' after 'billing bug' slices large fees from one-time donations to open source maintainers",
+   "url": "https://www.theregister.com/saas/2026/12/11/github-deeply-sorry-after-billing-bug-slices-large-fees-from-one-time-donations-to-open-source-maintainers/5316149",
+   "content_html": "GitHub says it traced a \"hidden billing bug\" after the maintainer of OpenFreeMap complained that eye-watering fees had eaten away at donor sponsorships meant to support his work. OpenFreeMap is a free open-source map project for websites that don't want to rely on Google Maps or another commercial provider. Maintainer Zsolt Ero of Hyperknot complained that GitHub Sponsors had taken a \"$1,000 fee on a $1,000 donation,\" detailing in a blog post that what looks like a bug had wiped out the support given to the project by donors via one-time sponsorships. Senior Director of Developer Advocacy at GitHub Cassidy Williams (aka Casidoo) said on a GitHub thread that a \"review\" by the Microsoft-owned code shack had found that fewer than \"20 maintainers were caught in this bug, with a total dollar amount of a bit less than $20k total. (Any amount is not okay).\" She added that: \"The bug has been fixed and is being deployed. The affected maintainers will receive what their sponsors intended,\" and added, \"We're deeply sorry to the maintainers and sponsors this affected, and to anyone worried about their payments.\" How the sponsorships are supposed to work and the bug According to GitHub, a fee of up to 6 percent is charged for sponsorships from an organization's account. The fee is split between GitHub's processing fee of 3 percent and a 3 percent credit card processing fee (which can be avoided by switching to invoiced billing for sponsorships). It's an important system. The question of how to pay for open source projects has attracted much attention and concern over the years, and the GitHub Sponsors model allows users to give financial support to the projects they use. There are also other ways of contributing financially, but the convenience of GitHub Sponsors is undeniable. Users set up sponsorships as either a recurring monthly payment or a one-time amount. The bug that appears to have affected Ero seems to be related to one-time sponsorships. Donations cover costs of running the public version of OpenFreeMap, and its single donation platform is GitHub Sponsors. \"It's been working really nicely since day one,\" writes Ero in the post. \"Or so I thought.\" Indeed. The sponsorships brought in approximately €1,100 per month (c $1,100/£920). It's not a huge amount, but enough to keep the lights on. However, according to Ero's post, \"I just found out GitHub has never paid out OpenFreeMap’s one-time sponsorships.\" Ero assumed that the one-time sponsorships were paid in at the end of the month, alongside the monthly sponsorships. However, a look at the figures suggested GitHub had somehow swapped the fee and donation amount around – a donation of $1,000, for example, resulted in a fee of $1,000 and a payment of $60. It should be the other way around. It got worse for personal donations, which don't attract a fee. Ero wrote, \"Since the fee is 0%, I received $0, absolutely makes sense by GitHub's logic! \"The project should have received over $4,200 from personal donations. $0 arrived.\" Ero checked with the sponsors the developer could reach and confirmed that the fees were indeed charged. \"In total, GitHub collected about $5,400 in one-time sponsorships for OpenFreeMap and kept it as 'fees'.\" Ero reckoned the problem went right back to the first one-time sponsorship for OpenFreeMap, in September 2024. A familiar complaint … from two years ago Ero isn't alone. A glance at GitHub Community discussions shows complaints about processing Sponsorship payments stretching back for some time. It was on another post from two years ago from full-stack developer Robin Goetz, where we found the GitHub staffer admitting to the recent flub. Goetz said at the time – in 2024 – that a \"serious and unresolved issue regarding missing sponsorship payouts on my account\" had created \"financial strain,\" adding: \"I am counting on GitHub to stand by its open source contributors and ensure they are supported fairly.\" That GitHub discussion was closed. \"The community is unable to assist with nor escalate your ticket, but we can assure you it is in the right place.\" When comments on that two-year-old thread began to refer to Ero's post yesterday, Williams commented: \"Hey y'all, when this was reported in 2024, we were not able to reproduce this bug (and this was the only report to go off of), and thus we didn’t plan a fix as a result. We're sorry.\" She added: \"We've now investigated thoroughly, identified the root cause, and deployed a fix.\" Fellow devs are not impressed, with several calling for a post-incident report. \"It's going to be needed as part of restoring community trust - especially given just how much we know about this one project didn't receive, and the likely size of impact to the &lt; 20 other projects affected,\" said one. Another commented: \"This is an insane bug to be ignored for two years. This should be reported to every state's attorney general.\" The Register asked GitHub for its thoughts on the issue, how long it had lurked in the Microsoft tentacle's systems, and how many projects might be affected. A spokesperson told us, \"GitHub is committed to ensuring maintainers receive the support their sponsors intend for them. A bug inadvertently caused some one-time GitHub Sponsor payments to be treated as fees. We have deployed a fix and sent the remaining payments to the affected maintainers so they receive what their sponsors intended.\" In the meantime, anyone in receipt of one-time sponsor payments would be advised to take a close look at the transactions in their account just in case the figures aren't quite what they were expecting… ®",
+   "date_published": "2026-12-11T17:20:16+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5309512&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641ce9d99",
+   "_first_seen": "2026-12-11T18:18:11+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641cfa7c3": {
+   "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+   "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/11/chaos-ransomware-header.jpg\" alt=\"chaos-ransomware-header.jpg\"></p>In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown. [...]",
+   "date_published": "2026-12-11T17:12:53+00:00",
+   "authors": [
+    {
+     "name": "Lawrence Abrams"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641cfa7c3",
+   "_first_seen": "2026-12-11T18:18:11+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641c8ed9f": {
+   "title": "Trace Act: US-Abgeordnete wollen Meldepflicht für KI-Modelle aus China",
+   "url": "https://www.golem.de/news/trace-act-us-abgeordnete-wollen-meldepflicht-fuer-ki-modelle-aus-china-2612-216306.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216306-613700-613698_rc.jpg\" width=\"416\" height=\"234\" alt=\"216306-613700-613698_rc.jpg\">Zwei US-Abgeordnete wollen offene KI-Modelle aus China nur noch gegen Registrierung freigeben. Das träfe etwa Qwen von Alibaba. (<a href=\"https://www.golem.de/specials/ki/\">KI</a>, <a href=\"https://www.golem.de/specials/datenschutz/\">Datenschutz</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216306&amp;page=1&amp;ts=1797008401\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-11T17:04:00+00:00",
+   "authors": [
+    {
+     "name": "Nils Matthiesen"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641c8ed9f",
+   "_first_seen": "2026-12-11T18:18:11+00:00"
   }
  }
 }
