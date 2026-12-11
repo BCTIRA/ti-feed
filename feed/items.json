@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-11T21:56:22+00:00",
+ "updated": "2026-12-11T22:57:30+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-11T11:33:08+00:00",
-  "newest": "2026-12-11T21:29:33+00:00",
-  "new_items": 5
+  "oldest": "2026-12-11T11:57:45+00:00",
+  "newest": "2026-12-11T22:27:11+00:00",
+  "new_items": 4
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764ca6378b": {
@@ -14255,6 +14255,62 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7641d58183",
    "_first_seen": "2026-12-11T21:56:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641e2cf2c": {
+   "title": "Meta, Nvidia team up to juice PyTorch training performance for Muse",
+   "url": "https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245",
+   "content_html": "The de facto framework for AI development, PyTorch enjoys wide support but has traditionally delivered mediocre performance. However, Meta, the company behind the open source machine learning framework, and Nvidia are working hard to change that. In a blog post published on Thursday, the duo detailed several improvements which demonstrate major speedups for training Meta's open-weight Muse Spark Open model release. The optimizations are primarily centered around TorchTitan, an open source PyTorch training library, and were validated against both Nvidia's last-gen GB300 NVL72 and current-gen Vera Rubin NVL72 rack systems, where they claim to have achieved a 2x to 4x speedup over the baseline when using 64 of the GPUs. The other eight presumably functioned as hot spares, as Meta has previously discussed. These improvements came in several forms, with the majority aimed at taking better advantage of the machines' large compute domains and speedy GPU-to-CPU interconnects, which provide high-speed connectivity to system memory when HBM alone isn't sufficient. For example, context parallelism allowed for long training sequences to be split between GPUs, while activation and optimizer offloading freed up HBM by pushing those steps into LPDDR memory, allowing the entire 816-billion-parameter open-weight model to be trained in a single rack. Other improvements included optimized FlashAttention 4 kernels and a dropless MoE implementation for more effective communication and execution within the GPU. Testing was performed at two precisions: BF16 and MXFP8. If you're not familiar, MXFP8 is a microscaling data type which uses a scaling factor to expand the range of representable values. For example, FP8 alone can only represent 256 unique values, but MXFP8 can express thousands. We discussed microscaling data types in more detail following OpenAI's gpt-oss release last year. MXFP8 is also significant since throughput typically doubles each time precision is halved, allowing for a significant speedup if you can tolerate the potential loss in quality, which is why BF16 results are so nice to see in the blog post. A lot of model devs still do their pre-training at BF16, which can express more than 65,000 values, giving it much greater resolution than MXFP8 at the expense of a bit of performance. To put this in perspective, Vera Rubin claims to deliver a roughly 3x uplift in floating point performance over Grace Blackwell, which is reflected in the BF16 results. But at MXFP8, Meta and Nvidia claim to achieve a 4x uplift, which is beyond what you'd expect from the hardware alone, highlighting the gains achieved through their PyTorch tuning. Looking ahead, Meta and Nvidia are already planning additional PyTorch optimizations. Asynchronous checkpointing is one of them. Checkpointing is used in model training for a number of reasons, but the big one is failure recovery. With asynchronous checkpointing, Meta and Nvidia will be able to generate checkpoints without interrupting the training process by taking advantage of Grace and Vera high-speed CPU-to-GPU interconnects and large LPDRR5x memory capacities. Another future improvement planned is support for 8-bit data types for attention calculations. As the companies explain it, \"Attention accounts for most of the compute in long-context training.\" And as we've already discussed, every time you halve the precision, you double the throughput. Finally, Meta and Nvidia say they're committed to developing more efficient GPU kernels in order to extract as much compute from the accelerators as possible. ®",
+   "date_published": "2026-12-11T22:27:11+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5298012&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641e2cf2c",
+   "_first_seen": "2026-12-11T22:57:30+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641e2cf29": {
+   "title": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
+   "content_html": "A number of distinguished cryptography researchers have penned an open letter arguing that OpenAI and Anthropic’s new restrictions on the use of their AI models hinder the researchers’ work and asking the frontier labs to reconsider - at least for the cryptography community. The Friday letter was signed by over 100 cryptography researchers from around the world, including Turing Award winner Martin Hellman, Rijndael designers Vincent Rijmen and Joan Daemen, and post-quantum cryptography expert Vadim Lyubashevsky. In case you’ve been hiding under a rock for the past few weeks, the letter follows a flurry of official warnings. The NSA urged a faster shift to post-quantum cryptography, while the UK government urged organizations to stick to its existing migration timetable. Those announcements came a few days prior to a joint statement from OpenAI and Anthropic claiming that they’ve both “separately found weaknesses in some of the cryptography that protects the internet.” Both companies’ findings were reported to the US government, and the pair confirmed said findings were behind the announcement from government agencies days prior. “We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines,” OpenAI and Anthropic said. “Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography.” Anthropic later decided to update its usage policy to prohibit using Claude to develop new or improved ways to break widely used cryptography or to solve the mathematical problems on which its security depends. That’s precisely what has the cryptographers worried. “Looking for vulnerabilities is essential both to designing secure cryptography and to protecting the systems that rely on it,” the signatories wrote in the letter. “The current restrictions hinder that work.” While the public has a legitimate interest in preventing attackers from using frontier models to compromise encryption, the letter argues, there’s also a need to ensure defenders can find weak spots in encryption and the math that enables it before attackers find some other way to do so. “We call on Anthropic and OpenAI to change course by providing the cryptography community with access to state-of-the-art models under narrow safeguards against misuse,” the letter demands. Anthropic and OpenAI acknowledge the value of finding weaknesses early. In their joint statement, they call repeated attempts to break cryptographic systems a best practice and cite Turing Award winner Shafi Goldwasser’s warning that slowing legitimate research won’t prevent adversaries from making similar discoveries. The signatories argue that the new restrictions could slow defenders while attackers can still use other models to look for the same weaknesses. Neither OpenAI nor Anthropic responded to questions for this story. ®",
+   "date_published": "2026-12-11T22:27:11+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5316242&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641e2cf29",
+   "_first_seen": "2026-12-11T22:57:30+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641e3608b": {
+   "title": "Trump memo directs agencies to improve security with AI ‘wherever possible’",
+   "url": "https://fedscoop.com/trump-memo-agency-ai-security-threats-si/",
+   "content_html": "<p><img src=\"https://fedscoop.com/wp-content/uploads/sites/5/2025/10/GettyImages-2225853634.jpg\" alt=\"GettyImages-2225853634.jpg\"></p><p>The post <a href=\"https://fedscoop.com/trump-memo-agency-ai-security-threats-si/\">Trump memo directs agencies to improve security with AI ‘wherever possible’</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
+   "date_published": "2026-12-11T22:21:21+00:00",
+   "authors": [
+    {
+     "name": "Greg Otto"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641e3608b",
+   "_first_seen": "2026-12-11T22:57:30+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641e3c992": {
+   "title": "Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean",
+   "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html",
+   "content_html": "<p>Nice <a href=\"https://www.surfer.com/news/giant-squid-antarctic-photos\">photo</a>.</p> \n<p>As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered.</p> \n<p><a href=\"https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.html\">Blog moderation policy.</a></p>",
+   "date_published": "2026-12-11T22:17:19+00:00",
+   "authors": [
+    {
+     "name": "Bruce Schneier"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641e3c992",
+   "_first_seen": "2026-12-11T22:57:30+00:00"
   }
  }
 }
