@@ -1,38 +1,12 @@
 {
- "updated": "2026-12-11T20:44:10+00:00",
+ "updated": "2026-12-11T21:56:22+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-11T11:09:11+00:00",
-  "newest": "2026-12-11T20:25:42+00:00",
-  "new_items": 9
+  "oldest": "2026-12-11T11:33:08+00:00",
+  "newest": "2026-12-11T21:29:33+00:00",
+  "new_items": 5
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e764caf5998": {
-   "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
-   "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/06/ArtexPot_hacks_ARTEX_AI.png\" alt=\"ArtexPot_hacks_ARTEX_AI.png\"></p>An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
-   "date_published": "2026-12-06T21:29:05+00:00",
-   "authors": [
-    {
-     "name": "Ionut Ilascu"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764caf5998",
-   "_first_seen": "2026-12-06T21:45:05+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764ca8ea85": {
-   "title": "Liberty Mutual investigates data breach after hackers email customers",
-   "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/06/liberty-header.jpg\" alt=\"liberty-header.jpg\"></p>Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
-   "date_published": "2026-12-06T21:07:16+00:00",
-   "authors": [
-    {
-     "name": "Lawrence Abrams"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764ca8ea85",
-   "_first_seen": "2026-12-06T21:45:05+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e764ca6378b": {
    "title": "TH: Bangkok Dusit Medical Services issues statement after cyberattacks on affiliated hospitals",
    "url": "https://databreaches.net/2026/12/06/th-bangkok-dusit-medical-services-issues-statement-after-cyberattacks-on-affiliated-hospitals/",
@@ -14203,6 +14177,84 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7641d93987",
    "_first_seen": "2026-12-11T20:44:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641e8c77e": {
+   "title": "International Police Take Down Chaos Ransomware, Arrest 4",
+   "url": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
+   "content_html": "It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members.",
+   "date_published": "2026-12-11T21:29:33+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt486b8a4a3c6780be/6b1c576a5d1fbe67bf6348a3/Handcuffs-Devonyu-Getty.jpg?width=1600&amp;quality=80&amp;disable=upscale"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Nate Nelson"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641e8c77e",
+   "_first_seen": "2026-12-11T21:56:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641e91fbd": {
+   "title": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
+   "url": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
+   "content_html": "The report focuses on the agency’s Continuous Diagnostics and Mitigation (CDM) program, which provides “continuous monitoring, diagnostic and mitigation tools to strengthen the security posture” of covered federal agencies’ systems and computer networks.",
+   "date_published": "2026-12-11T21:26:15+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/cisa_code_background_cdd6a475aa.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641e91fbd",
+   "_first_seen": "2026-12-11T21:56:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641ea4d2b": {
+   "title": "Cyberattack on investment giant Principal bars millions from accessing retirement accounts",
+   "url": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
+   "content_html": "After pulling its customer-facing systems offline on December 3, Principal has spent more than a week trying to restore them.",
+   "date_published": "2026-12-11T21:15:17+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/principal_sign_57c9b2d9d1.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641ea4d2b",
+   "_first_seen": "2026-12-11T21:56:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641d4f330": {
+   "title": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS",
+   "url": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222",
+   "content_html": "The Microsoft IIS vulns keep coming, with Redmond issuing an emergency patch for another critical flaw already under attack. The US and Australian governments have both issued patch warnings, with Australia calling for “urgent action.” “Microsoft rates this vulnerability Critical, and we are aware of active exploitation,” Redmond warned. “We strongly recommend that customers install the update promptly, starting with Internet-facing IIS servers and systems that host sensitive or business-critical applications.” Redmond disclosed the newer vulnerability, CVE-2026-105519, on Thursday and also released an out-of-band security update to fix the bug in its Internet Information Services (IIS) web server software. To exploit the flaw, the affected application must use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint, which aren’t present in every deployment. But assuming they are, unauthenticated attackers can send a network request to an affected IIS application, bypass access restrictions, and then perform all sorts of evil deeds. “Depending on the application's configuration, successful exploitation could bypass application access restrictions, expose sensitive information, provide access to protected functionality, cause a denial of service, or, in the worst case, allow remote code execution,” Microsoft warned in its Thursday disclosure. The US Cybersecurity and Infrastructure Security Agency (CISA) added CVE-2026-105519 to its Known Exploited Vulnerabilities Catalog on Thursday, setting a Sunday deadline for federal agencies to patch the vulnerability. And on Friday, the Australian Signals Directorate instructed organizations using Microsoft IIS to “urgently check patch status,” adding that the government is “aware of public reporting detailing exploitation of this vulnerability.” CVE-2026-105519 is related to another critical, unauthenticated remote code execution vulnerability under attack that also affects IIS and .NET Framework. Microsoft disclosed and patched this one, tracked as CVE-2026-142748 and dubbed NemesIIS by security researchers, earlier this week, during its gargantuan December Patch Tuesday security update. By Wednesday, however, NemesIIS was already under widespread attack by all manner of miscreants, and as of Thursday at 1700 UTC, Huntress reported seeing 3,157 servers across about 2,863 organizations impacted by NemesIIS exploitation. “These latest figures include a new exploitation wave, which includes approximately 100 newly compromised hosts over the course of 10 minutes (between 15:40 and 15:50 UTC),” the managed security provider said. Microsoft told us that it uncovered the second IIS vulnerability while investigating CVE-2026-142748. “We encourage customers who run Internet Information Services (IIS) on all supported versions of Windows and Windows Server to apply the latest updates as outlined in CVE-2026-105519 and restart affected servers promptly to help keep their environments protected,” a Microsoft spokesperson told The Register.  The spokesperson declined to answer our specific questions about the newer CVE, including how many organizations have been attacked, who is exploiting the bug, and when the exploitation attempts began. “The newer CVE doesn't seem to be nearly as widespread as NemesIIS, but since they both relate to IIS, the post-exploit activity will look very similar,” ThreatLocker CEO Danny Jenkins told The Register. NemesIIS exploitation has been largely opportunistic, across multiple industries and geographies. “Following exploitation, threat actors searched for ASP.NET machine keys,” CrowdStrike's counter adversary operations team warned on Wednesday. “A threat actor with these keys can often re-access previously compromised environments via ViewState deserialization even after the impacted instance is patched.” Other threat hunters also documented attackers deploying webshells, executing commands, harvesting credentials, and dropping malware including Cobalt Strike. “The scope of NemesIIS is massive,” Jenkins told us. “I was on the phone with the FBI on Wednesday and they said 3 million businesses are currently vulnerable. We saw exploit attempts within three minutes of the announcement, and have seen at least 100 attempted cases. I expect we will see those for some time.” Jenkins also described NemesIIS as “one of the most dangerous vulnerabilities I’ve seen in my career.” This is because “every web server that is using a .NET app running on Windows has got a wide-open door,” he explained. “That means every single business, every piece of data, every system has the potential to be affected. Essentially, everyone is walking down the street with their phones in their hands, waiting for it to be stolen from them.” For companies, this means deciding to take systems offline to fix the flaw, thus disrupting business operations and services. Or they will risk being attacked. “If you’re exploitable now, you may not see immediate damage,” Jenkins said. “While typical cybercrime could happen immediately, in the form of ransomware, servers locked down, or data stolen, a bigger issue is what could happen in the future. A hacker could come in, leave a backdoor to access and exploit you three, six months from now. So what IT teams need to be looking for now are extra locks, if the web reached out to the admin server, extra prompts, maybe someone got a COMMAND prompt, things like that, anything out of the norm.”®",
+   "date_published": "2026-12-11T20:56:35+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5314340&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641d4f330",
+   "_first_seen": "2026-12-11T21:56:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641d58183": {
+   "title": "CISA approved cyber tools for agencies without proper testing, watchdog finds",
+   "url": "https://fedscoop.com/cisa-cyber-testing-fail-inspector-general-report/",
+   "content_html": "<p><img src=\"https://fedscoop.com/wp-content/uploads/sites/5/2026/12/GettyImages-1246019280.jpg\" alt=\"GettyImages-1246019280.jpg\"></p><p>The post <a href=\"https://fedscoop.com/cisa-cyber-testing-fail-inspector-general-report/\">CISA approved cyber tools for agencies without proper testing, watchdog finds</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
+   "date_published": "2026-12-11T20:51:12+00:00",
+   "authors": [
+    {
+     "name": "Greg Otto"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641d58183",
+   "_first_seen": "2026-12-11T21:56:22+00:00"
   }
  }
 }
