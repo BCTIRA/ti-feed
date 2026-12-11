@@ -1,51 +1,12 @@
 {
- "updated": "2026-12-11T15:19:44+00:00",
+ "updated": "2026-12-11T16:55:44+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-11T08:16:11+00:00",
-  "newest": "2026-12-11T15:12:14+00:00",
-  "new_items": 20
+  "oldest": "2026-12-11T09:19:21+00:00",
+  "newest": "2026-12-11T16:43:56+00:00",
+  "new_items": 17
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e764c8d44f5": {
-   "title": "OpenAI, Anthropic say their nonpublic cryptography research presents no ‘immediate threat to the public’",
-   "url": "https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/",
-   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/openai-anthropic.jpeg\" alt=\"openai-anthropic.jpeg\"></p><p>Following a week of intense speculation and online rumors, OpenAI and Anthropic joined together to provide further details about their cryptography research, stressing that the findings don’t present “an immediate threat” to encryption or the broader public.</p> \n \n \n \n<p>In a joint <a href=\"https://www.anthropic.com/news/joint-statement-cryptography\">statement</a> released Saturday, the companies said they both independently discovered the flaws and reported them to the federal government, adding that the findings do not aren’t on the cusp of breaking encryption standards today and will not affect post-quantum cryptographic standards.</p> \n \n \n \n<p>“In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet,” the companies said. “The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.”</p> \n \n \n \n<p>The statement follows a messy and confusing disclosure process around <a href=\"https://cyberscoop.com/nist-post-quantum-encryption-standards-deprecation-timeline/\">two separate cryptographic findings</a> discovered with the use of AI systems. </p> \n \n \n \n<p>One paper, <a href=\"https://cyberscoop.com/anthropic-claude-post-quantum-encryption-research/\">already released</a> by Anthropic, purports to find theoretical weaknesses in two of the “post-quantum” algorithms that cryptographers are planning to implement to protect data and systems against quantum computers. </p> \n \n \n \n<p>No such computer exists, and it could be years before one emerges. While the past week has given rise to some questions about how much modern AI systems can close that gap, the statement from OpenAI and Anthropic suggest their technology isn’t close to completely breaking any form of modern cryptography. </p> \n \n \n \n<p>The findings suggest that the underlying mathematical foundations behind the algorithms may be weaker than expected, but not enough to discontinue their use. In fact, the NSA has not announced any plans to move off ML-KEM, one of the affected algorithms, in their own post-quantum migration. </p> \n \n \n \n<p>The second discovery, which has not been made public, is only known to affect some cryptographic standards in use today. However, neither the AI companies nor the <a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\">federal government</a> have identified those standards or provided details around whether the vulnerabilities merely weaken some of the mathematical assumptions behind them or crack them completely. </p> \n \n \n \n<p>The lack of details has provided an information vacuum that has been filled with increasingly dire speculation online, from concerns that RSA or elliptic curve encryption were badly compromised or completely broken, to fears that the financial and banking sectors along with major parts of the internet were days or weeks away from being vulnerable. </p> \n \n \n \n<p>The statements by OpenAI and Anthropic strongly suggest they do not view the threat as imminent, but also reflect uncertainty over how long that era may last. They endorsed moving to post-quantum cryptography and announced they would be speeding up their own migration timelines. </p> \n \n \n \n<p>They also pushed back against arguments in favor of restricting U.S. AI companies from engaging in cryptographic research.<br><br>“AI is advancing quickly, and American labs are not the only research labs,” the statement continued. “We and everyone else can address these challenges by taking the steps the NSA has laid out. Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier.”</p> \n<p>The post <a href=\"https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/\">OpenAI, Anthropic say their nonpublic cryptography research presents no ‘immediate threat to the public’</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
-   "date_published": "2026-12-06T15:37:30+00:00",
-   "authors": [
-    {
-     "name": "djohnson"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764c8d44f5",
-   "_first_seen": "2026-12-06T15:43:21+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764c8298e8": {
-   "title": "YouTube geht gegen KI-Klonstimmen und Musik-Spam vor",
-   "url": "https://www.heise.de/news/YouTube-geht-gegen-KI-Klonstimmen-und-Musik-Spam-vor-11550966.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/YouTube-geht-gegen-KI-Klonstimmen-und-Musik-Spam-vor-11550966.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/6/7/1/shutterstock_1511148329-f25ef0ee034231ab.jpeg\" alt=\"YouTube-Logo an einer Gebäudefront\"></a></p><p>KI-generierte Songs fluten die Streamingdienste und setzen Musiker zusätzlich unter Druck. YouTube führt nun neue Regeln und Werkzeuge ein.</p>",
-   "date_published": "2026-12-06T16:05:27+00:00",
-   "authors": [
-    {
-     "name": "Nico Ernst"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764c8298e8",
-   "_first_seen": "2026-12-06T16:44:39+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764c8298e6": {
-   "title": "Musk: „Drittanbieter“ soll an Teslas HW3-Debakel schuld sein",
-   "url": "https://www.heise.de/news/Musk-Drittanbieter-soll-an-Teslas-HW3-Debakel-schuld-sein-11550928.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Musk-Drittanbieter-soll-an-Teslas-HW3-Debakel-schuld-sein-11550928.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/6/5/2/shutterstock_704577799-723098fc51579f82.jpeg\" alt=\"Tesla-Schriftzug auf Ladestation\"></a></p><p>Probleme mit dem Fahrassistenten bei älteren Modellen seien der Fehler eines „Drittanbieters“ – Betroffene sollen Rabatt beim Kauf eines neuen Teslas bekommen.</p>",
-   "date_published": "2026-12-06T16:05:27+00:00",
-   "authors": [
-    {
-     "name": "Niklas Engelking"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764c8298e6",
-   "_first_seen": "2026-12-06T16:44:39+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e764c9a61bd": {
    "title": "FBI urges automated defenses against AI-powered cyberattacks",
    "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
@@ -13681,6 +13642,239 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7641ac6e29",
    "_first_seen": "2026-12-11T15:19:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641cbd34e": {
+   "title": "Android Auto: Google schaltet neues Android Auto für erste Fahrzeuge frei",
+   "url": "https://www.golem.de/news/android-auto-google-schaltet-neues-android-auto-fuer-erste-fahrzeuge-frei-2612-216304.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216304-613692-613690_rc.jpg\" width=\"416\" height=\"234\" alt=\"216304-613692-613690_rc.jpg\">Google verteilt das neue Design von Android Auto. Bislang taucht es aber nur in einigen Betaversionen auf. (<a href=\"https://www.golem.de/specials/google/\">Google</a>, <a href=\"https://www.golem.de/specials/betriebssystem/\">Betriebssysteme</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216304&amp;page=1&amp;ts=1797006961\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-11T16:43:56+00:00",
+   "authors": [
+    {
+     "name": "Nils Matthiesen"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641cbd34e",
+   "_first_seen": "2026-12-11T16:55:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641b40a88": {
+   "title": "Ellison blames hospital differences as lawmakers grill Oracle over $17B VA deal hike",
+   "url": "https://www.theregister.com/public-sector/2026/12/11/ellison-blames-hospital-differences-as-lawmakers-grill-oracle-over-17b-va-deal-hike/5316155",
+   "content_html": "Larry Ellison blamed inconsistent procedures across Veterans Affairs hospitals for Oracle's troubled electronic health records rollout, as US lawmakers challenge a roughly $17 billion increase in the project's contract ceiling. The ceiling increase was agreed in August 2026, taking the contract's maximum value to approximately $26.94 billion. Appearing before the House Veterans' Affairs Committee, Oracle's co-founder, chairman, and CTO said the company had needed two years to redesign the system. Lawmakers questioned why Oracle hadn't understood the problems when it bought original contractor Cerner. Oracle acquired Cerner for $28.3 billion in June 2022. A Senate committee heard in July 2022 that the system was harming patients and the VA delayed pending deployments in October that year. In April 2023, the project was indefinitely suspended. However, in February 2025, the project was restarted with a $330 million payment to Oracle. The system is currently live in 11 percent of VA hospitals. \"We've spent two years completely redesigning the system with the VA. There were no standards in the beginning. Every VA hospital was different. There was a fundamental flaw… in the original VA design, where each individual hospital was different,\" he said. \"We've made the fix, and now you know now we're rolling it out again.\" Congressman Morgan McGarvey questioned how Oracle could have completed its acquisition of Cerner without understanding the scale of the problems. \"After a year of due diligence, four months after closing Oracle's largest ever acquisition... when you were on an analyst call, are you telling us you were really unaware of the scope of these problems? That you had not seen the VA Inspector General report detailing 140 cases of patient harm at the Spokane [Washington] VA Hospital caused by [Cerner]? Had no one briefed you on the veteran death in Columbus, Ohio, attributed to Oracle Software?\" he said. Ellison replied: \"We did not know the extent of the revisions to the software that would be required to serve the veterans properly. We knew there were problems. We didn't know the fix would require a two-year pause to redesign the system from scratch.\" McGarvey also pressed Ellison on why Mike Sicilia – then executive vice president at Oracle, now CEO – had told Congress that Oracle would bear the cost of overruns. Congresswoman Maxine Dexter, a former VA physician, told the Committee it was \"astounding\" that Ellison had asserted the VA lacked appropriate standards of care. \"You don't establish standards of care. Your system is supposed to empower the clinicians to meet the standards of care,\" she said. Dexter challenged Ellison's portrayal of Oracle's Department of Defense deployment as a success, arguing that rigid systems could prevent clinicians from adapting to changes in standards of care. \"[The system] is driving clinician burnout, and it's jeopardizing safety. That is why we are investigating the Trump administration's decision to give Oracle a $17 billion no-bid contract extension. Your system is failing, and yet you're getting more money,\" she said. Congressman Mark Takano pointed out that Ellison and Oracle have a close relationship with the Trump administration. \"In the lead-up to the 2024 election, you donated $25 million to a Trump-connected nonprofit,\" he said. \"In the weeks after he was elected, you donated another $10 million, and you topped off your donation to Trump with $10 million more in February 2025, after he was sworn in.\" Takano asked whether Ellison had discussed raising Oracle's contract ceiling with Trump, the White House, or VA officials. \"No, I did not,\" Ellison responded. He later said in the meeting that he considered Trump a friend. ®",
+   "date_published": "2026-12-11T16:42:30+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5316184&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641b40a88",
+   "_first_seen": "2026-12-11T16:55:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641b4592d": {
+   "title": "Vulnerabilities in six countries’ immigration systems allow broad access to passports",
+   "url": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare",
+   "content_html": "Researcher Eaton Zveare breached the passport systems of six countries and posted information about the vulnerabilities he exploited, as well as redacted images from celebrities' and politicians' passports.",
+   "date_published": "2026-12-11T16:40:23+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/passport_kit_formerly_convertkit_unsplash_5b58a920c0.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641b4592d",
+   "_first_seen": "2026-12-11T16:55:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641b5ab81": {
+   "title": "IEA senkt Prognose für Ölüberschuss 2027 um mehr als ein Drittel",
+   "url": "https://www.heise.de/news/IEA-senkt-Prognose-fuer-Oelueberschuss-2027-um-mehr-als-ein-Drittel-11558128.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/IEA-senkt-Prognose-fuer-Oelueberschuss-2027-um-mehr-als-ein-Drittel-11558128.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/3/1/5/Raffinerie_PCK_Schwedt-19dfe54efac759cb.jpeg\" alt=\"Raffinerie\"></a></p><p>Die Internationale Energieagentur rechnet 2027 mit deutlich weniger überschüssigem Öl. Angriffe auf Förderanlagen und Tanker bremsen das Angebot.</p>",
+   "date_published": "2026-12-11T16:31:34+00:00",
+   "authors": [
+    {
+     "name": "Florian Pillau"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641b5ab81",
+   "_first_seen": "2026-12-11T16:55:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641b6b5c9": {
+   "title": "Prinz Harry und Meghan, Tony Blair und Boris Johnson: Hacker erbeutet Passdaten",
+   "url": "https://www.spiegel.de/netzwelt/prinz-harry-und-meghan-tony-blair-und-boris-johnson-hacker-erbeutet-passdaten-a-21c3c69b-1409-4ffa-a8e0-71cd5381992f#ref=rss",
+   "content_html": "Daten von Reisepässen und Visumsanträgen zahlreicher Länder waren offenbar übers Netz abrufbar. Ein Forscher hatte Zugriff auf Millionen Datensätze. Suchergebnisse von Bing hatten ihn zu dem Hack inspiriert.",
+   "date_published": "2026-12-11T16:24:33+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/png",
+     "url": "https://cdn.prod.www.spiegel.de/images/6574f186-8a60-4d30-b09f-fbc35983b067_w496_r2.08_fpx47.38_fpy54.05.png"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641b6b5c9",
+   "_first_seen": "2026-12-11T16:55:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641b702af": {
+   "title": "Wasmdroid: Android 17 läuft vollständig im Browser",
+   "url": "https://www.golem.de/news/wasmdroid-android-17-laeuft-vollstaendig-im-browser-2612-216299.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216299-613683-613681_rc.jpg\" width=\"416\" height=\"234\" alt=\"216299-613683-613681_rc.jpg\">Die Ausführung von Android im Browser erfolgt lokal, erfordert jedoch einen größeren Download und mehrere Gigabyte Arbeitsspeicher. (<a href=\"https://www.golem.de/specials/android/\">Android</a>, <a href=\"https://www.golem.de/specials/browser/\">Browser</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216299&amp;page=1&amp;ts=1797005642\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-11T16:22:29+00:00",
+   "authors": [
+    {
+     "name": "Mike Faust"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641b702af",
+   "_first_seen": "2026-12-11T16:55:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641b09948": {
+   "title": "Anzeige: Begehrter Gaming-Monitor von Lenovo reduziert bei Amazon",
+   "url": "https://www.golem.de/news/anzeige-begehrter-gaming-monitor-von-lenovo-reduziert-bei-amazon-2612-216287.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216287-613606-613604_rc.jpg\" width=\"416\" height=\"234\" alt=\"216287-613606-613604_rc.jpg\">Den Gaming-Monitor Lenovo Legion 27QD-10 mit 27''-IPS-Display, QHD-Auflösung, 240 Hz und HDMI 2.1 gibt es zum Aktionspreis bei Amazon. (<a href=\"https://www.golem.de/specials/lenovo/\">Lenovo</a>, <a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216287&amp;page=1&amp;ts=1797005102\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-11T16:11:59+00:00",
+   "authors": [
+    {
+     "name": "Antje Lüth"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641b09948",
+   "_first_seen": "2026-12-11T16:55:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641b1becd": {
+   "title": "Twenty times faster in just six months: Inside an AI-native agentic software development lifecycle",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/11/sponsored-twenty-times-faster-in-just-six-months-inside-an-ai-native-agentic-software-development-lifecycle/5316033",
+   "content_html": "Enterprises have been swift to embrace AI-based software development tools as the high speed at which they generate code promises to boost productivity considerably. Developers are coding much more now than before the emergence of AI tooling, says Sahil Mohan Bansal, senior product manager at CodeRabbit, the governance platform for agentic software. But a big problem today is that while code generation may have become significantly faster, this has not necessarily translated into swifter software delivery. This is because most organizations have not updated and automated the rest of their software development lifecycle (SDLC) to the same extent. The upshot is the creation of bottlenecks further downstream, which is putting the brakes on how much code developers can ultimately ship. \"There simply aren't enough human hours in the day to keep up with the volume, the explosion of the code that human engineers need to understand, test, validate, and secure.\" Bansal explains. \"The world now needs to move past the writing code part and think about how to resolve these bottlenecks so the huge amount of code being written can translate into more business value.\" It is just this challenge that CodeRabbit has been grappling with internally over the last year. Its aim has been to develop a truly AI-native software development workflow, using agents to speed up the entire SDLC and at the same time ensure effective governance. This meant the company had to completely rethink its review, testing, validation, and security processes. But as a result of having done so, it is now one of \"maybe two dozen or less companies on this whole planet\" - pretty much all of which are based in the San Francisco Bay Area - that have \"managed to translate faster coding into faster software being shipped\", says Bansal. As such, the organization can now release code about 20 times faster than before it started overhauling and automating its development workflow in March. Much of this workflow had previously been manual. For instance, developers relied on colleagues to read and test the code written by AI agents and asked senior engineers to check for security vulnerabilities. But as Bansal points out: \"All of these processes and mindsets had to be changed.\" Each improvement exposes another constraint These changes were introduced in stages not least because \"each improvement to the SDLC exposed the next constraint\", he explains. The transformation started with co-founder and chief executive Harjot Gill, whom Bansal describes as being a \"very hands-on engineer\". Because Gill did not want to take any risks experimenting with the company’s production code, he created an isolated, 'playground' environment in which to run the agents he was developing. Here he experimented with new ideas and undertook virtual stress testing. The goal was to ensure his agents could handle increased capacity, exceptions, edge cases and the life, before adding the leanings from the experiments to the codebase of the company's flagship AI-agent-based product. The same approach was then rolled out to other software engineers so they could \"test new ideas at scale without impacting the rest of the code\", says Bansal. Part of this process involved creating \"guardrails that allowed trusted developers to move code through a 'fast lane' and let others experiment and get better in more controlled environments\". Another key consideration was determining in advance which activities an agent should undertake, and which activities still required human intervention. \"That's the holy grail and it does require deep domain expertise, a lot of experimentation, rapid learning, and evolving your workflows,\" Bansal says. \"It also involves changing mindset, not just engineering processes.\" As a result, since automating much of its SDLC, CodeRabbit's engineering team now uses a Ship-Show-Ask approach to ensure levels of human oversight correspond with the level of risk involved in specific code changes. A small user interface correction would require much less human intervention than migrating a database, for example. \"Understanding where risks lie and where they don't, tweaking them into rules for agents, letting low risk work proceed automatically, and only holding back medium- or high-risk work for human attention is essentially the key to it all,\" Bansal explains. Optimizing code review, testing, and security workflows The next step was to set up multiple, independent testing environments to prevent individual coding agents that work in parallel from interfering with each other or competing for machine resources. By isolating and automating the test environment set up, agents were able to run, test and debug software safely without affecting the main application. Controlled simulation tests, which involved changing factors, such as timing, ordering, and failure, were also introduced to check out the impact of different scenarios. Meanwhile, to enable consistency, save time, prevent repeated errors, and ensure both developers and AI tools always operated under the same rules, the company placed shared instructions for all coding agents in markdown files following standard formats. A uniform approach for task handoffs from one agent to another was likewise developed in case one agent died and another had to pick up its work. The aim here was to ensure no work context would be lost and tasks could keep running. Another important shift took place though when CodeRabbit built its own continuous integration (CI) system running on Google Cloud to replace a third-party system. Thanks to its agentic software development workflow, this took only a week to complete. Doing so became vital after the company had optimized its code review, testing, and security workflows because its CI process had become a bottleneck too. Introducing the new CI system helped unblock it by speeding up the 'runners' that execute automated tasks, such as building code and running tests. \"It gave us more control over how tasks are executed by the CI system and how task scheduling and caching is used to build and test changes, enabling CI capacity to match the speed of our agent driven code changes,\" Bansal explains. \"Harjot reported pull request checks taking roughly four to five minutes with our native CI compared with eight to 12 minutes on our previous vendor's CI and the vendor also quoted us $13m a year to handle our pull request volume.  We implemented it in one week at 50 percent of the cost.\" Making a mindset shift A final change to the company's SDLC involved automating the previously manual task of batching work before release. This means that agents now rank code changes based on their importance and risk rather than on which developer can shout the loudest. \"Bunched together, we can let low-risk releases proceed automatically, while requiring higher risk or more critical changes to wait for human engineer sign off,\" Bansal says. \"This sped up the overall release cycle as humans no longer waste time debating what goes into a release.\" All of this taken together means that CodeRabbit is now shipping software twenty times faster than it was six months ago despite software engineering headcount remaining fairly static. But going down this route did require the team to make quite a significant mindset shift from one of “my work is done once the code is merged” to one where “I own whether this works in production”. \"Developers must follow their changes through release and check they behave as intended in the 'real world',\" Bansal points out. \"While this isn't necessarily new, the speed of coding agents means there's much more code and the consequences of each developer's decisions grow unless properly verified in production.\" All of these shifts and changes have since fed into CodeRabbit’s new governance platform which has led to the creation of a range of new products. The company's core, flagship offering is CodeRabbit Review. It looks for logical bugs,",
+   "date_published": "2026-12-11T16:04:08+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5316035&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641b1becd",
+   "_first_seen": "2026-12-11T16:55:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641b1bec0": {
+   "title": "ShinyHunter’s FBI data raid affected 100,000+ people, congressman reveals",
+   "url": "https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143",
+   "content_html": "ShinyHunters’ September cyberattack on the FBI compromised the data of \"at least 100,000 people,\" and the number is expected to be \"significantly higher,\" according to information provided to congress and revealed by a congressman. The revelation came via a letter [PDF] sent by House Judiciary Committee ranking member Jamie Raskin to Kash Patel on Thursday, which admonished the FBI director for a series of recent cybersecurity disasters. Raskin called the ShinyHunters attack \"a massive, embarrassing, and entirely avoidable security failure.\" The breach is believed to have exposed personnel records of current and former FBI, as well as other law enforcement officers nationwide. In case you missed the story in September, or have been buried under the deluge of cybersecurity news that has emerged since then: Prolific cybercrime group ShinyHunters breached FBI records via its recruitment portal, FBIJobs.gov. At the time, the crooks claimed to have stolen between 2-3 TB of data, and in a break from their usual playbook, said the attack was not financially motivated. In an interview with The Register, the group said the attack was part of a PR drive to refute claims the FBI made about it in a May Flash Alert following its attack on Instructure’s Canvas platform. The September attack also compromised security clearance investigation files on US judges and White House staffers, which Raskin warned foreign adversaries could use to identify each person's pressure points. \"It is hard to overstate the damage this hack has wrought to national security and public safety,\" Raskin wrote. \"Part of the purpose of security clearance investigations is for the FBI to identify any secrets, vulnerabilities, or compromising information that adversaries or bad actors could use to coerce or pressure someone into disclosing classified information or violating security rules. \"In this case, the FBI collected this information on some of our country’s highest-level government officials, then allowed those records to be stolen by professional blackmailers.\" The democrat politician also tore into Patel for the FBI’s failure to patch the vulnerability that opened the door to ShinyHunters’ intrusion. Describing the breach as \"the result of extreme negligence,\" Raskin said ShinyHunters exploited a critical Oracle vulnerability the FBI left unpatched for more than two months, despite CISA saying in June that federal agencies must patch it within three days. The vulnerability in question is thought to be CVE-2026-35273, a remote code execution flaw in Oracle PeopleSoft that ShinyHunters claimed to have used in attacks on more than 100 organizations. The FBI and its contractor took down its recruitment portal, Raskin said, but restored it a month later on a different version of PeopleSoft that \"inexplicably\" still lacked Oracle's fix for CVE-2026-35273. \"As a result, this security gap stayed open for more than two months and was closed only after the FBI discovered it had been hacked,\" Raskin wrote. \"In short, the FBI left some of its most sensitive personnel files on a system with a well-known, easily exploited vulnerability for months, where they sat unprotected until a group of cyber extortionists walked in and collected them.\" He went on to criticize Patel’s FBI for failing to notify affected individuals, noting many agents first learned of the breach after reading news reports it, and at the time the FBI briefed congress on the attack, weeks after the incident, tens of thousands of staff had still not received notifications. Alleged cover-up The breach of FBIJobs.gov was the first of two major cybersecurity failures Raskin raised, with the more recent case relating to an attack on the National Crime Information Center (NCIC), the US’ main criminal justice database. The ranking member said that while the breach was playing out in November, potentially compromising the circa 18 million records held on the system, Patel was \"partying at Mar-a-Lago,\" the location of president Trump’s Florida vacation home and club. Raskin also highlighted that Patel, while in Mar-a-Lago, skipped a Committee on Homeland Security hearing related to the 25-year anniversary of the 9/11 disaster, where he was expected to brief congress after receiving the invite in August. \"The Judiciary Committee’s information also indicates that you have been trying to cover up this gross cybersecurity failure,\" Raskin claimed, referring to the NCIC attack. \"The Committee has learned that, instead of ensuring a thorough investigation, you instructed FBI personnel not to put anything in writing about the investigation. \"You have similarly limited the FBI’s disclosures to law enforcement entities affected by the hack, including state and local agencies and US attorneys’ offices. \"Your instruction not to document the hack, if followed, would only serve to undermine the FBI’s incident response - which should require reconstructing how the attackers accessed vulnerable systems and sharing detailed written analyses, logs, and findings across response teams.\" The FBI has since issued a public statement following the allegations of a cover-up, questioning Raskin’s information. \"Mr. Raskin may be misinformed but the FBI is statutorily required to inform congress of incidents like this - and we did so before the mandated timeline,\" it stated via X. \"This FBI did not hide anything.\" While Raskin’s scathing criticisms were largely directed at Patel, he also took aim at the current Trump administration for gutting workforces, including those devoted to defending the US from cyber threats. He cited figures showing that the FBI lost hundreds of agents since Trump's second term began, and that many of those remaining have been being reassigned from previous roles to immigration enforcement duties. CISA, the US’ cybersecurity agency, has likewise seen swathes of staff leave or succumb to rounds of layoffs as the administration slashes its budget - an approach it looks set to continue. Raskin has demanded Patel appear before the Judiciary Committee by the end of the year to brief members, and by extension the public, about the two major cyberattacks and its plans to prevent repeated failures. ®",
+   "date_published": "2026-12-11T16:04:08+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5316165&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641b1bec0",
+   "_first_seen": "2026-12-11T16:55:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641b22b5f": {
+   "title": "Github Sponsors: Microsoft überwies einmalige Spenden jahrelang nicht",
+   "url": "https://www.golem.de/news/github-sponsors-microsoft-ueberwies-einmalige-spenden-jahrelang-nicht-2612-216301.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216301-613671-613669_rc.jpg\" width=\"416\" height=\"234\" alt=\"216301-613671-613669_rc.jpg\">Github ist bei seiner Spendenplattform ein extrem kurioser Fehler unterlaufen. Das Problem war seit über zwei Jahren bekannt. (<a href=\"https://www.golem.de/specials/softwareentwicklung/\">Softwareentwicklung</a>, <a href=\"https://www.golem.de/specials/open-source/\">Open Source</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216301&amp;page=1&amp;ts=1797004561\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-11T16:01:29+00:00",
+   "authors": [
+    {
+     "name": "Johannes Hiltscher"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641b22b5f",
+   "_first_seen": "2026-12-11T16:55:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641bd1073": {
+   "title": "Lambda 51°: VW will maßgeschneiderte Chips in Dresden entwickeln",
+   "url": "https://www.golem.de/news/lambda-51-vw-will-massgeschneiderte-chips-in-dresden-entwickeln-2612-216302.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216302-613679-613677_rc.jpg\" width=\"416\" height=\"234\" alt=\"216302-613679-613677_rc.jpg\">VW will mit noch nicht genannten Partnern eigene Fahrzeugchips entwickeln. Entworfen wird in Dresden, die ersten Autos folgen in den 2030ern. (<a href=\"https://www.golem.de/specials/volkswagen/\">VW</a>, <a href=\"https://www.golem.de/specials/cpu/\">Prozessor</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216302&amp;page=1&amp;ts=1797003121\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-11T15:41:25+00:00",
+   "authors": [
+    {
+     "name": "Nils Matthiesen"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641bd1073",
+   "_first_seen": "2026-12-11T16:55:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641bd94d1": {
+   "title": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban",
+   "url": "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/",
+   "content_html": "<p>Noteworthy stories that might have slipped under the radar: 3.8 million caught up in Christian dating site hack, Changi Airport intrusion hits 1.7 million travelers, LawfulRAT Mac malware.</p> \n<p>The post <a href=\"https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/\">In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-11T15:37:53+00:00",
+   "authors": [
+    {
+     "name": "SecurityWeek News"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641bd94d1",
+   "_first_seen": "2026-12-11T16:55:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641be9fee": {
+   "title": "Anzeige: Saurons Helm von Lego aus Der Herr der Ringe wieder zum Amazon-Tiefstpreis",
+   "url": "https://www.golem.de/news/anzeige-saurons-helm-von-lego-aus-der-herr-der-ringe-wieder-zum-amazon-tiefstpreis-2612-216296.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216296-613666-613664_rc.jpg\" width=\"416\" height=\"234\" alt=\"216296-613666-613664_rc.jpg\">Saurons Helm aus 538 Klemmbausteinen samt Minifigur und dem Einen Ring gibt es wieder zum Amazon-Tief. Auch andere HDR-Sets sind reduziert. (<a href=\"https://www.golem.de/specials/der-herr-der-ringe/\">Der Herr der Ringe</a>, <a href=\"https://www.golem.de/specials/lego/\">Lego</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216296&amp;page=1&amp;ts=1797002521\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-11T15:30:50+00:00",
+   "authors": [
+    {
+     "name": "Benjamin Gründken"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641be9fee",
+   "_first_seen": "2026-12-11T16:55:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641bebc9b": {
+   "title": "Jugendherbergen warnen nach Cyberangriff vor WhatsApp-Phishing",
+   "url": "https://www.heise.de/news/Jugendherbergen-warnen-nach-Cyberangriff-vor-WhatsApp-Phishing-11558144.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Jugendherbergen-warnen-nach-Cyberangriff-vor-WhatsApp-Phishing-11558144.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/3/2/3/csm_pressebild_diejugendherbergen_tarben-trarbach_mosel-lounge_2344fa6303-b738683d07c9302c.jpeg\" alt=\"Blick in einen Gastraum mit Tischen und gelben Sesseln, an der Wand ein großes Gemälde.\"></a></p><p>Nach einem Cyberangriff auf Jugendherbergen versuchen Betrüger, Gäste über WhatsApp zu täuschen. Der DJH-Hauptverband grenzt den Vorfall regional ein.</p>",
+   "date_published": "2026-12-11T15:30:03+00:00",
+   "authors": [
+    {
+     "name": "Alexander Preczek"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641bebc9b",
+   "_first_seen": "2026-12-11T16:55:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641bee911": {
+   "title": "Key cyber nominees clear Senate panel but face hurdles to confirmation",
+   "url": "https://therecord.media/key-cyber-nominees-clear-senate-panel",
+   "content_html": "The panel voted along party lines to send both Michael LoSapio, the pick to lead Cybersecurity and Infrastructure Security Agency (CISA), and Kirsten Davies, who was tapped to be the next National Cyber Director, to the full Senate.",
+   "date_published": "2026-12-11T15:28:45+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/png",
+     "url": "http://cms.therecord.media/uploads/losapio_november_2026_hearing_f0f07d7cff.png"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641bee911",
+   "_first_seen": "2026-12-11T16:55:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641bf126f": {
+   "title": "National Cyber Director, CISA nominees pass Senate committee",
+   "url": "https://cyberscoop.com/senate-homeland-security-approves-kirsten-davies-michael-losapio/",
+   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2305907317-1.jpg\" alt=\"GettyImages-2305907317-1.jpg\"></p><p>The House Homeland Security Committee approved the nominations of Kirsten Davies as national cyber director and Michael LoSapio as director of the Cybersecurity and Infrastructure Security Agency.</p> \n \n \n \n<p>Both votes broke down 7-5 along partisan lines during a rapid, minutes-long business meeting called by committee chair Rand Paul, R-Ky.</p> \n \n \n \n<p>Typically, business meetings to confirm Senate nominees will include a Senator introducing the nominee, highlighting their background and expertise and publicly urging colleagues to vote in favor.</p> \n \n \n \n<p>In this instance, both nominees made statements in their confirmation hearings casting doubts on the integrity of the 2020 election and denying that Jan. 6, 2021 represented an “attack” on the U.S. Capitol. Both positions have become standard for Senate nominees wary of upsetting President Donald Trump, but with Republicans suffering historic losses in the mid-term elections, some Democrats – and Republicans – have been drawing a line.</p> \n \n \n \n<p>LoSapio, who had already drawn skepticism from Democrats on the Hill due to his background working for Palantir, had two holds placed on his nomination following a combative confirmation hearing by retiring Sen. Thom Tillis, R-N.C. and Sen. Ron Wyden, D-Ore.</p> \n \n \n \n<p>Tillis <a href=\"https://thehill.com/homenews/senate/6233790-tillis-blocks-cisa-nominee/\">told The Hill</a> afterward that he wouldn’t tolerate ambiguity around the answers to those questions.</p> \n \n \n \n<p>“It’s binary,” he said. “The minute you pretend like it didn’t exist or you can’t even acknowledge it, I don’t have any time because it’s not a very thoughtful person.”</p> \n \n \n \n<p>In the Senate, a member may place a “hold” on certain nominees, often blocking them from receiving a full vote from the Senate completely or until they provide further requested information. Tillis’ comments suggest it will be difficult to change his mind.</p> \n \n \n \n<p>CyberScoop has reached out to Tillis’ office for any updates on his position.</p> \n \n \n \n<p>Davies’ nomination <a href=\"https://cyberscoop.com/kirsten-davies-jay-clayton-national-cyber-director/\">received</a> significantly more bipartisan support on the Hill, but she too provided <a href=\"https://cyberscoop.com/kirsten-davies-confirmation-hearing-stock-trades-cmmc-pause/\">similar answers</a> to Senators regarding the results of the 2020 election and Jan. 6.</p> \n \n \n \n<p>Both Davies’ and LoSapio’s nominations come at a time when the federal government and private sector are grappling with a surge of hacking activity tied to AI, as well as important policy discussions around threats to encryption, critical infrastructure, digital privacy and the technology supply chain.</p> \n \n \n \n<p>CISA has lacked a full-time director since Donald Trump took office in Jan. 2025. The Office of the National Cyber Director was without a confirmed director until Aug. 2025, when Sean Cairncross was confirmed. Cairncross lasted a little more than a year at his post.</p> \n<p>The post <a href=\"https://cyberscoop.com/senate-homeland-security-approves-kirsten-davies-michael-losapio/\">National Cyber Director, CISA nominees pass Senate committee</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
+   "date_published": "2026-12-11T15:27:34+00:00",
+   "authors": [
+    {
+     "name": "djohnson"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641bf126f",
+   "_first_seen": "2026-12-11T16:55:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7641b8263f": {
+   "title": "OpenAI gründet erste Tochterfirma in Festlandchina",
+   "url": "https://www.heise.de/news/OpenAI-gruendet-erste-Tochterfirma-in-Festlandchina-11558118.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/OpenAI-gruendet-erste-Tochterfirma-in-Festlandchina-11558118.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/3/1/0/shutterstock_2395623655-3575ec4734eea0f9.jpeg\" alt=\"OpenAI-Logo auf einem grünen Schild an einer Gebäudefassade.\"></a></p><p>Eine kleine Handelsfirma in Shanghai soll OpenAIs Lieferkette stützen. Das erste eigene KI-Gerät kommt frühestens Ende Februar 2027.</p>",
+   "date_published": "2026-12-11T15:19:58+00:00",
+   "authors": [
+    {
+     "name": "Kornelius Kindermann"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7641b8263f",
+   "_first_seen": "2026-12-11T16:55:44+00:00"
   }
  }
 }
