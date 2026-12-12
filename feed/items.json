@@ -1,53 +1,12 @@
 {
- "updated": "2026-12-12T19:49:08+00:00",
+ "updated": "2026-12-12T20:57:58+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-11T15:30:50+00:00",
-  "newest": "2026-12-12T19:08:11+00:00",
+  "oldest": "2026-12-11T15:37:53+00:00",
+  "newest": "2026-12-12T20:24:02+00:00",
   "new_items": 1
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e76433ca7f1": {
-   "title": "Google pays $75K bounty for executing code in feedback forms",
-   "url": "https://www.theregister.com/security/2026/12/07/google-pays-75k-bounty-for-executing-code-in-feedback-forms/5315091",
-   "content_html": "A security researcher has earned a $75,000 reward from Google after discovering that its web form service interpreted user input as template code, ultimately enabling remote code execution. The Chocolate Factory's mistake, known as server-side template injection, allowed the researcher to exploit other weaknesses in the application. Austrian security researcher Simon Koeck explained in a post on Monday how he stumbled upon the bug, which could potentially have given him access to internal Google services. Koeck's investigation began when he spotted a form submission URL in the content security policy for the YouTube blog. The URL pointed to a separate App Engine application running Google's Formbox service, which turned out to be vulnerable to template injection. Discovering the vulnerability took some trying, as the form's error page correctly escaped HTML special characters. However, Koeck found that the page still evaluated Django template expressions supplied by users, and discovered another weakness that allowed him to proceed. “The form's error page treated submitted answers as Django template code instead of plain text,” Koeck explained in an email to The Register. “Formbox also ran stored form definitions through Python's eval, which turned database write access into code execution.” A one-two punch, there: Not only was he able to get errors to turn into Django templates, but he was also able to sneak commands into Python's eval() function. To see how well his discovery worked, Koeck built a script to snag an access token, which he was able to do. With the token, he further found credentials for a Google service account that had privileged access to a number of Formbox-linked services. That wasn’t all, though. As Koeck points out, Google’s Formbox deployment is a first-party setup, so all those forms and their associated modules live inside an internal Google source tree. You may be able to see where this is going. “Internal Google App Engine deployments like this often have access to Stubby, Google’s internal remote procedure call system,” Koeck explained. In other words, code that runs in Formbox could directly call any number of internal Google services well beyond what the account’s actual permissions allow. Koeck said he decided not to go any further once he made this discovery, as nothing further was needed to prove the bug he had found. Koeck admitted to The Register that he did have some AI assistance with some of the work, but told us the exploit chain and all the steps involved in working it out were all him. Google fixed the bug in late November and, as mentioned above, paid him $75,000 for his discovery. The latest reward brings Koeck's earnings from two Google vulnerabilities reported this year to $165,000, following another RCE flaw he disclosed in October. That discovery netted him $90,000 after he uncovered a Flask session cookie containing its own signing key. The exposed key, combined with unsafe deserialization, enabled remote code execution on Google's developer documentation platform. ®",
-   "date_published": "2026-12-07T20:05:16+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5221063&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76433ca7f1",
-   "_first_seen": "2026-12-07T20:27:37+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76433d241c": {
-   "title": "Coordinated scam center compound crackdown in Asia nets arrests, IP address disconnections",
-   "url": "https://cyberscoop.com/fbi-silent-push-operation-blackout-scam-centers-bangkok/",
-   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2242649871.jpg\" alt=\"GettyImages-2242649871.jpg\"></p><p>The FBI, Thai police, Silent Push, Meta and other companies last week completed the latest Disruption Week operation targeting scam centers, this time out of Bangkok, leading to arrests, IP address disconnections and cryptocurrency freezes.</p> \n \n \n \n<p>FBI Director Kash Patel touted the operation over the weekend on social media, and Silent Push shared additional details with CyberScoop Monday. A key target of the operation was scam centers in Myanmar, one of the locations in Asia where the United States has focused its <a href=\"https://cyberscoop.com/southeast-asia-scam-hubs-sanctions/\">punitive efforts</a>.</p> \n \n \n \n<p>Patel said that Disruption Week Bangkok led to 54 arrests across Thailand and Taiwan, $8.6 million in cryptocurrency frozen and 45 scam centers “significantly impacted” by the operation’s internet disruptions.</p> \n \n \n \n<p>“We’re going after the money, dismantling the infrastructure, and arresting the criminals behind these operations,” Patel said, as part of a coordinated effort to “annihilate scam centers across the world.” It was the third major operation with partners under Operation Blackout thus far, he said.</p> \n \n \n \n<p>Silent Push focused on reducing active IP addresses over the course of Disruption Week Bangkok and the weeks building up to it. The work saw a 46% decline in active IP addresses across 4,036 domains identified, with 2,874 priority IP addresses disrupted, the company said.</p> \n \n \n \n<p>Michael Sweeney, director of preemptive cyber defense research at Silent Push, said it was part of a goal to see “stickier” impacts as opposed to a whack-a-mole approach.</p> \n \n \n \n<p>“We detected a lot of different critical infrastructure for these scam centers to enable those actions,” he told CyberScoop. “If you arrest a person, they’re not going to conduct a campaign tomorrow. If you take down the connectivity to the scam center, they can’t connect to their scam domains and scam infrastructure to continue or conduct social engineering to continue to scam people across the globe.”</p> \n \n \n \n<p>And the scammers are “running out of providers to leverage,” he said.</p> \n \n \n \n<p>The in-person coordination involved in “disruption week” events — even if the name is a bit of a misnomer, because all the activity isn’t conducted in a single week — makes everything move faster and smoother, Sweeney said. (Officials from Myanmar weren’t in the room, he said. The FBI didn’t respond to requests for comment on coordination with the Myanmar government.)</p> \n \n \n \n<p>Disruption Week Bangkok also led to 200,000 Meta accounts being deactivated, a small number of new American and Australian victims identified and notified and 2,874 scam-related IP addresses disrupted, Patel said.</p> \n \n \n \n<p>The most recent disruption week event took place in October, that one focused on <a href=\"https://cyberscoop.com/west-african-scammers-international-scam-crackdown-joint-disruption-week/\">West Africa</a> for the first time.</p> \n<p>The post <a href=\"https://cyberscoop.com/fbi-silent-push-operation-blackout-scam-centers-bangkok/\">Coordinated scam center compound crackdown in Asia nets arrests, IP address disconnections</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
-   "date_published": "2026-12-07T20:00:57+00:00",
-   "authors": [
-    {
-     "name": "Tim Starks"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76433d241c",
-   "_first_seen": "2026-12-07T20:27:37+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76433e1fc1": {
-   "title": "Datenleck bei DoorDash: 274 Millionen E-Mail-Adressen betroffen",
-   "url": "https://www.heise.de/news/Datenleck-bei-DoorDash-274-Millionen-E-Mail-Adressen-betroffen-11552284.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Datenleck-bei-DoorDash-274-Millionen-E-Mail-Adressen-betroffen-11552284.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/3/4/4/shutterstock_1651562134-b936e51f19b93856.jpeg\" alt=\"Blick durch eine geöffnete Ladentür auf ein Regal, auf dem vier Doordash-Taschen bereitstehen\"></a></p><p>Bei einer Cyberattacke auf den US-Essenslieferanten DoorDash haben Unbefugte Millionen von Datensätzen erbeutet. Die Sicherheitslücke wurde geschlossen.</p>",
-   "date_published": "2026-12-07T19:51:44+00:00",
-   "authors": [
-    {
-     "name": "Andreas Knobloch"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76433e1fc1",
-   "_first_seen": "2026-12-07T20:27:37+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e764337261c": {
    "title": "Under pressure from Australia, Meta says it has removed 1.5 million under-16 accounts",
    "url": "https://therecord.media/australia-under-16-social-media-ban-meta",
@@ -61,47 +20,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764337261c",
-   "_first_seen": "2026-12-07T21:30:04+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7643306269": {
-   "title": "Fujitsu's new LLM architecture promises 10x speedup for context-heavy tasks",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/07/fujitsus-new-llm-architecture-promises-10x-speedup-for-context-heavy-tasks/5315120",
-   "content_html": "A new architecture for LLMs from Fujitsu promises to boost AI performance by 10x. Kozuchi Parallel Hierarchical Operation for Top-down Networks, or PHOTON for short, was unveiled alongside a new enterprise-focused model last week. PHOTON organizes the key value caches — which you can think of as the model's short term memory — hierarchically. From what we understand, it works a bit like a library card catalog where books are organized by fiction and non-fiction, topic, then by shelf, and finally the book itself. So, instead of having to read the entirety of the model's context each time a token is generated, PHOTON retrieves the key values the model actually needs. Cutting down on the amount of KV cache retrieved has a couple of benefits. It reduces data movement, which means less data that needs to be crunched by the GPUs. \"When applied to system development work, the technology can reduce a workload that previously required ten GPU servers to a single server,\" the company wrote in a press release last week. Alternatively, using the same hardware, Fujitsu says that it can achieve a 10-fold speedup, though there is one important caveat worth noting. Because PHOTON makes KV cache retrieval more efficient, its benefits are largely limited to large context workloads. \"Under conditions involving parallel processing of long texts of approximately one million tokens after converting advanced transformer-based models, inference throughput improved to approximately 10 times the pre-conversion baseline,\" the company explained. Until recently, this would have limited PHOTON's practicality to use cases like document search or retrieval augmented generation. But with the rise of agentic coding assistants like Claude Code, large contexts are now a necessity. In testing, Fujitsu claims that Poolside's Laguna S 2.1 and Thinking Machines Lab's Inkling 2 Small achieve between 9.3x and 11.4x higher throughput over baseline using the same hardware. More importantly, Fujitsu claims the technology can be applied to any open-weight transformer-based model, with comparable accuracy demonstrated in its evaluations. With that said, PHOTON is still in its infancy. Fujitsu says that it is working with customers on proof-of-concept trials involving both PHOTON and its LLM orchestrator, which routes requests to different LLMs based on the task. Fujitsu unveiled PHOTON alongside a new enterprise-focused LLM based on the tech. Kozuchi PHOTON 35B A3B was built from scratch to use the architecture. And as its name suggests, it's a small-to-medium-sized model with 35 billion total parameters, three billion of which are activated for each token generated. If Fujitsu is to be believed, the model delivers performance on par with Google's Gemma 4 26B A4B across a suite of 26 benchmarks. Unfortunately for anyone interested in taking it for a spin, the model, like the PHOTON architecture it's based on, is still in the PoC phase. ®",
-   "date_published": "2026-12-07T20:45:29+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=257169&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7643306269",
-   "_first_seen": "2026-12-07T21:30:04+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7643306f6d": {
-   "title": "New York Times übernimmt Letterboxd für 330 Millionen US-Dollar",
-   "url": "https://www.heise.de/news/New-York-Times-uebernimmt-Letterboxd-fuer-330-Millionen-US-Dollar-11552302.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/New-York-Times-uebernimmt-Letterboxd-fuer-330-Millionen-US-Dollar-11552302.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/3/5/3/Nytimes_hq-e9fcca1578fcc1ab.jpeg\" alt=\"HQ der New York Times\"></a></p><p>Die New York Times baut ihr Lifestyle-Angebot weiter aus und übernimmt die Film-Plattform Letterboxd. Die soll eigenständig und weiter kostenlos bleiben.</p>",
-   "date_published": "2026-12-07T20:45:00+00:00",
-   "authors": [
-    {
-     "name": "Andreas Knobloch"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7643306f6d",
-   "_first_seen": "2026-12-07T21:30:04+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764331e7ae": {
-   "title": "LG Energy Solution cyberattack disrupts global production",
-   "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/07/LG.jpg\" alt=\"LG.jpg\"></p>LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]",
-   "date_published": "2026-12-07T20:31:18+00:00",
-   "authors": [
-    {
-     "name": "Bill Toulas"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764331e7ae",
    "_first_seen": "2026-12-07T21:30:04+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e76434d6136": {
@@ -12639,6 +12557,21 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76405bba3a",
    "_first_seen": "2026-12-12T19:49:08+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76405db182": {
+   "title": "Großbritannien: Atomenergiebehörde meldet Hackerangriff",
+   "url": "https://www.spiegel.de/netzwelt/netzpolitik/grossbritannien-atomenergiebehoerde-meldet-hackerangriff-a-4fe06459-5a4a-4b0a-bbdd-4f13a6ce8c37#ref=rss",
+   "content_html": "In einer britischen Kernforschungseinrichtung ist es zu einem IT-Vorfall gekommen. Die Störung hält angeblich weiter an. Die Betriebsstätten sollen jedoch sicher sein, heißt es.",
+   "date_published": "2026-12-12T20:24:02+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/1f035c83-70d4-45c5-8094-3acc23db1412_w520_r2.08_fpx54.56_fpy50.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76405db182",
+   "_first_seen": "2026-12-12T20:57:58+00:00"
   }
  }
 }
