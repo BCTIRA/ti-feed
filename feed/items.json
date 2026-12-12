@@ -1,135 +1,12 @@
 {
- "updated": "2026-12-12T08:45:35+00:00",
+ "updated": "2026-12-12T10:17:38+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-11T12:30:22+00:00",
-  "newest": "2026-12-12T08:37:49+00:00",
-  "new_items": 4
+  "oldest": "2026-12-11T13:21:22+00:00",
+  "newest": "2026-12-12T10:17:18+00:00",
+  "new_items": 10
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e764ce88c5d": {
-   "title": "heise+ | Law as Code: Wie das Recht maschinenlesbar werden soll",
-   "url": "https://www.heise.de/hintergrund/Law-as-Code-Wie-das-Recht-maschinenlesbar-werden-soll-11534091.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Law-as-Code-Wie-das-Recht-maschinenlesbar-werden-soll-11534091.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/6/1/3/4/cwo.LawasCode-2038940329-uwei_ONLINE-d2634ed5b2398015.jpeg\" alt=\"\"></a></p><p>Bund und Länder wollen dem Law-as-Code-Ansatz mit der Rulemapping-Methode zum Durchbruch verhelfen. Ein Pilottest in Thüringen zeigt: Das wird schwierig.</p>",
-   "date_published": "2026-12-07T09:41:44+00:00",
-   "authors": [
-    {
-     "name": "Christian Wölbert"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764ce88c5d",
-   "_first_seen": "2026-12-07T09:43:50+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764ce93f57": {
-   "title": "Claude and chums' math-mangling antics will change, not kill encryption and mathematics itself",
-   "url": "https://www.theregister.com/columnists/2026/12/07/claude-and-chums-math-mangling-antics-will-change-not-kill-encryption-and-mathematics-itself/5314563",
-   "content_html": "As usual, Douglas Adams got it right 50 years ago in The Hitch-Hiker's Guide To The Galaxy, where the philosopher Majikthise protests the activation of Deep Thought, the supercomputer intended to calculate the Answer to the Ultimate Question of Life, the Universe, and Everything, fearing it will put philosophers out of work. \"I mean,\" he grumbled. \"What's the use of our sitting up half the night arguing that there may or may not be a God if this machine only goes and gives you his bleeding phone number the next morning?\" Welcome to being a mathematician in the year of our AI 2026. There is an urgent and apprehensive discussion going on within the math tribe. What problems do you spend your 50-year career on if AI can crack out proofs of hard problem solutions in the time it takes an intern to learn how to spell Lobachevsky? What do you even teach math graduates? There are plenty of reasons for the laity to pay close attention to this debate, not least because it prophesies the future of all professions. If even math, with its cadre of the most off-the-scale intellects on Earth, is vulnerable, resistance is futile. More immediately, this business of hard problems being nothing to the churning megabrains has direct and worrying consequences. At the time of writing the details are unclear, but something has been issued from the frontier labs that has scared the holy bejeezus out of numerous tech companies and not a few security agencies. It's something to do with online encryption, and organizations must move to post-quantum encryption as soon as they can. Encryption is the textbook case of a hard problem, being based on one-way functions that trivially create keys but are too computationally intensive to be used in reverse to reveal them. You can multiply very large prime numbers together to create another even larger number, but there's no reverse process except working through the options. Quantum computing (QC) can theoretically use physics to factor out the primes, so even though QC still does nothing useful, a whole new set of QC-proof cryptographic techniques have been evolved in the off-chance that one day they might. You can even create your own uncrackable encrypted messages by using a couple of dice, a pencil and a notebook to create a one-time pad. (The safe transfer of keys is left as an exercise for the reader.) Now, rumors have it, AI has found a way to bypass the number theory that stops conventional computers from factorizing large numbers. The more febrile say that they can actually do this quickly enough to blow the doors off internet secrecy overnight. The more sensible say it's more likely that a theoretical possibility has been uncovered, and it's not actually useful enough yet to be a danger right now. There are many nuances here, for example the new direction isn't just about factorization but is attacking more fundamental problems, such as P ≠ NP. P ≠ NP is the conjecture that there are two classes of problems, those that can be solved in polynomial time and those that cannot. That boils down to whether the time to solve a problem is set by a power of the size of the problem, a polynomial, or the exponential of that size, non-polynomial time. Modern encryption, famously, is NP, so if you make the size of the space you have to search big enough, the universe goes dark before you get there. The trouble is, nobody's proved any of this. If AI disproves it, the rules change in ways that can't be predicted. You don't need to do any such thing to outdate modern cryptography, as anyone at any time could come up with clever algorithms that push stuff considered NP into P. Perhaps that has happened for one or more current standards, instead of a wholesale freeform of number theory. That seems likely, given that post-QC cryptography is being pushed as the solution by those who know. Math hasn't been crumpled up like a used tissue. Whatever happens, the mathematicians are feeling the ground shift under their feet. There are plenty of reasons for the rest of us not to worry too much about the details. Cryptography standards get outdated all the time, sometimes predictably as when Moore's Law had a date in destiny to upend the old DES standard. If we have new machines that can upend accepted number theory, then those same machines can help us find new safe places in the new landscape. It could even be that some of our unproved problems get the thumbs-up. It's not even as if cryptography is the one thing keeping us safe. AI would be far more useful for security if it could find ways to force organizations to pay off technical debt, take patches seriously, and run proper security audits on their infrastructure. The next big breach will not be because 2048-bit RSA has been compromised. AI shows plenty of signs that it will reveal new territory in mathematics, even though we can't map that territory yet. New territories come with new dangers and new discoveries. Mathematics now accepts as barely remarkable new work produced by humans in conjunction with AI, much more so than machine-produced proofs that defy human analysis and teach us nothing. There is every chance that mathematics after the development of modern AI will be as marvelously different as astronomy became after the invention of the telescope. Not that the transition wasn't a bit bumpy, especially if you yelled \"Hey, look at this! You'll never guess what I've just seen\" to a passing 16th century cardinal. Not all red hats are open. In the end, it was Deep Thought itself that talked Majikthise around, pointing out that it was going to take some time to find The Answer, so philosophers could get on the talk show gravy train for life by just arguing amongst themselves what The Answer might be. Still works for columnists. As someone somewhere wrote in large, friendly letters: Don't Panic. ®",
-   "date_published": "2026-12-07T09:36:05+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5314566&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764ce93f57",
-   "_first_seen": "2026-12-07T09:43:50+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764ce9c3aa": {
-   "title": "Lücken in Azure, OpenEMR, PingIDM, TeamCity und Veeam attackiert",
-   "url": "https://www.heise.de/news/Luecken-in-Azure-OpenEMR-PingIDM-TeamCity-und-Veeam-attackiert-11551162.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Luecken-in-Azure-OpenEMR-PingIDM-TeamCity-und-Veeam-attackiert-11551162.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/7/6/9/shutterstock_680078968-630ceadbe35732f6.jpeg\" alt=\"Bildschirm mit Code und einem Fenster mit der Aufschrift Exploiting Vulnerability\"></a></p><p>Cyberangriffe auf zahlreiche Produkte laufen. Admins mit Azure, OpenEMR, PingIDM, TeamCity und Veeam müssen reagieren.</p>",
-   "date_published": "2026-12-07T09:32:04+00:00",
-   "authors": [
-    {
-     "name": "Dirk Knop"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764ce9c3aa",
-   "_first_seen": "2026-12-07T09:43:50+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764cea934b": {
-   "title": "Cyberangriffe auf US-Behörden: Verwendetes KI-Tool führt nach China",
-   "url": "https://www.golem.de/news/cyberangriffe-auf-us-behoerden-verwendetes-ki-tool-fuehrt-nach-china-2612-216070.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216070-612587-612585_rc.jpg\" width=\"416\" height=\"234\" alt=\"216070-612587-612585_rc.jpg\">Der Einsatz eines agentischen Pentesting-Werkzeugs bei den Cyberangriffen auf US‑Behörden deutet eine Verbindung der Hacker nach China an. (<a href=\"https://www.golem.de/specials/ki/\">KI</a>, <a href=\"https://www.golem.de/specials/sicherheitsluecke/\">Sicherheitslücke</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216070&amp;page=1&amp;ts=1796635322\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-07T09:25:32+00:00",
-   "authors": [
-    {
-     "name": "Mike Faust"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764cea934b",
-   "_first_seen": "2026-12-07T09:43:50+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764ceb0931": {
-   "title": "heise-Angebot: secIT 2027: „Pay or Pray – Live-Verhandlung mit einer Ransomware-Gang“",
-   "url": "https://www.heise.de/news/secIT-2027-Pay-or-Pray-Live-Verhandlung-mit-einer-Ransomware-Gang-11549174.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/secIT-2027-Pay-or-Pray-Live-Verhandlung-mit-einer-Ransomware-Gang-11549174.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/7/6/3/secit27_ho_ticker_1920x1080-25c4a7a94c79c79c.jpeg\" alt=\"\"></a></p><p>Das Programm der IT-Security-Konferenzmesse secIT 2027 ist größtenteils online. Redaktionell ausgewählte Inhalte helfen etwa gegen Attacken von KI-Agenten.</p>",
-   "date_published": "2026-12-07T09:21:52+00:00",
-   "authors": [
-    {
-     "name": "Dennis Schirrmacher"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764ceb0931",
-   "_first_seen": "2026-12-07T09:43:50+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764cd473ef": {
-   "title": "NSA: US-Geheimdienst erwägt strenge Regeln für KI-Firmen, die an Verschlüsselung forschen",
-   "url": "https://www.spiegel.de/netzwelt/netzpolitik/nsa-us-geheimdienst-erwaegt-strenge-regeln-fuer-ki-firmen-die-an-verschluesselung-forschen-a-9402bdd7-d8f6-4098-b4c3-6e309802fcb8#ref=rss",
-   "content_html": "Durch Fortschritte bei KI gelten einige kryptografische Verfahren als angezählt. Doch wie damit umgehen? Die NSA greift offenbar bereits aktiv in die Arbeit von KI-Firmen ein und will noch mehr Kontrolle.",
-   "date_published": "2026-12-07T09:10:08+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://cdn.prod.www.spiegel.de/images/99bd0960-4a5e-4bda-88d2-7f315e447695_w520_r2.08_fpx65.33_fpy50.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764cd473ef",
-   "_first_seen": "2026-12-07T09:43:50+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764cd4df81": {
-   "title": "Power isn't enough — the shift to AI inference means enterprises need to focus on maximum efficiency",
-   "url": "https://www.theregister.com/on-prem/2026/12/07/sponsored-power-isnt-enough-the-shift-to-ai-inference-means-enterprises-need-to-focus-on-maximum-efficiency/5314579",
-   "content_html": "For the last two years, the enterprise AI conversation has been dominated by one obsession: how many GPUs can you squeeze into a rack? It was an era defined by brute-force training and the frantic search for accelerator capacity. But that era was also relatively short-lived. That's all changing as the nature and location of AI workloads shifts. Today, inference is replacing training as the most common workload. McKinsey believes that it will become the dominant AI datacenter workload by 2030, accounting for more than half of all AI compute. Inference is less power intensive than the training workloads which led to the creation of the LLMs developed by AI frontier labs. That shift still impacts AI budgets. Inference models running continuously draw power for every query. Their cost arrives every month as an operating expense rather than a single capital event. So, when Gartner projects 55 percent of AI-optimized Infrastructure-as-a-Service spending as inference-based this year, FinOps folks should sit up and take notice. Running a single training job costs you dearly if your infrastructure isn't working at its best, but at least that cost ends with the training run. Inference loads never switch off, which means that every wasted watt is a constant cost that keeps eating into your bottom line, soaking up resources that could be directed towards innovation. Conversely, every efficiency gain you make is a cost saving that compounds for as long as the service runs. With this in mind, AI deployment and operations teams should ask themselves two questions. First, where is the always-on work running? And second, what silicon is it running on? Increasingly, the answer to the first question is \"on hardware that we control\". According to Fujitsu, more organizations are now prioritizing the repatriation of AI infrastructure to maintain control over their data stack and avoid the unpredictable costs of public cloud egress. Power, cooling, density, cost — and sovereignty It's more than budgets that determine how much AI capacity gets built these days. Upstream constraints play an important part as datacenters contend with other factors like EVs for power. The International Energy Agency (IEA) expects installed datacenter capacity in Europe to spike by about 70 percent on 2024 levels by 2030. The datacenter industry would like it to be more than that, with a projected growth of 130 percent based on the analysis of project pipelines, but there's only so much grid to go around. Delays and constraints are holding deployments back. The problems facing AI deployment teams aren't just about energy availability. They're also about red tape. Under the EU's Delegated Regulation 2024/1364, datacenters with at least 500 kilowatts of installed IT power must report their key performance indicators to a European database. Beyond that, in September the EU proposed a common rating scheme for datacenter energy use. So, for AI teams, parsimony - the quest to do more with less - is the order of the day. Why the CPU is back in the enterprise datacenter How do companies slash their energy costs? It starts with an eyebrow-raising proposal: avoid relying so heavily on GPU farms. GPUs are still great for training and fine-tuning jobs. Inference involving large models still belongs squarely on the accelerator. But according to Fujitsu, inference on small and medium-sized models of up  to around 70 billion parameters can do quite well on CPU servers alone. We've seen silicon vendors agree. Arm, for example, points to Arcee.ai running a 32 billion parameter model on an Arm CPU. What makes this possible is the move to agentic AI. This tends to involve smaller models (the agent you use to classify customer query emails needn't be a frontier model). Red Hat has explored the parts of an agent that never touch an accelerator. These include tool dispatch, code execution, and input/output control, along with the agent's own loop control. Small and medium models on CPUs alone, GPUs for the rest That 70 billion parameter ceiling for CPU-only LLM inference leaves plenty of room for maneuver. Aside from highly specific sub-10 billion parameter models designed for very narrow tasks, there are also some extremely capable models that don't even reach half that number of parameters. For example, Alibaba's Qwen3.8-27B is getting rave reviews online for reasoning tasks including coding. According to Fujitsu's own measurements, OpenAI's gpt-oss-20B delivers 307 tokens per second at batch size two (two requests processed at once) on the Fujitsu MONAKA Server's CPUs alone, while Gemma 4 31B reaches 55.2 tokens per second. If customers do need models over 70 billion parameters, then they can still add GPUs via PCIe Gen 6, while the CPUs take over RAG, orchestration, and pre-processing. The important thing for customers here is that they can deploy inference services without waiting on a GPU procurement cycle and the supply constraints that come with it. Inside the Fujitsu MONAKA Server  This efficiency, measured as useful performance per watt rather than raw performance alone, is a primary target for the Fujitsu MONAKA Server, which Fujitsu's hardware subsidiary Fsas Technologies sells in Europe. The server is built around FUJITSU-MONAKA, Fujitsu's Arm-based CPU. Unlike many Arm-based CPUs which integrate Arm's reference cores, Fujitsu developed its own Armv9 core microarchitecture for these chips. That came from its work on the K computer, the supercomputer it developed with RIKEN on its own SPARC chips, and its successor Fugaku, Fujitsu's first foray into Arm territory. The idea behind using its supercomputer heritage is to make these CPUs very fast. Agentic AI might be workable on CPUs, but only if they are high-performance chips. So, Fujitsu made some performance-minded decisions when designing this microarchitecture. It stacks 2nm core dies on top of 5nm SRAM dies that hold the last-level cache, alongside a separate I/O die. That shortens the paths between cores and cache, which raises bandwidth and lowers latency. It also has a high core count – up to 144 cores per socket, fed by 12 channels of DDR5 at up to 8,800 MT/s and clocked at up to 3.8 GHz, which Fujitsu says is the highest clock frequency among Arm CPUs. Fujitsu also focused on energy consumption with these chips. Its proprietary ultra-low-voltage technology lets the processor run stably at lower voltages. Fujitsu estimates 30 percent less voltage leads to 50 percent less power consumption. By Fujitsu's estimation, that delivers power savings comparable to a process generation beyond 2nm. The logic within the chip core itself also lends itself to efficient AI computing. The CPU accelerates AI inference with two 256-bit units per Core, of Arm's Scalable Vector Extension (SVE2), which processes many low-precision numbers with a single instruction. AI algorithms need to work on lots of numbers at once because they deal with groups of neural weights. They produce results by multiplying incoming numbers against those weights using billions of multiply-add steps. A scalar instruction handles one pair of numbers at a time. A vector instruction applies the same multiply-add to a whole row of numbers at once. SVE2 is the second version of Arm's scalable vector extension, which enables the same software to run on chips regardless of how wide their vector hardware is. Matrix math takes this even further by doing whole blocks of those rows-times-columns multiply-add calculations at once. Innovations like these come from the supercomputing world, which is why basing these chips on the K computer design principles is so important for these chips. The gains go beyond the silicon. More inference throughput per server means fewer servers for the same processing volume, which cuts the power needed for compute and cooling, and frees up rack space. Air cooling in the datacenter you already have But the challenge facing AI teams isn't just about compute power. They'",
-   "date_published": "2026-12-07T09:06:50+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5314592&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764cd4df81",
-   "_first_seen": "2026-12-07T09:43:50+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764cd51636": {
-   "title": "Cloudsysteme attackiert: Cyberangriff legt gesamte Batterieproduktion von LG lahm",
-   "url": "https://www.golem.de/news/cloudsysteme-attackiert-cyberangriff-legt-gesamte-batterieproduktion-von-lg-lahm-2612-216069.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216069-612582-612580_rc.jpg\" width=\"416\" height=\"234\" alt=\"216069-612582-612580_rc.jpg\">Bei LG Energy Solution stehen nach einem Cyberangriff weltweit alle Produktionsstätten still. Auch andere Zweige der LG-Gruppe sind betroffen. (<a href=\"https://www.golem.de/specials/security/\">Security</a>, <a href=\"https://www.golem.de/specials/lg-electronics/\">LG</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216069&amp;page=1&amp;ts=1796633942\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-07T09:05:11+00:00",
-   "authors": [
-    {
-     "name": "Marc Stöckel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764cd51636",
-   "_first_seen": "2026-12-07T09:43:50+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764cd654dd": {
-   "title": "Counter-Terrorists win: So sieht Counter-Strike 1.6 in AutoCAD aus",
-   "url": "https://www.golem.de/news/counter-terrorists-win-so-sieht-counter-strike-1-6-in-autocad-aus-2612-216068.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216068-612576-612574_rc.jpg\" width=\"416\" height=\"234\" alt=\"216068-612576-612574_rc.jpg\">Eine Runde de_dust2 in der Mittagspause? Mit AutoCAD-CS muss die Software dafür nicht einmal geschlossen werden. (<a href=\"https://www.golem.de/specials/cad/\">CAD</a>, <a href=\"https://www.golem.de/specials/server/\">Server</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216068&amp;page=1&amp;ts=1796633342\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-07T08:54:50+00:00",
-   "authors": [
-    {
-     "name": "Oliver Nickel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764cd654dd",
-   "_first_seen": "2026-12-07T09:43:50+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e764ce71882": {
    "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
    "url": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
@@ -234,97 +111,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764ce3c0d6",
-   "_first_seen": "2026-12-07T10:56:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764cec2715": {
-   "title": "Kein Prime-Abo erforderlich: Erste Staffel von Fallout kostenlos bei Amazon",
-   "url": "https://www.golem.de/news/kein-prime-abo-erforderlich-erste-staffel-von-fallout-kostenlos-bei-amazon-2612-216073.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216073-612600-612598_rc.jpg\" width=\"416\" height=\"234\" alt=\"216073-612600-612598_rc.jpg\">Wer die zweite Staffel von Fallout im Abo anschauen möchte, muss für Prime Video zahlen. Ohne Werbung wird es allerdings teurer. (<a href=\"https://www.golem.de/specials/fallout/\">Fallout</a>, <a href=\"https://www.golem.de/specials/amazon/\">Amazon</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216073&amp;page=1&amp;ts=1796638021\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-07T10:16:09+00:00",
-   "authors": [
-    {
-     "name": "Ingo Pakalski"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764cec2715",
-   "_first_seen": "2026-12-07T10:56:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764ced025d": {
-   "title": "HPE: Intelligenter Storage soll Tokenverbrauch um bis zu 88 Prozent senken",
-   "url": "https://www.heise.de/news/HPE-Intelligenter-Storage-soll-Tokenverbrauch-um-bis-zu-88-Prozent-senken-11551372.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/HPE-Intelligenter-Storage-soll-Tokenverbrauch-um-bis-zu-88-Prozent-senken-11551372.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/8/7/6/Alletra-Storage-MP-X10000-video-screenshot-16-9-93544730d2eb42d7.jpeg\" alt=\"Ansicht der Vorderseite eines Servers mit mehreren Festplatteneinschüben\"></a></p><p>Neue Funktionen zur Datenbereitstellung, hybridem Model-Routing und einer funktionalen Entkopplung von CPU- und GPU-Ressourcen sollen KI-Kosten reduzieren.</p>",
-   "date_published": "2026-12-07T10:09:36+00:00",
-   "authors": [
-    {
-     "name": "Harald Weiss"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764ced025d",
-   "_first_seen": "2026-12-07T10:56:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764ced025c": {
-   "title": "KI-Brillen: Meta kooperiert mit deutschem Blindenverband",
-   "url": "https://www.heise.de/news/KI-Brillen-Meta-kooperiert-mit-deutschem-Blindverband-11549987.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/KI-Brillen-Meta-kooperiert-mit-deutschem-Blindverband-11549987.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/1/7/5/shutterstock_2397215569-7b8dcf5e6fb89ba5.jpeg\" alt=\"Nahaufnahme einer schwarzen Ray-Ban-Meta-Smart-Brille mit integrierter Kamera im Brillenrahmen und verspiegelten Gläsern auf einem Holztisch.\"></a></p><p>Der Deutsche Blinden- und Sehbehindertenverband will gemeinsam mit Meta den praktischen Nutzen von KI-Brillen untersuchen.</p>",
-   "date_published": "2026-12-07T10:09:36+00:00",
-   "authors": [
-    {
-     "name": "Tomislav  Bezmalinović"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764ced025c",
-   "_first_seen": "2026-12-07T10:56:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764ceea4fc": {
-   "title": "Game Informer: Ebay stoppt Auktion für Spielemagazin-Archiv bei 100 Millionen US-Dollar",
-   "url": "https://www.golem.de/news/game-informer-ebay-stoppt-auktion-fuer-spielemagazin-archiv-bei-100-millionen-us-dollar-2612-216072.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216072-612596-612594_rc.jpg\" width=\"416\" height=\"234\" alt=\"216072-612596-612594_rc.jpg\">Gamestop wollte mehr als 14.000 Spiele, Konsolen und Sammlerstücke von Game Informer versteigern. (<a href=\"https://www.golem.de/specials/gamestop/\">Gamestop</a>, <a href=\"https://www.golem.de/specials/ebay/\">eBay</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216072&amp;page=1&amp;ts=1796637002\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-07T09:57:07+00:00",
-   "authors": [
-    {
-     "name": "Peter Steinlechner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764ceea4fc",
-   "_first_seen": "2026-12-07T10:56:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764cefb47c": {
-   "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
-   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/07/Microsoft-Azure.jpg\" alt=\"Microsoft-Azure.jpg\"></p>The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
-   "date_published": "2026-12-07T09:48:32+00:00",
-   "authors": [
-    {
-     "name": "Sergiu Gatlan"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764cefb47c",
-   "_first_seen": "2026-12-07T10:56:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764cefef97": {
-   "title": "Anzeige: eufy SoloCam S340 Solar-Außenkamera ohne Abo für unter 110 Euro bei Amazon",
-   "url": "https://www.golem.de/news/anzeige-eufy-solocam-s340-solar-aussenkamera-ohne-abo-fuer-unter-110-euro-bei-amazon-2612-216071.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216071-612591-612589_rc.jpg\" width=\"416\" height=\"234\" alt=\"216071-612591-612589_rc.jpg\">Die eufy SoloCam S340 mit Dual-Kamera und 8-fachem Zoom ist jetzt fast wieder auf dem Allzeit-Bestpreis. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>, <a href=\"https://www.golem.de/specials/smarthome/\">Smart Home</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216071&amp;page=1&amp;ts=1796636702\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-07T09:46:38+00:00",
-   "authors": [
-    {
-     "name": "Boris Connemann"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764cefef97",
-   "_first_seen": "2026-12-07T10:56:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764ce8064c": {
-   "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
-   "url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/12/encryption-cryptography.jpeg\" alt=\"encryption-cryptography.jpeg\"></p><p>Anthropic and OpenAI say AI models uncovered flaws in the math behind existing cryptography as browser makers prepare to drop P-256.</p> \n<p>The post <a href=\"https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/\">OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-07T09:45:55+00:00",
-   "authors": [
-    {
-     "name": "Eduard Kovacs"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764ce8064c",
    "_first_seen": "2026-12-07T10:56:31+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e764cf83f12": {
@@ -13948,6 +13734,136 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764006c4e4",
    "_first_seen": "2026-12-12T08:45:35+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764014c86d": {
+   "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+   "url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2024/03/GitHub.jpeg\" alt=\"GitHub.jpeg\"></p><p>The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year.</p> \n<p>The post <a href=\"https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/\">AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-12T10:17:18+00:00",
+   "authors": [
+    {
+     "name": "Ionut Arghire"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764014c86d",
+   "_first_seen": "2026-12-12T10:17:38+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764016add6": {
+   "title": "GPT-6.3 Astra: OpenAI wirbt vor allem mit niedrigeren Kosten pro Aufgabe",
+   "url": "https://www.heise.de/news/GPT-6-3-Astra-OpenAI-wirbt-vor-allem-mit-niedrigeren-Kosten-pro-Aufgabe-11558434.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/GPT-6-3-Astra-OpenAI-wirbt-vor-allem-mit-niedrigeren-Kosten-pro-Aufgabe-11558434.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/4/7/0/astra_ausschnitt-34f34a03acfc29f7.png\" alt=\"Der Schriftzug Astra unter einem Sternenhimmel\"></a></p><p>OpenAIs neues Spitzenmodell soll bei Terminal-Bench vorn liegen und pro Aufgabe deutlich weniger kosten. Externe Zahlen relativieren den Kostenvorteil.</p>",
+   "date_published": "2026-12-12T09:55:53+00:00",
+   "authors": [
+    {
+     "name": "Dr. Volker Zota"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764016add6",
+   "_first_seen": "2026-12-12T10:17:38+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7640179776": {
+   "title": "Asteroid Institute findet rund 6200 Asteroiden-Kandidaten in Rubin-Daten",
+   "url": "https://www.heise.de/news/Asteroid-Institute-findet-rund-6200-Asteroiden-Kandidaten-in-Rubin-Daten-11558416.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Asteroid-Institute-findet-rund-6200-Asteroiden-Kandidaten-in-Rubin-Daten-11558416.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/4/6/1/shutterstock_1786074368-1835cc0e725108f1.jpeg\" alt=\"Ein Asteroid fliegt im Weltraum auf einen Planeten zu.\"></a></p><p>Die Software THOR hat in Aufnahmen des Rubin Observatory rund 6200 mögliche neue Objekte im Sonnensystem aufgespürt – zusätzlich zu bisherigen Funden.</p>",
+   "date_published": "2026-12-12T09:44:55+00:00",
+   "authors": [
+    {
+     "name": "Dr. Volker Zota"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7640179776",
+   "_first_seen": "2026-12-12T10:17:38+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7640179924": {
+   "title": "Jubiläum: Apple soll neue Luxusklasse oberhalb der Pro-iPhones planen",
+   "url": "https://www.golem.de/news/jubilaeum-apple-soll-neue-luxusklasse-oberhalb-der-pro-iphones-planen-2612-216309.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216309-613718-613716_rc.jpg\" width=\"416\" height=\"234\" alt=\"216309-613718-613716_rc.jpg\">Wer das tollste iPhone möchte, muss 2027 wohl noch mehr Geld ausgeben: Apple soll zwei besonders aufwendige Jubiläumsmodelle planen. (<a href=\"https://www.golem.de/specials/iphone/\">iPhone</a>, <a href=\"https://www.golem.de/specials/smartphone/\">Smartphone</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216309&amp;page=1&amp;ts=1797068582\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-12T09:44:49+00:00",
+   "authors": [
+    {
+     "name": "Peter Steinlechner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7640179924",
+   "_first_seen": "2026-12-12T10:17:38+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7640179921": {
+   "title": "Anzeige: Govee smarte RGBIC-Deckenleuchte mit Alexa und App unter 50 Euro bei Amazon",
+   "url": "https://www.golem.de/news/anzeige-govee-smarte-rgbic-deckenleuchte-mit-alexa-und-app-unter-50-euro-bei-amazon-2612-216286.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216286-613601-613599_rc.jpg\" width=\"416\" height=\"234\" alt=\"216286-613601-613599_rc.jpg\">Die Govee Deckenleuchte kombiniert weißes Hauptlicht mit einem farbigen RGBIC-Ring und reagiert auf App, Matter und Sprachbefehle. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>, <a href=\"https://www.golem.de/specials/smarthome/\">Smart Home</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216286&amp;page=1&amp;ts=1797068401\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-12T09:44:49+00:00",
+   "authors": [
+    {
+     "name": "Boris Connemann"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7640179921",
+   "_first_seen": "2026-12-12T10:17:38+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7640119bd8": {
+   "title": "Ungeplantes Windows-Update und Update-Probleme",
+   "url": "https://www.heise.de/news/Ungeplantes-Windows-Update-und-Update-Probleme-11558454.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Ungeplantes-Windows-Update-und-Update-Probleme-11558454.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/4/8/0/Windows_Updates-Neustart_erforderlich-1bd049c452cea021.jpeg\" alt=\"Windows-Update-Einstellungen auf einem Bildschirm mit dem Hinweis zum Neustart.\"></a></p><p>Microsoft verteilt ein weiteres ungeplantes Windows-Update. Die Patchday-Updates können zudem Probleme machen.</p>",
+   "date_published": "2026-12-12T09:23:12+00:00",
+   "authors": [
+    {
+     "name": "Dirk Knop"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7640119bd8",
+   "_first_seen": "2026-12-12T10:17:38+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7640119bcb": {
+   "title": "Getty verliert, Banana schichtet, Roman staunt – Fotonews der Woche 50/26",
+   "url": "https://www.heise.de/news/Getty-verliert-Banana-schichtet-Roman-staunt-Fotonews-der-Woche-50-26-11557935.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Getty-verliert-Banana-schichtet-Roman-staunt-Fotonews-der-Woche-50-26-11557935.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/2/1/9/generated-image-1__1_-38936c286277f6ba.jpeg\" alt=\"Eine Waage, auf deren einer Seite klassische Gemälde und auf der anderen Seite digitale Lichtmuster liegen.\"></a></p><p>Getty scheitert in London erneut an Stability AI, Nano Banana 3 lernt Ebenen, Canon wehrt KI-Vorwürfe ab – und NASAs Roman liefert erste Gigapixel.</p>",
+   "date_published": "2026-12-12T09:23:12+00:00",
+   "authors": [
+    {
+     "name": "Thomas Hoffmann"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7640119bcb",
+   "_first_seen": "2026-12-12T10:17:38+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7640119bc3": {
+   "title": "heise-Angebot: iX-Workshop: Agentic Engineering statt Vibe Coding",
+   "url": "https://www.heise.de/news/iX-Workshop-Agentic-Engineering-statt-Vibe-Coding-11546853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/iX-Workshop-Agentic-Engineering-statt-Vibe-Coding-11546853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/5/8/8/Agentic-Engineering_ticker_1920x1080-d379baca2fdd87e9.png\" alt=\"Roboterarm setzt Bausteine mit Codezeilen darauf zu einer Mauer zusammen; rechts davon eine Lupe, in der sich Code spiegelt\"></a></p><p>Üben Sie praxisnah, wie Sie Coding-Agenten in einem professionellen Workflow steuern und von der Anforderung bis zur fertigen Anwendung führen.</p>",
+   "date_published": "2026-12-12T09:23:12+00:00",
+   "authors": [
+    {
+     "name": "Ilona Krause"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7640119bc3",
+   "_first_seen": "2026-12-12T10:17:38+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76401312ea": {
+   "title": "(g+) Agentic Coding: Erst Rausch, dann Rechnung",
+   "url": "https://www.golem.de/news/agentic-coding-erst-rausch-dann-rechnung-2612-216289.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216289-613611-613609_rc.jpg\" width=\"416\" height=\"234\" alt=\"216289-613611-613609_rc.jpg\">20 Kundenprojekte, Agenten in jeder Pipeline: Die Zeit, die beim Schreiben von Code frei wird, taucht beim Prüfen wieder auf. Was von Agentic Coding übrig bleibt, wenn der Lärm aus den Timelines verschwunden ist. Ein Erfahrungsbericht von Rene Koch (<a href=\"https://www.golem.de/specials/softwareentwicklung/\">Softwareentwicklung</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216289&amp;page=1&amp;ts=1797066001\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-12T09:06:05+00:00",
+   "authors": [
+    {
+     "name": "Rene Koch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76401312ea",
+   "_first_seen": "2026-12-12T10:17:38+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76401cbee8": {
+   "title": "RCH-155 im Defense Radar: Wie der Drohnenkrieg die Artillerie verändert",
+   "url": "https://www.golem.de/news/rch-155-im-defense-radar-wie-der-drohnenkrieg-die-artillerie-veraendert-2612-216300.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216300-613675-613673_rc.jpg\" width=\"416\" height=\"234\" alt=\"216300-613675-613673_rc.jpg\">Die Bundeswehr führt eine neue Radhaubitze ein, die bereits in der Ukraine eingesetzt wird. Auch unbemannte Varianten sind denkbar, wie wir in unserem Youtube-Format Defense Radar erklären. (<a href=\"https://www.golem.de/specials/militaer/\">Militär</a>, <a href=\"https://www.golem.de/specials/politik-recht/\">Politik</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216300&amp;page=1&amp;ts=1797064502\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-12T08:46:10+00:00",
+   "authors": [
+    {
+     "name": "Golem"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76401cbee8",
+   "_first_seen": "2026-12-12T10:17:38+00:00"
   }
  }
 }
