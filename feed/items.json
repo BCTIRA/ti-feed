@@ -1,227 +1,12 @@
 {
- "updated": "2026-12-12T14:44:46+00:00",
+ "updated": "2026-12-12T15:59:24+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-11T14:31:23+00:00",
-  "newest": "2026-12-12T14:32:12+00:00",
-  "new_items": 6
+  "oldest": "2026-12-11T15:12:14+00:00",
+  "newest": "2026-12-12T15:57:53+00:00",
+  "new_items": 7
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7643187a3e": {
-   "title": "Patentstreit um Displaylink: Vino-Entwickler droht Synaptics-Patente anzufechten",
-   "url": "https://www.golem.de/news/patentstreit-um-displaylink-vino-entwickler-droht-synaptics-patente-anzufechten-2612-216098.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216098-612720-612718_rc.jpg\" width=\"416\" height=\"234\" alt=\"216098-612720-612718_rc.jpg\">Nach rechtlichen Drohungen gegen seinen quelloffenen Linux-Treiber fordert der Entwickler Mike Lothian Synaptics zu einer Verzichtserklärung auf. (<a href=\"https://www.golem.de/specials/open-source/\">Open Source</a>, <a href=\"https://www.golem.de/specials/treiber/\">Treiber</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216098&amp;page=1&amp;ts=1796657761\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-07T15:37:41+00:00",
-   "authors": [
-    {
-     "name": "Mike Faust"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7643187a3e",
-   "_first_seen": "2026-12-07T15:39:52+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7643193cb0": {
-   "title": "Google doubles API prices for Gemini coding models",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004",
-   "content_html": "Google has doubled API prices for Gemini 4 Carbon and Argon as introductory discounts expire, adding to developers' concerns about the cost of AI-assisted coding. The Chocolate Factory's API pricing page now lists Standard-tier rates for both models at $4 per million input tokens, up from $2, and $20 per million output tokens, up from $10. Cached input costs have also doubled, from $0.10 to $0.20 per million tokens. Gemini 3.8 Flash users face the same doubling on January 1, 2027, when its introductory discount expires. Input rates rise from $0.75 to $1.50 per million tokens, while output rates increase from $3.75 to $7.50. Argon users also face a change of model. From December 15, Google will automatically redirect API requests to Carbon at Carbon's rates. Alan Lui, who publishes software pricing comparisons at alanslui.com, said: \"Most of the AI price changes we logged this year were cuts. A doubling on the same model is a different signal: what you pay to run AI is now a budget line that can move against you. A team spending £1,000 a month on Gemini 4 Carbon pays about £2,000 a month from 1 December for exactly the same work, unless it switches model or caches more. \"It matters more as agents arrive. Everyone will have agents working on their behalf, and every task an agent runs is billed in tokens. When an agent spends money, the user should hold the ultimate control, and that means knowing what a price change does to the bill before it lands.\" A Google spokesperson said: \"These updates reflect the scheduled end of temporary 50 percent introductory discounts announced at launch, moving to published standard rates rather than unannounced price hikes. Our context caching discounts remain in place, and we continue to offer Gemini models across price and performance tiers.\" In October, just two weeks after launching Gemini 4 Argon, Google announced Gemini 4 Carbon, claiming it represented the company's strongest model to date, particularly in terms of cybersecurity and long-running tasks. Koray Kavukcuoglu, SVP at Google DeepMind and chief AI architect at Google, said at the time: \"On internal benchmarks, Carbon achieves more than 2x uplift in success rate for generating secure code over Argon.\" In June, Gartner slammed AI vendors' lack of transparency, saying developers are facing sharply increased costs from coding agents. Since the main AI coding agent vendors have shifted from seat-based licensing to consumption-based pricing, developer teams have faced highly variable cost structures, it said. Gartner warned that, in some regions, daily coding-agent costs could exceed an engineer's pay. ®",
-   "date_published": "2026-12-07T15:32:16+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=248218&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7643193cb0",
-   "_first_seen": "2026-12-07T15:39:52+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76431a03d7": {
-   "title": "Anzeige: Kabellose Tastatur und Maus von Logitech im Set jetzt bei Amazon deutlich günstiger",
-   "url": "https://www.golem.de/news/anzeige-kabellose-tastatur-und-maus-von-logitech-im-set-jetzt-bei-amazon-deutlich-guenstiger-2612-216096.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216096-612708-612706_rc.jpg\" width=\"416\" height=\"234\" alt=\"216096-612708-612706_rc.jpg\">Das Tastatur-Maus-Set Logitech MK950 wechselt per Tastendruck zwischen drei Geräten und ist bei Amazon günstiger. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216096&amp;page=1&amp;ts=1796656621\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-07T15:26:46+00:00",
-   "authors": [
-    {
-     "name": "Boris Connemann"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76431a03d7",
-   "_first_seen": "2026-12-07T15:39:52+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76431b5f16": {
-   "title": "Künstliche Intelligenz: Metas KI-Assistent Muse in Deutschland gestartet",
-   "url": "https://www.golem.de/news/kuenstliche-intelligenz-metas-ki-assistent-muse-in-deutschland-gestartet-2612-216095.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216095-612698-612696_rc.jpg\" width=\"416\" height=\"234\" alt=\"216095-612698-612696_rc.jpg\">Muse kann Reisen buchen, Einkäufe erledigen und E-Mails verschicken. Zum Start sind unter anderem Sixt und Media Markt Saturn angebunden. (<a href=\"https://www.golem.de/specials/ki/\">KI</a>, <a href=\"https://www.golem.de/specials/datenschutz/\">Datenschutz</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216095&amp;page=1&amp;ts=1796656261\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-07T15:16:54+00:00",
-   "authors": [
-    {
-     "name": "Peter Steinlechner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76431b5f16",
-   "_first_seen": "2026-12-07T15:39:52+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76431b7289": {
-   "title": "Blaupunkt DAB’n’Play 550 im Test: DAB+-Adapter erlaubt auch verdeckte Montage",
-   "url": "https://www.heise.de/bestenlisten/testbericht/blaupunkt-dabnplay-550-im-test-dab-adapter-erlaubt-auch-verdeckte-montage/e8lswvp?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p>Kabelsalat ade: Blaupunkts DAB’n’Play 550 versteckt die Technik im Handschuhfach. Wer will, baut sie aufwendig hinter das Radio. Lohnt sich der teure Adapter?</p>",
-   "date_published": "2026-12-07T15:16:26+00:00",
-   "authors": [
-    {
-     "name": "heise online"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76431b7289",
-   "_first_seen": "2026-12-07T15:39:52+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7643041b34": {
-   "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
-   "url": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/posts/2026/12/07/gaming-consoles.jpg\" alt=\"gaming-consoles.jpg\"></p>Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem surrounding the game's launch and how compromised gaming PCs can expose corporate credentials and sessions. [...]",
-   "date_published": "2026-12-07T15:11:54+00:00",
-   "authors": [
-    {
-     "name": "Sponsored by Flare"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7643041b34",
-   "_first_seen": "2026-12-07T15:39:52+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7643042b5e": {
-   "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
-   "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
-   "content_html": "Attackers using AI only have to change one thing to beat a single-stage detection. \n \nAn AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion, move low and slow, or distribute activity across alerts that nobody has time to review. Detection needs to account for how these behaviors relate, across",
-   "date_published": "2026-12-07T15:11:29+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh0PyV8CzHCdsTgltTbFWUYy01XEdrjljyPdYeJQG8BVv2ZnEBkn85mWzNSj3eOiq0drLMAa7mn_saamUunocuEqTAhtDZJf8T1MTDHz2XRno3WZDXUk4n7QiMU3fKb8Sseuimm9sPIEw0nT1Qpidicy0zBCjuNb0Z90PESxgXpal7WLoqehyajexZsQps/s1600/core.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7643042b5e",
-   "_first_seen": "2026-12-07T15:39:52+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7643042b43": {
-   "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-   "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
-   "content_html": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. \n \nThe vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maximum severity. \n \n\"Successful exploitation could allow an attacker to execute code on affected devices over a network.",
-   "date_published": "2026-12-07T15:11:29+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnxxdw3ZtRqpIRCrSVNM6Gq89hr9N6HlKne8Us2UtrXW3tdLr3QvloJ6LRWFztfSa8P-asVjvVnGHUcjASK9QVridSGldTi5i6zITIEG0IzRU3kmUmSAdzFXauqi_RYWN1zpxko2cMb7o2302fbSHeJp7SCV_mpDZqo2nU3gqBzSwakvHcR_ya2_zgzdKN/s1600/teamviewer.png"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7643042b43",
-   "_first_seen": "2026-12-07T15:39:52+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764305918e": {
-   "title": "DoorDash hack allegedly exposed 274 million email addresses",
-   "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/07/doordash.jpg\" alt=\"doordash.jpg\"></p>Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...]",
-   "date_published": "2026-12-07T15:01:31+00:00",
-   "authors": [
-    {
-     "name": "Bill Toulas"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764305918e",
-   "_first_seen": "2026-12-07T15:39:52+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764305a5f3": {
-   "title": "DoorDash data breach leaks over 273M customers’ addresses",
-   "url": "https://databreaches.net/2026/12/07/doordash-data-breach-leaks-over-273m-customers-addresses/",
-   "content_html": "Zack Whittaker reports: A cyberattack and data theft at food delivery service DoorDash has affected more than 273 million customers, according to breach notification service Have I Been Pwned. The service, run by security researcher Troy Hunt, obtained a copy of the stolen data from a November breach. The leaked data includes customer names, email...",
-   "date_published": "2026-12-07T15:01:03+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764305a5f3",
-   "_first_seen": "2026-12-07T15:39:52+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7643064547": {
-   "title": "Anzeige: Ninja Double Stack XL Heißluftfritteuse für unter 170 Euro",
-   "url": "https://www.golem.de/news/anzeige-ninja-double-stack-xl-heissluftfritteuse-fuer-unter-170-euro-2612-216094.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216094-612693-612691_rc.jpg\" width=\"416\" height=\"234\" alt=\"216094-612693-612691_rc.jpg\">Zwei Garkörbe übereinander statt nebeneinander: Ninjas Double Stack XL spart Stellfläche und ist bei Amazon knapp 80 Euro günstiger gegenüber dem Durchschnittspreis. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>, <a href=\"https://www.golem.de/specials/amazon/\">Amazon</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216094&amp;page=1&amp;ts=1796655002\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-07T14:56:59+00:00",
-   "authors": [
-    {
-     "name": "Erik Körner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7643064547",
-   "_first_seen": "2026-12-07T15:39:52+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76430734fc": {
-   "title": "HashiCorp's keys to the kingdom allegedly nicked in GitHub raid",
-   "url": "https://www.theregister.com/security/2026/12/07/hashicorps-keys-to-the-kingdom-allegedly-nicked-in-github-raid/5314969",
-   "content_html": "Security researchers are urging Terraform and Vault users to put software upgrades on ice after attackers allegedly made off with the credentials IBM-owned HashiCorp uses to sign and distribute its releases. Researchers at security shop Aikido claimed on Monday that two HashiCorp bot accounts were used on December 5 to push malicious code to a dozen GitHub repositories belonging to the infrastructure software biz. Among the apparent targets were secrets used by HashiCorp's continuous integration and continuous delivery (CI/CD) systems, including production release keys and credentials for Signore, its software signing service. The researchers found evidence of credential theft from at least six repositories, including those for Vault, Packer, HashiCorp's developer portal, and the Terraform providers for Amazon Web Services, Google Cloud, and Microsoft Azure. \"We have found no malicious code on a default branch, a release branch, in a release or in a production deploy of the developer site,\" said Oliver Smith, security researcher at Aikido. It's unclear how the crooks got their hands on the two bot accounts, but they used them to set up GitHub Actions workflows that stole credentials under the guise of routine jobs, such as checking documentation. Some of the stolen secrets were even exposed in publicly accessible GitHub job logs. While GitHub automatically masks secret values in logs, the attackers got around this by encoding the values before printing them. Not everything went the attackers' way, Aikido says. GitHub's security mechanisms held up some of the suspicious jobs, while attempts to access HashiCorp's internal CI Vault instance were unsuccessful. The bigger worry for HashiCorp customers is what the crooks could do with the credentials they've already bagged. Alongside the signing credentials, the researchers reckon the attackers obtained tokens used to publish build artifacts and push provider releases to the Terraform Registry. They also apparently nabbed a Vercel API token that could let them meddle with the download links and installation instructions on HashiCorp's developer website. Terraform verifies signatures when installing providers, but that offers little reassurance if someone other than HashiCorp can sign them. Aikido recommends sticking with known-good versions and suspending upgrades to affected projects until HashiCorp confirms the exposed credentials have been rotated and the compromise remediated. It also advises checking installation commands from HashiCorp's website against another source. It's not the first time this year that HashiCorp customers have had cause to pay closer attention to software signatures. In September, the company rotated the GPG signing keys for all its Linux packages, leaving engineers to identify and re-sign packages signed with the old key. The Register has asked HashiCorp to confirm the extent of the compromise, whether it has revoked the stolen credentials, and whether customers can safely install new software releases. We've yet to hear back. ®",
-   "date_published": "2026-12-07T14:50:07+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=1681829&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76430734fc",
-   "_first_seen": "2026-12-07T15:39:52+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7643079696": {
-   "title": "Greece takes tax portal offline amid investigation into cyberattack",
-   "url": "https://therecord.media/greece-tax-portal-myaade-disruption",
-   "content_html": "Greece’s online tax portal, myAADE, was temporarily taken offline for nearly three hours on Saturday. Officials have so far found no evidence that citizens’ personal data was leaked.",
-   "date_published": "2026-12-07T14:47:17+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/greek_flag_getty_images_unsplash_cef2851571.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7643079696",
-   "_first_seen": "2026-12-07T15:39:52+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764307b4bf": {
-   "title": "IT Thinks!: In diesem Spiel bauen wir einen Grafikchip",
-   "url": "https://www.golem.de/news/it-thinks-in-diesem-spiel-bauen-wir-einen-grafikchip-2612-216093.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216093-612688-612686_rc.jpg\" width=\"416\" height=\"234\" alt=\"216093-612688-612686_rc.jpg\">Vom Logikgatter und Segmentzähler führt das Game IT Thinks! bis zu einer GPU-Simulation. Dabei werden Komponenten gebaut und programmiert. (<a href=\"https://www.golem.de/specials/games/\">Spiele</a>, <a href=\"https://www.golem.de/specials/grafikhardware/\">Grafikkarten</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216093&amp;page=1&amp;ts=1796654582\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-07T14:46:22+00:00",
-   "authors": [
-    {
-     "name": "Oliver Nickel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764307b4bf",
-   "_first_seen": "2026-12-07T15:39:52+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764307baf4": {
-   "title": "Raptor Lake Next: Spezifikationen Intels neuer alter DDR4-Prozessoren",
-   "url": "https://www.heise.de/news/Raptor-Lake-Next-Spezifikationen-Intels-neuer-alter-DDR4-Prozessoren-11551987.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Raptor-Lake-Next-Spezifikationen-Intels-neuer-alter-DDR4-Prozessoren-11551987.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/1/9/0/Core_i9-13900K_ausschnitt-a7954a84558082e6.jpeg\" alt=\"Nahaufnahme einer CPU in einem Sockel auf einem Mainboard\"></a></p><p>Der Core 7 2700 führt offenbar Intels Neu-Neuauflage von Raptor Lake an. Zusammen mit DDR4-RAM sollen günstige PC-Preise möglich sein.</p>",
-   "date_published": "2026-12-07T14:46:15+00:00",
-   "authors": [
-    {
-     "name": "Mark Mantel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764307baf4",
-   "_first_seen": "2026-12-07T15:39:52+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7643178374": {
    "title": "heise+ | Interview: Ubuntu-Chef erklärt das Comeback von Ubuntu Core Desktop",
    "url": "https://www.heise.de/hintergrund/Interview-Ubuntu-Chef-erklaert-das-Comeback-von-Ubuntu-Core-Desktop-11538295.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
@@ -350,19 +135,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764313ff94",
-   "_first_seen": "2026-12-07T16:41:24+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76431f0606": {
-   "title": "Metas KI-Agent Muse startet in Deutschland",
-   "url": "https://www.heise.de/news/Metas-KI-Agent-Muse-startet-in-Deutschland-11551949.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Metas-KI-Agent-Muse-startet-in-Deutschland-11551949.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/1/7/0/shutterstock_2848616525-ee5220e7bcdfa4c2.jpeg\" alt=\"Die bildliche Darstellung des Agenten &quot;Muse&quot;: Ein niedliches Maskottchen, das an ein Teletubby erinnert.\"></a></p><p>Metas persönlicher KI-Agent Muse arbeitet Aufgaben selbstständig ab und ist ab sofort in Deutschland verfügbar.</p>",
-   "date_published": "2026-12-07T15:48:09+00:00",
-   "authors": [
-    {
-     "name": "Carolin Riethmüller"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76431f0606",
    "_first_seen": "2026-12-07T16:41:24+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e76432e2a9f": {
@@ -13206,6 +12978,97 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764024b392",
    "_first_seen": "2026-12-12T14:44:46+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7640358847": {
+   "title": "Court of Appeals for the Ninth Circuit Lowers the Article III Hurdle for Certain Data-Breach Plaintiffs, but Defenses Remain",
+   "url": "https://databreaches.net/2026/12/12/court-of-appeals-for-the-ninth-circuit-lowers-the-article-iii-hurdle-for-certain-data-breach-plaintiffs-but-defenses-remain/",
+   "content_html": "Jack Altura, Tyler Bridegan, CIPP , CIPM, and Scott Hyman of Womble Bond Dickinson write: This is the fourth article in a series discussing how repeated compromises of personal information and dark-web evidence affect standing, traceability, damages, and class certification in data-breach litigation. The prior three articles are available here: Using the Dark Web to...",
+   "date_published": "2026-12-12T15:57:53+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7640358847",
+   "_first_seen": "2026-12-12T15:59:24+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764030a26f": {
+   "title": "Principal Financial Group’s Attack-Related Outage Has Blocked Customer Access for Nine Days",
+   "url": "https://databreaches.net/2026/12/12/principal-financial-groups-attack-related-outage-has-blocked-customer-access-for-nine-days/",
+   "content_html": "Jasmine Li, Gina Heeb, and Miriam Gottfried report: A system outage at one of the nation’s largest 401(k) providers entered its ninth day Friday, leaving customers locked out of accounts and adding to the raft of technology gaffes hitting the financial system. Principal Financial Group said it identified suspicious activity on its systems Dec. 2....",
+   "date_published": "2026-12-12T15:26:14+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764030a26f",
+   "_first_seen": "2026-12-12T15:59:24+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764030a989": {
+   "title": "OpenWRT streicht Support-Zeiträume zusammen",
+   "url": "https://www.heise.de/news/OpenWRT-streicht-Support-Zeitraeume-zusammen-11558534.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/OpenWRT-streicht-Support-Zeitraeume-zusammen-11558534.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/5/2/0/2026-03-09-OpenWrt-25.12.0-AUfmacher-064f8902fa0690f1.png\" alt=\"OpenWrt-Willkommensbildschirm mit ASCII-Art und Versionsinformationen\"></a></p><p>Künftig wird nur noch die aktuellste Version gepflegt. Das Team nennt die Gründe.</p>",
+   "date_published": "2026-12-12T15:25:59+00:00",
+   "authors": [
+    {
+     "name": "Niklas Engelking"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764030a989",
+   "_first_seen": "2026-12-12T15:59:24+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764030aaa4": {
+   "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/11/robot-tetris.jpg\" alt=\"robot-tetris.jpg\"></p>AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
+   "date_published": "2026-12-12T15:25:55+00:00",
+   "authors": [
+    {
+     "name": "Bill Toulas"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764030aaa4",
+   "_first_seen": "2026-12-12T15:59:24+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764031ab81": {
+   "title": "Xtool O1 Omni Printer im Test: UV-Drucker sind „the next big thing“",
+   "url": "https://www.heise.de/bestenlisten/testbericht/xtool-o1-omni-printer-im-test-uv-drucker-sind-the-next-big-thing/pd5d51k?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p>Keramik, Magnete, Leinwand oder Metall: UV-Drucker bedrucken fast alles – und das richtig gut. Der Xtool O1 Omni Printer zeigt im Test, was alles geht.</p>",
+   "date_published": "2026-12-12T15:15:30+00:00",
+   "authors": [
+    {
+     "name": "heise online"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764031ab81",
+   "_first_seen": "2026-12-12T15:59:24+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764031ab7e": {
+   "title": "Kundendaten von Ryanair und anderen Airlines entwendet",
+   "url": "https://www.heise.de/news/Datenabfluss-bei-Zahlungsdienstleister-von-Ryanair-11558540.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Datenabfluss-bei-Zahlungsdienstleister-von-Ryanair-11558540.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/5/2/3/shutterstock_2450236703-6a257de8c6e2056b.jpeg\" alt=\"Eine Absperrung im Wartebereich eines Flughafens trägt eine Ryanair-Aufschrift.\"></a></p><p>Über den Dienstleister Apexx konnten Unbekannte Daten von über 500.000 Personen bei zwei Airlines abgreifen.</p>",
+   "date_published": "2026-12-12T15:15:30+00:00",
+   "authors": [
+    {
+     "name": "Nico Ernst"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764031ab7e",
+   "_first_seen": "2026-12-12T15:59:24+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76403330b4": {
+   "title": "USA: Lieferdrohnen-Lärm lässt Anwohner auf die Barrikaden gehen",
+   "url": "https://www.golem.de/news/usa-lieferdrohnen-laerm-laesst-anwohner-auf-die-barrikaden-gehen-2612-216318.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216318-613767-613765_rc.jpg\" width=\"416\" height=\"234\" alt=\"216318-613767-613765_rc.jpg\">Mit dem Ausbau von Lieferdrohnen steigen in den USA die Lärmbeschwerden. Sensoren deuten auf häufige Flüge entlang fester Routen hin. (<a href=\"https://www.golem.de/specials/drohne/\">Drohne</a>, <a href=\"https://www.golem.de/specials/amazon/\">Amazon</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216318&amp;page=1&amp;ts=1797087482\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-12T15:00:30+00:00",
+   "authors": [
+    {
+     "name": "Andreas Donath"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76403330b4",
+   "_first_seen": "2026-12-12T15:59:24+00:00"
   }
  }
 }
