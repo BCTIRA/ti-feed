@@ -1,118 +1,12 @@
 {
- "updated": "2026-12-12T10:17:38+00:00",
+ "updated": "2026-12-12T11:38:20+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-11T13:21:22+00:00",
-  "newest": "2026-12-12T10:17:18+00:00",
-  "new_items": 10
+  "oldest": "2026-12-11T13:56:35+00:00",
+  "newest": "2026-12-12T11:37:31+00:00",
+  "new_items": 7
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e764ce71882": {
-   "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
-   "url": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
-   "content_html": "<p>The flaws allow attackers to elevate their privileges and execute arbitrary scripts on the IDM server.</p> \n<p>The post <a href=\"https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/\">Critical PingIDM Vulnerabilities Exploited in Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-07T10:54:38+00:00",
-   "authors": [
-    {
-     "name": "Ionut Arghire"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764ce71882",
-   "_first_seen": "2026-12-07T10:56:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764ce78c8f": {
-   "title": "iPhone Duo: Reparatur bei „Crackgate“ kann dauern",
-   "url": "https://www.heise.de/news/iPhone-Duo-Reparatur-bei-Crackgate-kann-dauern-11549539.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/iPhone-Duo-Reparatur-bei-Crackgate-kann-dauern-11549539.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/9/4/8/Duo_Netflix-png-be2e117602c7cb86.png\" alt=\"Innendisplay des iPhone Duo\"></a></p><p>Das iPhone Duo ist über einen Monat auf dem Markt. Die meisten Kunden sind zufrieden, doch bei Displayproblemen heißt es: Warten. Apple repariert oft selbst.</p>",
-   "date_published": "2026-12-07T10:51:06+00:00",
-   "authors": [
-    {
-     "name": "Ben Schwan"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764ce78c8f",
-   "_first_seen": "2026-12-07T10:56:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764ce78c81": {
-   "title": "OpenEuroLLM veröffentlicht erstes offenes KI-Sprachmodell",
-   "url": "https://www.heise.de/news/Europaeische-KI-OpenEuroLLM-legt-erstes-Sprachmodell-offen-11550209.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Europaeische-KI-OpenEuroLLM-legt-erstes-Sprachmodell-offen-11550209.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/2/8/7/shutterstock_2297801869-89e81070e093d0c3.jpeg\" alt=\"Smartphone projiziert eine leuchtende Struktur in Form eines Gehirns und der Buchstaben AI.\"></a></p><p>Das europäische KI-Projekt OpenEuroLLM veröffentlicht sein erstes Sprachmodell Prelude 9B und legt auch dessen Trainingsprozess offen.</p>",
-   "date_published": "2026-12-07T10:51:06+00:00",
-   "authors": [
-    {
-     "name": "Alexander Preczek"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764ce78c81",
-   "_first_seen": "2026-12-07T10:56:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764ce017d4": {
-   "title": "Anzeige: Echo Show 15 mit Fire TV und Alexa+ zum Tiefpreis bei Amazon",
-   "url": "https://www.golem.de/news/anzeige-echo-show-15-mit-fire-tv-und-alexa-zum-tiefpreis-bei-amazon-2612-216078.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216078-612613-612611_rc.jpg\" width=\"416\" height=\"234\" alt=\"216078-612613-612611_rc.jpg\">Das Smart Display Echo Show 15 mit Fire TV und Alexa+ für Unterhaltung und Smart-Home-Steuerung ist bei Amazon stark reduziert. (<a href=\"https://www.golem.de/specials/echo-show/\">Echo Show</a>, <a href=\"https://www.golem.de/specials/amazon/\">Amazon</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216078&amp;page=1&amp;ts=1796640242\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-07T10:47:12+00:00",
-   "authors": [
-    {
-     "name": "Antje Lüth"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764ce017d4",
-   "_first_seen": "2026-12-07T10:56:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764ce16f77": {
-   "title": "DOSB: Sportvereine sollen bei E-Sport-Angeboten auf Shooter verzichten",
-   "url": "https://www.golem.de/news/dosb-sportvereine-sollen-bei-e-sport-angeboten-auf-shooter-verzichten-2612-216075.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216075-612609-612607_rc.jpg\" width=\"416\" height=\"234\" alt=\"216075-612609-612607_rc.jpg\">Der Deutsche Olympische Sportbund rät Vereinen von Shootern ab. Der Game-Verband kritisiert die Haltung des DOSB. (<a href=\"https://www.golem.de/specials/e-sport/\">E-Sport</a>, <a href=\"https://www.golem.de/specials/jugendschutz/\">Jugendschutz</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216075&amp;page=1&amp;ts=1796639702\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-07T10:36:57+00:00",
-   "authors": [
-    {
-     "name": "Peter Steinlechner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764ce16f77",
-   "_first_seen": "2026-12-07T10:56:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764ce2c631": {
-   "title": "Microsoft warnt: Kritische Exchange-Lücke wird aktiv ausgenutzt",
-   "url": "https://www.golem.de/news/microsoft-warnt-kritische-exchange-luecke-wird-aktiv-ausgenutzt-2612-216076.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216076-612604-612602_rc.jpg\" width=\"416\" height=\"234\" alt=\"216076-612604-612602_rc.jpg\"> Über die Lücke lassen sich etwa E-Mails aus fremden Postfächern abgreifen oder verschicken. Exchange 2016 und 2019 bleiben dauerhaft angreifbar. (<a href=\"https://www.golem.de/specials/sicherheitsluecke/\">Sicherheitslücke</a>, <a href=\"https://www.golem.de/specials/microsoft/\">Microsoft</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216076&amp;page=1&amp;ts=1796638922\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-07T10:26:54+00:00",
-   "authors": [
-    {
-     "name": "Marc Stöckel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764ce2c631",
-   "_first_seen": "2026-12-07T10:56:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764ce34e3c": {
-   "title": "Behold a Blue Screen of Bus Stop",
-   "url": "https://www.theregister.com/offbeat/2026/12/07/behold-a-blue-screen-of-bus-stop/5314713",
-   "content_html": "Being a bus driver is a tough job. You have to watch out for oblivious pedestrians, drivers who won't let you pull out, and now Windows telling the world you unloaded without canceling pending operations. Wait. What? Spotted by eagle-eyed Register reader Ian McCallion in the Hampshire town of Romsey, the display is either telling waiting passengers the bus driver is an impatient soul, or Windows is having a bit of a moment. It's a classic Windows Blue Screen of Death, which certainly makes a change from a tedious list of public transport vehicles due at the stop. There is a Windows bugcheck message, DRIVER_UNLOADED_WITHOUT_CANCELLING_PENDING_OPERATIONS (0xCE), which indicates that the driver (probably not the meatbag behind the wheel) failed to clean up after itself. Helpfully, the blue screen points to hardlock.sys, a legacy software licensing driver rather than a bus driver barring the door to keep the night's drunks off the vehicle. Ian told us: \"'The driver unloaded without cancelling pending operations' sounds as though Windows is blaming a bus driver for ordering everyone off the bus part way through the journey.\" Microsoft is not above blaming somebody – anybody – else when Windows has a whoopsie. Still, the operating system could show more resilience than jelly nailed to the ceiling when a driver soils itself. The version of Windows running behind the scenes looks a few years past its prime, too. Unfortunately, the screen isn't tall enough to show a fix. After the words \"follow these steps:\" there's only the bezel and the fresh Hampshire air. It does invite suggestions, though, and we're surprised nobody has stuck a Post-It note beneath it that says \"Use Linux instead\" or something equally helpful. Less technically minded passengers might be confused by this message and regard the next bus driver with suspicion. Nobody wants someone unloading prematurely on a bus, do they? ®",
-   "date_published": "2026-12-07T10:22:51+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5314717&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764ce34e3c",
-   "_first_seen": "2026-12-07T10:56:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764ce3c0d6": {
-   "title": "Europäische KI: OpenEuroLLM legt erstes Sprachmodell offen",
-   "url": "https://www.heise.de/news/Europaeische-KI-OpenEuroLLM-legt-erstes-Sprachmodell-offen-11550209.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Europaeische-KI-OpenEuroLLM-legt-erstes-Sprachmodell-offen-11550209.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/2/8/7/shutterstock_2297801869-89e81070e093d0c3.jpeg\" alt=\"Smartphone projiziert eine leuchtende Struktur in Form eines Gehirns und der Buchstaben AI.\"></a></p><p>Das europäische KI-Projekt OpenEuroLLM veröffentlicht sein erstes Sprachmodell Prelude 9B und legt auch dessen Trainingsprozess offen.</p>",
-   "date_published": "2026-12-07T10:19:20+00:00",
-   "authors": [
-    {
-     "name": "Alexander Preczek"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764ce3c0d6",
-   "_first_seen": "2026-12-07T10:56:31+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e764cf83f12": {
    "title": "Remember that week when the sky was falling because encryption was almost broken, only except it wasn't at all?",
    "url": "https://www.theregister.com/security/2026/12/07/remember-that-week-when-the-sky-was-falling-because-encryption-was-almost-broken-only-except-it-wasnt-at-all/5314769",
@@ -126,203 +20,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764cf83f12",
-   "_first_seen": "2026-12-07T11:52:32+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764cf94845": {
-   "title": "Sadisten-Netzwerk: \"White Tiger\" zu Haftstrafe wegen Mordes verurteilt",
-   "url": "https://www.golem.de/news/sadisten-netzwerk-white-tiger-zu-haftstrafe-wegen-mordes-verurteilt-2612-216083.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216083-612650-612648_rc.jpg\" width=\"416\" height=\"234\" alt=\"216083-612650-612648_rc.jpg\">Shariar J. hat nach Auffassung des Hamburger Landgerichts einen Jugendlichen ermordet. Er soll Kopf eines sadistischen Online-Netzwerks gewesen sein. (<a href=\"https://www.golem.de/specials/cybercrime/\">Cybercrime</a>, <a href=\"https://www.golem.de/specials/politik-recht/\">Politik</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216083&amp;page=1&amp;ts=1796643361\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-07T11:37:29+00:00",
-   "authors": [
-    {
-     "name": "Tobias Költzsch"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764cf94845",
-   "_first_seen": "2026-12-07T11:52:32+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764cf94843": {
-   "title": "Anzeige: Echo-Lautsprecher gibt es erneut zum Black-Friday-Tiefstpreis",
-   "url": "https://www.golem.de/news/anzeige-echo-lautsprecher-gibt-es-erneut-zum-black-friday-tiefstpreis-2612-216082.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216082-612646-612644_rc.jpg\" width=\"416\" height=\"234\" alt=\"216082-612646-612644_rc.jpg\">Die meisten aktuellen Echo-Lautsprecher gibt es wieder zum Amazon-Tiefstpreis. Alle neuen Echo-Lautsprecher bieten den Zugriff auf die neue KI-Version Alexa+. (<a href=\"https://www.golem.de/specials/amazon-echo-dot/\">Echo Dot</a>, <a href=\"https://www.golem.de/specials/amazon/\">Amazon</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216082&amp;page=1&amp;ts=1796643121\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-07T11:37:29+00:00",
-   "authors": [
-    {
-     "name": "Ingo Pakalski"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764cf94843",
-   "_first_seen": "2026-12-07T11:52:32+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764cf9483e": {
-   "title": "Werbung bleibt erlaubt: Youtube streicht Tantiemen für KI-generierte Musik",
-   "url": "https://www.golem.de/news/werbung-bleibt-erlaubt-youtube-streicht-tantiemen-fuer-ki-generierte-musik-2612-216080.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216080-612627-612625_rc.jpg\" width=\"416\" height=\"234\" alt=\"216080-612627-612625_rc.jpg\">Sollte sich ein KI-Titel in der Zukunft als Erfolg erweisen, behält sich Youtube eine erneute Änderung der Tantiemenregeln vor. (<a href=\"https://www.golem.de/specials/ki/\">KI</a>, <a href=\"https://www.golem.de/specials/youtube/\">Youtube</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216080&amp;page=1&amp;ts=1796642882\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-07T11:37:29+00:00",
-   "authors": [
-    {
-     "name": "Mike Faust"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764cf9483e",
-   "_first_seen": "2026-12-07T11:52:32+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764cfae119": {
-   "title": "NRG Energy discloses data breach exposing customer information",
-   "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/07/nrg--energy-headpic.jpg\" alt=\"nrg--energy-headpic.jpg\"></p>Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]",
-   "date_published": "2026-12-07T11:25:37+00:00",
-   "authors": [
-    {
-     "name": "Sergiu Gatlan"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764cfae119",
-   "_first_seen": "2026-12-07T11:52:32+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764cfb6e85": {
-   "title": "Microsoft Exchange: Jetzt handeln! Angreifer nutzen Zero-Day-Lücke",
-   "url": "https://www.heise.de/news/Microsoft-Exchange-Jetzt-handeln-Angreifer-nutzen-Zero-Day-Luecke-11551449.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Microsoft-Exchange-Jetzt-handeln-Angreifer-nutzen-Zero-Day-Luecke-11551449.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/9/1/6/shutterstock_1017657610-d6b29ea9bb494593.jpeg\" alt=\"Ein Gang zwischen Serverracks in einem Rechenzentrum\"></a></p><p>Microsoft meldet als Nikolausgeschenk eine kritische Spoofing-Lücke in Exchange. Angreifer attackieren sie bereits. Ein Update fehlt.</p>",
-   "date_published": "2026-12-07T11:21:16+00:00",
-   "authors": [
-    {
-     "name": "Dirk Knop"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764cfb6e85",
-   "_first_seen": "2026-12-07T11:52:32+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764cfb6e78": {
-   "title": "heise-Angebot: Ethical Hacking für Fortgeschrittene – sich selbst hacken, bevor es andere tun",
-   "url": "https://www.heise.de/news/Ethical-Hacking-fuer-Fortgeschrittene-sich-selbst-hacken-bevor-es-andere-tun-11546779.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Ethical-Hacking-fuer-Fortgeschrittene-sich-selbst-hacken-bevor-es-andere-tun-11546779.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/5/5/1/fortgeschrittenes-ethical-hacking-admins_classroom-banner-ticker-1920x1080px-f552abab5f5fd004.png\" alt=\"\"></a></p><p>In fünf Terminen lernen Admins und IT-Security-Verantwortliche ab dem 16. Februar, ihre eigenen Systeme zu hacken, um sich effektiv vor Angriffen zu schützen.</p>",
-   "date_published": "2026-12-07T11:21:16+00:00",
-   "authors": [
-    {
-     "name": "Christoph Böttcher"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764cfb6e78",
-   "_first_seen": "2026-12-07T11:52:32+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764cfbd8f2": {
-   "title": "Canonical: Vier Konten überschwemmen Snap Store mit über 800 Apps",
-   "url": "https://www.golem.de/news/canonical-vier-konten-ueberschwemmen-snap-store-mit-ueber-800-apps-2612-216074.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216074-612623-612621_rc.jpg\" width=\"416\" height=\"234\" alt=\"216074-612623-612621_rc.jpg\">Eines der Konten hat in nur 24 Stunden über 114 neue Apps in den Snap Store von Canonical gebracht. (<a href=\"https://www.golem.de/specials/ki/\">KI</a>, <a href=\"https://www.golem.de/specials/linux/\">Linux</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216074&amp;page=1&amp;ts=1796641981\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-07T11:18:11+00:00",
-   "authors": [
-    {
-     "name": "Mike Faust"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764cfbd8f2",
-   "_first_seen": "2026-12-07T11:52:32+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764ce45785": {
-   "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
-   "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2025/07/CISA-KEV.jpg\" alt=\"CISA-KEV.jpg\"></p><p>Tracked as CVE-2026-139934, the flaw could allow a remote, unauthorized attacker to perform operations with admin privileges.</p> \n<p>The post <a href=\"https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/\">CISA Adds Exploited Azure API Management Vulnerability to KEV</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-07T11:14:27+00:00",
-   "authors": [
-    {
-     "name": "Ionut Arghire"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764ce45785",
-   "_first_seen": "2026-12-07T11:52:32+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764ce4df75": {
-   "title": "heise+ | 3D-Browser-Tools für Bastler: 3D-Modelle einfach zusammenklicken",
-   "url": "https://www.heise.de/ratgeber/3D-Browser-Tools-fuer-Bastler-3D-Modelle-einfach-zusammenklicken-11531357.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "content_html": "<p><a href=\"https://www.heise.de/ratgeber/3D-Browser-Tools-fuer-Bastler-3D-Modelle-einfach-zusammenklicken-11531357.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/4/7/5/5/Aufmacher__niwe_Kopie-1afe66b94853530a.jpeg\" alt=\",\"></a></p><p>Wir stellen Browser-Tools vor, mit denen man sich individuelle 3D-Modelle zusammenstellen kann – und das ganz ohne CAD-Kenntnisse.</p>",
-   "date_published": "2026-12-07T11:10:46+00:00",
-   "authors": [
-    {
-     "name": "Daniel Schwabe"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764ce4df75",
-   "_first_seen": "2026-12-07T11:52:32+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764ce4df72": {
-   "title": "Artex: KI-Angriffstool für Cyberangreifer hackt sich selbst",
-   "url": "https://www.heise.de/news/Artex-KI-Angriffstool-fuer-Cyberangreifer-hackt-sich-selbst-11551585.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Artex-KI-Angriffstool-fuer-Cyberangreifer-hackt-sich-selbst-11551585.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/9/8/5/shutterstock_2839481119-c4ec6fde56f92761.jpeg\" alt=\"Hände tippen auf einer Laptop-Tastatur, darüber ist ein digitales Schloss eingeblendet\"></a></p><p>Das KI-Tool Artex wird für Angriffe auf Institutionen verantwortlich gemacht. Doch Forscher zeigen: das Tool ist vor Angriffen auf sich selbst nicht gefeit.</p>",
-   "date_published": "2026-12-07T11:10:46+00:00",
-   "authors": [
-    {
-     "name": "Jörn Brien"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764ce4df72",
-   "_first_seen": "2026-12-07T11:52:32+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764ce53f0c": {
-   "title": "Leapmotor B03X im Praxistest: Ein ID.Cross aus China, der VW wehtun dürfte",
-   "url": "https://www.golem.de/news/leapmotor-b03x-im-praxistest-ein-id-cross-aus-china-der-vw-wehtun-duerfte-2612-215981.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/215981-612149-612147_rc.jpg\" width=\"416\" height=\"234\" alt=\"215981-612149-612147_rc.jpg\">Leapmotor bezeichnet den B03X als \"City-SUV\": Der Kleinwagen bietet viel Platz und kostet wesentlich weniger als der ID.Cross - hat aber ein Winterladeproblem. Ein Test von Tobias Költzsch (<a href=\"https://www.golem.de/specials/leapmotor/\">Leapmotor</a>, <a href=\"https://www.golem.de/specials/elektroauto/\">Elektroauto</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=215981&amp;page=1&amp;ts=1796641202\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-07T11:08:00+00:00",
-   "authors": [
-    {
-     "name": "Tobias Költzsch"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764ce53f0c",
-   "_first_seen": "2026-12-07T11:52:32+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764ce56ad4": {
-   "title": "The FBI wants machine-speed defense. Can you trust the machine?",
-   "url": "https://cyberscoop.com/ai-cyber-defense-machine-speed-trust-fbi-countershift/",
-   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2284550595-1.jpg\" alt=\"GettyImages-2284550595-1.jpg\"></p><p>On Nov. 30, the <a href=\"https://cyberscoop.com/fbi-countershift-cyber-campaign-artex-ai/\">FBI launched Countershift</a>, a 90-day campaign helping companies, utilities and local governments prepare for AI-driven attacks. The FBI frames each of its six recommendations as a shift and a countershift. The first shift: “Attackers use automated tools to break into networks faster.” The countershift: defend at machine speed.</p> \n \n \n \n<p>This is a given for security leaders, but most teams aren’t set up to move that fast yet. Teams trying to close the gap by adding people are already hitting limits. Incident response firms are reportedly turning victims away because they’re fully booked. Even a fully staffed team can’t investigate, decide and act in the minutes an AI-driven attack allows.</p> \n \n \n \n<p>Defending at machine speed takes machines. Countershift asks whether you can trust them when they act.</p> \n \n \n \n<p>Speed is necessary, but speed alone isn’t the answer. A defense system has to make two calls quickly. First, is this an attack at all? Then, if it is, what’s the right action? A wrong answer to the first shuts down legitimate work. A wrong answer to the second—taking down a main server when blocking one session would do—costs your business an unnecessary outage.</p> \n \n \n \n<p>We just saw what outages cost at national scale. In one week last month, more than 6 million outage reports were logged across the U.S. as banks, air travel systems and major cloud services went down. Officials found no evidence of an attack in any of them. That’s the point. Downtime hurts the same whether it comes from an attacker, a system failure or your own defense.</p> \n \n \n \n<p>Today’s AI makes more wrong calls than most people assume. When my team ran leading frontier models on thousands of real security alerts, they got the call right between 51% and 72% of the time. These models are impressive, yet they still missed between one-quarter and one-half of the cases. At machine speed, that means many wrong decisions made very quickly.</p> \n \n \n \n<p>Critical decisions are being made without the full picture. After a warning, the FBI tells companies to check that every affected system is protected. But first, you have to know which systems those are. Most companies don’t. Every call gets made on partial information, and more of those calls now fall to machines. That’s why the rules have to be set in advance: when an agent can act on its own, and when it has to wait for a person.</p> \n \n \n \n<h4>Earning the machine’s trust</h4> \n \n \n \n<p>Trust in a machine should be earned the way trust in a new analyst is: through a track record. That means measuring accuracy as seriously as speed. It also means tracking how often each decision, whether made by a person or by AI, turns out to be right. Then give the machine more autonomy only where that record holds up. Small steps that are easy to undo, like blocking one session, can run on their own from day one. Anything you can’t take back waits for a person.</p> \n \n \n \n<p>Countershift runs until March 1. Ninety days is enough time to answer four questions honestly. Which actions are safe to take tonight without waiting for anyone? When a warning lands, how quickly can you tell which of your systems matter? When you cut an attacker off, how do you know they’re out and that nothing else broke? And if your systems had to act tonight without you, do you know how often they’d be right?</p> \n \n \n \n<p>The FBI is asking companies to defend at machine speed. The ones that do it safely will be those whose machines know what they’re defending and have the track record to prove it. Speed matters, but only when the action is right. The goal is the right action, at the right time.</p> \n<p>The post <a href=\"https://cyberscoop.com/ai-cyber-defense-machine-speed-trust-fbi-countershift/\">The FBI wants machine-speed defense. Can you trust the machine?</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
-   "date_published": "2026-12-07T11:06:45+00:00",
-   "authors": [
-    {
-     "name": "Greg Otto"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764ce56ad4",
-   "_first_seen": "2026-12-07T11:52:32+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764ce5ebab": {
-   "title": "Airbus builds a 'Plan B' for the day AI stops being cheap",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/07/airbus-builds-a-plan-b-for-the-day-ai-stops-being-cheap/5314655",
-   "content_html": "AI price inflation is something Airbus is factoring into its disaster recovery blueprint, according to the aerospace designer’s executive vice president of digital.  \"The price that we are currently paying for AI solutions is very low,\" Catherine Jestin told The Register. She said software vendors always try to ratchet up licensing bills when negotiating renewals and suspects \"the same mechanism with the AI providers.\"  Tokenomics, the economics of tokens (the currency of AI), is a major challenge for enterprises. Forrester warned in July that software budgets will expand next year as vendors raise their prices or add usage charges to \"pass on their AI costs.\" Gartner questioned in January whether the all-you-can eat AI buffet will last. Microsoft, OpenAI, Anthropic and GitHub all moved to usage-based billing this year, causing some concern for customers.  Airbus uses Anthropic's Claude for development, Google's Gemini alongside Google Workspace, and is creating 17 agents in various functions of the organization.  To protect itself against what seem like inevitable price rises, Airbus builds risk into every business case, Jestin said.  \"My business case needs to be resilient, even if the price of the AI engine is increasing by five times,\" she said. \"If we don't get there, then we start to be very, very cautious in the development.\" The second safeguard is a fallback. \"If the price of your agent is becoming too high, you need to have a B plan where you can go back to human.\"  Airbus already budgets for staff and contractors. \"Tomorrow we ask the business to say, 'okay, now you will have to budget for your agents, and it will be your decision to balance your workforce between humans internal, humans external, and the agents'.\" Keeping meatbags in the loop also maintains balance and means Airbus is not exposed if the AI goes down or becomes too expensive.  \"We build the disaster recovery plan from day one, which is much easier than to build it retrospectively,\" said Jestin. \"Just [to] make sure that we have this sensitivity analysis from day one to only build AI where it makes sense and not necessarily everywhere. Because we're saying that at some point, the price that we will have to pay for AI agents will be much higher than what we pay today.\"  Rising energy and water costs won’t help, and a combination of both could \"really hurt,\" she added. ®",
-   "date_published": "2026-12-07T11:03:15+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5314659&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764ce5ebab",
-   "_first_seen": "2026-12-07T11:52:32+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764ce636bd": {
-   "title": "Dank KI in Museums-Fledermäusen neue SARS-ähnliche Coronaviren aufgespürt",
-   "url": "https://www.heise.de/news/Dank-KI-in-Museums-Fledermaeusen-neue-SARS-aehnliche-Coronaviren-aufgespuert-11551206.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Dank-KI-in-Museums-Fledermaeusen-neue-SARS-aehnliche-Coronaviren-aufgespuert-11551206.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/7/9/1/shutterstock_2839701579-77bca790e4295108.jpeg\" alt=\"Zahlreiche Fledermäuse fliegen zwischen Bäumen am Himmel.\"></a></p><p>Naturkundemuseen sind ein immenses, weitgehend unangetastetes Archiv, meint eine Forschungsgruppe. Mit KI-Hilfe haben sie darin nach Coronaviren gesucht.</p>",
-   "date_published": "2026-12-07T11:01:13+00:00",
-   "authors": [
-    {
-     "name": "Martin Holland"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764ce636bd",
-   "_first_seen": "2026-12-07T11:52:32+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764ce6b16b": {
-   "title": "US-Geheimdienst: NSA will KI-gestützte Kryptografieforschung einschränken",
-   "url": "https://www.golem.de/news/us-geheimdienst-nsa-will-ki-gestuetzte-kryptografieforschung-einschraenken-2612-216077.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216077-612619-612617_rc.jpg\" width=\"416\" height=\"234\" alt=\"216077-612619-612617_rc.jpg\">KI-Modelle könnten gängige Verschlüsselungsverfahren schneller knacken als erwartet. Das hat auch die Geheimdienste aufgeschreckt. (<a href=\"https://www.golem.de/specials/verschluesselung/\">Verschlüsselung</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216077&amp;page=1&amp;ts=1796640541\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-07T10:57:30+00:00",
-   "authors": [
-    {
-     "name": "Friedhelm Greis"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764ce6b16b",
    "_first_seen": "2026-12-07T11:52:32+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e764cf70e57": {
@@ -13864,6 +13561,120 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76401cbee8",
    "_first_seen": "2026-12-12T10:17:38+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76402d34fe": {
+   "title": "Brasilien führt Digitalsteuer für Big-Tech-Konzerne ein",
+   "url": "https://www.heise.de/news/Brasilien-fuehrt-Digitalsteuer-fuer-Big-Tech-Konzerne-ein-11558492.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Brasilien-fuehrt-Digitalsteuer-fuer-Big-Tech-Konzerne-ein-11558492.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/4/9/9/shutterstock_1843818607-1951f698a28f06df.jpeg\" alt=\"Münzstapel auf einer Tastatur\"></a></p><p>Das Abgeordnetenhaus billigte den Gesetzentwurf: Ab April müssen Big-Tech-Firmen fünf Prozent ihres Umsatzes mit digitalen Diensten in Brasilien abführen.</p>",
+   "date_published": "2026-12-12T11:37:31+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76402d34fe",
+   "_first_seen": "2026-12-12T11:38:20+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76402d8622": {
+   "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+   "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+   "content_html": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. \n \nHCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported unauthorized access to it. The incident page still listed a full outage today, with no date for",
+   "date_published": "2026-12-12T11:34:07+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjIWHRolW6VYP-ASE7_1pX5zTQyBV2aJUtmoYZudzBBODqG1Y9Bk53Z23jiwKmXiP9UN_Ax_Lj6Ip1268nELmrbKNtWurMzW-TDS97NdfVciOVgIMYvqeRBZM7h_WwUT-37iZr1d5Ewozw7zQqvUeGQUTKvfbZwmqPopbnog7m-RzCtJHLFVpQ2K-i-T3Y/s1600/hash-corp.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76402d8622",
+   "_first_seen": "2026-12-12T11:38:20+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76402f6dc0": {
+   "title": "CD Projekt Red: Ich finde Lady Gaga in The Witcher 4 eher gaga als gut",
+   "url": "https://www.golem.de/news/cd-projekt-red-ich-finde-lady-gaga-in-the-witcher-4-eher-gaga-als-gut-2612-216311.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216311-613734-613732_rc.jpg\" width=\"416\" height=\"234\" alt=\"216311-613734-613732_rc.jpg\">Keanu Reeves in Cyberpunk 2077 war eine geniale Besetzung. Lady Gaga in The Witcher 4 wirkt auf mich dagegen wie ein teurer Marketinggag. (<a href=\"https://www.golem.de/specials/the-witcher-4/\">The Witcher 4</a>, <a href=\"https://www.golem.de/specials/rollenspiel/\">Rollenspiel</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216311&amp;page=1&amp;ts=1797073922\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-12T11:13:57+00:00",
+   "authors": [
+    {
+     "name": "Peter Steinlechner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76402f6dc0",
+   "_first_seen": "2026-12-12T11:38:20+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76402b35f8": {
+   "title": "GPT-6.3 Astra: Astra hört zu und denkt länger nach",
+   "url": "https://www.golem.de/news/gpt-6-3-astra-astra-hoert-zu-und-denkt-laenger-nach-2612-216310.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216310-613722-613720_rc.jpg\" width=\"416\" height=\"234\" alt=\"216310-613722-613720_rc.jpg\">OpenAIs neues Modell GPT-6.3 Astra soll Audio und Video besser verstehen und technische Arbeiten erleichtern. (<a href=\"https://www.golem.de/specials/openai/\">OpenAI</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216310&amp;page=1&amp;ts=1797071342\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-12T10:34:47+00:00",
+   "authors": [
+    {
+     "name": "Andreas Donath"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76402b35f8",
+   "_first_seen": "2026-12-12T11:38:20+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76402b3892": {
+   "title": "Quantencomputer: US-Regierung beschränkt Export",
+   "url": "https://www.spiegel.de/netzwelt/netzpolitik/quantencomputer-us-regierung-beschraenkt-export-a-8a224bb9-179e-45cb-a75b-74c4632b39bd#ref=rss",
+   "content_html": "Eine neue Computergeneration könnte bestehende Sicherheitstechniken knacken. Die USA wollen ihren technischen Vorsprung mit neuen Vorschriften sichern.",
+   "date_published": "2026-12-12T10:34:42+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/37e25765-b1ca-4d1a-865d-9b0c99c111d5_w520_r2.08_fpx50.29_fpy50.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76402b3892",
+   "_first_seen": "2026-12-12T11:38:20+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76402b5267": {
+   "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+   "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+   "content_html": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. \n \nOn one server, the first command came about a second after the server compiled the attackers' code, and the searching ran for the next 21 minutes. The company does not say whether any of the",
+   "date_published": "2026-12-12T10:33:36+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAszTB_IqzyfMVgHSOlR9ygU44T0cVQF1FfTxlisII3cdR5HBN9_Z5QY9FpRA5ZWKotKLXSbv4ewWiXE94ImiI6sTtQEfjCRtplDfMU8vNymWidJHN5xhD3lJe_DYQaDfd6i3PWbZNrAWr1AP128T_7aBoQNK8DuKN_MjgfQbsmdqKDlTjNGZc-VDEqGM/s1600/artex-iis.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76402b5267",
+   "_first_seen": "2026-12-12T11:38:20+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76402b5265": {
+   "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+   "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+   "content_html": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. \n \nBecause the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file. \n \nThe company's threat",
+   "date_published": "2026-12-12T10:33:36+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPT7k8yS5OMgvCluVBPZJyngig97R_Z7IQBp7TV4i8pq1LoHTn9Sst6xjhFaZ8lqbCwiy8Ah3qoGB6RgSa-x1-clzr2LQXrRvuyBncnhVIGZ0d7aS0-oGKa3IVGI2zo4astoLdbOk1Zx7yaiwvm0gNmrZ7zG_ufNNT1HyhwNvRzAKBI29Y8UBOmruDiJA/s1600/windows-csharp.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76402b5265",
+   "_first_seen": "2026-12-12T11:38:20+00:00"
   }
  }
 }
