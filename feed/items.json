@@ -1,322 +1,12 @@
 {
- "updated": "2026-12-12T11:38:20+00:00",
+ "updated": "2026-12-12T13:09:31+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-11T13:56:35+00:00",
-  "newest": "2026-12-12T11:37:31+00:00",
-  "new_items": 7
+  "oldest": "2026-12-11T14:20:19+00:00",
+  "newest": "2026-12-12T13:03:46+00:00",
+  "new_items": 5
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e764cf83f12": {
-   "title": "Remember that week when the sky was falling because encryption was almost broken, only except it wasn't at all?",
-   "url": "https://www.theregister.com/security/2026/12/07/remember-that-week-when-the-sky-was-falling-because-encryption-was-almost-broken-only-except-it-wasnt-at-all/5314769",
-   "content_html": "Forgive us if we're feeling a bit like we've been listening to Chicken Little, but once again it seems like we need to dispel rumors that AI is destroying the world. You can listen to the latest episode of The Kettle right here on this page, as well as on Spotify, Apple Music, or YouTube. Those platforms also let you subscribe to The Kettle, so you are always notified when the latest episode goes live. No, the sky is not falling, and yes, encryption still works – but there is a \"but.\" Join Kettle host Brandon Vigliarolo, security editor Jessica Lyons, and senior reporter Tom Claburn, who this week are breaking down why all of us, and our encrypted stuff, are still safe, but why you should still probably get moving on post-quantum cryptography now before AI actually breaks it. What, you didn't think a quantum computer was going to be the thing to destroy cryptography, did you? A lightly edited transcript is included below: Brandon (00:06) Hey folks, welcome to another episode of The Register's Kettle podcast. I'm your host, Reg reporter Brandon Vigliarolo, and oh my gosh, wouldn't you know it? The sky is falling again. This time around, it's the cryptography apocalypse, with everyone freaking out and saying we all need to move to post-quantum crypto ASAP, but not because of quantum computers – it's all AI that's the source of fear now, unsurprisingly. With me to talk about the latest digital world-ending threat that we're facing is Reg cybersecurity editor Jessica Lyons. And our senior reporter Tom Claburn, thanks to you both for coming on. So I wrote a story earlier in the week about what I thought was going to be a one-off warning from the NSA about accelerating PQC adoption. But lo and behold, it turned out to be the start of a whole big hubbub this week. Jess, walk us through a bit about what just happened, because I felt like it was coming out of nowhere relative to the level of drama it's caused. Jessica Lyons (01:06) Right. I think also now in the age of X and social media, that kind of amplifies all of these world-ending crises. But we could go back 30 years, because fears of Q-day and quantum computers breaking cryptography have been around over the last three decades. These fears that eventually there is going to be a quantum computer that is going to break cryptography as we know it—that hasn't happened yet. Every time you talk to someone, they're like, \"Oh, it's ten years out. It's ten years out.\" And that's been going on for thirty years now. So now we have AI. Brandon (01:44) Modern current quantum computers aren't even really a threat to existing cryptographic models, right? Jessica Lyons (01:50) No, they're not. So again, this has been this theoretical threat for a really long time. And then now we have AI, which seems to threaten everything on the internet at any given week. And this week, it's cryptography. So over the weekend, there are these rumors and blog posts, and one of them titled \"Holy Shit, Holy Shit, Holy Shit,\" about groundbreaking mathematical work from the frontier labs, OpenAI and Anthropic. And then there's this really mysterious... well, they are called the Cryptography Incident Review Group. And they had this really ominous teaser on their new web page, and they were talking about a forthcoming statement. So there are these rumors, and then Monday, we start hearing rumors that Anthropic's going to announce something that is going to be this announcement that they've cracked encryption. So that's all swirling, comes to a head on Monday, and it kind of turns out to be a nothingburger, with Anthropic saying that some unreleased models have formulated theoretical papers on lattice cryptography. But it's not a real threat right now. Brandon ...It's basically a new way to break cryptography, but it's slower and more expensive. Jessica Lyons (03:40) Right. And still theoretical too at this point. So it wasn't encryption is out the window. Tom Claburn (03:45) Well, and what's noteworthy about all this is that the risk they're saying is not quantum computing, but regular classical computing being able to, with the help of AI, do more to weaken encryption. Essentially, some of the math that they thought was pretty strong is not as strong as they thought, and so now they are scrambling to adjust some key sizes and things while they figure out what the best algorithm is going forward. Brandon (04:16) I think one of the stories you wrote was basically saying a former NSA official was saying this is not an emergency. This is a strategy session, right? The NSA put out this thing right after the Anthropic news, basically saying, \"Look, we don't have any reason to believe that current generation AI is actually threatening existing encryption. But there's reason to believe that maybe it could eventually. So it behooves us all to think about this a little more quickly than we might.\" Everyone was assuming we weren't going to need PQC for fifteen years, right? Every year it's fifteen years. So no one's actually rushing to deploy this, but maybe we should is basically the message here, right? Tom Claburn (05:07) I'm sorry, there's some irony in all this then, that there's all this effort going into encryption when no one really even needs to crack encryption right now if they want to get into a computer system. There are just so many vulnerabilities out there, and they have gotten so much more accessible to people in terms of having the tools to find them and develop exploits. Thank you, AI. The idea that you have to decrypt stuff, that's a relatively limited set of things you have to go after if you can just sit inside a company and harvest everything. Brandon (05:42) That was kind of my thought too, right? You don't need AI to decrypt something if you can just use it to break into the system, because there are a million and one holes in everything that no one but us knows about, but AI seems to find one every time it pokes something. But no, I think one of the things that the NSA noted, and Jess, maybe you can speak more to this, is the fact that encrypted information regularly gets stolen and just warehoused to wait until encryption is breakable. Or someone finds a key somewhere and then you can decrypt it. Is that a serious threat? Do we need to really be worried about government secrets being stockpiled to wait for encryption to break? Or is that just one of those things where by the time that happens, it's irrelevant information at that point? Jessica Lyons (06:25) Well, it depends. It kind of depends on the information. So that's something that Western governments have been warning about. They've been saying specifically China's already doing this. The theory being, okay, you get forty years worth of government secrets and maybe we can crack encryption in ten years, and some of that's still going to be relevant at that time. So it's again another theoretical. We have heard from multiple sources that some governments, probably ours too, are doing this right now. But the jury's still out as to whether this information will be vulnerable once it's able to be cracked. Brandon (07:08) If and when, right? Because the thing, none of the people who've issued warnings about or who've been involved in this overblown issue, none of them have actually said we're here, right? Like this is the case now. It's always like, let's just get ready. I mean, the NSA put their thing out. I think some other agencies and tech companies too kind of got on the bandwagon and were like, \"Yeah, you should definitely do that.\" There were some other companies and agencies calling for— Jessica Lyons (07:37) Yeah, the UK, they're right. The UK's lead cyber agency too, similar to the NSA, said, \"Yes, this is a real threat. It is still theoretical at this point. There has been information that concerns us from the frontier labs, but keep following the advice that we've been giving you for the past several years in terms of how to prepare for this.\" So that's not ",
-   "date_published": "2026-12-07T11:45:34+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5314795&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764cf83f12",
-   "_first_seen": "2026-12-07T11:52:32+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764cf70e57": {
-   "title": "US Power Giant NRG Reveals Customer Data Theft",
-   "url": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/12/NRG-Energy.jpeg\" alt=\"NRG-Energy.jpeg\"></p><p>The LockBit ransomware group claimed it hacked the systems of NRG subsidiary Direct Energy just days earlier.</p> \n<p>The post <a href=\"https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/\">US Power Giant NRG Reveals Customer Data Theft</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-07T12:54:49+00:00",
-   "authors": [
-    {
-     "name": "Eduard Kovacs"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764cf70e57",
-   "_first_seen": "2026-12-07T12:58:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764cf720b4": {
-   "title": "Streit um Bewertung: Tesla-SpaceX-Fusion vorerst gescheitert",
-   "url": "https://www.golem.de/news/streit-um-bewertung-tesla-spacex-fusion-vorerst-gescheitert-2612-216088.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216088-612670-612668_rc.jpg\" width=\"416\" height=\"234\" alt=\"216088-612670-612668_rc.jpg\">Tesla und SpaceX kommen vorerst nicht zusammen, weil es unterschiedliche Vorstellungen über die Bewertung gibt. (<a href=\"https://www.golem.de/specials/elon-musk/\">Elon Musk</a>, <a href=\"https://www.golem.de/specials/boerse/\">Börse</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216088&amp;page=1&amp;ts=1796647921\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-07T12:54:19+00:00",
-   "authors": [
-    {
-     "name": "Michael Linden"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764cf720b4",
-   "_first_seen": "2026-12-07T12:58:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764cf79453": {
-   "title": "Rückschlag für Elon Musk: Tesla und SpaceX beenden abrupt Fusionsgespräche",
-   "url": "https://www.heise.de/news/Rueckschlag-fuer-Elon-Musk-Tesla-und-SpaceX-beenden-abrupt-Fusionsgespraeche-11551829.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Rueckschlag-fuer-Elon-Musk-Tesla-und-SpaceX-beenden-abrupt-Fusionsgespraeche-11551829.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/1/1/0/shutterstock_2718042425-462adaee72706527.jpeg\" alt=\"Ein Pick-up fährt auf einer Straße an einem Firmengebäude vorbei\"></a></p><p>Seit Wochen hatten Tesla und SpaceX über eine Fusion verhandelt, es sollte schnell gehen. Jetzt wurden die Gespräche beendet, die Hürden waren zu hoch.</p>",
-   "date_published": "2026-12-07T12:50:51+00:00",
-   "authors": [
-    {
-     "name": "Martin Holland"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764cf79453",
-   "_first_seen": "2026-12-07T12:58:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764cf79447": {
-   "title": "E-Auto-Zulassungszahlen: Model Y wieder vorn, Fiat 500 verdrängt Dacia Spring",
-   "url": "https://www.heise.de/news/E-Auto-Zulassungszahlen-Model-Y-wieder-vorn-Fiat-500-verdraengt-Dacia-Spring-11551487.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/E-Auto-Zulassungszahlen-Model-Y-wieder-vorn-Fiat-500-verdraengt-Dacia-Spring-11551487.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/9/3/5/IMG_0708-b82d0f40be68324d.jpeg\" alt=\"Fiat 500e\"></a></p><p>Im November legten E-Autos in Deutschland um 78,3 Prozent zu, der Gesamtmarkt nur um 4,4 Prozent. Bei den BEV liegt Tesla vorn, bei den „Minis“ ein Fiat.</p>",
-   "date_published": "2026-12-07T12:50:51+00:00",
-   "authors": [
-    {
-     "name": "Florian Pillau"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764cf79447",
-   "_first_seen": "2026-12-07T12:58:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764cf79441": {
-   "title": "Frankreich: Apple steht 2027 wegen „geplanter Obsoleszenz“ vor Gericht",
-   "url": "https://www.heise.de/news/Apple-vor-Gericht-Frankreich-verhandelt-2027-ueber-geplante-Obsoleszenz-11539883.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Apple-vor-Gericht-Frankreich-verhandelt-2027-ueber-geplante-Obsoleszenz-11539883.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/9/0/6/2/aufmacher-1795974723189_effekt_vignette-6bf19f924646d6c0.png\" alt=\"iPhone 16e und 17e im Teardown\"></a></p><p>Die Pariser Staatsanwaltschaft wirft Apple vor, Reparaturen durch freie Werkstätten zu behindern. Im Juni 2027 wird verhandelt.</p>",
-   "date_published": "2026-12-07T12:50:51+00:00",
-   "authors": [
-    {
-     "name": "Ben Schwan"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764cf79441",
-   "_first_seen": "2026-12-07T12:58:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764cf059c8": {
-   "title": "Anzeige: Google Pixel 10a und alle Pixel-11-Modelle jetzt stark reduziert bei Amazon",
-   "url": "https://www.golem.de/news/anzeige-google-pixel-10a-und-alle-pixel-11-modelle-jetzt-stark-reduziert-bei-amazon-2612-216086.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216086-612659-612657_rc.jpg\" width=\"416\" height=\"234\" alt=\"216086-612659-612657_rc.jpg\">Das Google Pixel 10a lädt schneller als sein Vorgänger, bekommt sieben Jahre Updates und ist bei Amazon wieder zum Tiefpreis verfügbar. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>, <a href=\"https://www.golem.de/specials/smartphone/\">Smartphone</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216086&amp;page=1&amp;ts=1796647141\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-07T12:45:10+00:00",
-   "authors": [
-    {
-     "name": "Boris Connemann"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764cf059c8",
-   "_first_seen": "2026-12-07T12:58:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764cf0cd3c": {
-   "title": "heise+ | Katastrophenschutz mit Drohnen: Wenn der Schwarm die Retter lenkt",
-   "url": "https://www.heise.de/hintergrund/Katastrophenschutz-mit-Drohnen-Wenn-der-Schwarm-die-Retter-lenkt-11459766.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Katastrophenschutz-mit-Drohnen-Wenn-der-Schwarm-die-Retter-lenkt-11459766.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/1/6/8/4/0/9/agr.Drohnenf_-2036837001-uwei_ONLINE-f1e86dece057d530.jpeg\" alt=\"Drohnen überfliegen eine überschwemmte Landschaft mit Häusern und Menschen auf Dächern.\"></a></p><p>Drohnenschwärme könnten Krisenstäben in Zukunft schnelle Übersicht verleihen und sogar selbstständig nach Opfern suchen. Forscher schildern, was möglich wird.</p>",
-   "date_published": "2026-12-07T12:41:40+00:00",
-   "authors": [
-    {
-     "name": "Arne Grävemeyer"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764cf0cd3c",
-   "_first_seen": "2026-12-07T12:58:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764cf0cd33": {
-   "title": "heise+ | Datenprodukte als Fundament der Data Democracy",
-   "url": "https://www.heise.de/hintergrund/Datenprodukte-als-Fundament-der-Data-Democracy-11546021.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Datenprodukte-als-Fundament-der-Data-Democracy-11546021.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/1/7/2/docx-bild-1-fe515579090b82ef.jpeg\" alt=\"Ein Netzwerk aus miteinander verbundenen Profilsymbolen auf einer dunklen Oberfläche\"></a></p><p>Datenprodukte schaffen Vertrauen, Zugriff und Wert und sind damit ein zentraler Baustein auf dem Weg zur Data Democracy im Unternehmen.</p>",
-   "date_published": "2026-12-07T12:41:40+00:00",
-   "authors": [
-    {
-     "name": "Stephan Schlicker"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764cf0cd33",
-   "_first_seen": "2026-12-07T12:58:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764cf0cd2b": {
-   "title": "Cyberangriff: LG-Batteriesparte fährt Produktion wieder hoch",
-   "url": "https://www.heise.de/news/Cyberangriff-LG-Batteriesparte-faehrt-Produktion-wieder-hoch-11551415.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Cyberangriff-LG-Batteriesparte-faehrt-Produktion-wieder-hoch-11551415.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/8/9/8/Elektroauto-Akku-767691ea3265e15f.jpeg\" alt=\"Nahaufnahme von elektronischen Bauteilen und Leiterplatten\"></a></p><p>Der südkoreanische LG-Konzern hat nach einem Cyberangriff die Akkuproduktion gestoppt. Sie läuft inzwischen langsam wieder an.</p>",
-   "date_published": "2026-12-07T12:41:40+00:00",
-   "authors": [
-    {
-     "name": "Dirk Knop"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764cf0cd2b",
-   "_first_seen": "2026-12-07T12:58:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764cf192b2": {
-   "title": "(g+) Programmieren in Assemblersprache: Was beim Ausführen eines Programms wirklich passiert",
-   "url": "https://www.golem.de/news/programmieren-in-assemblersprache-was-beim-ausfuehren-eines-programms-wirklich-passiert-2612-216081.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216081-612636-612634_rc.jpg\" width=\"416\" height=\"234\" alt=\"216081-612636-612634_rc.jpg\">Auch wer nie in Assemblersprache programmiert, profitiert von ihren Grundlagen. Ein kleines Beispielprogramm zeigt, warum. Eine Anleitung von Michael Lohr (<a href=\"https://www.golem.de/specials/linux/\">Linux</a>, <a href=\"https://www.golem.de/specials/cpu/\">Prozessor</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216081&amp;page=1&amp;ts=1796646601\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-07T12:35:48+00:00",
-   "authors": [
-    {
-     "name": "Michael Lohr"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764cf192b2",
-   "_first_seen": "2026-12-07T12:58:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764cf20cd0": {
-   "title": "»White Tiger«-Urteil in Hamburg: Die Gefahr für Kinder im Netz ist noch lange nicht vorbei",
-   "url": "https://www.spiegel.de/netzwelt/white-tiger-urteil-in-hamburg-die-gefahr-fuer-kinder-im-netz-ist-noch-lange-nicht-vorbei-a-112fa201-26fb-4c9c-9d7d-5a5821b6afc9#ref=rss",
-   "content_html": "Das Landgericht Hamburg hat im Fall »White Tiger« ein Urteil mit Signalwirkung gesprochen – aber nur gegen einen einzigen Täter. Gegen die sadistische Onlineszene hat die Politik bis heute kaum ein Mittel gefunden. Was jetzt zu tun ist.",
-   "date_published": "2026-12-07T12:32:21+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://cdn.prod.www.spiegel.de/images/3da48d45-4841-47a0-bb74-294a643545d2_w520_r2.08_fpx65.33_fpy49.99.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764cf20cd0",
-   "_first_seen": "2026-12-07T12:58:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764cf32898": {
-   "title": "TeamViewer urges customers to patch max severity RCE chain",
-   "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/07/TeamViewer-headpic.jpg\" alt=\"TeamViewer-headpic.jpg\"></p>Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]",
-   "date_published": "2026-12-07T12:23:57+00:00",
-   "authors": [
-    {
-     "name": "Sergiu Gatlan"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764cf32898",
-   "_first_seen": "2026-12-07T12:58:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764cf33d38": {
-   "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
-   "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
-   "content_html": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political opponents, including himself and his family. \n \n\"Poland was ruled for years by an organized criminal group,\" Tusk wrote in an X post, referring to the Law and Justice (",
-   "date_published": "2026-12-07T12:23:19+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCIbQrnxPMbVpUCRJtTx5XC1DQX3pbfh22jXqOiLVomD-1nvl6fwVjv_pxjnHzR635ZDS0LxFa947XyvW67cce8MelPRdpzOAqYYuP23VGgCM6pATplgD0s815FDZoUFEGjbaGHxDkZ_I5_kS-P6BYpohyBhFgyOYdOXDX4dkKGFb2fsx0pKEgYj_6w0jj/s1600/nso-group.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764cf33d38",
-   "_first_seen": "2026-12-07T12:58:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764cf36d12": {
-   "title": "USA sperren Netzbetreiber RETN: Experten fürchten Spaltung des Internets",
-   "url": "https://www.heise.de/news/USA-sperren-Netzbetreiber-RETN-Experten-fuerchten-Spaltung-des-Internets-11550954.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/USA-sperren-Netzbetreiber-RETN-Experten-fuerchten-Spaltung-des-Internets-11550954.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/6/6/5/shutterstock_1036768471-bbef6e3c940c9fa4.jpeg\" alt=\"Stilisierte Weltkugel aus digitalen Punkten und Linien auf blauem Hintergrund.\"></a></p><p>Die USA untersagen RETN erstmals auch Peering und Transit. Der Netzbetreiber wehrt sich vor Gericht, Experten warnen vor einer Fragmentierung des Netzes.</p>",
-   "date_published": "2026-12-07T12:21:50+00:00",
-   "authors": [
-    {
-     "name": "Monika Ermert"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764cf36d12",
-   "_first_seen": "2026-12-07T12:58:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764cf36d0b": {
-   "title": "Apple vor Gericht: Frankreich verhandelt 2027 über geplante Obsoleszenz",
-   "url": "https://www.heise.de/news/Apple-vor-Gericht-Frankreich-verhandelt-2027-ueber-geplante-Obsoleszenz-11539883.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Apple-vor-Gericht-Frankreich-verhandelt-2027-ueber-geplante-Obsoleszenz-11539883.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/9/0/6/2/aufmacher-1795974723189_effekt_vignette-6bf19f924646d6c0.png\" alt=\"iPhone 16e und 17e im Teardown\"></a></p><p>Die Pariser Staatsanwaltschaft wirft Apple vor, Reparaturen durch freie Werkstätten zu behindern. Im Juni 2027 wird verhandelt.</p>",
-   "date_published": "2026-12-07T12:21:50+00:00",
-   "authors": [
-    {
-     "name": "Ben Schwan"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764cf36d0b",
-   "_first_seen": "2026-12-07T12:58:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764cfc257b": {
-   "title": "RGB-Steuersoftware: Malware über offizielle G.Skill-Website verbreitet",
-   "url": "https://www.golem.de/news/rgb-steuersoftware-malware-ueber-offizielle-g-skill-website-verbreitet-2612-216085.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216085-612654-612652_rc.jpg\" width=\"416\" height=\"234\" alt=\"216085-612654-612652_rc.jpg\">Der RAM-Hersteller G.Skill bestätigt einen Sicherheitsvorfall. Jemand hat offizielle Downloadlinks manipuliert, um Malware in Umlauf zu bringen. (<a href=\"https://www.golem.de/specials/malware/\">Malware</a>, <a href=\"https://www.golem.de/specials/virus/\">Virus</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216085&amp;page=1&amp;ts=1796645521\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-07T12:16:22+00:00",
-   "authors": [
-    {
-     "name": "Marc Stöckel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764cfc257b",
-   "_first_seen": "2026-12-07T12:58:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764cfcdb5b": {
-   "title": "iPhone 20: Was Apple planen könnte",
-   "url": "https://www.heise.de/news/iPhone-20-Was-Apple-planen-koennte-11539871.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/iPhone-20-Was-Apple-planen-koennte-11539871.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/9/0/5/6/iPhone_tre-STZ_3258-d7ed9475c6318bef.jpeg\" alt=\"iPhone-Verpackungen\"></a></p><p>Im kommenden Jahr wird das iPhone zwei Jahrzehnte alt. Zum Jubiläum ist angeblich ein besonderes Modell geplant – mit neuem Formfaktor und mehr.</p>",
-   "date_published": "2026-12-07T12:11:06+00:00",
-   "authors": [
-    {
-     "name": "Ben Schwan"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764cfcdb5b",
-   "_first_seen": "2026-12-07T12:58:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764cfcf153": {
-   "title": "Privacy Violations in LLMs",
-   "url": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
-   "content_html": "<p>Turns out LLMs regularly <a href=\"https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens#how-do-canary-tokens-detect-prompt-leaks\">violate privacy</a>:</p> \n<blockquote><p>We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures to protect customer data.</p> \n<p>Over a five-month period from July through November 2026, we submitted approximately two million prompts containing unique URLs and canary token credentials to widely used AI services and monitored what happened after inference. Our investigation uncovered three significant findings:</p> \n<ul> \n<li>Evidence of provider compromises. We observed activity indicating that data from at least three AI providers was exposed. Our seeded test prompts were used in attempts to access our controlled test systems and canary AWS accounts. \n</li><li>Unauthorized access to customer prompts by inference marketplace providers. Multiple resellers operating through an AI inference marketplace were able to view and retain customer prompts using standard logging capabilities, without exploiting a vulnerability or bypassing platform controls. \n</li><li>Failures in privacy and data-handling practices. We observed multiple cases in which providers appeared not to honor customer privacy settings or published policies. Examples included prompts submitted to U.S.-based providers being transmitted to Chinese AI organizations, unique URLs being accessed months after a single inference request, and one seeded link ultimately appearing in an internal company chat in China.</li></ul> \n</blockquote> \n<p>Details at the link.</p> \n<p>News <a href=\"https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/\">article</a>.</p>",
-   "date_published": "2026-12-07T12:10:29+00:00",
-   "authors": [
-    {
-     "name": "Bruce Schneier"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764cfcf153",
-   "_first_seen": "2026-12-07T12:58:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764cfdbfcb": {
-   "title": "Mixpanel Resets Credentials in Response to Cyberattack",
-   "url": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
-   "content_html": "<p>Hackers exploited a vulnerability in third-party, open source software to access its systems.</p> \n<p>The post <a href=\"https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/\">Mixpanel Resets Credentials in Response to Cyberattack</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-07T12:04:36+00:00",
-   "authors": [
-    {
-     "name": "Ionut Arghire"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764cfdbfcb",
-   "_first_seen": "2026-12-07T12:58:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764cfe4142": {
-   "title": "TeamViewer: Kritische Schwachstellenkette erlaubt Codeausführung ohne Anmeldung",
-   "url": "https://www.heise.de/news/TeamViewer-Kritische-Schwachstellenkette-erlaubt-Codeausfuehrung-ohne-Anmeldung-11551723.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/TeamViewer-Kritische-Schwachstellenkette-erlaubt-Codeausfuehrung-ohne-Anmeldung-11551723.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/0/5/7/shutterstock_1864224370-25a0e11ce7ca09cb.jpeg\" alt=\"Ein symbolischer Updateknopf auf einer Tastatur.\"></a></p><p>Aufgrund einer kritischen Schwachstellenkette mit Höchstwertung raten die TeamViewer-Entwickler zu einem zügigen Update.</p>",
-   "date_published": "2026-12-07T12:01:00+00:00",
-   "authors": [
-    {
-     "name": "Dennis Schirrmacher"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764cfe4142",
-   "_first_seen": "2026-12-07T12:58:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764cfe413c": {
-   "title": "Dank KI-Vorschlag neue Coronaviren in Fledermausproben aus Museum gefunden",
-   "url": "https://www.heise.de/news/Dank-KI-in-Museums-Fledermaeusen-neue-SARS-aehnliche-Coronaviren-aufgespuert-11551206.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Dank-KI-in-Museums-Fledermaeusen-neue-SARS-aehnliche-Coronaviren-aufgespuert-11551206.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/7/9/1/shutterstock_2839701579-77bca790e4295108.jpeg\" alt=\"Zahlreiche Fledermäuse fliegen zwischen Bäumen am Himmel.\"></a></p><p>Naturkundemuseen sind ein immenses, weitgehend unangetastetes Archiv, meint eine Forschungsgruppe. Mit KI-Hilfe haben sie darin nach Coronaviren gesucht.</p>",
-   "date_published": "2026-12-07T12:01:00+00:00",
-   "authors": [
-    {
-     "name": "Martin Holland"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764cfe413c",
-   "_first_seen": "2026-12-07T12:58:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764cfeb347": {
-   "title": "Datenschutz: Hisense-Fernseher senden alle 2,7 Sekunden Daten an Werbepartner in Israel",
-   "url": "https://www.golem.de/news/datenschutz-hisense-fernseher-senden-alle-2-7-sekunden-daten-an-werbepartner-in-israel-2612-216079.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216079-612631-612629_rc.jpg\" width=\"416\" height=\"234\" alt=\"216079-612631-612629_rc.jpg\">Eine Person hat festgestellt, dass Audiodaten aufgenommen und verpackt werden. Hisense weiß dadurch, was gerade auf dem TV angezeigt wird. (<a href=\"https://www.golem.de/specials/fernseher/\">Fernseher</a>, <a href=\"https://www.golem.de/specials/heimkino/\">Heimkino</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216079&amp;page=1&amp;ts=1796644141\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-07T11:57:30+00:00",
-   "authors": [
-    {
-     "name": "Oliver Nickel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764cfeb347",
-   "_first_seen": "2026-12-07T12:58:07+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e76430286c0": {
    "title": "40C3-Fahrplan online: Über 200 Vorträge vom WLAN-Treiber bis zur Stickerei",
    "url": "https://www.heise.de/news/40C3-Fahrplan-online-Ueber-200-Vortraege-vom-WLAN-Treiber-bis-zur-Stickerei-11551969.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -570,19 +260,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764cf42f36",
-   "_first_seen": "2026-12-07T14:26:41+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764cf6608d": {
-   "title": "„White Tiger“-Prozess: Neuneinhalb Jahre Haft wegen Mordes",
-   "url": "https://www.heise.de/news/White-Tiger-Prozess-Neuneinhalb-Jahre-Haft-wegen-Mordes-11551889.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/White-Tiger-Prozess-Neuneinhalb-Jahre-Haft-wegen-Mordes-11551889.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/1/4/0/shutterstock_1778976905-7d09a13ced2d84e2.jpeg\" alt=\"Hände an einer beleuchteten Tastatur vor einem Computerbildschirm\"></a></p><p>Als „White Tiger“ soll er über 30 Kinder und Jugendliche im Netz drangsaliert haben. Ein 13-Jähriger nimmt sich das Leben. Es war Mord, sagt ein Gericht.</p>",
-   "date_published": "2026-12-07T13:00:02+00:00",
-   "authors": [
-    {
-     "name": "dpa"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764cf6608d",
    "_first_seen": "2026-12-07T14:26:41+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e7643187a3e": {
@@ -13675,6 +13352,71 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76402b5265",
    "_first_seen": "2026-12-12T11:38:20+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7640257bab": {
+   "title": "Anzeige: IT-Jobs in Administration, Softwareentwicklung und Cybersecurity",
+   "url": "https://www.golem.de/news/anzeige-it-jobs-in-administration-softwareentwicklung-und-cybersecurity-2612-216271.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216271-613535-613532_rc.jpg\" width=\"416\" height=\"234\" alt=\"216271-613535-613532_rc.jpg\">Von barrierefreien IT-Arbeitsplätzen bis zur Absicherung vernetzter IoT-Geräte: Sechs IT-Jobs bieten abwechslungsreiche berufliche Perspektiven. (<a href=\"https://www.golem.de/specials/golemakademie/\">Golem Karrierewelt</a>, <a href=\"https://www.golem.de/specials/wirtschaft/\">Wirtschaft</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216271&amp;page=1&amp;ts=1797080402\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-12T13:03:46+00:00",
+   "authors": [
+    {
+     "name": "Golem Karrierewelt"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7640257bab",
+   "_first_seen": "2026-12-12T13:09:31+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7640274f1c": {
+   "title": "Anzeige: Neue Bose-Soundbar für 219 Euro - Amazon verspricht eine Funktion zu viel",
+   "url": "https://www.golem.de/news/anzeige-neue-bose-soundbar-fuer-219-euro-amazon-verspricht-eine-funktion-zu-viel-2612-216246.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216246-613405-613403_rc.jpg\" width=\"416\" height=\"234\" alt=\"216246-613405-613403_rc.jpg\">Die zweite Generation der Soundbar Bose TV-Lautsprecher gibt es bei Amazon zum Bestpreis. Allerdings fehlt eine Funktion, die der Onlinehändler in der Produktbeschreibung erwähnt. (<a href=\"https://www.golem.de/specials/soundbar/\">Soundbar</a>, <a href=\"https://www.golem.de/specials/amazon/\">Amazon</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216246&amp;page=1&amp;ts=1797079202\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-12T12:43:06+00:00",
+   "authors": [
+    {
+     "name": "Claus Ludewig"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7640274f1c",
+   "_first_seen": "2026-12-12T13:09:31+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7640274f1a": {
+   "title": "OBI: Datenleck bei Obi: Diese Bestelldaten waren zugänglich",
+   "url": "https://www.golem.de/news/obi-datenleck-bei-obi-diese-bestelldaten-waren-zugaenglich-2612-216312.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216312-613756-613754_rc.jpg\" width=\"416\" height=\"234\" alt=\"216312-613756-613754_rc.jpg\">Obi meldet einen unbefugten Zugriff auf Bestelldaten. Kunden sollten unerwartete Nachrichten besonders kritisch prüfen. (<a href=\"https://www.golem.de/specials/datenleck/\">Datenleck</a>, <a href=\"https://www.golem.de/specials/datenschutz/\">Datenschutz</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216312&amp;page=1&amp;ts=1797078902\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-12T12:43:06+00:00",
+   "authors": [
+    {
+     "name": "Andreas Donath"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7640274f1a",
+   "_first_seen": "2026-12-12T13:09:31+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7640227057": {
+   "title": "heise-Angebot: Horizons by heise #27: Tickets für den Digitalkongress in Hannover sind online",
+   "url": "https://www.heise.de/news/Horizons-by-heise-27-Tickets-fuer-den-Digitalkongress-in-Hannover-sind-online-11557674.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Horizons-by-heise-27-Tickets-fuer-den-Digitalkongress-in-Hannover-sind-online-11557674.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/0/8/7/Horizons27_Ticker_1-e727f32f17b808e6.jpeg\" alt=\"\"></a></p><p>Am 14. September 2027 trifft sich die Digitalszene im Alten Rathaus Hannover. Der Vorverkauf für die Horizons by heise #27 hat begonnen.</p>",
+   "date_published": "2026-12-12T12:07:54+00:00",
+   "authors": [
+    {
+     "name": "Carla Maria Hoppe"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7640227057",
+   "_first_seen": "2026-12-12T13:09:31+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764022ddaf": {
+   "title": "Studie: Viele DSL-Kunden wollen Glasfaser - aber nicht mehr zahlen",
+   "url": "https://www.golem.de/news/studie-viele-dsl-kunden-wollen-glasfaser-aber-nicht-mehr-zahlen-2612-216314.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216314-613742-613740_rc.jpg\" width=\"416\" height=\"234\" alt=\"216314-613742-613740_rc.jpg\">Fast die Hälfte der DSL-Kunden will bis 2030 wechseln. Preisgarantien und monatliche Kündigungsmöglichkeiten sind ihnen wichtiger als Rabatte. (<a href=\"https://www.golem.de/specials/glasfaser/\">Glasfaser</a>, <a href=\"https://www.golem.de/specials/dsl/\">DSL</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216314&amp;page=1&amp;ts=1797076681\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-12T12:03:07+00:00",
+   "authors": [
+    {
+     "name": "Peter Steinlechner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764022ddaf",
+   "_first_seen": "2026-12-12T13:09:31+00:00"
   }
  }
 }
