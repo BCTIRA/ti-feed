@@ -1,38 +1,12 @@
 {
- "updated": "2026-12-12T17:10:44+00:00",
+ "updated": "2026-12-12T18:23:29+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-11T15:19:58+00:00",
-  "newest": "2026-12-12T16:15:25+00:00",
-  "new_items": 1
+  "oldest": "2026-12-11T15:30:03+00:00",
+  "newest": "2026-12-12T18:14:19+00:00",
+  "new_items": 3
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e76432e2a9f": {
-   "title": "RedWire: a new group that has been hitting health systems",
-   "url": "https://databreaches.net/2026/12/07/redwire-a-new-group-that-has-been-hitting-health-systems/",
-   "content_html": "RedWire is a new group that emerged this month. Although we have no idea how many victims may have paid them, we can see that they hit at least five entities in the U.S. healthcare sector. Data from three of the five have already been leaked. But what is RedWire doing, and how are they...",
-   "date_published": "2026-12-07T17:39:43+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76432e2a9f",
-   "_first_seen": "2026-12-07T17:45:51+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7643294199": {
-   "title": "Mac-Netzwerkwächter Little Snitch 7: Update mit KI",
-   "url": "https://www.heise.de/news/Mac-Netzwerkwaechter-Little-Snitch-7-Update-mit-KI-11551719.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Mac-Netzwerkwaechter-Little-Snitch-7-Update-mit-KI-11551719.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/0/5/5/Screenshot_2026-12-07_at_13.03.32-d0ea92029618fec4.png\" alt=\"Little Snitch 7 mit „Research Assistant“\"></a></p><p>Objective Development aus Österreich hat seiner Application-Firewall neue Funktionen verpasst. Nutzer erhalten mehr Überblick – auch dank KI-Analysen.</p>",
-   "date_published": "2026-12-07T17:18:15+00:00",
-   "authors": [
-    {
-     "name": "Ben Schwan"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7643294199",
-   "_first_seen": "2026-12-07T17:45:51+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e764326bcf4": {
    "title": "Microsoft adds aging Windows connectivity drivers to the retirement queue",
    "url": "https://www.theregister.com/personal-tech/2026/12/07/microsoft-adds-aging-windows-connectivity-drivers-to-the-retirement-queue/5314961",
@@ -92,60 +66,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764327812e",
-   "_first_seen": "2026-12-07T18:45:26+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76432370bd": {
-   "title": "\"Operation Kahlschlag\": Audi-Vorstand will bis zu 12.500 Stellen streichen",
-   "url": "https://www.golem.de/news/operation-kahlschlag-audi-vorstand-will-bis-zu-12-500-stellen-streichen-2612-216102.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216102-612734-612732_rc.jpg\" width=\"416\" height=\"234\" alt=\"216102-612734-612732_rc.jpg\">Audi will eine neue Autofabrik in den USA bauen. Den Beschäftigten in Deutschland drohen aber harte Einschnitte. (<a href=\"https://www.golem.de/specials/audi/\">Audi</a>, <a href=\"https://www.golem.de/specials/technologie/\">Technologie</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216102&amp;page=1&amp;ts=1796666041\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-07T18:00:23+00:00",
-   "authors": [
-    {
-     "name": "Friedhelm Greis"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76432370bd",
-   "_first_seen": "2026-12-07T18:45:26+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764323fabc": {
-   "title": "KI-Security: „Die Schwachstellen sind nicht neu – neu ist die Geschwindigkeit“",
-   "url": "https://www.heise.de/hintergrund/KI-Security-Die-Schwachstellen-sind-nicht-neu-neu-ist-die-Geschwindigkeit-11552179.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/KI-Security-Die-Schwachstellen-sind-nicht-neu-neu-ist-die-Geschwindigkeit-11552179.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/2/9/1/shutterstock_2649976727_overlay_interview-8288d61a6fe56c38.jpeg\" alt=\"Malware (Symbolbild)\"></a></p><p>Sophos-CTO John Peterson über KI-Angriffe, Angst um unsere Daten und die neue Härte im Patch-Alltag.</p>",
-   "date_published": "2026-12-07T17:56:16+00:00",
-   "authors": [
-    {
-     "name": "Ben Schwan"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764323fabc",
-   "_first_seen": "2026-12-07T18:45:26+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76432cd55b": {
-   "title": "Anzeige: Mobile Endgeräte mit Microsoft Intune zentral verwalten",
-   "url": "https://www.golem.de/news/anzeige-mobile-endgeraete-mit-microsoft-intune-zentral-verwalten-2612-216091.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216091-612684-612682_rc.jpg\" width=\"416\" height=\"234\" alt=\"216091-612684-612682_rc.jpg\">Die Verwaltung heterogener Geräte stellt IT-Administratoren vor Herausforderungen. Ein Workshop vermittelt den praktischen Einsatz von Microsoft Intune. (<a href=\"https://www.golem.de/specials/golemakademie/\">Golem Karrierewelt</a>, <a href=\"https://www.golem.de/specials/betriebssystem/\">Betriebssysteme</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216091&amp;page=1&amp;ts=1796665501\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-07T17:49:49+00:00",
-   "authors": [
-    {
-     "name": "Golem Karrierewelt"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76432cd55b",
-   "_first_seen": "2026-12-07T18:45:26+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76432d2608": {
-   "title": "DoorDash data haul tops 273M email addresses",
-   "url": "https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992",
-   "content_html": "Data linked to DoorDash's recently disclosed breach contains 273.9 million unique email addresses, according to Have I Been Pwned (HIBP). In an FAQ document published last week, DoorDash confirmed it was the victim of an AI-assisted cyberattack in November, and that customer details were accessed. DoorDash said most of the exposed information was contact data, including names, email addresses, phone numbers, and delivery or drop-off addresses. For a small subset of delivery drivers, known as Dashers, the exposed information may also include delivery counts, first delivery dates, and certain referral bonus amounts. The company said full bank account details, payment card information, and passwords were not accessed. A group calling itself The Cabal has claimed responsibility. HIBP's count represents unique email addresses, not necessarily individual victims. \"Our investigation indicates unauthorized actors used automated AI tools to gain access,\" DoorDash said in its disclosure. \"After identifying the incident, we responded immediately to contain it and quickly patched the affected systems. We're continuing to monitor our systems.\" The delivery company offered the usual post-breach advice: remain vigilant for potential phishing attempts via email, phone, and SMS, and to not share passwords or sign-in codes. It said that it \"closed the vulnerability\" and revoked the unauthorized access, notified law enforcement, engaged outside cybersecurity experts, and is expanding its existing work with AI so that its cyber defenses become more resilient to AI-assisted attacks. DoorDash said that it \"directly notified affected users as required,\" although some customers reported not receiving notifications despite having their data stolen. Troy Hunt, who runs HIBP, said his wife and son were both in the dataset but neither had received a notification from DoorDash. He also highlighted other customers who said they only learned of their exposure through HIBP. DoorDash did not respond to our request for comment. ®",
-   "date_published": "2026-12-07T17:47:24+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=234203&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76432d2608",
    "_first_seen": "2026-12-07T18:45:26+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e76433ca7f1": {
@@ -12852,6 +12772,45 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76404bc0b2",
    "_first_seen": "2026-12-12T17:10:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7640403497": {
+   "title": "Reaktionsschnell ins All: Bund vergibt Aufträge für vier Schutz-Satelliten",
+   "url": "https://www.heise.de/news/Reaktionsschnell-ins-All-Bund-vergibt-Auftraege-fuer-vier-Schutz-Satelliten-11558601.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Reaktionsschnell-ins-All-Bund-vergibt-Auftraege-fuer-vier-Schutz-Satelliten-11558601.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/5/5/6/shutterstock_2799122933-b0ca2edf071a8425.jpeg\" alt=\"Eine digitale Weltkugel mit Netzstrukturen und Satellitenbahnen im Weltraum.\"></a></p><p>Bundesregierung und DLR wollen zeigen, dass Satelliten kurzfristig gebaut, gestartet und im Orbit betrieben werden können.</p>",
+   "date_published": "2026-12-12T18:14:19+00:00",
+   "authors": [
+    {
+     "name": "Stefan Krempl"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7640403497",
+   "_first_seen": "2026-12-12T18:23:29+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764041c42f": {
+   "title": "EVE Online data breach exposes players' real-world identities",
+   "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/12/eve-online.jpg\" alt=\"eve-online.jpg\"></p>Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
+   "date_published": "2026-12-12T17:56:45+00:00",
+   "authors": [
+    {
+     "name": "Lawrence Abrams"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764041c42f",
+   "_first_seen": "2026-12-12T18:23:29+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76404ca48a": {
+   "title": "Neues Design: Betatest von Android Auto gestartet",
+   "url": "https://www.heise.de/news/Neues-Design-Betatest-von-Android-Auto-gestartet-11558605.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Neues-Design-Betatest-von-Android-Auto-gestartet-11558605.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/5/5/8/Android-Auto-Beta-096e48f08635af61.png\" alt=\"\"></a></p><p>Neue Optik, flexiblere Anpassung, YouTube-Integration – wer möchte, kann das neue Android Auto schon jetzt ausprobieren.</p>",
+   "date_published": "2026-12-12T17:26:14+00:00",
+   "authors": [
+    {
+     "name": "Nico Ernst"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76404ca48a",
+   "_first_seen": "2026-12-12T18:23:29+00:00"
   }
  }
 }
