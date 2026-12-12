@@ -1,25 +1,12 @@
 {
- "updated": "2026-12-12T03:06:22+00:00",
+ "updated": "2026-12-12T04:58:49+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-11T12:07:44+00:00",
-  "newest": "2026-12-12T02:24:50+00:00",
-  "new_items": 2
+  "oldest": "2026-12-11T12:09:34+00:00",
+  "newest": "2026-12-12T04:03:39+00:00",
+  "new_items": 1
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e764cc9bb1d": {
-   "title": "Bei wohl iranischen Cyberangriffen auf US-Gefängnisse Gefangenendaten gestohlen",
-   "url": "https://www.heise.de/news/Bei-wohl-iranischen-Cyberangriffen-auf-US-Gefaengnisse-Gefangenendaten-gestohlen-11551072.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Bei-wohl-iranischen-Cyberangriffen-auf-US-Gefaengnisse-Gefangenendaten-gestohlen-11551072.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/7/2/4/Gefaengnis1-e1e029b0531e67a3.jpeg\" alt=\"Gefängnis, Gitter, Zellen\"></a></p><p>Tablets von Inhaftierten zeigten plötzlich Bombendrohungen. Offenbar iranische Cyberangreifer konnten sich Zugang verschaffen und persönliche Daten entwenden.</p>",
-   "date_published": "2026-12-07T04:21:57+00:00",
-   "authors": [
-    {
-     "name": "Frank Schräer"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764cc9bb1d",
-   "_first_seen": "2026-12-07T04:47:59+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e764cc72a6c": {
    "title": "Temu-Trash: Die verheerende Wirkung der Wegwerfartikel",
    "url": "https://www.spiegel.de/netzwelt/temu-trash-die-verheerende-wirkung-der-wegwerfartikel-a-6ab5c9ae-0d25-4398-adaa-8d70579a7198#ref=rss",
@@ -14263,6 +14250,19 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7641f184d4",
    "_first_seen": "2026-12-12T03:06:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764009c1a3": {
+   "title": "“Kazu” arrested in Morocco over ManageMyHealth cyberattack",
+   "url": "https://databreaches.net/2026/12/11/kazu-arrested-in-morocco-over-managemyhealth-cyberattack/",
+   "content_html": "iNews reports: A person has been arrested by authorities in Morocco under suspicion of operating the ransomware group responsible for last year’s ManageMyHealth cyber-attack – the country’s largest ever health data breach. The attack in December 2025 affected approximately 99,416 current and former patients across the country and involved the alleged theft of sensitive personal...",
+   "date_published": "2026-12-12T04:03:39+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764009c1a3",
+   "_first_seen": "2026-12-12T04:58:49+00:00"
   }
  }
 }
