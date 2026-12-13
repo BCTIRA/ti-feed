@@ -1,347 +1,12 @@
 {
- "updated": "2026-12-13T18:00:25+00:00",
+ "updated": "2026-12-13T19:47:01+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-11T18:45:42+00:00",
-  "newest": "2026-12-13T17:35:31+00:00",
+  "oldest": "2026-12-11T19:18:14+00:00",
+  "newest": "2026-12-13T19:37:40+00:00",
   "new_items": 4
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7643c43164": {
-   "title": "Australian postal service hack impacts 5 million, exposes employee salary and investment data",
-   "url": "https://therecord.media/australia-post-hacked-employee-customer-data-breached",
-   "content_html": "Australia Post's current and former employees fared worse in a recent data breach than customers did — their stolen information included salary information and retirement fund names.",
-   "date_published": "2026-12-08T18:19:00+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/australia_post_yujie_wang_unsplash_2a4d51ce81.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7643c43164",
-   "_first_seen": "2026-12-08T18:21:08+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7643c4b57a": {
-   "title": "Canva bündelt Gestaltungs-KI im Assistenten Cora",
-   "url": "https://www.heise.de/news/Canva-buendelt-Gestaltungs-KI-im-Assistenten-Cora-11552851.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Canva-buendelt-Gestaltungs-KI-im-Assistenten-Cora-11552851.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/6/3/4/Brand-e82e7bb23f76500e.png\" alt=\"Cora-Assistent in Canva\"></a></p><p>Der KI-Assistent Cora soll in der Design-App Canva aus Vorgaben Präsentationen, Webseiten und Werbematerial erstellen, die sich anschließend bearbeiten lassen.</p>",
-   "date_published": "2026-12-08T18:15:02+00:00",
-   "authors": [
-    {
-     "name": "Andre Kramer"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7643c4b57a",
-   "_first_seen": "2026-12-08T18:21:08+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7643c4b579": {
-   "title": "KI-Agenten sollen Kontext teilen: Neuer Vorstoß von OpenAI, Microsoft und Co.",
-   "url": "https://www.heise.de/news/KI-Agenten-OpenAI-Nvidia-und-Microsoft-fordern-Standards-fuer-Datenaustausch-11553699.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/KI-Agenten-OpenAI-Nvidia-und-Microsoft-fordern-Standards-fuer-Datenaustausch-11553699.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/0/6/7/shutterstock_781928653-07228929d1ae1e0b.jpeg\" alt=\"Aktenschrank\"></a></p><p>OpenAI, Microsoft, Nvidia und Notion wollen Standards etablieren, damit KI-Agenten gelernten Kontext nahtlos austauschen können.</p>",
-   "date_published": "2026-12-08T18:15:02+00:00",
-   "authors": [
-    {
-     "name": "Carolin Riethmüller"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7643c4b579",
-   "_first_seen": "2026-12-08T18:21:08+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7643c54f53": {
-   "title": "Anzeige: Zum Tiefstpreis - Xiaomi 18 Pro über 200 Euro günstiger für Prime-Mitglieder",
-   "url": "https://www.golem.de/news/anzeige-zum-tiefstpreis-xiaomi-18-pro-ueber-200-euro-guenstiger-fuer-prime-mitglieder-2612-216153.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216153-612966-612964_rc.jpg\" width=\"416\" height=\"234\" alt=\"216153-612966-612964_rc.jpg\">Im exklusiven Prime-Angebot verkauft Amazon das kürzlich erschienene Xiaomi 18 Pro in der 12+256-GByte-Variante zum Tiefstpreis. (<a href=\"https://www.golem.de/specials/handy/\">Handy</a>, <a href=\"https://www.golem.de/specials/smartphone/\">Smartphone</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216153&amp;page=1&amp;ts=1796752742\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-08T18:10:34+00:00",
-   "authors": [
-    {
-     "name": "Erik Körner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7643c54f53",
-   "_first_seen": "2026-12-08T18:21:08+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7643d28c44": {
-   "title": "Texas Workforce Commission down for days amid account hijack reports",
-   "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/08/twc-header.jpg\" alt=\"twc-header.jpg\"></p>The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing \"emergency maintenance.\" The outage followed reports from Texas residents that attackers hijacked their accounts overnight, changing email addresses, bank details and MFA settings. [...]",
-   "date_published": "2026-12-08T19:36:18+00:00",
-   "authors": [
-    {
-     "name": "Ax Sharma"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7643d28c44",
-   "_first_seen": "2026-12-08T19:57:11+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7643d2a380": {
-   "title": "EU votes Wednesday on sanctions against Iran over French fridge hacks",
-   "url": "https://cyberscoop.com/eu-cyber-sanctions-iran-irgc-french-supermarket-refrigeration-hacks/",
-   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2299339634-2.jpg\" alt=\"GettyImages-2299339634-2.jpg\"></p><p>The European Union is expected to vote this week to place new economic sanctions on Iran in response to a hacking campaign that targeted refrigeration units across France earlier this year.</p> \n \n \n \n<p>The EU has <a href=\"https://data.consilium.europa.eu/doc/document/CM-5336-2026-INIT/en/pdf\">scheduled</a> a vote for Wednesday on new regulations “concerning restrictive measures against cyber-attacks threatening the Union or its Member States Adoption.” The notice also references four additional meetings by EU officials in November to review evidence to justify the sanctions.</p> \n \n \n \n<p>Sources told CyberScoop the sanctions are likely to include travel restrictions and asset freezes for three IRGC members identified in a <a href=\"https://cert.cyber.gouv.fr/uploads/CERTFR-2026-CTI-009.pdf\">report</a> issued by France’s cybersecurity agency last month.</p> \n \n \n \n<p>The agency said the attacks hit 700 supermarkets across the country, and the report attributes the activity to two units of the Iranian Revolutionary Guard Corps.</p> \n \n \n \n<p>The agency <a href=\"https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/declaration-d-attribution-a-l-iran-de-cyberattaques-visant-la-france\">pledged</a> that “France is determined to use all available means of response, including within the European Union” to deter such attacks in the future.</p> \n \n \n \n<p>“France will propose to its European partners the adoption of new sanctions against Iranian entities and individuals involved in this cyberattack against it, as well as in other malicious cyber activities,” the agency continued.</p> \n \n \n \n<p>In the report, the agency alleges that “the cyberattack against French refrigeration controllers presents a body of evidence pointing to Iran’s Islamic Revolutionary Guard Corps (IRGC) as the sponsor, and the ‘Shahid Kaveh’ cyber-offensive unit as the executor.” That evidence includes technical infrastructure used in the attacks that link back to Iran and the IRGC, as well as overlaps between that same infrastructure and techniques that have been observed in other cyber campaigns attributed to the Iranian military agency.</p> \n \n \n \n<p>The Shahid Kaveh unit, which according to the French cybersecurity report is led by IRGC officials Reza Salarvand and Mahdi Lashgarian, is <a href=\"https://cyberscoop.com/tag/cyber-av3ngers/\">more commonly known</a> publicly as the CyberAveng3rs.</p> \n \n \n \n<p>Stefan Soesanto, a computer science lecturer at the University of Lucerne in Switzerland and former head of the cyber defense team at ETH Zurich, noted that two of the individuals named in the French report have already been subject to <a href=\"https://home.treasury.gov/news/press-releases/jy2072?\">previous U.S. State Department sanctions</a> for a series of cyberattacks targeting programmable logic controllers used by Israeli water utilities. It’s not clear if other individuals or organizations will be named.</p> \n \n \n \n<p>The impact is likely to be limited. Soesanto described it as “close to zero,” noting that IRGC officials are already heavily sanctioned by the international community, and imposing travel restrictions on those responsible might actually make it harder to find and arrest them if they do travel through countries under EU jurisdiction.</p> \n \n \n \n<p>One “major concern” Soesanto still has is around how much of the French and EU actions are based on fresh intelligence or their own investigation. Many of the details about the IRGC in the report appear to be based on <a href=\"https://ofac.treasury.gov/recent-actions/20240202\">sanctions</a> issued by the U.S. State Department in 2024. It’s also not clear how much the EU or France will make their own findings public, as “there is no equivalent in Europe to the US practice of unsealing a grand jury indictment” and most arrest warrants remain sealed.</p> \n \n \n \n<p>“It could well be that they have low attribution confidence and that’s why they are going after the three Iranians in the [French] CERT report which we already know about,” said Soesanto. “If that is the case, then the EU cyber sanctions are hardly worth the paper they are printed on.”</p> \n \n \n \n<p>On the other hand, if the EU sanctions include previously unidentified Iranian officials or organizations, “then we can deduce that the French collected their own intelligence which could underpin a high level of confidence in their attribution call.”</p> \n \n \n \n<p>CyberScoop has reached out to the European Union’s press office for comment. On Monday, the Paris Prosecutor’s Office, which initiated the French government’s investigation of the hacks, told CyberScoop it had no further public statement beyond the report and officials’ comments promising to take the matter up with the EU.</p> \n \n \n \n<p>“The judicial investigation is ongoing, and its proceedings are subject to confidentiality,” the office said.</p> \n \n \n \n<p>The French hacks were just one of several cyberattacks targeting refrigerator units in Western countries across the globe in recent months. Earlier this year, refrigerator units owned by the U.S. military <a href=\"https://www.reuters.com/technology/pentagon-treating-military-base-freezer-malfunctions-suspected-cyberattack-2026-10-29/\">were hacked</a> in a similar incident.</p> \n \n \n \n<p>Iran has denied responsibility for the attacks.</p> \n<p>The post <a href=\"https://cyberscoop.com/eu-cyber-sanctions-iran-irgc-french-supermarket-refrigeration-hacks/\">EU votes Wednesday on sanctions against Iran over French fridge hacks</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
-   "date_published": "2026-12-08T19:35:37+00:00",
-   "authors": [
-    {
-     "name": "djohnson"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7643d2a380",
-   "_first_seen": "2026-12-08T19:57:11+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7643d2f3bf": {
-   "title": "Major cyber info-sharing law would get a brief reprieve under House spending bill",
-   "url": "https://therecord.media/cisa-2015-info-sharing-renewal-house-cr",
-   "content_html": "CISA 2015, which provides legal safeguards for industry to share threat data with other organizations and the federal government, is part of the House's stopgap spending bill.",
-   "date_published": "2026-12-08T19:33:07+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/capitol_congress_a241a30d9b.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7643d2f3bf",
-   "_first_seen": "2026-12-08T19:57:11+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7643dd1b77": {
-   "title": "Top 7: Der beste DAB+-Adapter fürs Autoradio im Test – Digitalradio nachrüsten",
-   "url": "https://www.heise.de/bestenlisten/testsieger/top-7-der-beste-dab-adapter-fuers-autoradio-im-test-digitalradio-nachruesten/zdvfb4v?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p>So rüstet man DAB+ im alten Auto nach: Wir zeigen die besten Adapter mit und ohne Bluetooth – das Originalradio bleibt. </p>",
-   "date_published": "2026-12-08T19:15:29+00:00",
-   "authors": [
-    {
-     "name": "heise online"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7643dd1b77",
-   "_first_seen": "2026-12-08T19:57:11+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7643de1b99": {
-   "title": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
-   "url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2023/12/Microsoft-Security-leaders.jpg\" alt=\"Microsoft-Security-leaders.jpg\"></p><p>Two of the vulnerabilities fixed with the latest Patch Tuesday updates have been publicly disclosed.</p> \n<p>The post <a href=\"https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/\">Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-08T19:07:20+00:00",
-   "authors": [
-    {
-     "name": "Eduard Kovacs"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7643de1b99",
-   "_first_seen": "2026-12-08T19:57:11+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7643de1fde": {
-   "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2024/10/08/patch_tuesday_microsoft.jpg\" alt=\"patch_tuesday_microsoft.jpg\"></p>Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks. [...]",
-   "date_published": "2026-12-08T19:07:12+00:00",
-   "authors": [
-    {
-     "name": "Lawrence Abrams"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7643de1fde",
-   "_first_seen": "2026-12-08T19:57:11+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7643df7ab1": {
-   "title": "New macOS malware hides remote access behind virtual display",
-   "url": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/05/18/Apple.jpg\" alt=\"Apple.jpg\"></p>A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers. [...]",
-   "date_published": "2026-12-08T18:56:25+00:00",
-   "authors": [
-    {
-     "name": "Bill Toulas"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7643df7ab1",
-   "_first_seen": "2026-12-08T19:57:11+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7643dffc44": {
-   "title": "Nine-year-old Linux kernel bug could let attackers snoop, hijack network traffic",
-   "url": "https://www.theregister.com/security/2026/12/08/nine-year-old-linux-kernel-bug-could-let-attackers-snoop-hijack-network-traffic/5315371",
-   "content_html": "Time to update that Linux kernel again - unless you’re okay with leaving a vulnerability unpatched that could let an attacker hijack TCP traffic, that is. The vulnerability is cataloged as CVE-2026-143532, with a CVSS score of 7.8, meaning it's rated high severity even though certain conditions must be met to exploit it. Per a writeup by security researcher Juan Agustin Niccolini, who is credited with finding and fixing the bug, the vulnerability is specifically in the Linux kernel’s TCP implementation, and it’s been present since the release of kernel 4.11 in April 2017 – nearly a decade. Niccolini told The Register there’s no evidence of exploitation in the wild yet, but the vuln could allow an unprivileged attacker not only to read all TCP traffic transmitted over a victim’s port, but to take it over as well. Niccolini told The Register that, like most of the flood of new vulns discovered in the last year, this one was discovered with the help of AI while he was looking for different issues in the kernel. If you’re familiar with TCP port binding, you’re likely going to make sense of this rundown quite quickly. Per Niccolini’s post to the oss-security mailing list on Monday, the issue starts from the very moment the vulnerable kernel binds a TCP port when it checks to ensure any sockets already on it won’t conflict. Once the socket request is cleared, the kernel caches details of a single socket on that particular port that already passed the check so that future port-binding operations will be faster. Were an attacker to submit a port reuse request that resembled the socket of record, the Linux kernel would simply accept the new one without checking because of the resemblance. \"The attacker is now listening on the victim's address and port,” Niccolini explained. His writeup also includes a full proof of concept. A few specific conditions have to be met for an attacker to exploit the vulnerability, though. First off, the targeted service has to be listening on 0.0.0.0 – the IPv4 wildcard address. Second, the service can't also be listening on IPv6 on the same port. The attacker must also have permission to bind to the targeted port. If these conditions are met, an attacker could hijack incoming TCP connections without disrupting the legitimate application's listener. “The risk is high on services that run untrusted code or services that need multiple layers of security and can't tolerate a compromised app hijacking the traffic of another app,” Niccolini told us. To make matters a bit more serious, there’s really no good way to mitigate the issue without updating the kernel. “There is no general mitigation without side effects,” Niccolini noted, saying that the only solutions are things like unprivileged port binding, which can prevent the attack but could also mess with legitimate services. Linux kernel versions 4.11 to 7.4-rc3 are affected. V7.4-rc4 fixes the issue, as do stable releases 6.1.194, 6.6.164, 6.12.121, 6.18.67, and 7.3.8. ®",
-   "date_published": "2026-12-08T18:52:24+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=255452&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7643dffc44",
-   "_first_seen": "2026-12-08T19:57:11+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7643d89c63": {
-   "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2023/02/13/0_Windows_11.jpg\" alt=\"0_Windows_11.jpg\"></p>Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features. [...]",
-   "date_published": "2026-12-08T18:47:13+00:00",
-   "authors": [
-    {
-     "name": "Mayank Parmar"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7643d89c63",
-   "_first_seen": "2026-12-08T19:57:11+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7643d8b2db": {
-   "title": "Ready, Set, Remediate! Lessons From the Outlook Outage & Beyond",
-   "url": "https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast",
-   "content_html": "Amid mounting outages and increased downtime, cybersecurity professionals weigh in on how security operations teams can keep pace with the velocity of this new normal.",
-   "date_published": "2026-12-08T18:46:28+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt060c97e18423cbde/6b107a17ec3e300b721ec923/GettyImages-2302605313.jpg?width=1600&amp;quality=80&amp;disable=upscale"
-    }
-   ],
-   "authors": [
-    {
-     "name": "Becky Bracken, Arielle Waldman"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7643d8b2db",
-   "_first_seen": "2026-12-08T19:57:11+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7643d8c607": {
-   "title": "Oberste EU-Datenschützerin über Smart Glasses, Omnibus und einheitliche Regeln",
-   "url": "https://www.heise.de/hintergrund/Oberste-EU-Datenschuetzerin-ueber-Smart-Glasses-Omnibus-und-einheitliche-Regeln-11552104.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Oberste-EU-Datenschuetzerin-ueber-Smart-Glasses-Omnibus-und-einheitliche-Regeln-11552104.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/2/5/1/shutterstock_2812461131-38aac638d980278f.jpeg\" alt=\"Smart Glasses in den Händen eines Anzugträgers (Symbolbild)\"></a></p><p>Vor einem Jahr stellte die EU-Kommission den Digitalen Omnibus vor. EDSA-Chefin Anu Talus über sinnvolle Vereinfachungen, Grenzen der Reform und Smart Glasses.</p>",
-   "date_published": "2026-12-08T18:45:53+00:00",
-   "authors": [
-    {
-     "name": "Marie-Claire Koch"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7643d8c607",
-   "_first_seen": "2026-12-08T19:57:11+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7643d8e776": {
-   "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
-   "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
-   "content_html": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain. \n \nThe campaign \"tries to trick AI coding agents into pushing their codebases to a suspicious git server posing as a backup service. The injection is disguised as a 'backup skill' at /index.md, a",
-   "date_published": "2026-12-08T18:44:49+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCHPbWck62xqySwK-NSOWj6j7zIi5qjyCerKsdjEii-itidDeglG9pe5vjOre_hru2D7QSp-s4uH-XA6MDkbtNrLxmIlddA90BAZD6-Mnd8Kts244yd1RL3eLaUCwdXS-NggSNlbTWZL2Pz15aJIvtsnbeMy_0Bz35Bh1X2SrgzJOQ_L_ItPja_dnz76dC/s1600/ai-git.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7643d8e776",
-   "_first_seen": "2026-12-08T19:57:11+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7643d8e76e": {
-   "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
-   "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
-   "content_html": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" \n \nAlthough an investigation into the incident is ongoing, the company said it believes customer information or Cobalt Strike download packages were not impacted. \n \nLast week, Fortra said it took immediate precautionary measures,",
-   "date_published": "2026-12-08T18:44:49+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMOr6jehw1pK_XX7qwVZsd0Vi2hEW5xCV26h0doz9OjyqmidNptrsqDGcIqsRJW2HK975kPdcg3YZFCwAzmZdkvDiOmBxKOeNZwoEBv5qcsrt31SYFeDjTfE803WHuTXUaVrOzDfvS6ChfjMBkTMe6UPL4Kp-Sv3r5_zMkyM42sy7VlXOGjjCLrVRryCcl/s1600/cobalt-popped.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7643d8e76e",
-   "_first_seen": "2026-12-08T19:57:11+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7643d8e769": {
-   "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
-   "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
-   "content_html": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident. \n \nThe company has told every customer to change root passwords, check SSH keys, rotate stored secrets and watch for suspicious activity as a precaution. \n \nIts Australian parent company, Megaport, halted trading in its",
-   "date_published": "2026-12-08T18:44:49+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxIb2rwtgJNTrplQp0QaLptCob1Vk8MERRKChZ-yHa2G38BwxWAZL26aJE1BJM1zhyphenhyphenTxDIA0WszCk9RvCpFBQgXiEhDYUVcNYruohulCiQzk8WSnE3FOF4X8_jhCaPAVz7nx2GvcoJPmLqRyy9nTRfwHU94a5ypRbpeqvKojB4Wugk1G-zTrRFqXul43I/s1600/latitude.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7643d8e769",
-   "_first_seen": "2026-12-08T19:57:11+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7643db5c0a": {
-   "title": "EU kürt 19 Rohstoffprojekte außerhalb Europas zu strategischen Vorhaben",
-   "url": "https://www.heise.de/news/EU-kuert-19-Rohstoffprojekte-ausserhalb-Europas-zu-strategischen-Vorhaben-11553859.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/EU-kuert-19-Rohstoffprojekte-ausserhalb-Europas-zu-strategischen-Vorhaben-11553859.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/1/4/7/shutterstock_1968703735-3bac69de409d95a8.jpeg\" alt=\"Solebecken zur Gewinnung von Lithiumcarbonat in der Wüste des US-Bundesstaats Nevada.\"></a></p><p>Die EU-Kommission will mit Partnern in verschiedenen Ländern die Abhängigkeit von Rohstofflieferanten wie China verringern und Versorgungssicherheit schaffen.</p>",
-   "date_published": "2026-12-08T18:25:28+00:00",
-   "authors": [
-    {
-     "name": "Stefan Krempl"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7643db5c0a",
-   "_first_seen": "2026-12-08T19:57:11+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7643db5c09": {
-   "title": "Apple eröffnet Developer Center in Berlin: Ternus zu Gast",
-   "url": "https://www.heise.de/news/Apple-eroeffnet-Developer-Center-in-Berlin-Ternus-zu-Gast-11553841.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Apple-eroeffnet-Developer-Center-in-Berlin-Ternus-zu-Gast-11553841.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/1/3/8/IMG_1359-67ce0c6d647f4cf5.jpeg\" alt=\"Apple-Chef John Ternus spricht vor Publikum vor einem Leuchtschriftzug\"></a></p><p>Apple eröffnet in Berlin sein erstes Developer Center in Europa. CEO John Ternus besuchte die Veranstaltung und traf Entwickler.</p>",
-   "date_published": "2026-12-08T18:25:28+00:00",
-   "authors": [
-    {
-     "name": "Malte Kirchner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7643db5c09",
-   "_first_seen": "2026-12-08T19:57:11+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7643dba628": {
-   "title": "Former cyber chiefs and CISOs rally behind Kirsten Davies ahead of confirmation vote",
-   "url": "https://cyberscoop.com/kirsten-davies-national-cyber-director-nomination-endorsement/",
-   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2267720183.jpg\" alt=\"GettyImages-2267720183.jpg\"></p><p>Former national cyber director Chris Inglis, current and former industry chief information security officers, and other cybersecurity industry officials wrote to the leaders of the Senate Homeland Security and Governmental Affairs Committee Tuesday in support of <a href=\"https://cyberscoop.com/kirsten-davies-jay-clayton-national-cyber-director/\">Kirsten Davies</a> to become the new national cyber director.</p> \n \n \n \n<p>A nomination hearing before the panel for Davies, the current chief information officer at the Defense Department, is set for Thursday, with a vote scheduled the following day.</p> \n \n \n \n<p>Davies, according to the more than 100 officials who signed the letter, “is precisely the leader for this pivotal moment” of artificial intelligence-driven threats.</p> \n \n \n \n<p>“Many of us have worked alongside Hon. Davies and witnessed her leadership in high-stakes crises,” they said in a letter first reported by CyberScoop. “She is a battle-tested cybersecurity executive who builds trust, leads high-performing teams, and handles complexity with conviction and humility.”</p> \n \n \n \n<p>Davies is in line to succeed Sean Cairncross, who had no major prior cybersecurity experience before his tenure as national cyber director from August of last year <a href=\"https://cyberscoop.com/sean-cairncross-out-national-cyber-director/\">to November</a> of this year. Before becoming DOD’s CIO, Davies held top cybersecurity posts at companies like Unilever, Estée Lauder and Barclays Africa.</p> \n \n \n \n<p>“Her nomination places a seasoned practitioner at the helm of national cyber policy — someone who has held direct responsibility for defending digital infrastructure across major global enterprises and within the Pentagon,” the officials said in their letter to Chairman Rand Paul, R-Ky., and top panel Democrat Gary Peters of Michigan. “We have long argued that in today’s threat landscape, strategic national cyber policy cannot be separated from the practical frontline realities of defending digital infrastructure.”</p> \n \n \n \n<p>They touted her accomplishments at DOD in eliminating duplicative contracts, unifying IT and cybersecurity under a single authority and implementing AI. (Al Jazeera <a href=\"https://www.aljazeera.com/news/2026/12/3/trumps-cyber-chief-pick-bought-oracle-shares-before-announcing-7bn-deal\">reported last week</a> that Davies bought shares in Oracle shortly before announcing a DOD contract with the company worth $7 billion.)</p> \n \n \n \n<p>They also said in the private sector and at DOD, she has confronted the problems raised by AI-discovered and -exploited vulnerabilities.</p> \n \n \n \n<p>“She has been accountable for both closing vulnerabilities and keeping mission-critical systems running,” the officials wrote. “She has pressed for exactly the reform this moment demands: retiring fragile legacy technology, replacing checklist compliance with continuous, risk-based defense and building a workforce skilled in both AI and cybersecurity. The National Cyber Director must now coordinate that work across federal agencies, critical infrastructure operators, and the developers of AI systems themselves. We can think of no one better prepared to do so.”</p> \n \n \n \n<p>A group of experts that included Inglis likewise <a href=\"https://cyberscoop.com/sean-cairncross-national-cyber-director-endorsement/\">vouched for Cairncross’s nomination</a> for national cyber director before his nomination hearing.</p> \n \n \n \n<p>You can read the letter below. </p> \n \n \n \n<div><object style=\"width:100%;height:600px;\" type=\"application/x-shockwave-flash\"><param name=\"allowScriptAccess\" value=\"never\"><param name=\"allowNetworking\" value=\"internal\"></object><a href=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/Hon-Kirsten-Davies-National-Cyber-Director-Support-Letter.pdf\">Hon Kirsten Davies – National Cyber Director Support Letter</a><a href=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/Hon-Kirsten-Davies-National-Cyber-Director-Support-Letter.pdf\">Download</a></div> \n<p>The post <a href=\"https://cyberscoop.com/kirsten-davies-national-cyber-director-nomination-endorsement/\">Former cyber chiefs and CISOs rally behind Kirsten Davies ahead of confirmation vote</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
-   "date_published": "2026-12-08T18:23:12+00:00",
-   "authors": [
-    {
-     "name": "Tim Starks"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7643dba628",
-   "_first_seen": "2026-12-08T19:57:11+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7643dbbe0b": {
-   "title": "SQLite 3.55.0 ends the database's entirely human-written run",
-   "url": "https://www.theregister.com/databases/2026/12/08/sqlite-3550-ends-the-databases-entirely-human-written-run/5315367",
-   "content_html": "SQLite's creator has turned to AI coding assistants to keep up with a flood of AI-generated bug reports, making version 3.55.0 the project's first release that isn't entirely human-written. It's not massively different from the previous release, version 3.54.1 from October. The new version removes the dbdump.c and vtshim.c extensions to stop AI-powered bug scanners targeting them, and adds a whole set of new command-line enhancements, including new dot-commands, new switches, and new SQL functions – which are accompanied by \"about 10,000 lines of new tests written as pure CLI scripts.\" But copious tests are normal for SQLite: it's used in everything from passenger aircraft to warships to missiles, as well as uncountable numbers of other embedded systems. Around 156,000 lines of production C are checked by some 92 million lines of test code, scripts, and data – roughly 590 times as much material. Project author D. Richard Hipp cautions that much of that total is test data rather than executable test code. The source of these numbers is an interview with Hipp on HackerNoon, called The Last Human Release of SQLite. SQLite is a tiny project from a tiny team. There are only six committers, \"really three of them are active,\" and all the bugs go through Hipp himself or Dan Kennedy. Although it is fully FOSS, it's released as public domain software, and Dr Hipp and his collaborators do not accept code contributions from outside the team. As the GitHub mirror of the source code says: Because SQLite is in the public domain, we do not normally accept pull requests, because if we did take a pull request, the changes in that pull request might carry a copyright and the SQLite source code would then no longer be fully in the public domain. What the project developers do accept is bug and vulnerability reports, and the lengthy interview reveals that the volume of these has risen substantially since October. There are now dozens a day, every day, absorbing so much more of Dr Hipp's time that his regular runs have dropped from 30 or 35 miles a week down to 15 or so. The cause is, of course, armies of LLM bots probing the software for vulnerabilities. Many reports arise from the bots misinterpreting the documentation or going wrong in other ways, and even the real problems are strange obscure things that are unlikely to affect actual users – but even so, Dr Hipp is the person who has to go through them all, triage them, and, where necessary, fix them. As a result, swamped by bot-generated bug reports, he is resorting to LLM coding assistance himself to maintain SQLite, and the new version is the first one produced this way. On the same day that the new version appeared, we also read this moving Mastodon post from \"Dio9sys,\" talking about how difficult it's becoming to remain interested and involved in FOSS when almost every project seems to be enthusiastically adopting coding bots. Indeed, we reported on Alpine Linux doing so earlier today. Dio9sys has our sympathies. We've received reader comments accusing us of going full-on pro-AI, which is not the case at all. We don't like it, don't trust it, and don't use any of it for anything except natural language translation. Personally, we rather distrust any software built with it, but if we were to refuse to write anything about any project that included LLM-generated code, that would mean this became the NetBSD and Haiku section of The Register, and there just isn't that much news in that subset of the FOSS world. So, we try just to share information about fun, new, or original tools built with the automated plagiarism bots. ®",
-   "date_published": "2026-12-08T18:22:31+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=230541&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7643dbbe0b",
-   "_first_seen": "2026-12-08T19:57:11+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7643dbe975": {
-   "title": "Anzeige: Wegen Riker zerstörte Enterprise fällt als Lego-Set erneut auf Amazon-Tief",
-   "url": "https://www.golem.de/news/anzeige-wegen-riker-zerstoerte-enterprise-faellt-als-lego-set-erneut-auf-amazon-tief-2612-216151.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216151-612975-612973_rc.jpg\" width=\"416\" height=\"234\" alt=\"216151-612975-612973_rc.jpg\">Die Lego Enterprise ist bei Amazon wieder zum Black-Friday-Preis zu haben. Das Set mit Star-Trek-Lizenz war dort nie günstiger. (<a href=\"https://www.golem.de/specials/star-trek/\">Star Trek</a>, <a href=\"https://www.golem.de/specials/lego/\">Lego</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216151&amp;page=1&amp;ts=1796753402\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-08T18:21:11+00:00",
-   "authors": [
-    {
-     "name": "Benjamin Gründken"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7643dbe975",
-   "_first_seen": "2026-12-08T19:57:11+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7643ea7ee2": {
    "title": "Gescheitert: Kanadische Indigene wollten Netzbetreiber kaufen",
    "url": "https://www.heise.de/hintergrund/Gescheitert-Kanadische-Indigene-wollten-Netzbetreiber-kaufen-11552857.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -10469,6 +10134,60 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7640a428f2",
    "_first_seen": "2026-12-13T18:00:25+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7640b54f00": {
+   "title": "ChatGPT, Claude und Co.: Bin ich ein schlechter Mensch, weil ich KI-Chatbots nutze?",
+   "url": "https://www.spiegel.de/netzwelt/web/chatgpt-claude-und-co-bin-ich-ein-schlechter-mensch-weil-ich-ki-chatbots-nutze-a-6074644f-a8fb-4416-9110-a794b090f2c7#ref=rss",
+   "content_html": "Zusammengeklautes Trainingsmaterial, der Energieverbrauch, Sorgen vor einem Ende des Selbstdenkens oder gar der Menschheit: Gegen KI-Chatbots wird vieles ins Feld geführt. Ist es verwerflich, sie zu benutzen?",
+   "date_published": "2026-12-13T19:37:40+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/48c92389-eb68-4d53-8762-55728723bc9d_w520_r2.08_fpx68.69_fpy55.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7640b54f00",
+   "_first_seen": "2026-12-13T19:47:01+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7640b72d99": {
+   "title": "Top 10: Die beste Soundbar mit Subwoofer im Test – Bose vor Teufel und JBL",
+   "url": "https://www.heise.de/bestenlisten/testsieger/top-10-die-beste-soundbar-mit-subwoofer-im-test-bose-vor-teufel-und-jbl/xkbd9gb?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p>Soundbars sind platzsparend, einfach zu installieren und verbessern den Sound von TV oder Beamer erheblich. Wir zeigen die besten Soundbars mit Subwoofer.</p>",
+   "date_published": "2026-12-13T19:14:38+00:00",
+   "authors": [
+    {
+     "name": "heise online"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7640b72d99",
+   "_first_seen": "2026-12-13T19:47:01+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7640b72d96": {
+   "title": "Kyiv 2027: Ukrainer baut Strategiespiel mit Claude Code",
+   "url": "https://www.heise.de/news/Bei-Kyiv-2027-verteidigt-man-die-ukrainische-Hauptstadt-Spiel-entstand-mit-KI-11558753.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Bei-Kyiv-2027-verteidigt-man-die-ukrainische-Hauptstadt-Spiel-entstand-mit-KI-11558753.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/6/3/2/hit-high-rise__1_-407750cde3028c38.jpeg\" alt=\"\"></a></p><p>Ein Kiewer Entwickler hat in nur 25 Tagen ein Strategiespiel gebaut, in dem man die Stadt vor Luftangriffen schützen muss. Die gehören auch zu seinem Alltag.</p>",
+   "date_published": "2026-12-13T19:14:38+00:00",
+   "authors": [
+    {
+     "name": "Niklas Engelking"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7640b72d96",
+   "_first_seen": "2026-12-13T19:47:01+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7640b37273": {
+   "title": "This autumn, AI agents began stealing money from lenders and banks — read Group-1B’s report",
+   "url": "https://databreaches.net/2026/12/13/this-autumn-ai-agents-began-stealing-money-from-lenders-and-banks-read-group-1bs-report/",
+   "content_html": "On 19 October, a program drained a Hyderabad lender with 183 transfers in 87 minutes. One every 28 seconds. A year ago, analysts treated scenarios like this as predictions. This autumn, they made headlines. Behind these attacks are free tools that carry out an intrusion on their own once the operator names a target. They...",
+   "date_published": "2026-12-13T18:22:22+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7640b37273",
+   "_first_seen": "2026-12-13T19:47:01+00:00"
   }
  }
 }
