@@ -1,86 +1,12 @@
 {
- "updated": "2026-12-14T20:45:54+00:00",
+ "updated": "2026-12-14T21:51:41+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-14T12:03:05+00:00",
-  "newest": "2026-12-14T20:23:14+00:00",
-  "new_items": 10
+  "oldest": "2026-12-14T12:25:30+00:00",
+  "newest": "2026-12-14T21:32:28+00:00",
+  "new_items": 5
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e76429bbf65": {
-   "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
-   "content_html": "The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack with an AI-assisted component.",
-   "date_published": "2026-12-09T21:33:53+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltba2ee27213c7f2cc/6b19b8ccf517c33a2d11fa83/robot_peeking_through_blinds-Moor_Studio-GettyImages-1746666469.jpg?width=1600&amp;quality=80&amp;disable=upscale"
-    }
-   ],
-   "authors": [
-    {
-     "name": "Alexander Culafi"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76429bbf65",
-   "_first_seen": "2026-12-09T21:34:10+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764284ebef": {
-   "title": "Critical Microsoft NemesIIS bug under widespread attack just hours after disclosure",
-   "url": "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704",
-   "content_html": "Attackers have exploited a critical, unauthenticated remote code execution vulnerability dubbed NemesIIS, affecting Microsoft's IIS and .NET Framework, to compromise more than 700 organizations within 24 hours of its disclosure, according to Huntress. Redmond disclosed the code-injection vulnerability, tracked as CVE-2026-142748, during December’s massive Patch Tuesday CVE dump, initially labeling it as “exploitation more likely.” Searchlight Cyber and OpenAI jointly reported the vulnerability to Microsoft on December 2. IIS is Microsoft's web server software for Windows, hosting websites and applications, including ASP.NET apps. The vulnerability allows attackers to execute code on affected servers without authenticating. It’s also “trivial” to exploit, security analysts tell us. “A single web request containing a specially crafted path is all that is required for exploitation,” watchTowr threat-intel analysts said on Wednesday. Because the issue exists in the ASP.NET runtime compilation pipeline - not in a specific application - third-party apps and frameworks that use this pipeline may also be affected. “It’s hard to overstate just how large the attack surface is for a vulnerability like this,” Jake Knott, head of threat intelligence at exposure management firm watchTowr, told The Register. “ASP.NET on the .NET Framework is everywhere and has been for decades, powering everything from bespoke internal web applications and hobby deployments to some of the largest enterprise applications and software out there.” Soon after Microsoft published its Patch Tuesday fix, VulnCheck released a root-cause analysis with a basic proof-of-concept exploit, and Searchlight Cyber published a full technical write-up a day later. Also on Wednesday, both the US Cybersecurity and Infrastructure Security Agency (CISA) and the UK’s National Cyber Security Centre (NCSC) warned that the bug was under attack. The NCSC “strongly urges” defenders to follow Microsoft’s upgrade guidance, and where possible, isolate affected systems and replace them with fully patched versions. Organizations should also restart affected servers after patching and investigate for signs of compromise, as applying the updates alone will not remove attackers who have already gained access. CISA set a Saturday deadline for American federal agencies to update their systems to fixed versions. Within a day of the flaw's disclosure, private security firms began reporting widespread exploitation. As of 1900 UTC, Huntress analysts told The Register that they have observed 877 compromised IIS servers across 788 organizations. So far, no one has attributed these attacks to a specific criminal group or multiple named groups. Post-exploitation activity includes enumeration commands, cryptominers, privilege escalation tools, credential harvesting - specifically AWS credentials and secrets - webshells, and Cobalt Strike beacons. “The window where attackers were just running whoami and poking around closed fast,” Ben Bernstein, Huntress cybersecurity advisors manager, told The Register. “Our SOC is now seeing active post-exploitation across these incidents, including webshells, XMRig cryptominers, GodPotato for privilege escalation to SYSTEM, and targeted searches for AWS keys and ASP.NET machine keys inside web directories.” GodPotato is a Windows privilege escalation tool that allows attackers with existing service-level account privileges to elevate to SYSTEM control. “In several incidents, actors are also pulling down NukeRAT, an open-source C2 framework, to maintain access,” Bernstein added. “Given how trivial it is to fire off an exploit for NemesIIS, we are likely looking at a mix of automated scanners, AI-assisted tools, and human operators rushing to claim footholds before organizations patch, setting the stage for follow-on attacks like ransomware.” Mandiant CTO Charles Carmakal also weighed in on Wednesday, warning that the Google-owned incident response biz is aware of active exploitation, and urging organizations to apply Microsoft's .NET Framework patches “as soon as possible” and also restart affected servers. “Given the active exploitation, even if you patch your systems today, please examine your IIS systems for evidence of compromise and unexpected files on disk,” Carmakal said on LinkedIn. “Some incidents involve the theft of the ASP.NET machineKey. You may need to rotate the machine keys and any exposed application secrets after patching. Patching alone will not eradicate post-exploitation access or prevent attackers from using stolen machine keys to regain code execution via ViewState.” Microsoft did not immediately respond to The Register’s inquiries, including how many organizations have been compromised. We will update this story as we learn more. ®",
-   "date_published": "2026-12-09T21:23:13+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5299596&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764284ebef",
-   "_first_seen": "2026-12-09T21:34:10+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76428613df": {
-   "title": "NemesIIS is living up to its name: Hackers are scanning servers for latest Microsoft vulnerability",
-   "url": "https://cyberscoop.com/nemesiis-cve-2026-142748-microsoft-aspnet-vulnerability-exploited/",
-   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2305359426-1.jpg\" alt=\"GettyImages-2305359426-1.jpg\"></p><p>Security researchers said Wednesday that attackers began exploiting a critical, newly patched vulnerability in Microsoft’s ASP.NET software within hours of its disclosure, reaching hundreds of servers before many administrators had a chance to install the patch.</p> \n \n \n \n<p>The flaw, tracked as CVE-2026-142748 and dubbed “NemesIIS,” carries a 9.8 on the CVSS scale. Microsoft and the security firm Searchlight Cyber <a href=\"https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/\">disclosed it Tuesday</a> as part of the company’s December security updates. It allows an unauthenticated attacker to run code on a server with a single crafted web request, no login required. Affected systems run ASP.NET applications on the .NET Framework and Windows Server versions dating to 2012. Newer .NET platforms are not affected. Searchlight described the bug as a chain of logic errors rather than memory corruption, exploitable in default configurations.</p> \n \n \n \n<p>Cybersecurity firm Huntress said <a href=\"https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet\">it observed exploitation</a> in the hours after the patch was released, affecting at least 400 servers across 200 organizations in its telemetry. Researchers said the activity appeared to be early-stage reconnaissance: basic commands testing whether servers could be compromised, with no evidence of lateral movement, credential access or data theft. Requests came from multiple internet addresses, and Huntress said it had not attributed them to a named group.</p> \n \n \n \n<p>VulnCheck detected exploitation Wednesday morning, estimating that at least 2.2 million internet-facing hosts run Microsoft products that use IIS, the affected Windows web server software. Its data showed roughly 245,000 hosts advertising ASP.NET version 4.0 and more than 111,000 running Exchange.</p> \n \n \n \n<p>Coalition, a cyber insurance provider, said its honeypot network recorded 6,251 requests attempting to exploit the vulnerability from 61 addresses in 22 countries between 7 a.m. and 3 p.m. UTC Wednesday. The company began notifying more than 15,000 policyholders it considered potentially at risk.</p> \n \n \n \n<p>“The threat is not theoretical; it is real,” said Joe Toomey, vice president of underwriting security at Coalition. “Mark my words, this is going to be significant and dramatic. Ransomware, data exfiltration, and extortion… the whole boat. This will be the most impactful vulnerability we’ve seen this year. Patching this is on a different level of urgency.”</p> \n \n \n \n<p>WatchTowr and ThreatLocker, two other security firms, also reported exploitation attempts matching public exploit code. ThreatLocker said it saw activity within three minutes of the announcement, mostly attackers running simple commands such as “whoami” to test exploitability.</p> \n \n \n \n<p>Researchers noted that successful exploitation leaves unusual traces. Huntress said standard HTTP status codes are unreliable indicators of a successful attack and identified a distinct footprint left by code compilation: 182 Visual Basic compiler processes across 91 compilation events on systems it examined.</p> \n \n \n \n<p>The speed of the activity reflects broader changes in the vulnerability landscape, said Danny Jenkins, CEO of ThreatLocker. He said artificial intelligence tools are helping identify flaws faster than humans can, compressing the time between disclosure and attack.</p> \n \n \n \n<p>“Every disclosure starts a timer,” he said.</p> \n \n \n \n<p>Huntress warned that patching alone will not remove attackers who have already gained access to a server.</p> \n \n \n \n<p>No data theft or ransomware linked to the flaw has been reported so far.</p> \n<p>The post <a href=\"https://cyberscoop.com/nemesiis-cve-2026-142748-microsoft-aspnet-vulnerability-exploited/\">NemesIIS is living up to its name: Hackers are scanning servers for latest Microsoft vulnerability</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
-   "date_published": "2026-12-09T21:12:38+00:00",
-   "authors": [
-    {
-     "name": "Greg Otto"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76428613df",
-   "_first_seen": "2026-12-09T21:34:10+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764287b1d4": {
-   "title": "Bare metal host Latitude.sh breach led to customer server hacks",
-   "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/10/21/cloud-servers.jpg\" alt=\"cloud-servers.jpg\"></p>Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
-   "date_published": "2026-12-09T20:58:20+00:00",
-   "authors": [
-    {
-     "name": "Bill Toulas"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764287b1d4",
-   "_first_seen": "2026-12-09T21:34:10+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642808ee0": {
-   "title": "Dark Web History – Why the US Navy Gave Away Onion Routing",
-   "url": "https://www.darknet.org.uk/2026/12/dark-web-history-why-us-navy-stickler/",
-   "content_html": "<p><img src=\"https://www.darknet.org.uk/wp-content/uploads/2026/12/dark-web-history-why-us-navy-stickler.webp\" alt=\"dark-web-history-why-us-navy-stickler.webp\"></p>Onion routing began in a US Navy lab in 1995, and Tor grew out of it. A summary of the Stickler Files episode on dark web history: why a network only the Navy used would have pointed back at the Navy, and who came to share it.",
-   "date_published": "2026-12-09T20:50:31+00:00",
-   "authors": [
-    {
-     "name": "Darknet"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642808ee0",
-   "_first_seen": "2026-12-09T21:34:10+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e76429e9813": {
    "title": "Advocates press Congress to include Stop CSAM Act in defense bill",
    "url": "https://cyberscoop.com/stop-csam-act-ndaa-encryption-section-230-hawley-durbin/",
@@ -105,21 +31,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76429fd03e",
-   "_first_seen": "2026-12-09T22:58:29+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76429aa60f": {
-   "title": "1988 VHS rental privacy law can apply to online video consumers, high court rules",
-   "url": "https://therecord.media/supreme-court-1988-vppa-online-video-ruling",
-   "content_html": "The 1988 Video Privacy Protection Act still has legs, the Supreme Court ruled in a decision that could carry significant implications for targeted advertising and data brokers.",
-   "date_published": "2026-12-09T21:43:52+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/supreme_court_juliana_uribbe_unsplash_85b4cf2dad.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76429aa60f",
    "_first_seen": "2026-12-09T22:58:29+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e764290f796": {
@@ -9621,6 +9532,78 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7647533082",
    "_first_seen": "2026-12-14T20:45:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647631e67": {
+   "title": "Design für die nächste Serie von Euro-Banknoten steht fest",
+   "url": "https://www.heise.de/news/Design-fuer-die-naechste-Serie-von-Euro-Banknoten-steht-fest-11560691.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Design-fuer-die-naechste-Serie-von-Euro-Banknoten-steht-fest-11560691.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/6/1/2/20261214_Banknotes-design-reveal__FXA2564-b17bf7b58bdd2be4.jpeg\" alt=\"\"></a></p><p>Der EZB-Rat entscheidet sich für den Entwurf eines Regensburger Designerpaars. Die ersten neuen Banknoten sollen Anfang der 2030er Jahre in Umlauf kommen.</p>",
+   "date_published": "2026-12-14T21:32:28+00:00",
+   "authors": [
+    {
+     "name": "Andreas Knobloch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647631e67",
+   "_first_seen": "2026-12-14T21:51:41+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76476da0b8": {
+   "title": "StormBamboo Uses Nepali Disaster to Phish Tibetans",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans",
+   "content_html": "The China-linked group exploited the deadly Nepal-Tibet floods in spear-phishing emails, deploying a malware chain that delivers the Sliver C2 implant to Tibetan targets.",
+   "date_published": "2026-12-14T21:09:59+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt7feb2db9688fe0df/6b204acc1727868b8c63c540/Hacking_Chinese_flag_background-Bill_Hinton_Photography-GettyImages-591881449.jpg?width=1600&amp;quality=80&amp;disable=upscale"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Alexander Culafi"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76476da0b8",
+   "_first_seen": "2026-12-14T21:51:41+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76476e6199": {
+   "title": "Official Windows Mailbird installer compromised to push malware",
+   "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/14/mailbird.jpg\" alt=\"mailbird.jpg\"></p>An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]",
+   "date_published": "2026-12-14T21:02:58+00:00",
+   "authors": [
+    {
+     "name": "Bill Toulas"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76476e6199",
+   "_first_seen": "2026-12-14T21:51:41+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76476f914a": {
+   "title": "12V-2x-6-Kabel mit Lastverteilung und Notabschaltung",
+   "url": "https://www.heise.de/news/12V-2x-6-Kabel-mit-Lastverteilung-und-Notabschaltung-11560477.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/12V-2x-6-Kabel-mit-Lastverteilung-und-Notabschaltung-11560477.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/5/0/4/WireBalance-Aufrmacher-d641a66dcd023d67.png\" alt=\"\"></a></p><p>Ein spezielles Kabel von Thermal Grizzly soll schmelzende Stecker bei Grafikkarten und Netzteilen verhindern. Es ist nicht gerade billig.</p>",
+   "date_published": "2026-12-14T20:52:09+00:00",
+   "authors": [
+    {
+     "name": "Nico Ernst"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76476f914a",
+   "_first_seen": "2026-12-14T21:51:41+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76476f9149": {
+   "title": "Google Shopping: „Todesurteil“ für unabhängige Preisvergleichsportale?",
+   "url": "https://www.heise.de/hintergrund/Google-Shopping-Todesurteil-fuer-unabhaengige-Preisvergleichsportale-11560641.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Google-Shopping-Todesurteil-fuer-unabhaengige-Preisvergleichsportale-11560641.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/5/8/7/shutterstock_1711140016-39ec2da518ea3ce9.jpeg\" alt=\"Ein kleiner Einkaufswagen mit Kartons steht auf einer Notebook-Tastatur\"></a></p><p>Jahrelang kämpften Preisvergleicher um faire Behandlung bei Google. Nun warnt ein Ex-Idealo-Manager vor einem „Todesurteil“ durch Googles DMA-Umbau.</p>",
+   "date_published": "2026-12-14T20:52:09+00:00",
+   "authors": [
+    {
+     "name": "Dr. Volker Zota"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76476f9149",
+   "_first_seen": "2026-12-14T21:51:41+00:00"
   }
  }
 }
