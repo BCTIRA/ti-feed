@@ -1,198 +1,12 @@
 {
- "updated": "2026-12-14T05:17:29+00:00",
+ "updated": "2026-12-14T07:38:44+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-11T20:25:42+00:00",
-  "newest": "2026-12-14T05:12:49+00:00",
-  "new_items": 2
+  "oldest": "2026-12-12T06:06:57+00:00",
+  "newest": "2026-12-14T07:22:48+00:00",
+  "new_items": 14
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e764210c9ed": {
-   "title": "Ransomware: Hacker fordern von Nestlé 80 Millionen Dollar Lösegeld",
-   "url": "https://www.golem.de/news/ransomware-hacker-fordern-von-nestle-80-millionen-dollar-loesegeld-2612-216158.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216158-612998-612996_rc.jpg\" width=\"416\" height=\"234\" alt=\"216158-612998-612996_rc.jpg\">Eine Ransomware-Gruppe fordert 80 Millionen US-Dollar von Nestlé. Erste Proben deuten auf interne Konten und Zahlungsprotokolle hin. (<a href=\"https://www.golem.de/specials/ransomware/\">Ransomware</a>, <a href=\"https://www.golem.de/specials/microsoft/\">Microsoft</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216158&amp;page=1&amp;ts=1796799541\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-09T07:02:05+00:00",
-   "authors": [
-    {
-     "name": "Andreas Donath"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764210c9ed",
-   "_first_seen": "2026-12-09T07:08:32+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764211cbef": {
-   "title": "KI und Verschlüsselung: Anthropic zieht bei Claude die Krypto-Bremse",
-   "url": "https://www.golem.de/news/ki-und-verschluesselung-anthropic-zieht-bei-claude-die-krypto-bremse-2612-216157.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216157-612992-612990_rc.jpg\" width=\"416\" height=\"234\" alt=\"216157-612992-612990_rc.jpg\">Anthropic begrenzt Claude bei Kryptografie, um Missbrauch zu erschweren. Defensive Sicherheitsarbeit soll weiter möglich bleiben. (<a href=\"https://www.golem.de/specials/anthropic/\">Anthropic</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216157&amp;page=1&amp;ts=1796798822\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-09T06:52:32+00:00",
-   "authors": [
-    {
-     "name": "Andreas Donath"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764211cbef",
-   "_first_seen": "2026-12-09T07:08:32+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764212e1b4": {
-   "title": "Voxel Series-1: 20.000-Dollar-Roboter soll im Haushalt helfen",
-   "url": "https://www.golem.de/news/voxel-series-1-20-000-dollar-roboter-soll-im-haushalt-helfen-2612-216156.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216156-612986-612984_rc.jpg\" width=\"416\" height=\"234\" alt=\"216156-612986-612984_rc.jpg\">Der Haushaltsroboter Voxel Series-1 soll aufräumen, Gegenstände holen und Pflanzen gießen. Der US-Start ist für 2028 geplant. (<a href=\"https://www.golem.de/specials/robots/\">Roboter</a>, <a href=\"https://www.golem.de/specials/smarthome/\">Smart Home</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216156&amp;page=1&amp;ts=1796798402\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-09T06:41:58+00:00",
-   "authors": [
-    {
-     "name": "Andreas Donath"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764212e1b4",
-   "_first_seen": "2026-12-09T07:08:32+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764212f216": {
-   "title": "Von KI zu Quantum: Der globale Wettlauf um den nächsten großen Technologiesprung",
-   "url": "https://www.heise.de/meinung/Von-KI-zu-Quantum-Der-globale-Wettlauf-um-den-naechsten-grossen-Technologiesprung-11553241.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/meinung/Von-KI-zu-Quantum-Der-globale-Wettlauf-um-den-naechsten-grossen-Technologiesprung-11553241.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/8/3/4/shutterstock_1443036710_overlay_analyse-2ea3369b232b70b5.jpeg\" alt=\"Visualisierung einer hochenergetischen Teilchenkollision mit Lichtstrahlen.\"></a></p><p>Mit dem Quantum Act benennt die EU-Kommission die richtigen Schwächen in der europäischen Tech-Forschung. Aber was folgt aus dieser Erkenntnis?</p>",
-   "date_published": "2026-12-09T06:41:16+00:00",
-   "authors": [
-    {
-     "name": "Prof. Dennis-Kenji Kipker"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764212f216",
-   "_first_seen": "2026-12-09T07:08:32+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764212f215": {
-   "title": "heise+ | Starthilfe für CarPlay: Tipps, Troubleshooting, versteckte Funktionen",
-   "url": "https://www.heise.de/hintergrund/Starthilfe-fuer-CarPlay-Tipps-Troubleshooting-versteckte-Funktionen-11550455.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Starthilfe-fuer-CarPlay-Tipps-Troubleshooting-versteckte-Funktionen-11550455.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/4/1/3/mi_27_01_hze_carplay_aufmacher_digital_kopie-90095ba7294a16ff.jpeg\" alt=\"CarPlay in Aktion (Illustration)\"></a></p><p>Apples Autointegration ist bewusst schlicht gehalten, die Einstellungen liegen etwas verstreut. Unsere 16 Tipps helfen Ihnen, alle Funktionen zu nutzen.</p>",
-   "date_published": "2026-12-09T06:41:16+00:00",
-   "authors": [
-    {
-     "name": "Holger Zelder"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764212f215",
-   "_first_seen": "2026-12-09T07:08:32+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764212f214": {
-   "title": "Ermittler: Megaspeed „ermöglichte“ Chip-Schmuggel nach China",
-   "url": "https://www.heise.de/news/Ermittler-Megaspeed-ermoeglichte-Chip-Schmuggel-nach-China-11554103.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Ermittler-Megaspeed-ermoeglichte-Chip-Schmuggel-nach-China-11554103.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/2/7/6/shutterstock_2815368747-7fcb878bba4f4691.jpeg\" alt=\"Ein Firmenschild mit dem Nvidia-Logo und eine US-Flagge im Hintergrund\"></a></p><p>Nvidia fand kaum Unregelmäßigkeiten bei Megaspeed, die für Unruhe beim Chip-Riesen sorgt. US-Ermittler greifen nun zu klaren Worten.</p>",
-   "date_published": "2026-12-09T06:41:16+00:00",
-   "authors": [
-    {
-     "name": "dpa"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764212f214",
-   "_first_seen": "2026-12-09T07:08:32+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764212f212": {
-   "title": "KI-Labore finden wohl Lücken in Verschlüsselung, Anthropic zieht nun die Bremse",
-   "url": "https://www.heise.de/news/Anthropic-verbietet-Claude-gaengige-Verschluesselung-zu-knacken-11554085.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Anthropic-verbietet-Claude-gaengige-Verschluesselung-zu-knacken-11554085.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/2/6/7/shutterstock_2550518111-267ab5f57bfada2a.jpeg\" alt=\"Ein Smartphone mit dem Schriftzug Anthropic auf dem Display liegt auf einer Tastatur.\"></a></p><p>Noch ist nicht klar, welche Schwachstellen KI-Labore in Kryptografie gefunden haben. Jetzt passt Anthropic die Nutzungsregeln an, um Angriffe zu verhindern.</p>",
-   "date_published": "2026-12-09T06:41:16+00:00",
-   "authors": [
-    {
-     "name": "Martin Holland"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764212f212",
-   "_first_seen": "2026-12-09T07:08:32+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642135178": {
-   "title": "OpenWrt shrinks security support window, citing its small and part-time team",
-   "url": "https://www.theregister.com/security/2026/12/09/openwrt-shrinks-security-support-window-citing-its-small-and-part-time-team/5315472",
-   "content_html": "The OpenWrt project, creator of a popular Linux-based OS used in a great many Wi-Fi routers, has decided to reduce the number of versions for which it will provide patches and other security support. A Tuesday post by maintainer Hauke Mehrtens reminds readers that OpenWRT’s previous policy saw it support each major release “for at least one year, or six months after the next major release, whichever was later.” The project’s new policy is to support each major release until the next major release is published. As it happens, OpenWrt’s existing policy means it is currently only providing patches for version 25.12, which debuted in March 2026 – 13months after the previous 24.10 release. But the OpenWrt team plans to deliver its next major release in February 2027, an eleven-month gap between releases which under its old policy would have seen it continue to maintain version 25.12. Mehrtens said the project needs to change its support policy because “Maintaining older releases requires significant effort.” “OpenWrt release management is handled by a small group of volunteers in their spare time,” he added. “By reducing the number of supported releases, we can focus our limited resources on properly maintaining current versions.” “We want to be transparent about these limitations rather than create a false sense of security by promising support we cannot reliably provide,” he added. This is not good news because many vendors of white label Wi-Fi routers use OpenWrt, often in the devices that ISPs and telcos provide to their end customers. That practice means many millions of OpenWrt devices are in production. Thankfully, many of those devices run prplOS – a downstream version of OpenWrt maintained by a dedicated foundation. Mehrtens’ post acknowledges that OpenWrt’s changed support policy may not be ideal for commercial users. “If you are a company that needs longer support for OpenWrt releases, we would like [it] if something like the Debian LTS program is set up,” he wrote. That program is called Freexian and provides five years of support for Debian releases. OpenWrt’s policy change is yet another example of a widely used open-source project struggling to find the resources needed to keep it performing at its best – a known and long-running problem immortalized in XKCD 2347 that continues to defy a solution. ®",
-   "date_published": "2026-12-09T06:37:35+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5315477&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642135178",
-   "_first_seen": "2026-12-09T07:08:32+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642135174": {
-   "title": "Samsung takes a chill bill: $14.5 billion for datacenter cooling outfit Modexus",
-   "url": "https://www.theregister.com/off-prem/2026/12/09/samsung-takes-a-chill-bill-145-billion-for-datacenter-cooling-outfit-modexus/5315465",
-   "content_html": "Samsung has decided to expand its datacenter cooling business by spending $14.5 billion to acquire US company Modexus. The Korean giant will pay $267.35 per share, 38 percent more than the $192 investors were paying at the start of trading on Tuesday. Samsung didn’t say why it is willing to pay that premium, although by some measures it’s getting Modexus cheap as the cooling company’s scrip topped $297 in June. The Korean giant notes that Modexus is a supplier to “major North American hyperscalers and data center operators.” Modexus staged an Investor Day in mid-November and forecast 40 percent to 55 percent revenue growth in the years 2027 to 2029, with 60 to 80 percent of that growth to come from datacenter sales. Samsung will operate Modexus as a subsidiary, the same arrangement the Korean giant used last year when it acquired Germany-based cooling outfit FläktGroup. At the time Samsung noted that FläktGroup is a supplier to the Stargate Project, the $500 billion plan to build 10GW worth of datacenters, plus “other major hyperscale customers.” Debate about whether the AI market is overheated continues to rumble, but Samsung is clearly of the opinion that there’s money to be made in HVAC and that there will be for years to come. The company also said investors can expect it to continue spending on cooling, robotics, and medical technology. Samsung is not alone in seeing demand for kit that helps to keep datacenters humming. Japan’s NTT Group yesterday announced it’s taken a stake in a US-based startup called Emerald AI which it says “orchestrates AI computing workloads and onsite energy resources so that a data center can dynamically adjust its power consumption in response to grid conditions while maintaining quality of service for critical AI workloads.” “Emerald AI’s initiatives are highly compatible with the AI infrastructure businesses operated by the NTT Group,” the company said – a reference to the 150-plus datacenters the Japanese giant owns. Samsung expects the Modexus deal to close in the middle of 2027. ® ®",
-   "date_published": "2026-12-09T06:37:35+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=239227&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642135174",
-   "_first_seen": "2026-12-09T07:08:32+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764213ee4e": {
-   "title": "Powerco verfehlt Produktionsziel: Der schwierige Hochlauf der Batteriezellproduktion in Salzgitter",
-   "url": "https://www.golem.de/news/powerco-verfehlt-produktionsziel-der-schwierige-hochlauf-der-batteriezellproduktion-in-salzgitter-2612-216146.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216146-612938-612936_rc.jpg\" width=\"416\" height=\"234\" alt=\"216146-612938-612936_rc.jpg\">Vor einem Jahr hat Powerco seine Batteriezellfabrik in Salzgitter in Betrieb genommen. Vom geplanten Ausbauziel ist die VW-Tochter weit entfernt. Eine Exklusivmeldung von Friedhelm Greis (<a href=\"https://www.golem.de/specials/akku/\">Akku</a>, <a href=\"https://www.golem.de/specials/technologie/\">Technologie</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216146&amp;page=1&amp;ts=1796797801\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-09T06:31:39+00:00",
-   "authors": [
-    {
-     "name": "Friedhelm Greis"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764213ee4e",
-   "_first_seen": "2026-12-09T07:08:32+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76421ce233": {
-   "title": "Atomkraft: Frankreich peilt bis zu 20 neue Atomreaktoren an",
-   "url": "https://www.golem.de/news/atomkraft-frankreich-peilt-bis-zu-20-neue-atomreaktoren-an-2612-216155.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216155-612980-612978_rc.jpg\" width=\"416\" height=\"234\" alt=\"216155-612980-612978_rc.jpg\">Frankreich plant bis zu 20 neue Atomreaktoren. Für die ersten sechs sind staatliche Beihilfen genehmigt worden. Die Kosten sind auf 72,8 Milliarden Euro gestiegen. (<a href=\"https://www.golem.de/specials/atomkraft/\">Atomkraft</a>, <a href=\"https://www.golem.de/specials/politik-recht/\">Politik</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216155&amp;page=1&amp;ts=1796797141\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-09T06:22:13+00:00",
-   "authors": [
-    {
-     "name": "Andreas Donath"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76421ce233",
-   "_first_seen": "2026-12-09T07:08:32+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76421ce22a": {
-   "title": "Anzeige: Microsoft Purview: Sensible Unternehmensdaten schützen",
-   "url": "https://www.golem.de/news/anzeige-microsoft-purview-sensible-unternehmensdaten-schuetzen-2612-216154.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216154-612971-612969_rc.jpg\" width=\"416\" height=\"234\" alt=\"216154-612971-612969_rc.jpg\">Microsoft Purview ermöglicht den gezielten Schutz sensibler Unternehmensdaten. Ein Workshop vermittelt den Einsatz von Datenklassifizierung und Sicherheitsrichtlinien. (<a href=\"https://www.golem.de/specials/golemakademie/\">Golem Karrierewelt</a>, <a href=\"https://www.golem.de/specials/serverapps/\">Server-Applikationen</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216154&amp;page=1&amp;ts=1796796902\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-09T06:22:13+00:00",
-   "authors": [
-    {
-     "name": "Golem Karrierewelt"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76421ce22a",
-   "_first_seen": "2026-12-09T07:08:32+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76421f13f1": {
-   "title": "Anthropic verbietet Claude, gängige Verschlüsselung zu knacken",
-   "url": "https://www.heise.de/news/Anthropic-verbietet-Claude-gaengige-Verschluesselung-zu-knacken-11554085.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Anthropic-verbietet-Claude-gaengige-Verschluesselung-zu-knacken-11554085.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/2/6/7/shutterstock_2550518111-267ab5f57bfada2a.jpeg\" alt=\"Ein Smartphone mit dem Schriftzug Anthropic auf dem Display liegt auf einer Tastatur.\"></a></p><p>Noch ist nicht klar, welche Schwachstellen KI-Labore in Kryptografie gefunden haben. Jetzt passt Anthropic die Nutzungsregeln an, um Angriffe zu verhindern.</p>",
-   "date_published": "2026-12-09T06:01:07+00:00",
-   "authors": [
-    {
-     "name": "Martin Holland"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76421f13f1",
-   "_first_seen": "2026-12-09T07:08:32+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76421a1691": {
-   "title": "Mittwoch: Auszeichnung für „Anno 117“, KI-Bildmodell mit Photoshop-Funktionen",
-   "url": "https://www.heise.de/news/Mittwoch-Auszeichnung-fuer-Anno-117-KI-Bildmodell-mit-Photoshop-Funktionen-11554069.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Mittwoch-Auszeichnung-fuer-Anno-117-KI-Bildmodell-mit-Photoshop-Funktionen-11554069.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/2/5/9/mittwoch-265b4a08dffc5661.jpeg\" alt=\"Screenshot aus Anno 117; Mittwoch: Entwicklerpreis-Gewinner, KI-Bildmodellierer, Hochschulen-KI-Analyse, Uber-Investitionen &amp; Netzbetreiber-Flop\"></a></p><p>Gewinner des Entwicklerpreises 2026 + Googles KI-Bildbearbeitung + KI-Verbreitung an Hochschulen + Uber-Expansion in Südamerika + Fiasko indigener Netzbetreiber</p>",
-   "date_published": "2026-12-09T05:31:21+00:00",
-   "authors": [
-    {
-     "name": "Frank Schräer"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76421a1691",
-   "_first_seen": "2026-12-09T07:08:32+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e76422236cd": {
    "title": "No more application data silos: Everpure outlines the secret to data management success",
    "url": "https://www.theregister.com/ai-ml/2026/12/09/sponsored-no-more-application-data-silos-everpure-outlines-the-secret-to-data-management-success/5315482",
@@ -483,112 +297,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76422b704e",
-   "_first_seen": "2026-12-09T09:10:17+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764216f710": {
-   "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
-   "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
-   "content_html": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. \n \nResearchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's cryptographic keys, allowing an attacker to run commands without logging in. \n \nMicrosoft fixed the flaw, tracked as",
-   "date_published": "2026-12-09T07:19:03+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgfYc46F-e1WEqEtwKRM3OmA2dc31uYPlXOHG_Czmd7zOpVOyw-V2V6AQe0LfPtBEOoyJRH6purzNIsyWlH000HgPsp-aaNcf5NYonLC9WWEbdix_bmj3SLQBiYo8BViGkrPMQhIBV-88GH4Pv9v5qDXxjvQ64RetuDGyG682wJ37oRJZHpFkC0-itEDCg/s1600/iis2bleed.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764216f710",
-   "_first_seen": "2026-12-09T09:10:17+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764216f705": {
-   "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
-   "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
-   "content_html": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. \n \nMicrosoft fixed the flaw, tracked as CVE-2026-142748 and called NemesIIS, in yesterday's monthly security updates. The researchers have since published full technical",
-   "date_published": "2026-12-09T07:19:03+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjn5ezXkE3BtnQMgVOVj-DvfeH-3aZKDOuCbd9xz_IovEnIeyHNxeORRAErVL8qt2B-XBe_VBVzNSeCG5ykoYYreAO5x__ji_f3zyhEru6OQHgMdkl6ABTeGE4Icc5fB_tqGkqx33n2qfCCAQyCXHL5sKxVIuepNvw8OQHGO5TIFzIlpaNTc3BfyAA5iRk/s1600/NemesIIS.gif"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764216f705",
-   "_first_seen": "2026-12-09T09:10:17+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764216f6df": {
-   "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
-   "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
-   "content_html": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release. \n \nOf these vulnerabilities, 811 security flaws have been addressed in Windows, 220 in Office, 104 in SQL Server, 78 in Developer Tools, and 43 in SharePoint Server. In addition, the updates also address 197",
-   "date_published": "2026-12-09T07:19:03+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDgnPA150XjOZ2TGVM99DQHShyphenhyphenYiH6qD-7ohzBQNUFNhjy-Sv6Amne9f6CYBcDpkXNTKBsYKKqWGK05E1Far6zsRkd2xT9UCaYxkUDPPMVgxyymnaXjuzp0mTPRtfHjZ65jq0laVkvxtqODsp0KvVsuvJTJecEO2oqlSbMUhepTo4GmcjMuT1GvhBUKhYG/s1600/ms-code.png"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764216f6df",
-   "_first_seen": "2026-12-09T09:10:17+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764216f6ab": {
-   "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
-   "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
-   "content_html": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit. \n \nThe most severe allows a remote attacker to run code on Ivanti IT Service Management (ITSM) servers, while the other two allow outsiders to read and change protected data in SAP Commerce Cloud",
-   "date_published": "2026-12-09T07:19:03+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrzRDd4h2XW65FRjkmO-5MfEJB8QYqAB-7EOSh1WaTJRqeq9D5dn_HGkwtRRyDDXdYseMUh7OhYE6keEZtNzgQzX9Cf8s-bqjTeXx-l3HkPyaAi3pL7X_T9HqzCcqt8tjymSaSRgqg-LTe7k4yMsBU3KDMyVay2Hq1bfW13WMB8LTNxVI7KwkWkrkBvGA/s1600/ivanti-sap.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764216f6ab",
-   "_first_seen": "2026-12-09T09:10:17+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764217cad4": {
-   "title": "heise-Angebot: iX-Workshop MS Intune: Mobile Endgeräte und Apps sicher in der Cloud verwalten",
-   "url": "https://www.heise.de/news/iX-Workshop-MS-Intune-Mobile-Endgeraete-und-Apps-sicher-in-der-Cloud-verwalten-11533382.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/iX-Workshop-MS-Intune-Mobile-Endgeraete-und-Apps-sicher-in-der-Cloud-verwalten-11533382.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/5/7/7/5/Mobile-Device-Management-Ticker-Header-16-9-6b2826bdf71b7398.jpeg\" alt=\"Workshop Mobile Device Management mit Intune\"></a></p><p>Mobile Endgeräte sicher und effektiv verwalten, Sicherheitsrichtlinien festlegen und Unternehmensanwendungen verteilen.</p>",
-   "date_published": "2026-12-09T07:11:19+00:00",
-   "authors": [
-    {
-     "name": "Ilona Krause"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764217cad4",
-   "_first_seen": "2026-12-09T09:10:17+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764217cac9": {
-   "title": "„GTA 6“ in der Cloud: Samsung-Fernseher ja, PC weiterhin nein",
-   "url": "https://www.heise.de/news/GTA-6-in-der-Cloud-Samsung-Fernseher-ja-PC-weiterhin-nein-11554117.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/GTA-6-in-der-Cloud-Samsung-Fernseher-ja-PC-weiterhin-nein-11554117.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/2/8/3/Jason_and_Lucia_01_landscape-e482eeaef5564e4b.jpeg\" alt=\"Eine Frau sitzt auf der Haube eines Autos, ein Mann steht davor.\"></a></p><p>„GTA 6“ lässt sich über Xbox Cloud Gaming nun auch auf Samsung-Smart-TVs streamen. Auf dem PC bleibt das Spiel dagegen weiterhin außen vor.</p>",
-   "date_published": "2026-12-09T07:11:19+00:00",
-   "authors": [
-    {
-     "name": "Daniel Herbig"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764217cac9",
    "_first_seen": "2026-12-09T09:10:17+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e764232dab2": {
@@ -9796,6 +9504,194 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7640ee30ee",
    "_first_seen": "2026-12-14T05:17:29+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7640fd0e40": {
+   "title": "Zahlreiche Störungen bei Instagram und Whatsapp gemeldet",
+   "url": "https://www.heise.de/news/Zahlreiche-Stoerungen-bei-Instagram-und-Whatsapp-gemeldet-11559027.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Zahlreiche-Stoerungen-bei-Instagram-und-Whatsapp-gemeldet-11559027.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/7/6/9/shutterstock_2620925129-920427af373681fe.jpeg\" alt=\"Smartphone-Display mit Instagram-Logo, auf einer Tastatur liegend.\"></a></p><p>Nutzer von Instagram, Facebook und Whatsapp melden seit dem frühen Morgen zahlreiche Störungen bei den Messenger-Diensten. </p>",
+   "date_published": "2026-12-14T07:22:48+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7640fd0e40",
+   "_first_seen": "2026-12-14T07:38:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7640fd0e3a": {
+   "title": "Vite: Kritische Lücke im Dev-Server attackiert",
+   "url": "https://www.heise.de/news/Vite-Kritische-Luecke-im-Dev-Server-attackiert-11558937.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Vite-Kritische-Luecke-im-Dev-Server-attackiert-11558937.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/7/2/4/shutterstock_2692522213-606c88d5c4448fea.jpeg\" alt=\"Eine Hand mit einer digitalen roten Weltkugel und lauter Warnzeichen\"></a></p><p>Angreifer nutzen eine Schwachstelle im Build-Tool Vite aus, um Code auszuführen. Nur ins Netz freigegebene Dev-Server sind betroffen.</p>",
+   "date_published": "2026-12-14T07:22:48+00:00",
+   "authors": [
+    {
+     "name": "Dirk Knop"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7640fd0e3a",
+   "_first_seen": "2026-12-14T07:38:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7640fe1dc5": {
+   "title": "MrBeast sorgt mit Dreh im Kolosseum in Rom für Ärger",
+   "url": "https://www.heise.de/news/MrBeast-sorgt-mit-Dreh-im-Kolosseum-in-Rom-fuer-Aerger-11558967.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/MrBeast-sorgt-mit-Dreh-im-Kolosseum-in-Rom-fuer-Aerger-11558967.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/7/3/9/shutterstock_2608634723-ffebb35d9dafcb04.jpeg\" alt=\"Das Kolosseum in Rom vor blauem Himmel mit einigen Menschen im Vordergrund\"></a></p><p>Gladiatoren waren gestern, MrBeast ist heute: Für seine Gameshow drehte der YouTuber im Kolosseum. Ein Minister sieht das Erbe ein Stück weit „verunreinigt“.</p>",
+   "date_published": "2026-12-14T07:12:57+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7640fe1dc5",
+   "_first_seen": "2026-12-14T07:38:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7640fe1dc0": {
+   "title": "„Überwachungsgesetz“: Weitere Beschwerde gegen NRW-Verfassungsschutzgesetz",
+   "url": "https://www.heise.de/news/Ueberwachungsgesetz-Weitere-Beschwerde-gegen-NRW-Verfassungsschutzgesetz-11558246.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Ueberwachungsgesetz-Weitere-Beschwerde-gegen-NRW-Verfassungsschutzgesetz-11558246.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/3/7/6/shutterstock_1894318897-35b81b9089981f01.jpeg\" alt=\"Überwachungskamera am Fenster\"></a></p><p>Digitalcourage klagt gegen das Verfassungsschutzgesetz in NRW, das Zugriff auf private Überwachungskameras, KI-gestützte Datenanalyse und mehr erlaubt.</p>",
+   "date_published": "2026-12-14T07:12:57+00:00",
+   "authors": [
+    {
+     "name": "Marie-Claire Koch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7640fe1dc0",
+   "_first_seen": "2026-12-14T07:38:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7640fe1dbe": {
+   "title": "heise-Angebot: iX-Workshop: Identitäten in Entra ID mit Conditional Access Policies schützen",
+   "url": "https://www.heise.de/news/iX-Workshop-Identitaeten-in-Entra-ID-mit-Conditional-Access-Policies-schuetzen-11550229.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/iX-Workshop-Identitaeten-in-Entra-ID-mit-Conditional-Access-Policies-schuetzen-11550229.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/2/9/7/Zugriffskontrolle-mit-Zero-Trust_ticker_1920x1080-0f14cfa7dbaad917.png\" alt=\"iX-Workshop Zugriffskontrolle mit Zero Trust\"></a></p><p>Erfahren Sie, wie Sie die Zero-Trust-Architektur mit Zugriffsrichtlinien in Entra ID umsetzen und so Ihr Unternehmensnetzwerk effektiv schützen.</p>",
+   "date_published": "2026-12-14T07:12:57+00:00",
+   "authors": [
+    {
+     "name": "Ilona Krause"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7640fe1dbe",
+   "_first_seen": "2026-12-14T07:38:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7640feab00": {
+   "title": "Magenta AI Assistant: Telekom übersetzt Telefonate kostenlos live sogar mit alten Handys",
+   "url": "https://www.golem.de/news/magenta-ai-assistant-telekom-uebersetzt-telefonate-kostenlos-live-sogar-mit-alten-handys-2612-216326.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216326-613814-613812_rc.jpg\" width=\"416\" height=\"234\" alt=\"216326-613814-613812_rc.jpg\">Die KI der Deutschen Telekom funktioniert sogar bei Anrufen ins Festnetz. Allerdings profitieren nicht alle, die das Telekom-Netz nutzen. (<a href=\"https://www.golem.de/specials/telekom/\">Telekom</a>, <a href=\"https://www.golem.de/specials/smartphone/\">Smartphone</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216326&amp;page=1&amp;ts=1797231602\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-14T07:07:51+00:00",
+   "authors": [
+    {
+     "name": "Ingo Pakalski"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7640feab00",
+   "_first_seen": "2026-12-14T07:38:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7640ff236b": {
+   "title": "Kinderwunschklinik: Nächster großer Anbieter Australiens Ziel von Cyberangriff",
+   "url": "https://www.heise.de/news/Kinderwunschklinik-Naechster-grosser-Anbieter-Australiens-Ziel-von-Cyberangriff-11558899.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Kinderwunschklinik-Naechster-grosser-Anbieter-Australiens-Ziel-von-Cyberangriff-11558899.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/7/0/5/shutterstock_2476393751-9c98c3a6e99c838c.jpeg\" alt=\"Eine Frau hält einen Schwangerschaftstest in der Hand\"></a></p><p>In Australien sind jetzt 2 von 3 großen Anbietern von Kinderwunschbehandlungen Ziele erfolgreicher Cyberangriffe geworden. Wieder wurden Daten öffentlich.</p>",
+   "date_published": "2026-12-14T07:03:36+00:00",
+   "authors": [
+    {
+     "name": "Martin Holland"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7640ff236b",
+   "_first_seen": "2026-12-14T07:38:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7640f954f5": {
+   "title": "heise+ | BMW 3er und Mercedes C-Klasse im Vergleich: Das E-Auto ist erheblich günstiger",
+   "url": "https://www.heise.de/ratgeber/BMW-3er-und-Mercedes-C-Klasse-im-Vergleich-Das-E-Auto-ist-erheblich-guenstiger-11552654.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/ratgeber/BMW-3er-und-Mercedes-C-Klasse-im-Vergleich-Das-E-Auto-ist-erheblich-guenstiger-11552654.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/5/3/1/collage__2_-94608633cf6c9590.jpeg\" alt=\"BMW i3 und Mercedes-Benz C-Klasse\"></a></p><p>Verbrenner oder Elektro: BMW und Mercedes bieten in der Mittelklasse beides an. Bei den Kosten haben Benziner und Diesel aber kaum noch eine Chance. </p>",
+   "date_published": "2026-12-14T06:42:42+00:00",
+   "authors": [
+    {
+     "name": "Patrick Bellmer"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7640f954f5",
+   "_first_seen": "2026-12-14T07:38:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7640f9af01": {
+   "title": "Instagram, WhatsApp, Facebook: Nutzer melden zahlreiche Störungen bei Meta-Diensten",
+   "url": "https://www.spiegel.de/netzwelt/instagram-whatsapp-facebook-nutzer-melden-zahlreiche-stoerungen-bei-meta-diensten-a-7fc86bf6-2da5-4c9b-9036-9317e256d620#ref=rss",
+   "content_html": "User von Instagram, Facebook und WhatsApp berichten seit dem frühen Morgen über zahlreiche Störungen. Vom Mutterkonzern Meta gab es zunächst keine Informationen.",
+   "date_published": "2026-12-14T06:39:11+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/5aff2d5d-afe4-4845-89c2-fbb75286bbf8_w520_r2.08_fpx49.12_fpy44.99.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7640f9af01",
+   "_first_seen": "2026-12-14T07:38:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7640fa5383": {
+   "title": "Consultant replaced flying toasters screensaver with flying password humiliation",
+   "url": "https://www.theregister.com/software/2026/12/14/consultant-replaced-flying-toasters-screensaver-with-flying-password-humiliation/5316010",
+   "content_html": "Welcome to another working week, which The Register likes to open by asking the question \"Who, Me?\" – which is also the name of this very column in which we share your stories of workplace mistakes, japes, and escapes. This week, we meet a reader we'll Regomize as \"Sherman,\" who told us that in the late 1990s he worked for a US-based consultancy that was growing so fast its recruitment processes became a bit hit and miss. \"They hired people who may have had some of the technical skills but lacked management skills... and all people skills for that matter,\" Sherman told The Register. On one job, Sherman was sent out of state to perform a massive project moving a Novell Netware and Groupwise ship to Windows NT and Exchange. Before he left, Sherman heard through the company grapevine that the project lead was not a pleasant chap. \"Upon arrival, I found him overbearing,\" Sherman wrote. \"He treated everyone else on the team as his kids – in a deprecating way.\" This leader also liked to brag about his amazing technical and security skills, and how he was born to do this job. Those who worked with him quickly found many reasons to dispute the manager's self-assessment. \"It was quickly apparent that he was one of those hires the firm had made because they needed a skill set at any cost, regardless of the personality baggage that was dragged along with it,\" Sherman suggested. The team working on the project settled into a routine. Each morning they would set up their laptops around a large U-shaped desk and the project lead would brag about his work on other gigs, before turning to the state of the project. The consultants would then get a coffee and get to work. After about a week of watching the project lead preen, Sherman's residual annoyance got the better of him and he decided to have some fun. His weapon of choice was the Windows screensaver, which at the time could be deactivated with its own password – a credential that back in the day was unique and was not required to log onto a PC or network. Sherman told us that Windows stored the screensaver password in a known location, with weak encryption that a well-known utility quickly defeated. The consultancy's security was also a little shabby because the asset sticker on each company laptop included the machine's hostname. That piece of information and some lax permission settings meant Sherman could access the folder containing the screensaver password, which he then decrypted. During a moment when the project leader left his laptop unattended, Sherman used the password and changed the screensaver from the iconic Flying Toasters animation to an endlessly scrolling string of text: the stolen password. Sherman got this all set up before the next meeting around the U-shaped table, in anticipation of his fellow consultants appreciating the prank \"I watched him out of the corner of my eye, to catch his reaction, and it was almost immediate,\" Sherman confessed. \"I enjoyed watching him look around a little panicked, and in disbelief. He was probably wondering if he had somehow made a flub with his screensaver, or maybe had a virus?\" Sherman watched on as the project lead rapidly logged on, changed passwords, and reinstated Flying Toasters as his screensaver. \"I was tempted to do this trick again, but I got enough of a laugh out of it, and that was good enough,\" he admitted. Why not do the same? Simply click here to send us an email so we can tell your tale on a future Monday. You've been kind enough to share some classic yarns for us to use in the next few weeks, but we could use a few more to kick off the new year in style! ®",
+   "date_published": "2026-12-14T06:33:01+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=247949&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7640fa5383",
+   "_first_seen": "2026-12-14T07:38:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7640fa5382": {
+   "title": "AI tripled our hardware bills in a year, wails Wikimedia Foundation",
+   "url": "https://www.theregister.com/on-prem/2026/12/14/ai-tripled-our-hardware-bills-in-a-year-wails-wikimedia-foundation/5316307",
+   "content_html": "The Wikimedia Foundation has revealed that its hardware bills have tripled in the last year and that it sees “no sign of easing in the near future.” The foundation operates 13 open knowledge projects, among them Wikipedia, Wiktionary, the Wikimedia Commons image library and the open source data repository Wikidata. Those projects attract billions of users each year and traffic-watchers rate the foundation’s sites as the 10th or 11th most visited in the world. The foundation proudly points out it is the only non-profit to operate such popular sites. Wikimedia hosts its services on a fleet of around 2,500 servers and says doing so is cheaper than using a public cloud and helps to preserve user privacy. But it’s not cheap. “Hardware prices have skyrocketed over the past year because of a global shortage of memory chips, processors, and data storage components driven by the rise of AI data centers,” the org wrote in a post published last Friday. “For the last couple of years, we have spent $4 to $5 million annually on hardware purchases alone, now rising to $13 million this fiscal year, with costs likely increasing further in the future.” “We now face a new reality,” the post continues. “In a world where even large, for-profit companies are struggling to compete with global tech giants for hardware components, the Wikimedia Foundation is also having to allocate a greater proportion of our budget toward infrastructure.” Some of that spending goes on hardware to serve the AI bots and other scrapers that visit the foundation’s sites and have “driven up costs over the last two years.” “Even with improved filtering to block abusive traffic, we still see periodic spikes in automated traffic that threaten to consume a disproportionate share of resources,” the post states. The org isn’t opposed to all forms of AI: its post reveals that it’s working on self-hosted LLMs it will offer to “trusted community developers … to support the responsible use of AI.” One such use is a tool called AI Source Verifier that can check if sources cited in Wikipedia articles accurately describe claims on the page. “We want to make the platform available to more community members for similar projects – but again, all of this will require more server capacity and hence more hardware (in this case also including GPUs),” the post notes. To make this all happen, the foundation has started using various ways to cut costs, including “adding other suppliers and streamlining server configurations to allow us to buy more in bulk.” “We have purchased equipment up front to secure pricing ahead of further increases, and substituted alternative components that are less constrained in supply,” the post adds. Another tactic is considering if the foundation can use some equipment for longer, and considering “which servers are best retired earlier.” “We are also exploring potential strategies to use hardware to support mission-critical tasks within the first few years of implementation and then switch to less critical tasks during their last years of life,” the post states. ®",
+   "date_published": "2026-12-14T06:33:01+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5316312&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7640fa5382",
+   "_first_seen": "2026-12-14T07:38:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7640fb0800": {
+   "title": "Anzeige: KI-Governance im Unternehmen aufbauen",
+   "url": "https://www.golem.de/news/anzeige-ki-governance-im-unternehmen-aufbauen-2612-216104.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216104-612742-612740_rc.jpg\" width=\"416\" height=\"234\" alt=\"216104-612742-612740_rc.jpg\">Mit KI-Governance regeln Unternehmen, wer KI-Anwendungen prüft und freigibt. Ein Online-Workshop zeigt, wie sie Risiken bewerten und Kontrollen ableiten. (<a href=\"https://www.golem.de/specials/golemakademie/\">Golem Karrierewelt</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216104&amp;page=1&amp;ts=1797228902\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-14T06:26:05+00:00",
+   "authors": [
+    {
+     "name": "Golem Karrierewelt"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7640fb0800",
+   "_first_seen": "2026-12-14T07:38:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7640e526ff": {
+   "title": "Telekom übersetzt Handytelefonate live per KI, bis Juni 2027 gratis",
+   "url": "https://www.heise.de/news/Telekom-uebersetzt-Handytelefonate-live-per-KI-bis-Juni-2027-gratis-11558889.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Telekom-uebersetzt-Handytelefonate-live-per-KI-bis-Juni-2027-gratis-11558889.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/7/0/0/shutterstock_793720930-7fbaec3b3be20164.jpeg\" alt=\"Ein Mensch hält ein Smartphone an das Ohr.\"></a></p><p>So etwas gibt es bislang nur in Südkorea: Bei der Telekom kann man ab Dienstag einen KI-Assistenten buchen, der Telefonate live übersetzt und mehr kann.</p>",
+   "date_published": "2026-12-14T06:04:32+00:00",
+   "authors": [
+    {
+     "name": "Martin Holland"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7640e526ff",
+   "_first_seen": "2026-12-14T07:38:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7640e11100": {
+   "title": "Montag: OpenAI-Börsengang 2027 trotz Umsatzbremse, Kiew-Strategiespiel per KI",
+   "url": "https://www.heise.de/news/Montag-OpenAI-Boersengang-2027-trotz-Umsatzbremse-Kiew-Strategiespiel-per-KI-11558885.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Montag-OpenAI-Boersengang-2027-trotz-Umsatzbremse-Kiew-Strategiespiel-per-KI-11558885.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/6/9/8/monday-7b2804f020b49a8c.jpeg\" alt=\"Smartphone mit Aktien-App und Laptop mit Börsenkursen; Montag: OpenAI-Börsenpläne, Kiew-Simulation, WhatsApp-Bildqualität, Windows-Probleme &amp; Wikileaks-Jubiläum\"></a></p><p>IPO des KI-Vorreiters wohl 2027 + Ukraine-Simulation mit Claude Code + WhatsApp-Bildqualität per Abo + Windows-Updates und -Probleme + Wikileaks wird 20 Jahre</p>",
+   "date_published": "2026-12-14T05:23:50+00:00",
+   "authors": [
+    {
+     "name": "Frank Schräer"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7640e11100",
+   "_first_seen": "2026-12-14T07:38:44+00:00"
   }
  }
 }
