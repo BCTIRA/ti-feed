@@ -1,198 +1,12 @@
 {
- "updated": "2026-12-14T13:49:27+00:00",
+ "updated": "2026-12-14T15:39:57+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-14T06:39:11+00:00",
-  "newest": "2026-12-14T13:46:36+00:00",
-  "new_items": 26
+  "oldest": "2026-12-14T09:04:19+00:00",
+  "newest": "2026-12-14T15:32:27+00:00",
+  "new_items": 29
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e76425d0305": {
-   "title": "Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light",
-   "url": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2024/02/Ivanti-Risks-Exploits.jpg\" alt=\"Ivanti-Risks-Exploits.jpg\"></p><p>A honeypot captured an Ivanti ITSM exploit attempt a day after a CVSS 10 flaw was disclosed, but the targeted bug remains unclear.</p> \n<p>The post <a href=\"https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/\">Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-09T14:34:27+00:00",
-   "authors": [
-    {
-     "name": "Eduard Kovacs"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76425d0305",
-   "_first_seen": "2026-12-09T14:36:21+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76425d0483": {
-   "title": "Anzeige: 4K-Mini-Überwachungskamera mit Akku zum Tiefstpreis bei Amazon",
-   "url": "https://www.golem.de/news/anzeige-4k-mini-ueberwachungskamera-mit-akku-zum-tiefstpreis-bei-amazon-2612-216188.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216188-613123-613121_rc.jpg\" width=\"416\" height=\"234\" alt=\"216188-613123-613121_rc.jpg\">Hohe Auflösung, großer Akku, kleine Form: Amazon verkauft die 4K-Mini-Überwachungskamera für Innenräume von Javiscam zu ihrem bisher niedrigsten Preis. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>, <a href=\"https://www.golem.de/specials/amazon/\">Amazon</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216188&amp;page=1&amp;ts=1796826661\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-09T14:34:25+00:00",
-   "authors": [
-    {
-     "name": "Erik Körner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76425d0483",
-   "_first_seen": "2026-12-09T14:36:21+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76425e8121": {
-   "title": "Gericht erlaubt dm-Versandapotheke",
-   "url": "https://www.heise.de/news/Gericht-erlaubt-dm-Versandapotheke-11554963.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Gericht-erlaubt-dm-Versandapotheke-11554963.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/7/1/1/bilddm-14eb9ecadcbdee5b.jpeg\" alt=\"dm shop\"></a></p><p>Darf eine Drogeriemarktkette eine Online-Apotheke eröffnen? Die Wettbewerbszentrale klagte wegen des Patientenschutzes. Nun hat ein Landgericht geurteilt.</p>",
-   "date_published": "2026-12-09T14:23:46+00:00",
-   "authors": [
-    {
-     "name": "dpa"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76425e8121",
-   "_first_seen": "2026-12-09T14:36:21+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76425e811f": {
-   "title": "KI-Sicherheit: Microsoft fordert Kundenprüfung bei Cloud-Anbietern",
-   "url": "https://www.heise.de/news/KI-Sicherheit-Microsoft-fordert-Kundenpruefung-bei-Cloud-Anbietern-11554621.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/KI-Sicherheit-Microsoft-fordert-Kundenpruefung-bei-Cloud-Anbietern-11554621.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/5/3/7/JHE00302-1796738030762-002-1536x1024-a3962ea0018a8cb2.jpeg\" alt=\"Brad Smith steht auf einer Bühne vor einer Projektion der fünf Thesen zur KI-Sicherheit.\"></a></p><p>Microsoft plädiert für staatliche Prüfungen von Spitzen-KI und Pflichten für Cloud-Anbieter. Selbstregulierung reiche nicht aus.</p>",
-   "date_published": "2026-12-09T14:23:46+00:00",
-   "authors": [
-    {
-     "name": "Carolin Riethmüller"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76425e811f",
-   "_first_seen": "2026-12-09T14:36:21+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76425e8119": {
-   "title": "KI-Update: Schmuggelroute, KI überzeugt, Artex hackt sich, KI im All, Tencent",
-   "url": "https://www.heise.de/news/KI-Update-Schmuggelroute-KI-ueberzeugt-Artex-hackt-sich-KI-im-All-Tencent-11554343.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/KI-Update-Schmuggelroute-KI-ueberzeugt-Artex-hackt-sich-KI-im-All-Tencent-11554343.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/3/9/7/KIupdate_Titel_122023-40c6bd56627dea8a.jpeg\" alt=\"Das Logo &quot;KI-Update&quot; mit dem Schriftzug &quot;heise&quot; auf blauem Hintergrund.\"></a></p><p>Das „KI-Update“ liefert dreimal pro Woche eine Zusammenfassung der wichtigsten KI-Entwicklungen. </p>",
-   "date_published": "2026-12-09T14:23:46+00:00",
-   "authors": [
-    {
-     "name": "Marko Pauli"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76425e8119",
-   "_first_seen": "2026-12-09T14:36:21+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76425e8117": {
-   "title": "Chatkontrolle 2.0 vor dem Aus: EU-Einigung scheitert an Streit über Massenscans",
-   "url": "https://www.heise.de/news/Chatkontrolle-2-0-vor-dem-Aus-EU-Einigung-scheitert-an-Streit-ueber-Massenscans-11554835.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Chatkontrolle-2-0-vor-dem-Aus-EU-Einigung-scheitert-an-Streit-ueber-Massenscans-11554835.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/6/4/5/whatsapp-app-icon-shutterstock-b69010bbc7f6641a.jpeg\" alt=\"Finger zeigt auf Whatsapp-App auf dem Smartphone-Bildschirm\"></a></p><p>Weil die EU-Staaten unbegrenzte Chat-Durchsuchungen unverdächtiger Bürger durchsetzen wollen, blockierten sie selbst unstrittige Kinderschutzregeln im Netz.</p>",
-   "date_published": "2026-12-09T14:23:46+00:00",
-   "authors": [
-    {
-     "name": "Stefan Krempl"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76425e8117",
-   "_first_seen": "2026-12-09T14:36:21+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76425e8116": {
-   "title": "Worum es beim Rechtsstreit um die dm-Online-Apotheke geht",
-   "url": "https://www.heise.de/hintergrund/Worum-es-beim-Rechtsstreit-um-die-dm-Onlineapotheke-geht-11554385.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Worum-es-beim-Rechtsstreit-um-die-dm-Onlineapotheke-geht-11554385.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/4/1/8/bilddm-01186c53624c59b0.jpeg\" alt=\"Online-Shop von dm\"></a></p><p>Das Landgericht Karlsruhe hat die Klage der Wettbewerbszentrale gegen die dm-Versandapotheke dm-med abgewiesen. Argumente und Bedeutung des Urteils.</p>",
-   "date_published": "2026-12-09T14:23:46+00:00",
-   "authors": [
-    {
-     "name": "Marco Krefting"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76425e8116",
-   "_first_seen": "2026-12-09T14:36:21+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642588b37": {
-   "title": "Cloudflare hikes R2 storage prices 23%, keeps egress free",
-   "url": "https://www.theregister.com/saas/2026/12/09/cloudflare-hikes-r2-storage-prices-23-keeps-egress-free/5315545",
-   "content_html": "Cloudflare is raising R2 Standard storage prices by 23 percent in 2027, blaming rising hardware costs while keeping egress free. Rates will rise from $0.015 to $0.0185 per GB per month. New or restarted pay-as-you-go subscriptions will pay the higher rate from January 1, 2027, with existing subscribers following in March. Contract rates will stay the same until renewal time. The increases only apply to Standard storage. Everything else, which includes Infrequent Access storage, Class A operations, and Class B operations, remains unchanged. New options include reserved bandwidth over dedicated links in 100 Gbps increments and higher limits on Cloudflare's shared network. The default upload and download limits remain 100 Gbps each. Cloudflare's R2 Storage is an S3-compatible object store. Customers can use it for unstructured storage without worrying about egress bandwidth fees. This contrasts with some hyperscalers, where outbound data usually incurs a cost. The new rate remains below AWS S3 Standard's $0.023 per GB per month for the first 50 TB in US East (Northern Virginia), although AWS pricing varies by region. Cloudflare blamed the increase on rising hardware costs – it is hardly the only company feeling the squeeze as storage and memory prices surge – saying: \"This change lets Cloudflare keep offering R2 without egress fees, delivered over Cloudflare's global network.\" Unlike other companies hiking prices due to rising hardware costs, such as Raspberry Pi, Cloudflare did not mention the possibility of future reductions as constraints ease. Commenting on cloud storage pricing more broadly, Jos Poortvliet, co-founder of open source collaboration platform Nextcloud, told The Register: \"The costs of storage you see charged by big tech firms is a good example of monopoly power pushing prices up. They can only set prices this high because customers are locked in. Egress fees are of course part of how they maintain these high margins.\" Last year, the CEO of French cloud vendor OVH, Octave Klaba, predicted that demand for storage hardware would result in significant price increases. In the second half of 2026, the company began rolling out hikes for dedicated servers. ®",
-   "date_published": "2026-12-09T14:08:59+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=253889&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642588b37",
-   "_first_seen": "2026-12-09T14:36:21+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764259304a": {
-   "title": "Australia Post Data Breach Impacts 5.3 Million People",
-   "url": "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/",
-   "content_html": "<p>The hackers accessed personal, contact, and employment information, but no banking or credit card details.</p> \n<p>The post <a href=\"https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/\">Australia Post Data Breach Impacts 5.3 Million People</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-09T14:04:19+00:00",
-   "authors": [
-    {
-     "name": "Ionut Arghire"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764259304a",
-   "_first_seen": "2026-12-09T14:36:21+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764259404f": {
-   "title": "heise+ | Käuferschutz im Onlineshop: Zusätzliche Absicherung durch Siegelanbieter",
-   "url": "https://www.heise.de/hintergrund/Kaeuferschutz-im-Onlineshop-Zusaetzliche-Absicherung-durch-Siegelanbieter-11394132.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Kaeuferschutz-im-Onlineshop-Zusaetzliche-Absicherung-durch-Siegelanbieter-11394132.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/1/3/3/6/9/6/mon.K__ufersc-2035633265-jnac_ONLINE-183fdade05f367c0.jpeg\" alt=\"Ein Ladengeschäft mit blauer Markise und Siegeln an der Fassade.\"></a></p><p>Trusted Shops und Geprüfter Webshop sichern Käufer über PayPal &amp; Co. hinaus ab. Wir haben Umfang, Verfahren und Grenzen beider Angebote untersucht.</p>",
-   "date_published": "2026-12-09T14:03:54+00:00",
-   "authors": [
-    {
-     "name": "Markus Montz"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764259404f",
-   "_first_seen": "2026-12-09T14:36:21+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642596e83": {
-   "title": "Anzeige: IT-Jobs in Systemadministration, Entwicklung und Projektmanagement",
-   "url": "https://www.golem.de/news/anzeige-it-jobs-in-systemadministration-entwicklung-und-projektmanagement-2612-215953.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/215953-612014-612012_rc.jpg\" width=\"416\" height=\"234\" alt=\"215953-612014-612012_rc.jpg\">Ob SAP-Architektur in der Energiewirtschaft, intelligente Prozessautomatisierung oder Linux-Administration - diese IT-Jobs bieten vielfältige Aufgaben. (<a href=\"https://www.golem.de/specials/golemakademie/\">Golem Karrierewelt</a>, <a href=\"https://www.golem.de/specials/betriebssystem/\">Betriebssysteme</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=215953&amp;page=1&amp;ts=1796824802\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-09T14:02:36+00:00",
-   "authors": [
-    {
-     "name": "Golem Karrierewelt"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642596e83",
-   "_first_seen": "2026-12-09T14:36:21+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642596e7b": {
-   "title": "Anzeige: Anker-Soundcore-Lautsprecher mit Powerbank-Funktion zum Amazon-Bestpreis",
-   "url": "https://www.golem.de/news/anzeige-anker-soundcore-lautsprecher-mit-powerbank-funktion-zum-amazon-bestpreis-2612-216185.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216185-613114-613112_rc.jpg\" width=\"416\" height=\"234\" alt=\"216185-613114-613112_rc.jpg\">Er klingt nicht nur toll, sondern lädt auch Smartphones auf: Den Lautsprecher Anker Soundcore Boom Go 3i gibt es kurzzeitig zum Amazon-Bestpreis. (<a href=\"https://www.golem.de/specials/lautsprecher/\">Lautsprecher</a>, <a href=\"https://www.golem.de/specials/soundhardware/\">Sound-Hardware</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216185&amp;page=1&amp;ts=1796824501\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-09T14:02:36+00:00",
-   "authors": [
-    {
-     "name": "Ingo Pakalski"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642596e7b",
-   "_first_seen": "2026-12-09T14:36:21+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76425ae213": {
-   "title": "Teurer Kraftstoff: 12-Uhr-Regel an Tankstellen wird wieder abgeschafft",
-   "url": "https://www.golem.de/news/teurer-kraftstoff-12-uhr-regel-an-tankstellen-wird-wieder-abgeschafft-2612-216187.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216187-613130-613128_rc.jpg\" width=\"416\" height=\"234\" alt=\"216187-613130-613128_rc.jpg\">Die 12-Uhr-Regel an Tankstellen stand von Anfang an in der Kritik. Beim Spritpreisdeckel sollen laut Bundestag Ausnahmen möglich sein. (<a href=\"https://www.golem.de/specials/mobilitaet/\">Mobilität</a>, <a href=\"https://www.golem.de/specials/politik-recht/\">Politik</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216187&amp;page=1&amp;ts=1796823782\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-09T13:52:00+00:00",
-   "authors": [
-    {
-     "name": "Friedhelm Greis"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76425ae213",
-   "_first_seen": "2026-12-09T14:36:21+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76425b07b6": {
-   "title": "Japanese opposition party discloses data breach affecting hundreds of members",
-   "url": "https://therecord.media/japan-cyberattack-political-party",
-   "content_html": "Japan’s Democratic Party for the People (DPP) said hackers had stolen the personal information of nearly 900 of its members and supporters after exploiting a flaw in its newly introduced membership management system.",
-   "date_published": "2026-12-09T13:50:55+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/Yuichiro_Tamaki_e05f2f3e3f.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76425b07b6",
-   "_first_seen": "2026-12-09T14:36:21+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e76426f6022": {
    "title": "Scale Across the New Era of AI Networking",
    "url": "https://www.theregister.com/networks/2026/12/09/sponsored-scale-across-the-new-era-of-ai-networking/5314742",
@@ -293,190 +107,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76426ada08",
-   "_first_seen": "2026-12-09T16:16:54+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642544ece": {
-   "title": "Personalisierte Anzeigen: EU-Gericht bestätigt Datenschutzauflagen gegen Meta",
-   "url": "https://www.golem.de/news/personalisierte-anzeigen-eu-gericht-bestaetigt-datenschutzauflagen-gegen-meta-2612-216192.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216192-613149-613147_rc.jpg\" width=\"416\" height=\"234\" alt=\"216192-613149-613147_rc.jpg\">Facebook und Instagram dürfen personalisierte Anzeigen weiterhin nicht ohne Einwilligung der Nutzer ausspielen. (<a href=\"https://www.golem.de/specials/eu-dsgvo/\">DSGVO</a>, <a href=\"https://www.golem.de/specials/socialnetwork/\">Soziales Netz</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216192&amp;page=1&amp;ts=1796830022\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-09T15:34:14+00:00",
-   "authors": [
-    {
-     "name": "Friedhelm Greis"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642544ece",
-   "_first_seen": "2026-12-09T16:16:54+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76425458ea": {
-   "title": "Datadog gibt seinen Connection-Pooler für PostgreSQL als Open Source frei",
-   "url": "https://www.heise.de/news/Datadog-gibt-seinen-Connection-Pooler-fuer-PostgreSQL-als-Open-Source-frei-11554887.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Datadog-gibt-seinen-Connection-Pooler-fuer-PostgreSQL-als-Open-Source-frei-11554887.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/6/7/3/ff700daeff61b73e817d930393d1fc3b_edited_104575289_0736737d47-d410aeafa3e2ffba.jpeg\" alt=\"Analyse: Microsoft kündigt SQL Server für Linux an\"></a></p><p>Der in Go geschriebene Proxy vereint Connection Pooling und Lese-Routing für PostgreSQL. Bei Datadog hat er PgBouncer, HAProxy und Envoy abgelöst.</p>",
-   "date_published": "2026-12-09T15:33:59+00:00",
-   "authors": [
-    {
-     "name": "Kornelius Kindermann"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76425458ea",
-   "_first_seen": "2026-12-09T16:16:54+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76425563bd": {
-   "title": "US satellites sneak a peek inside China's secretive spaceplane",
-   "url": "https://www.theregister.com/offbeat/2026/12/09/us-satellites-sneak-a-peek-inside-chinas-secretive-spaceplane/5315575",
-   "content_html": "China's secretive spaceplane has been photographed with its payload bay open, giving a rare glimpse inside – although the hardware on show remains unidentified. Vantor satellites collected the images on November 23 and November 30, 2026, showing the spaceplane with its payload bay doors open and a solar array deployed. They follow other images published by the US Defense Intelligence Agency (DIA) in October, which were captured in 2024. WorldView-2 photographed the craft from a distance of 196 km on November 23. WorldView-3 captured it from 121 km on November 30. Vantor estimates the payload bay is about 1 meter deep and 2.5 meters long, with an unidentified component inside. The deployed solar array measures about 2.8 meters square and appears designed to fold into the bay. As with the 2024 images, the spaceplane bears a distinct resemblance to the similarly secretive US Space Force's X-37B, which can spend years in orbit conducting classified activities. Vantor also released a sequence of images showing China's SHIYAN-33 satellite in motion. According to Vantor, the vehicle was \"reportedly involved in a weapons test in October.\" Vantor, formerly Maxar Intelligence, specializes in satellite imagery and spatial intelligence. The images were shared as part of the launch of the company's Space Sentry platform, which allows government and commercial users to keep a continuous eye on objects in space (such as China's vehicles). Will Cocos, executive veep and general manager of Vantor's US government business, said: \"Space is getting more crowded, and we're seeing increasingly concerning behavior from adversaries. China tested a weapon in space, and a Russian satellite came within a kilometer of a U.S. commercial satellite. \"One image only tells you so much. You need to understand how a spacecraft is behaving over time. Space Sentry connects those observations and automates much of the analysis so operators can assess potential threats faster and focus on what to do next.\" That doesn't mean keeping a camera trained on each target continuously. The system combines tracking information, images of other spacecraft, and additional sensor data to identify changes and plan follow-up observations. As for what the spaceplane, Shenlong, might be doing in orbit, it's hard to tell. Vantor reported that the vehicle released an object on both its 2024 and 2026 missions, suggesting it may be testing spacecraft deployment and close maneuvering. Vantor says its May 2024 images also show the spaceplane attached to another satellite. ®",
-   "date_published": "2026-12-09T15:26:51+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=1683582&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76425563bd",
-   "_first_seen": "2026-12-09T16:16:54+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76425739d3": {
-   "title": "Soundbar Cinebar Pro 2 mit Subwoofer im Test: Teufels Meisterstück",
-   "url": "https://www.heise.de/bestenlisten/testbericht/soundbar-cinebar-pro-2-mit-subwoofer-im-test-teufels-meisterstueck/4jkjg95?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p> Teufels Flaggschiff Cinebar Pro 2 hat erstmals eigene Höhentreiber für Dolby Atmos. Im Test glänzt das 5.1.2-Set bei Filmen, bei Musik braucht es Feintuning.</p>",
-   "date_published": "2026-12-09T15:14:25+00:00",
-   "authors": [
-    {
-     "name": "heise online"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76425739d3",
-   "_first_seen": "2026-12-09T16:16:54+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764257ae7c": {
-   "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
-   "url": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/posts/2026/12/06/specops-email.jpg\" alt=\"specops-email.jpg\"></p>Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how organizations can strengthen identity security across onboarding and account recovery. [...]",
-   "date_published": "2026-12-09T15:11:31+00:00",
-   "authors": [
-    {
-     "name": "Sponsored by Specops Software"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764257ae7c",
-   "_first_seen": "2026-12-09T16:16:54+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764251e04d": {
-   "title": "How Do Attackers Get In? What 20,000+ Public Breaches Say About Initial Access",
-   "url": "https://databreaches.net/2026/12/09/how-do-attackers-get-in-what-20000-public-breaches-say-about-initial-access/",
-   "content_html": "Dan Green writes: Read three breach reports and you’ll get at least three different answers about which techniques and tradecraft belong at the top of your priority list. Most of those conclusions are based on private datasets that can’t be checked. Push Security took a different approach. We pulled more than 100,000 records from regulators,...",
-   "date_published": "2026-12-09T14:57:00+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764251e04d",
-   "_first_seen": "2026-12-09T16:16:54+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764251e047": {
-   "title": "Cyber incident blocks new prescriptions at Waianae Coast Comprehensive Health Center in Hawaii",
-   "url": "https://databreaches.net/2026/12/09/cyber-incident-blocks-new-prescriptions-at-waianae-coast-comprehensive-health-center-in-hawaii/",
-   "content_html": "DysruptionHub reports: Waianae Coast Comprehensive Health Center in Hawaii said Tuesday afternoon it could no longer issue new prescriptions because of a cyber incident. Hours earlier, the center reported an outage affecting all its phone and computer systems. Its clinics and emergency department stayed open, but it warned patients to expect longer waits and difficulty...",
-   "date_published": "2026-12-09T14:57:00+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764251e047",
-   "_first_seen": "2026-12-09T16:16:54+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764251e044": {
-   "title": "One Hold Fixed This Cybersecurity Law. Senate Democrats May Make That Harder.",
-   "url": "https://databreaches.net/2026/12/09/one-hold-fixed-this-cybersecurity-law-senate-democrats-may-make-that-harder/",
-   "content_html": "Christopher Soghoian writes: Last week, the President quietly signed one of the toughest cybersecurity laws on the books. The Safe Cloud Storage Act shields cloud computing companies that store child sexual abuse evidence for police from lawsuits and prosecution. They get that protection only if they encrypt the material end-to-end, lock down employee access and...",
-   "date_published": "2026-12-09T14:57:00+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764251e044",
-   "_first_seen": "2026-12-09T16:16:54+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764251e042": {
-   "title": "UK plans new powers to keep suspected hackers on a tight leash",
-   "url": "https://databreaches.net/2026/12/09/uk-plans-new-powers-to-keep-suspected-hackers-on-a-tight-leash/",
-   "content_html": "Connor Jones reports: The UK government plans to introduce cyber risk orders (CROs) that would restrict activities of suspected hackers while they are under investigation, aiming to prevent further criminal offending. The CROs, initially teased in the King’s Speech earlier this year, were confirmed on Wednesday as part of multiple proposed Computer Misuse Act (CMA)...",
-   "date_published": "2026-12-09T14:57:00+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764251e042",
-   "_first_seen": "2026-12-09T16:16:54+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764251e040": {
-   "title": "Dragos says Iran’s water utility malware was simple and likely AI-written",
-   "url": "https://databreaches.net/2026/12/09/dragos-says-irans-water-utility-malware-was-simple-and-likely-ai-written/",
-   "content_html": "Judith  Murphy reports: The code that disrupted US water systems was reportedly crude, and a security firm thinks a language model helped write it. If you run industrial systems, the worry is how little skill it took. Wired‘s Andy Greenberg reported on December 9 that Dragos, an industrial security firm, has identified the malware behind...",
-   "date_published": "2026-12-09T14:57:00+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764251e040",
-   "_first_seen": "2026-12-09T16:16:54+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642525784": {
-   "title": "Intel verspricht BIOS-Updates gegen Hyper-Threading-Bug",
-   "url": "https://www.heise.de/news/Intel-verspricht-BIOS-Updates-gegen-Hyper-Threading-Bug-11554953.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Intel-verspricht-BIOS-Updates-gegen-Hyper-Threading-Bug-11554953.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/7/0/6/DSC05395-d35fc1ba855e40b0.jpeg\" alt=\"Ein Intel Core i9-12900K Prozessor in einem Sockel auf einer Hauptplatine\"></a></p><p>In zahlreichen Intel-Prozessoren kann Hyper-Threading einen Fehler auslösen. Intel stellt BIOS-Updates in Aussicht.</p>",
-   "date_published": "2026-12-09T14:53:50+00:00",
-   "authors": [
-    {
-     "name": "Mark Mantel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642525784",
-   "_first_seen": "2026-12-09T16:16:54+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642525779": {
-   "title": "Tirol-Urlaub: Was Fahrverbote und neue Navi-Regeln für Reisende bedeuten",
-   "url": "https://www.heise.de/news/Tirol-Fahrverbote-gegen-Ausweichverkehr-gelten-ab-19-Dezember-laenger-11554935.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Tirol-Fahrverbote-gegen-Ausweichverkehr-gelten-ab-19-Dezember-laenger-11554935.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/6/9/7/Wipptal_Bernhard_Geiler_ASFINAG-d8900838e5f2771b.jpeg\" alt=\"Wipptal\"></a></p><p>Tirol sperrt Nebenstraßen für Stau-Umfahrer künftig bis November 2027 an Wochenenden. Nicht alle Navis beachten die Änderung. </p>",
-   "date_published": "2026-12-09T14:53:50+00:00",
-   "authors": [
-    {
-     "name": "Florian Pillau"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642525779",
-   "_first_seen": "2026-12-09T16:16:54+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764253c043": {
-   "title": "Tirol: Fahrverbote gegen Ausweichverkehr gelten ab 19. Dezember länger",
-   "url": "https://www.heise.de/news/Tirol-Fahrverbote-gegen-Ausweichverkehr-gelten-ab-19-Dezember-laenger-11554935.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Tirol-Fahrverbote-gegen-Ausweichverkehr-gelten-ab-19-Dezember-laenger-11554935.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/6/9/7/Wipptal_Bernhard_Geiler_ASFINAG-d8900838e5f2771b.jpeg\" alt=\"Wipptal\"></a></p><p>Tirol sperrt Nebenstraßen für Stau-Umfahrer künftig bis November 2027 an Wochenenden. Nicht alle Navis beachten die Änderung. </p>",
-   "date_published": "2026-12-09T14:43:46+00:00",
-   "authors": [
-    {
-     "name": "Florian Pillau"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764253c043",
-   "_first_seen": "2026-12-09T16:16:54+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764253c03c": {
-   "title": "Landgericht Karlsruhe weist Klage gegen dm-med ab",
-   "url": "https://www.heise.de/news/Gericht-erlaubt-dm-Versandapotheke-11554963.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Gericht-erlaubt-dm-Versandapotheke-11554963.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/7/1/1/bilddm-14eb9ecadcbdee5b.jpeg\" alt=\"dm shop\"></a></p><p>Darf eine Drogeriemarktkette eine Online-Apotheke eröffnen? Die Wettbewerbszentrale klagte wegen des Patientenschutzes. Nun hat ein Landgericht geurteilt.</p>",
-   "date_published": "2026-12-09T14:43:46+00:00",
-   "authors": [
-    {
-     "name": "dpa"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764253c03c",
    "_first_seen": "2026-12-09T16:16:54+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e764278299a": {
@@ -9567,6 +9197,409 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76471132d1",
    "_first_seen": "2026-12-14T13:49:27+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764733b2c4": {
+   "title": "Fenris Creations: Datendiebstahl gefährdet Geheimoperationen in Eve Online",
+   "url": "https://www.golem.de/news/fenris-creations-datendiebstahl-gefaehrdet-geheimoperationen-in-eve-online-2612-216360.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216360-613967-613965_rc.jpg\" width=\"416\" height=\"234\" alt=\"216360-613967-613965_rc.jpg\">Angreifer haben Namen und E-Mail-Adressen von Spielern des Weltraum-MMORPGs Eve Online erbeutet. Das könnte zur Enttarnung von Spionen führen. (<a href=\"https://www.golem.de/specials/eve-online/\">Eve Online</a>, <a href=\"https://www.golem.de/specials/mmorpg/\">MMORPG</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216360&amp;page=1&amp;ts=1797261841\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-14T15:32:27+00:00",
+   "authors": [
+    {
+     "name": "Peter Steinlechner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764733b2c4",
+   "_first_seen": "2026-12-14T15:39:57+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76473cd3ef": {
+   "title": "U.S. Space, Energy And Patent Agencies Hit By New AI Hacking Wave, Data Shows",
+   "url": "https://databreaches.net/2026/12/14/u-s-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows/",
+   "content_html": "Raphael Satter reports: A fresh wave of AI-powered hacks has hit the U.S. space agency NASA, the Department of Energy and the Patent Office, along with nearly 80 other federal, state and local government agencies, following the disclosure of a weakness in Microsoft software, according to data reviewed by Reuters. Reuters could not immediately ascertain...",
+   "date_published": "2026-12-14T15:25:04+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76473cd3ef",
+   "_first_seen": "2026-12-14T15:39:57+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76473ce7bd": {
+   "title": "Users report December Windows 11 update falling at the final hurdle",
+   "url": "https://www.theregister.com/os-platforms/2026/12/14/users-report-december-windows-11-update-falling-at-the-final-hurdle/5316324",
+   "content_html": "Microsoft is investigating reports that December's Windows security update and later updates are failing to install on some Windows 11 PCs. According to Redmond, its initial investigation points to devices that previously installed October's preview update. The problem affects Windows 11 26H2, 25H2, and 24H2. Installation may fail with error 0x800f081f, sometimes after reaching 99 percent – Windows' equivalent of \"lol, no.\" Complaints about the installation problem have circulated social media and Windows forums. Some users have also reported error 0x800f0989 after a failed install. Microsoft said it is \"investigating the installation failures and potential mitigations.\" The issue comes amid a flurry of emergency updates addressing Internet Information Services (IIS) vulnerabilities and other problems. A patch released on Friday also fixed the Bluetooth hands-free calling issue introduced by this month's security update. That security update arrived on December 8, but Microsoft acknowledged the installation failures on its release health dashboard three days later. We've asked the company about that gap. Even without the subsequent NemesIIS mayhem, there were plenty of vulnerabilities addressed by the update, so anything preventing its installation should set the red lights flashing. In other news, Microsoft also sent this writer a marketing email titled \"Build and ship faster with AI-powered development.\" How's that working out for you, Satya? ®",
+   "date_published": "2026-12-14T15:24:33+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=226129&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76473ce7bd",
+   "_first_seen": "2026-12-14T15:39:57+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76473d3e08": {
+   "title": "Anzeige: Rockbros Fahrrad-Multitool mit 16 Funktionen für unter neun Euro bei Amazon",
+   "url": "https://www.golem.de/news/anzeige-rockbros-fahrrad-multitool-mit-16-funktionen-fuer-unter-neun-euro-bei-amazon-2612-216361.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216361-613962-613960_rc.jpg\" width=\"416\" height=\"234\" alt=\"216361-613962-613960_rc.jpg\">Das Rockbros Multitool bündelt Inbusschlüssel, Steckschlüssel, Schraubendreher und Speichenschlüssel in einem faltbaren Stahlkörper. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216361&amp;page=1&amp;ts=1797261422\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-14T15:22:25+00:00",
+   "authors": [
+    {
+     "name": "Boris Connemann"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76473d3e08",
+   "_first_seen": "2026-12-14T15:39:57+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76473e2ad6": {
+   "title": "Volkswagen in Indien: Klage gegen Milliardenforderung gescheitert",
+   "url": "https://www.heise.de/news/Volkswagen-in-Indien-Klage-gegen-Milliardenforderung-gescheitert-11560174.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Volkswagen-in-Indien-Klage-gegen-Milliardenforderung-gescheitert-11560174.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/3/5/0/25-907d2d927f346b10.jpeg\" alt=\"Volkswagen Taigun Indien\"></a></p><p>Volkswagen will eine milliardenschwere Steuernachforderung in Indien abwehren, doch das Obergericht in Mumbai weist die Klage zurück.</p>",
+   "date_published": "2026-12-14T15:16:35+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76473e2ad6",
+   "_first_seen": "2026-12-14T15:39:57+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76473e2ace": {
+   "title": "Dyson W1 Pencilwash im Test: kompakter Wischsauger im Format eines Besenstiels",
+   "url": "https://www.heise.de/bestenlisten/testbericht/dyson-w1-pencilwash-im-test-kompakter-wischsauger-im-format-eines-besenstiels/den28m6?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p>Der Dyson W1 Pencilwash ist ein schlanker Wischsauger im platzsparenden Besenstielformat und eignet sich daher besonders für kleine Wohnungen.</p>",
+   "date_published": "2026-12-14T15:16:35+00:00",
+   "authors": [
+    {
+     "name": "heise online"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76473e2ace",
+   "_first_seen": "2026-12-14T15:39:57+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76473e2aca": {
+   "title": "Bahnchefin räumt anhaltende Probleme im Konzern ein",
+   "url": "https://www.heise.de/news/Bahnchefin-Palla-Neuer-Kurs-soll-im-Alltag-ankommen-11560146.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Bahnchefin-Palla-Neuer-Kurs-soll-im-Alltag-ankommen-11560146.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/3/3/5/DB222179-6a4376f65c5b9ba1.jpeg\" alt=\"Porträt einer Frau vor einem Fenster\"></a></p><p>Marodes Netz, Baustellen, unpünktliche Fernzüge: Kurz vor Ende eines „fordernden Jahres“ wendet sich Bahnchefin Evelyn Palla an die Belegschaft.</p>",
+   "date_published": "2026-12-14T15:16:35+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76473e2aca",
+   "_first_seen": "2026-12-14T15:39:57+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76473e2ac7": {
+   "title": "AWS testet den Antwortturbo: Bis zu 2200 Token pro Sekunde bei Ergo",
+   "url": "https://www.heise.de/news/Trainium3SR-Graviton5-und-Nitro-v7-AWS-erweitert-Chip-und-Instanzpalette-11560083.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Trainium3SR-Graviton5-und-Nitro-v7-AWS-erweitert-Chip-und-Instanzpalette-11560083.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/3/0/3/Trainium3SR-4e1a695264c1fa00.jpeg\" alt=\"Ein großer Serverschrank steht vor einem schwarzen Hintergrund.\"></a></p><p>Ein Zusatzchip für schnellere KI-Antworten, sechs weitere Graviton5-Instanzen und die siebte Nitro-Generation: AWS baut seine eigenen Chipfamilien aus.</p>",
+   "date_published": "2026-12-14T15:16:35+00:00",
+   "authors": [
+    {
+     "name": "Vincent  Rittner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76473e2ac7",
+   "_first_seen": "2026-12-14T15:39:57+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76473eda2f": {
+   "title": "Gasversorgung: Gasspeicher bei 45 Prozent - Engpass zum Ende des Winters möglich",
+   "url": "https://www.golem.de/news/gasversorgung-gasspeicher-bei-45-prozent-engpass-zum-ende-des-winters-moeglich-2612-216358.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216358-613934-613932_rc.jpg\" width=\"416\" height=\"234\" alt=\"216358-613934-613932_rc.jpg\">Bleibt die Kälte, könnte Gas knapp werden. Sinkende Speicher und mögliche Importstörungen erhöhen das Risiko. (<a href=\"https://www.golem.de/specials/energie/\">Energie</a>, <a href=\"https://www.golem.de/specials/wirtschaft/\">Wirtschaft</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216358&amp;page=1&amp;ts=1797261002\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-14T15:12:04+00:00",
+   "authors": [
+    {
+     "name": "Michael Linden"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76473eda2f",
+   "_first_seen": "2026-12-14T15:39:57+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76473f85b8": {
+   "title": "Backup is now a security control: Building the 2027 MSP stack",
+   "url": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2023/10/27/hackers-in-a-datacenter.jpg\" alt=\"hackers-in-a-datacenter.jpg\"></p>[...]",
+   "date_published": "2026-12-14T15:07:26+00:00",
+   "authors": [
+    {
+     "name": "Sponsored by Kaseya"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76473f85b8",
+   "_first_seen": "2026-12-14T15:39:57+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647382b29": {
+   "title": "International Operation Dystopia hits moonservice, ransomware group Akira’s hosting provider",
+   "url": "https://databreaches.net/2026/12/14/international-operation-dystopia-hits-moonservice-ransomware-group-akiras-hosting-provider/",
+   "content_html": "The following is a machine translation of a press release by the Dutch Politie: The Dutch Police, in close cooperation with Europol and investigative services from 12 countries, have dealt a significant blow to the international ransomware group Akira. The Zeeland-West-Brabant Cybercrime Team took down the bulletproof hosting provider m00nservice, which utilizes Dutch digital infrastructure....",
+   "date_published": "2026-12-14T15:03:14+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647382b29",
+   "_first_seen": "2026-12-14T15:39:57+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76473873cc": {
+   "title": "Moscow film school suspends instructor after hackers expose sexual harassment allegations",
+   "url": "https://therecord.media/moscow-film-school-suspens-instructor-hack-sexual-harassment",
+   "content_html": "The incident unfolded on Saturday evening when unidentified hackers replaced the university’s homepage with a list of demands, accusing the instructor of using his position to pursue sexual relationships with first-year female students, pressuring them to send intimate photographs and sending them explicit images of himself.",
+   "date_published": "2026-12-14T15:01:22+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/moscow_film_institute_49bf734972.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76473873cc",
+   "_first_seen": "2026-12-14T15:39:57+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764739b394": {
+   "title": "Langsame Genehmigungen: Rechenzentrumsbau in Deutschland dauert fast fünf Jahre",
+   "url": "https://www.golem.de/news/langsame-genehmigungen-rechenzentrumsbau-in-deutschland-dauert-fast-fuenf-jahre-2612-216357.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216357-613954-613952_rc.jpg\" width=\"416\" height=\"234\" alt=\"216357-613954-613952_rc.jpg\">Die Genehmigungsverfahren für Rechenzentren dauern in Deutschland deutlich länger als in anderen Ländern. (<a href=\"https://www.golem.de/specials/rechenzentrum/\">Rechenzentrum</a>, <a href=\"https://www.golem.de/specials/studie/\">Studien</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216357&amp;page=1&amp;ts=1797259502\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-14T14:52:49+00:00",
+   "authors": [
+    {
+     "name": "Mike Faust"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764739b394",
+   "_first_seen": "2026-12-14T15:39:57+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76473af62d": {
+   "title": "Avant breach exposes identity data on nearly 11 million people",
+   "url": "https://databreaches.net/2026/12/14/avant-breach-exposes-identity-data-on-nearly-11-million-people/",
+   "content_html": "Anthony Kimery reports on another breach claimed by n0n: A data breach at U.S. financial technology company Avant has exposed the personal information of nearly 11 million people, including Social Security numbers, government-issued identification numbers and banking information after an unauthorized third party gained access to company-held data using a vendor’s credentials. Avant says unauthorized...",
+   "date_published": "2026-12-14T14:43:25+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76473af62d",
+   "_first_seen": "2026-12-14T15:39:57+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76473b4799": {
+   "title": "Social Security Administration cuts links to state systems",
+   "url": "https://therecord.media/social-security-cuts-links-to-state-systems-unemployment",
+   "content_html": "The SSA said it was “temporarily suspending connections with state unemployment insurance systems to ensure that no cyber incident can penetrate beyond its origination.”",
+   "date_published": "2026-12-14T14:41:03+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/social_security_logo_de6833691e.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76473b4799",
+   "_first_seen": "2026-12-14T15:39:57+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76473ba912": {
+   "title": "Suspected Kazu Ransomware Operator Arrested in Morocco",
+   "url": "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2024/06/hacker-arrested.jpeg\" alt=\"hacker-arrested.jpeg\"></p><p>Active since mid-2025, the gang has hit at least 42 organizations across multiple sectors, including healthcare and government.</p> \n<p>The post <a href=\"https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/\">Suspected Kazu Ransomware Operator Arrested in Morocco</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-14T14:38:18+00:00",
+   "authors": [
+    {
+     "name": "Ionut Arghire"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76473ba912",
+   "_first_seen": "2026-12-14T15:39:57+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764724704b": {
+   "title": "Microsoft's NemesIIS nightmare deepens as ransomware crews pile in",
+   "url": "https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408",
+   "content_html": "Microsoft's NemesIIS vulnerability is now being exploited to deploy ransomware, while separate research suggests dozens of US government organizations have already fallen victim to attacks exploiting the critical flaw. Palo Alto Networks' Unit 42 researchers revealed over the weekend that an attacker had exploited the vulnerability to deploy Sorry ransomware, a strain that emerged earlier this year, on an unpatched Microsoft Exchange server the security firm was running as a honeypot. The attack requires little in the way of hands-on work from the crooks, with file encryption potentially beginning within seconds of successful exploitation. The ransomware runs in memory using legitimate Microsoft processes, making it harder for security tools that rely on file-based detection to spot. Unit 42, which sighted a second deployment of Sorry ransomware over the weekend, warned that the attack could disrupt a number of Exchange services, including Outlook on the web. The researchers have also seen crooks exploiting NemesIIS for purposes other than extortion, including attempts to install cryptocurrency miners and gain a more permanent foothold on vulnerable servers. Meanwhile, researchers at threat intelligence firm SOCRadar have uncovered evidence suggesting US government systems were compromised within hours of proof-of-concept exploit code becoming publicly available last Wednesday. One attacker left their own server exposed to the internet, giving researchers access to logs detailing their apparent hacking successes. SOCRadar's initial analysis identified apparent compromises of 83 hosts across 65 organizations, including 44 US local government organizations, 10 state bodies, and 10 federal entities. Among the apparent victims are federal court units and systems belonging to the departments of Energy and the Interior. The remaining organization is an unnamed foreign ministry. The attacker appears to have obtained SYSTEM-level privileges – the highest level of access on a Windows machine – on 25 of those hosts. In an update, SOCRadar raised the count to 92 hosts with webshells across 78 organizations, with SYSTEM-level execution recorded on 38 hosts. Including systems where code executed but no webshell could be written, the attacker's records indicated compromises across 96 organizations. Military systems and defense contractors also appear on the attacker's target lists, although SOCRadar found no evidence in the logs that these attempts were successful. The researchers warned that the figures come from the attacker's own records and have not been independently verified. There are also indications that the attacker may have had some AI assistance. SOCRadar said the way the operator organized their tasks was consistent with the use of an AI agent, although neither the operator's identity nor the involvement of AI has been conclusively established. Microsoft patched NemesIIS, tracked as CVE-2026-142748 and assigned a CVSS severity score of 9.8, as part of last week's Patch Tuesday release. The flaw allows an unauthenticated attacker to remotely execute code on vulnerable servers running classic ASP.NET. The bug was jointly reported to Redmond by Searchlight Cyber and OpenAI on December 2. By Wednesday evening, Huntress researchers told The Register they'd already counted 1,579 compromised IIS servers across 1,437 organizations. US federal civilian executive branch agencies were required to address the vulnerability, having been given until Saturday by CISA, which added NemesIIS to its Known Exploited Vulnerabilities catalog last week. Over in the UK, the NCSC advised organizations to take affected servers off the network where possible and replace them with patched ones. Unfortunately for admins, installing Microsoft's patches may not be enough. Both Unit 42 and SOCRadar have observed attackers targeting ASP.NET machine keys, which, if stolen, could let crooks regain access to a server even after the original vulnerability has been patched. Unit 42 recommends rotating ASP.NET machine keys as well as applying the patches, and investigating affected systems for signs of compromise. Admins who spent the weekend patching Microsoft's latest mess aren't necessarily out of the woods yet. ®",
+   "date_published": "2026-12-14T14:32:49+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5315749&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764724704b",
+   "_first_seen": "2026-12-14T15:39:57+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647247049": {
+   "title": "UK watchdog pulls the plug on £2B Netomnia takeover",
+   "url": "https://www.theregister.com/networks/2026/12/14/uk-watchdog-pulls-the-plug-on-2b-netomnia-takeover/5316362",
+   "content_html": "Britain's Competition and Markets Authority (CMA) has blocked nexfibre's proposed £2 billion takeover of Substantial, concluding that it would weaken wholesale broadband competition and risk higher prices and worse service. Substantial owns Netomnia, one of the UK's largest fiber network operators, said to reach roughly 3 million premises, as well as Brsk and retail provider YouFibre. The deal would have seen Substantial swallowed by nexfibre, which claims to reach over 2.6 million premises. Nexfibre is a joint venture between private equity firm InfraVia Capital Partners, Liberty Global, and Telefónica. Liberty Global and Telefónica also jointly own Virgin Media O2. The proposed acquisition, announced back in February, was pitched as creating a stronger challenger to Openreach, the infrastructure arm of former state-owned telco monopoly BT. The CMA declared in July it was carrying out an in-depth investigation under its fast-track procedure at the merging parties' request. In its final report summary [PDF], the CMA concluded that the deal would substantially lessen competition in wholesale fixed broadband. The parties offered no remedies to address its concerns. VMO2/nexfibre and Substantial's networks overlap across around 2.5 million premises, particularly in the Midlands and North of England. The regulator said the deal would eliminate competition that would otherwise develop between them. The CMA concluded that, without the nexfibre deal, CityFibre would most likely have acquired Substantial and opened its network to ISPs such as Sky and VodafoneThree. That would have strengthened competition with Openreach and VMO2/nexfibre. The CMA considered CityFibre's ability to finance an acquisition and concluded that, without the timing pressure imposed by the nexfibre deal, it would probably have raised sufficient funding at a price acceptable to both sides. In response, nexfibre says it is disappointed with the CMA's decision and disagrees with the assumptions underpinning it. \"We are now considering our options, including judicial review via the Competition Appeal Tribunal,\" CEO Rajiv Datta says in a statement sent to The Register. \"The ambition of nexfibre and its investors remains unchanged. We are focused on building a sustainable, wholesale alternative to Openreach, giving providers genuine infrastructure choice and customers a better broadband experience.\" Nexfibre says blocking the deal will cost the UK £3.5 billion in investment and leave the country with an increasingly monopolistic incumbent and a fragmented fiber market. The CMA rejected that investment argument, finding that VMO2 would ultimately resume upgrading its cable network to full fiber and that many claimed benefits could be delivered without the merger. Netomnia likewise expressed disappointment and disagreed with the outcome. \"Merger control must reflect market reality. This deal would have created a sustainable, long-term alternative to Openreach,\" Netomnia and YouFibre Group CEO Jeremy Chelot tells The Register. \"It is ironic that a pro-competition deal is blocked while CityFibre restructures its debt. Consolidation is inevitable. We are looking forward to the next chapter, and it is going to be a big one,\" he adds. CityFibre, the UK's largest alternative network operator, welcomed the decision. \"The CMA is right to block this deal,\" says CEO Simon Holden. \"It would have significantly reduced competition for millions of households and put at risk the benefits that competition is driving across the UK: faster speeds, better service, greater innovation and lower prices.\" Megabuyte chief analyst and telecoms specialist Philip Carse disagrees with the decision. \"Today's final decision represents a bad day for VMO2/nexfibre and Netomnia and the rest of the UK's fibre altnets, apart from CityFibre,\" he says. Carse questions the CMA's assumption that CityFibre could fund an acceptable deal for Netomnia, arguing that it would first need to restructure its roughly £4 billion debt. \"So what next? We wouldn't be surprised to see VMO2/nexfibre/Netomnia appeal the CMA decision to the Competition Appeal Tribunal, though as we understand it the CAT would look at whether the CMA acted lawfully, rationally and fairly, rather than judging the actual decision,\" Carse adds. \"We're not competition lawyers, but some of the CMA's findings, especially around the counterfactual/CityFibre's ability to fund an acceptable deal, are not obvious,\" he says, pointing out that BT's recent rescue deal for TalkTalk was \"clearly anti-competitive,\" but has not so far been blocked. Secretary of State for Digital, Culture, Media and Sport (DCMS) Lisa Nandy issued a Public Interest Intervention Notice over TalkTalk, so the final decision on whether the BT buyout will be allowed is in her hands rather than with the CMA. ®",
+   "date_published": "2026-12-14T14:32:49+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=226090&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647247049",
+   "_first_seen": "2026-12-14T15:39:57+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764724bdfb": {
+   "title": "EU sanctions Iranian cyber unit over fridge sabotage attacks in France",
+   "url": "https://therecord.media/iran-cyberattacks-france-eu",
+   "content_html": "The European Union sanctioned a military cyber unit of Iran’s Islamic Revolutionary Guard Corps and three of its officers over attacks that disrupted refrigeration systems at about 700 French supermarkets.",
+   "date_published": "2026-12-14T14:30:41+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/Monoprix_France_ba67fdea7e.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764724bdfb",
+   "_first_seen": "2026-12-14T15:39:57+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647253997": {
+   "title": "Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents",
+   "url": "https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/03/healthcare-medical.jpeg\" alt=\"healthcare-medical.jpeg\"></p><p>The company has observed an increase in AI-assisted intrusion attempts but has not specifically attributed the incidents to AI.</p> \n<p>The post <a href=\"https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/\">Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-14T14:27:18+00:00",
+   "authors": [
+    {
+     "name": "Eduard Kovacs"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647253997",
+   "_first_seen": "2026-12-14T15:39:57+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647257b64": {
+   "title": "Bahnchefin Palla: Neuer Kurs soll im Alltag ankommen",
+   "url": "https://www.heise.de/news/Bahnchefin-Palla-Neuer-Kurs-soll-im-Alltag-ankommen-11560146.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Bahnchefin-Palla-Neuer-Kurs-soll-im-Alltag-ankommen-11560146.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/3/3/5/DB222179-6a4376f65c5b9ba1.jpeg\" alt=\"Porträt einer Frau vor einem Fenster\"></a></p><p>Marodes Netz, Baustellen, unpünktliche Fernzüge: Kurz vor Ende eines „fordernden Jahres“ wendet sich Bahnchefin Evelyn Palla an die Belegschaft.</p>",
+   "date_published": "2026-12-14T14:25:30+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647257b64",
+   "_first_seen": "2026-12-14T15:39:57+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764725ca68": {
+   "title": "KI-Agenten: Warum Lob bei KI bessere Ergebnisse bringen kann",
+   "url": "https://www.golem.de/news/ki-agenten-warum-lob-bei-ki-bessere-ergebnisse-bringen-kann-2612-216354.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216354-613938-613936_rc.jpg\" width=\"416\" height=\"234\" alt=\"216354-613938-613936_rc.jpg\">Ermutigende Prompts könnten KI-Agenten bei komplexen Aufgaben zu besseren Ergebnissen und mehr Ausdauer verhelfen. (<a href=\"https://www.golem.de/specials/llm/\">LLM</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216354&amp;page=1&amp;ts=1797258062\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-14T14:23:17+00:00",
+   "authors": [
+    {
+     "name": "Michael Linden"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764725ca68",
+   "_first_seen": "2026-12-14T15:39:57+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764726e65e": {
+   "title": "Trainium3SR, Graviton5 und Nitro v7: AWS erweitert Chip- und Instanzpalette",
+   "url": "https://www.heise.de/news/Trainium3SR-Graviton5-und-Nitro-v7-AWS-erweitert-Chip-und-Instanzpalette-11560083.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Trainium3SR-Graviton5-und-Nitro-v7-AWS-erweitert-Chip-und-Instanzpalette-11560083.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/3/0/3/Trainium3SR-4e1a695264c1fa00.jpeg\" alt=\"Ein großer Serverschrank steht vor einem schwarzen Hintergrund.\"></a></p><p>Ein Zusatzchip für schnellere KI-Antworten, sechs weitere Graviton5-Instanzen und die siebte Nitro-Generation: AWS baut seine eigenen Chipfamilien aus.</p>",
+   "date_published": "2026-12-14T14:15:18+00:00",
+   "authors": [
+    {
+     "name": "Vincent  Rittner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764726e65e",
+   "_first_seen": "2026-12-14T15:39:57+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764726e659": {
+   "title": "heise+ | TheA1200 im Test: Wie viel Amiga im neuen, großen Amiga steckt",
+   "url": "https://www.heise.de/tests/TheA1200-im-Test-Wie-viel-Amiga-im-neuen-grossen-Amiga-steckt-10359354.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/tests/TheA1200-im-Test-Wie-viel-Amiga-im-neuen-grossen-Amiga-steckt-10359354.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/4/8/4/1/4/6/3/A1200Fotoaufmacher-wod_scaled-0e17abe8c956628f.jpeg\" alt=\"\"></a></p><p>Nach dem TheA500 Mini folgt ein Amiga 1200 in Originalgröße mit vollwertiger Tastatur. Wir testen, wie nahe der TheA1200 dem vielseitigen Heimcomputer kommt.</p>",
+   "date_published": "2026-12-14T14:15:18+00:00",
+   "authors": [
+    {
+     "name": "Jan Philipp Wöbbeking"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764726e659",
+   "_first_seen": "2026-12-14T15:39:57+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764726e650": {
+   "title": "KI-Update kompakt: GPT-6.3 Astra, Nano Banana 3, Claude Duet, Telekom",
+   "url": "https://www.heise.de/news/KI-Update-kompakt-GPT-6-3-Astra-Nano-Banana-3-Claude-Duet-Telekom-11557891.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/KI-Update-kompakt-GPT-6-3-Astra-Nano-Banana-3-Claude-Duet-Telekom-11557891.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/1/9/7/heise_Podcasts_KIUpdate_ho_16_9-e43012251deae576.jpeg\" alt=\"Logo mit den Buchstaben KI und dem Schriftzug Update sowie heise online\"></a></p><p>Das „KI-Update“ liefert drei mal pro Woche eine Zusammenfassung der wichtigsten KI-Entwicklungen. </p>",
+   "date_published": "2026-12-14T14:15:18+00:00",
+   "authors": [
+    {
+     "name": "Isabel Grünewald"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764726e650",
+   "_first_seen": "2026-12-14T15:39:57+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76472763f9": {
+   "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+   "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/03/microsoft365.jpg\" alt=\"microsoft365.jpg\"></p>Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
+   "date_published": "2026-12-14T14:11:56+00:00",
+   "authors": [
+    {
+     "name": "Bill Toulas"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76472763f9",
+   "_first_seen": "2026-12-14T15:39:57+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764721ff6a": {
+   "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+   "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+   "content_html": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported today. \n \nThe company confirms it worked with Intellexa and says it stopped after learning of U.S. Treasury sanctions on Intellexa, the first of",
+   "date_published": "2026-12-14T13:53:13+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgS7yDrgXqeIu1V0SougaXbCEu7-4F2Qo0QGXsQNiUETWg-uBrfQoaGGdhHYBi6UMwTmryk6w-IyUIm3G31LWMSJrE-oWSFF4uzNAecFL_6ismQlrMNLm3qmJkgJET_8xzVJyKg68xhLySfhApCKcWGJvdJd4XqY6-aC1KawAri1JJhGfW5as3_KKZOqI8/s1600/iphone-hacking.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764721ff6a",
+   "_first_seen": "2026-12-14T15:39:57+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764721ff4e": {
+   "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+   "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+   "content_html": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \n \n\"Zotero-mcp-server\" is a Python package that allows AI assistants to directly interact with Zotero, a reference management application designed for collecting, organizing, and citing research",
+   "date_published": "2026-12-14T13:53:13+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUQzeLXjj09vZGu-27pFPB8Epa2JaIeplYofMSTlQqVFEmmkC7h_KjMmqOIrl6rLF-qw-TEwKL__K-0eJJX79r3OyaiStqP3yecVlIeYbWDrhTVbcuWBt6VwFoTETmDhFF4jk1_tvKysEal9pSlKwjVhYnQjJMbStzV-BkyBvZSe_EJp1sd40ydiVmN8vi/s1600/zzz.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764721ff4e",
+   "_first_seen": "2026-12-14T15:39:57+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764721ff73": {
+   "title": "Cyberangriff: Identitäten von Spielern von Eve Online offengelegt",
+   "url": "https://www.golem.de/news/cyberangriff-identitaeten-von-spielern-von-eve-online-offengelegt-2612-216351.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216351-613920-613918_rc.jpg\" width=\"416\" height=\"234\" alt=\"216351-613920-613918_rc.jpg\">Der Spielentwickler Fenris Creations veröffentlicht versehentlich Anmeldedaten für ein internes System auf seiner Website. (<a href=\"https://www.golem.de/specials/cybercrime/\">Cybercrime</a>, <a href=\"https://www.golem.de/specials/eve-online/\">Eve Online</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216351&amp;page=1&amp;ts=1797256141\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-14T13:53:13+00:00",
+   "authors": [
+    {
+     "name": "Stefan Beiersmann"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764721ff73",
+   "_first_seen": "2026-12-14T15:39:57+00:00"
   }
  }
 }
