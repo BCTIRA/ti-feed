@@ -1,114 +1,12 @@
 {
- "updated": "2026-12-14T15:39:57+00:00",
+ "updated": "2026-12-14T17:16:39+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-14T09:04:19+00:00",
-  "newest": "2026-12-14T15:32:27+00:00",
-  "new_items": 29
+  "oldest": "2026-12-14T10:34:05+00:00",
+  "newest": "2026-12-14T17:14:19+00:00",
+  "new_items": 22
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e76426f6022": {
-   "title": "Scale Across the New Era of AI Networking",
-   "url": "https://www.theregister.com/networks/2026/12/09/sponsored-scale-across-the-new-era-of-ai-networking/5314742",
-   "content_html": "Linking data centers is not new. Data center interconnect, or DCI, has carried traffic between sites for years, and the industry has long treated it as a solved problem. What is new is the job it is being asked to do. The largest AI clusters now need more power than one site can supply, Cisco argues, so a single training run has to span several sites at once. Cisco calls the network that joins them Scale-Across and describes it as a new category of routing. In The Register’s Hot Seat, Tim Phillips asked Rakesh Chopra, SVP, Silicon and Systems Architecture, Cisco Fellow, whether that is genuinely new or “just a data center interconnect with an AI rebrand.” In this clip, Chopra answers. Why AI traffic changes the rules Chopra starts with what each network carries. Traditional DCI connects general-purpose computing, “where you send lots of small asynchronous lossy flows together.” Scale-Across carries traffic from GPUs, “which sends huge synchronous lossless flows.” The two connect, as he puts it, “different things with radically different profiles.” The difference matters because GPUs in a training run work in lockstep. “If you drop a packet, the entire training job has to stop, restore, and restart,” Chopra says. “Because these AI jobs are actually synchronous, one GPU stalling means that all the GPUs stall.” That leaves no room for the occasional lost packet that general-purpose traffic shrugs off. The network between sites has to be, in Chopra’s words, “deterministic and reliable,” and Cisco’s goal is “to make the physical distance between these sites completely disappear, so cluster spanning sites behave as one single deterministic machine.” In the full Hot Seat interview, Chopra goes on to explain how Cisco sets out to do that, from Silicon One’s deep on-chip buffers to coherent optics, and what it means for power and security. Watch the full interview here. Sponsored by Cisco.",
-   "date_published": "2026-12-09T16:07:32+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5314745&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76426f6022",
-   "_first_seen": "2026-12-09T16:16:54+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76426f6010": {
-   "title": "SMS blaster operator busted after phishing texts hit the cops who pulled him over",
-   "url": "https://www.theregister.com/cyber-crime/2026/12/09/sms-blaster-operator-busted-after-phishing-texts-hit-the-cops-who-pulled-him-over/5315603",
-   "content_html": "A man whose SMS blaster sent phishing text messages to nearby devices, including those of police officers, was handed a 28-month prison sentence on Wednesday, suspended for two years. Officers from the City of London’s Dedicated Card and Payment Crime Unit (DCPCU) stopped Theodotus Theodotou, 47, of Leyland Avenue, St Albans, in March while driving in Waltham Cross. Inside the car, officers found multiple mobile phones and electronic equipment, including an SMS blaster used to ping SMS messages to nearby phones. Police officers’ own phones began receiving the messages after stopping Theodotou’s car, confirming the equipment was running at the time. SMS blasters are devices that act as mobile base stations. Sometimes referred as cell site simulators, they imitate genuine mobile networks, tricking nearby devices into connecting to them by emitting a stronger signal. In many cases, once a phone connects, the blaster downgrades the cell service to 2G and exploits weaknesses in the older network standard. Not every current handset supports 2G connections, so not every smartphone in range is affected, but those that do are vulnerable. Because 2G does not enforce authentication or encryption between the device and network, operators can bypass the network’s modern anti-phishing mechanisms so that connected devices receive any message the operator crafts. In Theodotou’s case, police said the messages purportedly represented trusted brands with the end goal of encouraging victims to reply, revealing personal and sensitive information that could be monetized via follow-on frauds. Officials did not comment on the number of victims or devices, but evidence found on Theodotou’s phone suggested he was working with at least one accomplice, together planning to drive the blaster around London, Hertfordshire, and the Thames Valley. It’s thought the scheme, and planned follow-on frauds using the illegally acquired data, could have netted Theodotou and co around £100,000 ($130,000). Theodotou was sentenced at London Crown Court on Wednesday to 28 months’ imprisonment, suspended for two years. “Theodotou admitted his role in trying to deceive innocent members of the public and will now have a criminal record as a result of his own greed,” said detective chief inspector Andrew Little, of the DCPCU. “We will continue to help prevent others from being targeted by criminals by closely working with partners across the banking and telecommunications industries to identify, pursue, and bring those responsible for committing fraud to justice.” SMS blasters are relatively new technology for scammers. The technology itself isn’t novel, and is somewhat similar to IMSI catchers, or Stingrays, although these are used to transmit spam instead of collect data for surveillance. The first case of an SMS blaster deployed in the UK came in 2024, when police arrested two individuals, one in London - Huayong Xu, 32, from Croydon, and another unidentified person in Manchester. The City of London Police described it as a “homemade mobile antenna,” \"an illegitimate telephone mast,\" a \"text message blaster,\" and a “first-of-its-kind” device for the UK at the time, although officials did'nt provide much technical detail Since then, numerous cases have led to law enforcement intervention. A year after Xu’s case, Chinese student Ruichen Xiong was sentenced to more than a year in prison in 2025 after being caught driving around North London with an SMS blaster, pinging fraudulent messages to nearby devices. Police secured sentences for three additional cases in 2026, including one of the key organizers behind the operation for which Xiong was working. Di Li, 43, of Wentworth Park, Finchley, was sentenced in June to 48 months in prison for arranging access to SMS blasters and 24 months for conspiring to commit fraud by false representation, with the sentences to be served concurrently. Mohammed Faiyaz Iqbal, 43, of Maple Crescent, Preston, was sentenced in August to more than three and a half years after being arrested while sitting in his van, parked up at the Trafford Centre in Manchester, loaded with an SMS blaster. Police said his messages imitated trusted brands, including Royal Mail, and an analysis of his devices revealed 7,859 compromised payment card details. Following searches of his home, officers found more \"banking material\" and three fake driving licenses used to set up bank accounts and launder the criminal proceeds. Earlier this month, Xiong Ng, 52, a Malaysian national residing in Withington, was sentenced for similar offences, the Manchester Evening News reported. Ng came to the UK in May, and according to his solicitor, did so under the auspices of securing legal driving work to support his son’s engineering education in Germany. He claimed he only realised the work was illegal after time had passed, but continued the job after, despite knowing it was used for fraud. Ng was jailed for 27 weeks, but because he had spent six months on remand, he was released after the hearing and is expected to return to Malaysia, where he worked as a legitimate car salesman for the previous 20 years. ®",
-   "date_published": "2026-12-09T16:07:32+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5309719&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76426f6010",
-   "_first_seen": "2026-12-09T16:16:54+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76426fc5bb": {
-   "title": "Linux Bug Enables Sandbox Escape in Claude Cowork",
-   "url": "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
-   "content_html": "Your AI agent can be just as useful to an attacker as it is to you, allowing them to quietly run code on your machine while you're not looking.",
-   "date_published": "2026-12-09T16:04:55+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt17f350586c47015e/6b08dd2ca1bdf122378f3672/Sandbox_escape-Paha_L-Getty.jpg?width=1600&amp;quality=80&amp;disable=upscale"
-    }
-   ],
-   "authors": [
-    {
-     "name": "Nate Nelson"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76426fc5bb",
-   "_first_seen": "2026-12-09T16:16:54+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76426fc8f4": {
-   "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
-   "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
-   "content_html": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]",
-   "date_published": "2026-12-09T16:04:50+00:00",
-   "authors": [
-    {
-     "name": "Bill Toulas"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76426fc8f4",
-   "_first_seen": "2026-12-09T16:16:54+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764268102b": {
-   "title": "EPRIS: Polizei kann Aktenhinweise EU-weit abfragen",
-   "url": "https://www.heise.de/news/EPRIS-Polizei-kann-Aktenhinweise-EU-weit-abfragen-11554988.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/EPRIS-Polizei-kann-Aktenhinweise-EU-weit-abfragen-11554988.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/7/2/5/shutterstock_428294329-484141581dbf8945.jpeg\" alt=\"Keyboard\"></a></p><p>Seit dem 9. Dezember 2026 läuft EPRIS. Damit können Polizeibehörden abfragen, ob ein anderer EU-Staat Akten zu einer Person führt – ohne direkten Aktenzugriff.</p>",
-   "date_published": "2026-12-09T16:02:59+00:00",
-   "authors": [
-    {
-     "name": "Marie-Claire Koch"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764268102b",
-   "_first_seen": "2026-12-09T16:16:54+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642696b54": {
-   "title": "IIS2Bleed Windows flaw lets hackers steal ASP.NET keys, achieve RCE",
-   "url": "https://www.bleepingcomputer.com/news/security/iis2bleed-windows-flaw-lets-hackers-steal-aspnet-keys-achieve-rce/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/09/IIS.jpg\" alt=\"IIS.jpg\"></p>A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]",
-   "date_published": "2026-12-09T15:54:06+00:00",
-   "authors": [
-    {
-     "name": "Bill Toulas"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642696b54",
-   "_first_seen": "2026-12-09T16:16:54+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76426ada08": {
-   "title": "Tetris-Effekt: Wenn der Nachbar zur Nebenmission in GTA 6 wird",
-   "url": "https://www.golem.de/news/tetris-effekt-wenn-der-nachbar-zur-nebenmission-in-gta-6-wird-2612-216193.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216193-613153-613151_rc.jpg\" width=\"416\" height=\"234\" alt=\"216193-613153-613151_rc.jpg\">GTA 6 beeinflusst bei manchen Spielern offenbar die Wahrnehmung des Alltags. Das Phänomen hat mitunter erfreuliche Folgen. (<a href=\"https://www.golem.de/specials/gta-6/\">GTA 6</a>, <a href=\"https://www.golem.de/specials/rockstar/\">Rockstar</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216193&amp;page=1&amp;ts=1796830741\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-09T15:44:18+00:00",
-   "authors": [
-    {
-     "name": "Peter Steinlechner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76426ada08",
-   "_first_seen": "2026-12-09T16:16:54+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e764278299a": {
    "title": "International Bank of Commerce says hackers stole customer data before extortion threat",
    "url": "https://therecord.media/texas-bank-cyberattack-ransomware",
@@ -196,226 +94,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76427b5eb3",
-   "_first_seen": "2026-12-09T17:51:42+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642651928": {
-   "title": "Datenschutzvorfall bei Parteitag der Grünen",
-   "url": "https://www.heise.de/news/Datenschutzvorfall-bei-Parteitag-der-Gruenen-11555297.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Datenschutzvorfall-bei-Parteitag-der-Gruenen-11555297.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/8/8/3/praesenz-92c34be2683db3fb.jpeg\" alt=\"Versammlung der IG Metall im Jahr 2023\"></a></p><p>Die Grünen melden einen Vorfall bei ihrem Bundesparteitag, bei dem sich ein Delegierter Zugriff auf persönliche Daten Dritter verschafft hat.</p>",
-   "date_published": "2026-12-09T17:11:26+00:00",
-   "authors": [
-    {
-     "name": "Volker Briegleb"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642651928",
-   "_first_seen": "2026-12-09T17:51:42+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642667515": {
-   "title": "(g+) Wirtschaft: Europa wird zur Drehscheibe für chinesischen KI-Chip-Schmuggel",
-   "url": "https://www.golem.de/news/wirtschaft-europa-wird-zur-drehscheibe-fuer-chinesischen-ki-chip-schmuggel-2612-216194.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216194-613157-613155_rc.jpg\" width=\"416\" height=\"234\" alt=\"216194-613157-613155_rc.jpg\">Die Financial Times hat mit Insidern des Chip-Schwarzmarkts gesprochen und zeigt auch, welche Rolle Deutschland hier spielt. Unsere Leseempfehlung. Von Eleanor Olcott, Cheng Leng und Zijing Wu (<a href=\"https://www.golem.de/specials/nvidia/\">Nvidia</a>, <a href=\"https://www.golem.de/specials/cloud-computing/\">Cloud Computing</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216194&amp;page=1&amp;ts=1796835602\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-09T17:03:19+00:00",
-   "authors": [
-    {
-     "name": "Eleanor Olcott"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642667515",
-   "_first_seen": "2026-12-09T17:51:42+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764266e4fe": {
-   "title": "DLR lässt Tragschrauber automatisch landen",
-   "url": "https://www.heise.de/news/DLR-laesst-Tragschrauber-automatisch-landen-11555225.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/DLR-laesst-Tragschrauber-automatisch-landen-11555225.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/8/4/7/hp-785e8d31dfdbf3f3.jpeg\" alt=\"DLR-Tragschrauber S2TOL-Prop im Landeanflug\"></a></p><p>Das DLR hat einen unbemannten Tragschrauber vollautomatisch landen lassen. Auf Basis des Prototyps will das DLR einen vielseitigen Tragschrauber entwickeln.</p>",
-   "date_published": "2026-12-09T17:00:49+00:00",
-   "authors": [
-    {
-     "name": "Werner Pluta"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764266e4fe",
-   "_first_seen": "2026-12-09T17:51:42+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764266e4f6": {
-   "title": "Waveshare bringt ESP32-S3-Board mit rundem Farbdisplay",
-   "url": "https://www.heise.de/news/Waveshare-bringt-ESP32-S3-Board-mit-rundem-Farbdisplay-11555141.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Waveshare-bringt-ESP32-S3-Board-mit-rundem-Farbdisplay-11555141.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/8/0/3/Circle-4c3fda4ddb11aba0.jpeg\" alt=\"E-Paper-Display in einem weißen, runden Gehäuse mit einer farbigen Illustration eines Mädchens am Strand, das neben einem Surfbrett im Sand sitzt.\"></a></p><p>Waveshares ESP32-S3-Board kombiniert ein rundes Farb-E-Paper mit zwei Mikrofonen, einem Bewegungssensor und einer Echtzeituhr.</p>",
-   "date_published": "2026-12-09T17:00:49+00:00",
-   "authors": [
-    {
-     "name": "Daniel Schwabe"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764266e4f6",
-   "_first_seen": "2026-12-09T17:51:42+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764266e4f3": {
-   "title": "Quantencomputer: BaFin fordert Finanzunternehmen zum Handeln auf",
-   "url": "https://www.heise.de/news/Post-Quanten-Kryptografie-BaFin-draengt-Finanzbranche-zur-Umstellung-11555151.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Post-Quanten-Kryptografie-BaFin-draengt-Finanzbranche-zur-Umstellung-11555151.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/8/0/8/shutterstock_1317572711-40b2783dc766191c.jpeg\" alt=\"\"></a></p><p>Die BaFin drängt Finanzunternehmen zur Umstellung auf quantenresistente Kryptografie. Einen ersten Migrationsfahrplan erwartet sie bis Mitte 2027.</p>",
-   "date_published": "2026-12-09T17:00:49+00:00",
-   "authors": [
-    {
-     "name": "Alexander Preczek"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764266e4f3",
-   "_first_seen": "2026-12-09T17:51:42+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764260ada6": {
-   "title": "AI appetite pushes colocation revenue past $20B a quarter",
-   "url": "https://www.theregister.com/off-prem/2026/12/09/ai-appetite-pushes-colocation-revenue-past-20b-a-quarter/5315615",
-   "content_html": "Hyperscalers' appetite for AI capacity pushed global colocation revenue to $20.3 billion in the third quarter of 2026, up 18 percent year-on-year, according to Synergy Research Group. Year-on-year growth averaged 17 percent across the past four quarters, compared with 11 percent over the preceding four. Hyperscale customers, including AWS, Microsoft, Meta, and Google, now account for 42 percent of colocation revenue, Synergy says. Previously, the company forecast that hyperscalers are on track to represent more than 60 percent of all datacenter capacity by 2029, a stark reversal from a decade or so ago when the majority of capacity was found in enterprises' own on-premises facilities. Leasing capacity from a colo provider is perhaps a less risky bet than building and operating every datacenter facility yourself, but Synergy chief analyst John Dinsdale told us that hyperscalers are not cutting back on bit barn capex burn. \"Their spending is increasing across all aspects of datacenter investment. They continue to aggressively build out their own facilities,\" he said. Those hyperscalers primarily want long-term leases of entire data halls or large suites within them, but they also make up the largest customer group in the retail sector of the colocation market. Retail remains the larger segment, but wholesale colocation revenues are growing much more rapidly, according to Synergy. \"With annual growth rates averaging 10 percent over the last ten years, the colocation market has been relatively stable and predictable. That is now changing,\" Dinsdale said. \"Not only has the overall growth rate increased markedly in the last four quarters, but the market's composition and geographic distribution are also changing. The wholesale share of the total market is now increasing by over a percentage point per quarter, driven by insatiable demand for expensive, AI-oriented datacenter capacity.\" Revenue over the 12 months ending in September totaled $67.3 billion. Equinix and Digital Realty lead the market with revenue shares of 12 percent and 11 percent respectively, including their joint ventures. NTT comes next with a 5 percent share, followed by six companies with 2 percent each and then a long tail of smaller providers. AI-focused datacenter operators such as Core Scientific, Crusoe, Applied Digital, and TeraWulf are also expanding the market. Synergy groups these firms as neoclouds: businesses leasing AI datacenter space rather than selling cloud computing services. None yet ranks among the top 20 colocation providers. The US remains the largest colocation market, and even increased its share of the global total in each of the last four quarters. It is followed by China, Japan, the UK, Germany, Singapore, and India. ®",
-   "date_published": "2026-12-09T16:49:47+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5225242&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764260ada6",
-   "_first_seen": "2026-12-09T17:51:42+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642619ad4": {
-   "title": "Anzeige: Samsung Galaxy Book 6 mit 14'' reduziert bei Amazon",
-   "url": "https://www.golem.de/news/anzeige-samsung-galaxy-book-6-mit-14-reduziert-bei-amazon-2612-216191.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216191-613144-613142_rc.jpg\" width=\"416\" height=\"234\" alt=\"216191-613144-613142_rc.jpg\">Das Samsung Galaxy Book mit 14''-IPS-Display, Intel-Core-5-Prozessor und Galaxy AI gibt es zum Aktionspreis bei Amazon! (<a href=\"https://www.golem.de/specials/samsung-galaxy/\">Samsung Galaxy</a>, <a href=\"https://www.golem.de/specials/notebook/\">Notebook</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216191&amp;page=1&amp;ts=1796834102\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-09T16:43:46+00:00",
-   "authors": [
-    {
-     "name": "Antje Lüth"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642619ad4",
-   "_first_seen": "2026-12-09T17:51:42+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642625047": {
-   "title": "Kodak brings microfilm back into the picture",
-   "url": "https://www.theregister.com/off-prem/2026/12/09/kodak-brings-microfilm-back-into-the-picture/5315609",
-   "content_html": "Kodak is returning to microfilm manufacturing, pitching the analog format as a long-term backup for digital archives vulnerable to cyberattacks and data loss. The company announced that the technology \"provides organizations such as government agencies, universities, and libraries a secure way to preserve critical records for centuries.\" Pages of text and images are shrunk to fit on a strip of microfilm, requiring specialist equipment to read and write them. Kodak was one of the pioneers almost a century ago, although the idea predates the company's involvement by several decades. It was a hugely popular medium. Libraries could make rare and fragile books available without worrying about borrowers damaging the originals, designs and blueprints could be stored in far less space and made easily available for reference, documents could be preserved and archived, and so on. However, it also had downsides – retrieval of information was a cumbersome process and specialist equipment was needed to record and conveniently view material. The coming of the digital age signaled a fall in the medium's popularity. As digital storage densities increased and costs fell, the need for microfilm declined. According to Kodak, \"the industry's last remaining major supplier exited in 2025.\" Kodak says its new range will go on sale worldwide in 2027 through UK-based microfilm specialist Genus. The move is a response to organizations pondering hybrid archive strategies that combine both the analog approach of microfilm and digital technologies. Kodak says its microfilm is designed to last 500 years when processed and stored to archival standards. Its images can be read optically without relying on a particular file format or software package, making it ideal for long-term record archival. Paul Negus, managing director at Genus, said: \"The future of preservation is a hybrid approach, and it's built in part on a technology trusted for generations. We and our customers applaud the return of Kodak microfilm.\" Those archival standards matter. Film can degrade, and long-term preservation requires controlled storage conditions and suitable containers. Microfilm avoids some digital archiving headaches, but it isn't a case of putting a reel in a cupboard and forgetting it for five centuries. The challenge of preserving data is not new – ask anyone having to deal with the reams of paper and magnetic tape from decades ago, or even relatively modern optical media. This writer had to dump a database's contents to paper for long-term storage many years ago, amid fears that the digital format would not be readable in a few decades. Combine that with concerns about cyberattacks on digital data, and microfilm becomes a more attractive option. A technology whose time has come. Again. ®",
-   "date_published": "2026-12-09T16:39:37+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=262007&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642625047",
-   "_first_seen": "2026-12-09T17:51:42+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642633737": {
-   "title": "An AI sensor can tell from thin air when someone is taking an antidepressant",
-   "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
-   "content_html": "<p dir=\"ltr\">Taking a pill each day sounds simple. For someone living with depression, it can be anything but. The illness can drain motivation, disrupt memory, and make everyday routines difficult — including the routine intended to help them recover.</p><p dir=\"ltr\">Roughly half of people with major depression are no longer taking their medication as prescribed within six months of starting. Some struggle with side effects; others feel better and question whether treatment is still necessary. Stopping prematurely can increase the risk of relapse, and a severe return of depression can bring debilitating symptoms and even suicidal thoughts. Yet recognizing a lapse often depends on patients remembering and reporting the very routine they are struggling to maintain.</p><p dir=\"ltr\">Now researchers at MIT’s Computer Science and Artificial Intelligence Laboratory (CSAIL) have developed an AI model that could help close that gap. In an open-access paper <a href=\"https://www.nature.com/articles/s41551-026-01830-4\">published Dec. 1 in <em>Nature Biomedical Engineering</em></a>, they report that their system can detect signs of antidepressant use from breathing during sleep, which could help clinicians recognize changes in treatment without adding another task to a patient’s day. Breathing is recorded by a contactless sensor that sits in the bedroom, using wireless signals to monitor breathing during sleep. The patient doesn't have to log anything, open an app, or remember to do anything at all.</p><p dir=\"ltr\"><strong>Breathing through the brain</strong></p><p dir=\"ltr\">The new approach builds on a well-known observation: Antidepressants change how people sleep, including their patterns of brain activity and when they enter rapid eye movement (REM), the dream-heavy stage of sleep. Those changes are usually measured with EEG, which records brain activity through electrodes on the scalp — impractical to wear at home night after night. So the team trained its model to do something more ambitious: reconstruct patterns of brain activity from breathing alone. </p><p dir=\"ltr\">During training, the model was given breathing and EEG recordings collected at the same time, and it learned to predict brain activity from breathing. The researchers then trained a second component to use what the model had learned to detect antidepressant use. Once trained, the model needs nothing but breathing, which the contactless sensor captures by tracking the subtle rise and fall of a person's chest using radio waves. </p><p dir=\"ltr\">The researchers then put the model to the test, examining whether breathing alone could reveal changes in antidepressant use. In the team's in-home dataset, where some participants were monitored nightly for a year or more, the model tracked real changes in treatment over time. </p><p dir=\"ltr\">“We ran the model on every single night and could see a very clear trend,” says Ali Mirzazadeh, MIT PhD student in electrical engineering and computer science, CSAIL affiliate, and lead author on the project. “Someone starting an antidepressant went from low to high model score. Someone stopping showed a gradual taper. Someone who wasn't taking their medication consistently rose and fell. For one participant with detailed dosing records, about four consecutive nights of data were enough to reliably detect a change in dose.” </p><p dir=\"ltr\">The team tested the model on 62,606 nights of sleep from 20,552 people across six datasets, including about 1,800 people taking antidepressants. Shown two nights of sleep, one with antidepressant use and one without, the model correctly tells them apart about 84 percent of the time. On a separate dataset it never saw during training, that figure rose to 87 percent.</p><p dir=\"ltr\">Performance was strongest for the most widely prescribed antidepressants. For selective serotonin reuptake inhibitors (SSRIs) such as sertraline and fluoxetine, it was around 90 percent, and for serotonin and norepinephrine reuptake inhibitors (SNRIs) such as venlafaxine, around 95 percent. It was lower for older tricyclic antidepressants, and lowest for atypical drugs like bupropion. Those drugs work through different mechanisms and were less common in the data.</p><p dir=\"ltr\">The team also ran a series of checks to make sure the model was detecting antidepressants specifically, not something that tends to travel with them. It wasn't fooled by other psychiatric medications such as benzodiazepines, antipsychotics, or anticonvulsants, or by sleep apnea, body weight, or depression itself. The signal also grew stronger as doses increased, suggesting the model is picking up the drug's actual effect on the body rather than simply flagging that a prescription exists.</p><p dir=\"ltr\"><strong>Following treatment at home</strong></p><p dir=\"ltr\">Today, adherence monitoring mostly comes down to asking patients. The alternatives each have drawbacks. Pill counts and pharmacy refill records show that medication was picked up, not that it was taken. Smart pill bottles only record that a lid was opened. Blood tests and brain imaging can confirm a drug is present, but they’re costly, and mean lots of clinic visits. </p><p dir=\"ltr\">“Right now, you ask the patient, or in the best case you use a pillbox that counts how many times it's been opened,” says Mirzazadeh. “Those are all proxies, and they each have their own set of problems.”</p><p dir=\"ltr\">So what can we do with this information, exactly? The researchers see two near-term uses. In clinical care, a psychiatrist could get an early signal that a patient might have stopped their medication, prompting potential intervention before a relapse. In clinical trials, where patients who quietly stop taking a drug can make it look less effective than it is, the tool could provide an objective check on who is actually taking it.</p><p dir=\"ltr\">Mirzazadeh also points to a longer-term possibility. Finding the right antidepressant often involves months of trial and error, because it takes weeks to tell whether a drug is working. A future version that could help gauge how strongly a medication is affecting someone might shorten that process. That would require further study.</p><p dir=\"ltr\">The researchers note that this study was retrospective, drawing on existing sleep data, and that medication use in those datasets was largely self-reported. </p><p dir=\"ltr\">“To claim a causal relationship, it needs a prospective study,” Mirzazadeh says. </p><p dir=\"ltr\">The team also stresses that because the system infers sensitive health information, it should be used only with patients' explicit informed consent, as a supporting signal for a conversation with their doctor or pharmacist, and with safeguards against misuse.</p><p dir=\"ltr\">“Sleep offers a window into how our bodies respond to disease and treatment. Our goal is to turn that information into useful health measurements that can be collected at home, without adding another task to a patient’s day,” says Dina Katabi, the Thuan (1990) and Nicole Pham Professor in the MIT Department of Electrical Engineering and Computer Science, CSAIL principal investigator, and senior author on the paper.</p><p dir=\"ltr\">“Unfortunately, while there have been many efforts to improve antidepressant adherence, they have tended to require more expensive or intrusive strategies,” says Roy Perlis, associate chief for research in the Department of Psychiatry and director of the Center for Quantitative Health at Massachusetts General Hospital (MGH), who wasn’t involved in the research. “This study cleverly uses consumer fitness technology to estimate whether people are taking antidepressants. While not ready for real-world application, it shows the potential promise of standard machine learning methods applied to passive sensors to improve health.”</p><p dir=\"ltr\">“In psychiatry, we often lack objective information about our patients' medication usage and experience. Measuring blood levels of ps",
-   "date_published": "2026-12-09T16:34:04+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-CSAIL-sleep-01-press.jpg?itok=LxKU_p4_"
-    }
-   ],
-   "authors": [
-    {
-     "name": "Rachel Gordon | MIT CSAIL"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642633737",
-   "_first_seen": "2026-12-09T17:51:42+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642637474": {
-   "title": "heise+ | So verbessert Apple die Hörgeräteunterstützung in iOS 27.2",
-   "url": "https://www.heise.de/hintergrund/So-verbessert-Apple-die-Hoergeraeteunterstuetzung-in-iOS-27-2-11536218.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/So-verbessert-Apple-die-Hoergeraeteunterstuetzung-in-iOS-27-2-11536218.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/7/2/0/9/shutterstock_2149375315-6486d65d259f985f.jpeg\" alt=\"Hörgerät im Ohr einer älteren Person\"></a></p><p>Apple hat die Hörgeräteunterstützung in iOS/iPadOS 27.2 verbessert. Wir haben die Bedienung und Handoff zwischen iPhone und iPad in der Praxis getestet.</p>",
-   "date_published": "2026-12-09T16:32:36+00:00",
-   "authors": [
-    {
-     "name": "Mirko Dölle"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642637474",
-   "_first_seen": "2026-12-09T17:51:42+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642637469": {
-   "title": "EPI tritt Fido Alliance bei und will agentisches Zahlen mitgestalten",
-   "url": "https://www.heise.de/news/EPI-tritt-Fido-Alliance-bei-und-will-agentisches-Zahlen-mitgestalten-11554996.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/EPI-tritt-Fido-Alliance-bei-und-will-agentisches-Zahlen-mitgestalten-11554996.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/7/2/9/shutterstock_2662120995-a15674326e030c35.jpeg\" alt=\"Wero-Logo auf einem Smartphone\"></a></p><p>Die European Payments Initiative (EPI) tritt der Fido Alliance bei, um Spezifikationen für Zahlungen durch KI-Agenten mitzugestalten – auch für Wero. </p>",
-   "date_published": "2026-12-09T16:32:36+00:00",
-   "authors": [
-    {
-     "name": "Andreas Floemer"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642637469",
-   "_first_seen": "2026-12-09T17:51:42+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642637468": {
-   "title": "heise+ | Schilde hoch: Webserver und SSH auf (quanten-)sichere Verschlüsselung umstellen",
-   "url": "https://www.heise.de/ratgeber/Schilde-hoch-Webserver-und-SSH-auf-quanten-sichere-Verschluesselung-umstellen-11551192.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "content_html": "<p><a href=\"https://www.heise.de/ratgeber/Schilde-hoch-Webserver-und-SSH-auf-quanten-sichere-Verschluesselung-umstellen-11551192.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/7/8/4/ndi.PraxisWeb-2039521187-jnac_ONLINE-cf67fe7f0fec446e.jpeg\" alt=\"Eine Hand tauscht ein altes, rostiges Vorhängeschloss gegen ein neues aus\"></a></p><p>Nach einer NSA-Warnung sortieren Browser, CAs und Softwareprojekte 256-Bit-Kurven aus. Wir zeigen, wie Sie Nginx, Caddy, Traefik und OpenSSH absichern.</p>",
-   "date_published": "2026-12-09T16:32:36+00:00",
-   "authors": [
-    {
-     "name": "Niklas Dierking"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642637468",
-   "_first_seen": "2026-12-09T17:51:42+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76426c38d1": {
-   "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
-   "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
-   "content_html": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday. \n \nglibc ships with major Linux distributions, and fixed packages are already out for Ubuntu and Debian. Tracked as CVE-2026-136270 (CVSS score: 7.8), the issue affects glibc versions 2.2 through",
-   "date_published": "2026-12-09T16:27:40+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiJAhYLzBQVYDWFr8f2uJpzJcTiruzZ3BmpluViBYqkJESxSsMtOVTPiJURZ9YIMVctlztWFsd_RkoSJrmsnrkZHjuG4H7BBBKCfXyFSrC31fl_nqkNxhadRQK2Ss082peYqDiQ_7t4yDTOQhutZZ69gX7SwdCksTPjlPssqVIW4txMDEHChYDx8H-WLabN/s1600/ubuntu-bug.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76426c38d1",
-   "_first_seen": "2026-12-09T17:51:42+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76426c389b": {
-   "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
-   "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
-   "content_html": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil and gas, and manufacturing sites at scale. \n \nThe malware has been codenamed TURNTAG by Dragos, which attributed the artifact to a threat group it calls",
-   "date_published": "2026-12-09T16:27:40+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhUG_xek8cCnr0nRLa3qwv5EKQmanyB_EOG4_RJjR_3pI_E41GcX2bvJT7pa-kXmVKoKzqqNFJMSJwFKQnOWGVjecff5PEM9B155SILVVCYoYClQSY9EIWrQCOogLExIIIUDKzo88jeFyQopzxdp_8y7WrcHqK2Kd9uOzojphhLZ4Mkqg5zO7SCaxuQ_nVN/s1600/rockwell.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76426c389b",
-   "_first_seen": "2026-12-09T17:51:42+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76426ce832": {
-   "title": "Post-Quanten-Kryptografie: BaFin drängt Finanzbranche zur Umstellung",
-   "url": "https://www.heise.de/news/Post-Quanten-Kryptografie-BaFin-draengt-Finanzbranche-zur-Umstellung-11555151.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Post-Quanten-Kryptografie-BaFin-draengt-Finanzbranche-zur-Umstellung-11555151.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/8/0/8/shutterstock_1317572711-40b2783dc766191c.jpeg\" alt=\"\"></a></p><p>Die BaFin drängt Finanzunternehmen zur Umstellung auf quantenresistente Kryptografie. Einen ersten Migrationsfahrplan erwartet sie bis Mitte 2027.</p>",
-   "date_published": "2026-12-09T16:23:32+00:00",
-   "authors": [
-    {
-     "name": "Alexander Preczek"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76426ce832",
    "_first_seen": "2026-12-09T17:51:42+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e764270315f": {
@@ -9600,6 +9278,305 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764721ff73",
    "_first_seen": "2026-12-14T15:39:57+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764743f5d0": {
+   "title": "Rhysida-Angriff: Berlin streitet vier Monate danach weiter",
+   "url": "https://www.heise.de/news/Rhysida-Angriff-Berlin-streitet-vier-Monate-danach-weiter-11560535.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Rhysida-Angriff-Berlin-streitet-vier-Monate-danach-weiter-11560535.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/5/3/3/shutterstock_2353324769-887aa05ef0606a59.jpeg\" alt=\"Mehrere Serverracks in einem Rechenzentrum\"></a></p><p>Monate nach dem Angriff von Rhysida auf die Berliner Verwaltungs-IT wird weiter über Ausmaß und Krisenmanagement gestritten.</p>",
+   "date_published": "2026-12-14T17:14:19+00:00",
+   "authors": [
+    {
+     "name": "Falk Steiner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764743f5d0",
+   "_first_seen": "2026-12-14T17:16:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764743f5bb": {
+   "title": "KI-Hardware: Nvidia plant Mietmodell für einige Cloud-Betreiber",
+   "url": "https://www.heise.de/news/Mieten-statt-kaufen-Nvidia-aendert-Strategie-fuer-KI-Chips-11560141.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Mieten-statt-kaufen-Nvidia-aendert-Strategie-fuer-KI-Chips-11560141.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/3/3/2/shutterstock_1606529806-0e38d39575f70c5a.jpeg\" alt=\"Nahaufnahme des NVIDIA-Logos auf einem Gerät\"></a></p><p>Nvidia will KI-Chips teils nur noch vermieten. Für Neoclouds ist das eine Chance, Großanbieter dürfen jedoch eher die laufende Abokosten fürchten.</p>",
+   "date_published": "2026-12-14T17:14:19+00:00",
+   "authors": [
+    {
+     "name": "Carolin Riethmüller"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764743f5bb",
+   "_first_seen": "2026-12-14T17:16:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764743f5b6": {
+   "title": "Apple klagt gegen Milliardenstrafe wegen App-Store-Regeln",
+   "url": "https://www.heise.de/news/Apple-vs-EU-Kommission-Gericht-verhandelt-ueber-1-84-Milliarden-Strafe-11560461.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Apple-vs-EU-Kommission-Gericht-verhandelt-ueber-1-84-Milliarden-Strafe-11560461.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/4/9/6/shutterstock_2050120502-838305c83349e684.jpeg\" alt=\"Spotify-Logo auf iPhone, daneben liegen AirPods\"></a></p><p>Vor dem EU-Gericht in Luxemburg wurde mündlich über Apples Klage gegen die 1,84-Milliarden-Euro-Strafe wegen App-Store-Praktiken verhandelt.</p>",
+   "date_published": "2026-12-14T17:14:19+00:00",
+   "authors": [
+    {
+     "name": "Malte Kirchner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764743f5b6",
+   "_first_seen": "2026-12-14T17:16:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76474c32e5": {
+   "title": "Upcoming Speaking Engagements",
+   "url": "https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html",
+   "content_html": "<p>This is a current list of where and when I am scheduled to speak:</p> \n<ul> \n<li>I’m speaking at <a href=\"https://capricon.org/\">Capricon 47</a> in Chicago, Illinois, USA. The convention runs January 28-31, 2027, and my talk is on Friday the 29th.</li> \n</ul> \n<p>The list is maintained on <a href=\"https://www.schneier.com/events/\">this page</a>.</p>",
+   "date_published": "2026-12-14T17:12:47+00:00",
+   "authors": [
+    {
+     "name": "B. Schneier"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76474c32e5",
+   "_first_seen": "2026-12-14T17:16:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76474d3f3a": {
+   "title": "(g+) KI und IT-Sicherheit: Der wahre Preis der jüngsten Cyberpanik",
+   "url": "https://www.golem.de/news/ki-und-it-sicherheit-der-wahre-preis-der-juengsten-cyberpanik-2612-216366.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216366-613983-613981_rc.jpg\" width=\"416\" height=\"234\" alt=\"216366-613983-613981_rc.jpg\">Zwischen Alarmismus und Verharmlosung: Die Financial Times erklärt, was uns das Jahr-2000-Problem für die KI-Ära lehrt. Von Richard Waters (<a href=\"https://www.golem.de/specials/ki/\">KI</a>, <a href=\"https://www.golem.de/specials/bruce-schneier/\">Bruce Schneier</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216366&amp;page=1&amp;ts=1797267602\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-14T17:06:26+00:00",
+   "authors": [
+    {
+     "name": "Richard Waters"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76474d3f3a",
+   "_first_seen": "2026-12-14T17:16:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76474d3f37": {
+   "title": "Sponsoring: Aston Martin beendet Deal mit Militär-Drohnenhersteller",
+   "url": "https://www.golem.de/news/sponsoring-aston-martin-beendet-deal-mit-militaer-drohnenhersteller-2612-216359.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216359-613928-613926_rc.jpg\" width=\"416\" height=\"234\" alt=\"216359-613928-613926_rc.jpg\">Nach einem Monat endet die Partnerschaft zwischen Aston Martin und Ondas. Der Drohnen-Hersteller liefert Angriffsdrohnen an Israel. (<a href=\"https://www.golem.de/specials/formel1/\">Formel 1</a>, <a href=\"https://www.golem.de/specials/wirtschaft/\">Wirtschaft</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216359&amp;page=1&amp;ts=1797267481\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-14T17:06:26+00:00",
+   "authors": [
+    {
+     "name": "Michael Linden"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76474d3f37",
+   "_first_seen": "2026-12-14T17:16:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647483a9d": {
+   "title": "Mieten statt kaufen: Nvidia ändert Strategie für KI-Chips",
+   "url": "https://www.heise.de/news/Mieten-statt-kaufen-Nvidia-aendert-Strategie-fuer-KI-Chips-11560141.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Mieten-statt-kaufen-Nvidia-aendert-Strategie-fuer-KI-Chips-11560141.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/3/3/2/shutterstock_1606529806-0e38d39575f70c5a.jpeg\" alt=\"Nahaufnahme des NVIDIA-Logos auf einem Gerät\"></a></p><p>Nvidia will KI-Chips teils nur noch vermieten. Für Neoclouds ist das eine Chance, Großanbieter dürfen jedoch eher die laufende Abokosten fürchten.</p>",
+   "date_published": "2026-12-14T16:47:33+00:00",
+   "authors": [
+    {
+     "name": "Carolin Riethmüller"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647483a9d",
+   "_first_seen": "2026-12-14T17:16:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647483a9a": {
+   "title": "Fehlerhafte Firmware: Ältere Micron-SSDs quittieren ohne Update den Dienst",
+   "url": "https://www.heise.de/news/Fehlerhafte-Firmware-Aeltere-Micron-SSDs-quittieren-ohne-Update-den-Dienst-11560356.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Fehlerhafte-Firmware-Aeltere-Micron-SSDs-quittieren-ohne-Update-den-Dienst-11560356.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/4/4/3/41CongeKZUL_effekt_rand-4cba76209bcf9e1c.jpeg\" alt=\"Eine SSD von Micron mit der Bezeichnung 5400.\"></a></p><p>Die Firmware einiger Micron-SSDs enthält einen fehlerhaften Zähler, der nach 65.535 Betriebsstunden zum Leistungseinbruch führt.</p>",
+   "date_published": "2026-12-14T16:47:33+00:00",
+   "authors": [
+    {
+     "name": "Mark Mantel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647483a9a",
+   "_first_seen": "2026-12-14T17:16:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76474956ca": {
+   "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+   "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/14/akira.jpg\" alt=\"akira.jpg\"></p>An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocurrency and fiat currency. [...]",
+   "date_published": "2026-12-14T16:40:29+00:00",
+   "authors": [
+    {
+     "name": "Lawrence Abrams"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76474956ca",
+   "_first_seen": "2026-12-14T17:16:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764749a6f5": {
+   "title": "heise+ | Einstieg in die Filmentwicklung: Zubehör von Jobo und Lomography im Test",
+   "url": "https://www.heise.de/tests/Einstieg-in-die-Filmentwicklung-Zubehoer-von-Jobo-und-Lomography-im-Test-11554789.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/tests/Einstieg-in-die-Filmentwicklung-Zubehoer-von-Jobo-und-Lomography-im-Test-11554789.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/6/2/1/daylight-development-tank-35_mm__developed__mood__horizontal-8e4db17efda3a5d3.jpeg\" alt=\"Entwicklung eines analogen Schwarz-Weiß-Films mit dem Lomography Daylight Tanks\"></a></p><p>Analogfotografie liegt im Trend. Wir haben Zubehör von Jobo und Lomography getestet, um den Einstieg in die eigene Filmentwicklung und Digitalisierung zu wagen.</p>",
+   "date_published": "2026-12-14T16:38:26+00:00",
+   "authors": [
+    {
+     "name": "Christine Bruns"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764749a6f5",
+   "_first_seen": "2026-12-14T17:16:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764749a6f3": {
+   "title": "Apple vs. EU-Kommission: Gericht verhandelt über 1,84-Milliarden-Strafe",
+   "url": "https://www.heise.de/news/Apple-vs-EU-Kommission-Gericht-verhandelt-ueber-1-84-Milliarden-Strafe-11560461.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Apple-vs-EU-Kommission-Gericht-verhandelt-ueber-1-84-Milliarden-Strafe-11560461.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/4/9/6/shutterstock_2050120502-838305c83349e684.jpeg\" alt=\"Spotify-Logo auf iPhone, daneben liegen AirPods\"></a></p><p>Vor dem EU-Gericht in Luxemburg wurde mündlich über Apples Klage gegen die 1,84-Milliarden-Euro-Strafe wegen App-Store-Praktiken verhandelt.</p>",
+   "date_published": "2026-12-14T16:38:26+00:00",
+   "authors": [
+    {
+     "name": "Malte Kirchner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764749a6f3",
+   "_first_seen": "2026-12-14T17:16:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764749a6ed": {
+   "title": "EU-Blaupause gegen Desinformation: Mehr Resilienz und neue Russland-Sanktionen",
+   "url": "https://www.heise.de/news/EU-Blaupause-gegen-Desinformation-Mehr-Resilienz-und-neue-Russland-Sanktionen-11560378.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/EU-Blaupause-gegen-Desinformation-Mehr-Resilienz-und-neue-Russland-Sanktionen-11560378.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/4/5/4/shutterstock_2431357105-cd8db8e52953a901.jpeg\" alt=\"Europäische Kommission Schild an Hausfassade. Golden letters on the exterior wall of a EU governmental office buidling.\"></a></p><p>Brüssel will Manipulationen im Informationsraum systematischer begegnen und setzt auf Vertrauen, Früherkennung sowie schärfere Sanktionen gegen Kreml-Akteure.</p>",
+   "date_published": "2026-12-14T16:38:26+00:00",
+   "authors": [
+    {
+     "name": "Stefan Krempl"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764749a6ed",
+   "_first_seen": "2026-12-14T17:16:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764749a6e9": {
+   "title": "Indien: Gericht weist Volkswagen-Klage gegen Milliardenforderung zurück",
+   "url": "https://www.heise.de/news/Volkswagen-in-Indien-Klage-gegen-Milliardenforderung-gescheitert-11560174.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Volkswagen-in-Indien-Klage-gegen-Milliardenforderung-gescheitert-11560174.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/3/5/0/25-907d2d927f346b10.jpeg\" alt=\"Volkswagen Taigun Indien\"></a></p><p>Volkswagen will eine milliardenschwere Steuernachforderung in Indien abwehren, doch das Obergericht in Mumbai weist die Klage zurück.</p>",
+   "date_published": "2026-12-14T16:38:26+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764749a6e9",
+   "_first_seen": "2026-12-14T17:16:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76474a4298": {
+   "title": "Anzeige: Kopfhörer mit Live-Übersetzung für 37,99 Euro bei Amazon",
+   "url": "https://www.golem.de/news/anzeige-kopfhoerer-mit-live-uebersetzung-fuer-37-99-euro-bei-amazon-2612-216367.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216367-613987-613985_rc.jpg\" width=\"416\" height=\"234\" alt=\"216367-613987-613985_rc.jpg\">Kabellose Kopfhörer mit Live-Übersetzung, Hi-Res-Audio, LDAC und ANC für Musik und Konferenz gibt es zum Sparpreis bei Amazon. (<a href=\"https://www.golem.de/specials/kopfhoerer/\">Kopfhörer</a>, <a href=\"https://www.golem.de/specials/audio-video/\">Audio/Video</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216367&amp;page=1&amp;ts=1797265862\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-14T16:34:31+00:00",
+   "authors": [
+    {
+     "name": "Antje Lüth"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76474a4298",
+   "_first_seen": "2026-12-14T17:16:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76474b2213": {
+   "title": "Akira: Ermittler melden Erfolg gegen berüchtigte Cyber-Erpresser",
+   "url": "https://www.spiegel.de/netzwelt/web/akira-ermittler-melden-erfolg-gegen-beruechtigte-cyber-erpresser-a-65b826a9-851a-48d3-9b5b-0c6a7254e8b2#ref=rss",
+   "content_html": "Die Ransomware-Gruppierung Akira soll für Schäden in Höhe Hunderter Millionen Euro verantwortlich sein. Jetzt hat eine internationale Behördenaktion die Kommunikation der Cyberkriminellen getroffen.",
+   "date_published": "2026-12-14T16:28:53+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/8ef96569-2b36-4769-8d1a-a445e16d9261_w520_r2.08_fpx68.16_fpy44.98.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76474b2213",
+   "_first_seen": "2026-12-14T17:16:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764734acb3": {
+   "title": "British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June",
+   "url": "https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/",
+   "content_html": "<p>The British government did not give details of the attack but said it had only a limited impact and did not threaten the energy supply.</p> \n<p>The post <a href=\"https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/\">British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-14T16:18:57+00:00",
+   "authors": [
+    {
+     "name": "Associated Press"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764734acb3",
+   "_first_seen": "2026-12-14T17:16:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764735fb93": {
+   "title": "Microsoft-Störung: Microsoft meldet erneut Probleme mit Onlinediensten",
+   "url": "https://www.spiegel.de/netzwelt/web/microsoft-stoerung-microsoft-meldet-erneut-probleme-mit-onlinediensten-a-ab151c71-5713-4c7b-bfb9-9885f686d58d#ref=rss",
+   "content_html": "Erst vor wenigen Wochen gab es einen lang andauernden Ausfall von Microsoft-Systemen. Seit dem Montagmorgen berichten Nutzer von neuen Problemen. Nun hat sich der Konzern geäußert.",
+   "date_published": "2026-12-14T16:10:31+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/ac7477db-d946-42bd-88be-64f668cc73eb_w520_r2.08_fpx47.98_fpy50.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764735fb93",
+   "_first_seen": "2026-12-14T17:16:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76473700bf": {
+   "title": "Hohe Speicherpreise: Corsair verschickt DDR5-RAM statt RGB-Attrappen",
+   "url": "https://www.golem.de/news/hohe-speicherpreise-corsair-verschickt-ddr5-ram-statt-rgb-attrappen-2612-216363.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216363-613975-613973_rc.jpg\" width=\"416\" height=\"234\" alt=\"216363-613975-613973_rc.jpg\">Ein Corsair-Kunde hat für 50 US-Dollar ein RGB-Set bestellt. Die Lieferung war allerdings mehr wert. (<a href=\"https://www.golem.de/specials/ram/\">RAM</a>, <a href=\"https://www.golem.de/specials/rechenzentrum/\">Rechenzentrum</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216363&amp;page=1&amp;ts=1797263641\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-14T16:03:49+00:00",
+   "authors": [
+    {
+     "name": "Mike Faust"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76473700bf",
+   "_first_seen": "2026-12-14T17:16:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647374dac": {
+   "title": "There’s a swarm of agents at work in your enterprise — who they are and what are they doing?",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/14/sponsored-theres-a-swarm-of-agents-at-work-in-your-enterprise-who-they-are-and-what-are-they-doing/5315796",
+   "content_html": "Anyone running a business knows that managing people is difficult. Deciding who should do what and who's doing what they shouldn't is challenging enough. Now imagine that those people work at digital speed everywhere in the business. They're taking it into their own hands to visit parts of the building where they shouldn't go and sharing credentials to gain access. And there are tens or even hundreds of thousands of them. That's the problem facing organizations in an era of agentic AI. We're in a period of unprecedented sprawl as small autonomous digital agents spread across teams and environments with no consistent way to oversee them. It's the next stage of shadow AI, and it has Brian Trzupek, SVP of product at DigiCert, worried. Agentic AI is evolving so quickly that the shape of the problem is changing too quickly for organizations to keep up, he warns. \"Every two weeks there is a whole new class of agents that was born without you even understanding that it happened,\" he says. \"That pace of change is introducing new ways for things to execute at a rate that detection can't keep up with.\" The volume of agents is set to grow exponentially based on AI deployment figures. According to the DigiCert AI Trust Outlook 2026, 75 percent of respondents had deployed four or more AI-powered systems in six months, and 35 percent had deployed more than ten. Yet the inventory process lags the deployment significantly. Only 64 percent of respondents to the survey had even started identifying and inventorying their AI systems. Agents that anyone can spin up can go rogue or be hijacked or simply forgotten. That leaves lingering risks in your infrastructure. And you can't control them if you don't know what's there. How did organizations end up in this situation, and how do they start fixing the problem and getting control of the agentic landscape? How agent sprawl happens Agent sprawl may be huge but it starts small. A single employee experiment can quickly bloom into an army of disconnected, unsecured agents. How organizations identify those agents may be different. Some will count MCP servers and tool calls as agentic. Some focus on APIs. Endpoint tools may just see the application as a macro shell, but the agents are the sessions running inside it. \"That session can also have child sessions, and so everything about that first session is true for all the children,\" Trzupek adds. To find the agents, organizations tend to corral one area and look for blind spots before moving on. The problem is that the tools change too quickly for that to be effective, and the agent volume is rising quickly. Trzupek gives scheduled tasks in Claude as an example. \"I can create scheduled tasks that are agents with authority and privilege and authorization, and a month ago there was really no detection for that,\" he says. Anthropic now gives enterprise admins the ability to manage scheduled tasks. Inherited credentials and hijacked agents The danger here is that an agent using an employee's credentials can interact with production systems and sensitive data they contain. Child agents can inherit their parent agent's credentials, and this is a frequent occurrence. The DigiCert report found that fewer than half of respondents gave every agent its own identity. These credentials can give agents that a person didn't create themselves access to confidential information. And with dangers such as prompt injection, there's also a risk of agent hijacking. Agent autonomy — which is one of agentic AI's basic tenets — means that nobody is watching each step to identify inappropriate actions. Every new agentic experiment adds more identities and credentials that teams can't easily inventory, making the problem worse. The DigiCert report found that 78 percent of respondents had already suffered from AI-related security incidents or found AI-related vulnerabilities. Agents can also stay active for a long time. An employee who creates a dashboard fed by AI agents will potentially want to keep it working for years and will rely on the agents to keep feeding it. \"So you end up with a boatload of agents behind that thing that are gathering the data, keeping it live, and refreshing it,\" he says. And of course, it's unlikely that employee will be collaborating with others on the same thing. Somewhere, half a company away, another employee will be doing something similar, drawing on the same data, but using agents of their own. Forgotten agents and the bill they run up Because these agents are so cheap to build and run, there's little incentive for employees to find and clean them, even after they outlive their purpose. Trzupek has personal experience of this. He recalls an incident where a Node.js vulnerability was disclosed. \"The security team hit me up and said, 'Hey, Trzupek, here's these nine agents that you've authored and they have this Node vulnerability,'\" he remembers wryly. \"They're just ephemeral artifacts of a journey I took at one point. They were not even being used and I forgot they were even there.\" Zombie agents don't just cost security effort. They also burn through far more tokens than code reasoning and code chat (up to 1,000 times more, according to the Stanford Digital Economy Lab). They do so unpredictably, busting AI budgets in strange and unusual ways. The same Stanford study found that a single task can vary by a factor of 30 in its token use, and that more tokens don't necessarily lead to more accuracy. No wonder then that McKinsey found 93 percent of organizations exceeding their AI budgets. That budgetary load can be hidden on the budget sheet. For example, agents might be generating data and using up storage resources with long-lived files and accounts that the organization doesn't really need. The compliance exposure According to the DigiCert report, only 53 percent of organizations can fully trace AI decisions back to the models and data behind them. If you can't list your agents and show how you control them, that makes it difficult to talk convincingly with auditors about them. With regulation moving toward continuous compliance rather than point-in-time audits, that's becoming more worrisome for the average organization. More guidance is focusing on AI specifically, such as Singapore's non-binding Model AI Governance Framework for Agentic AI, which recommends that individuals be held accountable for specific agents. These join existing regulations that are already strict about internal controls. \"There are already policies about attestation of data sovereignty and about data execution within the U.S. federal world,\" says Trzupek. \"You're now seeing some laddering up of access controls.\" Why legacy identity management falls short Existing identity management controls won't cut it in the era of agentic AI sprawl. They were built for humans and deterministic software, not agents that spawn sub-agents, points out DigiCert's New Trust Architecture for AI white paper. NIST also points out that bearer tokens and static API keys are not proofs of identity. These things are broad and unscoped and open to theft. A blueprint for regaining control Instead, suggests Trzupek, what's needed is a blueprint for regaining control. It contains four areas: Discovery and visibility That starts with inventory by prioritization. \"Go figure out the most important area to investigate, and learn about that to build your inventory. That's how you get to know what you don't know,\" he says. \"Then you can take that learning and apply it to the next area and the next area.\" Prioritize agents holding auth tokens that outlive a single request and that touch corporate resources, he advises. It's also worth differentiating agents you build versus agents that you buy via SaaS. They will provide different network signals, and you control the compute for one but not the other. Identity management Trzupek describes this as the day-one guardrail. If the agent exists in a known context, such as on a laptop ",
+   "date_published": "2026-12-14T16:01:52+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5315798&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647374dac",
+   "_first_seen": "2026-12-14T17:16:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647300d17": {
+   "title": "Shai-Hulud Returns, This Time Targeting AI Agents",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents",
+   "content_html": "A variant of the supply chain worm has surfaced that targets AI coding agent configuration files, with more than 400 repositories across 50 GitHub accounts affected so far.",
+   "date_published": "2026-12-14T15:57:04+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt14f65fa6bf048101/6b1fdf0923e0eaa4f2047740/AI_agents_(1800)_Kiattisak_Lamchan_Alamy.png?width=1600&amp;quality=80&amp;disable=upscale"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Elizabeth Montalbano"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647300d17",
+   "_first_seen": "2026-12-14T17:16:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76473174a3": {
+   "title": "Akira ransomware gang’s infrastructure seized in 12-country crackdown",
+   "url": "https://cyberscoop.com/akira-ransomware-gangs-infrastructure-seized-in-12-country-crackdown/",
+   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/261214-AKIRA-lead.jpeg.jpg\" alt=\"261214-AKIRA-lead.jpeg.jpg\"></p><p>Police from 12 countries have carried out a law enforcement operation against the ransomware group Akira, arresting one person in Romania, and seizing or shutting down more than 300 servers and web domains.</p> \n \n \n \n<p>Europol and Eurojust, two European Union agencies, led the operation. Ten other agencies, including the FBI and Department of Justice, also participated.</p> \n \n \n \n<p>As of September 2025, Akira <a href=\"https://cyberscoop.com/akira-ransomware-fbi-cisa-joint-advisory/\">claimed more than $244 million</a> in ransomware proceeds. The group primarily targets small- and medium-sized businesses, with many victims impacted in the manufacturing, education, IT, health care, financial and agriculture sectors.<br><br>Members of the financially motivated group, which initially appeared in March 2023, are associated with other threat groups, including Storm-1567, Howling Scorpius, Punk Spider, Gold Sahara, and may have connections with the disbanded Conti ransomware group, officials said. Akira uses a double-extortion model, encrypting systems after stealing data to amplify pressure on victims.</p> \n \n \n \n<p>A Europol release says the suspect arrested in Romania built and ran Akira’s bulletproof hosting service, which spanned over hundreds of servers in 25 countries worldwide. Investigators copied more than 750 servers, seized more than 3 million euros in cryptocurrency and traditional currency, and collected logs, wallets and messages as evidence.</p> \n \n \n \n<p>““The Akira ransomware group profited from a widespread cyber extortion campaign that impacted victims around the world,” said Brett Leatherman, operations director of the FBI’s Cyber Branch. “Operation Dystopia shows that when international partners work together, we can impose real cost on cyber criminals.”</p> \n \n \n \n<p>The investigation also tied Akira to other known gangs. Members and methods overlap with Conti, Karakurt and Schoolboys, all linked to a Russian-speaking hacking network called Wizard Spider.</p> \n \n \n \n<p>Private companies, including Bitdefender, Intel 471, Group-IB and Qintel, shared intelligence through a pilot program pairing security experts with police analysts.</p> \n \n \n \n<p>“The takedown of Akira’s ransomware operation is a major win for defenders, and we commend law enforcement and everyone involved,” said Alexandru Nicola Stoica, a senior threat researcher with Bitdefender DracoTeam. “This operation shows what public and private sector collaboration can achieve against even the most prolific ransomware groups. The message to threat actors is clear: no operation is beyond the reach of a coordinated, international effort.”</p> \n<p>The post <a href=\"https://cyberscoop.com/akira-ransomware-gangs-infrastructure-seized-in-12-country-crackdown/\">Akira ransomware gang’s infrastructure seized in 12-country crackdown</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
+   "date_published": "2026-12-14T15:47:28+00:00",
+   "authors": [
+    {
+     "name": "Greg Otto"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76473174a3",
+   "_first_seen": "2026-12-14T17:16:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647320eb8": {
+   "title": "Premiere auf der CES: BMW M3 bringt bis zu 625 kW Motorleistung",
+   "url": "https://www.golem.de/news/premiere-auf-der-ces-bmw-m3-bringt-bis-zu-625-kw-motorleistung-2612-216362.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216362-613958-613956_rc.jpg\" width=\"416\" height=\"234\" alt=\"216362-613958-613956_rc.jpg\">Die vollelektrische M3 ist das bislang schnellste und leistungsstärkste M-Modell von BMW. Die Ladeleistung ist höher als beim i3. (<a href=\"https://www.golem.de/specials/elektroauto/\">Elektroauto</a>, <a href=\"https://www.golem.de/specials/akku/\">Akku</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216362&amp;page=1&amp;ts=1797262742\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-14T15:43:19+00:00",
+   "authors": [
+    {
+     "name": "Friedhelm Greis"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647320eb8",
+   "_first_seen": "2026-12-14T17:16:39+00:00"
   }
  }
 }
