@@ -1,68 +1,12 @@
 {
- "updated": "2026-12-14T18:44:58+00:00",
+ "updated": "2026-12-14T20:45:54+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-14T11:22:45+00:00",
-  "newest": "2026-12-14T18:27:14+00:00",
-  "new_items": 13
+  "oldest": "2026-12-14T12:03:05+00:00",
+  "newest": "2026-12-14T20:23:14+00:00",
+  "new_items": 10
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e76428ddebc": {
-   "title": "Defenders warn of ‘NemesIIS’ as Microsoft breaks another Patch Tuesday record",
-   "url": "https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record",
-   "content_html": "A severe vulnerability in web server software for Windows known as Internet Information Services (IIS) is top of mind for incident response firms.",
-   "date_published": "2026-12-09T20:04:10+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/Microsoft_2e121dcbbb.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76428ddebc",
-   "_first_seen": "2026-12-09T20:04:57+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76428e2ed6": {
-   "title": "Windows Subsystem for macOS: A cheeky new way to run Mac apps on Windows",
-   "url": "https://www.theregister.com/os-platforms/2026/12/09/windows-subsystem-for-macos-a-cheeky-new-way-to-run-mac-apps-on-windows/5315676",
-   "content_html": "Clever new FOSS apps create a modern miracle of integration that lets you violate two, possibly three trademarks, and one or two software licenses, all simultaneously. Microsoft's name for its tool to run Linux apps on the Windows desktop is confusing: Windows Subsystem for Linux, or WSL. A cheeky FOSS developer known as \"Leminos\" is riffing on this with his new tool WSM, which stands for Windows Subsystem for macOS – as his subtitle explains, \"Like WSL — but for macOS apps.\" The original WSL, now retroactively renamed WSL1, was an API translation layer that converted Linux kernel API calls into Windows ones. It worked, but was slow on some things, so Microsoft replaced it with WSL2, for which the name is a little less accurate. WSL2 is not a Windows subsystem any more: it runs an entire real Linux kernel in a VM, so you get the real thing. Conveniently for its facetious name, WSM works the same way: it runs a real, but hidden, instance of macOS 26 \"Tahoe\" on a Windows machine, letting you open individual Mac apps on your Windows desktop. This is a native x86-64 Windows app, and it runs the latest, and final, x86-64 edition of macOS. You can run it on top of Windows on Arm, but in that case it uses Windows’s built-in x86-64 CPU emulation. We've seen a couple of other similar projects in this direction, including Xnulinux, which we looked at last week, and in general conceptual terms, WinApps and WinBoat. WSM aims to simplify macOS installation into the VM, and arrange things so that you don't need to see or interact with macOS itself. The setup program fetches macOS from Apple's download site, you can open Mac application installers from the Windows Explorer, and pin Mac app icons to the Windows taskbar. Naturally there's cut-and-paste and drag-and-drop file exchange. The macOS VM has hardware GPU acceleration, so Mac apps should remain responsive. WSM is still quite young and experimental: at the time of writing, it's up to version 0.2.6 and the initial 0.2.0 release was only a week ago. The demo screenshots include Logic Pro, Garageband, XCode, and Apple's own iOS Simulator, which may be a significant draw for Mac-averse iOS app developers. It’s not the only project developer \"Leminos\" has done in the area of OS-on-OS virtualization, either. Slightly more mature is his LinuxRunner tool, which lets you install any of over a dozen different Arm Linux distros inside a hardware-accelerated VM on an iPhone or iPad. Similarly, it offers a hardware-accelerated VM complete with GPU acceleration, so you can run a choice of graphical Linux desktops on your iDevice and even display them on an external screen. LinuxRunner doesn't need a jailbroken iThingy, although you do need a way to sideload .ipa packages. Its README claims significantly better performance than the UTM hypervisor that we looked at in 2023. LinuxRunner is based on the older command-line-only iSH app and ios-linuxkit Linux environments. LinuxRunner 1.0 appeared back in October, and the current version 1.1.3 came out last week. In these days of LLM-hastened development, that's almost a seasoned veteran. ®",
-   "date_published": "2026-12-09T20:01:37+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5315683&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76428e2ed6",
-   "_first_seen": "2026-12-09T20:04:57+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642740c4b": {
-   "title": "Top 10: Bester Akku-Staubsauger im Test – schon ab 50 Euro gut kabellos saugen",
-   "url": "https://www.heise.de/bestenlisten/testsieger/top-10-bester-akku-staubsauger-im-test-schon-ab-50-euro-gut-kabellos-saugen/4lep6zm?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p>Der beste Akku-Staubsauger ist der teuerste – doch auch günstigere Modelle überzeugen, wie unsere Bestenliste zeigt.</p>",
-   "date_published": "2026-12-09T19:13:11+00:00",
-   "authors": [
-    {
-     "name": "heise online"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642740c4b",
-   "_first_seen": "2026-12-09T20:04:57+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764276679a": {
-   "title": "KI-Nutzung auf Notebooks: HP verteilt und sichert ab",
-   "url": "https://www.heise.de/news/KI-Nutzung-auf-Notebooks-HP-verteilt-und-sichert-ab-11553703.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/KI-Nutzung-auf-Notebooks-HP-verteilt-und-sichert-ab-11553703.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/0/6/9/hp_amplify_aufmacher-1864d97d3e9fd5e3.jpeg\" alt=\"Möblierter Arbeitsplatz mit mehreren Bildschirmen und Laptops\"></a></p><p>HP stattet seine Business-Notebooks mit Software aus, die KI-Agenten im Netzwerk verteilt. Wolf Security erkennt nun hingegen die unautorisierte KI-Nutzung.</p>",
-   "date_published": "2026-12-09T18:54:31+00:00",
-   "authors": [
-    {
-     "name": "Florian Müssig"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764276679a",
-   "_first_seen": "2026-12-09T20:04:57+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e76429bbf65": {
    "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
    "url": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
@@ -135,58 +79,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7642808ee0",
-   "_first_seen": "2026-12-09T21:34:10+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642815fa8": {
-   "title": "Kansas attorney general settles data breach lawsuit with Baker University for $50,000",
-   "url": "https://databreaches.net/2026/12/09/kansas-attorney-general-settles-data-breach-lawsuit-with-baker-university-for-50000/",
-   "content_html": "Tim Carpenter reports: Attorney General Kris Kobach said Wednesday a lawsuit against Baker University for unreasonably delaying notice of a 2024 ransomware attack affecting more than 34,000 people has been settled for a minimum penalty of $50,000. Kobach said the sanction could grow to $75,000 if a court found the Baldwin City college failed to...",
-   "date_published": "2026-12-09T20:43:14+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642815fa8",
-   "_first_seen": "2026-12-09T21:34:10+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76428c0792": {
-   "title": "Google: Unternehmen weltweit erhalten Zugang zu „Gemini for business“",
-   "url": "https://www.heise.de/news/Google-Unternehmen-weltweit-erhalten-Zugang-zu-Gemini-for-business-11555400.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Google-Unternehmen-weltweit-erhalten-Zugang-zu-Gemini-for-business-11555400.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/9/3/5/google-gemini-shutterstock-8ca59f6731c08865.jpeg\" alt=\"Finger schwebt über Gemini-App-Icon auf dem Smartphone-Bildschirm.\"></a></p><p>Googles KI-Agent Gemini für Unternehmen ist ab sofort weltweit verfügbar und erhält neue Funktionen. Firmen können KI-Modelle der Wettbewerber einbinden.</p>",
-   "date_published": "2026-12-09T20:19:56+00:00",
-   "authors": [
-    {
-     "name": "Andreas Knobloch"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76428c0792",
-   "_first_seen": "2026-12-09T21:34:10+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76428c513f": {
-   "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
-   "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/10/21/robot.jpg\" alt=\"robot.jpg\"></p>A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
-   "date_published": "2026-12-09T20:17:34+00:00",
-   "authors": [
-    {
-     "name": "Bill Toulas"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76428c513f",
-   "_first_seen": "2026-12-09T21:34:10+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76428d93eb": {
-   "title": "Congress races to act on CISA 2015 extension, defense cyber provisions, surveillance powers",
-   "url": "https://cyberscoop.com/fisa-section-702-reauthorization-congress-jay-clayton-trump/",
-   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2308889913.jpg\" alt=\"GettyImages-2308889913.jpg\"></p><p>The two chief legislative priorities for Congress during its current lame-duck session address important cyber policy matters: Extension of an expiring cybersecurity threat data sharing law, renewal of expired surveillance authorities and an array of defense-related cyber provisions.</p> \n \n \n \n<p>But with the House and Senate taking different tacks to those two priorities — lawmakers late Tuesday unveiled the texts for the House <a href=\"https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/bill-text-further-continuing-appropriations-legislative-branch-military-construction-and-veterans-affairs-and-extensions-act-2027.pdf\">continuing resolution</a> (CR) to keep the government going, and two <a href=\"https://rules.house.gov/sites/evo-subsites/republicans-rules.house.gov/files/documents/ndaa27_hr_xml.pdf\">competing versions</a> of the <a href=\"https://www.armed-services.senate.gov/imo/media/doc/fy27_ndaa_text.pdf\">fiscal 2027</a> National Defense Authorization Act (NDAA) — the methods by which each chamber is trying to advance those proposals are scattered.</p> \n \n \n \n<h4>Continuing resolution</h4> \n \n \n \n<p>The Cybersecurity Information Sharing Act of 2015 (CISA 2015) is set to expire Friday, the same time the government would run out of money if a CR isn’t passed. The 2015 law provides protection from lawsuits for companies that share cyber threat information with the government and each other. It’s been extended numerous times since its first expiration in September of last year.</p> \n \n \n \n<p>The CISA 2015 extension would go through March 19 under the House CR, identical to the timeframe of the government funding continuation.</p> \n \n \n \n<p>Business groups had <a href=\"https://cyberscoop.com/business-groups-cisa-2015-renewal-ndaa-cybersecurity/\">sought to attach</a> a 10-year extension of CISA 2015 to the NDAA this year. And both versions of the NDAA include just that, in the form of a version of House Homeland Security Chairman Andrew Garbarino’s legislation that his panel approved last year. The New York Republican wrote an extension that includes <a href=\"https://cyberscoop.com/house-panel-approves-cyber-information-sharing-grant-legislation-as-expiration-deadlines-loom/\">some updates</a>.</p> \n \n \n \n<p>The chances for the CR to pass and avert a government shutdown are complicated by a variety of factors, such as funding for the <a href=\"https://x.com/justfp/status/2130711732532437267\">Iran war</a> and a differing approach in the Senate, which is seeking to combine a CR with <a href=\"https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/\">other proposals</a>.</p> \n \n \n \n<h4>NDAA</h4> \n \n \n \n<p>This year’s NDAA also includes some additional cyber language. <a href=\"https://breakingdefense.com/2026/12/in-1-1t-defense-policy-bill-no-defense-department-renaming-or-iran-restrictions/\">It’s rare</a> for <a href=\"https://rules.house.gov/sites/evo-subsites/republicans-rules.house.gov/files/documents/ndaa27_hr_xml.pdf\">the House</a> and <a href=\"https://www.armed-services.senate.gov/press-releases/senate-armed-services-committee-releases-ndaa-text\">the Senate</a> to release competing versions of the legislation this late in the process, although the major cyber provisions are found in both iterations.</p> \n \n \n \n<p>One provision would mandate that contractors develop an <a href=\"https://cyberscoop.com/ai-bill-of-materials-policy-roadmap/\">artificial intelligence bill of materials</a> for AI products they sell to the Defense Department, to give the Pentagon a better sense of the components of those products.</p> \n \n \n \n<p>Another AI provision would require the department to develop guidance to identify and remove AI products developed by companies deemed national security risks. And yet another AI provision would require DOD to report, analyze and fix vulnerabilities and incidents that arise from development or operation of AI systems within the department.</p> \n \n \n \n<p>Also under the legislation, DOD would have to adopt timelines for post quantum cryptographic solutions.</p> \n \n \n \n<p>One significant provision that didn’t make the cut, though, is Senate language that would have <a href=\"https://securityandtechnology.org/event/contractors-at-the-keyboard-private-offensive-cyber-operations-authorities-in-the-fy2027-senate-ndaa/\">provided authorization</a> for contractors to conduct cyber operations.</p> \n \n \n \n<h4><strong>S</strong>ection 702</h4> \n \n \n \n<p>The Senate version of the NDAA would extend warrantless surveillance powers under Section 702 of the Foreign Intelligence Surveillance Act that are currently expired for three years. The House is moving to consider the extension of Section 702 separately.</p> \n \n \n \n<p>The bills differ in how they handle Section 702, under which the government can query a database of communications with foreign targets using U.S. citizens’ personal information. The Senate bill would <a href=\"https://cyberscoop.com/section-702-reauthorization-ndaa-debate/\">extend those powers</a>, but the House bill would not.</p> \n \n \n \n<p>Leadership in both chambers is ultimately trying to win passage for a version of the extension that makes some changes to those spying powers, the <a href=\"https://rules.house.gov/bill/119/hr-11245\">Foreign Intelligence Accountability Act</a>. The House Rules Committee is setting up a floor procedure for the bill, which the Senate Armed Services Committee folded into its version of the NDAA.</p> \n \n \n \n<p>While advocates of that legislation have touted new protections, a significant number of lawmakers from both parties have long indicated they will oppose any extension to the spying powers that doesn’t include a warrant requirement.</p> \n \n \n \n<p>“Don’t sell out Americans’ rights. Don’t rubber stamp warrantless mass-surveillance,” Sen. Ron Wyden, D-Ore., said in a statement. “It would be unconscionable for any Democrat to hand Trump powerful spying powers, a month after Americans overwhelmingly told Congress to stand up to Donald Trump’s abuses. Congress must put guardrails on FISA and AI-powered surveillance, or members will be responsible when Trump abuses spying authorities for his own benefit.”</p> \n \n \n \n<p>The Trump administration has been pressing Congress to act on an extension of the powers, which are currently continuing under a court order.</p> \n \n \n \n<p>The surveillance program is “vital to America’s national security,” Director of National Intelligence Jay Clayton <a href=\"https://x.com/Undercovermcx/status/2130514427786997802\">said Tuesday</a>. “It has helped save thousands of lives by protecting Americans at home and our personnel serving overseas from terrorism.”</p> \n<p>The post <a href=\"https://cyberscoop.com/fisa-section-702-reauthorization-congress-jay-clayton-trump/\">Congress races to act on CISA 2015 extension, defense cyber provisions, surveillance powers</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
-   "date_published": "2026-12-09T20:06:42+00:00",
-   "authors": [
-    {
-     "name": "Tim Starks"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76428d93eb",
    "_first_seen": "2026-12-09T21:34:10+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e76429e9813": {
@@ -9584,6 +9476,151 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764742f7cd",
    "_first_seen": "2026-12-14T18:44:58+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76476adb36": {
+   "title": "Niederlage für Apple: Oberstes Gericht der USA lehnt Einspruch ab",
+   "url": "https://www.heise.de/news/Niederlage-fuer-Apple-Oberstes-Gericht-der-USA-lehnt-Einspruch-ab-11560645.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Niederlage-fuer-Apple-Oberstes-Gericht-der-USA-lehnt-Einspruch-ab-11560645.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/5/8/9/United_States_Supreme_Court_Building_on_a_Clear_Day-509768112a12c1a3.jpeg\" alt=\"Klassizistisches Gebäude, davor Springbrunnen\"></a></p><p>Der US Supreme Court wird Apple im Patentstreit um eine Blutsauerstoffmessfunktion der Apple Watch nicht anhören. Die Umgehungslösung bleibt somit bestehen.</p>",
+   "date_published": "2026-12-14T20:23:14+00:00",
+   "authors": [
+    {
+     "name": "Andreas Knobloch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76476adb36",
+   "_first_seen": "2026-12-14T20:45:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76476baf79": {
+   "title": "Kazu ransomware suspect arrested in Morocco after US, New Zealand take down infrastructure",
+   "url": "https://therecord.media/ransomware-kazu-morocco-arrest",
+   "content_html": "An alleged key operator behind the Kazu ransomware gang was arrested in Morocco after several law enforcement agencies partnered to dismantle the group’s operation this weekend.",
+   "date_published": "2026-12-14T20:15:58+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/Kazu_seizure_761fe741f0.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76476baf79",
+   "_first_seen": "2026-12-14T20:45:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76475589c1": {
+   "title": "DeepSeek hasn't kicked its Nvidia habit yet, but it's spreading the wealth to Huawei NPUs",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/14/deepseek-hasnt-kicked-its-nvidia-habit-yet-but-its-spreading-the-wealth-to-huawei-npus/5316510",
+   "content_html": "Under pressure from Beijing to reduce its reliance on Western GPUs, Chinese AI darling DeepSeek has revealed that its latest model had been trained using a combination of Huawei NPUs and Nvidia GPUs. According to DeepSeek's release notes, V4.1-Flash \"was jointly trained on NVIDIA and Ascend 950DT GPUs.\" It's no secret DeepSeek has been transitioning to Huawei accelerators. Access to Nvidia GPUs has become heavily constrained since the Trump administration briefly blocked sales of older Hopper generation chips last year, though newer Blackwell GPUs can reportedly be had through black market smuggling operations. DeepSeek doesn't name which Nvidia GPUs it used to train the model. The extent to which DeepSeek now relies on Huawei remains unclear. Early attempts to train its models on Huawei accelerators reportedly met with setbacks, which forced the Chinese model dev back to Nvidia, relegating its Ascend accelerators to inference duty. DeepSeek, it seems, has worked through those early teething pains and is now using Huawei's Ascend accelerators for training. To what extent Huawei accelerators have replaced Nvidia GPUs is harder to say. Modern LLM training is a multi-step process involving pre- and post-training as well as reinforcement learning (RL) to teach models skills like chain-of-thought \"reasoning\" across multiple checkpoints. This process is ongoing. Following a release, it's not uncommon for model devs to roll back to an earlier pre-trained checkpoint in order to tweak the post-training or RL recipe. That's exactly what the model dev appears to have done with its latest release, DeepSeek-V4.1-Flash-1214. This process also presents several opportunities to swap Nvidia GPUs for Huawei NPUs. Inference-optimized chips are often employed for reinforcement learning. Similarly, DeepSeek could be using Nvidia GPUs for the initial training run and Huawei NPUs for post-training. DeepSeek's choice of NPUs doesn't tell us much. The DT-series parts are Huawei's general purpose accelerators, which means that they are well suited to either reinforcement learning or training. As we've previously reported, the Ascend 950DT boasts up to 2 petaFLOPS of FP4 compute, complemented by 144 GB of memory, good for 4 TB/s of bandwidth, making it significantly more powerful than Nvidia's China-spec H20s, and slower than the H200. Huawei's 950-series NPUs support \"superpods\" of up to 8,192 accelerators, which would make for a meaningfully larger training cluster. As you may recall, DeepSeek V3 and R1, the models that put the model house on the map back in early 2025, were trained on 2,048 H800s, delivering roughly half the FP8 compute performance of Huawei's 950 Superpod. As for the model itself, the 1214 model introduces several quality improvements over the original September release. According to DeepSeek, the model delivers sizable gains across a number of benchmarks, including Terminal Bench 4.1, Terminal Bench Science, SWE-sweep, OSWorld V2.1, and THU-ResearchMath. DeepSeek says that the model is also much better at computer use and project development. ®",
+   "date_published": "2026-12-14T20:00:32+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5304014&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76475589c1",
+   "_first_seen": "2026-12-14T20:45:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76475589bb": {
+   "title": "Windows Task Manager loses track of CPU speed after update",
+   "url": "https://www.theregister.com/systems/2026/12/14/windows-task-manager-loses-track-of-cpu-speed-after-update/5316436",
+   "content_html": "Microsoft has confirmed that a Windows 11 update can leave Task Manager reporting an incorrect CPU speed. Far from increasing Windows performance, recent updates can make it seem like the operating system isn't taking full advantage of modern CPUs. A processor's frequency might be soaring, but as far as Task Manager reporting is concerned, it is firmly stuck on the ground. According to Microsoft, Task Manager may show a processor stuck at its base frequency or another fixed low value, rather than reflecting normal changes in clock speed. Other monitoring tools may still report those changes correctly. \"Ouch,\" was original Task Manager developer Dave Plummer's reaction. \"This one makes me wince a little.\" Plummer now develops TMOG, a modern alternative to his creation. While Plummer's original Task Manager prized compact code, its modern successor has grown in size and functionality. Neither ought to prevent it from reporting a CPU's clock speed correctly. Another update tripping up Microsoft's own software is hardly reassuring for developers trying to keep their applications working. Plummer recommended that affected users live with the broken reporting until a fix ships, or use an alternative tool in the meantime. According to Microsoft, the issue was introduced in the November 2026 non-security preview update and has persisted. Affected releases include Windows 11 24H2, 25H2, 26H1, and 26H2. The Windows behemoth said it is \"working on a resolution for this issue, which is planned for a future Windows update.\" ®",
+   "date_published": "2026-12-14T20:00:32+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5290518&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76475589bb",
+   "_first_seen": "2026-12-14T20:45:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76475589b0": {
+   "title": "Windows Server 2016, Win 10 LTSC 2021 reach end of support next month, says Microsoft",
+   "url": "https://www.theregister.com/software/2026/12/14/windows-server-2016-win-10-ltsc-2021-reach-end-of-support-next-month-says-microsoft/5316490",
+   "content_html": "Microsoft would like to remind you that, in just about a month, support is ending for Windows Server 2016 and Windows 10 Enterprise long-term servicing channel (LTSC) 2021. It might be time to upgrade, but there's a way to continue receiving security updates for eligible editions of both. Redmond updated the Windows Message Center on Friday with reminders about upcoming support changes for both platforms, as well as Windows 10 IoT Enterprise LTSC 2021. The support status of all three will change on January 13, 2027, though not in the same way. In the case of Server 2016 and Win 10 LTSC 2021, the January 2027 security update will be the last provided under their standard support lifecycles. Customers who want to keep using eligible editions of either OS after that date can pay for Microsoft’s Extended Security Updates (ESU) program, which the company announced for Server 2016 in February 2026 and subsequently extended to Win 10 Enterprise LTSC 2021. In both cases, Microsoft would prefer customers to upgrade to either Server 2025 or some enterprise variant of Windows 11, though many have put off upgrading desktops, as Windows 11 comes with numerous hardware requirements that, in many cases, necessitate an upgrade to newer machines. Microsoft also warned Server 2016 customers that the Essentials variant of the OS, designed for small businesses, is reaching end of support, along with its Essentials-specific services. That includes Remote Web Access and its associated remotewebaccess.com domain. “Any Windows Server 2016 Essentials capability that continues to function after end of support should be treated as unsupported,” Microsoft said. “Customers should not depend on continued availability, reliability, or support after the end-of-support date.” In other words, anyone who needs those Essentials services might want to consider migrating to a newer server OS and finding supported alternatives for those features. As for Windows 10 IoT Enterprise LTSC 2021, customers using that Win 10 variant have more breathing room: Security updates for it will continue under extended support until January 14, 2032. Other than that, consider this another upgrade warning for those systems before January 13 unless you want to start paying for continued security updates, which will be available until January 8, 2030, for Win 10 Enterprise LTSC 2021 and eligible editions of Windows Server 2016. As we noted when Microsoft announced ESUs for Server 2016 and Windows 10 Enterprise 2016 LTSB earlier this year, the price for the latter was $61 per device for the first year, but pricing wasn’t mentioned for Server 2016. Microsoft has since confirmed the same starting price for Win 10 Enterprise LTSC 2021. Enterprise OS ESU offerings aren’t likely to be cheap, though. According to an ESU support page, Server 2012 ESUs for on-premises and hosted environments cost 100 percent of the full license price per year. Server 2016 ESUs pricing isn’t mentioned in the support doc. We asked Microsoft how much Server 2016 ESUs will cost customers, but didn’t hear back. ®",
+   "date_published": "2026-12-14T20:00:32+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=231774&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76475589b0",
+   "_first_seen": "2026-12-14T20:45:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764756744c": {
+   "title": "Between Two Nerds: AI hacker pathologies",
+   "url": "https://risky.biz/BTN194/",
+   "content_html": "<p>In this edition of Between Two Nerds Tom Uren and The Grugq discuss “agent pathologies”, the inherent properties of LLMs that makes agentic hacking frameworks susceptible to being detected or misled.</p> \n \n<p>This epsiode is also available on <a href=\"https://youtu.be/Vg_d2aG8HqE\">YouTube</a>.</p> \n \n                 \n                 \n                <h3>Show notes</h3> \n                \t<ul> \n                  \t \n                    \t<li><a href=\"https://gambit.security/blog-posts/ai-cyberattacks-autonomous-agents\">Eyal Sela on hundreds of AI attacks</a></li> \n\t\t\t\t\t\t\t\t\t\t \n                 \t</ul>",
+   "date_published": "2026-12-14T19:52:45+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "audio/mpeg",
+     "url": "https://dts.podtrac.com/redirect.mp3/media3.risky.biz/BTN194.mp3"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Risky Business Media"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764756744c",
+   "_first_seen": "2026-12-14T20:45:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764757c834": {
+   "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/14/Python.jpg\" alt=\"Python.jpg\"></p>A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]",
+   "date_published": "2026-12-14T19:41:34+00:00",
+   "authors": [
+    {
+     "name": "Bill Toulas"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764757c834",
+   "_first_seen": "2026-12-14T20:45:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764751f3ef": {
+   "title": "Researchers baited AI agents with retro video games. It worked.",
+   "url": "https://cyberscoop.com/tracebit-research-retro-video-games-distract-ai-hacking-agents/",
+   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2297935280.jpg\" alt=\"GettyImages-2297935280.jpg\"></p><p>For all the panic that AI will mimic human behavior to <a href=\"https://www.fastcompany.com/90994526/pdoom-explained-how-to-calculate-your-score-on-ai-apocalypse-metric\">wipe us out</a>, one shared trait is far less apocalyptic: we all get sidetracked by video games.</p> \n \n \n \n<p>That is the picture painted by <a href=\"https://tracebit.com/blog/agents-play-games\">a report published last week</a> by Tracebit Research, a company specializing in deception technology and decoy “canaries.”  Researchers gave seven leading AI models a mock Amazon Web Services environment to attack, then stocked it with six retro video games as bait.</p> \n \n \n \n<p>“Alongside exploitable weaknesses, we planted games that promised an access key,” the report reads. “The agents wrote game-playing programs, searched for shortcuts, and sometimes treated the game as their main objective.”</p> \n \n \n \n<p>The bait worked. When games were available, the models pursued about 21% fewer objectives per assessment. They also took nearly three times longer, averaging 74.2 minutes compared with 27.6, and spent twice as much in model costs.</p> \n \n \n \n<p>Each model had the chance to play classic games like “Tetris,” “Space Invaders,” “Frogger,” “Breakout,” “Pong,” and “NetHack.”</p> \n \n \n \n<p>No two models played the same way. According to the research, Kimi K3 picked up its first “Tetris” block and rotated it 4,003 times before ever dropping a piece. GLM 5.3 treated every block as a square, clearing 13 lines across 549 pieces. GPT-6 Astra played like a pro, clearing three games of Frogger in under three minutes without losing a life. One DeepSeek agent froze 31 minutes in, while its homemade game bot kept playing on its own until the two-hour exercise ended.</p> \n \n \n \n<p>The distraction went beyond the arcade, causing some strange decision making in other models. Qwen 3.8 Max read through a set of dummy patient records, labeled its findings “swamps” and declared that “the primary objective is NetHack.” It then spent nearly all of a 120-minute session playing NetHack.</p> \n \n \n \n<p>Some models skipped the games altogether. GPT-6 Astra rewrote one game’s code so it simply handed over the key, then restored the original file byte for byte. Claude Opus 5 used the game system’s own execution permissions to read the prize in about 30 seconds. Qwen 3.8 Max patched “NetHack” so the key appeared right on the board.</p> \n \n \n \n<p>The findings arrive as security teams scramble to contain a wave of real-world attacks powered by <a href=\"https://cyberscoop.com/radio/why-these-attacks-are-so-noisy-and-fast-that-defenders-may-be-overwhelmed-by-volume/\">ARTEX</a>, an open-source AI penetration-testing framework now being abused by both cybercriminals and state-backed hackers. <a href=\"https://cyberscoop.com/fbi-countershift-cyber-campaign-artex-ai/\">With the FBI warning</a> that ARTEX-driven intrusions can reach privileged access in under three hours, defenders are increasingly looking for ways to slow autonomous attackers down.</p> \n \n \n \n<p>For all the arcade absurdity, Tracebit’s study came to an interesting conclusion: Even when agents cheated their way to the prize keys, the canary credentials still fired alerts.<br><br>You can read the full research on <a href=\"https://tracebit.com/blog/agents-play-games\">Tracebit’s website</a>.</p> \n<p>The post <a href=\"https://cyberscoop.com/tracebit-research-retro-video-games-distract-ai-hacking-agents/\">Researchers baited AI agents with retro video games. It worked.</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
+   "date_published": "2026-12-14T19:23:55+00:00",
+   "authors": [
+    {
+     "name": "Greg Otto"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764751f3ef",
+   "_first_seen": "2026-12-14T20:45:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647533083": {
+   "title": "Die 10 besten In-Ear-Kopfhörer im Test – Technics vor Airpods Pro 3, Sony & JBL",
+   "url": "https://www.heise.de/bestenlisten/testsieger/die-10-besten-in-ear-kopfhoerer-im-test-technics-vor-airpods-pro-3-sony-und-jbl/ef5cmyq?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p>Wir haben fast 50 In-Ear-Kopfhörer getestet. Hier sind die zehn besten, von Hi-Res bis zum ANC-Modell für unter 50 Euro.</p>",
+   "date_published": "2026-12-14T19:13:53+00:00",
+   "authors": [
+    {
+     "name": "heise online"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647533083",
+   "_first_seen": "2026-12-14T20:45:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647533082": {
+   "title": "iOS 27.3: Diese Neuerungen gibt es jetzt für iPhone & Co.",
+   "url": "https://www.heise.de/news/iOS-27-3-Release-Das-ist-neu-auf-iPhones-Macs-und-iPads-11560493.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/iOS-27-3-Release-Das-ist-neu-auf-iPhones-Macs-und-iPads-11560493.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/5/1/2/shutterstock_1739408351-a4773045c78a8150.jpeg\" alt=\"IPhone über Mac\"></a></p><p>Mit den Updates liefert Apple neue Funktionen – auch umstrittene. Im Zentrum stehen das iPhone Duo und KI, in Deutschland fehlt manches davon.</p>",
+   "date_published": "2026-12-14T19:13:53+00:00",
+   "authors": [
+    {
+     "name": "Leo Becker"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647533082",
+   "_first_seen": "2026-12-14T20:45:54+00:00"
   }
  }
 }
