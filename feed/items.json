@@ -1,304 +1,12 @@
 {
- "updated": "2026-12-14T07:38:44+00:00",
+ "updated": "2026-12-14T10:04:06+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-12T06:06:57+00:00",
-  "newest": "2026-12-14T07:22:48+00:00",
-  "new_items": 14
+  "oldest": "2026-12-12T15:25:55+00:00",
+  "newest": "2026-12-14T09:57:25+00:00",
+  "new_items": 36
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e76422236cd": {
-   "title": "No more application data silos: Everpure outlines the secret to data management success",
-   "url": "https://www.theregister.com/ai-ml/2026/12/09/sponsored-no-more-application-data-silos-everpure-outlines-the-secret-to-data-management-success/5315482",
-   "content_html": "Agentic AI initiatives are most effective when agents operate on a unified, consistent, organization-wide, and secure view of data. Applications that only have their own private view of data’s meaning and relationships have become a bottleneck. Instead, CEO Charles Giancarlo asserts that data needs to have primacy over applications in today’s AI era. He wrote this in a “Putting Data First” blog post. He believes that data must be self-describing, governed, and the system of record. It has to come first, and applications are becoming secondary consumers of data. Because of this, semantics travel with the data, we should conserve instead of duplicating data, and have data governance included with the data layer in an IT stack. This is because the quality and accuracy of AI Large Language Model, and Agent responses to requests, depends on the extent of their access to an organization’s data and the quality of that data. If they see limited amounts of data, the wrong sort of data, inaccurate and conflicting data, or just plain bad data, then their responses will be bad as well. Giancarlo calls this Data Primacy. In this piece we explore what data primacy is, the history behind it, and how implementing it today will support organizations businesses as we move into an era of AI inference, and hopefully, success. Background of data primacy Data had primacy back in the Relational Database Management (RDBMS) era, when it applied to transactional data. This started in the 1970s with a paper by Edgar Codd[1], whose central goal was data independence: application programs and users should not depend on how data is physically stored, organized, or represented. In an RDBMS, data is clearly defined by the structure of the database, which encapsulates metadata, and access to it - adding new data and reading existing data - is controlled through SQL. Now we have unstructured and analytical data and it seems, 50 years later, as if we are rediscovering the need for clear and unambiguous data definitions and access protocols. But the RDBMS data framework was constrictive and applied to transactional data. AI LLMs and agents need to look at both structured and unstructured data. Although we may want to reintroduce an RDBMS, Edgar Codd-style rigor to data, we don’t want to do so within the RDBMS straitjacket, needing to retain and build on the richness and scalability of unstructured data. In a way we are rediscovering the late fifties GIGO (garbage in, garbage out) computing principle, which observed that computers process what they’re given without correcting for bad inputs. With data accuracy being crucial to AI we need to be better data custodians. Becoming better guardians SQL provides access to data taken directly from a relational database management system. AI inferencing and agents cannot work on raw, unstructured data. They need it to be tokenized and vectorized, with entity relationships embodied in knowledge graphs. As a result, unstructured data primacy in the AI era has new transform and load stages added to the base of an AI data pipeline. Data storage and management becomes an active component of this pipeline, not a passive repository. And the data at the lowest level of this pipeline must be accurate and true, consistent in its definition and meaning, and have its access governed. Accessing AI agents must be able to see all that they are entitled to and nothing that they should not. Giancarlo said in a recent earnings call: “Rather than allowing every application to silo and fragment customers' data, Data Primacy enables enterprises to establish unified, proprietary data models to drive downstream application workflows. For any enterprise deploying operational AI, developing single sources of truth is a prerequisite.” Prakash Darji, General Manager of Everpure’s Digital Experience Business Unit, said that when he was at SAP: “We were building an RDBMS to build an application … and that created SAP ERP … I was around in the creation of that, working on financial apps all the way through [to] the HANA RDBMS. But one of the things we figured out then is the unstructured database became secondary because, we as the app owners, owned everything. We owned the definition, we owned the metadata, we owned the structure, we owned the access pattern.” Today’s general storage technology follows the same pattern: “This is storage for high performance block. This is storage for EDA. This is storage for whatever, but it's still the app that controls the inputs and the outputs. When AI comes, and both apps, analytics, and agents need to use that same data, you can't have the app control it anymore. That is the fundamental shift around why we have to move from an app-centric architecture to a data-centric one.” Developing an understanding of the data corpus He believes that, today, there is a lot of work integrating and  “copying data between multiple apps.” That needs to stop and the way to do it is to understand the data’s ontology, what data items mean or represent and rules about how they connect. An ontology can say customers place an order that contains a product. As each order must contain at least one product, an AI system knows this, understands it and can reason about it. Darji said: “We bought 1Touch, now Everpure Data Intelligence, which actually has the capability to connect to all data wherever it sits, unstructured, structured, even mainframe … And we can build an ontology graph across the data wherever it sits.” We need, he says, to understand what data items mean and how they connect to one another across all the applications an organization uses. This is instead of having today’s mishmash of application semantic silos where each application has its own data definitions, uncoordinated with other apps, and creating a data fog for AI agents. Data Intelligence is the data equivalent of a web crawler: a “data crawler”. It looks across “everything you have in your landscape. Unstructured, structured databases, Google Big Query, AWS, Azure, it'll crawl your entire landscape and build a catalogue of all your information.” Data management platform providers should not own data, under this philosophy. They should share it and recognize that multiple copies are not held within multiple applications. The single source of data truth is distributed. Darji again: “You have to deal with a distributed state. 100 percent. And that's what we do.” Everpure provides ontology at the storage layer, where the raw data sits, and it also provides it in the AI processing pipeline, where short-term KV Cache data needs to be retained for re-use over time. Darji points out: “Long-term persistent memory is a storage problem. We can actually provide the ontology at the storage layer, and if not, we can provide it at the data layer, right across the entire landscape. So, we support both modes of operation with our data intelligence.” He argues that you should provide the ontology at the base data layer, not on a secondary copy, and you own the data. You don’t give it to SaaS provider or a cloud provider. “It’s data wherever it sits. Everpure, non-Everpure, mainframes, etc. and apps too. … It's shared ontology across all data wherever it sits. You own it, you control it.” Establishing data primacy There are five phases involved in establishing a data primacy architecture, one with re-imagined data management about understanding, controlling and using data across an organization’s entire data estate;  Phase 1: Understand data  Phase 2: Establish trust in data  Phase 3: Control data access centrally  Phase 4: Improve analytical consistency  Phase 5: Modernize app architectures  Darji’s message to IT infrastructure leaders is this: “You first need a platform that can deal with all structured, unstructured, archive, AI, all data types. You should manage that as one. That's our data plane and control plane. You need to be able to support AI factories, AI semantic search, vectorization. Tha",
-   "date_published": "2026-12-09T09:06:49+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5314732&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76422236cd",
-   "_first_seen": "2026-12-09T09:10:17+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642225773": {
-   "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/09/Microsoft_IIS_ASP.NET.jpg\" alt=\"Microsoft_IIS_ASP.NET.jpg\"></p>A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange email to RD Web Access and Citrix remote access portals. [...]",
-   "date_published": "2026-12-09T09:05:45+00:00",
-   "authors": [
-    {
-     "name": "Ionut Ilascu"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642225773",
-   "_first_seen": "2026-12-09T09:10:17+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642230637": {
-   "title": "Microsoft-Patchday: Attacken auf Azure, Patch für Exchange-Lücke fehlt noch",
-   "url": "https://www.heise.de/news/Microsoft-Patchday-Attacken-auf-Azure-Patch-fuer-Exchange-Luecke-fehlt-noch-11554223.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Microsoft-Patchday-Attacken-auf-Azure-Patch-fuer-Exchange-Luecke-fehlt-noch-11554223.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/3/3/6/win1-3ec2f3061dcfac52.png\" alt=\"Zerrissenes Microsoft-Logo mit Binärcode im Hintergrund\"></a></p><p>Microsoft schließt am Patchday mehr als 1300 Lücken. Angreifer attackieren bereits Azure, Exchange und IIS – für die Exchange-Lücke gibt es nur eine Notlösung.</p>",
-   "date_published": "2026-12-09T09:00:34+00:00",
-   "authors": [
-    {
-     "name": "Dennis Schirrmacher"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642230637",
-   "_first_seen": "2026-12-09T09:10:17+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642230636": {
-   "title": "Google: AirDrop-Unterstützung von Android ist auf über 70 Geräten verfügbar",
-   "url": "https://www.heise.de/news/AirDrop-Support-Quick-Share-auf-ueber-70-Androiden-11554153.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/AirDrop-Support-Quick-Share-auf-ueber-70-Androiden-11554153.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/3/0/1/android-quick-share-apple-airdrop-suppport-geraete_2-2ff361fb591de244.png\" alt=\"Zwei Smartphones zeigen Benutzeroberflächen zum Datei teilen.\"></a></p><p>Gut ein Jahr nach der Ankündigung unterstützen laut Google über 70 Android-Geräte den Datenaustausch mit AirDrop per Quick Share.</p>",
-   "date_published": "2026-12-09T09:00:34+00:00",
-   "authors": [
-    {
-     "name": "Andreas Floemer"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642230636",
-   "_first_seen": "2026-12-09T09:10:17+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642230634": {
-   "title": "Claude entdeckt in fünf Stunden einen Himmelskörper am Rand des Sonnensystems",
-   "url": "https://www.heise.de/news/Anthropic-KI-sucht-Planet-9-und-findet-stattdessen-einen-neuen-Zwergplaneten-11554089.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Anthropic-KI-sucht-Planet-9-und-findet-stattdessen-einen-neuen-Zwergplaneten-11554089.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/2/6/9/65040097c167a95bbee8c126debe898ffd59cbc6-b16eec2625be2012.jpeg\" alt=\"Astronomie-Grafik mit Teleskopaufnahmen verschiedener Jahre und Bahnbeschreibung.\"></a></p><p>Um eine neue KI von Anthropic zu testen, hat ein Doktorand sie nach dem neunten Planeten suchen lassen. Den hat sie zwar nicht entdeckt, aber etwas anderes.</p>",
-   "date_published": "2026-12-09T09:00:34+00:00",
-   "authors": [
-    {
-     "name": "Martin Holland"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642230634",
-   "_first_seen": "2026-12-09T09:10:17+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76422c22db": {
-   "title": "Probefahrt ID.Aura T6: Ein E-Auto, das VW in China wieder hoffen lässt",
-   "url": "https://www.golem.de/news/probefahrt-id-aura-t6-ein-e-auto-das-vw-in-china-wieder-hoffen-laesst-2612-216140.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216140-612904-612902_rc.jpg\" width=\"416\" height=\"234\" alt=\"216140-612904-612902_rc.jpg\">Ein VW lenkt uns durch das Verkehrschaos von Guangzhou. Der ID. Aura T6 zeigt, was Volkswagen in China inzwischen auch ohne Xpeng leisten kann. Ein Bericht von Dirk Kunde (<a href=\"https://www.golem.de/specials/volkswagen/\">VW</a>, <a href=\"https://www.golem.de/specials/elektroauto/\">Elektroauto</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216140&amp;page=1&amp;ts=1796805962\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-09T08:51:26+00:00",
-   "authors": [
-    {
-     "name": "Dirk Kunde"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76422c22db",
-   "_first_seen": "2026-12-09T09:10:17+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76422ce2dd": {
-   "title": "Jetzt drängen die Techbosse selbst auf strengere KI-Regeln",
-   "url": "https://www.spiegel.de/netzwelt/netzpolitik/jetzt-draengen-die-tech-bosse-selbst-auf-strengere-ki-regeln-a-a9408a6c-f2e5-4e7b-8961-b5c7e7c1b4c8#ref=rss",
-   "content_html": "KI-Systeme, die Verschlüsselungen knacken – und in einer Sprache arbeiten, die Menschen nicht mehr zugänglich ist? Angesichts solcher Gefahren haben sich die Chefs von Microsoft und Anthropic nun erstaunlich offen für neue Gesetze gezeigt.",
-   "date_published": "2026-12-09T08:45:15+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://cdn.prod.www.spiegel.de/images/880c408e-bce6-4071-88d5-f15bb7568bb5_w520_r2.08_fpx45_fpy41.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76422ce2dd",
-   "_first_seen": "2026-12-09T09:10:17+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76422d4298": {
-   "title": "Chatkontrolle: EU-Verhandlungen zur Chatkontrolle scheitern erneut",
-   "url": "https://www.golem.de/news/chatkontrolle-eu-verhandlungen-zur-chatkontrolle-scheitern-erneut-2612-216161.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216161-613013-613011_rc.jpg\" width=\"416\" height=\"234\" alt=\"216161-613013-613011_rc.jpg\">Die siebte Verhandlungsrunde hat am 8. Dezember ohne Ergebnis geendet. Parlament und Rat streiten weiterhin über das Scannen privater Chats. (<a href=\"https://www.golem.de/specials/ueberwachung/\">Überwachung</a>, <a href=\"https://www.golem.de/specials/instantmessenger/\">Instant Messenger</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216161&amp;page=1&amp;ts=1796805181\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-09T08:42:12+00:00",
-   "authors": [
-    {
-     "name": "Nils Matthiesen"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76422d4298",
-   "_first_seen": "2026-12-09T09:10:17+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76422d58e7": {
-   "title": "Österreich: Framework für digitale Souveränität",
-   "url": "https://www.heise.de/news/Oesterreich-Framework-fuer-digitale-Souveraenitaet-11553851.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Oesterreich-Framework-fuer-digitale-Souveraenitaet-11553851.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/1/4/3/shutterstock_1866641263-fe09c253456094e3.jpeg\" alt=\"Eine Flagge mit Wappen weht im Wind vor einem blauen Himmel mit Wolken.\"></a></p><p>Ein Framework des österreichischen VÖSI erweitert die SBOM um Souveränitätskriterien. Fragenkatalog und Scoring-Modell sollen Angebote vergleichbar machen.</p>",
-   "date_published": "2026-12-09T08:41:26+00:00",
-   "authors": [
-    {
-     "name": "Kornelius Kindermann"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76422d58e7",
-   "_first_seen": "2026-12-09T09:10:17+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76422d58df": {
-   "title": "AirDrop-Support: Quick Share auf über 70 Androiden",
-   "url": "https://www.heise.de/news/AirDrop-Support-Quick-Share-auf-ueber-70-Androiden-11554153.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/AirDrop-Support-Quick-Share-auf-ueber-70-Androiden-11554153.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/3/0/1/android-quick-share-apple-airdrop-suppport-geraete_2-2ff361fb591de244.png\" alt=\"Zwei Smartphones zeigen Benutzeroberflächen zum Datei teilen.\"></a></p><p>Gut ein Jahr nach der Ankündigung unterstützen laut Google über 70 Android-Geräte den Datenaustausch mit AirDrop per Quick Share.</p>",
-   "date_published": "2026-12-09T08:41:26+00:00",
-   "authors": [
-    {
-     "name": "Andreas Floemer"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76422d58df",
-   "_first_seen": "2026-12-09T09:10:17+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76422d58da": {
-   "title": "Tesla installiert 372 „Megapacks“ in niederländischem 1,4-GWh-Energiespeicher",
-   "url": "https://www.heise.de/news/Tesla-installiert-372-Megapacks-in-niederlaendischem-1-4-GWh-Energiespeicher-11554173.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Tesla-installiert-372-Megapacks-in-niederlaendischem-1-4-GWh-Energiespeicher-11554173.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/3/1/1/Mufasa-215ad6032cce915f.jpeg\" alt=\"Mufasa Batteriespeicheranlage aus der Luft\"></a></p><p>Im niederländischen Vlissingen entsteht eine große Batteriespeicheranlage. Tesla setzt das Projekt im Auftrag des Energieunternehmens Return um. </p>",
-   "date_published": "2026-12-09T08:41:26+00:00",
-   "authors": [
-    {
-     "name": "Oliver Bünte"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76422d58da",
-   "_first_seen": "2026-12-09T09:10:17+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76422dff00": {
-   "title": "Jetzt drängen die Tech-Bosse selbst auf strengere KI-Regeln",
-   "url": "https://www.spiegel.de/netzwelt/netzpolitik/jetzt-draengen-die-tech-bosse-selbst-auf-strengere-ki-regeln-a-a9408a6c-f2e5-4e7b-8961-b5c7e7c1b4c8#ref=rss",
-   "content_html": "KI-Systeme, die Verschlüsselungen knacken – und in einer Sprache arbeiten, die Menschen nicht mehr zugänglich ist? Angesichts solcher Gefahren haben sich die Chefs von Microsoft und Anthropic nun erstaunlich offen für neue Gesetze gezeigt.",
-   "date_published": "2026-12-09T08:36:11+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://cdn.prod.www.spiegel.de/images/44ad2487-fbac-4180-81e2-70188609ec08_w520_r2.08_fpx54.37_fpy44.97.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76422dff00",
-   "_first_seen": "2026-12-09T09:10:17+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76422e920c": {
-   "title": "Anthropic-KI sucht Planet 9 und findet stattdessen einen neuen Zwergplaneten",
-   "url": "https://www.heise.de/news/Anthropic-KI-sucht-Planet-9-und-findet-stattdessen-einen-neuen-Zwergplaneten-11554089.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Anthropic-KI-sucht-Planet-9-und-findet-stattdessen-einen-neuen-Zwergplaneten-11554089.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/2/6/9/65040097c167a95bbee8c126debe898ffd59cbc6-b16eec2625be2012.jpeg\" alt=\"Astronomie-Grafik mit Teleskopaufnahmen verschiedener Jahre und Bahnbeschreibung.\"></a></p><p>Um eine neue KI von Anthropic zu testen, hat ein Doktorand sie nach dem neunten Planeten suchen lassen. Den hat sie zwar nicht entdeckt, aber etwas anderes.</p>",
-   "date_published": "2026-12-09T08:31:37+00:00",
-   "authors": [
-    {
-     "name": "Martin Holland"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76422e920c",
-   "_first_seen": "2026-12-09T09:10:17+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76422f2b98": {
-   "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
-   "url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/09/SAP.jpg\" alt=\"SAP.jpg\"></p>SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]",
-   "date_published": "2026-12-09T08:26:54+00:00",
-   "authors": [
-    {
-     "name": "Sergiu Gatlan"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76422f2b98",
-   "_first_seen": "2026-12-09T09:10:17+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76422fd481": {
-   "title": "„Path of Exile 2“ verlässt nach zwei Jahren den Early Access",
-   "url": "https://www.heise.de/news/Path-of-Exile-2-verlaesst-nach-zwei-Jahren-den-Early-Access-11554127.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Path-of-Exile-2-verlaesst-nach-zwei-Jahren-den-Early-Access-11554127.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/2/8/8/ss_2028c61a964a5e1f8a7ff3e6d8a6bee64153af1f.1920x1080-8dd2ccd1e5f07a87.jpeg\" alt=\"Screenshot aus Path of Exile 2\"></a></p><p>Nach gut zwei Jahren Early Access erscheint „Path of Exile 2“ am 11. Dezember in Version 1.0 und wird kostenlos. Das Action-RPG ist aber nicht komplett.</p>",
-   "date_published": "2026-12-09T08:21:41+00:00",
-   "authors": [
-    {
-     "name": "Daniel Herbig"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76422fd481",
-   "_first_seen": "2026-12-09T09:10:17+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76422904be": {
-   "title": "Windows, Office, Exchange: Microsoft schließt mehr als 1.300 Sicherheitslücken",
-   "url": "https://www.golem.de/news/windows-office-exchange-microsoft-schliesst-mehr-als-1-300-sicherheitsluecken-2612-216160.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216160-613008-613006_rc.jpg\" width=\"416\" height=\"234\" alt=\"216160-613008-613006_rc.jpg\"> Zwei Lücken werden bereits aktiv ausgenutzt. Microsofts Dezember-Updates sollten daher zügig eingespielt werden. (<a href=\"https://www.golem.de/specials/patchday/\">Patchday</a>, <a href=\"https://www.golem.de/specials/microsoft/\">Microsoft</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216160&amp;page=1&amp;ts=1796803382\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-09T08:12:05+00:00",
-   "authors": [
-    {
-     "name": "Marc Stöckel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76422904be",
-   "_first_seen": "2026-12-09T09:10:17+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642291a80": {
-   "title": "„Passwort“ Folge 72: Panic! at the Crypto",
-   "url": "https://www.heise.de/news/Passwort-Folge-72-Panic-at-the-Crypto-11484079.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Passwort-Folge-72-Panic-at-the-Crypto-11484079.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/1/8/0/7/3/3/heise_Podcast_Security_16_9V2-46fdb742c4037431-6c7b35c551885e30.jpeg\" alt=\"Logo Passwort - der heise security Podcast\"></a></p><p>Der Podcast analysiert die allgemeine Kryptopanik, die europäische Zertifikatslandschaft, die Gefahren windiger LLM-Anbieter und ein Gütesiegel für Signal.</p>",
-   "date_published": "2026-12-09T08:11:23+00:00",
-   "authors": [
-    {
-     "name": "Sylvester Tremmel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642291a80",
-   "_first_seen": "2026-12-09T09:10:17+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642291a7e": {
-   "title": "„NemesIIS“ und „iis2bleed“: Admins müssen Microsoft IIS patchen",
-   "url": "https://www.heise.de/news/NemesIIS-und-iis2bleed-Admins-muessen-Microsoft-IIS-patchen-11554135.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/NemesIIS-und-iis2bleed-Admins-muessen-Microsoft-IIS-patchen-11554135.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/2/9/2/2025-05-27-Update-Button-Finger-2e130428f5338a5a.jpeg\" alt=\"Eine Hand zeigt auf einen roten Kasten mit der Aufschrift Update.\"></a></p><p>Admins von Microsofts IIS müssen rasch handeln und ihre Server mit Patches versorgen. Zwei Lücken ermöglichen Codeschmuggel.</p>",
-   "date_published": "2026-12-09T08:11:23+00:00",
-   "authors": [
-    {
-     "name": "Dirk Knop"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642291a7e",
-   "_first_seen": "2026-12-09T09:10:17+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642291a7d": {
-   "title": "heise+ | Rapid Reverse Engineering: Hard- und Software mit KI analysieren",
-   "url": "https://www.heise.de/ratgeber/Rapid-Reverse-Engineering-Hard-und-Software-mit-KI-analysieren-11526562.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "content_html": "<p><a href=\"https://www.heise.de/ratgeber/Rapid-Reverse-Engineering-Hard-und-Software-mit-KI-analysieren-11526562.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/2/3/2/3/jam.KI1Bastel-2038671957-mbr_ONLINE-fdfaba837b440b83.jpeg\" alt=\"\"></a></p><p>Reverse Engineering, das Untersuchen und Nachbauen von Software, ist nicht mehr nur Experten vorbehalten. KI hat ein neues Zeitalter eingeläutet.</p>",
-   "date_published": "2026-12-09T08:11:23+00:00",
-   "authors": [
-    {
-     "name": "Jan Mahn"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642291a7d",
-   "_first_seen": "2026-12-09T09:10:17+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642291a7b": {
-   "title": "Fernseher ja, PC nein: Microsoft streamt „GTA 6“ an PC-Spielern vorbei",
-   "url": "https://www.heise.de/news/GTA-6-in-der-Cloud-Samsung-Fernseher-ja-PC-weiterhin-nein-11554117.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/GTA-6-in-der-Cloud-Samsung-Fernseher-ja-PC-weiterhin-nein-11554117.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/2/8/3/Jason_and_Lucia_01_landscape-e482eeaef5564e4b.jpeg\" alt=\"Eine Frau sitzt auf der Haube eines Autos, ein Mann steht davor.\"></a></p><p>„GTA 6“ lässt sich über Xbox Cloud Gaming nun auch auf Samsung-Smart-TVs streamen. Auf dem PC bleibt das Spiel dagegen weiterhin außen vor.</p>",
-   "date_published": "2026-12-09T08:11:23+00:00",
-   "authors": [
-    {
-     "name": "Daniel Herbig"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642291a7b",
-   "_first_seen": "2026-12-09T09:10:17+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76422a4b8c": {
-   "title": "Anzeige: Huawei bringt mechanische Blutdruckmessung ans Handgelenk",
-   "url": "https://www.golem.de/news/anzeige-huawei-bringt-mechanische-blutdruckmessung-ans-handgelenk-2612-216084.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216084-612640-612638_rc.jpg\" width=\"416\" height=\"234\" alt=\"216084-612640-612638_rc.jpg\">Die Huawei Watch D3 kommt mit einem Mikropumpensystem, das eine verlässliche Blutdruckmessung ermöglicht - ganz ohne klassische Oberarmmanschette. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>, <a href=\"https://www.golem.de/specials/huawei/\">Huawei</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216084&amp;page=1&amp;ts=1796803202\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-09T08:01:47+00:00",
-   "authors": [
-    {
-     "name": "Huawei"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76422a4b8c",
-   "_first_seen": "2026-12-09T09:10:17+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76422b704e": {
-   "title": "KI und Datenschutz: Apple-Chef weist EU Schuld an fehlender Siri AI zu",
-   "url": "https://www.golem.de/news/ki-und-datenschutz-apple-chef-weist-eu-schuld-an-fehlender-siri-ai-zu-2612-216159.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216159-613004-613002_rc.jpg\" width=\"416\" height=\"234\" alt=\"216159-613004-613002_rc.jpg\">Apple hält Siri AI in der EU wegen Datenschutz und DMA zurück. Der Streit mit der EU-Kommission betrifft iPhone, iPad und Privatsphäre. (<a href=\"https://www.golem.de/specials/siri/\">Siri</a>, <a href=\"https://www.golem.de/specials/apple/\">Apple</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216159&amp;page=1&amp;ts=1796802542\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-09T07:51:09+00:00",
-   "authors": [
-    {
-     "name": "Ingo Pakalski"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76422b704e",
-   "_first_seen": "2026-12-09T09:10:17+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e764232dab2": {
    "title": "Spritpreise: Koalition will 12-Uhr-Regel an Tankstellen wieder abschaffen",
    "url": "https://www.heise.de/news/Spritpreise-Koalition-will-12-Uhr-Regel-an-Tankstellen-wieder-abschaffen-11554557.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -520,246 +228,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764239fb5b",
-   "_first_seen": "2026-12-09T11:02:43+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76423b4ab3": {
-   "title": "Satya Nadella: Nicht die stärkste KI zählt, sondern ihr wirtschaftlicher Nutzen",
-   "url": "https://www.golem.de/news/satya-nadella-nicht-die-staerkste-ki-zaehlt-sondern-ihr-wirtschaftlicher-nutzen-2612-216169.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216169-613047-613045_rc.jpg\" width=\"416\" height=\"234\" alt=\"216169-613047-613045_rc.jpg\">Microsoft-Chef Satya Nadella fordert Unternehmen auf, KI-Systeme stärker mit Hinblick auf Kosten und nachweisbaren Ergebnissen auszuwählen. (<a href=\"https://www.golem.de/specials/ki/\">KI</a>, <a href=\"https://www.golem.de/specials/microsoft/\">Microsoft</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216169&amp;page=1&amp;ts=1796809742\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-09T10:00:03+00:00",
-   "authors": [
-    {
-     "name": "Mike Faust"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76423b4ab3",
-   "_first_seen": "2026-12-09T11:02:43+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76423bb2f7": {
-   "title": "Microsoft und Anthropic: Jetzt drängen die Techbosse selbst auf strengere KI-Regeln",
-   "url": "https://www.spiegel.de/netzwelt/netzpolitik/jetzt-draengen-die-tech-bosse-selbst-auf-strengere-ki-regeln-a-a9408a6c-f2e5-4e7b-8961-b5c7e7c1b4c8#ref=rss",
-   "content_html": "KI-Systeme, die Verschlüsselungen knacken – und in einer Sprache arbeiten, die Menschen nicht mehr zugänglich ist? Angesichts solcher Gefahren haben sich die Chefs von Microsoft und Anthropic nun erstaunlich offen für neue Gesetze gezeigt.",
-   "date_published": "2026-12-09T09:56:52+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://cdn.prod.www.spiegel.de/images/880c408e-bce6-4071-88d5-f15bb7568bb5_w520_r2.08_fpx45_fpy41.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76423bb2f7",
-   "_first_seen": "2026-12-09T11:02:43+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76422406f3": {
-   "title": "Microsoft fixes boot issues caused by recent Windows updates",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/09/Windows-11.jpg\" alt=\"Windows-11.jpg\"></p>Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]",
-   "date_published": "2026-12-09T09:54:23+00:00",
-   "authors": [
-    {
-     "name": "Sergiu Gatlan"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76422406f3",
-   "_first_seen": "2026-12-09T11:02:43+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764224797c": {
-   "title": "Software Testing: Eine Testing-Community lebt davon, dass man sich wiedersieht",
-   "url": "https://www.heise.de/blog/Software-Testing-Eine-Testing-Community-lebt-davon-dass-man-sich-wiedersieht-11554201.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/blog/Software-Testing-Eine-Testing-Community-lebt-davon-dass-man-sich-wiedersieht-11554201.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/3/2/5/testing-community-aufbauen-2560x1440-efda548bbf10cc69.jpeg\" alt=\"Drei Personen nebeneinander vor dunklem Hintergrund neben dem Text Fast schon Freunde\"></a></p><p>Lokale Testing-Communities halten oft über Jahre hinweg zusammen. Die Gründe dafür untersucht Richard Seidl mit seinen Gästen.</p>",
-   "date_published": "2026-12-09T09:51:06+00:00",
-   "authors": [
-    {
-     "name": "Richard Seidl"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764224797c",
-   "_first_seen": "2026-12-09T11:02:43+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764224797a": {
-   "title": "Amazon testet treppensteigende Lieferroboter",
-   "url": "https://www.heise.de/news/Amazon-testet-treppensteigende-Lieferroboter-11554391.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Amazon-testet-treppensteigende-Lieferroboter-11554391.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/4/2/1/shutterstock_2600249625-4ded6ff7347a77ca.jpeg\" alt=\"Amazon-Logo an der Fassade eines Gebäudes aus rotem Backstein mit großen Fenstern darunter.\"></a></p><p>Amazon testet in Texas Lieferroboter mit vier Beinen und Rädern. Sie können Treppen steigen und sollen das Zustellpersonal entlasten.</p>",
-   "date_published": "2026-12-09T09:51:06+00:00",
-   "authors": [
-    {
-     "name": "Alexander Preczek"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764224797a",
-   "_first_seen": "2026-12-09T11:02:43+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642247978": {
-   "title": "D&D-inspiriertes Rollenspiel „Battlemarked“ erhält einen Abenteuerbaukasten",
-   "url": "https://www.heise.de/news/Demeo-Battlemarked-erhaelt-Baukasten-fuer-eigene-Abenteuer-in-der-D-D-Welt-11554311.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Demeo-Battlemarked-erhaelt-Baukasten-fuer-eigene-Abenteuer-in-der-D-D-Welt-11554311.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/3/8/0/Demeo-Battlemarked-2ddbb77d6cc12ab1.jpeg\" alt=\"Spielszene aus „Demeo x Dungeons &amp; Dragons: Battlemarked“ mit Helden und Monstern auf einer Steinbrücke in einer bewaldeten Umgebung\"></a></p><p>Mit dem Kampagneneditor erfüllt Resolution Games einen Wunsch, den Fans seit der Veröffentlichung des ursprünglichen „Demeo“ vor gut fünf Jahren hegen.</p>",
-   "date_published": "2026-12-09T09:51:06+00:00",
-   "authors": [
-    {
-     "name": "Tomislav  Bezmalinović"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642247978",
-   "_first_seen": "2026-12-09T11:02:43+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764225a8c2": {
-   "title": "heise+ | Frühjahrsputz für Windows 11: Bloatware mit Ansible per SSH entfernen",
-   "url": "https://www.heise.de/ratgeber/Fruehjahrsputz-fuer-Windows-11-Bloatware-mit-Ansible-per-SSH-entfernen-11526081.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "content_html": "<p><a href=\"https://www.heise.de/ratgeber/Fruehjahrsputz-fuer-Windows-11-Bloatware-mit-Ansible-per-SSH-entfernen-11526081.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/2/0/7/7/ndi.Windowsmi-2038655983-uwei_ONLINE-da5e8c53dad28feb.jpeg\" alt=\"Ein Pinguin steht auf einer Leiter und putzt ein Fenster mit einem Schwamm.\"></a></p><p>Ansible verwaltet mehr als Linux-Server: Wir zeigen, wie Sie damit Windows 11 aufräumen, Bloatware entfernen, Datenschutzoptionen setzen und Updates einspielen.</p>",
-   "date_published": "2026-12-09T09:41:37+00:00",
-   "authors": [
-    {
-     "name": "Niklas Dierking"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764225a8c2",
-   "_first_seen": "2026-12-09T11:02:43+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764225a8bd": {
-   "title": "Foto zeigt chinesischen Satelliten, der im All eine Waffe abgefeuert haben soll",
-   "url": "https://www.heise.de/news/Foto-zeigt-chinesischen-Satelliten-der-im-All-eine-Waffe-abgefeuert-haben-soll-11554253.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Foto-zeigt-chinesischen-Satelliten-der-im-All-eine-Waffe-abgefeuert-haben-soll-11554253.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/3/5/1/Unbenannt-58febf34c1c9f1e6.jpeg\" alt=\"Ein Satellit im Weltraum mit Solarzellen und leuchtenden Bauteilen vor schwarzem Hintergrund.\"></a></p><p>Im Oktober soll China eine Antisatellitenwaffe abgefeuert haben, jetzt gibt es Fotos des Satelliten. Auch Chinas Raumgleiter wurde fotografiert.</p>",
-   "date_published": "2026-12-09T09:41:37+00:00",
-   "authors": [
-    {
-     "name": "Martin Holland"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764225a8bd",
-   "_first_seen": "2026-12-09T11:02:43+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764225d7ca": {
-   "title": "NemesIIS: Kritische .Net-Lücke gefährdet Millionen von Windows-Systemen",
-   "url": "https://www.golem.de/news/nemesiis-kritische-net-luecke-gefaehrdet-millionen-von-windows-systemen-2612-216167.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216167-613033-613031_rc.jpg\" width=\"416\" height=\"234\" alt=\"216167-613033-613031_rc.jpg\"> Über .Net-Anwendungen und IIS-Webserver lässt sich Schadcode auf Windows-Systeme schleusen. Erste Attacken laufen bereits. Die Angriffsfläche ist riesig. (<a href=\"https://www.golem.de/specials/sicherheitsluecke/\">Sicherheitslücke</a>, <a href=\"https://www.golem.de/specials/microsoft/\">Microsoft</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216167&amp;page=1&amp;ts=1796808781\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-09T09:40:11+00:00",
-   "authors": [
-    {
-     "name": "Marc Stöckel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764225d7ca",
-   "_first_seen": "2026-12-09T11:02:43+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642263142": {
-   "title": "Talon gets its claws into Royal Navy's carrier drone trials",
-   "url": "https://www.theregister.com/offbeat/2026/12/09/talon-gets-its-claws-into-royal-navys-carrier-drone-trials/5315224",
-   "content_html": "The Royal Navy plans to launch Northrop Grumman's Talon jet-powered drone from an aircraft carrier in late 2027, testing how uncrewed combat aircraft could operate alongside its F-35B fighters. An agreement announced on December 7 will see the US defense contractor prepare a demonstrator for an autonomous takeoff from an unmodified Queen Elizabeth-class flight deck. It will then land at an airfield ashore rather than return to the ship. The scheme was outlined under Project Vanquish last year, with a target of completing a demonstration by the end of 2026. The latest timetable pushes that back a year, although the original request allowed proposals beyond the target date. We asked the Ministry of Defence (MoD) if there were plans to attempt a deck landing with this aircraft as part of future trials, but it had not responded at the time of publishing. The trial will assess aircraft handling, deck integration, and launch performance at sea. Ahead of the trial, the program will include modeling and simulations of the take-off, technical assessment, land-based testing, and development of the necessary safety and airworthiness evidence. The Navy has operated aircraft carriers for more than a century, but a flight deck remains a cramped runway with other aircraft parked beside it. Getting airborne is only half the challenge. For almost 50 years, the Navy's carrier jets have landed vertically, while Talon is designed for conventional takeoffs and landings. How the force intends to support uncrewed aircraft landing safely back onto its carriers remains unanswered, but that issue will have to be addressed if the hybrid air wing vision is to be realized. Choosing an American aircraft also raises questions about reliance on US suppliers, given the recent withholding of Patriot air defense missiles from Ukraine, even though these had already been paid for. Then there is the failure of Lockheed Martin, maker of the F-35 jet, to provide the promised avionics support for weapons the Royal Navy wants to use. Some commentators have already opined that the government ought to be investing in British technology, such as the improbably named BAE Systems Brontanax drone. Talon, or YFQ-48A Talon Blue, was developed as part of the US Air Force's Collaborative Combat Aircraft (CCA) program, an American effort to deliver an uncrewed \"loyal wingman\" capable of partnering with fighter jets on combat missions. In this role, it may fly ahead of crewed jets to gather information, extend sensor coverage, share data, or carry equipment and other payloads. \"Our people and crewed aircraft will remain at the heart of the carrier air wing. Uncrewed teammates will work alongside them, taking on greater risk, giving commanders more options and providing a decisive advantage,\" said First Sea Lord and Chief of the Naval Staff General Sir Gwyn Jenkins. Northrop Grumman has not publicly disclosed official dimensions, weights, or performance figures for the aircraft. This isn't the Navy's first drone test flight from a Queen Elizabeth-class carrier. Back in 2023, a fixed-wing cargo drone landed on HMS Prince of Wales before taking off again. Then a larger Mojave drone took off and landed back on the same carrier. Last month, Nyan strike drones were launched from HMS Queen Elizabeth, as well as a Tekever AR5 fixed-wing uncrewed aircraft, the same kind as the British Army has selected to replace its troublesome Watchkeeper fleet. ®",
-   "date_published": "2026-12-09T09:37:44+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5315231&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642263142",
-   "_first_seen": "2026-12-09T11:02:43+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764226efa1": {
-   "title": "„Demeo Battlemarked“ erhält Baukasten für eigene Abenteuer in der D&D-Welt",
-   "url": "https://www.heise.de/news/Demeo-Battlemarked-erhaelt-Baukasten-fuer-eigene-Abenteuer-in-der-D-D-Welt-11554311.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Demeo-Battlemarked-erhaelt-Baukasten-fuer-eigene-Abenteuer-in-der-D-D-Welt-11554311.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/3/8/0/Demeo-Battlemarked-2ddbb77d6cc12ab1.jpeg\" alt=\"Spielszene aus „Demeo x Dungeons &amp; Dragons: Battlemarked“ mit Helden und Monstern auf einer Steinbrücke in einer bewaldeten Umgebung\"></a></p><p>Mit dem Kampagneneditor erfüllt Resolution Games einen Wunsch, den Fans seit der Veröffentlichung des ursprünglichen „Demeo“ vor gut fünf Jahren hegen.</p>",
-   "date_published": "2026-12-09T09:32:03+00:00",
-   "authors": [
-    {
-     "name": "Tomislav  Bezmalinović"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764226efa1",
-   "_first_seen": "2026-12-09T11:02:43+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764226ef9f": {
-   "title": "Microsoft-Patchday: Angriffe auf Azure, Exchange nur mit Notlösung abzusichern",
-   "url": "https://www.heise.de/news/Microsoft-Patchday-Attacken-auf-Azure-Patch-fuer-Exchange-Luecke-fehlt-noch-11554223.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Microsoft-Patchday-Attacken-auf-Azure-Patch-fuer-Exchange-Luecke-fehlt-noch-11554223.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/3/3/6/win1-3ec2f3061dcfac52.png\" alt=\"Zerrissenes Microsoft-Logo mit Binärcode im Hintergrund\"></a></p><p>Microsoft schließt am Patchday mehr als 1300 Lücken. Angreifer attackieren bereits Azure, Exchange und IIS – für die Exchange-Lücke gibt es nur eine Notlösung.</p>",
-   "date_published": "2026-12-09T09:32:03+00:00",
-   "authors": [
-    {
-     "name": "Dennis Schirrmacher"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764226ef9f",
-   "_first_seen": "2026-12-09T11:02:43+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642271fba": {
-   "title": "Anzeige: Fritz!Repeater 3000 AX mit Wi-Fi 6 und weitere Modelle jetzt reduziert bei Amazon",
-   "url": "https://www.golem.de/news/anzeige-fritz-repeater-3000-ax-mit-wi-fi-6-und-weitere-modelle-jetzt-reduziert-bei-amazon-2612-216170.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216170-613042-613040_rc.jpg\" width=\"416\" height=\"234\" alt=\"216170-613042-613040_rc.jpg\">Der Fritz!Repeater 3000 AX funkt auf drei Bändern mit bis zu 4,2 GBit/s, bringt zwei Gigabit-Ports mit und ist befristet deutlich günstiger. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>, <a href=\"https://www.golem.de/specials/mesh/\">Mesh</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216170&amp;page=1&amp;ts=1796808122\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-09T09:30:37+00:00",
-   "authors": [
-    {
-     "name": "Boris Connemann"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642271fba",
-   "_first_seen": "2026-12-09T11:02:43+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642271fb9": {
-   "title": "Streaming mit Preisnachlass: Neue Kombi-Abos mit RTL+ und Wow haben viele Nachteile",
-   "url": "https://www.golem.de/news/streaming-mit-preisnachlass-neue-kombi-abos-mit-rtl-und-wow-haben-viele-nachteile-2612-216166.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216166-613025-613023_rc.jpg\" width=\"416\" height=\"234\" alt=\"216166-613025-613023_rc.jpg\">RTL bietet erstmals Kombi-Abos von RTL+ und Wow an. Die Pakete lassen sich nicht anpassen und dauerhafte Preisvorteile gibt es nicht. (<a href=\"https://www.golem.de/specials/rtl/\">RTL</a>, <a href=\"https://www.golem.de/specials/streaming/\">Streaming</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216166&amp;page=1&amp;ts=1796807821\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-09T09:30:37+00:00",
-   "authors": [
-    {
-     "name": "Ingo Pakalski"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642271fb9",
-   "_first_seen": "2026-12-09T11:02:43+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642202614": {
-   "title": "Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities",
-   "url": "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/12/Enterprise-Patch-Tuesday.jpg\" alt=\"Enterprise-Patch-Tuesday.jpg\"></p><p>Adobe, Arista, Fortra, Ivanti, Nvidia, and WatchGuard released their Patch Tuesday security advisories.</p> \n<p>The post <a href=\"https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/\">Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-09T09:22:38+00:00",
-   "authors": [
-    {
-     "name": "Ionut Arghire"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642202614",
-   "_first_seen": "2026-12-09T11:02:43+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642205823": {
-   "title": "UK launches long-delayed National Cyber Action Plan",
-   "url": "https://therecord.media/uk-national-cyber-action-plan",
-   "content_html": "The British government is launching its long-delayed National Cyber Action Plan on Wednesday, arguing that the most important step the country can take to defend itself against criminal and state-sponsored hackers is to ensure every organization adopts basic security measures.",
-   "date_published": "2026-12-09T09:21:11+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/Red_London_phone_booth_with_Big_Ben_in_background_c3d0c84c49.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642205823",
-   "_first_seen": "2026-12-09T11:02:43+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764221a069": {
-   "title": "heise-Angebot: Von Legacy bis KI-Agenten: Software-Architektur zwischen Anspruch und Realität",
-   "url": "https://www.heise.de/news/Von-Legacy-bis-KI-Agenten-Software-Architektur-zwischen-Anspruch-und-Realitaet-11552670.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Von-Legacy-bis-KI-Agenten-Software-Architektur-zwischen-Anspruch-und-Realitaet-11552670.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/5/4/0/OOP_Ticker_1920x1080-11591fee47a18a90.jpeg\" alt=\"OOP Konferenz by heise 2027\"></a></p><p>Wie bleiben Software-Systeme wartbar, anpassungsfähig und beherrschbar? Die OOP 2027 zeigt Ansätze für Architektur-Entscheidungen, Modernisierung und KI-Einsatz</p>",
-   "date_published": "2026-12-09T09:11:09+00:00",
-   "authors": [
-    {
-     "name": "Beate Friedrichs"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764221a069",
-   "_first_seen": "2026-12-09T11:02:43+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764221a064": {
-   "title": "Kommentar zu Sicherheitslücken: Bitte weniger Melodrama!",
-   "url": "https://www.heise.de/meinung/Kommentar-zu-Sicherheitsluecken-Bitte-weniger-Melodrama-11532670.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/meinung/Kommentar-zu-Sicherheitsluecken-Bitte-weniger-Melodrama-11532670.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/5/4/1/7/overlay-mixer-20261125-215924-b51c68d0ef91cf20.png\" alt=\"\"></a></p><p>Es reicht mit den überzogenen Webseiten und den immer gleichen Namen für Sicherheitslücken. Der Witz hat schon einen Bart, findet Sylvester Tremmel.</p>",
-   "date_published": "2026-12-09T09:11:09+00:00",
-   "authors": [
-    {
-     "name": "Sylvester Tremmel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764221a064",
    "_first_seen": "2026-12-09T11:02:43+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e76424cd0de": {
@@ -9692,6 +9160,500 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7640e11100",
    "_first_seen": "2026-12-14T07:38:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76470222f6": {
+   "title": "KDE Linux und Gnome OS: Desktop-Projekte werden zur Ubuntu-Konkurrenz",
+   "url": "https://www.golem.de/news/kde-linux-und-gnome-os-desktop-projekte-werden-zur-ubuntu-konkurrenz-2612-216335.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216335-613849-613847_rc.jpg\" width=\"416\" height=\"234\" alt=\"216335-613849-613847_rc.jpg\">Beide Linux-Projekte setzen auf unveränderliche Systemabbilder und Flatpak, haben aber noch einen weiten Weg vor sich. (<a href=\"https://www.golem.de/specials/linux-distribution/\">Linux-Distribution</a>, <a href=\"https://www.golem.de/specials/ubuntu/\">Ubuntu</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216335&amp;page=1&amp;ts=1797241681\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-14T09:57:25+00:00",
+   "authors": [
+    {
+     "name": "Mike Faust"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76470222f6",
+   "_first_seen": "2026-12-14T10:04:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764703de02": {
+   "title": "Vogelgrippe: Biosensor soll Influenza-A-Viren in Geflügelfarmen erkennen",
+   "url": "https://www.heise.de/news/Vogelgrippe-Biosensor-soll-Influenza-A-Viren-in-Gefluegelfarmen-erkennen-11558971.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Vogelgrippe-Biosensor-soll-Influenza-A-Viren-in-Gefluegelfarmen-erkennen-11558971.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/7/4/1/shutterstock_1502479196-4989269306d4fe42.jpeg\" alt=\"Kopf eines Hahns.\"></a></p><p>Vogelgrippe verursacht in Geflügelfarmen hohe Verluste. Ein neuer Biosensor soll Influenza-A-Viren binnen fünf Minuten erkennen – trotz Staub und Schmutz.</p>",
+   "date_published": "2026-12-14T09:44:40+00:00",
+   "authors": [
+    {
+     "name": "Oliver Bünte"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764703de02",
+   "_first_seen": "2026-12-14T10:04:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76470ccbcd": {
+   "title": "Aus Firmware: KI-Agent extrahiert ein Dutzend HDCP-Schlüssel",
+   "url": "https://www.golem.de/news/aus-firmware-ki-agent-extrahiert-ein-dutzend-hdcp-schluessel-2612-216334.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216334-613836-613834_rc.jpg\" width=\"416\" height=\"234\" alt=\"216334-613836-613834_rc.jpg\">Gebrochen ist die Verschlüsselung für HDMI nicht. Mit einem FPGA lässt sie sich aber entschlüsseln, Gegenmaßnahmen sind schwierig. (<a href=\"https://www.golem.de/specials/reverse-engineering/\">Reverse Engineering</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216334&amp;page=1&amp;ts=1797240902\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-14T09:37:22+00:00",
+   "authors": [
+    {
+     "name": "Johannes Hiltscher"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76470ccbcd",
+   "_first_seen": "2026-12-14T10:04:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76470d0d9a": {
+   "title": "Kommentar: Agentensturm auf Europa",
+   "url": "https://www.heise.de/meinung/Kommentar-Agentensturm-auf-Europa-11558236.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/meinung/Kommentar-Agentensturm-auf-Europa-11558236.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/3/7/1/Europa01_overlay_kommentar-9e048bbd293d77bb.jpeg\" alt=\"Die Europaflagge liegt auf einer strukturierten Oberfläche, teilweise eingerahmt.\"></a></p><p>Meta, OpenAI und Mistral bringen ihre KI-Agenten nach Europa. Lieber noch nicht abhängig machen, meint Kornelius Kindermann</p>",
+   "date_published": "2026-12-14T09:35:19+00:00",
+   "authors": [
+    {
+     "name": "Kornelius Kindermann"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76470d0d9a",
+   "_first_seen": "2026-12-14T10:04:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76470d3c0f": {
+   "title": "Custom AI chips could teach Broadcom's customers to cut it out",
+   "url": "https://www.theregister.com/columnists/2026/12/14/custom-ai-chips-could-teach-broadcoms-customers-to-cut-it-out/5316068",
+   "content_html": "Determined to remind the world that other chip company CEOs still exist, Broadcom's Hock Tan stirred the pot on his company's Q4 earnings last week. Column-inch jealousy might not have been the motive: his accusations of architectural inefficiency in general-purpose GPUs conveniently flatter Broadcom's own AI boom. The valuation gap between it and Nvidia has narrowed from around $3 trillion to $1.7 trillion since mid-2026. Other factors have dominated here, of course. Correlation is not causation, but Nvidia's share-price decline does track closely with Huang's indiscretions. Tan's argument is that general-purpose GPUs waste time and energy multiplying by zero when training mixture-of-experts (MoE) models. Different experts receive different numbers of tokens, and some implementations pad their workloads with zeros to make them fit fixed-size computations. Custom silicon, he says, can skip that wasted work. Result: profit. It's a neat pitch, but like Huang's answers to Congress, it omits a lot of relevant factors. GPU software can also reduce padding overhead, while Nvidia's hardware already supports some forms of zero-skipping. MoE workloads can be limited by memory bandwidth and communication between chips, not just compute. During training, tokens must travel between the machines hosting different experts. Broadcom's networking expertise is a big factor in the popularity of its co-designed AI accelerators, but perhaps that's too spicy for an earnings call. Other nuances don't feed into Tan's narrative. MoE is advancing rapidly, with plenty of software and hardware innovations changing the state of the art faster than new silicon can be spun up. Different labs are taking different approaches, and even by AI's fog of war roadmap standards it's hard to predict where MoE goes next. The biggest factor, though, is what custom accelerators do to the supply chain. As well as custom AI accelerators, Broadcom sells chips on the open market, and is thus very sensitive to supply chain developments. No surprise that it may want to \"Look! A squirrel!\" its way out of discussing them. For hyperscalers developing their own AI accelerators – Google's TPU, Amazon's Trainium, Microsoft's Maia, Meta's MTIA – the attractions are greater control over the stack and less money handed to an external chip vendor. The upfront R&amp;D bill also keeps competitors without deep pockets out of the game. If this sounds familiar, it should do – this parallels Apple's strategy with its transition to Apple Silicon. It might seem incongruous to compare the economics of iPads and MacBooks to those of planetary-mind machinery, but they feed on the same fruit and, like mice and elephants, share many of the same diseases. The problem for Broadcom and other chipmakers is that moves to take value out of the traditional supply chain and vendor relationships increase risk without broadening the market. As a co-developer, your value is in the IP you contribute and the design skills you bring. Your position as the interface between your custom AI accelerator customers and the fab begins to look like another supply chain optimization waiting to happen. Once your customers learn to do their own IP licensing deals and bring chip design chops in-house, you begin to look less like silicon superheroes and more like Intel transfixed by Arm's headlights on the Roadkill Highway. There's also the wildcard of openness. One of the less-remarked features of the early days of microprocessors was the democratization of knowledge and empowerment. More and more companies learned that making their own chip designs was not just possible but preferable. Motorola's big expert teams couldn't save the 68k family, while the original Arm design team could and did sit around a single table in a Cambridge pub. Look how that went. With so many AI techniques and technologies being open, there's a fair chance that the AI masters of today are in an analogous position to the mainframe masters of computing in the 1960s and 1970s. In the mainframe to mini to micro timeline, Moore's Law was a primary driver. Today, that engine is slowing. In its place, knowledge and designs can spread faster, accelerating development. That and the disintermediation of the supply chain are bigger than they appear. As for Apple, it was there at the tipping point of the first timeline, and it looks like being there at the tipping point of this. Not bad for a company that can't do AI. ®",
+   "date_published": "2026-12-14T09:33:52+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=1685778&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76470d3c0f",
+   "_first_seen": "2026-12-14T10:04:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76470d6500": {
+   "title": "Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States",
+   "url": "https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2025/01/Whitehouse-Cybersecurity.jpg\" alt=\"Whitehouse-Cybersecurity.jpg\"></p><p>Trump’s memo directs his administration to use advanced AI tools to shore up their own cybersecurity.</p> \n<p>The post <a href=\"https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/\">Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-14T09:32:36+00:00",
+   "authors": [
+    {
+     "name": "Associated Press"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76470d6500",
+   "_first_seen": "2026-12-14T10:04:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76470e0e4c": {
+   "title": "Anzeige: Fire TV Stick 4K Plus mit Xbox Gamepass unter 40 Euro bei Amazon",
+   "url": "https://www.golem.de/news/anzeige-fire-tv-stick-4k-plus-mit-xbox-gamepass-unter-40-euro-bei-amazon-2612-216333.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216333-613844-613842_rc.jpg\" width=\"416\" height=\"234\" alt=\"216333-613844-613842_rc.jpg\">Der Fire TV Stick 4K Plus streamt in 4K mit Dolby Vision, funkt per Wi-Fi 6 und erlaubt, anders als das neue 4K‑Modell, eigene Apps. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>, <a href=\"https://www.golem.de/specials/streaming/\">Streaming</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216333&amp;page=1&amp;ts=1797240121\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-14T09:27:27+00:00",
+   "authors": [
+    {
+     "name": "Boris Connemann"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76470e0e4c",
+   "_first_seen": "2026-12-14T10:04:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76470e64eb": {
+   "title": "EVE Online: Unbekannte greifen mit internem Token Kontodaten ab",
+   "url": "https://www.heise.de/news/EVE-Online-Unbekannte-greifen-mit-internem-Token-Kontodaten-ab-11559257.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/EVE-Online-Unbekannte-greifen-mit-internem-Token-Kontodaten-ab-11559257.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/8/8/5/shutterstock_2799122933-b0ca2edf071a8425.jpeg\" alt=\"Eine digitale Weltkugel mit Netzstrukturen und Satellitenbahnen im Weltraum.\"></a></p><p>Über ein internes Zugangstoken haben Unbekannte Kontodaten von „EVE Online“ und „EVE Vanguard“ abgegriffen. Wie viele Spieler betroffen sind, bleibt unklar.</p>",
+   "date_published": "2026-12-14T09:24:52+00:00",
+   "authors": [
+    {
+     "name": "Dr. Christopher Kunz"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76470e64eb",
+   "_first_seen": "2026-12-14T10:04:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76470e64d9": {
+   "title": "Krank zum Spielstart? AOK wertet Krankschreibungen zu „GTA 6“ aus",
+   "url": "https://www.heise.de/news/Mehr-Krankschreibungen-bei-jungen-Maennern-zum-GTA-6-Start-11559245.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Mehr-Krankschreibungen-bei-jungen-Maennern-zum-GTA-6-Start-11559245.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/8/7/9/shutterstock_2830347137-4f21876c2e0cc4e7.jpeg\" alt=\"Ein Controller im Vordergrund und zwei Personen im Hintergrund\"></a></p><p>Zum Start von „GTA 6“ gab es in Berlin mehr Krankschreibungen bei jungen Männern. Die AOK warnt vor einem Generalverdacht gegen Beschäftigte.</p>",
+   "date_published": "2026-12-14T09:24:52+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76470e64d9",
+   "_first_seen": "2026-12-14T10:04:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76470f269a": {
+   "title": "UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit",
+   "url": "https://therecord.media/uk-blames-fsb-for-energy-cyberattack",
+   "content_html": "Britain on Monday accused the signals intelligence arm of Russia’s Federal Security Service (FSB) of carrying out a cyberattack on its energy sector in June and imposed sanctions on the unit it blamed for the operation.",
+   "date_published": "2026-12-14T09:18:47+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/png",
+     "url": "http://cms.therecord.media/uploads/Screenshot_2026_12_14_at_09_13_07_7f4578b14c.png"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76470f269a",
+   "_first_seen": "2026-12-14T10:04:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76470f551e": {
+   "title": "Familienkinobesuch: Zwölfjährige sollen mit ihren Eltern auch in FSK-16-Filme dürfen",
+   "url": "https://www.golem.de/news/familienkinobesuch-zwoelfjaehrige-sollen-mit-ihren-eltern-auch-in-fsk-16-filme-duerfen-2612-216332.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216332-613840-613838_rc.jpg\" width=\"416\" height=\"234\" alt=\"216332-613840-613838_rc.jpg\">Was beim Streaming selbstverständlich ist, geht im Kino bislang nur eingeschränkt. Das Familienministerium plant eine Reform. (<a href=\"https://www.golem.de/specials/filme-und-serien/\">Filme &amp; Serien</a>, <a href=\"https://www.golem.de/specials/audio-video/\">Audio/Video</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216332&amp;page=1&amp;ts=1797239522\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-14T09:17:12+00:00",
+   "authors": [
+    {
+     "name": "Ingo Pakalski"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76470f551e",
+   "_first_seen": "2026-12-14T10:04:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76470fb145": {
+   "title": "heise-Angebot: Embedded Testing Conference: Das Programm steht",
+   "url": "https://www.heise.de/news/Embedded-Testing-Conference-Das-Programm-steht-11555634.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Embedded-Testing-Conference-Das-Programm-steht-11555634.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/0/5/2/keyvisual_embeddedTesting_1920x1080-bea4a4b3878b3d7e.jpeg\" alt=\"Keyvisual der Embedded Testing\"></a></p><p>Von Unit-Tests bis Hardware-in-the-Loop: Die Embedded Testing behandelt Methoden und Herausforderungen der Qualitätssicherung für Embedded-Systeme.</p>",
+   "date_published": "2026-12-14T09:14:23+00:00",
+   "authors": [
+    {
+     "name": "Nicole Kilian"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76470fb145",
+   "_first_seen": "2026-12-14T10:04:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76470ffdcf": {
+   "title": "Five European Airlines Disclose Customer Data Breaches",
+   "url": "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/11/airplanes.jpeg\" alt=\"airplanes.jpeg\"></p><p>A breach at payment provider APEXX Global alone has impacted more than 575,000 customers of three European airlines.</p> \n<p>The post <a href=\"https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/\">Five European Airlines Disclose Customer Data Breaches</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-14T09:12:03+00:00",
+   "authors": [
+    {
+     "name": "Eduard Kovacs"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76470ffdcf",
+   "_first_seen": "2026-12-14T10:04:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647084ed2": {
+   "title": "Instagram, WhatsApp und Facebook: User berichten über zahlreiche Störungen",
+   "url": "https://www.spiegel.de/netzwelt/instagram-whatsapp-facebook-nutzer-melden-zahlreiche-stoerungen-bei-meta-diensten-a-7fc86bf6-2da5-4c9b-9036-9317e256d620#ref=rss",
+   "content_html": "User von Instagram, Facebook und WhatsApp berichten seit dem frühen Morgen über zahlreiche Störungen. Vom Mutterkonzern Meta gab es zunächst keine Informationen.",
+   "date_published": "2026-12-14T09:09:25+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/5aff2d5d-afe4-4845-89c2-fbb75286bbf8_w520_r2.08_fpx49.12_fpy44.99.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647084ed2",
+   "_first_seen": "2026-12-14T10:04:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76470888a9": {
+   "title": "Anzeige: Logitech MX Master 3S für unter 80 Euro bei Amazon",
+   "url": "https://www.golem.de/news/anzeige-logitech-mx-master-3s-fuer-unter-80-euro-bei-amazon-2612-216331.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216331-613826-613824_rc.jpg\" width=\"416\" height=\"234\" alt=\"216331-613826-613824_rc.jpg\">Mit Logitechs MX Master 3S lassen sich mehrere Computer steuern und sogar Dateien zwischen Windows-PCs und Macs übertragen. Bei Amazon ist die beliebte kabellose Maus wieder reduziert. (<a href=\"https://www.golem.de/specials/maus/\">Maus</a>, <a href=\"https://www.golem.de/specials/amazon/\">Amazon</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216331&amp;page=1&amp;ts=1797238802\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-14T09:07:40+00:00",
+   "authors": [
+    {
+     "name": "Erik Körner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76470888a9",
+   "_first_seen": "2026-12-14T10:04:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764708f319": {
+   "title": "Mehr Krankschreibungen bei jungen Männern zum GTA-6-Start",
+   "url": "https://www.heise.de/news/Mehr-Krankschreibungen-bei-jungen-Maennern-zum-GTA-6-Start-11559245.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Mehr-Krankschreibungen-bei-jungen-Maennern-zum-GTA-6-Start-11559245.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/8/7/9/shutterstock_2830347137-4f21876c2e0cc4e7.jpeg\" alt=\"Ein Controller im Vordergrund und zwei Personen im Hintergrund\"></a></p><p>Zum Start von „GTA 6“ gab es in Berlin mehr Krankschreibungen bei jungen Männern. Die AOK warnt vor einem Generalverdacht gegen Beschäftigte.</p>",
+   "date_published": "2026-12-14T09:04:19+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764708f319",
+   "_first_seen": "2026-12-14T10:04:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764708f317": {
+   "title": "In eigener Sache: 24-stündiger Captcha-Test gegen die Flut der Bot-Zugriffe",
+   "url": "https://www.heise.de/hintergrund/In-eigener-Sache-24-stuendiger-Captcha-Test-gegen-die-Flut-der-Bot-Zugriffe-11557359.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/In-eigener-Sache-24-stuendiger-Captcha-Test-gegen-die-Flut-der-Bot-Zugriffe-11557359.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/9/2/6/Unbenannt_effekt_riso-e3f7b65e92e650f3.png\" alt=\"Sicherheitsprüfung von heise online mit Captcha\"></a></p><p>Auch heise online leidet unter der stetig wachsenden Flut automatischer Zugriffe auf die Inhalte. Deshalb testen wir für 24 Stunden ein neues Captcha.</p>",
+   "date_published": "2026-12-14T09:04:19+00:00",
+   "authors": [
+    {
+     "name": "Martin Holland"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764708f317",
+   "_first_seen": "2026-12-14T10:04:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764708f316": {
+   "title": "Kritische Schadcodelücken bedrohen SolarWinds Web Help Desk",
+   "url": "https://www.heise.de/news/Kritische-Schadcodeluecken-bedrohen-SolarWinds-Web-Help-Desk-11559229.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Kritische-Schadcodeluecken-bedrohen-SolarWinds-Web-Help-Desk-11559229.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/8/7/1/shutterstock_1864224370-25a0e11ce7ca09cb.jpeg\" alt=\"Ein symbolischer Updateknopf auf einer Tastatur.\"></a></p><p>Vier Sicherheitslücken, darunter drei kritische, gefährden SolarWinds Web Help Desk. Sicherheitsupdates sind verfügbar.</p>",
+   "date_published": "2026-12-14T09:04:19+00:00",
+   "authors": [
+    {
+     "name": "Dennis Schirrmacher"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764708f316",
+   "_first_seen": "2026-12-14T10:04:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764708f312": {
+   "title": "Bayern kippt Preisdeckel: Parken wird für Autofahrer teurer",
+   "url": "https://www.heise.de/news/Gebuehrengrenze-aufgehoben-Parken-wird-in-Bayern-2027-teurer-11559139.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Gebuehrengrenze-aufgehoben-Parken-wird-in-Bayern-2027-teurer-11559139.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/8/2/6/13-ad25ad781e6eb9cc.jpeg\" alt=\"BMWs in einem Parkhaus\"></a></p><p>Über Jahrzehnte waren die Parkgebühren in Bayern gedeckelt. Ab 2027 ändert sich das. Parken dürfte damit vielerorts deutlich teurer werden. </p>",
+   "date_published": "2026-12-14T09:04:19+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764708f312",
+   "_first_seen": "2026-12-14T10:04:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76470a3ddf": {
+   "title": "Play Store: Biometrische Kaufbestätigung wird auf Android zum Standard",
+   "url": "https://www.heise.de/news/Play-Store-Biometrische-Kaufbestaetigung-wird-auf-Android-zum-Standard-11559161.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Play-Store-Biometrische-Kaufbestaetigung-wird-auf-Android-zum-Standard-11559161.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/8/3/7/shutterstock_2384067843-4c22671f5901d8b9.jpeg\" alt=\"Das Logo des Google Play Store auf einem Bildschirm\"></a></p><p>Kaufbestätigung per Fingerabdruck oder Gesicht: Google macht biometrische Verfahren im Play Store künftig zur Standardmethode für die Authentifizierung.</p>",
+   "date_published": "2026-12-14T08:53:44+00:00",
+   "authors": [
+    {
+     "name": "Andreas Floemer"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76470a3ddf",
+   "_first_seen": "2026-12-14T10:04:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76470a3ddd": {
+   "title": "WordPress-Plug-in Popup Maker: Hinweis-Feed kompromittiert, Backdoor verteilt",
+   "url": "https://www.heise.de/news/WordPress-Plug-in-Popup-Maker-Hinweis-Feed-kompromittiert-Backdoor-verteilt-11559091.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/WordPress-Plug-in-Popup-Maker-Hinweis-Feed-kompromittiert-Backdoor-verteilt-11559091.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/8/0/2/2016-01-20-WordPress-Problem-5fe9c60b0a1e970c.png\" alt=\"Ein WordPress-Logo und ein Warndreieck vor einem Hintergrund aus grünem Code\"></a></p><p>Der Hinweis-Feed des WordPress-Plug-ins Popup Maker mit über 600.000 Installationen wurde geknackt. Angreifer installieren Backdoors.</p>",
+   "date_published": "2026-12-14T08:53:44+00:00",
+   "authors": [
+    {
+     "name": "Dirk Knop"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76470a3ddd",
+   "_first_seen": "2026-12-14T10:04:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76470a3ddc": {
+   "title": "Gebührengrenze aufgehoben: Parken wird in Bayern 2027 teurer",
+   "url": "https://www.heise.de/news/Gebuehrengrenze-aufgehoben-Parken-wird-in-Bayern-2027-teurer-11559139.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Gebuehrengrenze-aufgehoben-Parken-wird-in-Bayern-2027-teurer-11559139.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/8/2/6/13-ad25ad781e6eb9cc.jpeg\" alt=\"BMWs in einem Parkhaus\"></a></p><p>Über Jahrzehnte waren die Parkgebühren in Bayern gedeckelt. Ab 2027 ändert sich das. Parken dürfte damit vielerorts deutlich teurer werden. </p>",
+   "date_published": "2026-12-14T08:53:44+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76470a3ddc",
+   "_first_seen": "2026-12-14T10:04:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76470a3dda": {
+   "title": "US-Verteidigungsgesetz könnte Cloud-Scans erzwingen",
+   "url": "https://www.heise.de/news/STOP-CSAM-Act-US-Abgeordnete-verstecken-Scan-Gesetz-im-Verteidigungsgesetz-11558260.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/STOP-CSAM-Act-US-Abgeordnete-verstecken-Scan-Gesetz-im-Verteidigungsgesetz-11558260.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/3/8/3/shutterstock_1609031137-ae757474cc17c641.jpeg\" alt=\"Digitale Darstellung der US-Flagge\"></a></p><p>Ein Gesetz, das allein nie durch den Kongress kam, steckt auf Seite 3647 des US-Verteidigungsgesetzes. Es könnte Cloud-Anbieter zwingen, Inhalte zu scannen.</p>",
+   "date_published": "2026-12-14T08:53:44+00:00",
+   "authors": [
+    {
+     "name": "Kornelius Kindermann"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76470a3dda",
+   "_first_seen": "2026-12-14T10:04:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76470ad2fe": {
+   "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/09/Windows-11.jpg\" alt=\"Windows-11.jpg\"></p>Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update. [...]",
+   "date_published": "2026-12-14T08:48:45+00:00",
+   "authors": [
+    {
+     "name": "Sergiu Gatlan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76470ad2fe",
+   "_first_seen": "2026-12-14T10:04:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76470af481": {
+   "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+   "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+   "content_html": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude, OpenAI Codex, Google Antigravity, and Gemini CLI. \n \nThe activity has been found to weaponize CVE-2026-140097 (CVSS score: 9.1), a critical improper escaping vulnerability that",
+   "date_published": "2026-12-14T08:47:41+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOwleYB8KqA8vihIJLp3Rw6yGumsqyuq3xXobTUC0b6hcfCBNfkmO2eXHCpRSI9mMo1y206a7KsZqzLmYOfURc8gUss-15b3zUnTlena3T-DGBXN7VucOBC-ws6DcQJrtRpFssKC3iFXJ9Yk7BHnS9xQwZf7Ip1Toya_Y2jmbl-rdTATuHPTOqlsKLT18D/s1600/claude-codex.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76470af481",
+   "_first_seen": "2026-12-14T10:04:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76470af47c": {
+   "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+   "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+   "content_html": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited. \n \n\"Partners and customers with MiCollab and MiVB SVI systems, particularly for systems accessible from untrusted networks, should",
+   "date_published": "2026-12-14T08:47:41+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifT3d-Y-lmy7dMavB86fbHuzU1fc318P_v6MsNciI1ExHBZLUSNyvL2YOF4DP6NXDzCYxT73hqij37enWzKnUkRV-6B39M1VVtgxbEvX1Yn8gD7PjaP39X4LH_S3xffHL2dLKeugB4Gl1TCoIBi1d1kb9RCifzn9VUH1AU3p18Ym4yKC_OD9Ckb9onF06j/s1600/mitel-script.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76470af47c",
+   "_first_seen": "2026-12-14T10:04:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7640f44256": {
+   "title": "State of CMS: Webprofis setzen auf KI und kehren Wordpress den Rücken",
+   "url": "https://www.golem.de/news/state-of-cms-webprofis-setzen-auf-ki-und-kehren-wordpress-den-ruecken-2612-216329.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216329-613822-613820_rc.jpg\" width=\"416\" height=\"234\" alt=\"216329-613822-613820_rc.jpg\">Fast alle Webprofis lassen KI im CMS mitarbeiten. Selbst veröffentlichen darf sie aber kaum. (<a href=\"https://www.golem.de/specials/cms/\">CMS</a>, <a href=\"https://www.golem.de/specials/studie/\">Studien</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216329&amp;page=1&amp;ts=1797236882\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-14T08:37:06+00:00",
+   "authors": [
+    {
+     "name": "Nils Matthiesen"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7640f44256",
+   "_first_seen": "2026-12-14T10:04:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7640f607d9": {
+   "title": "STOP CSAM Act: US-Abgeordnete verstecken Scan-Gesetz im Verteidigungsgesetz",
+   "url": "https://www.heise.de/news/STOP-CSAM-Act-US-Abgeordnete-verstecken-Scan-Gesetz-im-Verteidigungsgesetz-11558260.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/STOP-CSAM-Act-US-Abgeordnete-verstecken-Scan-Gesetz-im-Verteidigungsgesetz-11558260.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/3/8/3/shutterstock_1609031137-ae757474cc17c641.jpeg\" alt=\"Digitale Darstellung der US-Flagge\"></a></p><p>Ein Gesetz, das allein nie durch den Kongress kam, steckt auf Seite 3647 des US-Verteidigungsgesetzes. Es könnte Cloud-Anbieter zwingen, Inhalte zu scannen.</p>",
+   "date_published": "2026-12-14T08:22:36+00:00",
+   "authors": [
+    {
+     "name": "Kornelius Kindermann"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7640f607d9",
+   "_first_seen": "2026-12-14T10:04:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7640f68dd8": {
+   "title": "»GTA 6«-Start des Spiels ließ viele Männer krank werden",
+   "url": "https://www.spiegel.de/netzwelt/games/gta-6-start-liess-viele-maenner-krank-werden-a-bc598ca8-e559-4c8c-a5cd-f4934841a18e#ref=rss",
+   "content_html": "Zum Start des Videospiels »Grand Theft Auto 6« haben sich viele Fans Urlaub genommen. Ein messbarer Ausschlag war allerdings auch bei den Krankschreibungen zu beobachten.",
+   "date_published": "2026-12-14T08:18:31+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/57821d1b-95c7-4391-9641-e056394cda28_w520_r2.08_fpx33.34_fpy50.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7640f68dd8",
+   "_first_seen": "2026-12-14T10:04:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7640f7f2ab": {
+   "title": "»GTA 6«: Start des Spiels ließ viele Männer krank werden",
+   "url": "https://www.spiegel.de/netzwelt/games/gta-6-start-liess-viele-maenner-krank-werden-a-bc598ca8-e559-4c8c-a5cd-f4934841a18e#ref=rss",
+   "content_html": "Zum Start des Videospiels »Grand Theft Auto 6« haben sich viele Fans Urlaub genommen. Ein messbarer Ausschlag war allerdings auch bei den Krankschreibungen zu beobachten.",
+   "date_published": "2026-12-14T08:07:48+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/57821d1b-95c7-4391-9641-e056394cda28_w520_r2.08_fpx33.34_fpy50.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7640f7f2ab",
+   "_first_seen": "2026-12-14T10:04:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7640f08674": {
+   "title": "heise+ | Defekte Wallbox: Wie Sie einen go-eCharger reparieren",
+   "url": "https://www.heise.de/ratgeber/Defekte-Wallbox-Wie-Sie-einen-go-eCharger-reparieren-11509202.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/ratgeber/Defekte-Wallbox-Wie-Sie-einen-go-eCharger-reparieren-11509202.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/1/9/3/5/2/4/Aufmacher_02_niwe_Kopie_2-e9816fdcf7fb265d.jpeg\" alt=\"\"></a></p><p>Das Bindeglied zwischen Stromnetz und E-Auto ist die Wallbox. Was genau in einer Wallbox steckt, haben wir anhand eines defekten go-eChargers herausgefunden.</p>",
+   "date_published": "2026-12-14T08:03:18+00:00",
+   "authors": [
+    {
+     "name": "Marcus  Hansson"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7640f08674",
+   "_first_seen": "2026-12-14T10:04:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7640f08671": {
+   "title": "CISA warnt: Angreifer nutzen Vite-Sicherheitslücke aktiv aus",
+   "url": "https://www.heise.de/news/Vite-Kritische-Luecke-im-Dev-Server-attackiert-11558937.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Vite-Kritische-Luecke-im-Dev-Server-attackiert-11558937.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/7/2/4/shutterstock_2692522213-606c88d5c4448fea.jpeg\" alt=\"Eine Hand mit einer digitalen roten Weltkugel und lauter Warnzeichen\"></a></p><p>Angreifer nutzen eine Schwachstelle im Build-Tool Vite aus, um Code auszuführen. Nur ins Netz freigegebene Dev-Server sind betroffen.</p>",
+   "date_published": "2026-12-14T08:03:18+00:00",
+   "authors": [
+    {
+     "name": "Dirk Knop"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7640f08671",
+   "_first_seen": "2026-12-14T10:04:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7640f0866e": {
+   "title": "Digitalcourage klagt gegen Überwachungsgesetz in NRW",
+   "url": "https://www.heise.de/news/Ueberwachungsgesetz-Weitere-Beschwerde-gegen-NRW-Verfassungsschutzgesetz-11558246.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Ueberwachungsgesetz-Weitere-Beschwerde-gegen-NRW-Verfassungsschutzgesetz-11558246.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/3/7/6/shutterstock_1894318897-35b81b9089981f01.jpeg\" alt=\"Überwachungskamera am Fenster\"></a></p><p>Digitalcourage klagt gegen das Verfassungsschutzgesetz in NRW, das Zugriff auf private Überwachungskameras, KI-gestützte Datenanalyse und mehr erlaubt.</p>",
+   "date_published": "2026-12-14T08:03:18+00:00",
+   "authors": [
+    {
+     "name": "Marie-Claire Koch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7640f0866e",
+   "_first_seen": "2026-12-14T10:04:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7640f1147d": {
+   "title": "GTA-6-Start ließ viele Männer krank werden",
+   "url": "https://www.spiegel.de/netzwelt/games/gta-6-start-liess-viele-maenner-krank-werden-a-bc598ca8-e559-4c8c-a5cd-f4934841a18e#ref=rss",
+   "content_html": "Zum Start des Videospiels »Grand Theft Auto VI« haben sich viele Fans Urlaub genommen. Ein messbarer Ausschlag war allerdings auch bei den Krankschreibungen zu beobachten.",
+   "date_published": "2026-12-14T07:58:26+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/57821d1b-95c7-4391-9641-e056394cda28_w520_r2.08_fpx33.34_fpy50.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7640f1147d",
+   "_first_seen": "2026-12-14T10:04:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7640f2246a": {
+   "title": "Azure: Fehlerhafter Agent legt Microsofts Cloudspeicher lahm",
+   "url": "https://www.golem.de/news/azure-fehlerhafter-agent-legt-microsofts-cloudspeicher-lahm-2612-216327.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216327-613818-613816_rc.jpg\" width=\"416\" height=\"234\" alt=\"216327-613818-613816_rc.jpg\">Rund elf Stunden lang fielen Teile von Azure Storage aus. Auch VMs, Datenbanken und Key Vault waren betroffen. (<a href=\"https://www.golem.de/specials/azure/\">Azure</a>, <a href=\"https://www.golem.de/specials/microsoft/\">Microsoft</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216327&amp;page=1&amp;ts=1797233941\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-14T07:48:52+00:00",
+   "authors": [
+    {
+     "name": "Nils Matthiesen"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7640f2246a",
+   "_first_seen": "2026-12-14T10:04:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7640f33f77": {
+   "title": "Von 1.000 bis 5.000 Euro: Lohnt sich der Bau eines PCs zu Weihnachten 2026?",
+   "url": "https://www.golem.de/news/von-1-000-bis-5-000-euro-lohnt-sich-der-bau-eines-pcs-zu-weihnachten-2026-2612-216284.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216284-613632-613630_rc.jpg\" width=\"416\" height=\"234\" alt=\"216284-613632-613630_rc.jpg\">RAM, GPUs und SSDs werden teurer, CPUs dafür günstiger. Wir zeigen vier Konfigurationen und wie sich beim PC-Bau noch sparen lässt. Von Oliver Nickel (<a href=\"https://www.golem.de/specials/pc/\">PC</a>, <a href=\"https://www.golem.de/specials/cpu/\">Prozessor</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216284&amp;page=1&amp;ts=1797233221\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-14T07:38:51+00:00",
+   "authors": [
+    {
+     "name": "Oliver Nickel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7640f33f77",
+   "_first_seen": "2026-12-14T10:04:06+00:00"
   }
  }
 }
