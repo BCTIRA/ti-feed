@@ -1,105 +1,12 @@
 {
- "updated": "2026-12-15T12:37:23+00:00",
+ "updated": "2026-12-15T14:32:09+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-14T20:52:09+00:00",
-  "newest": "2026-12-15T12:36:45+00:00",
-  "new_items": 21
+  "oldest": "2026-12-15T07:57:52+00:00",
+  "newest": "2026-12-15T14:16:47+00:00",
+  "new_items": 39
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7642ffc96e": {
-   "title": "Space Grade Linux: Die Raumfahrt bekommt eine eigene Linux-Plattform",
-   "url": "https://www.golem.de/news/space-grade-linux-die-raumfahrt-bekommt-eine-eigene-linux-plattform-2612-216232.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216232-613340-613338_rc.jpg\" width=\"416\" height=\"234\" alt=\"216232-613340-613338_rc.jpg\">Eine von der Linux Foundation gepflegte Linux-Distribution soll Wissen zusammenbringen und die Entwicklung von Raumfahrzeugen vereinfachen. (<a href=\"https://www.golem.de/specials/linux-foundation/\">Linux Foundation</a>, <a href=\"https://www.golem.de/specials/computer/\">Computer</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216232&amp;page=1&amp;ts=1796906822\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-10T12:49:09+00:00",
-   "authors": [
-    {
-     "name": "Johannes Hiltscher"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642ffc96e",
-   "_first_seen": "2026-12-10T12:50:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642f841ef": {
-   "title": "Next stop – the famous Dutch town of Aptio Setup Utility",
-   "url": "https://www.theregister.com/offbeat/2026/12/10/next-stop-the-famous-dutch-town-of-aptio-setup-utility/5315280",
-   "content_html": "All aboard the BIOS bus, destination unknown. An eagle-eyed Register reader spotted today's bork-on-wheels at a bus station in the Netherlands. The bus is an RRReis unit, but its destination? Unless someone can deal with the BIOS screen the destination indicator has tripped into, who knows? The Aptio firmware is used by a wide variety of hardware vendors, meaning pinning down the borkage is tricky. Certainly having PC-style firmware responsible for showing destination information on a bus seems a little overkill, but hey – there was a time when PC hardware was inexpensive, so why not replace a time-consuming manual destination blind with something altogether more flexible? Until, of course, the bork fairy arrives and makes that destination sign next to useless, unless Boot and Exit are valid destinations in the Netherlands – there is, after all, a Borkeld in the province of Overijssel, a region served by RRReis. So maybe, just maybe, this is a legitimate destination. Whatever went wrong, passengers are getting boot options rather than bus stops. Our reader suggested: \"Might be an issue with the Universal Serial Bus…\" Boom and indeed tish. The challenge facing the operator is what to do in this situation. The last thing you want is the driver trying a Ctrl-Alt-Delete on the road, and it's not clear how much remote access engineers have to the hardware to persuade the signage to show something more helpful. There was a time before digital signage was slapped on buses. Readers of a certain age might remember destination blinds, where a roll of fabric or paper pasted on linen showed the bus route. Not particularly flexible in the face of route changes, but also not prone to quite the same sort of bork as is on display here. The likes of Travel On Paper will happily sell you a vintage bus blind, though seeing something from the 1970s or '80s described as \"vintage\" is enough to turn this writer to dust. A recent computer museum visit had much the same effect. Apparently, hardware we remember as new now belongs behind glass. Still, things move on. Where this particular bus is going remains a matter for the Boot menu. ®",
-   "date_published": "2026-12-10T12:45:55+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5315296&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642f841ef",
-   "_first_seen": "2026-12-10T12:50:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642f915c3": {
-   "title": "heise+ | Mac absichern: Richtiges Verhalten und wichtige Systemeinstellungen",
-   "url": "https://www.heise.de/hintergrund/Mac-absichern-Richtiges-Verhalten-und-wichtige-Systemeinstellungen-11550463.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Mac-absichern-Richtiges-Verhalten-und-wichtige-Systemeinstellungen-11550463.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/4/1/7/mi_0127_mac_os_absichern_shutterstock_2087805904_gabo_arts_shutterstock.com_digital-447a184bce2618bb.png\" alt=\"Sicherheit ist auch auf dem Mac ein wichtiges Thema\"></a></p><p>Gestohlene Passwörter, gekaperte Accounts, verschlüsselte Dateien: Angriffe auf Macs funktionieren oft nur, wenn Sie selbst dabei mitwirken. So wehren Sie sich.</p>",
-   "date_published": "2026-12-10T12:40:12+00:00",
-   "authors": [
-    {
-     "name": "Donald van de Weyer"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642f915c3",
-   "_first_seen": "2026-12-10T12:50:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642f915bd": {
-   "title": "Pistorius’ Bundeswehr: Zwischen Space-Ex und Kasernenreaktivierung",
-   "url": "https://www.heise.de/news/Pistorius-Bundeswehr-Zwischen-Space-Ex-und-Kasernenreaktivierung-11556114.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Pistorius-Bundeswehr-Zwischen-Space-Ex-und-Kasernenreaktivierung-11556114.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/2/9/6/shutterstock_2222506905-18d9da559d19e23e.jpeg\" alt=\"Beine und Stiefel von Personen bei einem Marsch\"></a></p><p>Das Verteidigungsministerium hat seine Pläne für den Umbau der Bundeswehr konkretisiert – neben neuen Kasernenstandorten steht vor allem Technologie im Fokus.</p>",
-   "date_published": "2026-12-10T12:40:12+00:00",
-   "authors": [
-    {
-     "name": "Falk Steiner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642f915bd",
-   "_first_seen": "2026-12-10T12:50:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642f915b2": {
-   "title": "Ivanti: Kritische Lücken in ITSM und VTM, Forscher sehen ersten Angriffsversuch",
-   "url": "https://www.heise.de/news/Sicherheitsupdates-Attacken-auf-Ivanti-ITSM-koennten-bevorstehen-11556066.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Sicherheitsupdates-Attacken-auf-Ivanti-ITSM-koennten-bevorstehen-11556066.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/2/7/2/shutterstock_1024271563-d9f1cec189b4a2b0.jpeg\" alt=\"Ein symbolischer Updatebalken füllt sich.\"></a></p><p>Ivanti, Anbieter von Software zur Verwaltung und Absicherung von IT-Geräten, hat in seinen Produkten mehrere Sicherheitslücken geschlossen.</p>",
-   "date_published": "2026-12-10T12:40:12+00:00",
-   "authors": [
-    {
-     "name": "Dennis Schirrmacher"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642f915b2",
-   "_first_seen": "2026-12-10T12:50:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642f91ee1": {
-   "title": "AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says",
-   "url": "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/",
-   "content_html": "<p>The outages follow several high-profile cyberattacks that appeared to involve artificial intelligence tools, which have grown dramatically in capability.</p> \n<p>The post <a href=\"https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/\">AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-10T12:39:57+00:00",
-   "authors": [
-    {
-     "name": "Associated Press"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642f91ee1",
-   "_first_seen": "2026-12-10T12:50:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642f94ba7": {
-   "title": "(g+) Smart Home: Mit einem Go-Programm die Belegung im Waschsalon prüfen",
-   "url": "https://www.golem.de/news/smart-home-mit-einem-go-programm-die-belegung-im-waschsalon-pruefen-2612-216221.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216221-613285-613283_rc.jpg\" width=\"416\" height=\"234\" alt=\"216221-613285-613283_rc.jpg\">Bevor er Wäsche wäscht, prüft unser Autor die Aktivität im Waschsalon anhand eines Go-Programms, das einen Tapo-Bewegungsmelder abfragt. Eine Anleitung von Michael Schilli (<a href=\"https://www.golem.de/specials/smarthome/\">Smart Home</a>, <a href=\"https://www.golem.de/specials/python/\">Python</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216221&amp;page=1&amp;ts=1796905801\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-10T12:38:42+00:00",
-   "authors": [
-    {
-     "name": "Michael Schilli"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642f94ba7",
-   "_first_seen": "2026-12-10T12:50:46+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e76410e38d2": {
    "title": "Fritzbox 7490: Noch ein Mini-Update für das alte Router-Topmodell",
    "url": "https://www.heise.de/news/Fritzbox-7490-Noch-ein-Mini-Update-fuer-das-alte-Router-Topmodell-11556315.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -176,343 +83,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76410f76f5",
-   "_first_seen": "2026-12-10T14:49:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641088737": {
-   "title": "Nestlé confirms data breach after two hacking groups claim responsibility",
-   "url": "https://therecord.media/nestle-data-breach-two-groups-claim-hack",
-   "content_html": "Two cybercrime groups claimed data breaches of food and beverage giant Nestlé. The Swiss company confirmed a data breach but did not offer more specifics.",
-   "date_published": "2026-12-10T14:32:07+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/nescafe_daniele_d_andreti_unsplash_1bb2fb654f.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641088737",
-   "_first_seen": "2026-12-10T14:49:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764108a0c0": {
-   "title": "Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV",
-   "url": "https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/05/Linux-vulnerability-malware.jpeg\" alt=\"Linux-vulnerability-malware.jpeg\"></p><p>The race condition flaw, tracked as CVE-2026-52910, could lead to arbitrary code execution with root privileges.</p> \n<p>The post <a href=\"https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/\">Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-10T14:31:25+00:00",
-   "authors": [
-    {
-     "name": "Ionut Arghire"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764108a0c0",
-   "_first_seen": "2026-12-10T14:49:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76410a23ad": {
-   "title": "Major Australian grocery chain takes down online platforms following cyber incident",
-   "url": "https://therecord.media/major-australian-grocery-chain-takes-down-online-platforms",
-   "content_html": "The company’s CEO said at a press conference that there is no timeframe for when systems will be restored.",
-   "date_published": "2026-12-10T14:21:20+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/Woolworths_Kilkenny_SA_2024_1_79cbfcae04.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76410a23ad",
-   "_first_seen": "2026-12-10T14:49:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76410b47c4": {
-   "title": "Nestlé confirms cyberattack impacting customer, partner data",
-   "url": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/10/nestle.jpg\" alt=\"nestle.jpg\"></p>Nestlé has confirmed that attackers breached its systems and accessed information belonging to employees, consumers, and business partners. [...]",
-   "date_published": "2026-12-10T14:13:32+00:00",
-   "authors": [
-    {
-     "name": "Bill Toulas"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76410b47c4",
-   "_first_seen": "2026-12-10T14:49:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642f43630": {
-   "title": "Anzeige: Schnelles Internet mit 1.000 MBit/s bei Deutsche Glasfaser für 9,99 Euro im Monat",
-   "url": "https://www.golem.de/news/anzeige-schnelles-internet-mit-1-000-mbit-s-bei-deutsche-glasfaser-fuer-9-99-euro-im-monat-2612-216235.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216235-613349-613347_rc.jpg\" width=\"416\" height=\"234\" alt=\"216235-613349-613347_rc.jpg\">Deutsche Glasfaser bietet einen speziellen Festtags-Deal: der DG giga mit 1.000 MBit/s kostet ein Jahr lang nur 9,99 Euro im Monat. (<a href=\"https://www.golem.de/specials/deutscheglasfaser/\">Deutsche Glasfaser</a>, <a href=\"https://www.golem.de/specials/glasfaser/\">Glasfaser</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216235&amp;page=1&amp;ts=1796911020\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-10T14:07:24+00:00",
-   "authors": [
-    {
-     "name": "Simon Krebs"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642f43630",
-   "_first_seen": "2026-12-10T14:49:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642f4f4b5": {
-   "title": "At Least 100,000 Were Compromised in Recent Hack of F.B.I., Lawmaker Says",
-   "url": "https://databreaches.net/2026/12/10/at-least-100000-were-compromised-in-recent-hack-of-f-b-i-lawmaker-says/",
-   "content_html": "Dustin Volz reports: A recent hack of the F.B.I. compromised personal data belonging to at least 100,000 people and extends far beyond current and former employees of the law-enforcement agency to include security clearance information about federal judges, congressional staff and White House officials, according to a senior Democratic lawmaker. Such a figure, disclosed in...",
-   "date_published": "2026-12-10T14:02:29+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642f4f4b5",
-   "_first_seen": "2026-12-10T14:49:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642f4f4b0": {
-   "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
-   "url": "https://databreaches.net/2026/12/10/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
-   "content_html": "Sergiu Gatlan reports: Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. Tracked as CVE-2026-142748, this security flaw was discovered by Searchlight Cyber’s Adam Kues in the ASP.NET Framework and Microsoft’s Internet Information Services (IIS) web server. NemesIIS stems from a chain...",
-   "date_published": "2026-12-10T14:02:29+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642f4f4b0",
-   "_first_seen": "2026-12-10T14:49:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642f4f4af": {
-   "title": "BC: Vernon clinic seeks answers after cyberattack halts Pacific Blue Cross payments",
-   "url": "https://databreaches.net/2026/12/10/bc-vernon-clinic-seeks-answers-after-cyberattack-halts-pacific-blue-cross-payments/",
-   "content_html": "Brendan Shykora reports that a previously reported incident affecting Pacific Blue Cross, British Columbia and Yukon’s largest health benefits provider, is continuing to impact patients and providers: A small Vernon counselling clinic is feeling the financial ripple effect of a Pacific Blue Cross service disruption that has been ongoing since the major health insurance provider suffered...",
-   "date_published": "2026-12-10T14:02:29+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642f4f4af",
-   "_first_seen": "2026-12-10T14:49:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642f5a185": {
-   "title": "KI-Rechenzentrum: Nscale stoppt Bauarbeiten für Anthropic",
-   "url": "https://www.heise.de/news/KI-Rechenzentrum-Nscale-stoppt-Bauarbeiten-fuer-Anthropic-11546147.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/KI-Rechenzentrum-Nscale-stoppt-Bauarbeiten-fuer-Anthropic-11546147.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/2/3/5/shutterstock_2188451289-aebd9297d56aa4dd.jpeg\" alt=\"Das Logo des Unternehmens Scale auf einem Smartphone vor einem Bildschirm\"></a></p><p>Wegen offener Finanzierung pausiert Nscale den Bau eines Großrechenzentrums in den USA. Erster Mieter wäre Anthropic.</p>",
-   "date_published": "2026-12-10T13:58:00+00:00",
-   "authors": [
-    {
-     "name": "Carolin Riethmüller"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642f5a185",
-   "_first_seen": "2026-12-10T14:49:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642f5a180": {
-   "title": "heise-Angebot: iX-Workshop: NIS-2-Anforderungen strukturiert und nachhaltig umsetzen",
-   "url": "https://www.heise.de/news/iX-Workshop-NIS-2-Richtlinie-im-Unternehmen-umsetzen-11546823.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/iX-Workshop-NIS-2-Richtlinie-im-Unternehmen-umsetzen-11546823.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/5/7/3/NIS-2-in-der-Praxis_ticker_1920x1080-d68258853a8f7b60.png\" alt=\"Ein Gruppe von Zahnrädern, zwei davon stilisiert als Sterne der EU-Flagge, einer in rot und einer in blau; links oben ein gelber Kreis mit weißer Schrift: &quot;iX Workshops&quot;\"></a></p><p>Erfahren Sie, welche NIS-2-Pflichten für Ihr Unternehmen gelten – und wie Sie passende Sicherheitsmaßnahmen für Ihre IT gezielt planen und umsetzen.</p>",
-   "date_published": "2026-12-10T13:58:00+00:00",
-   "authors": [
-    {
-     "name": "Ilona Krause"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642f5a180",
-   "_first_seen": "2026-12-10T14:49:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642f5a6f9": {
-   "title": "Energiepaket: So wird erneuerbare Energie künftig gefördert",
-   "url": "https://www.golem.de/news/energiepaket-so-wird-erneuerbare-energie-kuenftig-gefoerdert-2612-216234.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216234-613354-613352_rc.jpg\" width=\"416\" height=\"234\" alt=\"216234-613354-613352_rc.jpg\">Gegen den Widerstand von Wirtschaftsministerin Reiche beschließt der Bundestag eine Förderung von Solaranlagen. Doch die Einspeiseleistung wird gekappt. Ein Bericht von Friedhelm Greis (<a href=\"https://www.golem.de/specials/energiewende/\">Energiewende</a>, <a href=\"https://www.golem.de/specials/rechenzentrum/\">Rechenzentrum</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216234&amp;page=1&amp;ts=1796910901\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-10T13:57:51+00:00",
-   "authors": [
-    {
-     "name": "Friedhelm Greis"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642f5a6f9",
-   "_first_seen": "2026-12-10T14:49:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642f7cb25": {
-   "title": "Panmnesia taps One Stop Systems to offer relief from RAMpocalypse with network-attached memory",
-   "url": "https://www.theregister.com/systems/2026/12/10/panmnesia-taps-one-stop-systems-to-offer-relief-from-rampocalypse-with-network-attached-memory/5315726",
-   "content_html": "South Korean startup Panmnesia could offer enterprises and datacenter operators some relief from the RAMpocalypse by letting them pool DDR across dedicated memory appliances. The startup has tapped One Stop Systems (OSS) to build a switch tray that uses Compute Express Link (CXL), a memory semantic fabric that allows processors to talk to DDR memory over PCIe, among other things. Earlier implementations of CXL from the likes of Micron, Samsung, and Astera Labs included memory expansion modules that slotted directly into either an x8 or x16 PCIe interface and showed up like they were directly attached to a second CPU socket. Earlier this year, Meta disclosed how it was using a custom CXL ASIC to reuse old DDR4 from decommissioned systems in newer AMD Turin-based boxen to boost memory capacities from 768 GB to a terabyte. Beyond memory expanders, the technology has also enabled the rise of so-called memory godboxes. But without support for switch fabrics, taking advantage of them required a direct connection between the host and memory appliance, limiting the number of devices each appliance could serve. Panmnesia's PanSwitch, which was announced back in January, aims to address this exact problem, allowing memory to be pooled across entire datacenters – it's a bit like network-attached storage, but for memory. The PanSwitch operates much like any other PCIe switch one might use to build a bigger NVMe storage array or GPU server than the host CPU has lanes. The main difference is that, in addition to PCIe 6.4, its 256 lanes are also designed to operate over CXL 3.2. That's not a ton of lanes on its own – only about twice what you'd see on a typical Epyc or Xeon processor – but because it's a switch, additional capacity can be achieved simply by adding more ASICs. Having built the switch, Panmnesia now plans to bring a switch tray based on the tech to market with OSS' help, and the timing couldn't be better. As we wrote earlier this year, while CXL switch fabrics have been a part of the spec for years now, it's only in the last few months that major chipmakers have added support for the spec. AMD began shipping its first CXL 3.1-compatible Venice Epycs, which boast up to 256 cores, in the third quarter. Intel, meanwhile, is expected to follow next year with its similarly specced Diamond Rapids Xeons. By connecting these processors directly over a switch, like the one Panmnesia and OSS are now building, customers should be able to get away with speccing their systems with far less DRAM than they would have previously. Or, as Meta has shown, reduce their reliance on pricey DDR5 by recycling their aging DDR4. ®",
-   "date_published": "2026-12-10T13:43:17+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5259665&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642f7cb25",
-   "_first_seen": "2026-12-10T14:49:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642f0089f": {
-   "title": "Trotz OpenAI-Partnerschaft: Mattel entwickelt kein KI-Spielzeug für Kinder",
-   "url": "https://www.heise.de/news/Trotz-OpenAI-Partnerschaft-Mattel-entwickelt-kein-KI-Spielzeug-fuer-Kinder-11556226.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Trotz-OpenAI-Partnerschaft-Mattel-entwickelt-kein-KI-Spielzeug-fuer-Kinder-11556226.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/3/5/2/shutterstock_2679884749-452bf230f3372e06.jpeg\" alt=\"Spielzeugsteine mit den Buchstaben A und I auf weißem Hintergrund\"></a></p><p>Trotz der Partnerschaft mit OpenAI entwickelt Mattel kein KI-Spielzeug für Kinder. In den USA schränken Händler und Gesetzgeber den Verkauf ein.</p>",
-   "date_published": "2026-12-10T13:41:43+00:00",
-   "authors": [
-    {
-     "name": "Alexander Preczek"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642f0089f",
-   "_first_seen": "2026-12-10T14:49:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642f00f97": {
-   "title": "German police dismantle Chaos ransomware network, four arrested in Ukraine",
-   "url": "https://therecord.media/germany-ransomware-blacksuit-chaos",
-   "content_html": "Ukrainian cyber police arrested four suspected members of the notorious Chaos ransomware gang as part of an international operation that also saw German police take down the group's infrastructure.",
-   "date_published": "2026-12-10T13:41:30+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/padlock_1_abd8ec786c.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642f00f97",
-   "_first_seen": "2026-12-10T14:49:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642f00f8f": {
-   "title": "GCHQ’s recruitment problem is getting worse, watchdog figures show",
-   "url": "https://therecord.media/gchq-recruitment-problem-getting-worse",
-   "content_html": "The data marks the third consecutive year GCHQ has lowered its recruitment target due to challenges, according to previous Intelligence and Security Committee of Parliament reports.",
-   "date_published": "2026-12-10T13:41:30+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/GCHQ_at_Cheltenham_Gloucestershire_MOD_45154333_1_35865e73e4.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642f00f8f",
-   "_first_seen": "2026-12-10T14:49:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642f0940f": {
-   "title": "Anzeige: Powerbank mit 10.000 mAh, 45 W, Kabel zum Sparpreis bei Amazon",
-   "url": "https://www.golem.de/news/anzeige-powerbank-mit-10-000-mah-45-w-kabel-zum-sparpreis-bei-amazon-2612-216233.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216233-613344-613342_rc.jpg\" width=\"416\" height=\"234\" alt=\"216233-613344-613342_rc.jpg\">Eine beliebte Powerbank von Iniu mit 10.000 mAh, 45 W drei Anschlüssen und abnehmbarem USB-C-Kabel ist bei Amazon reduziert. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216233&amp;page=1&amp;ts=1796909282\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-10T13:37:54+00:00",
-   "authors": [
-    {
-     "name": "Antje Lüth"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642f0940f",
-   "_first_seen": "2026-12-10T14:49:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642f1894a": {
-   "title": "Nestle Confirms Hackers Accessed Employee and Consumer Data",
-   "url": "https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/12/Nestle.jpeg\" alt=\"Nestle.jpeg\"></p><p>The food and beverage giant is notifying affected individuals and authorities after confirming unauthorized access to company data.</p> \n<p>The post <a href=\"https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/\">Nestle Confirms Hackers Accessed Employee and Consumer Data</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-10T13:31:34+00:00",
-   "authors": [
-    {
-     "name": "Eduard Kovacs"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642f1894a",
-   "_first_seen": "2026-12-10T14:49:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642f19f61": {
-   "title": "Formulare statt langer Frage-Antwort-Runden: Google lässt KI-Agenten UIs bauen",
-   "url": "https://www.heise.de/news/Formulare-statt-langer-Frage-Antwort-Runden-Google-laesst-KI-Agenten-UIs-bauen-11555828.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Formulare-statt-langer-Frage-Antwort-Runden-Google-laesst-KI-Agenten-UIs-bauen-11555828.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/1/5/0/A2UI-e8945d4526f8a7de.png\" alt=\"Formulare statt langer Frage-Antwort-Runden: Google lässt KI-Agenten UIs bauen\"></a></p><p>Mit A2UI erstellen KI-Agenten interaktive Oberflächen im Chatverlauf. Das erspart das Abfragen aller nötigen Details in Textform.</p>",
-   "date_published": "2026-12-10T13:30:59+00:00",
-   "authors": [
-    {
-     "name": "Dr. Oliver Diedrich"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642f19f61",
-   "_first_seen": "2026-12-10T14:49:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642f2dee4": {
-   "title": "UK’s governing Labour Party hit by cyber incident",
-   "url": "https://therecord.media/uk-labour-party-cyberattack",
-   "content_html": "Britain’s governing Labour Party has taken its digital campaigning and membership tools offline following an unspecified cyber incident.",
-   "date_published": "2026-12-10T13:22:26+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/Andy_Burnham_12c52d38a6.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642f2dee4",
-   "_first_seen": "2026-12-10T14:49:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642f32b8f": {
-   "title": "Eclipse IDE 2026-12: Java 27, Record-Refactoring und besseres JUnit-Tooling",
-   "url": "https://www.heise.de/news/Eclipse-IDE-2026-12-Java-27-Record-Refactoring-und-besseres-JUnit-Tooling-11556024.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Eclipse-IDE-2026-12-Java-27-Record-Refactoring-und-besseres-JUnit-Tooling-11556024.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/2/5/1/Eclipse_2026-12_splash_screen-1051e0553426f932.png\" alt=\"Schriftzug eclipse 2026-12 vor einer Berglandschaft mit Sonnenfinsternis\"></a></p><p>Das Release der Open-Source-IDE bringt neue Java-Codehelfer, Verbesserungen beim Testen mit JUnit sowie beim Arbeiten mit Git-Submodulen und XML-Dateien.</p>",
-   "date_published": "2026-12-10T13:20:22+00:00",
-   "authors": [
-    {
-     "name": "Holger Voormann"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642f32b8f",
-   "_first_seen": "2026-12-10T14:49:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642f32b8e": {
-   "title": "Was WordPress 7.2 für Nutzer und Entwickler Neues bietet",
-   "url": "https://www.heise.de/news/WordPress-7-2-Neues-Theme-Ipsum-und-Zufalls-Endpunkt-fuer-Blogs-11556156.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/WordPress-7-2-Neues-Theme-Ipsum-und-Zufalls-Endpunkt-fuer-Blogs-11556156.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/3/1/7/Default-scaled-f08d7571c9fe02f6.png\" alt=\"Ein schwarz-weißer, geschwungener und runder Gegenstand.\"></a></p><p>WordPress 7.2 führt einen Zufalls-Endpunkt, das Theme Ipsum und zahlreiche Verbesserungen für Editor und Entwickler ein.</p>",
-   "date_published": "2026-12-10T13:20:22+00:00",
-   "authors": [
-    {
-     "name": "Malte Kirchner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642f32b8e",
-   "_first_seen": "2026-12-10T14:49:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642fc86d2": {
-   "title": "heise-Angebot: iX-Workshop: NIS-2-Richtlinie im Unternehmen umsetzen",
-   "url": "https://www.heise.de/news/iX-Workshop-NIS-2-Richtlinie-im-Unternehmen-umsetzen-11546823.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/iX-Workshop-NIS-2-Richtlinie-im-Unternehmen-umsetzen-11546823.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/5/7/3/NIS-2-in-der-Praxis_ticker_1920x1080-d68258853a8f7b60.png\" alt=\"Ein Gruppe von Zahnrädern, zwei davon stilisiert als Sterne der EU-Flagge, einer in rot und einer in blau; links oben ein gelber Kreis mit weißer Schrift: &quot;iX Workshops&quot;\"></a></p><p>Erfahren Sie, welche NIS-2-Pflichten für Ihr Unternehmen gelten – und wie Sie passende Sicherheitsmaßnahmen für Ihre IT gezielt planen und umsetzen.</p>",
-   "date_published": "2026-12-10T13:11:15+00:00",
-   "authors": [
-    {
-     "name": "Ilona Krause"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642fc86d2",
-   "_first_seen": "2026-12-10T14:49:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642fc86cb": {
-   "title": "Asteroidensonde Hera auf viereckiger Umlaufbahn und jetzt allein abgebogen",
-   "url": "https://www.heise.de/news/Asteroidensonde-Hera-auf-viereckiger-Umlaufbahn-und-jetzt-allein-abgebogen-11555726.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Asteroidensonde-Hera-auf-viereckiger-Umlaufbahn-und-jetzt-allein-abgebogen-11555726.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/0/9/8/Hera_approaches_Dimorphos.77c74c91-97033443f898e4b4.jpeg\" alt=\"Eine Raumsonde fliegt im Weltall über der Oberfläche eines Asteroiden\"></a></p><p>Hera umrundet ihre Asteroiden Didymos und Dimorphos aktuell auf einer viereckigen Bahn. Dabei ist sie nun erstmals ganz selbstständig um 90 Grad abgebogen.</p>",
-   "date_published": "2026-12-10T13:11:15+00:00",
-   "authors": [
-    {
-     "name": "Martin Holland"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642fc86cb",
-   "_first_seen": "2026-12-10T14:49:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642fe26ab": {
-   "title": "WordPress 7.2: Neues Theme Ipsum und Zufalls-Endpunkt für Blogs",
-   "url": "https://www.heise.de/news/WordPress-7-2-Neues-Theme-Ipsum-und-Zufalls-Endpunkt-fuer-Blogs-11556156.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/WordPress-7-2-Neues-Theme-Ipsum-und-Zufalls-Endpunkt-fuer-Blogs-11556156.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/3/1/7/Default-scaled-f08d7571c9fe02f6.png\" alt=\"Ein schwarz-weißer, geschwungener und runder Gegenstand.\"></a></p><p>WordPress 7.2 führt einen Zufalls-Endpunkt, das Theme Ipsum und zahlreiche Verbesserungen für Editor und Entwickler ein.</p>",
-   "date_published": "2026-12-10T13:00:30+00:00",
-   "authors": [
-    {
-     "name": "Malte Kirchner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642fe26ab",
-   "_first_seen": "2026-12-10T14:49:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642fe26a2": {
-   "title": "Ab 2027: Deutsche Bahn testet Satelliteninternet per Starlink in ICE-Zügen",
-   "url": "https://www.heise.de/news/Ab-2027-Deutsche-Bahn-testet-Satelliteninternet-per-Starlink-in-ICE-Zuegen-11556096.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Ab-2027-Deutsche-Bahn-testet-Satelliteninternet-per-Starlink-in-ICE-Zuegen-11556096.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/2/8/7/shutterstock_1814136104-7cd27a66390efb80.jpeg\" alt=\"Ein ICE-Zug steht an einem Bahnsteig in einer Bahnhofshalle\"></a></p><p>Die Deutsche Bahn will besseres Internet in ihren Fernzügen anbieten. Ab 2027 testet der Konzern dafür Satelliteninternet ergänzend zum Mobilfunk.</p>",
-   "date_published": "2026-12-10T13:00:30+00:00",
-   "authors": [
-    {
-     "name": "Andreas Floemer"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642fe26a2",
    "_first_seen": "2026-12-10T14:49:44+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e76411ff423": {
@@ -9309,6 +8879,535 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7647b571eb",
    "_first_seen": "2026-12-15T12:37:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647d2a554": {
+   "title": "Ukraine busts call center networks that used deepfakes, dating scams to steal money",
+   "url": "https://therecord.media/ukraine-sbu-operation-against-scam-centers",
+   "content_html": "Dozens of people were detained in Ukraine in an operation against two networks of fraudulent scam centers, as part of a wider effort that also includes accusations of corruption against public officials.",
+   "date_published": "2026-12-15T14:16:47+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/sbu_scam_center_crackdown_2026_61958573d9.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647d2a554",
+   "_first_seen": "2026-12-15T14:32:09+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647d34dbc": {
+   "title": "IT impersonators hack Austin Health and other key Victorian health services",
+   "url": "https://databreaches.net/2026/12/15/it-impersonators-hack-austin-health-and-other-key-victorian-health-services/",
+   "content_html": "Alexander Darling reports: Hackers have gained unauthorised access to the systems of Melbourne’s Austin Health, after impersonating IT staff and convincing employees to provide access. A Department of Health source not authorised to speak publicly on the matter confirmed to The Age that this technique – known as “social engineering” – has been used in...",
+   "date_published": "2026-12-15T14:12:19+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647d34dbc",
+   "_first_seen": "2026-12-15T14:32:09+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647d34db0": {
+   "title": "Suspected cyber incident disrupts Bothwell patient portal in Missouri",
+   "url": "https://databreaches.net/2026/12/15/suspected-cyber-incident-disrupts-bothwell-patient-portal-in-missouri/",
+   "content_html": "DysruptionHub reports: Bothwell Regional Health Center took its patient portal offline in Sedalia, Missouri, while investigating a possible cyber threat, cutting off online access to test results and other medical records. The hospital said in a Dec. 12 social media post that it had taken computer systems offline and was working with investigators, KMZU reported....",
+   "date_published": "2026-12-15T14:12:19+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647d34db0",
+   "_first_seen": "2026-12-15T14:32:09+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647d34dac": {
+   "title": "Insurance giants MetLife and Mutual of Omaha reveal breaches",
+   "url": "https://databreaches.net/2026/12/15/insurance-giants-metlife-and-mutual-of-omaha-reveal-breaches/",
+   "content_html": "CNA reports: MetLife said on Tuesday a data breach last month exposed certain information within its US group benefits portals, making it the latest in a string of cyberattacks on life insurers in recent weeks. The financial services industry has witnessed a surge in cyber incidents over the past few months ​as AI tools allow...",
+   "date_published": "2026-12-15T14:12:19+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647d34dac",
+   "_first_seen": "2026-12-15T14:32:09+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647d34da9": {
+   "title": "Cyberattack on Spanish payment platform may have exposed data from 500,000 bank cards",
+   "url": "https://databreaches.net/2026/12/15/cyberattack-on-spanish-payment-platform-may-have-exposed-data-from-500000-bank-cards/",
+   "content_html": "Alyssa McMurtry reports: A cyberattack on Spanish payment platform Redsys during Cyber Monday may have exposed the financial details of around 500,000 bank cards, Spanish media reported late Monday. The company, owned by Spanish financial institutions, confirmed on the US social media platform X that it had detected and neutralized an incident affecting a small...",
+   "date_published": "2026-12-15T14:12:19+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647d34da9",
+   "_first_seen": "2026-12-15T14:32:09+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647d34da7": {
+   "title": "Nine state Affordable Care Act marketplaces went down amid possible cyberattack",
+   "url": "https://databreaches.net/2026/12/15/nine-state-affordable-care-act-marketplaces-went-down-amid-possible-cyberattack/",
+   "content_html": "Elizabeth Casolo reports: Nine state ACA marketplaces went dark starting the evening of Dec. 10 amid a possible cyberattack on technology vendor Vimo, according to a Dec. 11 report from The Wall Street Journal. State-run exchanges were unavailable in Pennsylvania, Georgia, Nevada, Virginia, Oregon, Illinois, Minnesota, New Jersey and New Mexico. The outage came in...",
+   "date_published": "2026-12-15T14:12:19+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647d34da7",
+   "_first_seen": "2026-12-15T14:32:09+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647d34da6": {
+   "title": "U.S. v. Amazon.com, Inc.: Stipulated Order For Permanent Injunction, Civil Penalty Judgment, and Other Relief",
+   "url": "https://databreaches.net/2026/12/15/u-s-v-amazon-com-inc-stipulated-order-for-permanent-injunction-civil-penalty-judgment-and-other-relief/",
+   "content_html": "The Federal Trade Commission took enforcement action against Amazon regarding its response to requests from identity theft victims. The stipulated order provides the background, what Amazon must do going forward, and imposes a monetary penalty on Amazon. From the stipulated order: The Complaint charges that Defendant participated in acts or practices in violation of Section...",
+   "date_published": "2026-12-15T14:12:19+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647d34da6",
+   "_first_seen": "2026-12-15T14:32:09+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647d37b23": {
+   "title": "Star Trek: HBO sucht offenbar Autoren für neue Star-Trek-Serie",
+   "url": "https://www.golem.de/news/star-trek-hbo-sucht-offenbar-autoren-fuer-neue-star-trek-serie-2612-216406.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216406-614181-614179_rc.jpg\" width=\"416\" height=\"234\" alt=\"216406-614181-614179_rc.jpg\">Es wird einen neuen Anlauf für eine Star-Trek-Serie geben: HBO sucht nach Autoren. Alex Kurtzman hingegen hat CBS verlassen. (<a href=\"https://www.golem.de/specials/star-trek/\">Star Trek</a>, <a href=\"https://www.golem.de/specials/streaming/\">Streaming</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216406&amp;page=1&amp;ts=1797343262\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-15T14:11:01+00:00",
+   "authors": [
+    {
+     "name": "Tobias Költzsch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647d37b23",
+   "_first_seen": "2026-12-15T14:32:09+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647d39bdc": {
+   "title": "Backblaze says AI hard disk shortage limits its choice of drives",
+   "url": "https://www.theregister.com/storage/2026/12/15/backblaze-says-ai-hard-disk-shortage-limits-its-choice-of-drives/5316684",
+   "content_html": "Backblaze says hyperscaler demand for smaller capacity hard drives is pushing it toward larger models, with units of 20 TB or more accounting for 96 percent of its third-quarter deployments. In its Drive Stats report for Q3 2026, the California-based cloud storage firm analyzed the performance of the 369,682 drives under its management, saying it continues to expand its fleet without adding any new drive models, due to availability constraints. Western Digital and Seagate have both indicated their 2026 production is sold out, and hard drive prices have risen sharply since late 2025. In fact, the pair had already flogged all of their manufacturing output for this year back in February, as The Register reported at the time. Hyperscale operators are the largest customers for traditional rotating hard drives, as these provide high storage capacity at lower cost per gigabyte than flash SSDs. But AI demand doesn't automatically mean demand for bigger drives, Backblaze says. Many AI workloads involve large numbers of small files, and for these, how fast a system can fetch the data matters more than raw capacity. We assumed that this would be handled by a flash storage layer acting as a cache for a bank of hard drives, but the industry is still working out where that balance lands, according to Backblaze. It says that flash is scarce because of the memory crisis, so hard drives remain the affordable layer for bulk storage, citing one industry index that found 30 TB of SSD capacity cost more than 20 times as much as the same capacity in hard drives. So right now, hyperscalers still prize 14-16 TB drives for workloads where I/O performance per terabyte matters more than capacity per drive, even as manufacturers ship 40 TB drives and plan 100 TB drives by the end of the decade, it says. The result is that the firm has qualified no new drive models for two straight quarters because the available models have already passed its qualification process. This has advantages and disadvantages for the cloud and backup storage operator. Higher capacities mean more terabytes per square foot and better power efficiency, which is good when datacenter leases are priced by the megawatt. On the downside, Backblaze says that rebuilds take longer on larger drives, and they need more parity to keep data durable, so it moves from a 17+3 data-to-parity scheme on smaller drives to 15+5 on its largest capacities. I/O performance per terabyte can also be lower (hence the hyperscale preference for smaller drives) unless the software layer is able to compensate. When it comes to the actual drive stats, the firm says its fleet's annualized failure rate (AFR) for Q3 fell to 1.30 percent after hitting a temporary high of 1.73 percent in Q2. Backblaze says it is too early to tell how larger drives will hold up. While its 20 TB and above units showed an AFR of 0.94 percent, close to that of 14-18 TB drives and well below the figure of 2.70 percent for drives of 12 TB and smaller, they have only been in service for an average of about 15 months. The smaller drives average 82 months, and failure rates change as drives age. The firm says some of its drive models are still posting respectable failure rates after eight years in service, and long-term, model-by-model data like this helps it decide how long to keep its hardware running. Backblaze publishes the data for free on its Hard Drive Test Data page. Users must credit the company and cannot resell the raw data, although commercial derivative works are permitted. ®",
+   "date_published": "2026-12-15T14:10:09+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=225298&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647d39bdc",
+   "_first_seen": "2026-12-15T14:32:09+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647dc2de0": {
+   "title": "heise+ | Green KI in der Praxis: Durch Ressourcenmessung zu nachhaltiger Modellauswahl",
+   "url": "https://www.heise.de/hintergrund/Green-KI-in-der-Praxis-Durch-Ressourcenmessung-zu-nachhaltiger-Modellauswahl-11552909.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Green-KI-in-der-Praxis-Durch-Ressourcenmessung-zu-nachhaltiger-Modellauswahl-11552909.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/6/6/5/docx-bild-1-94ef960753b92611.png\" alt=\"Zwei Roboter sitzen vor Fabrikgebäuden mit rauchenden Schornsteinen.\"></a></p><p>Wie lassen sich Nachhaltigkeit und generative KI vereinen? Eine neue Case Study zeigt, wie Modellgröße und -typ den Energieverbrauch im Betrieb beeinflussen.</p>",
+   "date_published": "2026-12-15T14:06:15+00:00",
+   "authors": [
+    {
+     "name": "Kollin Freise"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647dc2de0",
+   "_first_seen": "2026-12-15T14:32:09+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647dc2dda": {
+   "title": "THG-Quote steigt auf 17,5 Prozent: ADAC erwartet keinen THG-Aufschlag",
+   "url": "https://www.heise.de/news/ADAC-sieht-keine-Anzeichen-fuer-THG-Aufschlaege-an-der-Zapfsaeule-11561389.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/ADAC-sieht-keine-Anzeichen-fuer-THG-Aufschlaege-an-der-Zapfsaeule-11561389.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/9/4/6/zwischenablage-20261215-121744_ausschnitt-d1a168e72dad27ae.png\" alt=\"Elektroauto zu Hause laden\"></a></p><p>Die THG-Quote steigt 2027 kräftig, Branchenvertreter warnen vor teurerem Sprit. Der ADAC hält das für unbegründet, ohne konkrete Marktdaten zu nennen.</p>",
+   "date_published": "2026-12-15T14:06:15+00:00",
+   "authors": [
+    {
+     "name": "Florian Pillau"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647dc2dda",
+   "_first_seen": "2026-12-15T14:32:09+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647df91da": {
+   "title": "Square Enix: Final Fantasy 7 Revelation verlangt 250 GByte SSD-Speicher",
+   "url": "https://www.golem.de/news/square-enix-final-fantasy-7-revelation-verlangt-250-gbyte-ssd-speicher-2612-216403.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216403-614163-614161_rc.jpg\" width=\"416\" height=\"234\" alt=\"216403-614163-614161_rc.jpg\">Mehr als GTA 6 auf Konsolen: Square Enix verlangt für sein nächstes Rollenspiel ungewöhnlich viel Speicherplatz. (<a href=\"https://www.golem.de/specials/final-fantasy/\">Final Fantasy</a>, <a href=\"https://www.golem.de/specials/rollenspiel/\">Rollenspiel</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216403&amp;page=1&amp;ts=1797342061\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-15T13:42:03+00:00",
+   "authors": [
+    {
+     "name": "Peter Steinlechner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647df91da",
+   "_first_seen": "2026-12-15T14:32:09+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647dfda89": {
+   "title": "Digital Health: Digitalministerium will „Gesundheits-KI Made in Germany“",
+   "url": "https://www.heise.de/news/Digital-Health-Digitalministerium-will-Gesundheits-KI-Made-in-Germany-11561437.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Digital-Health-Digitalministerium-will-Gesundheits-KI-Made-in-Germany-11561437.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/9/7/0/IMG_3139-7b0c3ff2502afc1c.jpeg\" alt=\"Robert Heinrich vom Digitalministerium auf dem Digital Health Symposium der TMF\"></a></p><p>Robert Heinrich vom Digitalministerium sieht große Chancen für Gesundheits-KI. Er fordert besser nutzbare Daten und mehr Rechenleistung.</p>",
+   "date_published": "2026-12-15T13:40:12+00:00",
+   "authors": [
+    {
+     "name": "Marie-Claire Koch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647dfda89",
+   "_first_seen": "2026-12-15T14:32:09+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647dfda7d": {
+   "title": "Radlader fährt auf zwei Reifen: Wie KI einem Baufahrzeug Tricks beibringt",
+   "url": "https://www.heise.de/news/Radlader-faehrt-auf-zwei-Reifen-Wie-KI-einem-Baufahrzeug-Tricks-beibringt-11561644.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Radlader-faehrt-auf-zwei-Reifen-Wie-KI-einem-Baufahrzeug-Tricks-beibringt-11561644.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/0/7/4/Radlader-Tricks-KI-Lorentz_et_al_-_Science_Robotics-DOI-10.1126_scirobotics.aef089-0a2b8599f4c10da1.png\" alt=\"Ein in der Mitte geteiltes Bild: Auf beiden Bildhälften sind Radlader zu sehen, die auf ihren zwei Vorderrädern stehen. Die Bilder unterscheiden sich in der Positionierung der Fahrzeuge.\"></a></p><p>Forscher der ETH Zürich haben einem Radlader beigebracht, selbstständig auf zwei Rädern zu fahren. Das war mithilfe von Reinforcement Learning möglich.</p>",
+   "date_published": "2026-12-15T13:40:12+00:00",
+   "authors": [
+    {
+     "name": "Eike Kühl"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647dfda7d",
+   "_first_seen": "2026-12-15T14:32:09+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647dfda75": {
+   "title": "ADAC sieht keine Anzeichen für THG-Aufschläge an der Zapfsäule",
+   "url": "https://www.heise.de/news/ADAC-sieht-keine-Anzeichen-fuer-THG-Aufschlaege-an-der-Zapfsaeule-11561389.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/ADAC-sieht-keine-Anzeichen-fuer-THG-Aufschlaege-an-der-Zapfsaeule-11561389.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/9/4/6/zwischenablage-20261215-121744_ausschnitt-d1a168e72dad27ae.png\" alt=\"Elektroauto zu Hause laden\"></a></p><p>Die THG-Quote steigt 2027 kräftig, Branchenvertreter warnen vor teurerem Sprit. Der ADAC hält das für unbegründet, ohne konkrete Marktdaten zu nennen.</p>",
+   "date_published": "2026-12-15T13:40:12+00:00",
+   "authors": [
+    {
+     "name": "Florian Pillau"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647dfda75",
+   "_first_seen": "2026-12-15T14:32:09+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647dfda6e": {
+   "title": "Thunderbird für Android: So sieht der neue Kalender aus",
+   "url": "https://www.heise.de/news/Thunderbird-fuer-Android-So-sieht-der-neue-Kalender-aus-11561628.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Thunderbird-fuer-Android-So-sieht-der-neue-Kalender-aus-11561628.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/0/6/6/thunderbird_kalender-065f2ac204261e43.png\" alt=\"Drei Smartphones mit Kalender-App auf dem Bildschirm.\"></a></p><p>Der Entwurf für Thunderbirds Android-Kalender ist fast fertig. Im Hochformat soll er wahlweise einen Tag, drei Tage oder eine Terminliste zeigen.</p>",
+   "date_published": "2026-12-15T13:40:12+00:00",
+   "authors": [
+    {
+     "name": "Moritz Förster"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647dfda6e",
+   "_first_seen": "2026-12-15T14:32:09+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647d85174": {
+   "title": "Anzeige: Winter-Deal bei Vodafone CallYa - Noch mehr Datenvolumen und Extra-Bonus sichern",
+   "url": "https://www.golem.de/news/anzeige-winter-deal-bei-vodafone-callya-noch-mehr-datenvolumen-und-extra-bonus-sichern-2612-216400.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216400-614175-614173_rc.jpg\" width=\"416\" height=\"234\" alt=\"216400-614175-614173_rc.jpg\">Für kurze Zeit wertet Vodafone seine Prepaid-Tarife auf. Die verschiedenen Optionen erhalten alle 15 GByte Datenvolumen extra, zudem winkt ein Bonus. (<a href=\"https://www.golem.de/specials/vodafone/\">Vodafone</a>, <a href=\"https://www.golem.de/specials/mobilfunktarif/\">Mobilfunktarif</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216400&amp;page=1&amp;ts=1797341461\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-15T13:36:56+00:00",
+   "authors": [
+    {
+     "name": "Simon Krebs"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647d85174",
+   "_first_seen": "2026-12-15T14:32:09+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647d8d4d8": {
+   "title": "Brit competition cops order Meta to let rival AI agents back into WhatsApp",
+   "url": "https://www.theregister.com/applications/2026/12/15/brit-competition-cops-order-meta-to-let-rival-ai-agents-back-into-whatsapp/5316672",
+   "content_html": "Britain's competition watchdog has ordered Meta to stop blocking rival AI agents from WhatsApp immediately and amend its terms within five working days amid concerns it is favoring its own AI offerings. The Competition and Markets Authority (CMA) imposed interim measures on Monday, less than a week after launching an investigation into whether Meta is abusing its dominant market position in breach of UK competition law. At the heart of the probe is Muse, Meta's AI agent, which the company launched in the UK last month. While Meta was busy putting its new agent in front of millions of British WhatsApp users, it was also taking steps to turf competing services off the messaging platform, according to the CMA. \"We have acted swiftly given Meta's imminent threat to remove rival AI agents from WhatsApp,\" said CMA chief executive Sarah Cardell. The regulator is particularly concerned about the timing of Meta's restrictions, given that many AI agents are only just coming to market and their developers are vying for users. Under the legally binding directions, Meta must rewrite its WhatsApp Business Platform terms to allow third-party AI assistants and agents to send messages to users with UK (+44) phone numbers. It must stop enforcing the restrictions in the meantime. Nor can Zuck and co simply hike the cost of doing business on WhatsApp to make it prohibitively expensive for competing AI outfits. The CMA has ordered Meta to give AI providers terms, including pricing, at least as favorable as those offered to other businesses on December 8. AI providers that previously had to bid farewell to their British WhatsApp users must also be allowed to message them to let them know they're back. Meta has 15 working days to tell the CMA what it has done to comply. Failure to comply with the directions without reasonable excuse could land the company with a fine of up to 5 percent of its worldwide turnover, daily penalties of up to 5 percent of its daily worldwide turnover, or both. The Register has asked Meta whether it intends to comply with the CMA's orders. It's not the first time competition cops have taken issue with Meta's apparent desire to keep WhatsApp's sizeable user base to itself when it comes to AI. The European Commission opened an antitrust investigation in December last year after changes to WhatsApp's business API terms prompted both OpenAI and Microsoft to pull their respective chatbots from the platform. OpenAI said at the time that more than 50 million people had used ChatGPT through WhatsApp. Brussels escalated its probe in February, accusing Meta of abusing its market dominance in a preliminary finding, and has since imposed interim measures of its own. The CMA has yet to establish whether Meta has broken UK competition law. Its orders are designed to prevent damage to the fledgling AI agent market while the watchdog makes up its mind. ®",
+   "date_published": "2026-12-15T13:33:29+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=254388&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647d8d4d8",
+   "_first_seen": "2026-12-15T14:32:09+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647d8d64e": {
+   "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores",
+   "url": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
+   "content_html": "<p>The breach drew attention throughout Australia and in neighboring New Zealand because it threatened something basic: food on supermarket shelves.</p> \n<p>The post <a href=\"https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/\">Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-15T13:33:26+00:00",
+   "authors": [
+    {
+     "name": "Associated Press"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647d8d64e",
+   "_first_seen": "2026-12-15T14:32:09+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647d8d645": {
+   "title": "EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks",
+   "url": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2025/03/sanctions.jpeg\" alt=\"sanctions.jpeg\"></p><p>The Union sanctioned three individuals and a cyber unit within Iran’s IRGC for cyberattacks carried out on EU territory.</p> \n<p>The post <a href=\"https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/\">EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-15T13:33:26+00:00",
+   "authors": [
+    {
+     "name": "Ionut Arghire"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647d8d645",
+   "_first_seen": "2026-12-15T14:32:09+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647d9634f": {
+   "title": "Mercedes-AMG GLC 53 4MATIC elektrisch vorgestellt: Das Wettrüsten geht weiter",
+   "url": "https://www.heise.de/news/Mercedes-AMG-GLC-53-4MATIC-elektrisch-vorgestellt-Das-Wettruesten-geht-weiter-11561177.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Mercedes-AMG-GLC-53-4MATIC-elektrisch-vorgestellt-Das-Wettruesten-geht-weiter-11561177.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/8/4/0/01-cf17bf069183aac5.jpeg\" alt=\"Ein SUV steht auf einer asphaltierten Fläche vor einer Waldkulisse.\"></a></p><p>Mercedes stattet den derzeit sehr erfolgreichen elektrischen GLC nun mit bis zu 500 kW Antriebsleistung aus. Damit ist er kaum langsamer als die Limousinen.</p>",
+   "date_published": "2026-12-15T13:29:35+00:00",
+   "authors": [
+    {
+     "name": "Martin Franz"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647d9634f",
+   "_first_seen": "2026-12-15T14:32:09+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647d9c070": {
+   "title": "Klimaschutz: Europaparlament weicht Verbrenner-Aus auf",
+   "url": "https://www.golem.de/news/klimaschutz-europaparlament-weicht-verbrenner-aus-auf-2612-216404.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216404-614167-614165_rc.jpg\" width=\"416\" height=\"234\" alt=\"216404-614167-614165_rc.jpg\">Die Europaabgeordneten wollen nach 2035 noch neue Verbrenner in der EU zulassen. Unklar ist die Herkunft der klimaneutralen Kraftstoffe. Von Friedhelm Greis (<a href=\"https://www.golem.de/specials/elektroauto/\">Elektroauto</a>, <a href=\"https://www.golem.de/specials/auto/\">Auto</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216404&amp;page=1&amp;ts=1797341102\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-15T13:26:53+00:00",
+   "authors": [
+    {
+     "name": "Friedhelm Greis"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647d9c070",
+   "_first_seen": "2026-12-15T14:32:09+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647da91da": {
+   "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+   "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+   "content_html": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the first alert. Did someone grant an attacker access to a corporate account? Did the loader launch another payload? \n \nANY.RUN’s 2026 Threat",
+   "date_published": "2026-12-15T13:21:06+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDFqNC9Kdl3QdJ3v8gLFVxv9OKWRMFMqyrHuogsQ2r5QfsyalSu3QncWBPVoJDC9KZ4pFJ10KtSl99sfHkMHRIKVt0BjGbWMijAB69yox0RKzGiBEf6QQOcOQoIBEFk1fXdjOiT1EckBXuP9P7YU8qLk4yG1ovAR1uv7lLS1ycI4svNTjUKy1zo0Slhus/s1600/anyrun-cover.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647da91da",
+   "_first_seen": "2026-12-15T14:32:09+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647da91bb": {
+   "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+   "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+   "content_html": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. \n \nThe vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication controls and access restricted resources on the appliance. \n \nSuccessful exploitation of the flaw",
+   "date_published": "2026-12-15T13:21:06+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhIkQ_05yHpWh5q61W-FsDFPB-Zk9uZzLz0EV8uSCAHygUdsdcNq0N9XYh0Ub9gg-ogcR-G5OdHKmf2Hm1HCsq7zSUS4ELZXwnpEep_i2qBfnrk0s_AC0DdYHjLlxab3bYSz34gtKHM0gWB53vPj_KJ6cx2QP6vhD5-mweSHlB5bWycb8m8622bQsa2Ns1d/s1600/citrix-ai-agents.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647da91bb",
+   "_first_seen": "2026-12-15T14:32:09+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647dac3d4": {
+   "title": "EU-Parlament stimmt für Lockerung des „Verbrenner-Aus“",
+   "url": "https://www.heise.de/news/EU-Parlament-stimmt-fuer-Lockerung-des-Verbrenner-Aus-11561560.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/EU-Parlament-stimmt-fuer-Lockerung-des-Verbrenner-Aus-11561560.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/0/3/2/VW_Motor-a55bc126722b0d83.jpeg\" alt=\"Blick in den Motorraum eines Autos\"></a></p><p>Wie viele Autos mit Verbrennungsmotor dürfen künftig noch neu zugelassen werden? Deutlich mehr als bislang vorgesehen, wenn es nach den Abgeordneten geht.</p>",
+   "date_published": "2026-12-15T13:19:44+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647dac3d4",
+   "_first_seen": "2026-12-15T14:32:09+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647db306c": {
+   "title": "TAD: Teslas Fahrassistent bekommt EU-Typengenehmigung",
+   "url": "https://www.golem.de/news/tad-teslas-fahrassistent-bekommt-eu-typengenehmigung-2612-216401.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216401-614155-614153_rc.jpg\" width=\"416\" height=\"234\" alt=\"216401-614155-614153_rc.jpg\">Teslas Fahrassistenzsystem hat eine EU-Typengenehmigung erhalten - ein Schritt zur EU-weiten Zulassung. (<a href=\"https://www.golem.de/specials/tesla/\">Tesla</a>, <a href=\"https://www.golem.de/specials/elektroauto/\">Elektroauto</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216401&amp;page=1&amp;ts=1797340261\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-15T13:16:40+00:00",
+   "authors": [
+    {
+     "name": "Tobias Költzsch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647db306c",
+   "_first_seen": "2026-12-15T14:32:09+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647c42be6": {
+   "title": "heise-Angebot: iX-Workshop: Mit Keycloak zum sicheren Identity- und Access-Management",
+   "url": "https://www.heise.de/news/iX-Workshop-Mit-Keycloak-zum-sicheren-Identity-und-Access-Management-11548501.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/iX-Workshop-Mit-Keycloak-zum-sicheren-Identity-und-Access-Management-11548501.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/4/2/1/ws-keycloak-masterclass-89e3cdbf4cc985ee.jpeg\" alt=\"iX-Workshop: SSO und IAM mit Keycloak\"></a></p><p>SSO und Multifaktor-Authentifizierung – mehr Sicherheit und einfache Zugangsverwaltung mit dem OpenID-Connect-Provider Keycloak.</p>",
+   "date_published": "2026-12-15T13:09:52+00:00",
+   "authors": [
+    {
+     "name": "Ilona Krause"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647c42be6",
+   "_first_seen": "2026-12-15T14:32:09+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647c42be0": {
+   "title": "Windows-Updates: Hotpatching-Maschinen erhalten ungeplantes Update",
+   "url": "https://www.heise.de/news/Windows-Updates-Hotpatching-Maschinen-erhalten-ungeplantes-Update-11561474.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Windows-Updates-Hotpatching-Maschinen-erhalten-ungeplantes-Update-11561474.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/9/8/9/win2-afcbfeca463e8237.png\" alt=\"Ein Puzzle mit Windows-Logos und Code-Ausschnitten.\"></a></p><p>Microsoft räumt Probleme mit den Patches aus dem Dezember auf Hotpatch-Maschinen aus. Cloud Rebuild bekommt zudem Datenbereinigung.</p>",
+   "date_published": "2026-12-15T13:09:52+00:00",
+   "authors": [
+    {
+     "name": "Dirk Knop"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647c42be0",
+   "_first_seen": "2026-12-15T14:32:09+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647c42bdd": {
+   "title": "1.1.1.1 fällt in Belgien weg: Was Nutzer jetzt prüfen sollten",
+   "url": "https://www.heise.de/news/DNS-Sperren-Fragmentierung-des-Netzes-per-Gerichtsurteil-11561470.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/DNS-Sperren-Fragmentierung-des-Netzes-per-Gerichtsurteil-11561470.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/9/8/7/shutterstock_1125949817-2e906d7b39ae4375.jpeg\" alt=\"Netzwerkkabel mit Stecker vor dunklem Hintergrund\"></a></p><p>Cloudflare und OpenDNS verlassen Belgien: Ein Gericht verpflichtet DNS-Resolver zu Pirateriesperren, bei Verstoß drohen bis zu 100.000 Euro Strafe am Tag.</p>",
+   "date_published": "2026-12-15T13:09:52+00:00",
+   "authors": [
+    {
+     "name": "Monika Ermert"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647c42bdd",
+   "_first_seen": "2026-12-15T14:32:09+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647c4a399": {
+   "title": "Donald Trump: Die \"verdächtig unsinnige\" Fusion mit einer Fusionsfirma",
+   "url": "https://www.golem.de/news/donald-trump-die-verdaechtig-unsinnige-fusion-mit-einer-fusionsfirma-2612-216397.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216397-614143-614141_rc.jpg\" width=\"416\" height=\"234\" alt=\"216397-614143-614141_rc.jpg\">Die Anleger von Trump Media billigen den Zusammenschluss mit einer Kernfusions-Firma. Das hilft dem Aktienkurs nicht und ruft die Demokraten auf den Plan. Von Friedhelm Greis (<a href=\"https://www.golem.de/specials/donaldtrump/\">Donald Trump</a>, <a href=\"https://www.golem.de/specials/bitcoin/\">Bitcoin</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216397&amp;page=1&amp;ts=1797339601\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-15T13:06:38+00:00",
+   "authors": [
+    {
+     "name": "Friedhelm Greis"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647c4a399",
+   "_first_seen": "2026-12-15T14:32:09+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647c50380": {
+   "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
+   "url": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/10/supply-chain-attack.jpeg\" alt=\"supply-chain-attack.jpeg\"></p><p>Using an agentic offensive framework, a threat actor hacked the hosting service the company uses for SerDia updates.</p> \n<p>The post <a href=\"https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/\">Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-15T13:04:10+00:00",
+   "authors": [
+    {
+     "name": "Ionut Arghire"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647c50380",
+   "_first_seen": "2026-12-15T14:32:09+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647c5aef6": {
+   "title": "DNS-Sperren: Fragmentierung des Netzes per Gerichtsurteil",
+   "url": "https://www.heise.de/news/DNS-Sperren-Fragmentierung-des-Netzes-per-Gerichtsurteil-11561470.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/DNS-Sperren-Fragmentierung-des-Netzes-per-Gerichtsurteil-11561470.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/9/8/7/shutterstock_1125949817-2e906d7b39ae4375.jpeg\" alt=\"Netzwerkkabel mit Stecker vor dunklem Hintergrund\"></a></p><p>Cloudflare und OpenDNS verlassen Belgien: Ein Gericht verpflichtet DNS-Resolver zu Pirateriesperren, bei Verstoß drohen bis zu 100.000 Euro Strafe am Tag.</p>",
+   "date_published": "2026-12-15T12:59:38+00:00",
+   "authors": [
+    {
+     "name": "Monika Ermert"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647c5aef6",
+   "_first_seen": "2026-12-15T14:32:09+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647c5aef4": {
+   "title": "Zahlen, bitte! Nahe Route 12 – Ursprung des weltberühmten XP-Hintergrundbilds",
+   "url": "https://www.heise.de/hintergrund/Zahlen-bitte-Nahe-Route-12-Ursprung-des-weltberuehmten-XP-Hintergrundbilds-11561013.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Zahlen-bitte-Nahe-Route-12-Ursprung-des-weltberuehmten-XP-Hintergrundbilds-11561013.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/7/7/3/Overlay_Zahlenbitte_1_143_-8816eb77583009eb-a28ee87c87a97936.jpeg\" alt=\"Zahlen auf einer Wiesenlandschaft unter blauem Himmel\"></a></p><p>Charles O’Rear, Fotograf des berühmten XP-Hügels, ist gestorben. Wir erzählen daher noch einmal die Geschichte des meistgesehenen Windows-Hintergrundbilds. </p>",
+   "date_published": "2026-12-15T12:59:38+00:00",
+   "authors": [
+    {
+     "name": "Markus Will"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647c5aef4",
+   "_first_seen": "2026-12-15T14:32:09+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647c5aef3": {
+   "title": "VMware-Support: Broadcom sperrt KB-Artikel hinter Login-Pflicht",
+   "url": "https://www.heise.de/news/Broadcom-schraenkt-Zugang-zu-VMware-Wissensdatenbank-massiv-ein-11561457.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Broadcom-schraenkt-Zugang-zu-VMware-Wissensdatenbank-massiv-ein-11561457.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/9/8/0/shutterstock_1224746881_ausschnitt-8d9304ef0891c1f7.jpeg\" alt=\"Ein Smartphone mit dem VMware-Logo auf dem Bildschirm\"></a></p><p>Früher reichte meist eine Google-Suche. Jetzt verlangt Broadcom für VMware-Supportartikel ein Enterprise-Konto mit passender Produktberechtigung.</p>",
+   "date_published": "2026-12-15T12:59:38+00:00",
+   "authors": [
+    {
+     "name": "Moritz Förster"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647c5aef3",
+   "_first_seen": "2026-12-15T14:32:09+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647c7509a": {
+   "title": "UK PM warns dangerous AI incident could be weeks away, still wants tech in every public service",
+   "url": "https://www.theregister.com/public-sector/2026/12/15/uk-pm-warns-dangerous-ai-incident-could-be-weeks-away-still-wants-tech-in-every-public-service/5316631",
+   "content_html": "British Prime Minister Andy Burnham has said he wants to embed AI in every public service, a day after warning that the world could be just weeks away from a dangerous incident involving the technology. Downing Street said on Tuesday that Burnham's 10-year Plan for Britain, due to be published in full on Thursday, will put AI at the heart of the country's economy and public services. Among the government's ambitions are using AI to screen for cancers, tailor tuition to individual schoolchildren, speed up planning decisions, and identify children in need of additional support. No 10 reckons the technology will leave doctors, teachers, and police officers with more time to do their actual jobs. However, Burnham's own assessment of the risks posed by AI might not do much to reassure Brits about the technology having a hand in decisions about their health, education, and access to public services. Speaking to reporters at the G20 summit in Miami on Monday, following a meeting with tech executives including OpenAI's Sam Altman and Apple's Tim Cook, Burnham warned that the world was \"potentially months, possibly weeks, away from quite a dangerous incident.\" The PM hasn't elaborated on what such an incident might look like, though his concerns about AI-enabled cyberattacks are well documented. Burnham has told Parliament that AI tools were likely used in the attack on the Department for Work and Pensions (DWP), which knocked some of the department's services offline. No 10 is promising safeguards for the government's own use of AI. Brits will be told when the technology has played a significant role in an important public service decision, given an explanation of that decision, and afforded access to a human capable of correcting any errors. The government also says it will be able to shut down AI systems that are causing harm, though Tuesday's announcement is light on detail as to how this will work in practice. Burnham also hopes to use Britain's G20 presidency next year to get other countries to sign up to four AI safety principles. He wants humans to be able to intervene when AI goes awry, and developers to be upfront about the risks their systems pose and quick to report incidents. Independent experts should also be able to verify that developers are managing those risks, while safeguards should prevent misuse by criminals and other bad actors. Britain's AI Security Institute (AISI), which has evaluated more than 55 advanced AI systems since November 2023, published draft technical standards last week to help developers put those principles into practice. Compliance, however, would be voluntary. Closer to home, Burnham's plan also calls for the establishment of AI clusters across the UK, including in Scotland, Wales, and the northeast of England, in an effort to spread the economic benefits of the technology beyond London and the South East. Scotland's existing technology cluster could receive up to £100 million in funding, while the government has promised to prioritize investment in domestically developed AI hardware at the next Spending Review. Each of the AI clusters will be deemed vital to Britain's national security. Keeping them secure could prove quite the job, given the recent spate of attacks on government systems and the PM's own warnings about AI-assisted hacking. ®",
+   "date_published": "2026-12-15T12:47:45+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5301929&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647c7509a",
+   "_first_seen": "2026-12-15T14:32:09+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647c7562c": {
+   "title": "Desktop-Virtualisierung: Virtualbox-Entwickler können offizielles Repository nicht mehr aktualisieren",
+   "url": "https://www.golem.de/news/desktop-virtualisierung-virtualbox-entwickler-koennen-offizielles-repository-nicht-mehr-aktualisieren-2612-216394.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216394-614134-614132_rc.jpg\" width=\"416\" height=\"234\" alt=\"216394-614134-614132_rc.jpg\">Zwei wichtige Entwickler arbeiten nicht mehr für Oracle, und zur Zukunft von Virtualbox schweigt der Konzern. (<a href=\"https://www.golem.de/specials/virtualbox/\">VirtualBox</a>, <a href=\"https://www.golem.de/specials/virtualisierung/\">Virtualisierung</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216394&amp;page=1&amp;ts=1797338522\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-15T12:47:34+00:00",
+   "authors": [
+    {
+     "name": "Mike Faust"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647c7562c",
+   "_first_seen": "2026-12-15T14:32:09+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647c7561b": {
+   "title": "Anzeige: Bonai-Set mit 24 AA- und AAA-Akkus für nur 22,49 Euro bei Amazon",
+   "url": "https://www.golem.de/news/anzeige-bonai-set-mit-24-aa-und-aaa-akkus-fuer-nur-22-49-euro-bei-amazon-2612-216396.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216396-614138-614136_rc.jpg\" width=\"416\" height=\"234\" alt=\"216396-614138-614136_rc.jpg\">Das Bonai-Set kombiniert zwölf AA- und zwölf AAA-Akkus mit geringer Selbstentladung und soll bis zu 1.200 Ladezyklen überstehen. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216396&amp;page=1&amp;ts=1797338222\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-15T12:47:34+00:00",
+   "authors": [
+    {
+     "name": "Boris Connemann"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647c7561b",
+   "_first_seen": "2026-12-15T14:32:09+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647c0410e": {
+   "title": "heise+ | Secure Brick: Mainboard-Tod durch Secure Boot",
+   "url": "https://www.heise.de/hintergrund/Secure-Brick-Mainboard-Tod-durch-Secure-Boot-11421558.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Secure-Brick-Mainboard-Tod-durch-Secure-Boot-11421558.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/1/5/1/0/1/3/mid.SecureBri-2037083073-jnac_ONLINE-4fe544487386b310.jpeg\" alt=\"Ein in der Mitte zerrissenes Mainboard mit elektronischen Bauteilen.\"></a></p><p>Secure Boot prüft vor dem Bootloader auch die BIOS-Komponenten. Bei gelöschtem oder zurückgezogenem Zertifikat wird schlimmstenfalls das Mainboard unbrauchbar.</p>",
+   "date_published": "2026-12-15T12:41:17+00:00",
+   "authors": [
+    {
+     "name": "Mirko Dölle"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647c0410e",
+   "_first_seen": "2026-12-15T14:32:09+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647c0410c": {
+   "title": "Broadcom schränkt Zugang zu VMware-Wissensdatenbank massiv ein",
+   "url": "https://www.heise.de/news/Broadcom-schraenkt-Zugang-zu-VMware-Wissensdatenbank-massiv-ein-11561457.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Broadcom-schraenkt-Zugang-zu-VMware-Wissensdatenbank-massiv-ein-11561457.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/9/8/0/shutterstock_1224746881_ausschnitt-8d9304ef0891c1f7.jpeg\" alt=\"Ein Smartphone mit dem VMware-Logo auf dem Bildschirm\"></a></p><p>Früher reichte meist eine Google-Suche. Jetzt verlangt Broadcom für VMware-Supportartikel ein Enterprise-Konto mit passender Produktberechtigung.</p>",
+   "date_published": "2026-12-15T12:41:17+00:00",
+   "authors": [
+    {
+     "name": "Moritz Förster"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647c0410c",
+   "_first_seen": "2026-12-15T14:32:09+00:00"
   }
  }
 }
