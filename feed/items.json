@@ -1,27 +1,12 @@
 {
- "updated": "2026-12-15T02:32:06+00:00",
+ "updated": "2026-12-15T04:25:33+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-14T13:16:54+00:00",
-  "newest": "2026-12-15T01:19:32+00:00",
-  "new_items": 3
+  "oldest": "2026-12-14T13:17:15+00:00",
+  "newest": "2026-12-15T04:17:16+00:00",
+  "new_items": 2
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7642a591ce": {
-   "title": "Australian minister likens cyberattacks to wildfires: manageable but inevitable",
-   "url": "https://www.theregister.com/security/2026/12/10/australian-minister-likens-cyberattacks-to-wildfires-manageable-but-inevitable/5315760",
-   "content_html": "The situation at retail giant Woolworths has gone from scary to farcical. Woolworths holds around 40 percent of Australia’s grocery market and last Friday suspended its loyalty program after detecting an unauthorized intrusion. On Tuesday, the company took down its e-commerce services to contain damage inflicted by attackers. Behind the scenes, the chain is reportedly trying to restore access to some of its back office applications and has resorted to manual operations in some distribution centers and warehouses. When Woolworths closed its e-commerce operations, its delivery partner DoorDash quickly informed customers it could still arrange deliveries from the supermarket chain. But DoorDash didn’t proactively disclose that it, too, suffered a data breach. The company meekly posted news of that incident on December 4 but didn’t email users. On December 9, however, it sent an email with the subject line “Keep shopping Woolies with DoorDash.” Breach reporting service Have I Been Pwned (HIBP) posted details of the breach on December 7 and emailed subscribers on the 9th, delivering the melancholy news that 273.9 million people may have had their data lifted by a group that calls itself “The Cabal” and shared a sample containing email addresses, names, phone numbers and physical addresses. That’s the same data Woolworths leaked! In the days after the Woolworths incident, Australia experienced a spate of other incidents. Postal service Australia Post leaked five million customers’ PII and was slow to inform regulators or its sole shareholder – Australia’s government. Fertility clinic Monash IVF also leaked “health and treatment information” belonging to at least 53 clients. National Australia bank was whacked by a DDoS attack that impaired its online banking service and apps. Big box store 4WD Supacentre leaked credit card numbers. Megaport saw a handful of its bare metal servers invaded. Cybersecurity and Home Affairs Minister Tony Burke has asked Australians not to panic buy food and suggested that cyberattacks are now like wildfires – disasters that careful management can sometimes prevent or ameliorate, but which Australians must expect are now part of the landscape. Australia’s Signals Directorate has convened a meeting it expects hundreds of major corporations and financial institutions will attend to get its advice on coping with conventional cyberattacks and post-quantum security. Woolworths’ main rival, Coles, has responded to extra demand for its website by queueing would-be visitors. When your correspondent tried to visit its e-commerce facility, that queue was seven minutes long. Just to visit a supermarket web page. ®",
-   "date_published": "2026-12-10T02:49:51+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5299671&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642a591ce",
-   "_first_seen": "2026-12-10T03:14:53+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7642b1b8f6": {
    "title": "Dune - Part Three: Beim Finale ist der Wurm drin",
    "url": "https://www.golem.de/news/dune-part-three-beim-finale-ist-der-wurm-drin-2612-216176.html",
@@ -33,39 +18,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7642b1b8f6",
-   "_first_seen": "2026-12-10T05:14:56+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642be78bf": {
-   "title": "Kodak bringt den Mikrofilm zurück",
-   "url": "https://www.heise.de/news/Kodak-bringt-den-Mikrofilm-zurueck-11555458.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Kodak-bringt-den-Mikrofilm-zurueck-11555458.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/9/6/4/Kodak_Mikrofilm-c819cdaccdf5aa81.jpeg\" alt=\"\"></a></p><p>Mikrofilm soll hybride Backup-Strategien unterstützen und ist vor Cyberangriffen sicher. Kodak nimmt deshalb die Produktion des analogen Mediums wieder auf.</p>",
-   "date_published": "2026-12-10T04:16:26+00:00",
-   "authors": [
-    {
-     "name": "Frank Schräer"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642be78bf",
-   "_first_seen": "2026-12-10T05:14:56+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642b9ed1c": {
-   "title": "Srsly Risky Biz: Kneecapping its own crypto research won’t save the USA",
-   "url": "https://risky.biz/SRB194/",
-   "content_html": "<p>Tom Uren and Amberleigh Jack talk about the US government’s knee jerk reaction to OpenAI and Anthropic making significant discoveries undermining the security of encryption used to protect the web. NSA wants to slow down this research and lock it up behind classification barriers. That’s simply an opportunity for China’s researchers to catch up as their latest AI models improves. You don’t win a race by slowing down.</p> \n \n<p>They also discuss new research into how effective America’s AI chip export controls have been.  They’ve worked, but not as well as they could or should have.</p> \n \n<p>This episode is also available on <a href=\"https://youtu.be/rlUqJyigJU0\">YouTube</a></p> \n \n                 \n                 \n                <h3>Show notes</h3> \n                \t",
-   "date_published": "2026-12-10T03:34:01+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "audio/mpeg",
-     "url": "https://dts.podtrac.com/redirect.mp3/media3.risky.biz/SRB194.mp3"
-    }
-   ],
-   "authors": [
-    {
-     "name": "Risky Business Media"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642b9ed1c",
    "_first_seen": "2026-12-10T05:14:56+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e7642ccc490": {
@@ -9623,6 +9575,34 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764774625e",
    "_first_seen": "2026-12-15T02:32:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647855322": {
+   "title": "Cloudflare says the world doesn’t have enough CPUs to run agents, so it wants to use yours",
+   "url": "https://www.theregister.com/systems/2026/12/15/cloudflare-says-the-world-doesnt-have-enough-cpus-to-run-agents-so-it-wants-to-use-yours/5316603",
+   "content_html": "Cloudflare has created a version of some services that can run in customers’ on-prem infrastructure. Called “Cloudflare Everywhere,” the new offering means users can run “the building blocks of Cloudflare's platform in a private cloud or an on-premises data center.” The company is pitching the offering as necessary to scale agentic workloads. “Demand for the processors (CPUs) that power agents is outpacing what the industry can build,” Cloudflare asserts. “There are not enough CPUs to give hundreds of millions, let alone billions, of agents their own virtual machines or containerized compute environments. Agents need a lighter way to run.” Cloudflare’s preferred lighter way is its serverless “Workers” and “Durable Objects” – Workers with persistent storage. The company will only offer Everywhere to “select companies and sovereign entities.” We’ve asked Cloudflare for details on what infrastructure is needed to adopt the service and will update this story if we receive a substantive reply. For what it’s worth, Cloudflare’s 13th-generation servers – the boxen it uses to run its services – pack a 192-core AMD EPYC Turin 9965 processor, 768 GB of DDR5-6400 memory, 24 TB of PCIe 5.0 NVMe storage, and dual 100 GbE port network interface card. Each server consumes 850W during typical operations. The Register used Dell’s server configuration tools and built a machine with a similar spec. The price came in at around $110,000, which we mention to show that running Cloudflare Everywhere won’t be cheap. On a busy day for Cloudflare, it also announced an $8.6 billion deal with “a leading U.S.-based AI company” that it will provide with $7.9 billion worth of “CPU compute infrastructure” and another $750 million of other cloud services. The latter sum represents “an expansion of the customer's commitment.” ®",
+   "date_published": "2026-12-15T04:17:16+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5224165&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647855322",
+   "_first_seen": "2026-12-15T04:25:33+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764785e530": {
+   "title": "300 Server offline: Schlag gegen Ransomwarebande Akira",
+   "url": "https://www.heise.de/news/300-Server-offline-Schlag-gegen-Ransomwarebande-Akira-11560735.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/300-Server-offline-Schlag-gegen-Ransomwarebande-Akira-11560735.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/6/3/4/261214-AKIRA-4.jpeg-41d3ff35e0683e08.jpeg\" alt=\"Viel Bargeld, ausgebreitet auf einem Tisch. Darüber liegen Aufnäher verschiedener Polizeibehörden.\"></a></p><p>3 Jahre Vorbereitung, koordinierte Zugriffe in 13 Ländern: Behörden beschlagnahmen Hunderte Server und Millionen in Kryptowährung der Ransomwarebande Akira.</p>",
+   "date_published": "2026-12-15T04:10:31+00:00",
+   "authors": [
+    {
+     "name": "Daniel AJ Sokolov"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764785e530",
+   "_first_seen": "2026-12-15T04:25:33+00:00"
   }
  }
 }
