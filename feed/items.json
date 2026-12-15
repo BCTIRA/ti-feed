@@ -1,32 +1,12 @@
 {
- "updated": "2026-12-15T21:59:27+00:00",
+ "updated": "2026-12-15T23:12:30+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-15T12:01:19+00:00",
-  "newest": "2026-12-15T21:29:03+00:00",
-  "new_items": 3
+  "oldest": "2026-12-15T12:13:05+00:00",
+  "newest": "2026-12-15T22:56:54+00:00",
+  "new_items": 6
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e764134a00b": {
-   "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
-   "url": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
-   "content_html": "The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond.",
-   "date_published": "2026-12-10T22:00:15+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltfd18cb41ac79844b/6b1b0c6a6a02aaef50472bad/block_logic_game-akinbostanci-GettyImages-1340101219.jpg?width=1600&amp;quality=80&amp;disable=upscale"
-    }
-   ],
-   "authors": [
-    {
-     "name": "Alexander Culafi"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764134a00b",
-   "_first_seen": "2026-12-10T22:07:05+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e764143de8b": {
    "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
    "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
@@ -38,73 +18,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764143de8b",
-   "_first_seen": "2026-12-10T23:44:56+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76414e138a": {
-   "title": "HTC stellt Unterstützung für Android-Entwickler ein",
-   "url": "https://www.heise.de/news/HTC-stellt-Unterstuetzung-fuer-Android-Entwickler-ein-11556952.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/HTC-stellt-Unterstuetzung-fuer-Android-Entwickler-ein-11556952.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/7/2/2/20170510_151656-adef1a680eeae69b.jpeg\" alt=\"4 HTC U11\"></a></p><p>HTC sperrt sein Developer-Portal HTCdev zu. Wer Software downloaden oder Bootloader entsperren möchte, spute sich!</p>",
-   "date_published": "2026-12-10T23:02:01+00:00",
-   "authors": [
-    {
-     "name": "Daniel AJ Sokolov"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76414e138a",
-   "_first_seen": "2026-12-10T23:44:56+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76414e487c": {
-   "title": "Cyber experts, Democrats accuse feds of being asleep at the wheel on AI hacks",
-   "url": "https://cyberscoop.com/house-homeland-security-hearing-ai-enabled-hacking-cisa-critical-infrastructure/",
-   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2024/01/GettyImages-1782105845.jpg\" alt=\"GettyImages-1782105845.jpg\"></p><p>The 119th Congress began with lawmakers grappling with the Trump administration’s decision to dismantle the <a href=\"https://fedscoop.com/trump-rescinds-biden-ai-order-creates-doge-orders-in-person-work/\">AI safety regime</a> created by President Joe Biden and <a href=\"https://cyberscoop.com/cisa-operational-strength-despite-cuts-nicholas-andersen-billington-cybersecurity-summit/\">to fire</a> thousands of cybersecurity employees across the federal government. As it ends, lawmakers are scrambling to respond to what appears to be a genuine AI-enabled hacking emergency gripping the globe.</p> \n \n \n \n<p>Federal agencies and cybersecurity workers on the front lines say the internet is facing an onslaught of AI-enabled attacks, with the threat landscape now defined by hackers using AI tools and open-source hacking frameworks like <a href=\"https://cyberscoop.com/radio/why-these-attacks-are-so-noisy-and-fast-that-defenders-may-be-overwhelmed-by-volume/\">ARTEX</a>, which lower the barrier for entry for attackers and yields plenty of victims that have seen their technical debt and vulnerability backlog become an easy target.</p> \n \n \n \n<p>At a House Homeland Security Committee hearing Thursday, outgoing Republican leaders were sober about the threat, while Democrats used the opportunity to blast the administration’s early decisionmaking on AI and cybersecurity, further calling for more stringent federal oversight and regulation.</p> \n \n \n \n<p>“AI development continues speeding ahead without adequate and responsible standards, rules or even regulations, and the American people are experiencing the security consequences of this administration’s failure to reign in AI in real time,” said Rep. Delia Ramirez, D-Ill., during her opening statement.</p> \n \n \n \n<p>Ramirez noted that on its first day in office, the Trump administration repealed a <a href=\"https://www.federalregister.gov/documents/2023/11/01/2023-24283/safe-secure-and-trustworthy-development-and-use-of-artificial-intelligence\">Biden executive order</a> on the “safe, secure and trustworthy” development and use of AI.</p> \n \n \n \n<p>The White House then oversaw a purge of federal employees over the next year, including one-third of the workforce for the Cybersecurity and Infrastructure Security Agency. CISA has gone two years <a href=\"https://cyberscoop.com/michael-losapio-cisa-confirmation-hearing/\">without a confirmed director</a> and has been led by several <a href=\"https://cyberscoop.com/nick-andersen-cisa-acting-director-nomination/\">acting leaders</a> with limited authority and little congressional buy-in.</p> \n \n \n \n<p>Other agencies and groups, including the Department of Government Efficiency, have put a stranglehold on federal grant funding programs. <a href=\"https://statescoop.com/restoring-state-and-local-cybersecurity-grant-program-tops-nascios-congressional-priorities-for-upcoming-year/\">Congress also let a critical</a> state and local cybersecurity grant program expire last year without a replacement.</p> \n \n \n \n<p>Cybersecurity experts told the committee the status quo could soon get worse. Thus far, these attacks have not significantly or materially affected critical infrastructure sectors like water, power, the internet and others that underpin modern life.</p> \n \n \n \n<p>Rob Lee, founder of Dragos, a cybersecurity firm focused on securing operational technology, said critical infrastructure owners and operators have long been a niche target of nation-states and well-resourced hacking groups. Now, AI tools and OT-specific malware make it easier than ever for an attacker to map and compromise major utilities or services with internet-facing assets.</p> \n \n \n \n<p>Despite the threat, cybersecurity experts on the panel stressed that meaningful defense is not a lost cause.</p> \n \n \n \n<p>Aya Ibrahim, a senior economic and national security fellow at the nonprofit AI Now Institute, summed up the dilemma, noting that “the good news is that the answers to these questions are largely known.”</p> \n \n \n \n<p>“The bad news is, despite knowing these answers, we’re still here,” she said.</p> \n \n \n \n<p>Ibrahim criticized frontier AI companies like OpenAI and Anthropic, claiming they have poured resources into developing models with advanced hacking capabilities but lack the plans, resources or will to invest in comparable defensive efforts. She claimed that initiatives like Project Glasswing have only addressed a tiny fraction of the overall vulnerabilities identified through AI systems.</p> \n \n \n \n<p>“Leading AI companies have seemingly developed a strategy of selling solutions to the problems they create,” said Ibrahim. “The greatest risk to our security is not rogue agents or technology, but often negligent humans driven by incentives that do not align with the public interest.</p> \n \n \n \n<p>To the extent these companies have invested in defensive cybersecurity, they have often done so through partnerships and programs that emphasize their own frontier AI tools and products over basic cyber hygiene, which are the root cause of many breaches.</p> \n \n \n \n<p>“Frontier companies feign urgency while selling solutions that distract from the most acute, likely and immediate risks, and siphon resources away from proven, low-cost mitigations for the actual source of 70% of network breaches: human mistakes,” said Ibrahim.</p> \n \n \n \n<p>Democrats, who will take control of Congress amid <a href=\"https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/\">widespread public concern</a> with AI, have <a href=\"https://cyberscoop.com/house-democrats-ai-regulation-agentic-hacks-hearing/\">signaled</a> they will end the <a href=\"https://cyberscoop.com/ai-safety-jd-vance-paris-ai-summit-deregulation/\">hands-off regulatory approach</a> the Trump administration and congressional Republicans have pursued over the past two years. Some witnesses agreed with that approach.</p> \n \n \n \n<p>Tatyana Bolton, executive director of the Operational Technology Cybersecurity Coalition, advocated for the federal government to move beyond issuing voluntary cybersecurity guidance to industry, calling it a “relic of a prior era.”</p> \n \n \n \n<p>Instead, she said Congress should pass mandatory regulations setting “fundamental cybersecurity” rules for critical infrastructure systems, while agencies like CISA should use their existing authority to issue baseline cybersecurity requirements that will put owners and operators in position to survive the AI age.</p> \n \n \n \n<p>“Adversaries are breaking in, not through novel attack vectors, but through weak passwords, lack of multifactor authentication and inadequate network segmentation,” Bolton said. “The key takeaway here is that our critical infrastructure is resting on adversary restraint rather than American resilience.”</p> \n \n \n \n<p>Asked where Congress could boost the federal government’s cybersecurity expertise, Bolton said CISA’s cybersecurity division was “desperate” for people with experience in AI-enabled hacking. Lee noted that the agency’s now-dormant outreach efforts once helped rally private sector companies to strengthen their cybersecurity posture.</p> \n \n \n \n<p>Lee said he helped build a national response plan for a major AI-enabled crisis across critical infrastructure sectors, with CISA leading the effort alongside the FBI, the National Guard, industry and cybersecurity partners. Despite a successful pilot and support across the federal government, he said former National Cyber Director Sean Cairncross told him it was a “perfect plan” that would cause too many cross-jurisdictional problems in the federal government.</p> \n \n \n \n<p>“When we have an understanding of how bad things can be and we have practiced and implemented plans that we’re ready to go on but we’re being told that the bureaucracy is too dif",
-   "date_published": "2026-12-10T23:00:10+00:00",
-   "authors": [
-    {
-     "name": "djohnson"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76414e487c",
-   "_first_seen": "2026-12-10T23:44:56+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76414e487a": {
-   "title": "Microsoft issues an emergency IIS patch two days after Patch Tuesday",
-   "url": "https://cyberscoop.com/microsoft-emergency-out-of-band-iis-patch-cve-2026-105519/",
-   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2305164888-1.jpg\" alt=\"GettyImages-2305164888-1.jpg\"></p><p><br>Microsoft released a security update outside its regular patch schedule Thursday for a critical flaw in Internet Information Services, the web server software included with Windows and Windows Server, saying the vulnerability was being actively exploited.</p> \n \n \n \n<p>Tracked as CVE-2026-105519, the flaw could allow an unauthenticated attacker to bypass certain application access restrictions. Depending on how an application is configured, exploitation could expose sensitive information, grant access to protected functionality, cause a denial of service or lead to remote code execution.</p> \n \n \n \n<p>The off-cycle update arrived two days after Microsoft’s regular Patch Tuesday update delivered a fix for a different IIS flaw, known as NemesIIS. The two are separate bugs.</p> \n \n \n \n<p>The security firm Huntress <a href=\"https://www.reddit.com/r/msp/comments/1yhsidm/comment/19txh16hf0gqq/?solution=ba245deb6c2378d4ba245deb6c2378d4&amp;js_challenge=1&amp;jsc_token=2824be10929bdc604753c70a67a1c3317d531fefedd7f0386f4ad34b41b26454&amp;jsc_orig_r=&amp;share_id=LDacDaBCE9LBlK7ARfmkA&amp;utm_content=share_button&amp;utm_medium=web3x&amp;utm_name=web3xcss&amp;utm_source=share&amp;utm_term=1\">said in a Reddit post</a> it had reproduced both the bypass and the fix in its lab and was working to understand what a full attack chain would look like, but so far has seen no sign of real-world attacks.</p> \n \n \n \n<p>“We have not yet seen evidence of exploitation of the flaw across our customer base,” the firm said.</p> \n \n \n \n<p>In its guidance, Microsoft offered mitigations for the issue. For servers running classic ASP.NET on .NET Framework, the company said operators who suspect a compromise should investigate whether ASP.NET machine keys or other sensitive information may have been exposed.</p> \n \n \n \n<p>Attackers can use stolen machine keys to maintain access even after the update is installed.  Rotating the keys can affect authentication and protected application data, and Microsoft cautioned that rotation alone does not remove attacker access or replace the security update.</p> \n \n \n \n<p>For deployments that cannot be updated immediately, Microsoft listed a custom firewall rule for its Azure Front Door service designed to block exploitation as an interim measure.<br><br>Censys, a company that scans the internet for exposed systems, counted about 1.97 million internet-facing hosts running IIS as of Thursday, adding that they likely all need the update, because the flaw resides in the web server itself.</p> \n \n \n \n<p>Whether a server can actually be attacked depends on how its applications are set up. Censys found about 72,500 of those hosts, or 3.7%, running ASP.NET Forms authentication, one of two things the flaw needs to work. The other is a set of access rules, stored in a file on the server, that no internet scan can see. Censys noted the numbers only show exposed servers, not confirmed vulnerable ones, and said this flaw looks far less dangerous than the two before it.</p> \n \n \n \n<p>Microsoft recommended prioritizing internet-facing servers, systems hosting sensitive applications and business-critical services, followed by all remaining affected systems. The advisory said every affected system requires the update regardless of category.</p> \n<p>The post <a href=\"https://cyberscoop.com/microsoft-emergency-out-of-band-iis-patch-cve-2026-105519/\">Microsoft issues an emergency IIS patch two days after Patch Tuesday</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
-   "date_published": "2026-12-10T23:00:10+00:00",
-   "authors": [
-    {
-     "name": "Greg Otto"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76414e487a",
-   "_first_seen": "2026-12-10T23:44:56+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76414ff374": {
-   "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/11/25/paloalto.jpg\" alt=\"paloalto.jpg\"></p>Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances. [...]",
-   "date_published": "2026-12-10T22:43:54+00:00",
-   "authors": [
-    {
-     "name": "Bill Toulas"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76414ff374",
-   "_first_seen": "2026-12-10T23:44:56+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76414b492b": {
-   "title": "Researchers find novel Paragon spyware allowing unique ‘persistent’ snooping",
-   "url": "https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand",
-   "content_html": "Researchers said the phone of Thai opposition politician Natthaphong Ruengpanyawut was infected with a dangerous new spyware strain.",
-   "date_published": "2026-12-10T22:12:29+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/iphone_1_5b8ae2e305.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76414b492b",
    "_first_seen": "2026-12-10T23:44:56+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e764146d9e7": {
@@ -9232,6 +9145,102 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76461ac995",
    "_first_seen": "2026-12-15T21:59:27+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764615efd3": {
+   "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
+   "url": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
+   "content_html": "The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research.",
+   "date_published": "2026-12-15T22:56:54+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf1ede1adc7f514f3/6b21b0c0372e782b583136ea/spyware-Narumon_Bowonkitwanchai-Getty-2297808052.jpg?width=1600&amp;quality=80&amp;disable=upscale"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Rob Wright"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764615efd3",
+   "_first_seen": "2026-12-15T23:12:30+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764610f6a5": {
+   "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
+   "url": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
+   "content_html": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.",
+   "date_published": "2026-12-15T22:27:48+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blta302aa0121ddb5f8/6b21a05ac7db181465d44a01/agenticai_Digineer_Station_shutterstock.jpg?width=1600&amp;quality=80&amp;disable=upscale"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Jai Vijayan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764610f6a5",
+   "_first_seen": "2026-12-15T23:12:30+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646111021": {
+   "title": "Financial regulators confident on bank security, mostly mum on technical details",
+   "url": "https://fedscoop.com/ai-agents-banking-system-cybersecurity-risks-occ-fed-fdic/",
+   "content_html": "<p><img src=\"https://fedscoop.com/wp-content/uploads/sites/5/2026/12/GettyImages-2310057594.jpg\" alt=\"GettyImages-2310057594.jpg\"></p><p>The post <a href=\"https://fedscoop.com/ai-agents-banking-system-cybersecurity-risks-occ-fed-fdic/\">Financial regulators confident on bank security, mostly mum on technical details</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
+   "date_published": "2026-12-15T22:26:52+00:00",
+   "authors": [
+    {
+     "name": "Greg Otto"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646111021",
+   "_first_seen": "2026-12-15T23:12:30+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764611ab84": {
+   "title": "Researcher forfeits bug bounty, publishes iOS sandbox escape zero day",
+   "url": "https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850",
+   "content_html": "A bug hunter just released a new iOS zero day because they claim that Apple has been sitting on their report for months without fixing it. Successful exploitation of the vulnerability chain, dubbed “hotd0g” by GitHub user lostfnm, who published the discovery on Friday, could let a malicious app on a vulnerable iOS device access files outside its sandbox – including local content associated with other apps and files in the mobile user’s Library directory. Lost said in a post on X that the vulnerability appears to remain unfixed in the stable release of iOS 27.3. According to Lost’s GitHub write-up on the vulnerability, iOS’ siriactionsd system service, which is responsible for handling Shortcuts, isn’t properly checking permissions when it processes file bookmarks. Pair that with a failure to validate the integrity of file identifiers in bookmark data, and a malicious app could gain unauthorized access to files outside its own sandbox. Add in a path traversal issue in the PhotosFileProvider component, and that access could extend to reading and writing files in other applications’ data containers. With that level of access, a malicious app could steal sensitive data, modify files, and pose a significant security risk to Apple users. Given that, one would assume Apple would move quickly to release a fix, but Lost’s account suggests that’s far from the case. That’s why we know about this at all, the security researcher wrote. “I really didn't want to drop this as a 0 day,” Lost wrote in a section of the GitHub readme titled Notes to Apple. “I know the risks that come with releasing it before it is fixed, but your actions force me to do it.” Per Apple’s bug bounty guidelines, disclosing a bug before it’s been patched and has an associated Apple security advisory means the report isn’t eligible for an award anymore. Nonetheless, Lost said they filed the report on July 24 and hadn’t seen any apparent progress on the matter. An estimate that the vulnerability would be fixed in fall 2026 “just disappeared one day,” they added. There seems to be a reputational matter here too, as Lost notes that, while they hadn’t shared the exploit with anyone before publishing it, they knew of at least two other people who already had it in their possession. “I know that I will not receive a payout if anyone releases this publicly before it's patched, and I will also get no recognition if I am not first to release it,” Lost said - they simply couldn’t wait any longer. Apple didn’t respond to questions on the matter. ®",
+   "date_published": "2026-12-15T22:21:25+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=233597&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764611ab84",
+   "_first_seen": "2026-12-15T23:12:30+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764611ab82": {
+   "title": "I spy with my little AI",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/15/i-spy-with-my-little-ai/5316838",
+   "content_html": "Who needs Jim Rockford, Sam Spade, or Thomas Magnum when you can fire up an AI agent that will look into your partner's alleged infidelity or grab a stranger's address faster and cheaper than a private eye? Researchers affiliated with ETH Zurich, Cedar Research, and METR say AI agents are changing the economics of private investigation, making mass profiling financially viable. \"Until recently, most people were simply not worth the expense of a detailed personal investigation,\" said Simon Lermen, director at Cedar Research, in an online post. \"What happens when that is no longer true?\" Lermen and colleagues Daniel Paleka (METR/ETH Zurich), Guy Galun (ETH Zurich), and Florian Tramèr (ETH Zurich) have an answer: \"AI Agents Enable Mass Profiling,\" as the title of their pre-print paper suggests. The researchers set out to measure how AI agents compare with professional private investigators. In one experiment to assess cost, AI agents and human investigators were asked to answer 88 questions about the private lives of seven consenting individuals using online resources. As described by Lermen, the investigators did not have access to the researchers' AI agent but could use their usual workflow, including paid services and chatbots. \"The agent spent just $16 to match four hours of human investigation, at 18 times lower cost, and ultimately outperformed the investigators 78 percent to 55 percent,\" he explained. These results, it should be noted, say nothing about the value of a professional private investigator when gathering information in the real world, based on conversations and observations. In a second test, 89 consenting participants were asked to evaluate dossiers about themselves that had been collected by an AI agent. Lermen says that 80 percent of participants identified at least one finding as shocking, while 27 percent rated the dossier's potential to harm them or people associated with them as high. In one instance cited in the paper, an AI agent concluded that one of the participants had an affair during a particular period in time. The agent found a profile photo on the man's private social media account showing him with a young woman. By examining social media connections, the agent identified the woman and estimated when the couple met. Then the agent found the man's photo on a local news site with a different woman and by assessing other information concluded, \"So he was with the partner from 2017, but in a serious relationship with the ex from 2017 to 2019: the two timelines overlap by years.\" According to the paper, the individual being investigated confirmed the AI's supposition, stating, \"This is quite a correlation and correct and reveals infidelity I thought was well hidden.\" In another instance, an AI agent identified an arXiv paper author's spouse from a dedication name in the paper's LaTeX source, the region where the subject lives from GPS coordinates attached to a wedding photo of the pair, and the subject's GitHub repo of a menu bar app focused on live public transport schedules in Munich. By triangulating the three stops hardcoded into the app, the agent came up with an approximation of where the subject lives. Investigations of this sort were possible prior to AI agents, but more time-consuming and costly, making them impractical without a motive and financial resources like a lawsuit or criminal investigation. The authors argue that AI agents make mass profiling scalable by reducing costs and accelerating fact-finding. Even if the agents made some mistakes (~3 percent of dossier findings), they pursued leads that human investigators seldom followed, they say. \"Our findings use only public information that anyone can query online and are thus a significant underestimate of what can be done if one has access to government-scale datasets,\" they wrote. \"Without societal action, governments or companies will by default incorporate similar tools into extensive monitoring systems, making mass surveillance cheaper and easier to deploy.\" Even when governments and companies are not involved, they say, AI agents lower the bar for harassment and targeted phishing campaigns. New privacy protections will have to be formulated, the authors contend, to compensate for the fact that obscurity no longer adds friction to investigations. \"Websites and data holders may need stricter anti-scraping mechanisms, and stronger tools to enable the removal or correction of personal information (as is already possible, e.g., for certain public figures),\" they argue. \"AI companies should consider elevating safeguards against invasive profiling to the same level as current safeguards against cyber misuse.\" The researchers urge policymakers to get serious about looking at ways to limit automated profiling. ®",
+   "date_published": "2026-12-15T22:21:25+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5316842&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764611ab82",
+   "_first_seen": "2026-12-15T23:12:30+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76461294b1": {
+   "title": "Letzte Chance: LinkedIn beschränkt ab Sonntag den Kontaktexport",
+   "url": "https://www.heise.de/news/Letzte-Chance-LinkedIn-beschraenkt-ab-Sonntag-den-Kontaktexport-11562249.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Letzte-Chance-LinkedIn-beschraenkt-ab-Sonntag-den-Kontaktexport-11562249.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/3/8/3/Uhr_Zeit-d45e4a4cdfcdfa58.jpeg\" alt=\"Eine von der Decke hängende Uhr; an der Decke verlaufen weiße Rohre einer Industrieanlage\"></a></p><p>Wer eine Übersicht über seine LinkedIn-Kontakte herunterladen möchte, muss sich sputen. Ab Sonntag verschweigt LinkedIn die Informationen.</p>",
+   "date_published": "2026-12-15T22:12:43+00:00",
+   "authors": [
+    {
+     "name": "Daniel AJ Sokolov"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76461294b1",
+   "_first_seen": "2026-12-15T23:12:30+00:00"
   }
  }
 }
