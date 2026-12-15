@@ -1,99 +1,12 @@
 {
- "updated": "2026-12-14T23:06:31+00:00",
+ "updated": "2026-12-15T00:37:46+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-14T12:39:31+00:00",
-  "newest": "2026-12-14T22:21:15+00:00",
+  "oldest": "2026-12-14T13:12:16+00:00",
+  "newest": "2026-12-15T00:32:03+00:00",
   "new_items": 4
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e764290f796": {
-   "title": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
-   "url": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
-   "content_html": "CVE-2026-142748, a remote code execution flaw affecting Microsoft's Internet Information Services (IIS), could have a broad reach across the tech ecosystem.",
-   "date_published": "2026-12-09T23:14:44+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt820c354d5ca573ee/6b19ca54fa3103a339eb80f2/webservers-primeimages-Getty-2273302968.jpg?width=1600&amp;quality=80&amp;disable=upscale"
-    }
-   ],
-   "authors": [
-    {
-     "name": "Rob Wright"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764290f796",
-   "_first_seen": "2026-12-09T23:57:41+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764290fc2b": {
-   "title": "HashiCorp confirms Terraform cloud breach, suspends services",
-   "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/09/hashicorp.jpg\" alt=\"hashicorp.jpg\"></p>IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week. [...]",
-   "date_published": "2026-12-09T23:14:36+00:00",
-   "authors": [
-    {
-     "name": "Lawrence Abrams"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764290fc2b",
-   "_first_seen": "2026-12-09T23:57:41+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76429147d9": {
-   "title": "From space, cloud computing looks like cloud polluting",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/09/from-space-cloud-computing-looks-like-cloud-polluting/5315712",
-   "content_html": "Peering down from the darkness of Earth orbit, researchers have demonstrated that they can measure datacenter emissions, and the picture is not a pretty one, at least for the SpaceX facility they looked at. In a paper published in the Proceedings of the National Academy of Sciences, scientists from MIT and emissions tracking nonprofit Carbon Mapper say that with individual AI datacenters approaching 5 GW under development and an estimated 143 GW of gas-fired generating capacity proposed to power datacenters [PDF] in just the US, the gas turbines likely to power many of those facilities could become a growing source of air pollution. That proved to be the case with SpaceX's Colossus 2 datacenter in the Memphis, Tennessee area. Using NASA's TEMPO satellite instrument, Kevin Dn the area of. Gauld (MIT), Daniel J. Varon (MIT), Nicholas Balasus (Carbon Mapper), and Daniel H. Cusworth (Carbon Mapper) analyzed the emissions of Colossus 2 from August 2025 through August 2026 and found a significant surge. Nitrogen oxide (NOx) emissions from the datacenter's power plant increased through August 2026, they said, averaging 870 kg per hour after February 2026 - about 19 times the rate expected from 41 turbines operating with the pollution controls specified in the facility's March 2026 permit. Had emissions been at the expected rate of 47 kg per hour, they would have been too low for the researchers' TEMPO analysis to detect. \"Our study demonstrates that satellites can detect and quantify NOx emissions from AI datacenters powered by non-SCR-equipped gas turbines, enabling independent monitoring of air pollution and compliance with environmental regulations,\" the authors state in their paper. Kevin Gauld, an MIT AeroAstro graduate student, and Daniel Varon, assistant professor of aeronautics and astronautics at MIT, told The Register in an email that their approach isn't predictive as it focuses on the observation of operational datacenters, where emissions are heavily dependent on specific deployed turbines. \"We hope to extend this to other facilities globally using several Earth-observing satellites, allowing us to track how emissions from a site change over time, including as installed equipment changes,\" they said. TEMPO, which stands for Tropospheric Emissions: Monitoring of Pollution, is a UV-visible spectrometer designed to measure gases in Earth's atmosphere. It does not appear to be among the 54 NASA missions that the Trump administration hopes to cancel, reflecting what critics contend is an animus against climate science. NASA says TEMPO operation will continue through September 2029. The deployment of datacenters around the US has become a fraught political issue, in part because of the potential pollution from power generation. Gas-powered turbines in particular have alarmed communities because of the harmful emissions. In April, the NAACP sued [PDF] SpaceX's xAI subsidiary – now referred to as SpaceXSI in an obsequious nod to the Trump administration's euphemistic rebranding of artificial intelligence (AI) as super intelligence (SI) – alleging that the gas turbines powering the company's Colossus datacenters near Memphis, Tennessee, endanger public health by spewing nitrogen oxides (NOx) and formaldehyde. SpaceX did not respond to a request for comment. ®",
-   "date_published": "2026-12-09T23:11:45+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5315719&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76429147d9",
-   "_first_seen": "2026-12-09T23:57:41+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764294201f": {
-   "title": "Nachgereichte Zahlen: Nvidia zieht den Kopf vorerst aus der Schlinge",
-   "url": "https://www.heise.de/news/Nachgereichte-Zahlen-Nvidia-zieht-den-Kopf-vorerst-aus-der-Schlinge-11555442.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Nachgereichte-Zahlen-Nvidia-zieht-den-Kopf-vorerst-aus-der-Schlinge-11555442.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/9/5/6/gtc25-keynote-bm-xl770-d_2x-838883b165386e5f-18580bdcdec0eef4-932dc7f074a9b3b9.jpeg\" alt=\"Ein Mann steht vor einer Wand aus Technikkomponenten\"></a></p><p>Nvidia hat seinen Quartalsfinanzbericht kurz vor knapp eingereicht. Die Firma gibt Fehler zu, aber die bisherigen Zahlen sollen korrekt sein.</p>",
-   "date_published": "2026-12-10T00:03:45+00:00",
-   "authors": [
-    {
-     "name": "Mark Mantel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764294201f",
-   "_first_seen": "2026-12-10T01:23:13+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764294201a": {
-   "title": "Dune 3 im Kino: Paul Atreides und der Preis der Macht",
-   "url": "https://www.heise.de/news/Dune-Part-Three-Paul-Atreides-und-der-Preis-der-Macht-11549906.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Dune-Part-Three-Paul-Atreides-und-der-Preis-der-Macht-11549906.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/1/3/4/rev-1-DUN3-FP-0193_High_Res_JPEG-81746c8f202fc34a.jpeg\" alt=\"Szenenbild aus Dune: Part Three mit Personen in einer monumentalen Halle vor einem Thron.\"></a></p><p>Fanatismus und Führerkult fordern ihren Preis: Durch Imperator Paul Atreides starben Milliarden von Menschen. Wie „Dune 3“ Frank Herberts Roman neu erzählt.</p>",
-   "date_published": "2026-12-10T00:03:45+00:00",
-   "authors": [
-    {
-     "name": "Andre Kramer"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764294201a",
-   "_first_seen": "2026-12-10T01:23:13+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764294900b": {
-   "title": "The Hidden Cost of Bias in Cybersecurity",
-   "url": "https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2024/01/Cybersecurity-Teams.jpg\" alt=\"Cybersecurity-Teams.jpg\"></p><p>Incomplete telemetry, untested controls, and headline-driven priorities can give security teams false confidence and divert resources from the risks their organizations actually face.</p> \n<p>The post <a href=\"https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/\">The Hidden Cost of Bias in Cybersecurity</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-09T23:59:14+00:00",
-   "authors": [
-    {
-     "name": "Joshua Goldfarb"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764294900b",
-   "_first_seen": "2026-12-10T01:23:13+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7642a591ce": {
    "title": "Australian minister likens cyberattacks to wildfires: manageable but inevitable",
    "url": "https://www.theregister.com/security/2026/12/10/australian-minister-likens-cyberattacks-to-wildfires-manageable-but-inevitable/5315760",
@@ -9636,6 +9549,69 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764767ddee",
    "_first_seen": "2026-12-14T23:06:31+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764770bed8": {
+   "title": "Pack a parachute: OpenAI Skydive aims to get you jumping into agentic PC ops",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/15/pack-a-parachute-openai-skydive-aims-to-get-you-jumping-into-agentic-pc-ops/5316574",
+   "content_html": "OpenAI on Monday introduced Skydive, the company's latest take on computer-use agents, which are intended to operate computers as directed by users. Skydive promises improved computer-use capabilities via faster response times and streamed screen surveillance without retention of streamed data – which doesn't cover other privacy gaps but counts for something. Students of ancient history may recall OpenAI's Operator, launched in January 2025 as \"an agent that can use its own browser to perform tasks for you.\" Initial reviews of Operator were lackluster because the AI model made too many mistakes. Other companies like Anthropic and Google have also bestowed AI agents with computer-use capabilities. While AI agents already use specific computer tools (e.g., bash) quite effectively and can drive specific applications via MCP servers, computer-use agents don't appear to be seeing widespread use. With AI agents like Claude Code or Codex able to carry out specific tasks on a computer like moving data from one file format to another or finding online data, the friction of adopting a new tool or new interaction paradigm for general computer operation may seem like more trouble than it's worth. Skydive aims to overcome that friction with something computer users tend to value: speed. \"Just tell it what you want, by speaking or typing, and watch it happen in real-time at speeds over 10× faster⁠ than ChatGPT’s existing computer use capabilities,\" OpenAI said in a blog post. OpenAI says all Pro users outside the European Economic Area, Switzerland, and the United Kingdom, and all Business Premium users globally, can access Skydive through the ChatGPT desktop app on macOS. Like other computer-use agents, Skydive relies on watching your screen and interpreting what it sees via image and text recognition to operate on-screen controls and react to visible feedback. But it benefits from various optimizations OpenAI made to its inference stack that accelerate the real-time streaming of audio and images to the backend model. \"In past iterations of computer use, models would operate in a loop of asking to take a screenshot, sending that screenshot to the model, then asking to take a new screenshot to see what happened after their actions,\" OpenAI explains. \"Skydive instead sends a live video feed of the entire desktop so the model can see the screen continuously, including while actions are running. When talking out loud to Skydive, your voice goes straight into the model as a stream of audio tokens. The images, videos, and audio from the Skydive app are never stored or retained.\" The lack of streaming data retention is necessary to prevent customers from seeing Skydive as the streamed version of the privacy nightmare embodied by the initial version of Microsoft Recall. But that shouldn't be taken as zero-knowledge anonymity. OpenAI still knows which Skydive account is associated with model input and output and may have the means to infer or reconstruct the streamed-but-not-retained content based on what its backend model receives and how it responds. We've asked OpenAI for more details about this process, but we've not heard back. That said, the company's video demo of Skydive looks a lot more like the way AI agents are depicted in science fiction films – it's responsive and capable. Whether it can transact with agent-wary e-commerce platforms without running afoul of their terms of service is an open question. ®",
+   "date_published": "2026-12-15T00:32:03+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5316578&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764770bed8",
+   "_first_seen": "2026-12-15T00:37:46+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764770bed5": {
+   "title": "AFRINIC exits receivership as court finds election results stand",
+   "url": "https://www.theregister.com/legal/2026/12/14/afrinic-exits-receivership-as-court-finds-election-results-stand/5316562",
+   "content_html": "Courts in Mauritius have ended the period of receivership at the African Network Information Centre (AFRINIC), the regional internet registry for Africa and the Indian Ocean. As The Register has previously reported, AFRINIC and a company called Cloud Innovation Limited (CIL) have for years fought dozens of interconnected legal battles that left the registry unable to convene a board. One of those actions saw courts appoint a receiver to oversee AFRINIC’s affairs – not because it was insolvent, but to run elections for the registry’s board and ensure continuity of operations. The receiver ran an election in June 2025 but annulled it after observing irregularities that have become the subject of a fraud investigation. AFRINIC ran a second election in September 2025 and the receiver appointed a board. CIL has claimed that the September election, and therefore AFRINIC’s board, was not legitimate. AFRINIC, and its receiver Mr. Gowtamsingh Dabee, applied to end the period of receivership and to confirm the status of its board. A judgement [PDF] delivered on Monday approved that application. Supreme Court of Mauritius judge L. Aujayeb found that the receiver has acted appropriately given he faced extraordinary circumstances that aren’t explicitly described in AFRINIC’s constitution. The judge therefore found that the September 2025 election was legitimate and therefore its board is, too. The judge also felt that the continued presence of a receiver is not appropriate now that a board is in place. “AFRINIC cannot be allowed to remain in a confusing state of governance with two centres of executive decision-making,” the judgement states. The judgment also points out that ending the receivership does not mean CIL cannot pursue its other cases regarding AFRINIC. It also orders AFRINIC to appoint a CEO – which it has already done, naming telecoms and internet governance veteran Mike Silber as its next leader, effective January 1 2027. AFRINIC has hailed the decision as “a significant milestone in AFRINIC’s institutional recovery.” However, the registry is not out of the woods. Its list of court cases records 40 ongoing matters, many of them involving CIL. ®",
+   "date_published": "2026-12-15T00:32:03+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=263294&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764770bed5",
+   "_first_seen": "2026-12-15T00:37:46+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76477f8374": {
+   "title": "House Rules tees up full vote on NDAA, FISA renewal",
+   "url": "https://cyberscoop.com/house-rules-committee-advances-ndaa-fisa-section-702-reauthorization/",
+   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2019/10/41171367942_d7ddb9cc81_o.jpg\" alt=\"41171367942_d7ddb9cc81_o.jpg\"></p><p>The House Rules Committee on Monday advanced bills to reauthorize defense spending and the government’s spying powers under Section 702 of the Foreign Intelligence Surveillance Act.</p> \n \n \n \n<p>The committee passed both bills over the objection of Democrats, who were seeking changes to both bills.</p> \n \n \n \n<p>The National Defense Authorization Act has become one of Congress’ primary vehicles for cybersecurity legislation in recent years. <a href=\"https://rules.house.gov/sites/evo-subsites/republicans-rules.house.gov/files/documents/ndaa27_hr_xml.pdf\">This year’s version</a> includes provisions aligning the Pentagon’s post-quantum encryption migration plans with timelines from a recent White House executive order, establishing an Army pilot program for commercial AI cybersecurity tools, and creating a new, department-wide risk management software system.</p> \n \n \n \n<p>It also currently <a href=\"https://cyberscoop.com/stop-csam-act-ndaa-encryption-section-230-hawley-durbin/\">includes</a> the Stop CSAM Act, which could have a major impact on social media and consumer encryption.</p> \n \n \n \n<p>Republican leadership faced <a href=\"https://thehill.com/homenews/house/6272960-house-gop-rebels-block-ndaa-fisa/\">resistance</a> to passing a clean FISA reauthorization. Privacy advocates in both parties have tried to block the bill in an effort to force reforms.</p> \n \n \n \n<p>An amendment offered by Rep. Jim McGovern, D-Mass., that would have inserted language requiring law enforcement agencies to obtain a warrant before querying U.S. persons in the database was defeated 5-6.</p> \n \n \n \n<p>Rep. Mary Gay Scanlon, D-Pa., noted that the House has already voted to reauthorize Section 702 “after members of both parties raised concerns that it lacks a warrant requirement.”</p> \n \n \n \n<p>“We’re seeing increasing attention from the courts suggesting that a warrant is required,” said Scanlon. We’re back this week voting on the same bill, with Republican leadership’s only change being to shorten the reauthorization from three years to two, so that leaves the serious privacy concerns from both Republicans and Democrats unanswered.”</p> \n \n \n \n<p>Representative Austin Scott, R-Ga., claimed that the Republican alternative has sufficient language “that says that if a warrant was not obtained, then the information cannot be used in the prosecution of a U.S. citizen.”</p> \n \n \n \n<p>“I feel that this additional provision that has been put in allows us to stop [terrorist] attacks and at the same time protects American citizens from prosecution from the United States government,” said Scott.</p> \n<p>The post <a href=\"https://cyberscoop.com/house-rules-committee-advances-ndaa-fisa-section-702-reauthorization/\">House Rules tees up full vote on NDAA, FISA renewal</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
+   "date_published": "2026-12-14T23:22:20+00:00",
+   "authors": [
+    {
+     "name": "djohnson"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76477f8374",
+   "_first_seen": "2026-12-15T00:37:46+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76477fe8dc": {
+   "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
+   "content_html": "The campaign, powered by the Artex penetration-testing framework, is one of several that have targeted the critical Microsoft vulnerability in recent days.",
+   "date_published": "2026-12-14T23:18:26+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt00c2d6587369919f/6b2062c60b77f1064672b37a/digitalkey_vectorfusionart_shutterstock.jpg?width=1600&amp;quality=80&amp;disable=upscale"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Jai Vijayan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76477fe8dc",
+   "_first_seen": "2026-12-15T00:37:46+00:00"
   }
  }
 }
