@@ -1,27 +1,12 @@
 {
- "updated": "2026-12-15T18:56:46+00:00",
+ "updated": "2026-12-15T20:41:28+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-15T11:21:39+00:00",
-  "newest": "2026-12-15T18:43:47+00:00",
-  "new_items": 12
+  "oldest": "2026-12-15T11:45:37+00:00",
+  "newest": "2026-12-15T20:31:28+00:00",
+  "new_items": 4
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e764121799f": {
-   "title": "Trump cyber chief nominee vows to address escalating threats, dodges questions about 2020 election",
-   "url": "https://therecord.media/national-cyber-director-trump",
-   "content_html": "President Donald Trump’s nominee to be the next White House cyber czar offered vague plans on how to address the rise of AI-enabled hacks and restore the hollowed-out federal cyber workforce.",
-   "date_published": "2026-12-10T18:59:53+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/Davies_nomination_47dcc46b92.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764121799f",
-   "_first_seen": "2026-12-10T19:04:32+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e76413c99a2": {
    "title": "Senators grill national cyber director nominee on post-quantum cryptography, conflicts of interest, federal staffing levels",
    "url": "https://cyberscoop.com/kirsten-davies-confirmation-hearing-stock-trades-cmmc-pause/",
@@ -33,91 +18,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76413c99a2",
-   "_first_seen": "2026-12-10T20:48:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76413f0aec": {
-   "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2024/01/26/microsoft-red-header.jpg\" alt=\"microsoft-red-header.jpg\"></p>Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
-   "date_published": "2026-12-10T20:27:01+00:00",
-   "authors": [
-    {
-     "name": "Lawrence Abrams"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76413f0aec",
-   "_first_seen": "2026-12-10T20:48:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764139ee30": {
-   "title": "Sechster Toter beim Unfall in russischem Atomforschungszentrum",
-   "url": "https://www.heise.de/news/Sechster-Toter-beim-Unfall-in-russischem-Atomforschungszentrum-11556782.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Sechster-Toter-beim-Unfall-in-russischem-Atomforschungszentrum-11556782.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/6/3/2/hp-dcf3002df091f9fe.jpeg\" alt=\"Flagge der russischen Föderation\"></a></p><p>Bei dem Unfall in der Atomforschungsanlage in Sarow in Russland sind laut Betreiber Rosatom sechs Menschen gestorben. Bislang war von fünf Toten die Rede. \n</p>",
-   "date_published": "2026-12-10T20:02:12+00:00",
-   "authors": [
-    {
-     "name": "Werner Pluta"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764139ee30",
-   "_first_seen": "2026-12-10T20:48:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76413a6a8e": {
-   "title": "Sharing Isn't Caring: Break One System, Chill a Whole Industry",
-   "url": "https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk",
-   "content_html": "Entire industries are increasingly relying on the same operational technology and software supply chains, which is driving up the economic impact of cyberattacks, experts warn.",
-   "date_published": "2026-12-10T19:58:07+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt7349de8308dd0406/6b1825147b8473f137ea6062/jenga-tower-pulling-one-piece-Black_Salmon-shutterstock.jpg?width=1600&amp;quality=80&amp;disable=upscale"
-    }
-   ],
-   "authors": [
-    {
-     "name": "Robert Lemos"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76413a6a8e",
-   "_first_seen": "2026-12-10T20:48:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76413ba47d": {
-   "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
-   "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/05/27/FBI.jpg\" alt=\"FBI.jpg\"></p>The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will likely be significantly higher. [...]",
-   "date_published": "2026-12-10T19:47:24+00:00",
-   "authors": [
-    {
-     "name": "Lawrence Abrams"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76413ba47d",
-   "_first_seen": "2026-12-10T20:48:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764127b118": {
-   "title": "Canon, Polaroid oder Instax: Welcher Fotodrucker fürs Handy am schönsten druckt",
-   "url": "https://www.heise.de/bestenlisten/testsieger/canon-polaroid-oder-instax-welcher-fotodrucker-fuers-handy-am-schoensten-druckt/z6575c1?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p>Ein Fotodrucker fürs Handy macht aus Smartphone-Fotos wieder echte Bilder zum Anfassen. Wir haben 17 Modelle getestet und zeigen die zehn besten.</p>",
-   "date_published": "2026-12-10T19:13:38+00:00",
-   "authors": [
-    {
-     "name": "heise online"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764127b118",
-   "_first_seen": "2026-12-10T20:48:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764127d9bc": {
-   "title": "At least 7 state unemployment systems remain offline after cyberattacks leveraged by AI",
-   "url": "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/",
-   "content_html": "<p><img src=\"https://statescoop.com/wp-content/uploads/sites/6/2022/02/GettyImages-172752359-1.jpg\" alt=\"GettyImages-172752359-1.jpg\"></p><p>The post <a href=\"https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/\">At least 7 state unemployment systems remain offline after cyberattacks leveraged by AI</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
-   "date_published": "2026-12-10T19:12:26+00:00",
-   "authors": [
-    {
-     "name": "Greg Otto"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764127d9bc",
    "_first_seen": "2026-12-10T20:48:30+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e764134a00b": {
@@ -9319,6 +9219,62 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7647f1d73f",
    "_first_seen": "2026-12-15T18:56:46+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764605f476": {
+   "title": "NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers",
+   "url": "https://www.theregister.com/security/2026/12/15/nemesiis-worm-comes-alive-hunts-and-infects-unpatched-microsoft-iis-servers/5316807",
+   "content_html": "Attackers exploiting NemesIIS, the critical code-injection vulnerability in Microsoft's .NET Framework, are using a worm named NemesIIS Autohunt to automate victim discovery and infection, according to ESET researchers. “The worm is designed to discover, exploit, and report internet-facing Microsoft IIS / ASP.NET web servers,” the endpoint security shop warned in a series of posts on X. The worm delivers a downloader designed to fetch and execute additional malware, according to ESET principal malware researcher Anton Cherepanov. “Attackers may deliver different payloads to different victims,” Cherepanov told The Register. “In some cases, we observed the attackers behind this worm deploying a Monero cryptocurrency miner,” he said. “However, this does not mean it is the only payload they can deliver to compromised systems.” ESET has observed “a few dozen” instances of the worm, in addition to 91 web shells deployed across 48 vulnerable servers. The worm campaign “is likely more widespread, as our visibility is limited to systems running ESET security software,” Cherepanov said. NemesIIS Autohunt appears to have been written by a Chinese-speaking author, as all progress and status messages are in Simplified Chinese. The malware allows the attacker to specify victims, or it can automate that piece, too. For auto-targeting, the worm randomly selects countries but has a roughly 70 percent probability of choosing from a preferred list of 34. These include the US, UK, China, Russia, France, Germany, the Netherlands, Canada, Australia, and Japan. The full list, however, includes 108 countries and territories. “The worm then downloads the selected country's IP zone list from the legitimate www.ipdeny[.]com service, randomly selects a /16 block, and exhaustively scans it on ports 80 and 443 using 512 concurrent threads,” the researchers said on X. It then identifies servers running IIS with ASP.NET and attempts to exploit those vulnerable to NemesIIS. ESET also published a list of indicators of compromise, so check those out to assist in worm hunts. Meet your NemesIIS Microsoft disclosed and patched NemesIIS (CVE-2026-142748) during last week’s Patch Tuesday event, and, within hours of disclosure, the bug was under widespread exploitation, with attackers abusing the vulnerability to deploy web shells, execute commands, steal credentials, and drop other malware including Cobalt Strike. ThreatLocker CEO Danny Jenkins, in an earlier interview with The Register, called NemesIIS “one of the most dangerous vulnerabilities I’ve seen in my career.” “I was on the phone with the FBI on Wednesday and they said 3 million businesses are currently vulnerable,” Jenkins said. “We saw exploit attempts within three minutes of the announcement, and have seen at least 100 attempted cases. I expect we will see those for some time.” Over the weekend, ransomware crews joined in, abusing the flaw to infect systems with data-locking malware. Additionally, at least three separate security firms found exposed attack servers that indicate Chinese-speaking attackers exploited the CVE to plant web shells on upwards of 90 US government servers belonging to organizations including NASA, the US Department of Energy, national laboratories, and national security facilities. Researchers also said that their analysis indicates that attackers are using ARTEX or another agentic AI framework to exploit NemesIIS. ®",
+   "date_published": "2026-12-15T20:31:28+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5316835&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764605f476",
+   "_first_seen": "2026-12-15T20:41:28+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646009e98": {
+   "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/15/deutz.jpg\" alt=\"deutz.jpg\"></p>Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
+   "date_published": "2026-12-15T20:08:32+00:00",
+   "authors": [
+    {
+     "name": "Bill Toulas"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646009e98",
+   "_first_seen": "2026-12-15T20:41:28+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764603e331": {
+   "title": "Chinese national charged for providing internet services to Myanmar scam compounds",
+   "url": "https://therecord.media/myanmar-scam-centers-chinese-national-charged-internet-services",
+   "content_html": "U.S. prosecutors said Wu Huagang ran Laos Mobile, a company set up to offer internet access and proxy services to scam centers located in Myanmar.",
+   "date_published": "2026-12-15T19:40:39+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/wu_huagang_3a1103ea77.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764603e331",
+   "_first_seen": "2026-12-15T20:41:28+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76460eab34": {
+   "title": "Top 10: Die beste Smartwatch mit EKG im Test – Herzgesundheit im Blick",
+   "url": "https://www.heise.de/bestenlisten/testsieger/top-10-die-beste-smartwatch-mit-ekg-im-test-herzgesundheit-im-blick/02n25tj?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p>Vorhofflimmern bleibt oft unbemerkt, die richtige Gesundheitsuhr kann Hinweise darauf geben. Wir zeigen die besten Smartwatches mit EKG aus unseren Tests.</p>",
+   "date_published": "2026-12-15T19:18:23+00:00",
+   "authors": [
+    {
+     "name": "heise online"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76460eab34",
+   "_first_seen": "2026-12-15T20:41:28+00:00"
   }
  }
 }
