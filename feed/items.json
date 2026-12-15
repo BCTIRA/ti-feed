@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-15T00:37:46+00:00",
+ "updated": "2026-12-15T02:32:06+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-14T13:12:16+00:00",
-  "newest": "2026-12-15T00:32:03+00:00",
-  "new_items": 4
+  "oldest": "2026-12-14T13:16:54+00:00",
+  "newest": "2026-12-15T01:19:32+00:00",
+  "new_items": 3
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e7642a591ce": {
@@ -20,34 +20,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7642a591ce",
-   "_first_seen": "2026-12-10T03:14:53+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642a00d22": {
-   "title": "Cyberattacks hit at least 17 states’ unemployment systems, 7 take portals offline, reports say",
-   "url": "https://databreaches.net/2026/12/09/cyberattacks-hit-at-least-17-states-unemployment-systems-7-take-portals-offline-reports-say/",
-   "content_html": "Geoff Mulvihill reports: Cyberattacks hit at least 17 states’ unemployment systems over the last six days, causing at least seven to take their portals offline, a government official told The Associated Press on Wednesday. The official in an affected state, who was not authorized to speak publicly about the situation, said the U.S. Labor Department...",
-   "date_published": "2026-12-10T02:20:44+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642a00d22",
-   "_first_seen": "2026-12-10T03:14:53+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7642ac96c1": {
-   "title": "Nvidia blames ransomware gang's leak on third-party supplier",
-   "url": "https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739",
-   "content_html": "Nvidia claims that most of the stolen data that ransomware criminals leaked on Tuesday came from a third-party supplier and doesn’t involve its customers or employees. “The majority of the Nvidia information presented by the threat actor is technical information originating from a third-party supplier’s environment,” a Nvidia spokesperson told The Register on Wednesday. “We have no indication that the threat actor possesses Nvidia customer or employee data.” The Nvidia spokesperson declined to identify the leaky supplier. A day earlier, ransomware-as-a-service operation The Gentlemen claimed it had posted “all Nvidia data” that affiliates allegedly stole in November. According to the extortionists, the files contained confidential engineering documents and other intellectual property, along with tens of thousands of emails. The data thieves also chastised the AI chipmaker for not notifying investors or federal regulators about the breach. “On November 17, 2026, I closely monitored the figures in your annual report and listened carefully to the NVIDIA 3rd Quarter FY27 Financial Results audio conference. Not a single word was mentioned about our incident,” The Gentlemen posted on X. Two weeks after The Gentlemen claimed to have hacked Nvidia, another ransomware operation – Inc Ransomware – claimed it stole about 650 GB of confidential information from the AI chipmaker. Nvidia has not confirmed a breach, nor that it is investigating Inc’s claims. ®",
-   "date_published": "2026-12-10T01:27:58+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5304620&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7642ac96c1",
    "_first_seen": "2026-12-10T03:14:53+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e7642b1b8f6": {
@@ -9612,6 +9584,45 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76477fe8dc",
    "_first_seen": "2026-12-15T00:37:46+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647746262": {
+   "title": "FTC Rescinds Policy Statement On Breaches Suffered By Health Apps",
+   "url": "https://databreaches.net/2026/12/14/ftc-rescinds-policy-statement-on-breaches-suffered-by-health-apps/",
+   "content_html": "Carolyn V. Metnick, Megan Miller, and Michael D. Sutton or Sheppard, Mullin, Richter &amp; Hampton LLP write: The Federal Trade Commission (“FTC”) recently reiterated that the Health Breach Notification Rule (the “Rule”) governs health information derived from apps and tools such as fitness trackers, virtual health assistants, and mental health and wellness apps.[1] This move...",
+   "date_published": "2026-12-15T01:19:32+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647746262",
+   "_first_seen": "2026-12-15T02:32:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7647746260": {
+   "title": "RU: Moscow film school suspends instructor after hackers expose sexual harassment allegations",
+   "url": "https://databreaches.net/2026/12/14/ru-moscow-film-school-suspends-instructor-after-hackers-expose-sexual-harassment-allegations/",
+   "content_html": "Daryna Antoniiuk reports: A Moscow film school has suspended one of its instructors and launched an internal investigation after hackers defaced its website over the weekend with accusations that the faculty member sexually harassed female students. The Moscow Institute of Film and Television (GITR) said Monday that it had set up an independent commission to...",
+   "date_published": "2026-12-15T01:19:32+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7647746260",
+   "_first_seen": "2026-12-15T02:32:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764774625e": {
+   "title": "Barnes & Noble warns customers of data breach",
+   "url": "https://databreaches.net/2026/12/14/barnes-noble-warns-customers-of-data-breach/",
+   "content_html": "Carlos Robles reports: Barnes &amp; Noble has warned customers that their personal information and order details were exposed in a data breach at a third-party service provider. The company said customers could receive fraudulent emails or text messages referencing their orders. In a notice to customers on Monday, Barnes &amp; Noble said it had been...",
+   "date_published": "2026-12-15T01:19:32+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764774625e",
+   "_first_seen": "2026-12-15T02:32:06+00:00"
   }
  }
 }
