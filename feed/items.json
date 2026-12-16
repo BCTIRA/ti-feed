@@ -1,55 +1,12 @@
 {
- "updated": "2026-12-15T23:12:30+00:00",
+ "updated": "2026-12-16T00:32:29+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-15T12:13:05+00:00",
-  "newest": "2026-12-15T22:56:54+00:00",
-  "new_items": 6
+  "oldest": "2026-12-15T12:16:59+00:00",
+  "newest": "2026-12-16T00:15:36+00:00",
+  "new_items": 1
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e764143de8b": {
-   "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
-   "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2024/12/10/hacker-box.jpg\" alt=\"hacker-box.jpg\"></p>An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]",
-   "date_published": "2026-12-10T23:23:15+00:00",
-   "authors": [
-    {
-     "name": "Lawrence Abrams"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764143de8b",
-   "_first_seen": "2026-12-10T23:44:56+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764146d9e7": {
-   "title": "Acorn Computers co-founder Chris Curry ushered in the Arm processor",
-   "url": "https://www.theregister.com/systems/2026/12/10/acorn-computers-co-founder-chris-curry-ushered-in-the-arm-processor/5315952",
-   "content_html": "Prominent British technologist and entrepreneur Chris Curry, whose company Acorn Computers built the first Arm processor, has died at the age of 80. Curry’s contribution to the technology industry is hard to overstate. He worked alongside Clive Sinclair at Sinclair Radionics, where contributed heavily to the company’s “Executive” pocket calculator – the first device of its type that sold for a then-startlingly-low £79. After one of Sinclair’s regular corporate collapses, Curry created a build-it-yourself microcomputer kit called the MK14. Both machines helped to make digital devices mainstream and paved the way for more consumer-friendly personal computers to reach the market in the mid-to-late 1970s. In the UK, the BBC decided it should create educational programs about computers and that they would be most effective if viewers were all using the same machine. The Beeb therefore sought a supplier to build it a branded computer. Enter Curry, now at a company called Acorn Computers that he cofounded with Hermann Hauser. Acorn bid for the gig and won, creating the BBC Microcomputer powered by the 6502 processor. The machine went on sale in 1981 and shifted 1.5 million units. Acorn also created and sold computers under its own brand, and as it tried to develop those and create a next-gen BBC Micro, its engineers became frustrated with the processors of the day. So the company decided to develop its own processor architecture, and chips, based on the Reduced Instruction Set Computer (RISC) approach to chip design. The first Arm processor was the result of that effort and Acorn sold it as a co-processor for the BBC Micro. Acorn eventually refined its processor and in 1987 started selling it in a range of PCs called the Archimedes. By that time, clones of IBM PCs dominated the market and software developers started to shy away from rival platforms. Acorn then received a curious offer from Apple, which wanted a power-efficient chip to power its forthcoming Newton handheld device. Apple proposed to create a new entity that would license Acorn’s chip tech. In November 1990, the company now known as Arm came into being under the name Advanced RISC Machines Ltd, as a joint venture between Acorn, Apple, and chipmaker VLSI Technology (now NXP Semiconductors). The rest is history: Arm went from strength to strength and its processors now power many billions of devices. The modern smartphone is unimaginable without Arm processors, and the Arm architecture is an integral part of Nvidia's tech and therefore the AI boom. Curry therefore had a hand in creating one of the world’s most widely used technologies, giving him a technological and cultural footprint that few Britons – indeed, few people – can rival. Arm posted news of Curry’s death on Thursday. “We’re saddened by the passing of Chris Curry, a computing pioneer and co-founder of Acorn Computers,” the company wrote. “Chris helped build the company and engineering culture that gave rise to the first Arm processor. We’re grateful for the role he played in laying the foundations for the Arm compute platform as we know it today and for his lasting contribution to computing innovation.” ®",
-   "date_published": "2026-12-11T00:14:20+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=227990&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764146d9e7",
-   "_first_seen": "2026-12-11T01:04:20+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764146d9e5": {
-   "title": "Pour one out for TensorFlow as Google stops working on its groundbreaking ML library",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/10/pour-one-out-for-tensorflow-as-google-stops-working-on-its-groundbreaking-ml-library/5315937",
-   "content_html": "In case you need someone to call it: PyTorch just won the decade-long competitive battle with TensorFlow for the future of AI development. Wednesday's release of Google TensorFlow 2.22 came with the news that the math library will go into maintenance mode — meaning Google won't add new features. “For this and future releases, we will continue to focus our resources exclusively towards fixing critical bugs and updating dependencies,” Google Product Solutions Engineer Rodney Witcher wrote in the post announcing version 2.22. With Google winding down feature development, TensorFlow will join an infamously long list of projects sidelined or discontinued by the Chocolate Factory, including Google Reader (RIP), Chromecast, Picasa, Google Glass, Stadia, Google+, Google Wave, and many others. The bits are housed here if anyone cares to squirrel them away for safekeeping. Maintenance mode for current users Going forward, Google will keep TensorFlow alive to provide stability for instances currently running in production. This includes shipping critical bug and security fixes from Google and contributors in minor or patch releases. The software will also be refreshed as its dependencies are updated, most notably Python. Keeping to Google’s proclamation, this new release features minor, expected updates. The updated TensorFlow library now supports the second-to-latest version of Python, v3.14 (a tradition to give time for Python’s C extensions to catch up). The default package supports Nvidia’s CUDA 12.5 toolkit and cuDNN 9.10 deep learning library, while a separate package supports CUDA 13.0 and cuDNN 9.12. Google did not disclose how long it will keep the library updated. To write generative AI applications, users can code against the Keras API, which can distribute the work to JAX’s array operations and transformations—or even use the Linux Foundation’s PyTorch as an underlying backend. Or — no hard feelings — they can run PyTorch workloads on Google's Tensor Processing Units using TorchTPU. TensorFlow Lite users should migrate to LiteRT, Google’s cross-platform inference runtime, the company advised. Tensors, not matrices Originally an internal project to replace an earlier-generation ML library, TensorFlow was unveiled in November 2015 in a white paper by Martín Abadi, Jeff Dean, and Google colleagues. The paper laid out a unified architecture for running machine learning training and inference across distributed systems. With TensorFlow, data is represented as tensors (including scalars, vectors, matrices, and higher-dimensional arrays) that flow between operations in a portable computation graph, which Google designed to scale machine learning workloads across everything from mobile phones to entire datacenters. Google also developed its own custom-built hardware accelerators, the Tensor Processing Units (TPUs), to speed up neural network computations. Dynamic graphs killed the static prereq The following year, Facebook (now Meta) began developing its own ML library, PyTorch, which was publicly released in early 2017. Many data scientists and researchers gravitated toward it, thanks to its Pythonic orientation and the fact that it didn’t peskily demand entire computation graphs be defined up front (“dynamic graphs”). In 2019, Google overhauled TensorFlow, making eager execution the default, but by then PyTorch had already gained considerable traction among AI researchers. A Google Trends query roughly depicts how TensorFlow gained interest through the early 2020s, after which it leveled off while curiosity about PyTorch continued to grow. In January, Hugging Face dropped support for TensorFlow in its Transformers framework of pre-trained models. As a result, AI research company Elyadata moved TensorFlow from its “trial” to “hold” category, advising interested parties that “a migration to PyTorch should be costed and scheduled rather than deferred indefinitely.” Seeing the writing on the wall in 2025, Nanyang Technological University Assistant Professor Pan Xinghan wrote on Medium that “The future of deep learning is being written in PyTorch. TensorFlow isn’t the standard anymore. It’s the past.\" ®",
-   "date_published": "2026-12-11T00:14:20+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5315946&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764146d9e5",
-   "_first_seen": "2026-12-11T01:04:20+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7641684399": {
    "title": "Nvidia won’t sell GPUs to ‘regional cloud providers’ - will ship entire systems it owns instead",
    "url": "https://www.theregister.com/systems/2026/12/11/nvidia-wont-sell-gpus-to-regional-cloud-providers-will-ship-entire-systems-it-owns-instead/5315995",
@@ -9241,6 +9198,21 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76461294b1",
    "_first_seen": "2026-12-15T23:12:30+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76462e28bb": {
+   "title": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets",
+   "url": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
+   "content_html": "An unknown, AI-assisted criminal - and possibly others - exploited a critical VMware vCenter authentication-bypass bug (CVE-2026-123903) to hijack its Single Sign-On (SSO) directory and steal a SAML token-signing private key. Broadcom disclosed the vulnerability in the VMware Directory Service just ahead of the Thanksgiving holiday, alongside three other critical flaws. CVE-2026-123903 earned a 9.8 out of 10 CVSS rating, and the vendor urged customers to upgrade to a fixed version of vCenter. On Tuesday, the US Cybersecurity and Infrastructure Security Agency (CISA) added the CVE to its Known Exploited Vulnerabilities catalog, setting a Friday deadline for federal agencies to patch the hole. “An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potentially allowing administrator account creation and access to sensitive vCenter SSO information,” CISA warned. It appears this has already happened to at least one organization in Japan, according to exposure and vulnerability management firm Hive Pro. Broadcom didn’t immediately respond to The Register’s inquiries about the scope of exploitation, and what attackers did after breaking into the vulnerable vCenter implementation. In a December 10 alert, Hive Pro reported that “an unattributed, AI-assisted threat actor weaponized CVE-2026-123903” to gain unauthenticated administrator privileges over the vCenter SSO directory of an internet-facing vCenter appliance just five days after Broadcom fixed the flaw. The appliance hadn’t been patched, and it took the miscreant less than one second to break into it. The attacker used a proof-of-concept (PoC) that had been published on GitHub - but turned “a read-only proof into a persistent attack tool,” according to Hive Pro. Instead of simply copying the PoC's workflow, the AI agent wrote its own helper that reused the exploit primitive while stripping out every safety check and automatic rollback. Here’s how the exploit works, according to the threat hunters: The exploit claims the SSO administrator identity in a SASL SRP bind and then sends a deliberately invalid proof made of 20 zero bytes. The server rejects the bind with an \"invalidCredentials\" error but never clears the claimed identity from the connection, so every later LDAP request on that same TCP session runs with full administrator rights, no password or key needed. Then, using this hijacked session, the attacker created a new directory user named “Service Monitor” to look like a legitimate service account, and added it to the administrators group. This allowed the attacker, who now had admin-level privileges, to log in with the account’s password, enabling continued access even if the vuln was patched. Within 69 seconds of exploiting the CVE, the miscreant dumped the SSO directory over the Lightweight Directory Access Protocol (LDAP) session. This directory contained more than 1,500 entries and covered users, groups, service principals, access control lists, certificates, identity provider and relying party settings, and product license keys. Next, the attacker stole the Security Token Service (STS) SAML signing private key and the Kerberos master key, and saved the STS key as a ready-to-use PEM file. This would allow someone to forge SAML tokens for any vCenter user, bypassing passwords and multi-factor authentication - although Hive Pro notes that it did not detect any forgery. Additionally, the intruder harvested 28 accounts’ Secure Remote Password (SRP) protocol verifiers, and while they didn’t have any success cracking the passwords, “the stolen verifiers remain open to future cracking,” we’re told. Hive Pro didn’t immediately respond to The Register's inquiries, including if it had seen additional attacks since it published the post we've reported. The security shop does recommend immediately applying the patch, if you haven’t already, and blocking public internet access to vCenter. Also, review all SSO administrators, searching for unknown or service-style accounts - such as \"Service Monitor\" (svcmon). Remove any accounts that aren’t approved. If vCenter was exposed before you applied the fix, assume your SAML token-signing key was stolen and rotate the STS signing certificate and key. It’s also a good idea to reset all vCenter and ESXi credentials because, as Hive Pro notes, “their stolen password verifiers can be cracked offline at any time.”®",
+   "date_published": "2026-12-16T00:15:36+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5263225&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76462e28bb",
+   "_first_seen": "2026-12-16T00:32:29+00:00"
   }
  }
 }
