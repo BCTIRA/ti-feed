@@ -1,73 +1,12 @@
 {
- "updated": "2026-12-16T03:31:16+00:00",
+ "updated": "2026-12-16T04:36:26+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-15T12:36:45+00:00",
-  "newest": "2026-12-16T03:04:14+00:00",
+  "oldest": "2026-12-15T12:41:17+00:00",
+  "newest": "2026-12-16T04:17:34+00:00",
   "new_items": 1
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7641684399": {
-   "title": "Nvidia won’t sell GPUs to ‘regional cloud providers’ - will ship entire systems it owns instead",
-   "url": "https://www.theregister.com/systems/2026/12/11/nvidia-wont-sell-gpus-to-regional-cloud-providers-will-ship-entire-systems-it-owns-instead/5315995",
-   "content_html": "Nvidia CEO Jensen Huang has promised his company will stop its hardware illegally reaching China by ending sales of it to some cloud operators. In prepared remarks delivered to the US House Intelligence Committee, Huang admitted Nvidia’s export compliance efforts saw some of its products diverted to China in defiance and/or contravention of US export bans. “The supply chain for chips and computers is vast and complex,” he said. “That complexity explains how diversion happens. It does not excuse it.” Nvidia’s plan to stop its hardware ending up in the wrong place is to stop selling it to what Huang described as “regional cloud providers.” For such buyers, Nvidia hopes to “supply complete, integrated computer systems and retain ownership of them for their entire useful life, giving us visibility into where every system is and who is using it.” Huang said Nvidia will carry out “periodic physical inspections and deploying NVIDIA Fleet Intelligence designed to verify GPU identity and location.” Customers of this sort will also be required to disclose the identity of their end users to NVIDIA and secure any permits they need from Washington before Nvidia will rent them any hardware. Once their kit is in place, Huang said “Nvidia’s intelligence team will also share relevant intelligence with the U.S. government to help detect unauthorized end use.” Nvidia’s fleet Intelligence tech would establish the location of every system. End-user disclosure and licensing would establish who is using it. The recently returned CEO proposed to start this regime immediately for sales of Nvidia’s Vera Rubin generation hardware to regional cloud providers. Huang didn’t define a “regional cloud provider” but said this regime “would have addressed the diversion concerns raised about Megaspeed: A cloud provider cannot resell systems it does not own.” The US recently restricted sales of advanced AI hardware to any buyers in Indonesia, Malaysia, Singapore, Thailand, and Brazil. The Register fancies that’s what Huang means by a regional cloud, meaning buyers in those five countries will soon have to rent whole systems from Nvidia and endure surveillance, or go without. Some may decide they can satisfy demand for AI by using other suppliers. Huawei is selling small quantities of its best GPUs outside China, and plenty of up-and-coming western chipmakers claim to have excellent inferencing silicon that’s not explicitly the subject of US export controls. None of those companies can yet match Nvidia for sheer grunt and developers sometimes need to learn new tricks to target their hardware. Huang didn’t explain how this new diversion avoidance regime would impact Nvidia’s finances. The company makes bank by selling GPUs and associated kit outright. Having to shell out for rack-scale systems that include its own products before renting them back to clients will give its accountants plenty to do. In his pre-hearing remarks, Huang also expressed contrition. “My affair with Alice Huang was a serious personal mistake,” he said. “It also reflected poor judgment about security. So did my handling of my devices. I did not protect them the way the leader of a company like NVIDIA must. I should have been more careful. I’m sorry.” ®",
-   "date_published": "2026-12-11T04:33:13+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=225876&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641684399",
-   "_first_seen": "2026-12-11T05:07:35+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764169b0d4": {
-   "title": "Putin bietet USA Rechenzentren in Kohlebergwerken der russischen Arktis an",
-   "url": "https://www.heise.de/news/Putin-bietet-USA-Rechenzentren-in-Kohlebergwerken-der-russischen-Arktis-an-11556976.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Putin-bietet-USA-Rechenzentren-in-Kohlebergwerken-der-russischen-Arktis-an-11556976.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/7/3/4/shutterstock_1881180385-9eba3af424e00edf.jpeg\" alt=\"Professional,Heavy,Industry,Engineer,Worker,Wearing,Safety,Uniform,And,Hard\"></a></p><p>Rechenzentren wären in Russlands Norden und unter der Erde günstiger zu betreiben, auch Strom sei dort billig. Zudem wären sie außer Reichweite von Drohnen.</p>",
-   "date_published": "2026-12-11T04:17:03+00:00",
-   "authors": [
-    {
-     "name": "Frank Schräer"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764169b0d4",
-   "_first_seen": "2026-12-11T05:07:35+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764169b0d3": {
-   "title": "HTC schließt Developer-Portal, beendet Bootlader-Entsperrung",
-   "url": "https://www.heise.de/news/HTC-stellt-Unterstuetzung-fuer-Android-Entwickler-ein-11556952.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/HTC-stellt-Unterstuetzung-fuer-Android-Entwickler-ein-11556952.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/7/2/2/20170510_151656-adef1a680eeae69b.jpeg\" alt=\"4 HTC U11\"></a></p><p>HTC sperrt sein Developer-Portal HTCdev zu. Wer Software downloaden oder Bootloader entsperren möchte, spute sich!</p>",
-   "date_published": "2026-12-11T04:17:03+00:00",
-   "authors": [
-    {
-     "name": "Daniel AJ Sokolov"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764169b0d3",
-   "_first_seen": "2026-12-11T05:07:35+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76416ba0d4": {
-   "title": "Risky Bulletin: Repent, ye sinners, for the IIS cybergeddon acometh",
-   "url": "https://risky.biz/RBNEWS645/",
-   "content_html": "<p>Microsoft patches three IIS vulnerabilities… two of them are already causing a lot of problems, AI attacks take down unemployment insurance systems in 17 US states, Portugal investigates a mega-hack, and HashiCorp takes down its HCP Terraform platform following a hack.</p> \n \n                 \n                 \n                <h3>Show notes</h3> \n                \t<ul> \n                  \t \n                    \t<li><a href=\"https://risky.biz/risky-bulletin-three-bugs-bring-the-iis-cyberpocalypse/\">Risky Bulletin: Three bugs bring the IIS cyberpocalypse</a></li> \n\t\t\t\t\t\t\t\t\t\t \n                 \t</ul>",
-   "date_published": "2026-12-11T03:55:15+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "audio/mpeg",
-     "url": "https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RBNEWS645.mp3"
-    }
-   ],
-   "authors": [
-    {
-     "name": "Risky Business Media"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76416ba0d4",
-   "_first_seen": "2026-12-11T05:07:35+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e764178c5f5": {
    "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
    "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
@@ -9246,6 +9185,19 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76463f495e",
    "_first_seen": "2026-12-16T03:31:16+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764630b1b3": {
+   "title": "Apple liefert die ersten in den USA gebauten Mac mini aus",
+   "url": "https://www.heise.de/news/Apple-liefert-die-ersten-in-den-USA-gebauten-Mac-mini-aus-11562283.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Apple-liefert-die-ersten-in-den-USA-gebauten-Mac-mini-aus-11562283.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/4/0/0/ternusmacmini-d0ab19e65b76edc6.jpeg\" alt=\"John Ternus, hier mit einem Mac mini M4\"></a></p><p>Die im texanischen Houston zusammengesetzten Mini-PCs mit M6- und M5-Pro-Chips sind für den US-Markt gedacht. Es kostet Apple mehr als 60 Milliarden US-Dollar.</p>",
+   "date_published": "2026-12-16T04:17:34+00:00",
+   "authors": [
+    {
+     "name": "Frank Schräer"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764630b1b3",
+   "_first_seen": "2026-12-16T04:36:26+00:00"
   }
  }
 }
