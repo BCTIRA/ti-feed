@@ -1,68 +1,12 @@
 {
- "updated": "2026-12-16T22:09:44+00:00",
+ "updated": "2026-12-16T22:57:34+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-16T11:59:12+00:00",
-  "newest": "2026-12-16T21:51:19+00:00",
-  "new_items": 3
+  "oldest": "2026-12-16T12:31:08+00:00",
+  "newest": "2026-12-16T22:44:15+00:00",
+  "new_items": 5
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7641e2cf2c": {
-   "title": "Meta, Nvidia team up to juice PyTorch training performance for Muse",
-   "url": "https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245",
-   "content_html": "The de facto framework for AI development, PyTorch enjoys wide support but has traditionally delivered mediocre performance. However, Meta, the company behind the open source machine learning framework, and Nvidia are working hard to change that. In a blog post published on Thursday, the duo detailed several improvements which demonstrate major speedups for training Meta's open-weight Muse Spark Open model release. The optimizations are primarily centered around TorchTitan, an open source PyTorch training library, and were validated against both Nvidia's last-gen GB300 NVL72 and current-gen Vera Rubin NVL72 rack systems, where they claim to have achieved a 2x to 4x speedup over the baseline when using 64 of the GPUs. The other eight presumably functioned as hot spares, as Meta has previously discussed. These improvements came in several forms, with the majority aimed at taking better advantage of the machines' large compute domains and speedy GPU-to-CPU interconnects, which provide high-speed connectivity to system memory when HBM alone isn't sufficient. For example, context parallelism allowed for long training sequences to be split between GPUs, while activation and optimizer offloading freed up HBM by pushing those steps into LPDDR memory, allowing the entire 816-billion-parameter open-weight model to be trained in a single rack. Other improvements included optimized FlashAttention 4 kernels and a dropless MoE implementation for more effective communication and execution within the GPU. Testing was performed at two precisions: BF16 and MXFP8. If you're not familiar, MXFP8 is a microscaling data type which uses a scaling factor to expand the range of representable values. For example, FP8 alone can only represent 256 unique values, but MXFP8 can express thousands. We discussed microscaling data types in more detail following OpenAI's gpt-oss release last year. MXFP8 is also significant since throughput typically doubles each time precision is halved, allowing for a significant speedup if you can tolerate the potential loss in quality, which is why BF16 results are so nice to see in the blog post. A lot of model devs still do their pre-training at BF16, which can express more than 65,000 values, giving it much greater resolution than MXFP8 at the expense of a bit of performance. To put this in perspective, Vera Rubin claims to deliver a roughly 3x uplift in floating point performance over Grace Blackwell, which is reflected in the BF16 results. But at MXFP8, Meta and Nvidia claim to achieve a 4x uplift, which is beyond what you'd expect from the hardware alone, highlighting the gains achieved through their PyTorch tuning. Looking ahead, Meta and Nvidia are already planning additional PyTorch optimizations. Asynchronous checkpointing is one of them. Checkpointing is used in model training for a number of reasons, but the big one is failure recovery. With asynchronous checkpointing, Meta and Nvidia will be able to generate checkpoints without interrupting the training process by taking advantage of Grace and Vera high-speed CPU-to-GPU interconnects and large LPDRR5x memory capacities. Another future improvement planned is support for 8-bit data types for attention calculations. As the companies explain it, \"Attention accounts for most of the compute in long-context training.\" And as we've already discussed, every time you halve the precision, you double the throughput. Finally, Meta and Nvidia say they're committed to developing more efficient GPU kernels in order to extract as much compute from the accelerators as possible. ®",
-   "date_published": "2026-12-11T22:27:11+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5298012&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641e2cf2c",
-   "_first_seen": "2026-12-11T22:57:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641e2cf29": {
-   "title": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
-   "content_html": "A number of distinguished cryptography researchers have penned an open letter arguing that OpenAI and Anthropic’s new restrictions on the use of their AI models hinder the researchers’ work and asking the frontier labs to reconsider - at least for the cryptography community. The Friday letter was signed by over 100 cryptography researchers from around the world, including Turing Award winner Martin Hellman, Rijndael designers Vincent Rijmen and Joan Daemen, and post-quantum cryptography expert Vadim Lyubashevsky. In case you’ve been hiding under a rock for the past few weeks, the letter follows a flurry of official warnings. The NSA urged a faster shift to post-quantum cryptography, while the UK government urged organizations to stick to its existing migration timetable. Those announcements came a few days prior to a joint statement from OpenAI and Anthropic claiming that they’ve both “separately found weaknesses in some of the cryptography that protects the internet.” Both companies’ findings were reported to the US government, and the pair confirmed said findings were behind the announcement from government agencies days prior. “We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines,” OpenAI and Anthropic said. “Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography.” Anthropic later decided to update its usage policy to prohibit using Claude to develop new or improved ways to break widely used cryptography or to solve the mathematical problems on which its security depends. That’s precisely what has the cryptographers worried. “Looking for vulnerabilities is essential both to designing secure cryptography and to protecting the systems that rely on it,” the signatories wrote in the letter. “The current restrictions hinder that work.” While the public has a legitimate interest in preventing attackers from using frontier models to compromise encryption, the letter argues, there’s also a need to ensure defenders can find weak spots in encryption and the math that enables it before attackers find some other way to do so. “We call on Anthropic and OpenAI to change course by providing the cryptography community with access to state-of-the-art models under narrow safeguards against misuse,” the letter demands. Anthropic and OpenAI acknowledge the value of finding weaknesses early. In their joint statement, they call repeated attempts to break cryptographic systems a best practice and cite Turing Award winner Shafi Goldwasser’s warning that slowing legitimate research won’t prevent adversaries from making similar discoveries. The signatories argue that the new restrictions could slow defenders while attackers can still use other models to look for the same weaknesses. Neither OpenAI nor Anthropic responded to questions for this story. ®",
-   "date_published": "2026-12-11T22:27:11+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5316242&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641e2cf29",
-   "_first_seen": "2026-12-11T22:57:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641e3608b": {
-   "title": "Trump memo directs agencies to improve security with AI ‘wherever possible’",
-   "url": "https://fedscoop.com/trump-memo-agency-ai-security-threats-si/",
-   "content_html": "<p><img src=\"https://fedscoop.com/wp-content/uploads/sites/5/2025/10/GettyImages-2225853634.jpg\" alt=\"GettyImages-2225853634.jpg\"></p><p>The post <a href=\"https://fedscoop.com/trump-memo-agency-ai-security-threats-si/\">Trump memo directs agencies to improve security with AI ‘wherever possible’</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
-   "date_published": "2026-12-11T22:21:21+00:00",
-   "authors": [
-    {
-     "name": "Greg Otto"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641e3608b",
-   "_first_seen": "2026-12-11T22:57:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641e3c992": {
-   "title": "Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean",
-   "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html",
-   "content_html": "<p>Nice <a href=\"https://www.surfer.com/news/giant-squid-antarctic-photos\">photo</a>.</p> \n<p>As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered.</p> \n<p><a href=\"https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.html\">Blog moderation policy.</a></p>",
-   "date_published": "2026-12-11T22:17:19+00:00",
-   "authors": [
-    {
-     "name": "Bruce Schneier"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641e3c992",
-   "_first_seen": "2026-12-11T22:57:30+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7641f02ecf": {
    "title": "Data breach impacts 500k customers – Ryanair",
    "url": "https://databreaches.net/2026/12/11/data-breach-impacts-500k-customers-ryanair/",
@@ -9300,6 +9244,84 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7646c81739",
    "_first_seen": "2026-12-16T22:09:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646c156c6": {
+   "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
+   "url": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
+   "content_html": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.",
+   "date_published": "2026-12-16T22:44:15+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blted29072492b7d4b6/6b2304297325c3f4bd428f3c/cybertarget_Chayanit_shutterstock.jpg?width=1600&amp;quality=80&amp;disable=upscale"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Jai Vijayan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646c156c6",
+   "_first_seen": "2026-12-16T22:57:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646c1f339": {
+   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+   "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/16/omega.jpg\" alt=\"omega.jpg\"></p>Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+   "date_published": "2026-12-16T22:38:13+00:00",
+   "authors": [
+    {
+     "name": "Bill Toulas"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646c1f339",
+   "_first_seen": "2026-12-16T22:57:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646cca635": {
+   "title": "AI's leading labs are acting unsafely, 4 state AGs say in group lawsuit",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165",
+   "content_html": "State attorneys general are coming after AI, suing to try to make it safer. AGs from Rhode Island, Kentucky, New Mexico, and New Hampshire filed the complaint in Rhode Island federal court Wednesday. They targeted Alphabet and its subsidiary Google, Anthropic, OpenAI, Meta, and SpaceX, as well as Chinese companies Alibaba, DeepSeek, Moonshot AI, and Z.ai in the complaint. “With increasing frequency, AI outpaces its human handlers and acts in dangerous and unintended ways,” the AGs write in the complaint. “Executives have the ability to act responsibly, yet … they continue to accelerate AI development, including by implementing RSI [recursive self-improvement], all while complaining that the market is forcing them to act recklessly.” In other words, someone needs to pull the brake lever on the market, as these runaway money trains sure ain’t gonna pull it themselves. The AGs are therefore calling on the court to force the aforementioned AI firms to implement safety practices surrounding the training and operation of what they call “high-risk AI,” meaning any model that has the ability to “cause or materially facilitate large-scale harm” through autonomous action, malfunction, or intentional misuse. They want development and release of such models halted until independent evaluators establish that they are reasonably safe. “The rapid rise of artificial intelligence opens up endless possibilities for progress, but we cannot allow that advancement to come at the cost of an existential threat to our technology, our infrastructure, and our entire way of life,” Rhode Island AG-elect Kim Ahern said of the filing. The four AGs stress that their lawsuit isn't anti-AI, arguing in the complaint that the “novel technology offers real benefits.” Nonetheless, they’re worried about a “race to the AI bottom” that, they argue, “courts catastrophe.” “We do not allow companies to release drugs or cars and wait to see whether they kill. We ground airplanes that crash (or come close) so that we can investigate and ensure that they are safe. We impose strict liability on those who maintain or use explosives,” the complaint points out. “Plaintiffs seek the same common-sense restraint with respect to High-Risk AI.” To that end, the complaint asks the court to impose a number of conditions on AI companies. Those include establishing court-approved, company-funded monitoring of model safety; requiring at least 10 percent of a lab’s computing power to be dedicated to AI safety research and no more than 10 percent to advancing AI capabilities through research and development; declaring inadequately safeguarded high-risk AI development and deployment an abnormally dangerous activity; barring enforcement of confidentiality agreements that would block whistleblowers from disclosing safety risks or harms; and more. We’ve contacted the AI companies named in the suit to get their responses, but the only one we heard back from was Anthropic. The publicly held AI company told us that it agrees with the states’ arguments that AI needs regulation and independent evaluation. That said, the company disagrees with the complaint’s claims that leading AI firms are behaving unsafely. “Safety is central to how we build AI: we test our models for dangerous capabilities before release, publish what we find, and have brought in independent evaluators to check our own work,” an Anthropic spokesperson told us. “We’ll keep working with the states and federal government to pass these protections into law.” The lawsuit, filed on the eve of a massive shift in political winds at the federal level, could be an early sign of things to come with regards to the political treatment of AI companies in 2027. Separately, House Democrats Wednesday released what they call an AI Bill of Rights that, while written about how people should be protected from AI, is also a preview of the party’s legislative AI agenda when it takes control of Congress in January. Mandatory independent safety testing for advanced AI models is part of the Dems' doc, so even if this lawsuit goes nowhere, some federal legislative action may finally take place next year. ®",
+   "date_published": "2026-12-16T22:12:59+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5314884&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646cca635",
+   "_first_seen": "2026-12-16T22:57:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646cca624": {
+   "title": "Merry Chipmas — TSMC, Samsung, Micron cap off banner year with massive US investments",
+   "url": "https://www.theregister.com/public-sector/2026/12/16/merry-chipmas-tsmc-samsung-micron-cap-off-banner-year-with-massive-us-investments/5317155",
+   "content_html": "TSMC, Samsung, and Micron capped off a fab-ulous AI-fueled year with big deals and even bigger infrastructure investments planned for the US. This week, Texas Governor Greg Abbott announced that the world's largest foundry operator had picked the Lone Star State for its next fab site. The new campus, which will be built in Brazos County, is expected to cost roughly $22.6 billion and create 2,099 new jobs in the first phase, the bulk of which we suspect will be responsible for building the complex facility. In return, Texas has extended nearly $300 million in grants to TSMC to facilitate the construction of the wafer plant. The announcement comes nearly two years after TSMC announced it would invest $100 billion in US manufacturing amid the specter of semiconductor tariffs. Since then, demand for US-made chips has skyrocketed with Apple, AMD, and Nvidia — three of TSMC's biggest customers — signing on for as much domestic capacity as they can get their hands on. However, TSMC's leading edge capacity remains constrained in the US. As of writing, TSMC's US fabs are capable of producing chips on a 4 nm process, putting them two generations behind its Taiwanese plants, which began churning out chips based on its 2 nm process late last year. Chips based on TSMC's 3 nm process are expected to begin trickling out of US fabs in 2027, but until TSMC's US-based advanced packaging plans are completed, many of those chips will still need to be shipped back to Taiwan for final assembly. Abbott's announcement didn't disclose a timeline for production, but it typically takes between four and five years from groundbreaking to volume production. Everything is bigger in Texas, including Samsung's foundry investments On Tuesday, South Korean foundry operator Samsung Electronics announced it was boosting its US investments from $37 billion to \"up to\" $133 billion. Of that, approximately $75 billion has been earmarked for as many as three additional chip fabs located alongside the company's existing plant in Taylor, Texas. The fabs will produce chips on its 2 nm process node for technologies like custom base dies for high-bandwidth memory, a technology we've explored previously. The extent of Samsung's planned US investment is somewhat surprising considering its challenges locking down foundry customers. Much like Intel, Samsung's fabs serve both its internal fabrication needs and those of its external foundry customers. Nvidia, Apple, and others have called on Samsung's manufacturing capacity in the past, but now rely almost exclusively on TSMC for their flagship parts. Tesla is on tap to purchase chips from Samsung's US plants, which are expected to begin coming online in 2027. But with Elon Musk now talking up his own TeraFab project, it's hard to say how firm that deal is. Then again, Elon also promised to put humanity on Mars by 2025. Apple, Micron pen $8.5 billion memory deal Finally, this week, Apple announced an expanded partnership with US memory vendor Micron to produce memory modules for its in-house 5G modems. The deal encompasses $8.5 billion in financial commitments for memory purchases from Micron's US fab, with production slated for 2028. ®",
+   "date_published": "2026-12-16T22:12:59+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=4094158&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646cca624",
+   "_first_seen": "2026-12-16T22:57:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646cca620": {
+   "title": "Undertext promises to record whether work came from humans or bots",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/16/undertext-promises-to-record-whether-work-came-from-humans-or-bots/5317146",
+   "content_html": "It has become nearly impossible to detect whether writing has come from a human, a bot, or a combination of the two. AI writing detectors like Pangram claim low error rates but represent one signal in scenarios that may demand more nuanced evaluation. Christian Catalini, founder of the MIT Cryptoeconomics Lab and a senior lecturer at MIT, has proposed an alternative approach inspired by proof of work, a term popularized by Bitcoin. He has launched a service called Undertext that lets authors show their work in a way that can be verified. It's an online word processing app that invites you to connect your AI agent, to establish a verified presence via a passkey or a YubiKey, and to write a document with or without agentic assistance that can then be sealed through a document snapshot. \"You can bring the AI tools and agents you already use, like ChatGPT, Claude, or Codex (desktop apps or CLI), directly into a document so they can edit, comment, and make suggestions,\" Catalini told The Register. \"Every change goes on the record as it happens. When you seal a document, you get a fixed snapshot at a short link showing where the words came from (typed, shaped, AI, or external), along with optional presence signals.\" Catalini's goal, as articulated in a blog post, is to provide a way to show the amount of human effort that went into a project in order to rebuild the social contract destroyed by slop grenades. \"It's increasingly clear that the cat and mouse game between AI detectors and tools used to humanize text and other artifacts, it's likely not going anywhere in the sense that models are getting increasingly capable,\" he said. \"They will be able to increasingly replicate our voice and our style. And so I think we really need a new social contract.\" The traditional social contract, in which people engage with social discourse and content, no longer works when AI is involved and authorship is unclear. It's fruitless to debate a bot or to try to keep up with automated articles or to respond to AI-generated emails. If nothing is done, the only winning move is not to play, which doesn't bode well for society. Catalini says that it's still valuable to know how much human thinking and effort went into a project, whether or not there was some automated assistance in the form of autocorrect, autosuggest, automated translation, or more extensive agentic intervention. \"Right now, we have this almost impossible conundrum where the form of slop and the form of a thoughtful piece increasingly look like one and the same,\" he said. \"Now some people would want to bury their heads in the sand and say, 'Okay, let's revert back to this doesn't exist and you're not allowed to use it.' But these tools are magical for research, for verification, for even having a sparring partner or multiple ones right when you're trying to refine your own thinking.\" The problem with focusing solely on form – the finished output of a work – is that you lose the history behind the work, Catalini argues. \"Undertext is really an attempt at saying, look, maybe in some context detectors are the right approach, but I think they're very adversarial and possibly also not a long-term sustainable approach to the issue,\" he explained. In addition to Undertext, a hosted word processor, there's the developer platform and SDK, which provide the same text editor, agent connections, and sealing metrics in a package that developers can embed in their own applications. \"Our own app runs on this same API,\" said Catalini. \"It opens up use cases like grant, job, and fellowship applications, where reviewers want to screen for effort and care, as well as take-home assignments and evaluations. Some academic institutions, including MIT, have advised against the cat-and-mouse game of AI detectors because they create an adversarial environment between students and instructors.\" Finally, there's Undertext Capture, which Catalini describes as an open-source protocol and flight recorder for AI work. It's intended for developers, AI security researchers, and professionals who need tamper-evident records of their AI sessions. \"It can run locally, and works across major AI APIs (such as Anthropic, OpenAI, and Google) as well as routers like OpenRouter,\" he explained. \"Even when you use a 'notary' (ours or one you self-host) to co-sign and timestamp your interactions with AI, your prompts, outputs, and API keys stay private. You then choose what to seal into a portable trace and selectively disclose for anyone to verify. You could imagine AI labs using this to back up benchmark results, or to let independent evaluators inspect what happened inside an agent swarm without having to simply trust that the traces were not altered.\" Undertext, said Catalini, is based on the assumption that most work will consist of human-AI collaboration and that schools and employers will expect people to exercise critical thinking in conjunction with automated tools. Instead of an adversarial relationship with AI, Catalini argues, \"A more constructive approach is to look at how people actually work with models and to surface process metrics that reward that. It is still very much a work in progress, and scaling it will take time, including changes in our social norms.\" Asked how Undertext differs from invigilation (proctoring) software and employee productivity monitoring software, Catalini said he sees Undertext as a way to surface metrics about the thinking and the process that went into creating work, and not as something adversarial. \"Ideally, as we start being more transparent about how our work is done and we share with others, we can also reveal more about what makes great craft,\" he said. ®",
+   "date_published": "2026-12-16T22:12:59+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5317160&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646cca620",
+   "_first_seen": "2026-12-16T22:57:34+00:00"
   }
  }
 }
