@@ -1,162 +1,12 @@
 {
- "updated": "2026-12-16T17:20:48+00:00",
+ "updated": "2026-12-16T17:58:34+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-16T10:38:43+00:00",
-  "newest": "2026-12-16T17:05:56+00:00",
-  "new_items": 5
+  "oldest": "2026-12-16T11:02:59+00:00",
+  "newest": "2026-12-16T17:51:27+00:00",
+  "new_items": 6
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7641c17a7b": {
-   "title": "Inspector General validates USPS whistleblower allegations on mail ballots",
-   "url": "https://cyberscoop.com/usps-inspector-general-report-mail-in-ballot-rejection-rules/",
-   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2020/09/5115761269_3057670449_k.jpg\" alt=\"5115761269_3057670449_k.jpg\"></p><p>The Inspector General for the U.S. Postal Service confirmed claims that postal officials were planning to monitor election mail and reject a huge number of ballots based on a single ballot error.</p> \n \n \n \n<p>The U.S. Postal Service planned to implement strict new regulations around the handling of mail-in voting ballots to reject large numbers of ballots based on a single, superficial error in the mailing, a new <a href=\"https://www.uspsoig.gov/reports/audit-reports/review-postal-service-federal-ballot-mail-portal-and-ballot-verification\">report</a> from the service’s Office of the Inspector General confirmed.</p> \n \n \n \n<p>The investigation started following an anonymous whistleblower complaint that USPS officials were allegedly rushing to implement new regulations before the 2026 mid-term elections in a way that would cause mass confusion and the disenfranchisement of legitimate voters.</p> \n \n \n \n<p>While the rule was <a href=\"https://cyberscoop.com/judge-strikes-down-trump-election-executive-order/\">blocked</a> by the courts, the agency <a href=\"https://cyberscoop.com/usps-mail-in-ballot-restrictions-trump-order/\">still planned</a> to use the regulations in the future.</p> \n \n \n \n<p>“If fully implemented in future federal elections, the Postal Service would review mailings the state identified as outgoing federal ballots prior to acceptance and refuse to accept non-compliant ballots,” the report stated. “This would include (1) ballot mailings that do not meet envelope design standards; and (2) ballots for voters not enrolled by states in the Postal Service’s new Portal. If a ballot is not accepted, it is returned to the sender, who may request further review.”</p> \n \n \n \n<p>Part of the broader complaint was a specific claim that the Postal Service planned to implement “a zero-percent failure rate requirement for ballot acceptance, meaning if one ballot in a mailing cannot be verified…all ballots in that mailing would be rejected.”</p> \n \n \n \n<p>The USPS rule included new uniform standards for mailing of absentee ballots, including new ballot envelope standards with unique barcodes, election mail logos and other changes that would allow the federal government unprecedented abilities to track – and halt – the movement of mail-in ballots.</p> \n \n \n \n<p>The complaint also alleged that IT officials rushed the software development for new systems meant to support the new rule and avoided normal testing protocols meant to find bugs or cybersecurity vulnerabilities.</p> \n \n \n \n<p>The IG report, released Thursday, said their review of the agency’s rule and interviews with USPS officials confirmed their intent to implement a zero failure rate for batches of mail-in votes, something that “deviates from current practices that permit a limited number of errors in mail preparation.”</p> \n \n \n \n<p>“Postal Service management stated that it intended to implement a zero-percent failure policy to comply with the [<a href=\"https://cyberscoop.com/white-house-elections-executive-order-limits-mail-voting-creates-federal-voter-lists/\">executive order</a>], which prohibits the Postal Service from transmitting any Federal Ballot mail to any individual not enrolled on the state list,” the report stated.</p> \n \n \n \n<p>“Management added that it wanted to prevent noncompliant mail from entering the system with minimal impact on the Postal Service or mailers. This would have allowed a mailer to know immediately if a ballot would not be sent and eliminated the challenge of locating non-compliant mail once in the system.”</p> \n \n \n \n<p>The report also “partially substantiated” whistleblower allegations around the <a href=\"https://cyberscoop.com/usps-whistleblower-ballot-system-2026-midterms/\">rushed IT implementation</a>.</p> \n \n \n \n<p>The Trump administration and USPS argued that the federal government’s role investigating and prosecuting voter fraud and noncitizen voting gives them authority to set new standards around elections, legal claims that courts have almost uniformly dismissed in lawsuits.</p> \n \n \n \n<p>Rep. Robert Garcia, D-Calif., incoming chair of the House Oversight Committee and a member of Congress who repeatedly spoke out against the USPS rule changes said in a statement that Postmaster General David Steiner “should be ashamed and he can expect oversight of the agency very soon.”</p> \n \n \n \n<p>“It’s deeply concerning that the top watchdog at the Postal Service confirmed credible whistleblower accusations: the agency was rushing an illegal, deeply flawed system to block mail ballot access for the midterms. If implemented, Americans across the country would not have received their mail-in ballot. Postmaster General David Steiner should be ashamed and he can expect oversight of the agency very soon,” said Garcia.</p> \n \n \n \n<p>CyberScoop has reached out to the White House for comment on the IG report.</p> \n<p>The post <a href=\"https://cyberscoop.com/usps-inspector-general-report-mail-in-ballot-rejection-rules/\">Inspector General validates USPS whistleblower allegations on mail ballots</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
-   "date_published": "2026-12-11T17:58:22+00:00",
-   "authors": [
-    {
-     "name": "djohnson"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641c17a7b",
-   "_first_seen": "2026-12-11T18:18:11+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641c197dd": {
-   "title": "Unpatched critical orjson Python library flaws allow code execution",
-   "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/11/Python_Package_Pipeline.jpg\" alt=\"Python_Package_Pipeline.jpg\"></p>Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code. [...]",
-   "date_published": "2026-12-11T17:57:28+00:00",
-   "authors": [
-    {
-     "name": "Bill Toulas"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641c197dd",
-   "_first_seen": "2026-12-11T18:18:11+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641c22b09": {
-   "title": "Vier Pro-iPhones 2027? Apple plant angeblich zwei Designlinien parallel",
-   "url": "https://www.heise.de/news/Vier-Pro-iPhones-2027-Apple-plant-angeblich-zwei-Designlinien-parallel-11558240.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Vier-Pro-iPhones-2027-Apple-plant-angeblich-zwei-Designlinien-parallel-11558240.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/3/7/3/ChatGPT_Image_24._Apr._2026__16_48_23-2302a2d6dd15dd6e-ba55da1a9a5ff1c9.png\" alt=\"Ein Smartphone liegt auf einer dunklen Oberfläche und zeigt den Sperrbildschirm.\"></a></p><p>Neue Berichte aus der Lieferkette deuten darauf hin, dass Apple 2027 gleich vier Pro-Modelle vorstellen könnte – zwei mit gebogenem, zwei mit flachem Display.</p>",
-   "date_published": "2026-12-11T17:53:04+00:00",
-   "authors": [
-    {
-     "name": "Malte Kirchner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641c22b09",
-   "_first_seen": "2026-12-11T18:18:11+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641c257dc": {
-   "title": "Anzeige: IT-Notfallmanagement: Unternehmen auf Krisen vorbereiten",
-   "url": "https://www.golem.de/news/anzeige-it-notfallmanagement-unternehmen-auf-krisen-vorbereiten-2612-216258.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216258-613456-613454_rc.jpg\" width=\"416\" height=\"234\" alt=\"216258-613456-613454_rc.jpg\">IT-Notfallmanagement ist entscheidend für die Aufrechterhaltung kritischer Geschäftsprozesse. Ein Workshop vermittelt Methoden zur Notfallplanung und Krisenvorsorge. (<a href=\"https://www.golem.de/specials/golemakademie/\">Golem Karrierewelt</a>, <a href=\"https://www.golem.de/specials/sicherheitsluecke/\">Sicherheitslücke</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216258&amp;page=1&amp;ts=1797011101\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-11T17:51:39+00:00",
-   "authors": [
-    {
-     "name": "Golem Karrierewelt"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641c257dc",
-   "_first_seen": "2026-12-11T18:18:11+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641c398af": {
-   "title": "Wie 1997: Diablo in Egoperspektive ist schon fertig",
-   "url": "https://www.golem.de/news/wie-1997-diablo-in-egoperspektive-ist-schon-fertig-2612-216305.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216305-613696-613694_rc.jpg\" width=\"416\" height=\"234\" alt=\"216305-613696-613694_rc.jpg\">Fans können den Klassiker von Blizzard in einer völlig neuen Perspektive erleben. Möglich macht es eine Mod. (<a href=\"https://www.golem.de/specials/diablo/\">Diablo</a>, <a href=\"https://www.golem.de/specials/blizzard/\">Blizzard</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216305&amp;page=1&amp;ts=1797010502\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-11T17:42:06+00:00",
-   "authors": [
-    {
-     "name": "Oliver Nickel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641c398af",
-   "_first_seen": "2026-12-11T18:18:11+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641c3c15a": {
-   "title": "EU-Parlament: Binnenmarktausschuss stärkt Routerfreiheit nur unverbindlich",
-   "url": "https://www.heise.de/news/EU-Parlament-Binnenmarktausschuss-staerkt-Routerfreiheit-nur-unverbindlich-11558284.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/EU-Parlament-Binnenmarktausschuss-staerkt-Routerfreiheit-nur-unverbindlich-11558284.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/3/9/5/testfritz_115870_ea_jg_pr2-6fcc01da5e5ded47.jpeg\" alt=\"Ein AVM-Router Fritzbox steht auf einer ebenen Fläche.\"></a></p><p>Der IMCO-Ausschuss des EU-Parlaments empfiehlt den passiven Netzabschlusspunkt im Digital Networks Act – die FSFE fordert eine verbindliche Verankerung.</p>",
-   "date_published": "2026-12-11T17:40:56+00:00",
-   "authors": [
-    {
-     "name": "Stefan Krempl"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641c3c15a",
-   "_first_seen": "2026-12-11T18:18:11+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641c3c151": {
-   "title": "Rohöl im Überfluss, Diesel knapp: Was die IEA für 2027 erwartet",
-   "url": "https://www.heise.de/news/IEA-senkt-Prognose-fuer-Oelueberschuss-2027-um-mehr-als-ein-Drittel-11558128.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/IEA-senkt-Prognose-fuer-Oelueberschuss-2027-um-mehr-als-ein-Drittel-11558128.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/3/1/5/Raffinerie_PCK_Schwedt-19dfe54efac759cb.jpeg\" alt=\"Raffinerie\"></a></p><p>Die Internationale Energieagentur rechnet 2027 mit deutlich weniger überschüssigem Öl. Angriffe auf Förderanlagen und Tanker bremsen das Angebot.</p>",
-   "date_published": "2026-12-11T17:40:56+00:00",
-   "authors": [
-    {
-     "name": "Florian Pillau"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641c3c151",
-   "_first_seen": "2026-12-11T18:18:11+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641ccc244": {
-   "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
-   "content_html": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts. \n \nThe vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), an improper escaping vulnerability in Vite that could be exploited to achieve",
-   "date_published": "2026-12-11T17:33:32+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjHzLccaeMiFEydMi0zcLp1kFH1LYL2oJzw_RRfkejoztyiwIV68HPOBY46o3ixtGhyphenhyphenp3EUWGt8JJmFX4HZlfkBBWuIasCil4J_X7IVVSPVGx2qApUlLtgPuaVIu3wy2SMVibz_FBY_c2O_iclrSlTG7i-QHIYECES9LfpKP9mm3t2QcDnNiQEKBfYGxVzF/s1600/vite.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641ccc244",
-   "_first_seen": "2026-12-11T18:18:11+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641ccd2e6": {
-   "title": "Anzeige: Kaffeevollautomat De'Longhi Magnifica S bei Amazon im Angebot fast 190 Euro günstiger",
-   "url": "https://www.golem.de/news/anzeige-kaffeevollautomat-de-longhi-magnifica-s-bei-amazon-im-angebot-fast-190-euro-guenstiger-2612-216307.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216307-613704-613702_rc.jpg\" width=\"416\" height=\"234\" alt=\"216307-613704-613702_rc.jpg\">Kurz vor Weihnachten gibt es den beliebten Kaffeevollautomaten De'Longhi Magnifica S bei Amazon zeitlich befristet zum Jahresbestpreis. (<a href=\"https://www.golem.de/specials/haushaltsgeraete/\">Haushaltsgeräte</a>, <a href=\"https://www.golem.de/specials/amazon/\">Amazon</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216307&amp;page=1&amp;ts=1797009841\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-11T17:33:03+00:00",
-   "authors": [
-    {
-     "name": "Ingo Pakalski"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641ccd2e6",
-   "_first_seen": "2026-12-11T18:18:11+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641ccf3e5": {
-   "title": "FL Studio tells users 'please update' to fix code execution flaw",
-   "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/11/fl-studio-header.jpg\" alt=\"fl-studio-header.jpg\"></p>Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a user's computer. The company says it had never seen a malicious project file until late 2026. [...]",
-   "date_published": "2026-12-11T17:32:07+00:00",
-   "authors": [
-    {
-     "name": "Ax Sharma"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641ccf3e5",
-   "_first_seen": "2026-12-11T18:18:11+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641ce22ac": {
-   "title": "Anzeige: Beliebtes Universal-Akku-Ladegerät jetzt für unter 23 Euro bei Amazon",
-   "url": "https://www.golem.de/news/anzeige-beliebtes-universal-akku-ladegeraet-jetzt-fuer-unter-23-euro-bei-amazon-2612-216297.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216297-613661-613659_rc.jpg\" width=\"416\" height=\"234\" alt=\"216297-613661-613659_rc.jpg\">Das Bonai Universal-Ladegerät lädt Akkus von AAA bis D sowie 9-Volt-Blöcke, zeigt den Fortschritt pro Schacht und frischt alte Zellen auf. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216297&amp;page=1&amp;ts=1797009302\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-11T17:23:34+00:00",
-   "authors": [
-    {
-     "name": "Boris Connemann"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641ce22ac",
-   "_first_seen": "2026-12-11T18:18:11+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7641db60b1": {
    "title": "Cyberangriffe in Griechenland: Millionen Bürger sollen Passwörter ändern",
    "url": "https://www.heise.de/news/Cyberangriffe-in-Griechenland-Millionen-Buerger-sollen-Passwoerter-aendern-11558340.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -9302,6 +9152,102 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764697004a",
    "_first_seen": "2026-12-16T17:20:48+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646ac7bc2": {
+   "title": "Anzeige: Mit Power Automate Arbeitsabläufe in Microsoft 365 automatisieren",
+   "url": "https://www.golem.de/news/anzeige-mit-power-automate-arbeitsablaeufe-in-microsoft-365-automatisieren-2612-216372.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216372-614028-614026_rc.jpg\" width=\"416\" height=\"234\" alt=\"216372-614028-614026_rc.jpg\">Mit Microsoft Power Automate lassen sich wiederkehrende Aufgaben ohne Programmierung automatisieren. Ein zweitägiger Workshop vermittelt den Aufbau eigener Workflows. (<a href=\"https://www.golem.de/specials/golemakademie/\">Golem Karrierewelt</a>, <a href=\"https://www.golem.de/specials/serverapps/\">Server-Applikationen</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216372&amp;page=1&amp;ts=1797443101\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-16T17:51:27+00:00",
+   "authors": [
+    {
+     "name": "Golem Karrierewelt"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646ac7bc2",
+   "_first_seen": "2026-12-16T17:58:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646ad58b4": {
+   "title": "Neue US-Klage: Vier Bundesstaaten fordern besseren Schutz vor KI-Katastrophen",
+   "url": "https://www.heise.de/news/Neue-US-Klage-Vier-Bundesstaaten-fordern-besseren-Schutz-vor-KI-Katastrophen-11563627.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Neue-US-Klage-Vier-Bundesstaaten-fordern-besseren-Schutz-vor-KI-Katastrophen-11563627.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/0/9/4/USA-Kapitol-Technologie-2d28459de064ea7d.jpeg\" alt=\"Das US-Kapitol mit einer amerikanischen Flagge vor einem blauen Hintergrund mit elektronischen Schaltkreisen.\"></a></p><p>Vier US-Bundesstaaten wollen per Klage einen Entwicklungsstopp riskanter KI erwirken. Sie führen die Warnungen der KI-Chefs gegen deren Unternehmen ins Feld.</p>",
+   "date_published": "2026-12-16T17:45:25+00:00",
+   "authors": [
+    {
+     "name": "Tomislav  Bezmalinović"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646ad58b4",
+   "_first_seen": "2026-12-16T17:58:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646ae70c6": {
+   "title": "City of Omaha and surrounding county government offices closed after cyberattack",
+   "url": "https://therecord.media/omaha-and-county-offices-closed-cyberattack",
+   "content_html": "On Tuesday night, officials with Douglas County and the city of Omaha — the county seat — said its Health Department, General Assistance and Veterans Service offices will be closed on Wednesday due to the cyberattack.",
+   "date_published": "2026-12-16T17:38:06+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/omaha_0898fa037e.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646ae70c6",
+   "_first_seen": "2026-12-16T17:58:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646aface5": {
+   "title": "Democrats want AI datacenters to pay for their power habit",
+   "url": "https://www.theregister.com/on-prem/2026/12/16/democrats-want-ai-datacenters-to-pay-for-their-power-habit/5317077",
+   "content_html": "Democrats in Congress have proposed taxing the electricity that large datacenters use, aiming to raise more than $440 billion over a decade to help workers and families shoulder the costs of AI's expansion. Senators Elizabeth Warren and Lisa Blunt Rochester and Representative Brad Schneider introduced the Tax AI Data Centers Act [PDF] on December 15. The bill would tax electricity used by qualifying datacenters at 10 cents per kilowatt-hour for facilities with peak power demand of 20 MW to 500 MW, doubling to 20 cents per kilowatt-hour for those exceeding 500 MW. On his official website, Representative Schneider says large-scale server farm development, with its vast electricity use, is driving up household utility bills and is dominated by Big Tech companies that expect to win big from the AI boom. By taxing the energy used by these facilities, the federal government could generate revenue to address some of the key downsides of AI, such as layoffs, rising electricity bills, and growing economic inequality. \"It's important the US remains a global leader in this era of innovation. However, progress cannot come without guardrails and expectations the AI industry carries their weight,\" Schneider says. \"From higher utility bills to a strain on local resources, my constituents are concerned about the emergence of AI and the adverse effects of massive AI datacenters on their communities.\" The definition covers datacenters used wholly or partly for AI development, training, deployment, or operation. Mixed-use facilities could therefore qualify, although the proposed tax rates start at a peak demand of 20 MW. There are exceptions for datacenters exclusively owned or operated by higher education institutions, federally funded research and development centers, or federal, state, or local governments, as well as tribal governments and wholly owned tribal entities. The proposed rates would be adjusted annually for inflation from 2028. The bill would also require utility companies to report total and peak electricity consumption by large data campuses to the Treasury Department, ensuring compliance with the tax. The Democratic Party made major gains in the US midterms last month, with many candidates tapping into the growing anti-datacenter sentiment across America. Democratic control of both chambers from January gives supporters more scope to advance the proposal, but wouldn't guarantee its passage or protect it from a presidential veto. Unless enacted before the current Congress ends, the bill would also need to be reintroduced. Separately, Trump threatened a \"tremendous tax\" on American tech firms building datacenters overseas, arguing that the infrastructure should stay at home to preserve the country's AI lead over China. Senator Warren said the new legislation is needed to address the economic imbalance that AI is likely to cause. \"We cannot allow AI to rig our economy even further, minting new tech billionaires while working families get left in the dirt,\" she said. \"Our Tax AI Data Centers Act will make sure that the winnings from AI benefit everyone, not just the wealthy few, by generating nearly half a trillion dollars that we can invest directly into American families.\" ®",
+   "date_published": "2026-12-16T17:30:11+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=4094165&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646aface5",
+   "_first_seen": "2026-12-16T17:58:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646a8d9d8": {
+   "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+   "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+   "content_html": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. \n \nThe agency said it sends commands to the malware itself, over connections it has rerouted to its own servers, and the malware draws the warning on the",
+   "date_published": "2026-12-16T17:22:31+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMNIKsQhDTBTXvkjeRrwjB1ck4STFE_OFaTrIaBLU7aCP6LmUbb7F663JFcrjZQ4k8kQtqgHadsKnZHjrWo2GLeqrsRrgqanuXoFFTFSwsVEwNT7CHGoHeg6lGQbm_kxalhdK3XKZlGFtaI0S8VYPr4H_CD9el8QjfzqRZSP3fTqtMLUMNBYzQjkl_MIU/s1600/germany-malware.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646a8d9d8",
+   "_first_seen": "2026-12-16T17:58:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646a8d9c0": {
+   "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+   "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+   "content_html": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. \n \nThe access issue has been mitigated, and the maintainers do not believe users need to take any action. \n \nThe project's own checks have turned up no tampered artifacts",
+   "date_published": "2026-12-16T17:22:31+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSHqJ0jdjxMRu4XuG_ZuD3aYntaHlWX1Hr1r7T2bGzP1FY4_ajG9ErsDPdKarGoz3wKTVsniEiPxJ3_CzerwtSF4lfDJrwHiTHKW_p5Pplu4O0SXn2PtBlMTXG8ThJ9QuhYXhZ3jRkPrdCm3NE2jR35EK8GSy7ka3LvGCKd2p-H2kYFhZSr994rc0k2Wg/s1600/julia.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646a8d9c0",
+   "_first_seen": "2026-12-16T17:58:34+00:00"
   }
  }
 }
