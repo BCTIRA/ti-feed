@@ -1,25 +1,12 @@
 {
- "updated": "2026-12-16T19:57:39+00:00",
+ "updated": "2026-12-16T20:32:34+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-16T11:20:01+00:00",
-  "newest": "2026-12-16T19:46:14+00:00",
-  "new_items": 3
+  "oldest": "2026-12-16T11:28:06+00:00",
+  "newest": "2026-12-16T20:18:17+00:00",
+  "new_items": 2
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7641d033d0": {
-   "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
-   "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/11/ryanair-header.jpg\" alt=\"ryanair-header.jpg\"></p>Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
-   "date_published": "2026-12-11T20:25:42+00:00",
-   "authors": [
-    {
-     "name": "Lawrence Abrams"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641d033d0",
-   "_first_seen": "2026-12-11T20:44:10+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7641e8c77e": {
    "title": "International Police Take Down Chaos Ransomware, Arrest 4",
    "url": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
@@ -9222,6 +9209,32 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7646bed1d0",
    "_first_seen": "2026-12-16T19:57:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646b1a710": {
+   "title": "Hackerparagraph: Innenminister wollen Straffreiheit für IT-Sicherheitsforscher",
+   "url": "https://www.heise.de/news/Hackerparagraph-Innenminister-wollen-Straffreiheit-fuer-IT-Sicherheitsforscher-11563738.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Hackerparagraph-Innenminister-wollen-Straffreiheit-fuer-IT-Sicherheitsforscher-11563738.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/1/4/8/Grenze-19bbacccd224bbc4.jpeg\" alt=\"\"></a></p><p>Sogar die Innenministerkonferenz drängt, das Computerstrafrecht zu reformieren. Eine Klausel soll ethische Hacker vor Strafverfolgung schützen.</p>",
+   "date_published": "2026-12-16T20:18:17+00:00",
+   "authors": [
+    {
+     "name": "Stefan Krempl"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646b1a710",
+   "_first_seen": "2026-12-16T20:32:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646b3e2c5": {
+   "title": "Google debuts Titanium, a restricted-access AI model for cyber defense",
+   "url": "https://cyberscoop.com/google-debuts-gemini-titanium-ai-cyber-defense-fairwind-beacon/",
+   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/Screenshot-2026-12-16-at-2.16.07-PM.png\" alt=\"Screenshot-2026-12-16-at-2.16.07-PM.png\"></p><p>Google introduced Gemini Titanium on Wednesday, the latest frontier AI model particularly tuned for cyber defense, along with a restricted-access tier that will place the technology with vetted government agencies, critical infrastructure operators and security firms.</p> \n \n \n \n<p>The release comes as AI has upended the cybersecurity industry in 2026, with models allowing for hundreds of thousands of bugs to be discovered at an increasingly rapid pace. Additionally, attacks have been using open-source, AI-powered hacking frameworks to cause chaos in both the public and private sector.<br><br>Raluca Ada Popa, distinguished research scientist at Google DeepMind, <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/\">wrote in a blog post</a> this surge should reshape “how organizations must defend critical systems.”</p> \n \n \n \n<p>“As attackers begin using agents to automate cyberattacks, standard defense is no longer enough,” Popa wrote. “Titanium is built to go beyond what general-purpose models can safely offer, delivering end-to-end frontier performance across the most challenging security-testing workflows.”</p> \n \n \n \n<p>According to the post, Titanium is trained for seven tasks: vulnerability discovery, exploitation, penetration testing, patching, reverse-engineering malware, security operations and red-teaming AI systems. The company reported state-of-the-art results on benchmarks largely of its own choosing: 92.2% on SEC-bench Pro for vulnerability discovery, 63.5% in achieving code execution in Chrome’s JavaScript engine and 99.2% on SRE-Bench for reverse engineering.</p> \n \n \n \n<p>The company’s partners had early access to Titanium, using it to find an array of security issues. In Chromium, the model uncovered 140 previously unknown vulnerabilities and five times as many verified flaws as competing models in its class, and produced better patches than other leading models in more than 97% of cases, Google said. Additionally, Google gave the model to five researchers and research groups for 48 hours, who reported more than 100 zero-day vulnerabilities in critical systems across the internet.</p> \n \n \n \n<p>In a test by cloud security firm Wiz, Titanium chained together vulnerabilities that ultimately led to unauthenticated cloud access in 15 minutes, where previous agents had produced no critical findings. Mandiant used it on a computer network to complete every known privilege escalation path in under two hours, matching senior red-team benchmarks.</p> \n \n \n \n<p>To manage access to Titanium, Google also announced Fairwind Beacon, a new tier of its Fairwind program that will grant access to critical infrastructure operators, allied governments and authorized red-team and research providers.</p> \n \n \n \n<p>“I have good news and I have bad news. The good news is that Titanium is the best model we’ve tried with Chainguard Harness on every dimension from cost to speed to depth of results,” said Dan Lorenc, CEO of Chainguard, a software supply chain security company that was included in the early testing. “The bad news is that we all now have a lot of bugs to fix in everything we’ve scanned, even in the things the world has spent the last few months hammering with the best models.”</p> \n \n \n \n<p>The launch came the <a href=\"https://cyberscoop.com/four-states-sue-openai-anthropic-google-deepseek-ai-hacking-safeguards/\">same day as four states filed a lawsuit</a> against frontier AI companies, including Google, accusing them of recklessly developing their technology without safeguards to prevent it from hacking real victims online.</p> \n \n \n \n<p>Titanium is priced at $6 per million input tokens and $30 per million output tokens.</p> \n<p>The post <a href=\"https://cyberscoop.com/google-debuts-gemini-titanium-ai-cyber-defense-fairwind-beacon/\">Google debuts Titanium, a restricted-access AI model for cyber defense</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
+   "date_published": "2026-12-16T19:59:38+00:00",
+   "authors": [
+    {
+     "name": "Greg Otto"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646b3e2c5",
+   "_first_seen": "2026-12-16T20:32:34+00:00"
   }
  }
 }
