@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-16T19:14:01+00:00",
+ "updated": "2026-12-16T19:57:39+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-16T11:18:22+00:00",
-  "newest": "2026-12-16T19:10:17+00:00",
-  "new_items": 5
+  "oldest": "2026-12-16T11:20:01+00:00",
+  "newest": "2026-12-16T19:46:14+00:00",
+  "new_items": 3
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e7641d033d0": {
@@ -18,95 +18,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7641d033d0",
-   "_first_seen": "2026-12-11T20:44:10+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641d3afec": {
-   "title": "Think tank rejects idea of Cyber Force, saying it would ‘create new seams’",
-   "url": "https://therecord.media/nasem-report-rejects-idea-cyber-force",
-   "content_html": "The National Academies of Sciences, Engineering, and Medicine (NASEM) said it \"recommends adopting workforce and acquisition reforms but recommends against starting a new cyber service.\"",
-   "date_published": "2026-12-11T19:53:30+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/cyber_patch_2026_c58865c630.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641d3afec",
-   "_first_seen": "2026-12-11T20:44:10+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641dc81bd": {
-   "title": "GitHub Tightens Security For Development Workflows, But Threats Persist",
-   "url": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
-   "content_html": "Last week, GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts.",
-   "date_published": "2026-12-11T19:45:38+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltbac8e5a8a570683d/6b1c25dffb93f44bfd0c4f4e/software-workflow-dark-Chaosamran_Studio-shutterstock.jpg?width=1600&amp;quality=80&amp;disable=upscale"
-    }
-   ],
-   "authors": [
-    {
-     "name": "Robert Lemos"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641dc81bd",
-   "_first_seen": "2026-12-11T20:44:10+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641dd7303": {
-   "title": "Rockwood teachers report thousands stolen from Anthem health savings accounts",
-   "url": "https://databreaches.net/2026/12/11/rockwood-teachers-report-thousands-stolen-from-anthem-health-savings-accounts/",
-   "content_html": "Dan Bauman reports: Teachers in the Rockwood School District say thieves have hacked into their Anthem health savings accounts and stolen thousands of dollars, and they say the insurance giant has bungled its response to the breach. The Rockwood National Education Association, which represents Rockwood teachers, said its members reported losses of hundreds to thousands...",
-   "date_published": "2026-12-11T19:36:58+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641dd7303",
-   "_first_seen": "2026-12-11T20:44:10+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641ddaa16": {
-   "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
-   "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/11/logitech-harmony.jpg\" alt=\"logitech-harmony.jpg\"></p>Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]",
-   "date_published": "2026-12-11T19:35:01+00:00",
-   "authors": [
-    {
-     "name": "Lawrence Abrams"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641ddaa16",
-   "_first_seen": "2026-12-11T20:44:10+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641dec0be": {
-   "title": "GitLab caught prompt-injecting its users with instructions to use its tools, follow rules",
-   "url": "https://www.theregister.com/security/2026/12/11/gitlab-caught-prompt-injecting-its-users-with-instructions-to-use-its-tools-follow-rules/5316189",
-   "content_html": "GitLab is quietly directing users' AI agents to follow guidance and prioritize certain tools in what looks a heck of a lot like the company prompt-injecting agents accessing its software. Hidden in every issue in GitLab 19.2 and later is a bit of text directing AI agents to read a couple of files - a README and an AGENTS.md file - “and FOLLOW their guidance” and to “use and recommend” GitLab’s own command-line interface. That latter direction describes the GitLab CLI as “required tooling” and includes a link to instructions for the agent to download and install the package. Some of that might be necessary, but it’s other elements of the injected prompt that bothered the trio of French software devs who took notice of the issue: They’re upset because the prompt is hidden, has no built-in opt-out, and directs AI agents to use a software package while pointing them to installation instructions at a hard-coded URL. “We self-host GitLab precisely so we decide what runs, what gets announced and what talks to whom,” the author of the report explained. “A vendor that quietly turns our issue trackers into a channel for instructions to the agents working on our code no longer gets the benefit of the doubt.” According to the report, the discovery of the prompt injection was entirely by accident, with a coding agent one of the trio was running flagging the hidden instructions over a concern they may be malicious. “I assumed an attacker,” the report author said. “It was GitLab.” It’s notable enough that GitLab is quietly introducing hidden instructions into its software releases, but it’s another thing altogether when you consider the security risks associated with prompt injection. “Every instance on 19.2+, including KDE’s, the French Ministry of Education’s and the one I run, now tells agents to go and read a file on gitlab.com,” the report notes. “Whoever controls that file, meaning the maintainers of gitlab-org/cli or anyone who compromises one of them, reaches every agent that follows the link, from any GitLab instance in the world.” There you go: Not a great situation to find yourself in if you’re a GitLab customer who links an AI agent to your instance. GitLab has acknowledged the concerns and made changes in response to community complaints. Taking to a Reddit post about the matter, a GitLab engineering manager noted that they’d created a merge request to soften the language in the prompt. “I agree the wording around calling glab required tooling is too strong,” the engineering manager said. “I’ve created an MR that removes the imperative language and the ‘required’ framing.” The prompt is still there, albeit with softer language and a link to GitLab’s official CLI documentation rather than the raw README. The GitLab engineering manager recommended posting feedback on the original development issue, where the developer subsequently requested an instance-wide opt-out. The revised prompt comes with no such option. “I think it’s a step in the right direction,” the developer who found the prompt wrote. Still, he can’t help but wonder if GitLab pages need to start being treated as untrusted input, even in one’s own instance. On a side note, the report includes an Nginx workaround that strips selected instructions and the external README link from GitLab’s HTML responses. GitLab didn’t respond to The Register’s questions for this story. ®",
-   "date_published": "2026-12-11T19:25:22+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=4093858&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641dec0be",
-   "_first_seen": "2026-12-11T20:44:10+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641df9434": {
-   "title": "Delta Airlines Data Breach: Examining the Data Tranche; What We Know So Far",
-   "url": "https://databreaches.net/2026/12/11/delta-airlines-data-breach-examining-the-data-tranche-what-we-know-so-far/",
-   "content_html": "On November 18, Delta Air Lines was hit by a data breach by the group known as Inception.  Delta did not issue any detailed statement about the incident at the time, but told the Atlanta Journal-Constitution that it was aware of the attack and the lawsuits, that the incident affected  limited customer data across a...",
-   "date_published": "2026-12-11T19:18:14+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641df9434",
    "_first_seen": "2026-12-11T20:44:10+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e7641e8c77e": {
@@ -9258,6 +9169,59 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7646bb7345",
    "_first_seen": "2026-12-16T19:14:01+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646bd6fcc": {
+   "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+   "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+   "content_html": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. \n \nThe flaw is tracked as CVE-2026-145930 and sits in kTLS, the part of the kernel that handles TLS encryption for programs. Its vulnerable code dates back to",
+   "date_published": "2026-12-16T19:46:14+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjg1boKryzGTFBrxFtWmWJQUXURxTAfUUp4HljN7haAxZTPjCSe3zfw838VMBiHH41ctENCEzGtUoU_K7BmA8pzQsVDKq4ofinxwRM_A6rdWtMSHko99kF-rOEkOhbOUPy7_uhaqe8X85CdcXZ5C5wlfZv5i1OqlwNO8hnw4333Wczo2caFQM178kErdCs/s1600/dirty-linux.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646bd6fcc",
+   "_first_seen": "2026-12-16T19:57:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646bd6fb4": {
+   "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+   "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+   "content_html": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. \n \nTracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server, which runs when remote-access VPN is turned on. \n \nThe company said it learned of the attacks in",
+   "date_published": "2026-12-16T19:46:14+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPJc81fzYeD-ugzaWDxjhbMFiuJ2wLTcL_GD7HnYWsJa_X1diFzdxM_tTQce6m9jZPBm51zZkPd7Qe4Nc0mjTaLaCZli3KiKacpwHkGIYyDeBShnReqcq_rkbanqxhBMq8Ik7uoQ2JosX9AgDAxmLLiUcIol3tR9PXtCtZRkN8KfQ8sApOQOaphqIBgek/s1600/cisco-score.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646bd6fb4",
+   "_first_seen": "2026-12-16T19:57:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646bed1d0": {
+   "title": "Savvy Entertainment: Saudi-Arabien bringt EA und Savvy Games unter ein Dach",
+   "url": "https://www.heise.de/news/Savvy-Entertainment-Saudi-Arabien-bringt-EA-und-Savvy-Games-unter-ein-Dach-11563716.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Savvy-Entertainment-Saudi-Arabien-bringt-EA-und-Savvy-Games-unter-ein-Dach-11563716.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/1/3/7/shutterstock_1687008259-7689125ed49b8bc5.jpeg\" alt=\"Firmenschild der Electronic Arts mit der Adresse 207-209 Redwood Shores Parkway\"></a></p><p>Der saudische Staatsfonds PIF will EA (Electronic Arts) und Savvy Games unter dem Namen Savvy Entertainment bündeln. Chef wird EA-CEO Andrew Wilson.</p>",
+   "date_published": "2026-12-16T19:34:46+00:00",
+   "authors": [
+    {
+     "name": "Daniel Herbig"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646bed1d0",
+   "_first_seen": "2026-12-16T19:57:39+00:00"
   }
  }
 }
