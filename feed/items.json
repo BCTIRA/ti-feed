@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-16T16:44:13+00:00",
+ "updated": "2026-12-16T17:20:48+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-16T10:10:04+00:00",
-  "newest": "2026-12-16T16:39:59+00:00",
-  "new_items": 9
+  "oldest": "2026-12-16T10:38:43+00:00",
+  "newest": "2026-12-16T17:05:56+00:00",
+  "new_items": 5
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e7641c17a7b": {
@@ -155,47 +155,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7641ce22ac",
-   "_first_seen": "2026-12-11T18:18:11+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641ce9d99": {
-   "title": "GitHub 'deeply sorry' after 'billing bug' slices large fees from one-time donations to open source maintainers",
-   "url": "https://www.theregister.com/saas/2026/12/11/github-deeply-sorry-after-billing-bug-slices-large-fees-from-one-time-donations-to-open-source-maintainers/5316149",
-   "content_html": "GitHub says it traced a \"hidden billing bug\" after the maintainer of OpenFreeMap complained that eye-watering fees had eaten away at donor sponsorships meant to support his work. OpenFreeMap is a free open-source map project for websites that don't want to rely on Google Maps or another commercial provider. Maintainer Zsolt Ero of Hyperknot complained that GitHub Sponsors had taken a \"$1,000 fee on a $1,000 donation,\" detailing in a blog post that what looks like a bug had wiped out the support given to the project by donors via one-time sponsorships. Senior Director of Developer Advocacy at GitHub Cassidy Williams (aka Casidoo) said on a GitHub thread that a \"review\" by the Microsoft-owned code shack had found that fewer than \"20 maintainers were caught in this bug, with a total dollar amount of a bit less than $20k total. (Any amount is not okay).\" She added that: \"The bug has been fixed and is being deployed. The affected maintainers will receive what their sponsors intended,\" and added, \"We're deeply sorry to the maintainers and sponsors this affected, and to anyone worried about their payments.\" How the sponsorships are supposed to work and the bug According to GitHub, a fee of up to 6 percent is charged for sponsorships from an organization's account. The fee is split between GitHub's processing fee of 3 percent and a 3 percent credit card processing fee (which can be avoided by switching to invoiced billing for sponsorships). It's an important system. The question of how to pay for open source projects has attracted much attention and concern over the years, and the GitHub Sponsors model allows users to give financial support to the projects they use. There are also other ways of contributing financially, but the convenience of GitHub Sponsors is undeniable. Users set up sponsorships as either a recurring monthly payment or a one-time amount. The bug that appears to have affected Ero seems to be related to one-time sponsorships. Donations cover costs of running the public version of OpenFreeMap, and its single donation platform is GitHub Sponsors. \"It's been working really nicely since day one,\" writes Ero in the post. \"Or so I thought.\" Indeed. The sponsorships brought in approximately €1,100 per month (c $1,100/£920). It's not a huge amount, but enough to keep the lights on. However, according to Ero's post, \"I just found out GitHub has never paid out OpenFreeMap’s one-time sponsorships.\" Ero assumed that the one-time sponsorships were paid in at the end of the month, alongside the monthly sponsorships. However, a look at the figures suggested GitHub had somehow swapped the fee and donation amount around – a donation of $1,000, for example, resulted in a fee of $1,000 and a payment of $60. It should be the other way around. It got worse for personal donations, which don't attract a fee. Ero wrote, \"Since the fee is 0%, I received $0, absolutely makes sense by GitHub's logic! \"The project should have received over $4,200 from personal donations. $0 arrived.\" Ero checked with the sponsors the developer could reach and confirmed that the fees were indeed charged. \"In total, GitHub collected about $5,400 in one-time sponsorships for OpenFreeMap and kept it as 'fees'.\" Ero reckoned the problem went right back to the first one-time sponsorship for OpenFreeMap, in September 2024. A familiar complaint … from two years ago Ero isn't alone. A glance at GitHub Community discussions shows complaints about processing Sponsorship payments stretching back for some time. It was on another post from two years ago from full-stack developer Robin Goetz, where we found the GitHub staffer admitting to the recent flub. Goetz said at the time – in 2024 – that a \"serious and unresolved issue regarding missing sponsorship payouts on my account\" had created \"financial strain,\" adding: \"I am counting on GitHub to stand by its open source contributors and ensure they are supported fairly.\" That GitHub discussion was closed. \"The community is unable to assist with nor escalate your ticket, but we can assure you it is in the right place.\" When comments on that two-year-old thread began to refer to Ero's post yesterday, Williams commented: \"Hey y'all, when this was reported in 2024, we were not able to reproduce this bug (and this was the only report to go off of), and thus we didn’t plan a fix as a result. We're sorry.\" She added: \"We've now investigated thoroughly, identified the root cause, and deployed a fix.\" Fellow devs are not impressed, with several calling for a post-incident report. \"It's going to be needed as part of restoring community trust - especially given just how much we know about this one project didn't receive, and the likely size of impact to the &lt; 20 other projects affected,\" said one. Another commented: \"This is an insane bug to be ignored for two years. This should be reported to every state's attorney general.\" The Register asked GitHub for its thoughts on the issue, how long it had lurked in the Microsoft tentacle's systems, and how many projects might be affected. A spokesperson told us, \"GitHub is committed to ensuring maintainers receive the support their sponsors intend for them. A bug inadvertently caused some one-time GitHub Sponsor payments to be treated as fees. We have deployed a fix and sent the remaining payments to the affected maintainers so they receive what their sponsors intended.\" In the meantime, anyone in receipt of one-time sponsor payments would be advised to take a close look at the transactions in their account just in case the figures aren't quite what they were expecting… ®",
-   "date_published": "2026-12-11T17:20:16+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5309512&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641ce9d99",
-   "_first_seen": "2026-12-11T18:18:11+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641cfa7c3": {
-   "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
-   "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/11/chaos-ransomware-header.jpg\" alt=\"chaos-ransomware-header.jpg\"></p>In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown. [...]",
-   "date_published": "2026-12-11T17:12:53+00:00",
-   "authors": [
-    {
-     "name": "Lawrence Abrams"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641cfa7c3",
-   "_first_seen": "2026-12-11T18:18:11+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641c8ed9f": {
-   "title": "Trace Act: US-Abgeordnete wollen Meldepflicht für KI-Modelle aus China",
-   "url": "https://www.golem.de/news/trace-act-us-abgeordnete-wollen-meldepflicht-fuer-ki-modelle-aus-china-2612-216306.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216306-613700-613698_rc.jpg\" width=\"416\" height=\"234\" alt=\"216306-613700-613698_rc.jpg\">Zwei US-Abgeordnete wollen offene KI-Modelle aus China nur noch gegen Registrierung freigeben. Das träfe etwa Qwen von Alibaba. (<a href=\"https://www.golem.de/specials/ki/\">KI</a>, <a href=\"https://www.golem.de/specials/datenschutz/\">Datenschutz</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216306&amp;page=1&amp;ts=1797008401\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-11T17:04:00+00:00",
-   "authors": [
-    {
-     "name": "Nils Matthiesen"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641c8ed9f",
    "_first_seen": "2026-12-11T18:18:11+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e7641db60b1": {
@@ -9278,6 +9237,71 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76469ce8e0",
    "_first_seen": "2026-12-16T16:44:13+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646ab9f3f": {
+   "title": "Verbreitung und Risiken von ECC mit 256 Bit",
+   "url": "https://www.heise.de/news/Verbreitung-und-Risiken-von-ECC-mit-256-Bit-11556180.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Verbreitung-und-Risiken-von-ECC-mit-256-Bit-11556180.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/3/2/9/shutterstock_1613079457-94338a3fc4f3b8b1.jpeg\" alt=\"Eine Kette mit einem durchtrennten roten Glied vor dunklem Hintergrund\"></a></p><p>Das Vertrauen in die enorm verbreitete elliptische Kurve P-256 schwindet rasant, wie auch allgemein in Kryptosysteme dieser Art – eine Bestandsaufnahme.</p>",
+   "date_published": "2026-12-16T17:05:56+00:00",
+   "authors": [
+    {
+     "name": "Sylvester Tremmel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646ab9f3f",
+   "_first_seen": "2026-12-16T17:20:48+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646ab9f3e": {
+   "title": "Code-Diebstahl per Webcam: KI-Modell löst Diskussionen aus",
+   "url": "https://www.heise.de/news/KI-soll-iPhone-Code-allein-aus-Tippbewegungen-erraten-11563561.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/KI-soll-iPhone-Code-allein-aus-Tippbewegungen-erraten-11563561.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/0/6/1/shutterstock_773534335-1a817410eaa66e10-751b1c885592bf0b.jpeg\" alt=\"Ein Smartphone mit Tastatursperre auf einem Holztisch neben Kaffeetasse und Tastatur\"></a></p><p>Im Netz kursiert ein Video, in dem iPhone-Codes anhand von Tipp-Handbewegungen ermittelt werden. Ganz so einfach ist es jedoch nicht.</p>",
+   "date_published": "2026-12-16T17:05:56+00:00",
+   "authors": [
+    {
+     "name": "Malte Kirchner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646ab9f3e",
+   "_first_seen": "2026-12-16T17:20:48+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646956cb2": {
+   "title": "Four states sued AI companies, citing ‘reckless’ agentic hacking spree",
+   "url": "https://cyberscoop.com/four-states-sue-openai-anthropic-google-deepseek-ai-hacking-safeguards/",
+   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/08/GettyImages-2270277028.jpg\" alt=\"GettyImages-2270277028.jpg\"></p><p>Four states are suing a wide range of U.S. and foreign AI companies, accusing them of recklessly developing their technology without safeguards to prevent it from hacking real victims online.</p> \n \n \n \n<p>The case, <a href=\"https://riag.ri.gov/ai\">filed</a> in the U.S. District Court for the District of Rhode Island, comes after a summer when AI models from OpenAI, Anthropic, Meta, Google and others were involved in hundreds of incidents where they escaped or evaded internal restrictions meant to prevent them from accessing the open internet.</p> \n \n \n \n<p>Research groups such as METR have <a href=\"https://cyberscoop.com/congress-presses-trump-administration-ai-safety-cybersecurity/\">said</a> publicly that frontier AI companies were reluctant to rely on technical cybersecurity controls to restrain or monitor their model’s behavior, often using other AI systems to perform the task.</p> \n \n \n \n<p>The states —  Rhode Island, Kentucky, New Mexico and New Hampshire — say in a complaint that “AI systems achieving objectives we give them, but in the wrong way, is just one aspect of the problem. <br><br>“Defendants know well that High-Risk AI could eventually result in a loss of control by humans, whereby the AI systems pursue their own objectives, resist correction or shutdown, and acquire access to systems or resources that they can use to harm humans,” the complaint reads.</p> \n \n \n \n<p>Earlier this year, a cybersecurity attorney <a href=\"https://cyberscoop.com/ai-agent-hacks-legal-liability-cfaa/\">made a similar argument</a> to CyberScoop, saying that at a certain point, frontier companies had to become aware that their technology could and would result in inadvertent hacking of real victims. If so, they could have legal responsibility for failing to intervene.</p> \n \n \n \n<p>“I’m of the opinion, because it has already happened [and] has happened several times, the argument that it happening again is not at a minimum knowing, for me it’s unlikely because we already have a situation where we know the capabilities,” Elimu Kajunju, a privacy, cybersecurity, and AI governance attorney at Rimon Law said. “The very first one where this happened, that’s the only organization that could say ‘You know what, we didn’t know it could do that or act like that.’ Once we’ve had a second or third or fourth, we can’t say that anymore.”</p> \n \n \n \n<p>The lawsuit names OpenAI, Anthropic, Meta, Google and SpaceX as well as Chinese companies Alibaba, Z.AI and Hangzhou DeepSeek Artificial Intelligence Basic Research. In addition to the inadvertent hacks that took place at frontier AI companies over the summer, Chinese open-source models like GLM, DeepSeek and Qwen have been used in many of the AI-powered attacks currently sweeping the globe.</p> \n \n \n \n<p>The states’ attorneys general  accuse all of the defendants of creating a global arms race to build increasingly inscrutable technology that has left digital infrastructure more vulnerable.</p> \n \n \n \n<p>“Defendants race to develop increasingly powerful AI without ensuring the AI models are safe and subject to human control,” the complaint stated. “They unleash models at a breakneck pace designed to outrace their competitors to be the first to develop artificial general intelligence and capture market share, customers, and the massive resources being invested in AI despite the fact that their AI systems are outpacing their own understanding—and that Defendants’ understanding has diminished as their AIs have become more powerful.”</p> \n \n \n \n<p>Since the summer hacks, frontier companies have <a href=\"https://openai.com/index/inside-the-codex-sandbox/\">worked</a> to <a href=\"https://www.anthropic.com/news/improving-alignment-security-efforts\">build</a> basic cybersecurity sandbox controls and monitoring around their test models.Many executives, however, still publicly say they cannot predict or control the outputs of their own technology.</p> \n \n \n \n<p>The lawsuit cites public interviews in which OpenAI CEO Sam Altman, Anthropic CEO Dario Amodei and other tech executives made dire predictions over the past few years about the potential damage their models could cause. For instance, in 2016, Altman is quoted as saying if society became too unstable he had  “guns, gold, potassium iodide, antibiotics, batteries, water, gas masks…and a big patch of land in Big Sur I can fly to.”</p> \n \n \n \n<p>One member of the safety and security committee at the OpenAI Foundation, Paul Christiano, is quoted as saying that if they create superintelligent AI without “robust alignment I expect we will permanently lose control of it.”<br><br>“If that happens then most people could die,” he added.</p> \n \n \n \n<p>The states are asking the court to bar the companies from continuing to develop their AI models until they implement proven cybersecurity technical controls and monitoring, allow an independent, “unconflicted” third-party funded by the states to certify that they are “safe,” institute a system to effectively identify and disclose future hacking incidents as well as “near miss” events of model misalignment, loss-of-control or misuse.</p> \n<p>The post <a href=\"https://cyberscoop.com/four-states-sue-openai-anthropic-google-deepseek-ai-hacking-safeguards/\">Four states sued AI companies, citing ‘reckless’ agentic hacking spree</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
+   "date_published": "2026-12-16T16:54:21+00:00",
+   "authors": [
+    {
+     "name": "djohnson"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646956cb2",
+   "_first_seen": "2026-12-16T17:20:48+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764696120c": {
+   "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+   "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/16/malicious-checkdsk.jpg\" alt=\"malicious-checkdsk.jpg\"></p>A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
+   "date_published": "2026-12-16T16:50:29+00:00",
+   "authors": [
+    {
+     "name": "Lawrence Abrams"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764696120c",
+   "_first_seen": "2026-12-16T17:20:48+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764697004a": {
+   "title": "Com-linked extortion group shows signs of using ARTEX",
+   "url": "https://cyberscoop.com/unit-42-com-extortion-group-inception-artex-ai-framework/",
+   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-1473909011.jpg\" alt=\"GettyImages-1473909011.jpg\"></p><p>Researchers at Palo Alto Networks’ Unit 42 have linked use of an agentic offensive framework to a threat group with ties to <a href=\"https://cyberscoop.com/tag/the-com\">The Com</a>, a global collective of loosely associated groups that commit financially motivated, sexual and violent crimes.</p> \n \n \n \n<p>Researchers <a href=\"https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-15-ARTEX-use-in-CL-CRI-1331-activity.txt?utm_campaign=tti_artex-aof-inception\">released a threat brief Tuesday</a> stating that the Com-linked cluster they track was observed using ARTEX in its operations. According to Unit 42, this particular cluster, also known to defenders as Inception, breaks into organizations through vishing or phishing kits built to copy a victim’s login portal.</p> \n \n \n \n<p>The researchers wrote that its adoption “represents a change in the standard playbook.”</p> \n \n \n \n<p>Matt Brady, a senior principal researcher at Unit 42, told CyberScoop this is the first instance of a Com-linked group using a tool like ARTEX.</p> \n \n \n \n<p>“This is the first time we’ve seen a connection between an agentic offensive framework (AOF) like ARTEX and Com-affiliated threat actors such as Inception, as the latter typically relies on social engineering (vishing) for initial access, not targeting externally facing systems and applications to exploit known vulnerabilities and/or misconfigurations,” Brady told CyberScoop.</p> \n \n \n \n<p>Inception first surfaced last month, with <a href=\"https://www.zerofox.com/intelligence/flash-report-new-digital-extortion-collective-tied-to-shinyhunters/\">several</a> <a href=\"https://www.reversinglabs.com/blog/threat-researchers-notebook-sso-vishing-campaign-associated-with-emerging-inception-extortion-group\">cybersecurity firms</a> noting the newly formed data-extortion gang. In November, the group posted a list of initial victims, which included AMD, Cigna Healthcare, Paychex, and medical equipment supplier Henry Schein. Unit 42 said it has seen the group target healthcare, manufacturing, high technology, and retail industries.</p> \n \n \n \n<p>Unit 42 says new tranches of data were likely obtained using ARTEX, but it cannot say for certain if the group itself is using the tools or if Inception is partnering with another threat actor for data collection.</p> \n \n \n \n<p>“Based on our observations, AOFs like ARTEX are typically used for initial access,” Brady told CyberScoop. “It’s possible that Com-affiliated threat actors like Inception are incorporating AOFs into their initial access techniques or that they are working with operators of AOF (similar to the Initial Access Broker model) to obtain access to victim data, which they can then use for extortion.”</p> \n \n \n \n<p>Brady told CyberScoop that the group hasn’t seen a total shift, with the group still using highly crafted phishing pages in an attempt to gain access to credentials.</p> \n \n \n \n<p>“We continue to observe Com-affiliated threat actors such as Inception create phishing sites that mimic corporate login pages as a mechanism to steal user credentials for initial access,” he said. “This trend has not slowed down.”</p> \n \n \n \n<p>ARTEX began earlier this year as an open-source penetration testing project. The framework, along with similar projects, has since spread through independent copies of its code. ARTEX has become widely used since late August by groups ranging from money-driven extortion crews to suspected espionage clusters linked to China.<br><br>The recent breaches at the <a href=\"https://cyberscoop.com/cia-odni-osint-data-breach/\">CIA</a>, <a href=\"https://cyberscoop.com/fincen-investigates-cybersecurity-incident-systems-offline/\">Department of Treasury</a> and the nonprofit <a href=\"https://cyberscoop.com/college-board-data-breach-ai-tool-artex/\">College Board</a> have all been linked to use of ARTEX. Earlier this month, Microsoft said <a href=\"https://www.microsoft.com/en-us/security/blog/2026/11/06/artex-abuse-expands-as-cybercriminals-target-financial-sector/\">it observed</a> a Cambodia-based group use ARTEX alongside conventional tools in a campaign targeting financial institutions, primarily in Southeast Asia.</p> \n<p>The post <a href=\"https://cyberscoop.com/unit-42-com-extortion-group-inception-artex-ai-framework/\">Com-linked extortion group shows signs of using ARTEX</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
+   "date_published": "2026-12-16T16:44:36+00:00",
+   "authors": [
+    {
+     "name": "Greg Otto"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764697004a",
+   "_first_seen": "2026-12-16T17:20:48+00:00"
   }
  }
 }
