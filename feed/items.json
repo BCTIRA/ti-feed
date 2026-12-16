@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-16T05:18:49+00:00",
+ "updated": "2026-12-16T05:58:26+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-15T12:47:45+00:00",
-  "newest": "2026-12-16T05:15:55+00:00",
+  "oldest": "2026-12-15T13:04:10+00:00",
+  "newest": "2026-12-16T05:55:29+00:00",
   "new_items": 4
  },
  "items": {
@@ -191,52 +191,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764167513a",
-   "_first_seen": "2026-12-11T07:09:13+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764161e88a": {
-   "title": "Freitag: Rechenzentren in Russlands Zechen, Feuerunfall russischer Atomforscher",
-   "url": "https://www.heise.de/news/Freitag-Rechenzentren-in-Russlands-Zechen-Feuerunfall-russischer-Atomforscher-11556986.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Freitag-Rechenzentren-in-Russlands-Zechen-Feuerunfall-russischer-Atomforscher-11556986.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/7/3/9/friday-c8adce73ef35bca6.jpeg\" alt=\"Frau mit Tablet in Rechenzentrum; Freitag: Underground-Server, Atomforscher-Todesfälle, WhatsApp-Gnade, HTCdev-Ende &amp; Datenschutz-Podcast\"></a></p><p>Putin für US-Server in Arktis-Gruben + Tote nach Sprengstoff-Unfall + Indiens SIM-Zwang verschont WhatsApp + Aus für HTC-Entwickler-Portal + Datenschutz-Podcast</p>",
-   "date_published": "2026-12-11T05:38:04+00:00",
-   "authors": [
-    {
-     "name": "Frank Schräer"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764161e88a",
-   "_first_seen": "2026-12-11T07:09:13+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641630484": {
-   "title": "Auslegungssache 174: Wikipedia in der Verantwortung?",
-   "url": "https://www.heise.de/hintergrund/Auslegungssache-174-Wikipedia-in-der-Verantwortung-11556375.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Auslegungssache-174-Wikipedia-in-der-Verantwortung-11556375.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/4/2/7/pas174_teaser-9de8edebc9d4c897.png\" alt=\"Drei Personen sind bei einer Videokonferenz zu sehen\"></a></p><p>Die Wikipedia feiert ihren 25. Geburtstag. Im c't-Podcast erklärt Wikimedia-Justiziarin Saskia Ostendorff, warum ein Urteil aus Portugal sie umtreibt.</p>",
-   "date_published": "2026-12-11T05:27:41+00:00",
-   "authors": [
-    {
-     "name": "Holger Bleich"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641630484",
-   "_first_seen": "2026-12-11T07:09:13+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76416390a8": {
-   "title": "Microsoft Releases Emergency Patch for Another Actively Exploited IIS Remote Code Execution Flaw",
-   "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-   "content_html": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. \n \nThe vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equivalence. \n \n\"Successful exploitation requires an affected application to use ASP.NET Forms",
-   "date_published": "2026-12-11T05:22:18+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0N1RarECg1iKg_zhxux6MvAZ-3PdcsuEkCxMlcH8J9SYKQ5VMZru_7Ju85YP1n69L5adnUWVTA08y7YH4eTGrvNM0cKAFBbf61J5z5X-CyReLhPcvNSbabSFVgn_UeiPwPm8jj6CQkrULROqO35XJiRyYWcBpEWvY4czkNQ387_grwAkRrjaGex_opHrw/s1600/ms-iis.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76416390a8",
    "_first_seen": "2026-12-11T07:09:13+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e76418b8dac": {
@@ -9239,6 +9193,58 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7646361edb",
    "_first_seen": "2026-12-16T05:18:49+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76464f2b7f": {
+   "title": "Deutschlands Energieverbrauch fällt auf Rekordtief",
+   "url": "https://www.heise.de/news/Deutschlands-Energieverbrauch-faellt-auf-Rekordtief-11562351.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Deutschlands-Energieverbrauch-faellt-auf-Rekordtief-11562351.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/4/3/4/shutterstock_1026108619-08bb21b6c3d643bc.jpeg\" alt=\"Eine Hand dreht an einem runden Regler vor einer Effizienzskala.\"></a></p><p>Deutschland verbraucht so wenig Energie wie seit der Wiedervereinigung nicht mehr. Doch der Rückgang verteilt sich höchst unterschiedlich auf die Energieträger.</p>",
+   "date_published": "2026-12-16T05:55:29+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76464f2b7f",
+   "_first_seen": "2026-12-16T05:58:26+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76464f2b7d": {
+   "title": "„Avengers: Doomsday“: Seelenloser Slop",
+   "url": "https://www.heise.de/meinung/Avengers-Doomsday-Das-allerletzte-Aufgebot-11562297.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/meinung/Avengers-Doomsday-Das-allerletzte-Aufgebot-11562297.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/4/0/7/20261216-022237-e4416699c8d58bbd.png\" alt=\"Doctor Doom steht im Nebel\"></a></p><p>Marvel bringt Avengers, X-Men und die Fantastic Four zurück ins Kino. Leider fehlte dafür eine gute Idee: „Avengers: Doomsday“ ist seelenloser Slop.</p>",
+   "date_published": "2026-12-16T05:55:29+00:00",
+   "authors": [
+    {
+     "name": "Volker Briegleb"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76464f2b7d",
+   "_first_seen": "2026-12-16T05:58:26+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76464a4cda": {
+   "title": "Mittwoch: Millionenstrafe für Meta Platforms, Mac mini aus texanischer Fertigung",
+   "url": "https://www.heise.de/news/Mittwoch-Millionenstrafe-fuer-Meta-Platforms-Mac-mini-aus-texanischer-Fertigung-11562313.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Mittwoch-Millionenstrafe-fuer-Meta-Platforms-Mac-mini-aus-texanischer-Fertigung-11562313.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/4/1/5/mittwoch-7a3463915cba32ae.jpeg\" alt=\"\"></a></p><p>Teure Abfuhr für Werbeprüfer + Verkauf US-produzierter Apple-PCs + Beschränkung des LinkedIn-Datenexports + Updates abgekündigter Microsoft-Apps + Bit-Rauschen</p>",
+   "date_published": "2026-12-16T05:26:09+00:00",
+   "authors": [
+    {
+     "name": "Frank Schräer"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76464a4cda",
+   "_first_seen": "2026-12-16T05:58:26+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76464a4cd9": {
+   "title": "Bit-Rauschen, der Prozessor-Podcast: Quantensensoren messen supergenau",
+   "url": "https://www.heise.de/meinung/Bit-Rauschen-der-Prozessor-Podcast-Quantensensoren-messen-supergenau-11524963.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/meinung/Bit-Rauschen-der-Prozessor-Podcast-Quantensensoren-messen-supergenau-11524963.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/1/5/1/5/Podcast_Bitrauschen_16_9-9bdff0d53ac3c8a7.jpeg\" alt=\"Logo von Bit-Rauschen - der Prozessor-Podcast von c’t\"></a></p><p>Eine deutsche Start-up-Firma baut Quanten-Messtechnik für die Chipfertigung. In Folge 2025/25 des Podcasts Bit-Rauschen geht es auch um andere Super-Sensoren.</p>",
+   "date_published": "2026-12-16T05:26:09+00:00",
+   "authors": [
+    {
+     "name": "Christof Windeck"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76464a4cd9",
+   "_first_seen": "2026-12-16T05:58:26+00:00"
   }
  }
 }
