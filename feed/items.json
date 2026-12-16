@@ -1,47 +1,12 @@
 {
- "updated": "2026-12-16T08:39:15+00:00",
+ "updated": "2026-12-16T09:32:40+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-15T14:16:47+00:00",
-  "newest": "2026-12-16T08:36:45+00:00",
-  "new_items": 15
+  "oldest": "2026-12-15T15:36:38+00:00",
+  "newest": "2026-12-16T09:26:34+00:00",
+  "new_items": 9
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e76418b8dac": {
-   "title": "Lady Gaga: Popstar übernimmt Rolle in »The Witcher 4«",
-   "url": "https://www.spiegel.de/netzwelt/games/lady-gaga-popstar-uebernimmt-rolle-in-the-witcher-4-a-16ff00ee-28db-4a86-8694-8618d61ecc34#ref=rss",
-   "content_html": "Lady Gaga hat ihr Schauspieltalent schon mehrfach unter Beweis gestellt. Nun mimt sie in einem Videospiel eine blutrünstige Statthalterin. Damit könne sie sich identifizieren.",
-   "date_published": "2026-12-11T09:01:04+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://cdn.prod.www.spiegel.de/images/f4bdd658-7d25-4b13-87db-0df6ae62e318_w520_r2.08_fpx48.67_fpy45.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76418b8dac",
-   "_first_seen": "2026-12-11T09:02:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764175b262": {
-   "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
-   "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
-   "content_html": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. \n \nThe hidden block ships in the product itself, and one of its instructions sends agents to a file on gitlab.com that the company can change at any time. An agent that reads an issue on an organization's own server and follows that link",
-   "date_published": "2026-12-11T08:43:41+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4M3r0cvwJQ4oGlrbgDY43bFHVlQ45st6eJDm-VqsDXDzFWpj-cnB76HQ7layMnoB4h8bEhm5XKQD6MpRWMwch0HaTxp94TLXZmQUrh4mQsws0EM_sp5bTZddeRrHIsL6NCDowuFlsSu3RDr6GCnH-F66BBYSmmQYhTnby8AAYfGco6dNxPuzCaPrhAhs/s1600/gitlab-ai-prompts.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764175b262",
-   "_first_seen": "2026-12-11T09:02:07+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7641860c8e": {
    "title": "Proton veröffentlicht quelloffenen KI-Programmieragenten Lumo Code",
    "url": "https://www.heise.de/news/Proton-veroeffentlicht-quelloffenen-KI-Programmieragenten-Lumo-Code-11557724.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -283,127 +248,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76418e7338",
-   "_first_seen": "2026-12-11T10:47:18+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76418fb574": {
-   "title": "Game Awards 2026: Acht Preise für »GTA 6«, ein Boykottaufruf gegen Xbox",
-   "url": "https://www.spiegel.de/netzwelt/games/game-awards-2026-acht-preise-fuer-gta-6-ein-boykottaufruf-gegen-xbox-a-494821f2-9163-4983-b325-970a876d0e66#ref=rss",
-   "content_html": "Die Game Awards gelten als Oscars der Spielebranche, jetzt hat dort »GTA 6« abgeräumt. Zweifach ausgezeichnet wurde der Indie-Hit »Big Walk«, dessen Macher die antiisraelische BDS-Kampagne unterstützen.",
-   "date_published": "2026-12-11T09:30:46+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://cdn.prod.www.spiegel.de/images/6b7cb659-1d96-4652-aad1-8aa794ad939a_w520_r2.08_fpx69.99_fpy45.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76418fb574",
-   "_first_seen": "2026-12-11T10:47:18+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76418fbe75": {
-   "title": "BOFH: Never bet against the helldesk's idiot detector",
-   "url": "https://www.theregister.com/bofh/2026/12/11/bofh-never-bet-against-the-helldesks-idiot-detector/5315490",
-   "content_html": "\"Give me a minute,\" I say to the Boss while covering the mic of the deskphone. \"I'm just talking to an idiot.\" \"What idiot?\" the Boss asks. \"I don't know yet.\" \"Then how do you know it's an idiot?\" the Boss asks. \"It says IDIOT on his caller ID,\" the PFY says. \"But then Simon's mapped all internal numbers to 'IDIOT.'\" \"It's rarely wrong, though,\" I add. \"So they could, in fact, be quite normal?\" the Boss asks. \"They could be, but they aren't.\" \"I can hear you,\" a small voice from my phone snaps. The Boss looks a bit concerned, but I'm feeling confident. \"Ten quid says they're an idiot,\" I say. \"I'm not betting that the caller's an idiot!\" the Boss snaps. \"You don't want to lose because you think they're an idiot?\" I ask. \"No! It's just insulting.\" \"It's only insulting if they're an idiot. Though if I'm wrong then you'd win ten quid and they'd feel better. But it sounds like you think they're an idiot.\" \"I...\" \"Should I give them your name – you know, for the personal grievance process?\" \"I... OK!\" the Boss blathers. \"I can't believe that you're taking a wager on whether a person is an idiot or not!\" the PFY gasps. \"I'm betting they're NOT an idiot,\" the Boss says defensively. I pop the phone on hands-free. \"How can I help you?\" I ask. \"My laptop won't connect to the wireless,\" the user burbles. \"I think the password's wrong because I've tried the one on the Post-It note on my laptop – twice.\" \"That's ten quid you owe me,\" I say to the Boss. \"Hey!\" the Boss and user say in unison. \"Recall, if you will, the email message that went out to all staff about two weeks ago, saying that all the wireless passwords were changing.\" \"I didn't get that email,\" the user says. \"Recall, if you will, the signs that went up a week ago – at every water tap and coffee machine – saying the wireless passwords were changing?\" \"I work from home.\" \"Recall, if you will, phoning me on one of the few remaining internal lines.\" The Boss hands over ten quid. \"So how do I connect to the wireless?\" the user whines. \"Double or quits?\" I say to the Boss, holding up his ten quid note. \"You'll just give him the wrong password,\" the Boss counters. \"No, their office admin has the password, like the email and signs said.\" The Boss thinks about this for a second before reluctantly nodding. \"So, if you talk to your office admin they'll be able to give you the access password.\" ... Ten minutes later, IDIOT comes up on the deskphone. The Boss looks to be holding his breath. \"I still can't connect to the wireless,\" he whines. \"That will be another ten quid,\" I say to the Boss, turning to the deskphone. \"Did you read the bit at the top of the page?\" \"What bit at the top of the page?\" \"The bit that said the eighth character was a lower case L, not a capital I, and that the 12th character was a capital I, not a lower case l, and that there's a full stop at the end of the password.\" \"I... yes, l and I and I and L, but there's two full stops.\" \"Yes, the password is enclosed in speech marks, including a full stop, then there's a full stop after the speech marks to end the sentence.\" \"Ah.\" The Boss hands over another ten quid wordlessly. \"Go again?\" I ask the Boss, as I hang up. ... Ten minutes later ... \"It's OK, I'm connected to the wireless,\" our user says. The Boss starts perking up a bit. \"But the PIN on my access card doesn't work.\" \"And you're sure you have the right PIN?\" \"Yes.\" \"Are you really sure?\" I ask, as the PFY connects to the access control system. \"Yes. I wrote it on the card.\" \"That'll be 20 quid,\" I say to the Boss. \"Go again?\" \"I...\" the Boss says. \"To be fair, you're labouring under the misapprehension that stupidity is somewhat like a coin-toss experiment, where sooner or later the odds will be in your favour. This flies in the face of the empirical data gleaned from years of hard work at the coal face of technical support. In reality, stupidity is a yawning and bottomless chasm of folly, hubris, incompetence, and compounded lies.\" \"I can still hear you,\" a small voice says from my handset. \"In real life – as we see today – a user will take the two simple phrases 'Never write your PIN down' and 'Never keep your PIN with your card' and combine them into one simple direction: 'Write your PIN on your card.'\" \"It's a new PIN,\" the user says. \"And then they'll lie about it being a new PIN. Or that it's someone else's card. Or that it was written on the card – in their handwriting – when they were issued the card.\" \"I didn't wr-\" \"Then they'll blame their office admin for doing it. They might even blame their office admin for writing down the passphrase to our wireless network on a Post-It note and sticking it to their laptop – a move that inevitably triggered a security breach and a mass change to passphrases and wireless security...\" \"THEN &gt;tappity",
-   "date_published": "2026-12-11T09:30:30+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5315517&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76418fbe75",
-   "_first_seen": "2026-12-11T10:47:18+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641886687": {
-   "title": "„The Simpsons: Hit & Run“ kehrt mit Seitenhieben auf die Game Awards zurück",
-   "url": "https://www.heise.de/news/The-Simpsons-Hit-Run-kehrt-mit-Seitenhieben-auf-die-Game-Awards-zurueck-11557509.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/The-Simpsons-Hit-Run-kehrt-mit-Seitenhieben-auf-die-Game-Awards-zurueck-11557509.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/0/0/3/Simpsons_hit_and_run_game_awards-69b04aab8d60aab4.jpeg\" alt=\"Geoff Keighley als Simpsons-Figur mit Mikrofon neben der Trophäe der Game Awards im Ankündigungstrailer zu The Simpsons: Hit &amp; Run.\"></a></p><p>Activision legt die „GTA“-Parodie der Simpsons neu auf. Im Ankündigungstrailer verspotten Homer &amp; Co. ausgerechnet den Retrotrend der Spieleindustrie.</p>",
-   "date_published": "2026-12-11T09:25:23+00:00",
-   "authors": [
-    {
-     "name": "Josef Erl"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641886687",
-   "_first_seen": "2026-12-11T10:47:18+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641892d54": {
-   "title": "Musikverlage gegen Anthropic: Anthropic-Chef soll Libgen-Torrents abgesegnet haben",
-   "url": "https://www.golem.de/news/musikverlage-gegen-anthropic-anthropic-chef-soll-libgen-torrents-abgesegnet-haben-2612-216267.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216267-613522-613520_rc.jpg\" width=\"416\" height=\"234\" alt=\"216267-613522-613520_rc.jpg\">Dario Amodei hat Musikverlagen zufolge den Torrent-Download der Piratenbibliothek Libgen gebilligt. Nun soll er persönlich haften. (<a href=\"https://www.golem.de/specials/anthropic/\">Anthropic</a>, <a href=\"https://www.golem.de/specials/urheberrecht/\">Urheberrecht</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216267&amp;page=1&amp;ts=1796980501\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-11T09:19:21+00:00",
-   "authors": [
-    {
-     "name": "Nils Matthiesen"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641892d54",
-   "_first_seen": "2026-12-11T10:47:18+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76418a750d": {
-   "title": "KI und Quantencomputer: Was Bitcoin und Ethereum wirklich gefährlich werden könnte",
-   "url": "https://www.golem.de/news/ki-und-quantencomputer-was-bitcoin-und-ethereum-wirklich-gefaehrlich-werden-koennte-2612-216137.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216137-613077-613075_rc.jpg\" width=\"416\" height=\"234\" alt=\"216137-613077-613075_rc.jpg\">KI erleichtert Angriffe auf Kryptowährungen, Quantencomputer könnten deren kryptografische Grundlagen erschüttern. Doch es gibt Gegenmaßnahmen. (<a href=\"https://www.golem.de/specials/bitcoin/\">Bitcoin</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216137&amp;page=1&amp;ts=1796979602\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-11T09:09:31+00:00",
-   "authors": [
-    {
-     "name": "Mike Faust"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76418a750d",
-   "_first_seen": "2026-12-11T10:47:18+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76418ac6bd": {
-   "title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
-   "url": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/06/vulnerability-software-bug.webp\" alt=\"vulnerability-software-bug.webp\"></p><p>There are more than 2 million internet-accessible IIS servers and approximately 17.8 million IIS web properties.</p> \n<p>The post <a href=\"https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/\">Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-11T09:06:58+00:00",
-   "authors": [
-    {
-     "name": "Ionut Arghire"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76418ac6bd",
-   "_first_seen": "2026-12-11T10:47:18+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76418acece": {
-   "title": "heise-Angebot: Jetzt in der Make 7/26: Wallboxen unter der Haube",
-   "url": "https://www.heise.de/news/Jetzt-in-der-Make-7-26-Wallboxen-unter-der-Haube-11556470.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Jetzt-in-der-Make-7-26-Wallboxen-unter-der-Haube-11556470.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/4/7/5/heftmeldung_2_7_26-2cac1cf902902e3d.jpeg\" alt=\"\"></a></p><p>Wenn die Wallbox streikt, muss man sie nicht gleich austauschen. Manchmal reicht ein günstiges Ersatzteil. Und ein Selbstbau-Tester hilft bei der Fehlersuche. \n</p>",
-   "date_published": "2026-12-11T09:06:45+00:00",
-   "authors": [
-    {
-     "name": "Ákos Fodor"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76418acece",
-   "_first_seen": "2026-12-11T10:47:18+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76418acecc": {
-   "title": "Neu in .NET 11.0 [1]: Start der neuen Blogserie",
-   "url": "https://www.heise.de/blog/Neu-in-NET-11-0-1-Start-der-neuen-Blogserie-11556381.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/blog/Neu-in-NET-11-0-1-Start-der-neuen-Blogserie-11556381.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/4/3/0/dotnet-sign-f6c3faf94630d972.jpeg\" alt=\"Verkehrsschild mit Aufschrift .NET\"></a></p><p>Auch für das aktuelle .NET-Release werde ich im Dotnet-Doktor-Blog die Neuerungen in einer Artikelserie detailliert beschreiben.</p>",
-   "date_published": "2026-12-11T09:06:45+00:00",
-   "authors": [
-    {
-     "name": "Dr. Holger Schwichtenberg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76418acecc",
-   "_first_seen": "2026-12-11T10:47:18+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76418aceca": {
-   "title": "Angreifer attackieren FortiManager, IIS, PAN-OS und TeamCity",
-   "url": "https://www.heise.de/news/Sicherheitsluecken-in-FortiManager-IIS-PAN-OS-und-TeamCity-attackiert-11557204.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Sicherheitsluecken-in-FortiManager-IIS-PAN-OS-und-TeamCity-attackiert-11557204.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/8/4/8/2025-05-16-0101-Exploit-609a788880017130.jpeg\" alt=\"Das Wort EXPLOIT in roten Buchstaben inmitten von weißem Binärcode auf dunklem Hintergrund\"></a></p><p>Die US-Behörde CISA warnt vor Angriffen im Netz auf FortiManager, IIS, PAN-OS und TeamCity. Einige davon sind bereits bekannt.</p>",
-   "date_published": "2026-12-11T09:06:45+00:00",
-   "authors": [
-    {
-     "name": "Dirk Knop"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76418aceca",
    "_first_seen": "2026-12-11T10:47:18+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e764192b25c": {
@@ -9042,6 +8886,123 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76465aedf4",
    "_first_seen": "2026-12-16T08:39:15+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764656992f": {
+   "title": "Bcachefs jetzt komplett in Rust",
+   "url": "https://www.heise.de/news/Bcachefs-jetzt-komplett-in-Rust-11562536.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Bcachefs-jetzt-komplett-in-Rust-11562536.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/5/2/7/titel3_rust_js_digital__1__effekt_vignette-08e08ed510813a74.png\" alt=\"Das silbrig glänzende Rust-Programmiersprachenlogo auf grauem Hintergrund.\"></a></p><p>Bcachefs ist jetzt komplett in Rust geschrieben. Nach dem Umbau teilen sich Kernel-Modul und FUSE-Variante mehr Code.</p>",
+   "date_published": "2026-12-16T09:26:34+00:00",
+   "authors": [
+    {
+     "name": "Moritz Förster"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764656992f",
+   "_first_seen": "2026-12-16T09:32:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764656992e": {
+   "title": "Alles verändert, nur nicht das Entscheidende: Ein Rückblick auf 2026",
+   "url": "https://www.heise.de/blog/Alles-veraendert-nur-nicht-das-Entscheidende-Ein-Rueckblick-auf-2026-11561265.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/blog/Alles-veraendert-nur-nicht-das-Entscheidende-Ein-Rueckblick-auf-2026-11561265.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/8/8/4/shutterstock_2691098877-e7f80529c523d68a.jpeg\" alt=\"2026 in blauen Zahlen. Die Null ist ein Herz.\"></a></p><p>Seit Monaten habe ich keine Zeile Code mehr von Hand geschrieben. Das, worauf es in der Softwareentwicklung ankommt, hat sich trotzdem nicht verändert.</p>",
+   "date_published": "2026-12-16T09:26:34+00:00",
+   "authors": [
+    {
+     "name": "Golo Roden"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764656992e",
+   "_first_seen": "2026-12-16T09:32:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646569929": {
+   "title": "CES: Antwort aufs iPhone Duo: Motorola teasert breites Foldable für die CES 2027 an",
+   "url": "https://www.heise.de/news/Razr-Flex-27-Motorolas-Antwort-aufs-iPhone-Duo-kommt-zur-CES-11562564.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Razr-Flex-27-Motorolas-Antwort-aufs-iPhone-Duo-kommt-zur-CES-11562564.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/5/4/1/motorola-razr-flex-27_hero-26632271744435a6.png\" alt=\"Eine Hand hält ein Smartphone vor schwarzem Hintergrund.\"></a></p><p>Motorola bereitet die Vorstellung seines eigenen breiten Foldables zur CES 2027 vor. Das Razr Flex 27 erinnert ans iPhone Duo und das Galaxy Z Fold 8.</p>",
+   "date_published": "2026-12-16T09:26:34+00:00",
+   "authors": [
+    {
+     "name": "Andreas Floemer"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646569929",
+   "_first_seen": "2026-12-16T09:32:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646576e05": {
+   "title": "KI-gestützte Cyberangriffe: GPT-6 Cyber macht unterschätzte Sicherheitslücken deutlich gefährlicher",
+   "url": "https://www.golem.de/news/ki-gestuetzte-cyberangriffe-gpt-6-cyber-macht-unterschaetzte-sicherheitsluecken-deutlich-gefaehrlicher-2612-216440.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216440-614328-614326_rc.jpg\" width=\"416\" height=\"234\" alt=\"216440-614328-614326_rc.jpg\">Das KI-Modell wertet den aktuellen Zustand des angegriffenen Programms aus und verändert dynamisch seine Vorgehensweise. (<a href=\"https://www.golem.de/specials/ki/\">KI</a>, <a href=\"https://www.golem.de/specials/sicherheitsluecke/\">Sicherheitslücke</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216440&amp;page=1&amp;ts=1797412742\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-16T09:20:25+00:00",
+   "authors": [
+    {
+     "name": "Mike Faust"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646576e05",
+   "_first_seen": "2026-12-16T09:32:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76465009fb": {
+   "title": "heise-Angebot: iX-Workshop: Hochverfügbares Proxmox VE-Cluster mit Ceph Storage",
+   "url": "https://www.heise.de/news/iX-Workshop-Hochverfuegbares-Proxmox-VE-Cluster-mit-Ceph-Storage-11549471.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/iX-Workshop-Hochverfuegbares-Proxmox-VE-Cluster-mit-Ceph-Storage-11549471.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/9/1/4/hands-on_fuer_admins_proxmox_ve_cluster_mit_ceph_storage_ticker-1920x1080px-24e4a32c0b09deff.png\" alt=\"Workshop Azure AD als zentralen Verzeichnisdienst inrichten\"></a></p><p>Lernen Sie, wie Sie ein hochverfügbares Proxmox VE-Cluster mit Ceph-Speicher einrichten und verwalten.</p>",
+   "date_published": "2026-12-16T09:15:43+00:00",
+   "authors": [
+    {
+     "name": "Ilona Krause"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76465009fb",
+   "_first_seen": "2026-12-16T09:32:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76465009f7": {
+   "title": "„NemesIIS“: Wurm verbreitet sich auf anfälligen IIS-Servern",
+   "url": "https://www.heise.de/news/NemesIIS-Wurm-befaellt-anfaellige-IIS-Server-11562528.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/NemesIIS-Wurm-befaellt-anfaellige-IIS-Server-11562528.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/5/2/3/shutterstock_2602293623-21846d4f46c972bc.jpeg\" alt=\"Ein Finger tippt auf das Warnsymbol eines berührungsempfindlichen Bildschirms\"></a></p><p>Die IT-Sicherheitsforscher von Eset haben einen Wurm entdeckt, der die „NemesIIS“ genannte Sicherheitslücke in IIS-Servern ausnutzt.</p>",
+   "date_published": "2026-12-16T09:15:43+00:00",
+   "authors": [
+    {
+     "name": "Dirk Knop"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76465009f7",
+   "_first_seen": "2026-12-16T09:32:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764651f6df": {
+   "title": "CES: Razr Flex 27: Motorolas Antwort aufs iPhone Duo kommt zur CES",
+   "url": "https://www.heise.de/news/Razr-Flex-27-Motorolas-Antwort-aufs-iPhone-Duo-kommt-zur-CES-11562564.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Razr-Flex-27-Motorolas-Antwort-aufs-iPhone-Duo-kommt-zur-CES-11562564.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/5/4/1/motorola-razr-flex-27_hero-26632271744435a6.png\" alt=\"Eine Hand hält ein Smartphone vor schwarzem Hintergrund.\"></a></p><p>Motorola bereitet die Vorstellung seines eigenen breiten Foldables zur CES 2027 vor. Das Razr Flex 27 erinnert ans iPhone Duo und das Galaxy Z Fold 8.</p>",
+   "date_published": "2026-12-16T09:00:44+00:00",
+   "authors": [
+    {
+     "name": "Andreas Floemer"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764651f6df",
+   "_first_seen": "2026-12-16T09:32:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764653486b": {
+   "title": "Spieleentwicklung: KI-Vision von Epic führt zu Kurssturz bei Take-Two",
+   "url": "https://www.golem.de/news/spieleentwicklung-ki-vision-von-epic-fuehrt-zu-kurssturz-bei-take-two-2612-216439.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216439-614324-614322_rc.jpg\" width=\"416\" height=\"234\" alt=\"216439-614324-614322_rc.jpg\">Die Führungsspitze von Epic Games hält die Entwicklung eines Spiels wie GTA 6 mithilfe von KI in wenigen Monaten für möglich. (<a href=\"https://www.golem.de/specials/gta-6/\">GTA 6</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216439&amp;page=1&amp;ts=1797410881\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-16T08:50:16+00:00",
+   "authors": [
+    {
+     "name": "Peter Steinlechner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764653486b",
+   "_first_seen": "2026-12-16T09:32:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76465355fe": {
+   "title": "UBTech will humanoiden Walker-S3-Roboter in der Rettung einsetzen",
+   "url": "https://www.heise.de/news/UBTech-will-humanoiden-Walker-S3-Roboter-in-der-Rettung-einsetzen-11562512.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/UBTech-will-humanoiden-Walker-S3-Roboter-in-der-Rettung-einsetzen-11562512.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/5/1/5/Walker_S3_Rettung-6f3ff2a965ad9fd3.jpeg\" alt=\"Humanoider Roboter walker S3 kriecht durch eine enge Höhle.\"></a></p><p>UBTech plant, seinen humanoiden Walker S3 auch bei Rettungsmissionen einzusetzen, wie ein Demo-Video zeigt.</p>",
+   "date_published": "2026-12-16T08:49:49+00:00",
+   "authors": [
+    {
+     "name": "Oliver Bünte"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76465355fe",
+   "_first_seen": "2026-12-16T09:32:40+00:00"
   }
  }
 }
