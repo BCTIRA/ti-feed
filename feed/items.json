@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-16T22:57:34+00:00",
+ "updated": "2026-12-16T23:57:36+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-16T12:31:08+00:00",
-  "newest": "2026-12-16T22:44:15+00:00",
-  "new_items": 5
+  "oldest": "2026-12-16T12:33:16+00:00",
+  "newest": "2026-12-16T23:10:09+00:00",
+  "new_items": 1
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e7641f02ecf": {
@@ -9322,6 +9322,19 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7646cca620",
    "_first_seen": "2026-12-16T22:57:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646c6bc3c": {
+   "title": "Exclusive: Two small school districts hacked and leaked; access allegedly linked to credentials found on infostealer logs",
+   "url": "https://databreaches.net/2026/12/16/exclusive-two-small-school-districts-hacked-and-leaked-access-allegedly-linked-to-credentials-found-on-infostealer-logs/",
+   "content_html": "On December 11, a new forum user on a clearnet hacking forum leaked data purportedly from Wellsville USD 289 in Kansas. The user claimed: this breach was done by me on 2026/12/2 and contains the full SIS databases for wellsville middle school, elementary school and high school -all student personal info (names, contact info, addresses,...",
+   "date_published": "2026-12-16T23:10:09+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646c6bc3c",
+   "_first_seen": "2026-12-16T23:57:36+00:00"
   }
  }
 }
