@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-16T09:32:40+00:00",
+ "updated": "2026-12-16T10:26:42+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-15T15:36:38+00:00",
-  "newest": "2026-12-16T09:26:34+00:00",
-  "new_items": 9
+  "oldest": "2026-12-15T17:05:53+00:00",
+  "newest": "2026-12-16T10:21:50+00:00",
+  "new_items": 18
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e7641860c8e": {
@@ -44,210 +44,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7641869e1c",
-   "_first_seen": "2026-12-11T10:47:18+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764180b4ab": {
-   "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-   "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
-   "content_html": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. \n \nThat's according to new findings from Google Threat Intelligence Group (GTIG) and Mandiant, which attributed the group to multiple months-long intrusions targeting",
-   "date_published": "2026-12-11T10:24:51+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj5uFmVTHzM05TEsInu6bUllNof1v3bgxmZAjGxxDZYgdEhjUlMQTzEaZIwqfCj7n_P26fEdBmd6c2jP2gRCKpRVjH2IS4ARH39wjYiP3Az1Pbqh2CofY4b5Tk1Ge_0Wv0hA_1-43Ebtw2MNMkgOSh8zGagp6xxJD7smM3pUzQqrpV4eIpb9wJthnHttJur/s1600/share-citrix.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764180b4ab",
-   "_first_seen": "2026-12-11T10:47:18+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641813f5d": {
-   "title": "Orjson: Python-Bibliothek mit 238 Millionen Downloads pro Monat ist angreifbar",
-   "url": "https://www.golem.de/news/orjson-python-bibliothek-mit-238-millionen-downloads-pro-monat-ist-angreifbar-2612-216275.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216275-613561-613559_rc.jpg\" width=\"416\" height=\"234\" alt=\"216275-613561-613559_rc.jpg\"> Über die Python-Bibliothek Orjson lässt sich Schadcode in viele Anwendungen schleusen. Der zuständige Maintainer reagiert seit Monaten nicht. (<a href=\"https://www.golem.de/specials/sicherheitsluecke/\">Sicherheitslücke</a>, <a href=\"https://www.golem.de/specials/python/\">Python</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216275&amp;page=1&amp;ts=1796984222\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-11T10:20:54+00:00",
-   "authors": [
-    {
-     "name": "Marc Stöckel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641813f5d",
-   "_first_seen": "2026-12-11T10:47:18+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641818359": {
-   "title": "GAIA-X needs a product, a price and a support desk. Fast",
-   "url": "https://www.theregister.com/databases/2026/12/11/gaia-x-needs-a-product-a-price-and-a-support-desk-fast/5315692",
-   "content_html": "GAIA-X is under pressure to productize data spaces so that smaller suppliers can exchange information as easily as their larger counterparts. It’s tech team has been told to deliver, and some funders are running out of patience.  The European initiative was launched in 2019 by the French and German governments to promote digital sovereignty and reduce reliance on US big tech. It has had some successes, but progress has been glacial Catena-X, a decentralised data infrastructure letting carmakers, suppliers and service providers share data under a digitally sovereign European framework, is the flagship example. BMW, Mercedes-Benz and Renault are among the roughly 1,000 companies on board since the 2021 launch, a small fraction of the 250,000 suppliers in the ecosystem. Adoption only picked up after the German government invested €23 million to bring in more companies, mostly small and medium-sized ones. DECADE-X, an aerospace and defense ecosystem co-founded by Airbus, has 300 suppliers on its data space, against 10,000 firms in Airbus's supply chain. Outgoing CEO Ulrich Ahle admitted that larger organizations had driven adoption, and said subsidies can't be the long-term answer. \"For the future this should not be necessary anymore to provide financial support for organizations to join because it must become easier,\" he told The Register. GAIA-X spent years defining the architecture of sovereign digital ecosystems based on a federated cloud infrastructure, the technical foundation of data spaces. What it didn't do was make joining simple. Manual integration is still required. Ahle pointed to the “lighthouse projects”, but conceded the barrier for SMEs: “Is it nearly automated? Can I join a digital ecosystem? Can I join a data space as easily as joining the World Wide Web? The clear answer to these questions is no. And this is the focus of season two, really to bring these building blocks, to bring the technology, the architecture to industry grade.”  CTO Christoph Strnadl and his small tech team are tasked with developing AI connectors to automate onboarding. The organization has also floated a data-space-as-a-service offering hosted by European cloud providers. That would require service-level agreements, product management, a support desk and ongoing maintenance. Who pays for all of that hasn't been discussed publicly. Incoming CEO Jerome Leger said the organization must operationalize the program and act on feedback from members, who include Airbus, EDF and hundreds more. \"We will give the market the product they need,\" he said. A connector is due to be unveiled at the next GAIA-X summit. “It will be the data transfer agent that we will bring to market in 2027. With that data transfer agent , [it will be] easy to install, easy to use, secure, sovereign and common,” he told us.  Interoperability is another concern. Catherine Jestin, Airbus executive vice president of digital, said data spaces must be built to common specifications so that the technology behind each one can work together. GAIA-X was meant to create a framework for sovereign data space, though some in the organization it briefly flirted with championing a European cloud provider when it first formed. Politics got the in the way. As one attendee at the annual summit in November told us: “America is great at doing business. China is great at copying America. Europe is great at regulation.”  The initiative is in an existential bind. Member companies provide 85 percent of its €4 million annual income, with the EU supplying the rest, and both want more for their money. Public funding is also tightening. Ahle said Spain spent €500 million on data space creation, but that program ended in August. \"Instead of just developing technology, [there] is a clear requirement to develop a sustainable business model for the operation.\" The latest German funding program, announced two months ago by the Ministry for Digitalization, requires projects to present a business model for future operations within 12 months. \"If it is not possible to convince the jury about the sustainability of this business model, it is a breaking point for the project,\" Ahle said. \"The jury can decide 'No, this is not convincing, we will stop the project,' and no further funding will be provided.\" It would be ironic if GAIA-X stalled now. Interest in European digital sovereignty surged under President Trump's unpredictable approach to allies, even as his party has since suffered a heavy defeat in the midterms. ®",
-   "date_published": "2026-12-11T10:18:49+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5308746&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641818359",
-   "_first_seen": "2026-12-11T10:47:18+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641828bc6": {
-   "title": "Star Wars: Trailer zeigt Remake von Knights of the Old Republic",
-   "url": "https://www.golem.de/news/star-wars-trailer-zeigt-remake-von-knights-of-the-old-republic-2612-216273.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216273-613548-613546_rc.jpg\" width=\"416\" height=\"234\" alt=\"216273-613548-613546_rc.jpg\">Lange ist es still um das Remake des Bioware-Klassikers gewesen. Im Trailer sind nun altbekannte Figuren und ein neues Kampfsystem zu sehen. (<a href=\"https://www.golem.de/specials/star-wars/\">Star Wars</a>, <a href=\"https://www.golem.de/specials/bioware/\">Bioware</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216273&amp;page=1&amp;ts=1796983322\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-11T10:10:51+00:00",
-   "authors": [
-    {
-     "name": "Oliver Nickel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641828bc6",
-   "_first_seen": "2026-12-11T10:47:18+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76418344d8": {
-   "title": "Neue „Cyberpunk 2077“-Serie: Netflix bringt Keanu Reeves zurück nach Night City",
-   "url": "https://www.heise.de/news/Neue-Cyberpunk-2077-Serie-Netflix-bringt-Keanu-Reeves-zurueck-nach-Night-City-11557628.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Neue-Cyberpunk-2077-Serie-Netflix-bringt-Keanu-Reeves-zurueck-nach-Night-City-11557628.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/0/6/3/Cyberpunk_night_city_stories-8a5dbcf46fb527cc.jpeg\" alt=\"Johnny Silverhand mit Sonnenbrille und eine pinkhaarige Figur mit futuristischem Visier im Artwork zu Cyberpunk: Night City Stories.\"></a></p><p>CD Projekt Red baut das Erzähluniversum um „Cyberpunk 2077“ weiter aus und kündigt eine neue Netflix-Serie an. </p>",
-   "date_published": "2026-12-11T10:05:25+00:00",
-   "authors": [
-    {
-     "name": "Josef Erl"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76418344d8",
-   "_first_seen": "2026-12-11T10:47:18+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76418344d1": {
-   "title": "Rechenzentren könnten Strombedarf in Texas bis 2032 verdreifachen",
-   "url": "https://www.heise.de/news/Rechenzentren-koennten-Strombedarf-in-Texas-bis-2032-verdreifachen-11557567.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Rechenzentren-koennten-Strombedarf-in-Texas-bis-2032-verdreifachen-11557567.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/0/3/2/shutterstock_2750042055-6b9fa4df4609e262.jpeg\" alt=\"Drohneaufnahme von Rechenzentrum, Wolke schwebt darüber\"></a></p><p>Der Ausbau von Rechenzentren könnte den Strombedarf in Texas bis 2032 verdreifachen. Bei einer Überprüfung fielen 18 Projekte durch.</p>",
-   "date_published": "2026-12-11T10:05:25+00:00",
-   "authors": [
-    {
-     "name": "Alexander Preczek"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76418344d1",
-   "_first_seen": "2026-12-11T10:47:18+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76418344cd": {
-   "title": "Elektromarke LiveWire ist insolvent: Notabschaltung bei Harley",
-   "url": "https://www.heise.de/news/Stromausfall-Harley-Davidsons-Elektromarke-LiveWire-meldet-Insolvenz-an-11557492.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Stromausfall-Harley-Davidsons-Elektromarke-LiveWire-meldet-Insolvenz-an-11557492.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/9/9/4/261112_LiveWire_Honcho_Street_Launch_Paris_4724-630b64bd755a0325.jpeg\" alt=\"Ein Mann fährt ein E-Motorrad LiveWire Honcho Street auf einer Straße\"></a></p><p>LiveWire, die E-Motorrad-Sparte von Harley-Davidson, ist insolvent. Rückrufe und Reparaturen übernimmt der Konzern bis 10 Millionen Dollar, Garantien nicht.</p>",
-   "date_published": "2026-12-11T10:05:25+00:00",
-   "authors": [
-    {
-     "name": "Ingo Gach"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76418344cd",
-   "_first_seen": "2026-12-11T10:47:18+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764183d894": {
-   "title": "Anzeige: Apple iPhone 17 für unter 800 Euro bei Back Market",
-   "url": "https://www.golem.de/news/anzeige-apple-iphone-17-fuer-unter-800-euro-bei-back-market-2612-216276.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216276-613556-613554_rc.jpg\" width=\"416\" height=\"234\" alt=\"216276-613556-613554_rc.jpg\">Das Apple iPhone 17 mit Super-Retina-XDR-Display, A19-Chip und 48-MP-Dualkamera gibt es professionell erneuert günstig bei Back Market. (<a href=\"https://www.golem.de/specials/iphone17/\">iPhone 17</a>, <a href=\"https://www.golem.de/specials/apple/\">Apple</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216276&amp;page=1&amp;ts=1796982902\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-11T10:01:06+00:00",
-   "authors": [
-    {
-     "name": "Antje Lüth"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764183d894",
-   "_first_seen": "2026-12-11T10:47:18+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76418d10e1": {
-   "title": "Der Herr der Ringe: Legolas bekommt sein eigenes Spiel von den Tomb-Raider-Machern",
-   "url": "https://www.golem.de/news/der-herr-der-ringe-legolas-bekommt-sein-eigenes-spiel-von-den-tomb-raider-machern-2612-216272.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216272-613540-613538_rc.jpg\" width=\"416\" height=\"234\" alt=\"216272-613540-613538_rc.jpg\">Mit dem Elben aus dem Herrn der Ringe geht es nach Mittelerde. Auch die Entwickler von Kingdom Come Deliverance arbeiten an einem Tolkien-Spiel. (<a href=\"https://www.golem.de/specials/der-herr-der-ringe/\">Der Herr der Ringe</a>, <a href=\"https://www.golem.de/specials/games/\">Spiele</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216272&amp;page=1&amp;ts=1796982422\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-11T09:51:27+00:00",
-   "authors": [
-    {
-     "name": "Peter Steinlechner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76418d10e1",
-   "_first_seen": "2026-12-11T10:47:18+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76418da829": {
-   "title": "Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route",
-   "url": "https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2025/03/kubernetes-cloud.jpeg\" alt=\"kubernetes-cloud.jpeg\"></p><p>Intel’s INT31 team showed how a malicious cloud tenant could escape a VM and run code in the host kernel via network card drivers.</p> \n<p>The post <a href=\"https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/\">Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-11T09:46:41+00:00",
-   "authors": [
-    {
-     "name": "Eduard Kovacs"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76418da829",
-   "_first_seen": "2026-12-11T10:47:18+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76418dd341": {
-   "title": "Forscher entwickeln Algorithmen für den vollautonomen Anlegevorgang von Booten",
-   "url": "https://www.heise.de/news/Forscher-entwickeln-Algorithmen-fuer-den-vollautonomen-Anlegevorgang-von-Booten-11557218.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Forscher-entwickeln-Algorithmen-fuer-den-vollautonomen-Anlegevorgang-von-Booten-11557218.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/8/5/5/CB90-f7f8b3b6c5083d42.jpeg\" alt=\"Schnellboot CB90 auf dem Wasser.\"></a></p><p>Boote sollen vollautonom anlegen, ohne dass ein Steuermann eingreifen muss. Das klappt mit KI-Algorithmen.  </p>",
-   "date_published": "2026-12-11T09:45:21+00:00",
-   "authors": [
-    {
-     "name": "Oliver Bünte"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76418dd341",
-   "_first_seen": "2026-12-11T10:47:18+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76418dd340": {
-   "title": "heise+ | Wie Mehrfamilienhäuser mit Glasfaser ausgestattet werden sollen",
-   "url": "https://www.heise.de/hintergrund/Wie-Mehrfamilienhaeuser-mit-Glasfaser-ausgestattet-werden-sollen-11542758.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Wie-Mehrfamilienhaeuser-mit-Glasfaser-ausgestattet-werden-sollen-11542758.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/0/5/2/3/uma.Streitumd-2039023891-uwei_ONLINE-e7cf04b54b5d882a.jpeg\" alt=\"Ein Wohnblock mit bunten Leitungen, die in verschiedene Stockwerke führen.\"></a></p><p>Die Glasfaser zieht zunehmend in ganze Wohnblöcke ein. Damit rückt die DSL-Abschaltung immer näher – und die des TV-Kabels gleich mit.</p>",
-   "date_published": "2026-12-11T09:45:21+00:00",
-   "authors": [
-    {
-     "name": "Falk Steiner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76418dd340",
-   "_first_seen": "2026-12-11T10:47:18+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76418dd33f": {
-   "title": "„The Simpsons: Hit & Run“ – Die Springfield-Version von „GTA“ kehrt zurück",
-   "url": "https://www.heise.de/news/The-Simpsons-Hit-Run-kehrt-mit-Seitenhieben-auf-die-Game-Awards-zurueck-11557509.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/The-Simpsons-Hit-Run-kehrt-mit-Seitenhieben-auf-die-Game-Awards-zurueck-11557509.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/0/0/3/Simpsons_hit_and_run_game_awards-69b04aab8d60aab4.jpeg\" alt=\"Geoff Keighley als Simpsons-Figur mit Mikrofon neben der Trophäe der Game Awards im Ankündigungstrailer zu The Simpsons: Hit &amp; Run.\"></a></p><p>Activision legt die „GTA“-Parodie der Simpsons neu auf. Im Ankündigungstrailer verspotten Homer &amp; Co. ausgerechnet den Retrotrend der Spieleindustrie.</p>",
-   "date_published": "2026-12-11T09:45:21+00:00",
-   "authors": [
-    {
-     "name": "Josef Erl"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76418dd33f",
-   "_first_seen": "2026-12-11T10:47:18+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76418e10c4": {
-   "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/10/19/F5-headpic.jpg\" alt=\"F5-headpic.jpg\"></p>F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
-   "date_published": "2026-12-11T09:43:26+00:00",
-   "authors": [
-    {
-     "name": "Sergiu Gatlan"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76418e10c4",
-   "_first_seen": "2026-12-11T10:47:18+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76418e7338": {
-   "title": "Raumsonde: Voyager 1 funkt wieder Daten zur Erde",
-   "url": "https://www.golem.de/news/raumsonde-voyager-1-funkt-wieder-daten-zur-erde-2612-216269.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216269-613526-613524_rc.jpg\" width=\"416\" height=\"234\" alt=\"216269-613526-613524_rc.jpg\">Wochenlang ist von Voyager 1 nur ein Trägersignal gekommen. Nun sendet die Raumsonde wieder Telemetrie, die Ursache bleibt aber unklar. (<a href=\"https://www.golem.de/specials/raumfahrt/\">Raumfahrt</a>, <a href=\"https://www.golem.de/specials/nasa/\">Nasa</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216269&amp;page=1&amp;ts=1796981522\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-11T09:40:31+00:00",
-   "authors": [
-    {
-     "name": "Nils Matthiesen"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76418e7338",
    "_first_seen": "2026-12-11T10:47:18+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e764192b25c": {
@@ -9003,6 +8799,246 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76465355fe",
    "_first_seen": "2026-12-16T09:32:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76466f2d84": {
+   "title": "Downing Street's 'first' Russian cyberattack claim needs some explaining",
+   "url": "https://www.theregister.com/security/2026/12/16/downing-streets-first-russian-cyberattack-claim-needs-some-explaining/5316656",
+   "content_html": "Downing Street has described a Russian cyberattack on Britain's energy sector as the first of its kind – leaving an awkward question about the previous Russian intrusions the government itself has publicly documented. The UK and Poland announced the attribution on Monday. Downing Street described it as \"the first-known offensive cyber-attack against Britain by the Russian state.\" The announcement did not identify the target organization in the UK's energy sector, and assured the public that the impact was \"limited,\" and in no way threatened the country's energy supply. Burnham said the FSB's Center 16 offensive cyber unit was \"almost certainly\" responsible for the attack, the same outfit that carried out an attack on Poland's energy grid last year – an incident the UK and EU formally attributed to Russia. \"Russian aggression doesn't stop at Ukraine's borders,\" said Burnham as he arrived for the G20 summit this week. \"This cyberattack on our energy sector shows the lengths the Kremlin is willing to go to. \"We will not tolerate state-backed attacks on our critical infrastructure or on our allies. \"Today I'm making it clear that we can see exactly what Russia is doing, and we are working with our allies here in Miami and beyond to ensure it pays a price.\" The announcement was accompanied by UK sanctions [PDF] on FSB Center 16. Downing Street's \"first-known\" framing is difficult to reconcile with previous official accounts without a clearer explanation of what makes this attack different. This is not the first Russian cyber activity against British targets that the UK has publicly attributed to Moscow. The possible distinction lies in Downing Street's use of \"offensive\" – whether it means an operation intended to disrupt systems, rather than steal information or establish access. The announcement does not explain. \"Russia's FSB Centre 16 almost certainly behind an offensive cyber-attack targeting Britain’s energy sector in June, the first known of its kind by the Russian state against the UK \" Downing Street said. A familiar foe If this was indeed a novel case, as Number 10 said, former foreign secretary Boris Johnson must have been referring to different types of cyberattack when he said the UK was prepared to retaliate against Russia nearly a decade ago. The same must be true for the NCSC's founding chief exec, Ciaran Martin, who around the same time said Russia had launched attacks on the UK media, telecoms companies, and the energy sector. A government factsheet first published in 2022 and updated in 2023 explicitly attributes malicious cyber activity against UK companies associated with the energy sector in April 2017 to FSB Center 16. In that case, it must have been a different Russia, or a different energy sector, then? Nor were previous Russian operations entirely without destructive consequences in Britain. In 2018, the government publicly attributed NotPetya to the Russian military and confirmed that it had affected UK companies. Its primary targets were in Ukraine, however – another possible distinction from an attack directed specifically at Britain. There is no doubt among those in cybersecurity circles that Russia has previously launched cyberattacks on UK targets, including critical national infrastructure. Since at least 2020, when it was first avowed, the UK's National Cyber Force, its secretive offensive cyber unit, has been tasked with countering cyber threats in the UK. It does not publicly reveal anything about its capabilities or much at all about past operations, but it seems likely that Russia's activity in cyberspace comprises a sizable body of the work undertaken by its staff. You don't send experts plucked from British intelligence and the military to a dedicated cyber unit not to deal with the work of a country that \"currently represents the most audacious cyber threat to the UK,\" as the NCSC recently put it. Indeed, it would be foolish to assume that the UK has only now been added as a strategic priority for Russia's cyber soldiers, when in recent years Moscow has been officially fingered for various high-profile attacks on its allies. From the 2016 US election and NotPetya, to water facilities in the US and EU, and as mentioned again this week, the attack on Poland's power grid in 2025, Russia is a highly active offensive cyber operator. Even more recently, and a month after the nondescript attack on the energy sector, the UK unveiled sanctions against 24 individuals and entities thought to be behind destructive cyber and hybrid operations executed on behalf of Russia's intelligence services. The UK government did not respond to our requests for clarification on what aspect of Russia's June cyberattack on the energy sector distinguished it from those previously disclosed by British officials. Responding to Burnham's announcement on Monday, the Russian Embassy in London denied Moscow's involvement in the attacks, describing the claims as \"groundless,\" and the UK's timing of the announcement as \"yet another unfriendly step.\" ®",
+   "date_published": "2026-12-16T10:21:50+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=225484&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76466f2d84",
+   "_first_seen": "2026-12-16T10:26:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76466f49aa": {
+   "title": "Microverdi: Micros elektrischer Mini-SUV-Pickup-Buggy soll ab 15.000 Euro kosten",
+   "url": "https://www.golem.de/news/microverdi-micros-elektrischer-mini-suv-pickup-buggy-soll-ab-15-000-euro-kosten-2612-216446.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216446-614356-614354_rc.jpg\" width=\"416\" height=\"234\" alt=\"216446-614356-614354_rc.jpg\">Der Microverdi ist nicht einmal drei Meter lang, soll bis zu 200 km weit kommen und vier Bauformen in einem Elektroauto vereinen. (<a href=\"https://www.golem.de/specials/elektroauto/\">Elektroauto</a>, <a href=\"https://www.golem.de/specials/auto/\">Auto</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216446&amp;page=1&amp;ts=1797416221\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-16T10:21:00+00:00",
+   "authors": [
+    {
+     "name": "Tobias Költzsch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76466f49aa",
+   "_first_seen": "2026-12-16T10:26:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764668de7f": {
+   "title": "Anzeige: Handyhalterung fürs Auto mit MagSafe für nur 18,95 Euro bei Amazon",
+   "url": "https://www.golem.de/news/anzeige-handyhalterung-fuers-auto-mit-magsafe-fuer-nur-18-95-euro-bei-amazon-2612-216444.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216444-614347-614345_rc.jpg\" width=\"416\" height=\"234\" alt=\"216444-614347-614345_rc.jpg\">Amazon hat eine Handyhalterung fürs Auto im Angebot, die Smartphones mit MagSafe magnetisch festhält und kabellos auflädt. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216444&amp;page=1&amp;ts=1797415622\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-16T10:10:04+00:00",
+   "authors": [
+    {
+     "name": "Antje Lüth"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764668de7f",
+   "_first_seen": "2026-12-16T10:26:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764668de7a": {
+   "title": "Wide Dark: Permadeath in den Weiten des Alls",
+   "url": "https://www.golem.de/news/wide-dark-permadeath-in-den-weiten-des-alls-2612-216442.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216442-614339-614337_rc.jpg\" width=\"416\" height=\"234\" alt=\"216442-614339-614337_rc.jpg\">Wer erinnert sich an Elite? Microprose kündigt eine Weltraumsimulation mit 13.000 Sternensystemen und frei konstruierbaren Raumschiffen an. (<a href=\"https://www.golem.de/specials/weltraumaction/\">Weltraumaction</a>, <a href=\"https://www.golem.de/specials/steam/\">Steam</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216442&amp;page=1&amp;ts=1797415382\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-16T10:10:04+00:00",
+   "authors": [
+    {
+     "name": "Peter Steinlechner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764668de7a",
+   "_first_seen": "2026-12-16T10:26:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764669476f": {
+   "title": "Xbox: USK verlängert Anerkennung für Jugendschutzsystem um drei Jahre",
+   "url": "https://www.heise.de/news/Xbox-USK-verlaengert-Anerkennung-fuer-Jugendschutzsystem-um-drei-Jahre-11561668.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Xbox-USK-verlaengert-Anerkennung-fuer-Jugendschutzsystem-um-drei-Jahre-11561668.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/0/8/6/shutterstock_1860770941-01874260fac6e8b3.jpeg\" alt=\"Ein Videospielcontroller liegt vor einer Spielkonsole auf einem Holz Tisch.\"></a></p><p>Das Jugendschutzsystem der Xbox-Konsolen bleibt von der USK anerkannt. Derweil nutzen laut einer Umfrage mehr Eltern Jugendschutzeinstellungen.</p>",
+   "date_published": "2026-12-16T10:07:00+00:00",
+   "authors": [
+    {
+     "name": "Daniel Herbig"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764669476f",
+   "_first_seen": "2026-12-16T10:26:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646694769": {
+   "title": "Lyria 4: Google baut seine Musik-KI zum Studioassistenten aus",
+   "url": "https://www.heise.de/news/Lyria-4-Google-will-KI-Musik-so-flexibel-machen-wie-KI-Bilder-11562654.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Lyria-4-Google-will-KI-Musik-so-flexibel-machen-wie-KI-Bilder-11562654.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/5/9/0/Lyria-4_effekt_vignette-579936d78c73ac1c.png\" alt=\"Schriftzug „Lyria 4“ vor einem abstrakten, mehrfarbigen Hintergrund mit weichen Farbverläufen.\"></a></p><p>Googles neues KI-Musikmodell Lyria 4 soll Passagen, Instrumentalspuren und Liedtexte gezielt ändern, ohne den restlichen Song anzutasten.</p>",
+   "date_published": "2026-12-16T10:07:00+00:00",
+   "authors": [
+    {
+     "name": "Tomislav  Bezmalinović"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646694769",
+   "_first_seen": "2026-12-16T10:26:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646697ca6": {
+   "title": "Hackers target Israeli company with military ties in destructive cyberattack",
+   "url": "https://therecord.media/hackers-target-israeli-company-with-military-ties-iran",
+   "content_html": "The attack involved a previously undocumented strain of data-wiping malware dubbed RandReaper that was deployed across multiple computers on the company’s network, according to new research by Slovak cybersecurity firm ESET.",
+   "date_published": "2026-12-16T10:05:23+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/shai_pal_L_Jzggytty_MQ_unsplash_359e2f4185.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646697ca6",
+   "_first_seen": "2026-12-16T10:26:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76466a47a1": {
+   "title": "Anzeige: Govee RGBIC-LED-Strip (20m) mit App und Music-Sync unter 20 Euro bei Amazon",
+   "url": "https://www.golem.de/news/anzeige-govee-rgbic-led-strip-20m-mit-app-und-music-sync-unter-20-euro-bei-amazon-2612-216445.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216445-614351-614349_rc.jpg\" width=\"416\" height=\"234\" alt=\"216445-614351-614349_rc.jpg\">Der Govee RGBIC-Streifen zeigt mehrere Farben gleichzeitig, pulsiert zur Musik und ist in der Version mit 20 Metern am günstigsten. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>, <a href=\"https://www.golem.de/specials/smarthome/\">Smart Home</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216445&amp;page=1&amp;ts=1797415021\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-16T09:59:34+00:00",
+   "authors": [
+    {
+     "name": "Boris Connemann"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76466a47a1",
+   "_first_seen": "2026-12-16T10:26:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76466a8511": {
+   "title": "Princeton lässt 16 KIs erfundene Universen erforschen – die meisten versagen",
+   "url": "https://www.heise.de/news/Princeton-laesst-16-KIs-erfundene-Universen-erforschen-die-meisten-versagen-11562488.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Princeton-laesst-16-KIs-erfundene-Universen-erforschen-die-meisten-versagen-11562488.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/5/0/3/shutterstock_1472679689-be15c2aac0900a57.jpeg\" alt=\"abstrakte Grafik mit sphärischen Strukturen und leuchtenden Partikeln\"></a></p><p>Lässt man KI-Modelle Universen mit vereinfachten exotischen Physikgesetzen erforschen, trennt sich die Spreu vom Weizen. Das zeigt ein Experiment.</p>",
+   "date_published": "2026-12-16T09:57:40+00:00",
+   "authors": [
+    {
+     "name": "Martin Holland"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76466a8511",
+   "_first_seen": "2026-12-16T10:26:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76466b7b9d": {
+   "title": "Sandbox-Ausbruch: Zero-Day-Exploit ermöglicht App-Datenklau unter iOS",
+   "url": "https://www.golem.de/news/sandbox-ausbruch-zero-day-exploit-ermoeglicht-app-datenklau-unter-ios-2612-216441.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216441-614332-614330_rc.jpg\" width=\"416\" height=\"234\" alt=\"216441-614332-614330_rc.jpg\">Eine bösartige App kann unter iOS aus ihrer Sandbox ausbrechen und Daten anderer Anwendungen abgreifen. Apple weiß wohl seit Monaten davon. (<a href=\"https://www.golem.de/specials/sicherheitsluecke/\">Sicherheitslücke</a>, <a href=\"https://www.golem.de/specials/apple/\">Apple</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216441&amp;page=1&amp;ts=1797414422\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-16T09:50:18+00:00",
+   "authors": [
+    {
+     "name": "Marc Stöckel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76466b7b9d",
+   "_first_seen": "2026-12-16T10:26:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76466bc472": {
+   "title": "Interview: Wireshark automatisieren und für forensische Analyse nutzen",
+   "url": "https://www.heise.de/news/Interview-Wireshark-automatisieren-und-fuer-forensische-Analyse-nutzen-11560413.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Interview-Wireshark-automatisieren-und-fuer-forensische-Analyse-nutzen-11560413.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/4/7/2/shutterstock_683413615-d781e4a609a23a44.jpeg\" alt=\"Netzwerk\"></a></p><p>Das Capturetool Wireshark arbeitet auch in Pipelines und hilft beim Aufspüren von verdächtigem Traffic. Entwickler Gerald Combs verrät mehr dazu im Interview.</p>",
+   "date_published": "2026-12-16T09:48:14+00:00",
+   "authors": [
+    {
+     "name": "Tilman Wittenhorst"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76466bc472",
+   "_first_seen": "2026-12-16T10:26:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76466bc471": {
+   "title": "Lyria 4: Google will KI-Musik so flexibel machen wie KI-Bilder",
+   "url": "https://www.heise.de/news/Lyria-4-Google-will-KI-Musik-so-flexibel-machen-wie-KI-Bilder-11562654.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Lyria-4-Google-will-KI-Musik-so-flexibel-machen-wie-KI-Bilder-11562654.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/5/9/0/Lyria-4_effekt_vignette-579936d78c73ac1c.png\" alt=\"Schriftzug „Lyria 4“ vor einem abstrakten, mehrfarbigen Hintergrund mit weichen Farbverläufen.\"></a></p><p>Googles neues KI-Musikmodell Lyria 4 soll Passagen, Instrumentalspuren und Liedtexte gezielt ändern, ohne den restlichen Song anzutasten.</p>",
+   "date_published": "2026-12-16T09:48:14+00:00",
+   "authors": [
+    {
+     "name": "Tomislav  Bezmalinović"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76466bc471",
+   "_first_seen": "2026-12-16T10:26:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764654a55c": {
+   "title": "Airbus's all-hands bug alarms go off 65 times as AI flaw finding goes into overdrive",
+   "url": "https://www.theregister.com/cyber-crime/2026/12/16/airbuss-all-hands-bug-alarms-go-off-65-times-as-ai-flaw-finding-goes-into-overdrive/5316379",
+   "content_html": "Airbus recorded 65 top-priority security vulnerabilities by the end of August, compared with ten throughout 2025, according to digital executive vice president Catherine Jestin, who linked the surge to AI. These \"priority zero\" vulnerabilities trigger an \"all hands on deck\" response from the aerospace company's internal security team to limit exposure and fix the flaws as quickly as possible. \"This year, [by the] end of August, we already had 65,\" Jestin told The Register.  Attackers are also moving much faster. Jestin expects the time needed to exploit a publicly disclosed vulnerability to shrink to an hour or less by the end of 2026. \"If you look at the time to exploit vulnerabilities, it went from 20 days two years ago. It was around one to two days at the beginning of the year, and it's now in hours,\" she told The Register. \"And we think that by the end of the year, it will be one hour max.\" \"The volume of disclosed flaws has shot up too. I think it has tripled in Q3 this year compared to Q3 last year. So we have three times more vulnerabilities which have been made public,\" said Jestin, who described the impact of AI as \"massive.\" Britain's National Cyber Security Centre (NCSC) said this month that the latest AI models are getting better at completing complex cyber challenges, even when there is no templated route to compromise.  But AI is not only helping miscreants. Airbus is using tools from Mistral and Google Gemini to try to find weaknesses before criminals do.  \"AI is very much leveraged by the attacker, but as defenders we also leverage AI today. So we have used models to identify vulnerabilities in our code,\" Jestin said, and then looked for solutions to \"help you to patch it\" so that mitigations are \"available faster.\" Is Airbus using Anthropic's Mythos? No. It announced a partnership with Mistral AI in May and also uses Google's Gemini models. That does not mean handing security decisions to autonomous agents. In a May analysis of Mythos, Airbus Protect warned about operational risks and argued that human experts should retain control over high-impact actions. ®",
+   "date_published": "2026-12-16T09:41:26+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5234756&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764654a55c",
+   "_first_seen": "2026-12-16T10:26:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764654b379": {
+   "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
+   "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2025/07/CISA-KEV.jpg\" alt=\"CISA-KEV.jpg\"></p><p>The critical vulnerability allows remote, unauthenticated attackers to execute arbitrary commands.</p> \n<p>The post <a href=\"https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/\">CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-16T09:41:01+00:00",
+   "authors": [
+    {
+     "name": "Ionut Arghire"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764654b379",
+   "_first_seen": "2026-12-16T10:26:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764654ba51": {
+   "title": "Hapag-Lloyds IT-Chef über Cloudumstieg: \"Du kannst dir nicht erlauben, das auch nur für ein paar Stunden abzuschalten\"",
+   "url": "https://www.golem.de/news/hapag-lloyds-it-chef-ueber-cloudumstieg-du-kannst-dir-nicht-erlauben-das-auch-nur-fuer-ein-paar-stunden-abzuschalten-2612-216405.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216405-614171-614169_rc.jpg\" width=\"416\" height=\"234\" alt=\"216405-614171-614169_rc.jpg\"> Wie modernisiert eine der größten Reedereien der Welt ihre IT, ohne den laufenden Betrieb zu gefährden? Hapag-Lloyds IT-Direktor Patrick Briest erklärt sein Vorgehen bei der Cloudmigration. (<a href=\"https://www.golem.de/specials/chefsvondevs/\">Chefs von Devs</a>, <a href=\"https://www.golem.de/specials/security/\">Security</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216405&amp;page=1&amp;ts=1797413401\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-16T09:40:50+00:00",
+   "authors": [
+    {
+     "name": "Golem"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764654ba51",
+   "_first_seen": "2026-12-16T10:26:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764654d642": {
+   "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+   "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/16/Allstate.jpg\" alt=\"Allstate.jpg\"></p>Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
+   "date_published": "2026-12-16T09:40:04+00:00",
+   "authors": [
+    {
+     "name": "Sergiu Gatlan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764654d642",
+   "_first_seen": "2026-12-16T10:26:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646552c6a": {
+   "title": "Monitoring-Software Nagios XI: Angreifer können auf Passworthashes zugreifen",
+   "url": "https://www.heise.de/news/Monitoring-Software-Nagios-XI-Angreifer-koennen-auf-Passworthashes-zugreifen-11562631.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Monitoring-Software-Nagios-XI-Angreifer-koennen-auf-Passworthashes-zugreifen-11562631.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/5/7/6/shutterstock_1862075341-38ebc5453b9484b3.jpeg\" alt=\"Eine Hand drückt auf einen großen Knopf mit der Aufschrift Update.\"></a></p><p>In der aktuellen Version von Nagios XI haben die Entwickler unter anderem zwei Sicherheitslücken geschlossen. Bislang gibt es keine Berichte zu Attacken.</p>",
+   "date_published": "2026-12-16T09:37:29+00:00",
+   "authors": [
+    {
+     "name": "Dennis Schirrmacher"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646552c6a",
+   "_first_seen": "2026-12-16T10:26:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646552c65": {
+   "title": "heise+ | Wireshark ausreizen: Automatisierung und Sicherheitsanalyse",
+   "url": "https://www.heise.de/ratgeber/Wireshark-ausreizen-Automatisierung-und-Sicherheitsanalyse-11552718.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/ratgeber/Wireshark-ausreizen-Automatisierung-und-Sicherheitsanalyse-11552718.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/5/6/5/wireshark_tut3_aufmacher_digital-76f7bd877ee546f7.png\" alt=\",\"></a></p><p>Das Netzwerk-Capture-Tool Wireshark zeigt in Workflows und Pipelines integriert seine Stärken. In der Forensik hilft es, verdächtige Muster im Netz aufzuspüren.</p>",
+   "date_published": "2026-12-16T09:37:29+00:00",
+   "authors": [
+    {
+     "name": "Michael Maurer"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646552c65",
+   "_first_seen": "2026-12-16T10:26:42+00:00"
   }
  }
 }
