@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-16T17:58:34+00:00",
+ "updated": "2026-12-16T18:28:54+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-16T11:02:59+00:00",
-  "newest": "2026-12-16T17:51:27+00:00",
-  "new_items": 6
+  "oldest": "2026-12-16T11:12:20+00:00",
+  "newest": "2026-12-16T18:20:47+00:00",
+  "new_items": 4
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e7641db60b1": {
@@ -77,19 +77,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7641c4bf1d",
-   "_first_seen": "2026-12-11T19:00:09+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641c5afb5": {
-   "title": "Czech government shuts down IT systems to contain cyberattack",
-   "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/11/czech.jpg\" alt=\"czech.jpg\"></p>The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]",
-   "date_published": "2026-12-11T18:27:01+00:00",
-   "authors": [
-    {
-     "name": "Bill Toulas"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641c5afb5",
    "_first_seen": "2026-12-11T19:00:09+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e7641d033d0": {
@@ -9248,6 +9235,58 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7646a8d9c0",
    "_first_seen": "2026-12-16T17:58:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646a058b8": {
+   "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+   "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/10/28/Oracle-headpic.jpg\" alt=\"Oracle-headpic.jpg\"></p>A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
+   "date_published": "2026-12-16T18:20:47+00:00",
+   "authors": [
+    {
+     "name": "Bill Toulas"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646a058b8",
+   "_first_seen": "2026-12-16T18:28:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646a0d2df": {
+   "title": "FAQ: Grundlegende Fragen und Antworten zum digitalen Führerschein",
+   "url": "https://www.heise.de/ratgeber/FAQ-Grundlegende-Fragen-und-Antworten-zum-digitalen-Fuehrerschein-11528137.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/ratgeber/FAQ-Grundlegende-Fragen-und-Antworten-zum-digitalen-Fuehrerschein-11528137.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/3/1/2/0/digi_fuehrerschein2-87a4836af43a7182.jpeg\" alt=\"Ausschnitt eines deutschen Führerscheins mit dem Namen Christian Conrad Wölbert\"></a></p><p>Außer dem Fahrzeugschein kann man nun auch den Führerschein in der i-Kfz-App speichern. Wir beantworten die wichtigsten Fragen aus Nutzersicht.</p>",
+   "date_published": "2026-12-16T18:17:16+00:00",
+   "authors": [
+    {
+     "name": "Christian Wölbert"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646a0d2df",
+   "_first_seen": "2026-12-16T18:28:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646a0d2de": {
+   "title": "Angst vor KI-Katastrophen: Vier US-Bundesstaaten verklagen KI-Konzerne",
+   "url": "https://www.heise.de/news/Neue-US-Klage-Vier-Bundesstaaten-fordern-besseren-Schutz-vor-KI-Katastrophen-11563627.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Neue-US-Klage-Vier-Bundesstaaten-fordern-besseren-Schutz-vor-KI-Katastrophen-11563627.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/0/9/4/USA-Kapitol-Technologie-2d28459de064ea7d.jpeg\" alt=\"Das US-Kapitol mit einer amerikanischen Flagge vor einem blauen Hintergrund mit elektronischen Schaltkreisen.\"></a></p><p>Vier US-Bundesstaaten wollen per Klage einen Entwicklungsstopp riskanter KI erwirken. Sie führen die Warnungen der KI-Chefs gegen deren Unternehmen ins Feld.</p>",
+   "date_published": "2026-12-16T18:17:16+00:00",
+   "authors": [
+    {
+     "name": "Tomislav  Bezmalinović"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646a0d2de",
+   "_first_seen": "2026-12-16T18:28:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646a2efd4": {
+   "title": "Anzeige: Dyson-Sauger nur noch heute reduziert, Alternative kostet befristet 133 Euro",
+   "url": "https://www.golem.de/news/anzeige-dyson-sauger-nur-noch-heute-reduziert-alternative-kostet-befristet-133-euro-2612-216472.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216472-614486-614484_rc.jpg\" width=\"416\" height=\"234\" alt=\"216472-614486-614484_rc.jpg\">Ein beliebter Akustaubsauger mit 650-Watt-Motor kostet bei Amazon 132,99 Euro. Auch der Dyson Cyclone V10 ist reduziert - der aber nur heute. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216472&amp;page=1&amp;ts=1797443641\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-16T18:02:19+00:00",
+   "authors": [
+    {
+     "name": "Benjamin Gründken"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646a2efd4",
+   "_first_seen": "2026-12-16T18:28:54+00:00"
   }
  }
 }
