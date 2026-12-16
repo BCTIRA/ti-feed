@@ -1,107 +1,12 @@
 {
- "updated": "2026-12-16T14:34:43+00:00",
+ "updated": "2026-12-16T15:20:40+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-16T08:20:18+00:00",
-  "newest": "2026-12-16T14:27:21+00:00",
-  "new_items": 13
+  "oldest": "2026-12-16T09:26:34+00:00",
+  "newest": "2026-12-16T15:17:10+00:00",
+  "new_items": 16
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7641b93fae": {
-   "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
-   "url": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/posts/2026/12/09/cell-towers-cape.jpg\" alt=\"cell-towers-cape.jpg\"></p>Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses need to treat mobile connectivity as critical infrastructure and how to defend against threats at the carrier level. [...]",
-   "date_published": "2026-12-11T15:12:14+00:00",
-   "authors": [
-    {
-     "name": "Sponsored by Cape"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641b93fae",
-   "_first_seen": "2026-12-11T15:19:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641b9a47b": {
-   "title": "Bose Lifestyle Ultra Soundbar im Test: Top-Klang mit Dolby Atmos & 7.1.4",
-   "url": "https://www.heise.de/bestenlisten/testbericht/bose-lifestyle-ultra-soundbar-im-test-top-klang-mit-dolby-atmos-und-714/neypt0l?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p>Die Soundbar Bose Lifestyle Ultra wird mit Subwoofer und zwei Rears zum 7.1.4-System. Im Test beeindruckt vor allem ihr Dolby-Atmos-Klang.</p>",
-   "date_published": "2026-12-11T15:09:27+00:00",
-   "authors": [
-    {
-     "name": "heise online"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641b9a47b",
-   "_first_seen": "2026-12-11T15:19:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641b9a476": {
-   "title": "Terraform- und Vault-Nutzer: Was nach dem HashiCorp-Einbruch zu tun ist",
-   "url": "https://www.heise.de/news/HashiCorp-Angreifer-kapern-Bot-Accounts-und-greifen-GitHub-Repositories-an-11558108.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/HashiCorp-Angreifer-kapern-Bot-Accounts-und-greifen-GitHub-Repositories-an-11558108.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/3/0/5/hashi-07fc7ddb5ffc63d4-5b486605e54aae86.jpeg\" alt=\"Das Logo von HashiCorp mit dem Zusatz an IBM Company auf einer blauen Leinwand.\"></a></p><p>Bei HashiCorp sind sensible Daten abgeflossen. Laut Hersteller gibt es keinen Hinweis auf kompromittierte Softwarepakete. HCP Terraform ging vom Netz.</p>",
-   "date_published": "2026-12-11T15:09:27+00:00",
-   "authors": [
-    {
-     "name": "Dr. Udo Seidel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641b9a476",
-   "_first_seen": "2026-12-11T15:19:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641ba7f08": {
-   "title": "VIP passports exposed by Swiss cheese border security",
-   "url": "https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083",
-   "content_html": "Security flaws in six countries' immigration systems exposed passport scans and travel records belonging to world leaders, tech bosses, royals, and other travelers, according to researcher Eaton Zveare. Zveare said the passport scans of former UK prime ministers Sir Tony Blair and Boris Johnson – as well as UK royals Harry Mountbatten-Windsor, Meghan Markle, and Edward Mountbatten-Windsor – were among the cache exposed by the security flaws. Asked about the exposed British passport records, a UK government spokesperson told The Register: \"We are urgently investigating a potential breach of British nationals' data from international databases. While that investigation continues, it would be inappropriate to comment further.\" Also affected were tech magnates Sam Altman and Bill Gates, European politicians Emmanuel Macron, Frank-Walter Steinmeier, and António Costa, and Indian prime minister Narendra Modi, all of whom had their visa applications exposed, revealing passport and contact details. Presenting his findings at the Black Hat Europe conference, held in London this week, Zveare said that he gained access to passport, visa, and immigration databases, in some cases with administrative privileges. \"The issues in Nigerian immigration systems were so plentiful that the entire Black Hat Europe talk could have been dedicated to this country alone,\" Zveare writes. Exploiting vulnerabilities allowed him to access various systems related to international and domestic passport databases, e-visa applications, immigration dashboards, and the Border Management Information System (BMIS), software used at border control. This level of access gave Zveare the privileges to approve or deny passport applications, issue refunds, or alter fees, he said. In the case of the immigration-related dashboards, Zveare said accessing them required no login whatsoever, although it wasn't this easy across the board. Accessing Nigeria Immigration Service's passport back-office system required modifying front-end JavaScript code to bypass token refresh errors before inserting hardcoded admin roles and embassy codes to gain admin rights. Accessing the BMIS was a case of exploiting sensitive APIs that responded to requests without authorization. With admin privileges to the BMIS, which Zveare described as seemingly vibe-coded, the researcher said he could have flagged individuals for border investigations, or added them to a watch list or stop list. Zveare said the system used multi-factor authentication, IP and country restrictions, and geofencing to protect against misuse, but it wasn't enough to stop him from accessing it. The researcher gained admin access to various other systems related to immigration control, e-visa platforms, deportation portals, and passport databases using similar API and token flaws. Other affected countries included Ethiopia, Fiji, Sri Lanka, Zambia, and Ghana. Zveare said all the vulnerabilities had been fixed before he presented his findings at Black Hat Europe. After he began outreach efforts in late 2025/early 2026, disclosure and remediation stretched over months, although response times varied sharply between countries. The computer emergency response teams (CERTs) of Nigeria and Fiji responded, although the rest never got back to Zveare, who was forced to report the issues through other channels, such as the vendors who developed the systems. Ethio-CERT was one of the teams that never responded, but by contrast, the vendor of its e-visa portal, Ethiopian Airlines, responded in one minute via LinkedIn. It took four months to remediate the vulnerabilities in this case, though, Zveare said. The researcher also criticized Fiji's CERT for not rolling out fixes until October 12, eight months after he made initial contact in February, although the team is new and underfunded, he said. Sri Lanka's contractor fixed the reported flaws within two days, while Zambia's vulnerable service was taken offline within three. Ghana's system was taken down more than two weeks after the initial report, following repeated attempts to reach the contractor. The affected systems held millions of passport, visa, and passenger records, Zveare said, although the number of unique individuals exposed is unclear. Some people, including Prince Harry and Bill Gates, appeared in multiple systems. ®",
-   "date_published": "2026-12-11T15:03:50+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=253170&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641ba7f08",
-   "_first_seen": "2026-12-11T15:19:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641a57da6": {
-   "title": "Hackerangriff: Sicherheitsexperte erbeutet Passdaten von Politikern und Promis",
-   "url": "https://www.spiegel.de/netzwelt/hackerangriff-sicherheitsexperte-erbeutet-passdaten-von-politikern-und-promis-a-21c3c69b-1409-4ffa-a8e0-71cd5381992f#ref=rss",
-   "content_html": "Daten von Reisepässen und Visumsanträgen zahlreicher Länder waren offenbar übers Netz abrufbar. Ein Forscher hatte Zugriff auf Millionen Datensätze. Suchergebnisse von Bing hatten ihn zu dem Hack inspiriert.",
-   "date_published": "2026-12-11T14:42:05+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/png",
-     "url": "https://cdn.prod.www.spiegel.de/images/6574f186-8a60-4d30-b09f-fbc35983b067_w496_r2.08_fpx47.38_fpy54.05.png"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641a57da6",
-   "_first_seen": "2026-12-11T15:19:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641a58a11": {
-   "title": "HashiCorp: Angreifer kapern Bot-Accounts und greifen GitHub-Repositories an",
-   "url": "https://www.heise.de/news/HashiCorp-Angreifer-kapern-Bot-Accounts-und-greifen-GitHub-Repositories-an-11558108.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/HashiCorp-Angreifer-kapern-Bot-Accounts-und-greifen-GitHub-Repositories-an-11558108.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/3/0/5/hashi-07fc7ddb5ffc63d4-5b486605e54aae86.jpeg\" alt=\"Das Logo von HashiCorp mit dem Zusatz an IBM Company auf einer blauen Leinwand.\"></a></p><p>Bei HashiCorp sind sensible Daten abgeflossen. Laut Hersteller gibt es keinen Hinweis auf kompromittierte Softwarepakete. HCP Terraform ging vom Netz.</p>",
-   "date_published": "2026-12-11T14:41:42+00:00",
-   "authors": [
-    {
-     "name": "Dr. Udo Seidel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641a58a11",
-   "_first_seen": "2026-12-11T15:19:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641a5b64e": {
-   "title": "Anzeige: Digitaler Bilderrahmen mit Frameo zum Aktionspreis bei Amazon",
-   "url": "https://www.golem.de/news/anzeige-digitaler-bilderrahmen-mit-frameo-zum-aktionspreis-bei-amazon-2612-216295.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216295-613652-613650_rc.jpg\" width=\"416\" height=\"234\" alt=\"216295-613652-613650_rc.jpg\">Ein digitaler Bilderrahmen mit 10,1''-IPS-Display, Frameo-App, 32-GByte-Speicher und MicroSD-Slot ist bei Amazon reduziert. (<a href=\"https://www.golem.de/specials/digitalerbilderrahmen/\">Digitaler Bilderrahmen</a>, <a href=\"https://www.golem.de/specials/foto/\">Foto</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216295&amp;page=1&amp;ts=1796999701\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-11T14:40:20+00:00",
-   "authors": [
-    {
-     "name": "Antje Lüth"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641a5b64e",
-   "_first_seen": "2026-12-11T15:19:44+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7641cbd34e": {
    "title": "Android Auto: Google schaltet neues Android Auto für erste Fahrzeuge frei",
    "url": "https://www.golem.de/news/android-auto-google-schaltet-neues-android-auto-fuer-erste-fahrzeuge-frei-2612-216304.html",
@@ -320,19 +225,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7641bf126f",
-   "_first_seen": "2026-12-11T16:55:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641b8263f": {
-   "title": "OpenAI gründet erste Tochterfirma in Festlandchina",
-   "url": "https://www.heise.de/news/OpenAI-gruendet-erste-Tochterfirma-in-Festlandchina-11558118.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/OpenAI-gruendet-erste-Tochterfirma-in-Festlandchina-11558118.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/3/1/0/shutterstock_2395623655-3575ec4734eea0f9.jpeg\" alt=\"OpenAI-Logo auf einem grünen Schild an einer Gebäudefassade.\"></a></p><p>Eine kleine Handelsfirma in Shanghai soll OpenAIs Lieferkette stützen. Das erste eigene KI-Gerät kommt frühestens Ende Februar 2027.</p>",
-   "date_published": "2026-12-11T15:19:58+00:00",
-   "authors": [
-    {
-     "name": "Kornelius Kindermann"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641b8263f",
    "_first_seen": "2026-12-11T16:55:44+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e7641c17a7b": {
@@ -9161,6 +9053,225 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76468a2c3f",
    "_first_seen": "2026-12-16T14:34:43+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764684ced7": {
+   "title": "Anzeige: Xbox-Wireless-Controller in Carbon Black jetzt unter 50 Euro bei Amazon",
+   "url": "https://www.golem.de/news/anzeige-xbox-wireless-controller-in-carbon-black-jetzt-unter-50-euro-bei-amazon-2612-216465.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216465-614452-614450_rc.jpg\" width=\"416\" height=\"234\" alt=\"216465-614452-614450_rc.jpg\">Der Xbox-Wireless-Controller läuft an PC, Smartphone und Konsole, hält bis zu 40 Stunden mit AA-Zellen und ist wieder im Angebot. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>, <a href=\"https://www.golem.de/specials/spielekonsole/\">Spielekonsole</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216465&amp;page=1&amp;ts=1797433682\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-16T15:17:10+00:00",
+   "authors": [
+    {
+     "name": "Boris Connemann"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764684ced7",
+   "_first_seen": "2026-12-16T15:20:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764685431c": {
+   "title": "Hacker’s server reveals 742,000 Frontier Airlines booking records and payment-card data",
+   "url": "https://databreaches.net/2026/12/16/hackers-server-reveals-742000-frontier-airlines-booking-records-and-payment-card-data/",
+   "content_html": "Vilius Petkauskas reports about a leak discovered by the CyberNews team: A hacker left a server publicly accessible, exposing files taken from Frontier Airlines. Our research team discovered that the malicious actor stole over 742,000 flight booking records, some of which included full payment card details. The team discovered the server on September 15th, 2026....",
+   "date_published": "2026-12-16T15:14:08+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764685431c",
+   "_first_seen": "2026-12-16T15:20:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646854318": {
+   "title": "UK: Scottish health board warned twice before hackers stole two decades of patient data",
+   "url": "https://databreaches.net/2026/12/16/uk-scottish-health-board-warned-twice-before-hackers-stole-two-decades-of-patient-data/",
+   "content_html": "Alexander Martin reports: A ransomware group that broke into a Scottish health board’s network in 2024 stole sensitive personal information on hundreds of thousands of people — including children’s mental health records, genetic test results and sexual health information — Britain’s data protection regulator has found. The Information Commission — formerly the Information Commissioner’s Office...",
+   "date_published": "2026-12-16T15:14:08+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646854318",
+   "_first_seen": "2026-12-16T15:20:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646854317": {
+   "title": "Almost 150,000 hit in latest data leak through VodafoneZiggo’s vendor",
+   "url": "https://databreaches.net/2026/12/16/almost-150000-hit-in-latest-data-leak-through-vodafoneziggos-vendor/",
+   "content_html": "Dutch News reports: Names and email addresses of some 148,000 VodafoneZiggo customers and staff have been leaked after hackers attacked a company the telecoms firm uses to issue vouchers. The attack hit Frontwave, an external partner that handles VodafoneZiggo’s voucher scheme, broadcaster NOS reported. In some cases, mobile phone numbers, customer numbers and voucher details...",
+   "date_published": "2026-12-16T15:14:08+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646854317",
+   "_first_seen": "2026-12-16T15:20:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646854316": {
+   "title": "JPN: Outgoing Park24 Chief Apologizes for Times Car Data Breach",
+   "url": "https://databreaches.net/2026/12/16/jpn-outgoing-park24-chief-apologizes-for-times-car-data-breach/",
+   "content_html": "Jiji Press reports that Koichi Nishikawa. the outgoing Park24 Co.,  has apologized Wednesday for a personal data breach affecting users of its Times Car car-sharing service. Speaking to reporters for the first time since the incident, Nishikawa said he “felt responsible” for the leakage of personal information due to unauthorized access. The company is making...",
+   "date_published": "2026-12-16T15:14:08+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646854316",
+   "_first_seen": "2026-12-16T15:20:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646854314": {
+   "title": "UK: The Range, Homebase and Wilko warn customer data breached in cyber attack",
+   "url": "https://databreaches.net/2026/12/16/uk-the-range-homebase-and-wilko-warn-customer-data-breached-in-cyber-attack/",
+   "content_html": "Miranda Pell reports: Customers of The Range, Homebase and Wilko have been warned that some data has been breached in the latest of a spate of high street businesses to deal with a cyber incident. It comes just one day after supermarket giant Sainsbury’s announced that some customer data was breached after a cyber attack...",
+   "date_published": "2026-12-16T15:14:08+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646854314",
+   "_first_seen": "2026-12-16T15:20:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646854313": {
+   "title": "Hong Kong Proposes 48-Hour Mandatory Data Breach Reporting, Fines up to $8M",
+   "url": "https://databreaches.net/2026/12/16/hong-kong-proposes-48-hour-mandatory-data-breach-reporting-fines-up-to-8m/",
+   "content_html": "TVB News reports: The government is amending the Privacy Ordinance to require organisations to report data breaches within 48 hours. Data leaks is becoming a serious problem, with organisations in Hong Kong being hacked almost daily. Currently, the Personal Data (Privacy) Ordinance does not specify when or whether organisations must report breaches. […] The proposal...",
+   "date_published": "2026-12-16T15:14:08+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646854313",
+   "_first_seen": "2026-12-16T15:20:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646854311": {
+   "title": "Japanese cybersecurity giant Trend Micro breached through NemesIIS vulnerability",
+   "url": "https://databreaches.net/2026/12/16/japanese-cybersecurity-giant-trend-micro-breached-through-nemesiis-vulnerability/",
+   "content_html": "Alexander Martin reports: Hackers exploited a critical Microsoft vulnerability to steal passwords and other personal information from Trend Micro’s partner portal, the Japanese cybersecurity company said Tuesday. The vulnerability, known as NemesIIS and tracked as CVE-2026-142748, has driven a surge in cyberattacks since Microsoft released a fix earlier this month. It carries a severity rating...",
+   "date_published": "2026-12-16T15:14:08+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646854311",
+   "_first_seen": "2026-12-16T15:20:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764686038b": {
+   "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+   "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/14/vulnerability-countdown-72-hours.jpg\" alt=\"vulnerability-countdown-72-hours.jpg\"></p>As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize remediation. [...]",
+   "date_published": "2026-12-16T15:10:06+00:00",
+   "authors": [
+    {
+     "name": "Sponsored by RapidFort"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764686038b",
+   "_first_seen": "2026-12-16T15:20:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646861397": {
+   "title": "Bosgame M5 im Test: Potenter Mini-PC für lokale KI mit 128 GB RAM für 3000 Euro",
+   "url": "https://www.heise.de/bestenlisten/testbericht/bosgame-m5-im-test-potenter-mini-pc-fuer-lokale-ki-mit-128-gb-ram-fuer-3000-euro/m4szpdc?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p>Ryzen AI Max+ 395, 128 GB RAM und eine starke Radeon-iGPU: Der Workstation-Mini-PC Bosgame M5 bringt große KI-Modelle lokal auf den Schreibtisch.</p>",
+   "date_published": "2026-12-16T15:09:41+00:00",
+   "authors": [
+    {
+     "name": "heise online"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646861397",
+   "_first_seen": "2026-12-16T15:20:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646861392": {
+   "title": "KI-Desaster: Prepper rüsten sich für Ausfälle",
+   "url": "https://www.heise.de/news/KI-Desaster-Prepper-ruesten-sich-fuer-Ausfaelle-11560059.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/KI-Desaster-Prepper-ruesten-sich-fuer-Ausfaelle-11560059.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/2/9/1/shutterstock_2692522213-606c88d5c4448fea.jpeg\" alt=\"Ein digitaler Globus mit Warnsymbolen über einem Laptop.\"></a></p><p>Die Sorge vor KI-Schäden und Cyberangriffen auf kritische Infrastrukturen treibt Behörden und Tech-Prepper um. Londons KI-Minister rät zum Backup-Bankkonto.</p>",
+   "date_published": "2026-12-16T15:09:41+00:00",
+   "authors": [
+    {
+     "name": "Carolin Riethmüller"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646861392",
+   "_first_seen": "2026-12-16T15:20:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764687f28a": {
+   "title": "Czech PM blames years of security failures for Interior Ministry cyberattack",
+   "url": "https://therecord.media/czech-republic-cyberattack-babis",
+   "content_html": "Czech Prime Minister Andrej Babiš said a cyberattack last week on the country's Interior Ministry was a “systemic failure” that could have inflicted major damage.",
+   "date_published": "2026-12-16T14:57:23+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/Andrej_Babis_396a7ed121.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764687f28a",
+   "_first_seen": "2026-12-16T15:20:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764687f2e2": {
+   "title": "Europäische Raumfahrt: Zehn Milliarden Euro für europäische Raumkapseln",
+   "url": "https://www.golem.de/news/europaeische-raumfahrt-zehn-milliarden-euro-fuer-europaeische-raumkapseln-2612-216464.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216464-614448-614446_rc.jpg\" width=\"416\" height=\"234\" alt=\"216464-614448-614446_rc.jpg\">Die Mitglieder der Esa beschließen, selbst Astronauten in den Orbit befördern zu wollen. Das wird aber noch dauern. (<a href=\"https://www.golem.de/specials/esa/\">ESA</a>, <a href=\"https://www.golem.de/specials/nasa/\">Nasa</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216464&amp;page=1&amp;ts=1797432542\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-16T14:57:22+00:00",
+   "authors": [
+    {
+     "name": "Mario Petzold"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764687f2e2",
+   "_first_seen": "2026-12-16T15:20:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646814605": {
+   "title": "Autonomy for the Europeans: ESA given the go for astro launching",
+   "url": "https://www.theregister.com/offbeat/2026/12/16/autonomy-for-the-europeans-esa-given-the-go-for-astro-launching/5316972",
+   "content_html": "The European Space Agency (ESA) plans to develop its own means of sending astronauts to space after receiving the green light from member states, although major budget decisions are still a few years away. The resolution [PDF] from the agency's Intermediate Ministerial Meeting 2026 (IMM26) gives approval to ambitions that include an autonomous European human space transport capability, astronauts and science on the Moon, and robotic exploration of Mars. \"Imagine that ten years from now,\" said ESA boss Josef Aschbacher [PDF], \"December 2036, a European astronaut is preparing to launch into orbit aboard a European spacecraft, on a European rocket, from a European launch base.\" Stirring stuff, but the devil is in the detail. Yesterday's resolution was just that – a resolution. The real funding (likely to be €10 billion or more) won't be decided or approved until a meeting in two years. This week, the resolution was all about kicking off studies and reallocating funds. €100 million is to go to \"preparatory studies and technology development towards a future European crew transportation capability.\" Ariane 6 is to be the reference launch system. €100 million is for robotic and human lunar activities, and working out what to do with the Gateway habitation element that NASA doesn't want anymore – the US space agency abruptly canceled the lunar Gateway space station earlier this year. At the time, an ESA spokesperson told The Register that the agency would \"assess the implications of the announcement.\" €60 million will be spent on \"additional industrial activities related to European Service Modules 7 and 8.\" The European Service Module (ESM) is a key part of NASA's Artemis program, and spending cash on ESM 7 and 8 suggests ESA anticipates a future requirement. An objective of the resolution is ESA astronauts working on the lunar surface, \"with ESMs and their evolutions as among the enabling infrastructure.\" The decision reflects the geopolitical upheavals of recent years. In May, Aschbacher asked, \"Are we pilots or passengers?\" in a thinly veiled swipe at NASA and US policy. A space agency insider told The Register that dealing with parts of NASA was becoming extremely problematic because of uncertainty over when and how the agency might lash out. ESA has already backed away from Russia and removed reliance on the country for missions such as ExoMars. The agency's problem is that it remains reliant on the US space industry to get its astronauts into space, and its ExoMars rover launched (the rover was also given a nod in the decision). As the environment continues to change, ESA is seeking greater autonomy, and the decision lets it begin work toward achieving it. Readers with long memories will remember ESA being here before. In the 1980s, the agency began development of the Hermes spaceplane (which bore a superficial resemblance to Boeing's X-20). The vehicle was intended to launch on an Ariane 5, but development was canceled in the 1990s when ESA joined the International Space Station (ISS) project. A decision we suspect some within ESA regret, given how things have turned out. ®",
+   "date_published": "2026-12-16T14:47:49+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5317005&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646814605",
+   "_first_seen": "2026-12-16T15:20:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646815b39": {
+   "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
+   "url": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
+   "content_html": "Rapid adoption of artificial intelligence (AI) has introduced data privacy risks that many organizations are still unprepared to handle.",
+   "date_published": "2026-12-16T14:47:13+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltdcc1be18531482a3/64f0a38a3f0a224d5f9e1257/private-1647769_1920.jpg?width=1600&amp;quality=80&amp;disable=upscale"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Arielle Waldman"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646815b39",
+   "_first_seen": "2026-12-16T15:20:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764682b140": {
+   "title": "Legoland: Europas Dienste greifen Russland digital an",
+   "url": "https://www.golem.de/news/legoland-europas-dienste-greifen-russland-digital-an-2612-216463.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216463-614442-614440_rc.jpg\" width=\"416\" height=\"234\" alt=\"216463-614442-614440_rc.jpg\">Europäische Geheimdienste unterstützen die Ukraine offenbar weit umfangreicher als bislang bekannt. Unter dem Codenamen Legoland soll es auch um Sabotage gehen. (<a href=\"https://www.golem.de/specials/geheimdienste/\">Geheimdienste</a>, <a href=\"https://www.golem.de/specials/cyberwar/\">Cyberwar</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216463&amp;page=1&amp;ts=1797431522\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-16T14:37:47+00:00",
+   "authors": [
+    {
+     "name": "Michael Linden"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764682b140",
+   "_first_seen": "2026-12-16T15:20:40+00:00"
   }
  }
 }
