@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-16T00:32:29+00:00",
+ "updated": "2026-12-16T01:53:59+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-15T12:16:59+00:00",
-  "newest": "2026-12-16T00:15:36+00:00",
-  "new_items": 1
+  "oldest": "2026-12-15T12:34:25+00:00",
+  "newest": "2026-12-16T01:46:41+00:00",
+  "new_items": 2
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e7641684399": {
@@ -9213,6 +9213,41 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76462e28bb",
    "_first_seen": "2026-12-16T00:32:29+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764625e578": {
+   "title": "OpenAI floats a technique that makes exploits become more effective as they run",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880",
+   "content_html": "Exploiting vulnerabilities just got easier, thanks to AI models, but not for the obvious reason. It's already well-established that AI models can accelerate the discovery of software vulnerabilities, some of which may be exploitable. But the security impact of AI-aided bug hunting is partially mitigated by the effort usually required to turn a vulnerability into a functioning exploit. Now OpenAI has found a way to reduce that effort so defenders have even less time to respond. Take cold comfort in the fact that the biz makes bank selling AI to extinguish the blaze stoked by AI. The ChatGPT maker has proposed an exploitation enhancement technique called \"dynamic weird machine programming,\" in which an AI model \"can dynamically customize its payload and exploit techniques for the current live target, for example, by taking different actions based on disclosed heap memory contents.\" The term represents an expansion of \"weird machine programming,\" described in a 2011 research paper by Dartmouth computer science professor Sergey Bratus and coauthors Michael E. Locasto, Meredith L. Patterson, Len Sassaman, and Anna Shubina. \"Weird machines\" here refer to computational structures assembled from code fragments, CPU operations, and program state that perform operations the software maker did not intend. Return-oriented programming, the process of chaining code structures in memory for a specific purpose like data exfiltration, can be seen as an implementation of weird machine programming. OpenAI's accelerant for the current security conflagration consists of dynamic weird machines, which refers to using AI agents to revise exploit code on the fly so it affects a live target. \"With dynamic weird machine programming, we demonstrate that an attacker no longer has to create a single exploit that works for every configuration,\" the company said in a blog post. \"A model-in-the-loop exploit can customize the payload as it assesses the runtime state of the target.\" As an example, OpenAI describes how company researchers tested this with an NGINX HTTP/2 vulnerability, which allowed exploit code to read live heap memory. Access to memory allowed the exploit to identify its own objects in the server's heap and to collect information from the active binary. But the exploit script halted when it encountered an unexpected byte in the object it intended to modify. Normally, that would require human intervention to further refine the exploit code in an effort to make it work. But OpenAI added GPT-6 Cyber to the exploitation loop, enabling it to read memory leaking via the vulnerability, to map memory to the NGINX source code, to find other manipulable objects, and to select a different approach for exploitation. After GPT-6 intervened, the model-assisted exploit achieved code execution every time, while the unassisted exploit failed under testing. \"In other words, skilled exploit writers used to work out the exploit and then run it,\" OpenAI explains. \"Now with modern cyber models, the exploit can keep working itself out while it runs.\" Feross Aboukhadijeh, CEO of security biz Socket, told The Register in an email that this is a pretty remarkable leap in the ability to automate exploitation. “Techniques like return-oriented programming have been around for decades, but putting a reasoning model in the loop during execution opens up a whole new set of possibilities,” he said. “Instead of an exploit developer having to anticipate variations in the target environment, the model can reason about the state of the running application and adapt in real time. This could turn a much larger class of memory safety bugs into vulnerabilities that are reliably exploitable for remote code execution.” Aboukhadijeh said that this could upend the way security teams decide which vulnerabilities need to be fixed first, because prioritization decisions often depend upon exploitation difficulty. “The absence of a reliable public exploit usually gives security teams some breathing room to patch,” he said. “AI is eroding that advantage. “We’re already seeing AI dramatically accelerate vulnerability discovery. If it also makes exploitation more reliable across different software versions and deployment environments, defenders will be under even more pressure to patch quickly. Security teams should revisit vulnerabilities previously deprioritized because of exploitation complexity, particularly in internet-facing software, and invest in making remediation faster and less disruptive.” Insisting that it wants defenders to have enough time to patch vulnerabilities before AI models help find and exploit them, OpenAI says it aims to share exploitability assessments, to improve its models' ability to fix flaws, and to share guidance related to dynamic weird machine programming. And it advises using its Daybreak plugin for Codex to scan repositories or to apply for admittance to its Daybreak Trusted Access program. We're here to help. ®",
+   "date_published": "2026-12-16T01:46:41+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5316884&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764625e578",
+   "_first_seen": "2026-12-16T01:53:59+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646218a34": {
+   "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
+   "content_html": "Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations.",
+   "date_published": "2026-12-16T01:06:26+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt9a32016114c8b41d/6b21b902eae64ab397eb5cea/building-with-LG-logo-Kittyfly-shutterstock.jpg?width=1600&amp;quality=80&amp;disable=upscale"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Robert Lemos"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646218a34",
+   "_first_seen": "2026-12-16T01:53:59+00:00"
   }
  }
 }
