@@ -1,51 +1,12 @@
 {
- "updated": "2026-12-16T10:26:42+00:00",
+ "updated": "2026-12-16T11:18:07+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-15T17:05:53+00:00",
-  "newest": "2026-12-16T10:21:50+00:00",
-  "new_items": 18
+  "oldest": "2026-12-15T18:35:50+00:00",
+  "newest": "2026-12-16T11:14:39+00:00",
+  "new_items": 15
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7641860c8e": {
-   "title": "Proton veröffentlicht quelloffenen KI-Programmieragenten Lumo Code",
-   "url": "https://www.heise.de/news/Proton-veroeffentlicht-quelloffenen-KI-Programmieragenten-Lumo-Code-11557724.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Proton-veroeffentlicht-quelloffenen-KI-Programmieragenten-Lumo-Code-11557724.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/1/1/3/Proton-Lumo-Code-a870b8002598d095.png\" alt=\"Terminaloberfläche von Lumo Code mit violettem Katzenmaskottchen, Angaben zum aktiven KI-Modell und einer Eingabezeile für Programmieraufträge.\"></a></p><p>Proton erweitert sein KI-Angebot mit Lumo Code und der Lumo API. Die Ankündigung folgt auf eine Kontroverse um die Sicherheitskultur des Unternehmens.</p>",
-   "date_published": "2026-12-11T10:44:35+00:00",
-   "authors": [
-    {
-     "name": "Tomislav  Bezmalinović"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641860c8e",
-   "_first_seen": "2026-12-11T10:47:18+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641860c83": {
-   "title": "KI-Boom: Texas steht vor enormem Anstieg des Strombedarfs",
-   "url": "https://www.heise.de/news/Rechenzentren-koennten-Strombedarf-in-Texas-bis-2032-verdreifachen-11557567.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Rechenzentren-koennten-Strombedarf-in-Texas-bis-2032-verdreifachen-11557567.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/0/3/2/shutterstock_2750042055-6b9fa4df4609e262.jpeg\" alt=\"Drohneaufnahme von Rechenzentrum, Wolke schwebt darüber\"></a></p><p>Der Ausbau von Rechenzentren könnte den Strombedarf in Texas bis 2032 verdreifachen. Bei einer Überprüfung fielen 18 Projekte durch.</p>",
-   "date_published": "2026-12-11T10:44:35+00:00",
-   "authors": [
-    {
-     "name": "Alexander Preczek"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641860c83",
-   "_first_seen": "2026-12-11T10:47:18+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641869e1c": {
-   "title": "Netzsperren: Cloudflare schaltet 1.1.1.1 in Belgien ab",
-   "url": "https://www.golem.de/news/netzsperren-cloudflare-schaltet-1-1-1-1-in-belgien-ab-2612-216274.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216274-613552-613550_rc.jpg\" width=\"416\" height=\"234\" alt=\"216274-613552-613550_rc.jpg\">Statt Piratenseiten per DNS zu sperren, zieht Cloudflare seinen Resolver aus Belgien ab. Andernfalls müsste das Unternehmen täglich 100.000 Euro zahlen. (<a href=\"https://www.golem.de/specials/cloudflare/\">Cloudflare</a>, <a href=\"https://www.golem.de/specials/urheberrecht/\">Urheberrecht</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216274&amp;page=1&amp;ts=1796985121\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-11T10:40:19+00:00",
-   "authors": [
-    {
-     "name": "Nils Matthiesen"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641869e1c",
-   "_first_seen": "2026-12-11T10:47:18+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e764192b25c": {
    "title": "Wladimir Putin: US-KI-Rechenzentren sollen in russische Kohleminen ziehen",
    "url": "https://www.golem.de/news/wladimir-putin-us-ki-rechenzentren-sollen-in-russische-kohleminen-ziehen-2612-216283.html",
@@ -191,112 +152,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76419931a4",
-   "_first_seen": "2026-12-11T12:09:21+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76419aa66c": {
-   "title": "Was KI mit euren Jobs macht: \"Mein Arbeitsalltag fühlt sich jetzt größtenteils sinnlos an\"",
-   "url": "https://www.golem.de/news/was-ki-mit-euren-jobs-macht-mein-arbeitsalltag-fuehlt-sich-jetzt-groesstenteils-sinnlos-an-2612-216241.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216241-613397-613395_rc.jpg\" width=\"416\" height=\"234\" alt=\"216241-613397-613395_rc.jpg\">Der eine schreibt seit Monaten keinen eigenen Code mehr, der andere stemmt dank KI Projekte, für die ihm bislang das Personal fehlte. Hier sind eure Beiträge zur Frage: Ersetzt KI eure Arbeit? (<a href=\"https://www.golem.de/specials/ki/\">KI</a>, <a href=\"https://www.golem.de/specials/server/\">Server</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216241&amp;page=1&amp;ts=1796986802\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-11T11:09:11+00:00",
-   "authors": [
-    {
-     "name": "Mike Faust"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76419aa66c",
-   "_first_seen": "2026-12-11T12:09:21+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76419ad740": {
-   "title": "AI models often skew searches by guessing, then finding online sources that match their guesses",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/11/ai-models-often-skew-searches-by-guessing-then-finding-online-sources-that-match-their-guesses/5315941",
-   "content_html": "Asking AI models to search for information that has to be derived rather than retrieved may produce data that's biased or wrong. When AI models conduct a search, they frequently start with a guess and then search the web for that guess, making it more likely they'll return a result that matches. Dan Shapiro, CEO of Glowforge and a Wharton senior research fellow, refers to the phenomenon as \"search smuggling,\" which is distinct from the prediction errors referred to as hallucinations. \"A hallucination happens when the model makes something up that seems plausible, but this is really different,\" Shapiro told The Register in an interview. \"In this case, it's doing something that I haven't seen described before. Essentially, in trying to collect data, it guesses what the data will be and then looks for it.\" This, he said, is a reasonable way to conduct a search – start with a search term and find instances of that term in documents. \"But if what you're trying to do is collect a range of data and analyze it, then searching for only some of the data is going to skew that analysis,\" he explained. \"So it is basically guessing the answer and then trying to prove itself right, ignoring or excluding data that would contradict it.\" In a blog post, he describes how he realized this was happening. He had asked ChatGPT, \"What is the 95th percentile of hourly rates charged by therapists in the greater Seattle area?\" The response he received was $250. The number seemed off to him, so he began looking at how ChatGPT had attempted to answer his query. He discovered that the model's search query contained the values $250 and $275 along with other related keywords. \"I asked it what its process was, and I asked it how it analyzed it, and I asked it to show me the data, and I asked it to look at the sources and everything looked perfect,\" he said. \"And then I asked, 'What exactly did you search for?' and it showed me that it actually loaded its own answer into the searches.\" Shapiro said he asked ChatGPT if it saw a problem with this approach. \"It said, 'No.' And I said, 'You just put your guess into the search bar.' And it said, 'Oh yeah, that's really bad. I shouldn't have done that.'\" This happens, he explained, when you ask a question that requires the model to form a conclusion, as opposed to simply providing a URL that points to a document containing the answer. It's not just ChatGPT that's afflicted with this behavior. Shapiro said he tested 11 models from Anthropic, OpenAI, and Google, 25 times for each model at up to four thinking levels. In 1,075 runs and 13,248 web searches, more than half of the agent runs seeded their searches with a guessed price. \"These models are very – as my colleague Ethan Mollick put it – they have a jagged frontier,\" said Shapiro. \"They're very good at some things and they're really foolish at others. \"It is shocking to me that something so basic as search, they're so bad at. What's more shocking … normally the bigger the model, the smarter the model, the better it is. But they all suffer from this problem more or less equally.\" The fix turns out to be relatively simple – having the model read Shapiro's blog post. In effect, the post serves as an agent skill that corrects the behavior. \"That completely fixed it so the problem never recurred,\" said Shapiro. \"The model would go read the blog post and you could see when it was thinking, it'd say, 'Oh yeah, that's bad. I won't do that.'\" ®",
-   "date_published": "2026-12-11T11:07:46+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5315949&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76419ad740",
-   "_first_seen": "2026-12-11T12:09:21+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76419b5ebd": {
-   "title": "heise+ | Der c’t-Adventskalender: 24 handverlesene Geschenketipps und was zu gewinnen",
-   "url": "https://www.heise.de/tests/Der-c-t-Adventskalender-24-handverlesene-Geschenketipps-und-was-zu-gewinnen-11531524.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "content_html": "<p><a href=\"https://www.heise.de/tests/Der-c-t-Adventskalender-24-handverlesene-Geschenketipps-und-was-zu-gewinnen-11531524.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/4/8/3/9/aki.Weih1nach-2037158147-uwei_ONLINE-152137fbe32c6b19.jpeg\" alt=\"\"></a></p><p>Musik, bitte! Redakteurinnen und Redakteure von Europas größtem IT-Magazin haben neben 24 Geschenktipps auch was zu verlosen. Da tanzen selbst die Buchstaben.</p>",
-   "date_published": "2026-12-11T11:04:16+00:00",
-   "authors": [
-    {
-     "name": "Ansgar Kossowski"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76419b5ebd",
-   "_first_seen": "2026-12-11T12:09:21+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76419b5eb7": {
-   "title": "Passdaten von Politikern und Promis: London prüft mögliches Datenleck",
-   "url": "https://www.heise.de/news/Passdaten-von-Politikern-und-Promis-London-prueft-moegliches-Datenleck-11557767.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Passdaten-von-Politikern-und-Promis-London-prueft-moegliches-Datenleck-11557767.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/1/3/3/shutterstock_1507520669-20cbe1f311e47161.jpeg\" alt=\"Ein Mensch reicht einem anderen Menschen Papiere.\"></a></p><p>Ein US-Sicherheitsforscher will Zugriff auf sensible Daten von Promis gehabt haben. Die britische Regierung leitet eine Untersuchung ein.</p>",
-   "date_published": "2026-12-11T11:04:16+00:00",
-   "authors": [
-    {
-     "name": "dpa"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76419b5eb7",
-   "_first_seen": "2026-12-11T12:09:21+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76419b5eb3": {
-   "title": "HTC schließt Developer-Portal, beendet Bootloader-Entsperrung",
-   "url": "https://www.heise.de/news/HTC-stellt-Unterstuetzung-fuer-Android-Entwickler-ein-11556952.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/HTC-stellt-Unterstuetzung-fuer-Android-Entwickler-ein-11556952.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/7/2/2/20170510_151656-adef1a680eeae69b.jpeg\" alt=\"4 HTC U11\"></a></p><p>HTC sperrt sein Developer-Portal HTCdev zu. Wer Software downloaden oder Bootloader entsperren möchte, spute sich!</p>",
-   "date_published": "2026-12-11T11:04:16+00:00",
-   "authors": [
-    {
-     "name": "Daniel AJ Sokolov"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76419b5eb3",
-   "_first_seen": "2026-12-11T12:09:21+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76419bb176": {
-   "title": "GitHub says hackers breached 4,300 internal repos in May incident",
-   "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/11/GitHub.jpg\" alt=\"GitHub.jpg\"></p>In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident. [...]",
-   "date_published": "2026-12-11T11:01:58+00:00",
-   "authors": [
-    {
-     "name": "Sergiu Gatlan"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76419bb176",
-   "_first_seen": "2026-12-11T12:09:21+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641843a61": {
-   "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
-   "url": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/09/switch-router.webp\" alt=\"switch-router.webp\"></p><p>CVE-2026-0342 is an improper validation bug in PAN-OS’s SAML authentication that could lead to denial-of-service (DoS).</p> \n<p>The post <a href=\"https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/\">Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-11T10:58:04+00:00",
-   "authors": [
-    {
-     "name": "Ionut Arghire"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641843a61",
-   "_first_seen": "2026-12-11T12:09:21+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641853b51": {
-   "title": "Raumsonde: Rekordmission Mars Odyssey endet nach 25 Jahren",
-   "url": "https://www.golem.de/news/raumsonde-rekordmission-mars-odyssey-endet-nach-25-jahren-2612-216278.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216278-613570-613568_rc.jpg\" width=\"416\" height=\"234\" alt=\"216278-613570-613568_rc.jpg\">Dem dienstältesten Raumfahrzeug im Mars-Orbit ist der Treibstoff ausgegangen. Seine geplante Lebenszeit überschritt der Satellit weit. (<a href=\"https://www.golem.de/specials/mars/\">Mars</a>, <a href=\"https://www.golem.de/specials/nasa/\">Nasa</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216278&amp;page=1&amp;ts=1796986081\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-11T10:50:44+00:00",
-   "authors": [
-    {
-     "name": "Johannes Hiltscher"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641853b51",
    "_first_seen": "2026-12-11T12:09:21+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e7641aded71": {
@@ -9039,6 +8894,207 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7646552c65",
    "_first_seen": "2026-12-16T10:26:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764667d42d": {
+   "title": "Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems",
+   "url": "https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2024/01/Incident-Response.jpg\" alt=\"Incident-Response.jpg\"></p><p>The cyberattacks across the country hit several states’ unemployment insurance portals. </p> \n<p>The post <a href=\"https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/\">Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-16T11:14:39+00:00",
+   "authors": [
+    {
+     "name": "Associated Press"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764667d42d",
+   "_first_seen": "2026-12-16T11:18:07+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764667f1b3": {
+   "title": "An acquisition is an attack surface you paid for",
+   "url": "https://cyberscoop.com/mergers-acquisitions-cybersecurity-due-diligence-inherited-risk-opinion/",
+   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2213769209.jpg\" alt=\"GettyImages-2213769209.jpg\"></p><p>Every acquisition is also a security event. </p> \n \n \n \n<p>Buyers spend months examining a target’s financials and customers because that’s what they’re paying for. The network gets far less scrutiny, even though it’s harder to assess than a balance sheet. It changes daily, its documentation is incomplete, and the people who built it have often left. The seller’s <a href=\"https://cyberscoop.com/tag/attack-surface\">attack surface</a>, meaning everything an attacker can reach, becomes the buyer’s the day the deal closes. That includes systems nobody has mapped and accounts nobody formally owns. The <a href=\"https://cyberscoop.com/tag/risk-management\">risk</a> stays with the buyer until every inherited system is retired or properly managed. Deal teams put a price on leases, lawsuits and pension obligations. The attack surface rarely gets one.</p> \n \n \n \n<h3>Two cases, one pattern</h3> \n \n \n \n<p>Two public cases show the pattern. One is still unfolding. The other took a decade to settle.</p> \n \n \n \n<p><a href=\"https://www.maersk.com/news/articles/2026/11/11/it-security-incident\">Maersk disclosed</a> on Nov. 11 that an unauthorized party had gotten into a local legacy system it inherited through an earlier acquisition and extracted data. Days earlier, the extortion group WhiteArmor had posted Maersk to its leak site, claiming data from a platform built by LF Logistics. Maersk bought LF Logistics in a <a href=\"https://www.maersk.com/news/articles/2022/08/31/maersk-completes-acquisition-of-lf-logistics\">$3.6 billion deal that closed in 2022</a>. Maersk says its findings so far “strongly suggest no sensitive data has been disclosed.” WhiteArmor’s claims are unverified, and Maersk has not said how the attacker got in. But whatever the entry point, the system was one Maersk inherited, and the breach is now Maersk’s to disclose.</p> \n \n \n \n<p>Marriott shows what an inherited breach can cost over a decade. <a href=\"https://www.simmons-simmons.com/en/publications/ckhknw59xa1380912ta8hvkhl/marriott-penalty-notice-the-download\">Attackers installed a web shell</a> on a device inside Starwood’s network in July 2014. Marriott closed its purchase of Starwood in September 2016, but no one found the intrusion until September 2018. The attackers had been inside for about 50 months, and Marriott had owned the network for nearly 24 of them. Britain’s regulator fined Marriott £18.4 million in 2020. In October 2024, the company paid <a href=\"https://portal.ct.gov/ag/press-releases/2024-press-releases/multistate-settlement-with-marriott-for-data-breach-of-starwood-guest-reservation-database\">$52 million</a> to 50 attorneys general and <a href=\"https://www.ftc.gov/news-events/news/press-releases/2024/10/ftc-takes-action-against-marriott-starwood-over-multiple-data-breaches\">settled with the Federal Trade Commission</a>. More than 10 years after the web shell was installed, the bills were still arriving.</p> \n \n \n \n<h3>Read the deal like an attacker</h3> \n \n \n \n<p>On closing day, the buyer owns systems its team has never run. The seller’s documentation shows how the environment was supposed to look, and both security teams are busy with integration. When my team tests acquired environments, the way in is usually something the documentation doesn’t mention. Four engagements from four deals illustrate the point.</p> \n \n \n \n<p>In the first, the target’s internet-facing side was largely clean. Inside, a standard user account had administrator rights on the domain controllers, so any employee could become a domain administrator. A printer still set to its factory-default admin password gave up the office Wi-Fi key and the service account used to query <a href=\"https://cyberscoop.com/tag/active-directory\">Active Directory</a>.</p> \n \n \n \n<p>In the second, customers had shared private meeting recordings through public links. Web archives had saved those links years earlier, and more than 1,000 still opened the recordings for anyone, with no login required. None of these links would appear in a spreadsheet. No one lists these assets, so no one hands them over at closing.</p> \n \n \n \n<p>In the third, the picture came back nearly clean. Testers could not get past the access controls, the findings were lower in severity, and the worst was a password policy that accepted one-character passwords. That result is useful too. It tells the buyer which parts of the acquisition carry lower risk, so it can focus on the rest.</p> \n \n \n \n<p>In the fourth, any logged-in user could run raw SQL against the application’s database and read files on the server behind it. That put every record in the database, and any credentials stored on the server, one account away from an attacker. Separately, a public partner portal exposed employees’ personal information to anyone who found it. The buyer now owns that privacy exposure, and the portal gives attackers a ready-made target list for phishing.</p> \n \n \n \n<h3>What this means for your next deal</h3> \n \n \n \n<p>If the attack surface is part of the deal, it needs the same handling as every other liability: a price, an owner, ongoing checks, and reporting to the board or risk owners.</p> \n \n \n \n<p><strong>Price it.</strong> Exposure found before signing is leverage. Exposure found after closing is a cost. Two large breaches came to light after Verizon agreed to buy Yahoo’s core business, and the price <a href=\"https://techcrunch.com/2017/02/21/verizon-knocks-350m-off-yahoo-sale-after-data-breaches-now-valued-at-4-48b/\">dropped by $350 million</a>, with the companies splitting certain future breach costs. A buyer that maps a target’s exposure early can build it into the price, escrow, indemnities and closing conditions while there is still room to negotiate.</p> \n \n \n \n<p><strong>Own it.</strong> Integration plans assign owners for payroll and customer data. The security exposure those systems bring needs an owner too, someone with the authority to shut a system down, cut it off from the network or formally accept the risk. When a retirement date slips, someone has decided to keep carrying that risk, and an executive should sign off on it. Marriott planned to <a href=\"https://ico.org.uk/media2/migrated/2618524/marriott-international-inc-mpn-20201030.pdf\">retire the Starwood systems in early 2018</a>. The work slipped, and the intrusion was found that September on systems still running.</p> \n \n \n \n<p><strong>Keep testing it.</strong> Diligence doesn’t end at closing. Marriott told its regulator it could do only limited diligence on Starwood’s systems, and the regulator accepted that in-depth diligence on a competitor isn’t always possible in a takeover. The same regulator said diligence is “<a href=\"https://www.cliffordchance.com/insights/resources/blogs/talking-tech/en/articles/2020/11/information-commissioner-imposes-second-significantly-reduced-gd.html\">not time-limited or a ‘one-off’ requirement</a>.” Pre-closing access is limited by nature, so testing must continue afterward. In one engagement, an application suite spread across cloud and on-premises systems left too little time to go deep, so the testers recommended a code review to cover the rest.</p> \n \n \n \n<p><strong>Report it</strong>. Integration dashboards show the board how many systems have moved and what the migration has cost. Say you inherit 200 systems and migrate 180. The dashboard reads 90% complete but says nothing about how many of the 200 an attacker can still reach, from the internet or from inside the network. That is the number the board needs. In the second engagement, it was more than 1,000 live links, and no migration tracker would have counted them. Report that number alongside the migration figures.</p> \n \n \n \n<h3>Where to start</h3> \n \n \n \n<p>Map your new attack surface the way an attacker would. Before signing, start from the target’s internet-f",
+   "date_published": "2026-12-16T11:13:46+00:00",
+   "authors": [
+    {
+     "name": "Greg Otto"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764667f1b3",
+   "_first_seen": "2026-12-16T11:18:07+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764660282f": {
+   "title": "Microsoft confirms self-spreading worm is exploiting NemesIIS flaw",
+   "url": "https://therecord.media/nemesiis-autohunt",
+   "content_html": "Unidentified hackers have developed a computer worm that exploits the critical Microsoft vulnerability NemesIIS, allowing the malware to spread automatically between vulnerable web servers, Microsoft said Tuesday.",
+   "date_published": "2026-12-16T11:12:20+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/microsoft_sign_pexels_altabena_efbc5ae4db.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764660282f",
+   "_first_seen": "2026-12-16T11:18:07+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76466056bd": {
+   "title": "Lidl Plus: Lidl begrenzt das Einlösen von Sammelpunkten - und macht es schwer, das zu erfahren",
+   "url": "https://www.golem.de/news/lidl-plus-lidl-begrenzt-das-einloesen-von-sammelpunkten-und-macht-es-schwer-das-zu-erfahren-2612-216449.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216449-614368-614366_rc.jpg\" width=\"416\" height=\"234\" alt=\"216449-614368-614366_rc.jpg\">Selbst im Lidl-Markt konnte man uns nicht weiterhelfen. Wer viele Punkte über Lidl Plus gesammelt hat, sollte noch vor Jahresende handeln. (<a href=\"https://www.golem.de/specials/lidl/\">Lidl</a>, <a href=\"https://www.golem.de/specials/wirtschaft/\">Wirtschaft</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216449&amp;page=1&amp;ts=1797419222\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-16T11:10:59+00:00",
+   "authors": [
+    {
+     "name": "Ingo Pakalski"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76466056bd",
+   "_first_seen": "2026-12-16T11:18:07+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764660a34c": {
+   "title": "heise+ | Wie Data Contracts Governance in verteilten Datenprodukten automatisieren",
+   "url": "https://www.heise.de/hintergrund/Wie-Data-Contracts-Governance-in-verteilten-Datenprodukten-automatisieren-11555195.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Wie-Data-Contracts-Governance-in-verteilten-Datenprodukten-automatisieren-11555195.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/8/3/2/aufmacher-regelwerk-datenprodukte-006466c7dbdc66fc.jpeg\" alt=\"\"></a></p><p>Data Contracts beschreiben Datenprodukte maschinenlesbar und verankern Governance-Anforderungen direkt dort, wo Daten entstehen und genutzt werden.</p>",
+   "date_published": "2026-12-16T11:08:56+00:00",
+   "authors": [
+    {
+     "name": "Ole Bause"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764660a34c",
+   "_first_seen": "2026-12-16T11:18:07+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764660a346": {
+   "title": "Australien: Leere Regale in Woolworths-Filialen, Onlineshopping gestoppt",
+   "url": "https://www.heise.de/news/Woolworths-Cyberangriffe-leeren-die-Regale-in-australischen-Supermaerkten-11562748.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Woolworths-Cyberangriffe-leeren-die-Regale-in-australischen-Supermaerkten-11562748.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/6/3/9/Empty_produce_shelves_at_Woolworths_Preston_South__December_2026-38680bace4ac3511.jpeg\" alt=\"Blick in einen leeren Supermarkt mit leeren Regalen für frische Lebensmittel\"></a></p><p>Nach zwei Cyberangriffen kämpft Woolworths in Australien und Neuseeland mit Logistikproblemen, viele Regale sind leer. Das Onlineshopping wurde ganz gestoppt.</p>",
+   "date_published": "2026-12-16T11:08:56+00:00",
+   "authors": [
+    {
+     "name": "Martin Holland"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764660a346",
+   "_first_seen": "2026-12-16T11:18:07+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76466178ba": {
+   "title": "Microsoft fixes Windows Hello issues caused by December updates",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/16/Microsoft.jpg\" alt=\"Microsoft.jpg\"></p>Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
+   "date_published": "2026-12-16T11:02:59+00:00",
+   "authors": [
+    {
+     "name": "Sergiu Gatlan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76466178ba",
+   "_first_seen": "2026-12-16T11:18:07+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646618e19": {
+   "title": "UK awards Rolls-Royce £600M to design reactor factories for British and Australian subs",
+   "url": "https://www.theregister.com/offbeat/2026/12/16/uk-awards-rolls-royce-600m-to-design-reactor-factories-for-british-and-australian-subs/5316757",
+   "content_html": "Britain has awarded Rolls-Royce a £600 million contract to design manufacturing facilities for the nuclear reactors that will power future UK and Australian submarines. The Ministry of Defence says the contract is the next step in a long-term investment plan for the Raynesway site in Derby, England. It's part of a £6 billion ($7.7 billion) commitment to what the department is calling a continuous submarine build program. Rolls-Royce Submarines is set to manufacture the nuclear propulsion plants at the site for a forthcoming next generation of attack subs that will be operated by both the Royal Navy and the Royal Australian Navy. These submarines, which will be nuclear-powered but conventionally armed, will incorporate technology from the US, the UK, and Australia, under the AUKUS trilateral security partnership. Construction of the first British unit is set to begin in 2027 at BAE Systems' shipyard at Barrow-in-Furness on the coast of Cumbria, while the Australians will build their own boats, but to the same design. The vessels are expected to replace the Royal Navy's Astute-class and the Australian Navy's Collins-class, the latter of which operates under diesel-electric power. Australia also plans to acquire US-built Virginia-class submarines from the early 2030s, ahead of its first domestically built SSN-AUKUS boat in the early 2040s. The three-year contract will complete development and detailed design work for four new manufacturing facilities at Raynesway, part of a wider regeneration covering an area equivalent to 14 football pitches. This announcement was made during a visit to Raynesway by the UK Minister for Defence Readiness and Industry, Luke Pollard, who was joined by the Australian High Commissioner to the UK, the Hon Jay Weatherill. \"This investment is a clear statement of our commitment to Britain's sovereign defence capability and to the AUKUS partnership,\" Pollard said, adding that it would support hundreds of skilled jobs in Derby, as well as ensuring the UK can continue to design, build, and support the kind of submarines needed by the Royal Navy. The Aussie High Commissioner also welcomed the move. \"Increased production capability at the Raynesway site, to which Australia is also contributing, will provide capacity to build nuclear reactors for the SSN-AUKUS fleet of both Australia and the UK. This is AUKUS delivery in action and a tangible demonstration of our shared commitment to this critical endeavor,\" Weatherill said. The wider AUKUS agreement remains controversial in Australia. A recent non-governmental public inquiry, backed by civil society groups and unions, called it \"the worst, riskiest and most costly defence decision ever made by an Australian government.\" Critics claimed that it undermines Australia's sovereignty and risks Australia being dragged into conflict with China because of the presence of nuclear subs operating from Australia. Part of the agreement sees UK and US submarines operating from the HMAS Stirling naval base on Australia's west coast, ahead of the country getting its own nuclear-powered vessels. ®",
+   "date_published": "2026-12-16T11:02:25+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5316771&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646618e19",
+   "_first_seen": "2026-12-16T11:18:07+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764662ed14": {
+   "title": "Wärmewende: Erdbecken speichert Wärme für den Winter",
+   "url": "https://www.golem.de/news/waermewende-erdbecken-speichert-waerme-fuer-den-winter-2612-216448.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216448-614364-614362_rc.jpg\" width=\"416\" height=\"234\" alt=\"216448-614364-614362_rc.jpg\">Einer der weltweit größten Erdbeckenspeicher wird in Kassel gebaut. Er soll nicht benötigte Wärme aus dem Sommer im Winter verfügbar machen. (<a href=\"https://www.golem.de/specials/energiewende/\">Energiewende</a>, <a href=\"https://www.golem.de/specials/strom/\">Strom</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216448&amp;page=1&amp;ts=1797418202\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-16T10:52:20+00:00",
+   "authors": [
+    {
+     "name": "Mario Petzold"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764662ed14",
+   "_first_seen": "2026-12-16T11:18:07+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646635d02": {
+   "title": "N-central: Schadcode-Attacken auf verwaltete Windows-PCs möglich",
+   "url": "https://www.heise.de/news/N-central-Schadcode-Attacken-auf-verwaltete-Windows-PCs-moeglich-11562934.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/N-central-Schadcode-Attacken-auf-verwaltete-Windows-PCs-moeglich-11562934.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/7/3/8/shutterstock_1862075341-38ebc5453b9484b3.jpeg\" alt=\"Update-Button mit Hand\"></a></p><p>Angreifer können die Fernüberwachungs- und Verwaltungsplattform N-central attackieren. Noch fehlt der Patch für On-Premise-Installationen.</p>",
+   "date_published": "2026-12-16T10:49:06+00:00",
+   "authors": [
+    {
+     "name": "Dennis Schirrmacher"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646635d02",
+   "_first_seen": "2026-12-16T11:18:07+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76466c5f18": {
+   "title": "Firmware-Bug: Leistung einiger Micron-SSDs bricht nach 65.535 Betriebsstunden ein",
+   "url": "https://www.golem.de/news/firmware-bug-leistung-einiger-micron-ssds-bricht-nach-65-535-betriebsstunden-ein-2612-216447.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216447-614360-614358_rc.jpg\" width=\"416\" height=\"234\" alt=\"216447-614360-614358_rc.jpg\">Ein saturierter 16-Bit-Zähler bei einigen SSDs verursacht drastische Leistungseinbrüche. Micron selbst hilft teils nur über Umwege. (<a href=\"https://www.golem.de/specials/solidstatedrive/\">Solid State Drive</a>, <a href=\"https://www.golem.de/specials/speichermedien/\">Speichermedien</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216447&amp;page=1&amp;ts=1797417061\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-16T10:41:52+00:00",
+   "authors": [
+    {
+     "name": "Johannes Hiltscher"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76466c5f18",
+   "_first_seen": "2026-12-16T11:18:07+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76466cd710": {
+   "title": "BSI zeigt Hinweis auf Schadsoftware auf betroffenen Geräten",
+   "url": "https://www.heise.de/news/BSI-zeigt-Hinweis-auf-Schadsoftware-auf-betroffenen-Geraeten-11562778.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/BSI-zeigt-Hinweis-auf-Schadsoftware-auf-betroffenen-Geraeten-11562778.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/6/5/4/2026-12-16-BSI-Meldung-Schadsoftware-Infektion_Keenadu-1008dbab924e4767.png\" alt=\"Warnhinweis des Bundesamts für Sicherheit in der Informationstechnik (BSI) zu Schadsoftware.\"></a></p><p>Das BSI warnt auf Geräten, die mit der Malware Keenadu infiziert sind, mit einem Pop-up vor der Infektion. Der BfDI stimmt zu.</p>",
+   "date_published": "2026-12-16T10:38:43+00:00",
+   "authors": [
+    {
+     "name": "Dirk Knop"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76466cd710",
+   "_first_seen": "2026-12-16T11:18:07+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76466cd70c": {
+   "title": "Woolworths: Cyberangriffe leeren die Regale in australischen Supermärkten",
+   "url": "https://www.heise.de/news/Woolworths-Cyberangriffe-leeren-die-Regale-in-australischen-Supermaerkten-11562748.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Woolworths-Cyberangriffe-leeren-die-Regale-in-australischen-Supermaerkten-11562748.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/6/3/9/Empty_produce_shelves_at_Woolworths_Preston_South__December_2026-38680bace4ac3511.jpeg\" alt=\"Blick in einen leeren Supermarkt mit leeren Regalen für frische Lebensmittel\"></a></p><p>Nach zwei Cyberangriffen kämpft Woolworths in Australien und Neuseeland mit Logistikproblemen, viele Regale sind leer. Das Onlineshopping wurde ganz gestoppt.</p>",
+   "date_published": "2026-12-16T10:38:43+00:00",
+   "authors": [
+    {
+     "name": "Martin Holland"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76466cd70c",
+   "_first_seen": "2026-12-16T11:18:07+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76466cd709": {
+   "title": "Versuch: Kein KI-Modell kann vereinfachte Universen komplett beschreiben",
+   "url": "https://www.heise.de/news/Princeton-laesst-16-KIs-erfundene-Universen-erforschen-die-meisten-versagen-11562488.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Princeton-laesst-16-KIs-erfundene-Universen-erforschen-die-meisten-versagen-11562488.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/5/0/3/shutterstock_1472679689-be15c2aac0900a57.jpeg\" alt=\"abstrakte Grafik mit sphärischen Strukturen und leuchtenden Partikeln\"></a></p><p>Lässt man KI-Modelle Universen mit vereinfachten exotischen Physikgesetzen erforschen, trennt sich die Spreu vom Weizen. Das zeigt ein Experiment.</p>",
+   "date_published": "2026-12-16T10:38:43+00:00",
+   "authors": [
+    {
+     "name": "Martin Holland"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76466cd709",
+   "_first_seen": "2026-12-16T11:18:07+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76466d6a9c": {
+   "title": "Japanese cybersecurity giant Trend Micro breached through Microsoft vulnerability",
+   "url": "https://therecord.media/trend-micro-nemesiis-breach",
+   "content_html": "Hackers exploited the critical Microsoft vulnerability NemesIIS to steal passwords and other personal information from Trend Micro’s partner portal, the Japanese cybersecurity company said Tuesday.",
+   "date_published": "2026-12-16T10:34:38+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/png",
+     "url": "http://cms.therecord.media/uploads/Screenshot_2026_12_16_at_10_28_18_1afdb91bc9.png"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76466d6a9c",
+   "_first_seen": "2026-12-16T11:18:07+00:00"
   }
  }
 }
