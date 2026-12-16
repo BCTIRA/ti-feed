@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-16T15:20:40+00:00",
+ "updated": "2026-12-16T16:05:02+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-16T09:26:34+00:00",
-  "newest": "2026-12-16T15:17:10+00:00",
-  "new_items": 16
+  "oldest": "2026-12-16T09:48:14+00:00",
+  "newest": "2026-12-16T16:04:35+00:00",
+  "new_items": 7
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e7641cbd34e": {
@@ -102,129 +102,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7641b09948",
-   "_first_seen": "2026-12-11T16:55:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641b1becd": {
-   "title": "Twenty times faster in just six months: Inside an AI-native agentic software development lifecycle",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/11/sponsored-twenty-times-faster-in-just-six-months-inside-an-ai-native-agentic-software-development-lifecycle/5316033",
-   "content_html": "Enterprises have been swift to embrace AI-based software development tools as the high speed at which they generate code promises to boost productivity considerably. Developers are coding much more now than before the emergence of AI tooling, says Sahil Mohan Bansal, senior product manager at CodeRabbit, the governance platform for agentic software. But a big problem today is that while code generation may have become significantly faster, this has not necessarily translated into swifter software delivery. This is because most organizations have not updated and automated the rest of their software development lifecycle (SDLC) to the same extent. The upshot is the creation of bottlenecks further downstream, which is putting the brakes on how much code developers can ultimately ship. \"There simply aren't enough human hours in the day to keep up with the volume, the explosion of the code that human engineers need to understand, test, validate, and secure.\" Bansal explains. \"The world now needs to move past the writing code part and think about how to resolve these bottlenecks so the huge amount of code being written can translate into more business value.\" It is just this challenge that CodeRabbit has been grappling with internally over the last year. Its aim has been to develop a truly AI-native software development workflow, using agents to speed up the entire SDLC and at the same time ensure effective governance. This meant the company had to completely rethink its review, testing, validation, and security processes. But as a result of having done so, it is now one of \"maybe two dozen or less companies on this whole planet\" - pretty much all of which are based in the San Francisco Bay Area - that have \"managed to translate faster coding into faster software being shipped\", says Bansal. As such, the organization can now release code about 20 times faster than before it started overhauling and automating its development workflow in March. Much of this workflow had previously been manual. For instance, developers relied on colleagues to read and test the code written by AI agents and asked senior engineers to check for security vulnerabilities. But as Bansal points out: \"All of these processes and mindsets had to be changed.\" Each improvement exposes another constraint These changes were introduced in stages not least because \"each improvement to the SDLC exposed the next constraint\", he explains. The transformation started with co-founder and chief executive Harjot Gill, whom Bansal describes as being a \"very hands-on engineer\". Because Gill did not want to take any risks experimenting with the company’s production code, he created an isolated, 'playground' environment in which to run the agents he was developing. Here he experimented with new ideas and undertook virtual stress testing. The goal was to ensure his agents could handle increased capacity, exceptions, edge cases and the life, before adding the leanings from the experiments to the codebase of the company's flagship AI-agent-based product. The same approach was then rolled out to other software engineers so they could \"test new ideas at scale without impacting the rest of the code\", says Bansal. Part of this process involved creating \"guardrails that allowed trusted developers to move code through a 'fast lane' and let others experiment and get better in more controlled environments\". Another key consideration was determining in advance which activities an agent should undertake, and which activities still required human intervention. \"That's the holy grail and it does require deep domain expertise, a lot of experimentation, rapid learning, and evolving your workflows,\" Bansal says. \"It also involves changing mindset, not just engineering processes.\" As a result, since automating much of its SDLC, CodeRabbit's engineering team now uses a Ship-Show-Ask approach to ensure levels of human oversight correspond with the level of risk involved in specific code changes. A small user interface correction would require much less human intervention than migrating a database, for example. \"Understanding where risks lie and where they don't, tweaking them into rules for agents, letting low risk work proceed automatically, and only holding back medium- or high-risk work for human attention is essentially the key to it all,\" Bansal explains. Optimizing code review, testing, and security workflows The next step was to set up multiple, independent testing environments to prevent individual coding agents that work in parallel from interfering with each other or competing for machine resources. By isolating and automating the test environment set up, agents were able to run, test and debug software safely without affecting the main application. Controlled simulation tests, which involved changing factors, such as timing, ordering, and failure, were also introduced to check out the impact of different scenarios. Meanwhile, to enable consistency, save time, prevent repeated errors, and ensure both developers and AI tools always operated under the same rules, the company placed shared instructions for all coding agents in markdown files following standard formats. A uniform approach for task handoffs from one agent to another was likewise developed in case one agent died and another had to pick up its work. The aim here was to ensure no work context would be lost and tasks could keep running. Another important shift took place though when CodeRabbit built its own continuous integration (CI) system running on Google Cloud to replace a third-party system. Thanks to its agentic software development workflow, this took only a week to complete. Doing so became vital after the company had optimized its code review, testing, and security workflows because its CI process had become a bottleneck too. Introducing the new CI system helped unblock it by speeding up the 'runners' that execute automated tasks, such as building code and running tests. \"It gave us more control over how tasks are executed by the CI system and how task scheduling and caching is used to build and test changes, enabling CI capacity to match the speed of our agent driven code changes,\" Bansal explains. \"Harjot reported pull request checks taking roughly four to five minutes with our native CI compared with eight to 12 minutes on our previous vendor's CI and the vendor also quoted us $13m a year to handle our pull request volume.  We implemented it in one week at 50 percent of the cost.\" Making a mindset shift A final change to the company's SDLC involved automating the previously manual task of batching work before release. This means that agents now rank code changes based on their importance and risk rather than on which developer can shout the loudest. \"Bunched together, we can let low-risk releases proceed automatically, while requiring higher risk or more critical changes to wait for human engineer sign off,\" Bansal says. \"This sped up the overall release cycle as humans no longer waste time debating what goes into a release.\" All of this taken together means that CodeRabbit is now shipping software twenty times faster than it was six months ago despite software engineering headcount remaining fairly static. But going down this route did require the team to make quite a significant mindset shift from one of “my work is done once the code is merged” to one where “I own whether this works in production”. \"Developers must follow their changes through release and check they behave as intended in the 'real world',\" Bansal points out. \"While this isn't necessarily new, the speed of coding agents means there's much more code and the consequences of each developer's decisions grow unless properly verified in production.\" All of these shifts and changes have since fed into CodeRabbit’s new governance platform which has led to the creation of a range of new products. The company's core, flagship offering is CodeRabbit Review. It looks for logical bugs,",
-   "date_published": "2026-12-11T16:04:08+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5316035&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641b1becd",
-   "_first_seen": "2026-12-11T16:55:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641b1bec0": {
-   "title": "ShinyHunter’s FBI data raid affected 100,000+ people, congressman reveals",
-   "url": "https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143",
-   "content_html": "ShinyHunters’ September cyberattack on the FBI compromised the data of \"at least 100,000 people,\" and the number is expected to be \"significantly higher,\" according to information provided to congress and revealed by a congressman. The revelation came via a letter [PDF] sent by House Judiciary Committee ranking member Jamie Raskin to Kash Patel on Thursday, which admonished the FBI director for a series of recent cybersecurity disasters. Raskin called the ShinyHunters attack \"a massive, embarrassing, and entirely avoidable security failure.\" The breach is believed to have exposed personnel records of current and former FBI, as well as other law enforcement officers nationwide. In case you missed the story in September, or have been buried under the deluge of cybersecurity news that has emerged since then: Prolific cybercrime group ShinyHunters breached FBI records via its recruitment portal, FBIJobs.gov. At the time, the crooks claimed to have stolen between 2-3 TB of data, and in a break from their usual playbook, said the attack was not financially motivated. In an interview with The Register, the group said the attack was part of a PR drive to refute claims the FBI made about it in a May Flash Alert following its attack on Instructure’s Canvas platform. The September attack also compromised security clearance investigation files on US judges and White House staffers, which Raskin warned foreign adversaries could use to identify each person's pressure points. \"It is hard to overstate the damage this hack has wrought to national security and public safety,\" Raskin wrote. \"Part of the purpose of security clearance investigations is for the FBI to identify any secrets, vulnerabilities, or compromising information that adversaries or bad actors could use to coerce or pressure someone into disclosing classified information or violating security rules. \"In this case, the FBI collected this information on some of our country’s highest-level government officials, then allowed those records to be stolen by professional blackmailers.\" The democrat politician also tore into Patel for the FBI’s failure to patch the vulnerability that opened the door to ShinyHunters’ intrusion. Describing the breach as \"the result of extreme negligence,\" Raskin said ShinyHunters exploited a critical Oracle vulnerability the FBI left unpatched for more than two months, despite CISA saying in June that federal agencies must patch it within three days. The vulnerability in question is thought to be CVE-2026-35273, a remote code execution flaw in Oracle PeopleSoft that ShinyHunters claimed to have used in attacks on more than 100 organizations. The FBI and its contractor took down its recruitment portal, Raskin said, but restored it a month later on a different version of PeopleSoft that \"inexplicably\" still lacked Oracle's fix for CVE-2026-35273. \"As a result, this security gap stayed open for more than two months and was closed only after the FBI discovered it had been hacked,\" Raskin wrote. \"In short, the FBI left some of its most sensitive personnel files on a system with a well-known, easily exploited vulnerability for months, where they sat unprotected until a group of cyber extortionists walked in and collected them.\" He went on to criticize Patel’s FBI for failing to notify affected individuals, noting many agents first learned of the breach after reading news reports it, and at the time the FBI briefed congress on the attack, weeks after the incident, tens of thousands of staff had still not received notifications. Alleged cover-up The breach of FBIJobs.gov was the first of two major cybersecurity failures Raskin raised, with the more recent case relating to an attack on the National Crime Information Center (NCIC), the US’ main criminal justice database. The ranking member said that while the breach was playing out in November, potentially compromising the circa 18 million records held on the system, Patel was \"partying at Mar-a-Lago,\" the location of president Trump’s Florida vacation home and club. Raskin also highlighted that Patel, while in Mar-a-Lago, skipped a Committee on Homeland Security hearing related to the 25-year anniversary of the 9/11 disaster, where he was expected to brief congress after receiving the invite in August. \"The Judiciary Committee’s information also indicates that you have been trying to cover up this gross cybersecurity failure,\" Raskin claimed, referring to the NCIC attack. \"The Committee has learned that, instead of ensuring a thorough investigation, you instructed FBI personnel not to put anything in writing about the investigation. \"You have similarly limited the FBI’s disclosures to law enforcement entities affected by the hack, including state and local agencies and US attorneys’ offices. \"Your instruction not to document the hack, if followed, would only serve to undermine the FBI’s incident response - which should require reconstructing how the attackers accessed vulnerable systems and sharing detailed written analyses, logs, and findings across response teams.\" The FBI has since issued a public statement following the allegations of a cover-up, questioning Raskin’s information. \"Mr. Raskin may be misinformed but the FBI is statutorily required to inform congress of incidents like this - and we did so before the mandated timeline,\" it stated via X. \"This FBI did not hide anything.\" While Raskin’s scathing criticisms were largely directed at Patel, he also took aim at the current Trump administration for gutting workforces, including those devoted to defending the US from cyber threats. He cited figures showing that the FBI lost hundreds of agents since Trump's second term began, and that many of those remaining have been being reassigned from previous roles to immigration enforcement duties. CISA, the US’ cybersecurity agency, has likewise seen swathes of staff leave or succumb to rounds of layoffs as the administration slashes its budget - an approach it looks set to continue. Raskin has demanded Patel appear before the Judiciary Committee by the end of the year to brief members, and by extension the public, about the two major cyberattacks and its plans to prevent repeated failures. ®",
-   "date_published": "2026-12-11T16:04:08+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5316165&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641b1bec0",
-   "_first_seen": "2026-12-11T16:55:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641b22b5f": {
-   "title": "Github Sponsors: Microsoft überwies einmalige Spenden jahrelang nicht",
-   "url": "https://www.golem.de/news/github-sponsors-microsoft-ueberwies-einmalige-spenden-jahrelang-nicht-2612-216301.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216301-613671-613669_rc.jpg\" width=\"416\" height=\"234\" alt=\"216301-613671-613669_rc.jpg\">Github ist bei seiner Spendenplattform ein extrem kurioser Fehler unterlaufen. Das Problem war seit über zwei Jahren bekannt. (<a href=\"https://www.golem.de/specials/softwareentwicklung/\">Softwareentwicklung</a>, <a href=\"https://www.golem.de/specials/open-source/\">Open Source</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216301&amp;page=1&amp;ts=1797004561\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-11T16:01:29+00:00",
-   "authors": [
-    {
-     "name": "Johannes Hiltscher"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641b22b5f",
-   "_first_seen": "2026-12-11T16:55:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641bd1073": {
-   "title": "Lambda 51°: VW will maßgeschneiderte Chips in Dresden entwickeln",
-   "url": "https://www.golem.de/news/lambda-51-vw-will-massgeschneiderte-chips-in-dresden-entwickeln-2612-216302.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216302-613679-613677_rc.jpg\" width=\"416\" height=\"234\" alt=\"216302-613679-613677_rc.jpg\">VW will mit noch nicht genannten Partnern eigene Fahrzeugchips entwickeln. Entworfen wird in Dresden, die ersten Autos folgen in den 2030ern. (<a href=\"https://www.golem.de/specials/volkswagen/\">VW</a>, <a href=\"https://www.golem.de/specials/cpu/\">Prozessor</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216302&amp;page=1&amp;ts=1797003121\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-11T15:41:25+00:00",
-   "authors": [
-    {
-     "name": "Nils Matthiesen"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641bd1073",
-   "_first_seen": "2026-12-11T16:55:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641bd94d1": {
-   "title": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban",
-   "url": "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/",
-   "content_html": "<p>Noteworthy stories that might have slipped under the radar: 3.8 million caught up in Christian dating site hack, Changi Airport intrusion hits 1.7 million travelers, LawfulRAT Mac malware.</p> \n<p>The post <a href=\"https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/\">In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-11T15:37:53+00:00",
-   "authors": [
-    {
-     "name": "SecurityWeek News"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641bd94d1",
-   "_first_seen": "2026-12-11T16:55:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641be9fee": {
-   "title": "Anzeige: Saurons Helm von Lego aus Der Herr der Ringe wieder zum Amazon-Tiefstpreis",
-   "url": "https://www.golem.de/news/anzeige-saurons-helm-von-lego-aus-der-herr-der-ringe-wieder-zum-amazon-tiefstpreis-2612-216296.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216296-613666-613664_rc.jpg\" width=\"416\" height=\"234\" alt=\"216296-613666-613664_rc.jpg\">Saurons Helm aus 538 Klemmbausteinen samt Minifigur und dem Einen Ring gibt es wieder zum Amazon-Tief. Auch andere HDR-Sets sind reduziert. (<a href=\"https://www.golem.de/specials/der-herr-der-ringe/\">Der Herr der Ringe</a>, <a href=\"https://www.golem.de/specials/lego/\">Lego</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216296&amp;page=1&amp;ts=1797002521\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-11T15:30:50+00:00",
-   "authors": [
-    {
-     "name": "Benjamin Gründken"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641be9fee",
-   "_first_seen": "2026-12-11T16:55:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641bebc9b": {
-   "title": "Jugendherbergen warnen nach Cyberangriff vor WhatsApp-Phishing",
-   "url": "https://www.heise.de/news/Jugendherbergen-warnen-nach-Cyberangriff-vor-WhatsApp-Phishing-11558144.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Jugendherbergen-warnen-nach-Cyberangriff-vor-WhatsApp-Phishing-11558144.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/3/2/3/csm_pressebild_diejugendherbergen_tarben-trarbach_mosel-lounge_2344fa6303-b738683d07c9302c.jpeg\" alt=\"Blick in einen Gastraum mit Tischen und gelben Sesseln, an der Wand ein großes Gemälde.\"></a></p><p>Nach einem Cyberangriff auf Jugendherbergen versuchen Betrüger, Gäste über WhatsApp zu täuschen. Der DJH-Hauptverband grenzt den Vorfall regional ein.</p>",
-   "date_published": "2026-12-11T15:30:03+00:00",
-   "authors": [
-    {
-     "name": "Alexander Preczek"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641bebc9b",
-   "_first_seen": "2026-12-11T16:55:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641bee911": {
-   "title": "Key cyber nominees clear Senate panel but face hurdles to confirmation",
-   "url": "https://therecord.media/key-cyber-nominees-clear-senate-panel",
-   "content_html": "The panel voted along party lines to send both Michael LoSapio, the pick to lead Cybersecurity and Infrastructure Security Agency (CISA), and Kirsten Davies, who was tapped to be the next National Cyber Director, to the full Senate.",
-   "date_published": "2026-12-11T15:28:45+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/png",
-     "url": "http://cms.therecord.media/uploads/losapio_november_2026_hearing_f0f07d7cff.png"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641bee911",
-   "_first_seen": "2026-12-11T16:55:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641bf126f": {
-   "title": "National Cyber Director, CISA nominees pass Senate committee",
-   "url": "https://cyberscoop.com/senate-homeland-security-approves-kirsten-davies-michael-losapio/",
-   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2305907317-1.jpg\" alt=\"GettyImages-2305907317-1.jpg\"></p><p>The House Homeland Security Committee approved the nominations of Kirsten Davies as national cyber director and Michael LoSapio as director of the Cybersecurity and Infrastructure Security Agency.</p> \n \n \n \n<p>Both votes broke down 7-5 along partisan lines during a rapid, minutes-long business meeting called by committee chair Rand Paul, R-Ky.</p> \n \n \n \n<p>Typically, business meetings to confirm Senate nominees will include a Senator introducing the nominee, highlighting their background and expertise and publicly urging colleagues to vote in favor.</p> \n \n \n \n<p>In this instance, both nominees made statements in their confirmation hearings casting doubts on the integrity of the 2020 election and denying that Jan. 6, 2021 represented an “attack” on the U.S. Capitol. Both positions have become standard for Senate nominees wary of upsetting President Donald Trump, but with Republicans suffering historic losses in the mid-term elections, some Democrats – and Republicans – have been drawing a line.</p> \n \n \n \n<p>LoSapio, who had already drawn skepticism from Democrats on the Hill due to his background working for Palantir, had two holds placed on his nomination following a combative confirmation hearing by retiring Sen. Thom Tillis, R-N.C. and Sen. Ron Wyden, D-Ore.</p> \n \n \n \n<p>Tillis <a href=\"https://thehill.com/homenews/senate/6233790-tillis-blocks-cisa-nominee/\">told The Hill</a> afterward that he wouldn’t tolerate ambiguity around the answers to those questions.</p> \n \n \n \n<p>“It’s binary,” he said. “The minute you pretend like it didn’t exist or you can’t even acknowledge it, I don’t have any time because it’s not a very thoughtful person.”</p> \n \n \n \n<p>In the Senate, a member may place a “hold” on certain nominees, often blocking them from receiving a full vote from the Senate completely or until they provide further requested information. Tillis’ comments suggest it will be difficult to change his mind.</p> \n \n \n \n<p>CyberScoop has reached out to Tillis’ office for any updates on his position.</p> \n \n \n \n<p>Davies’ nomination <a href=\"https://cyberscoop.com/kirsten-davies-jay-clayton-national-cyber-director/\">received</a> significantly more bipartisan support on the Hill, but she too provided <a href=\"https://cyberscoop.com/kirsten-davies-confirmation-hearing-stock-trades-cmmc-pause/\">similar answers</a> to Senators regarding the results of the 2020 election and Jan. 6.</p> \n \n \n \n<p>Both Davies’ and LoSapio’s nominations come at a time when the federal government and private sector are grappling with a surge of hacking activity tied to AI, as well as important policy discussions around threats to encryption, critical infrastructure, digital privacy and the technology supply chain.</p> \n \n \n \n<p>CISA has lacked a full-time director since Donald Trump took office in Jan. 2025. The Office of the National Cyber Director was without a confirmed director until Aug. 2025, when Sean Cairncross was confirmed. Cairncross lasted a little more than a year at his post.</p> \n<p>The post <a href=\"https://cyberscoop.com/senate-homeland-security-approves-kirsten-davies-michael-losapio/\">National Cyber Director, CISA nominees pass Senate committee</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
-   "date_published": "2026-12-11T15:27:34+00:00",
-   "authors": [
-    {
-     "name": "djohnson"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641bf126f",
    "_first_seen": "2026-12-11T16:55:44+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e7641c17a7b": {
@@ -9272,6 +9149,101 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764682b140",
    "_first_seen": "2026-12-16T15:20:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76469d7956": {
+   "title": "Gimlet Labs serves up Nvidia GPUs on Cerebras' dinner-plate-sized chips for super-fast inference",
+   "url": "https://www.theregister.com/systems/2026/12/16/gimlet-labs-serves-up-nvidia-gpus-on-cerebras-dinner-plate-sized-chips-for-super-fast-inference/5316845",
+   "content_html": "Gimlet Labs unveiled a new inference offering this week capable of serving Meta's 816-billion parameter Muse Spark Open, an open weight model, at over 1,600 tokens per second by combining Nvidia GPU racks with Cerebras' dinner plate-sized AI accelerators. The offering, which is now live on Gimlet Cloud, works by breaking model serving down into two parts, a process called disaggregated inference. Compute-heavy prompt processing, also known as prefill, runs on Nvidia NVL72 racks, while token-generation, aka decode, is offloaded to Cerebras' CS-3 systems. With the advent of AI agents and code assistants, ultra-low-latency inference and long-context reasoning have fueled demand for these kinds of disaggregated compute architectures and offered many chip startups a second chance to make their mark. Higher interactivity means less waiting on multi-step agentic workflows and is therefore worth a premium — or that's the idea anyway. Gimlet co-founder Natalie Serrino compares the shift to the move from dial-up internet to broadband. \"It's unlocking experiences that are literally not possible today.\" Inference is predominantly a memory bandwidth-bound workload, which means the faster your memory, the faster you can churn out tokens. Cerebras does not lack for memory bandwidth. Each of its third-gen wafer-scale engines (WSE-3) boast 21.6 PB/s — and no that's not a typo — of SRAM bandwidth, making its memory 1,000x faster than Nvidia's newly minted Rubin GPUs. The result is an inference platform that achieves substantially higher interactivity (tok/s) per user, without sacrificing throughput. Ultra-low-latency inference isn't new. Cerebras, SambaNova, and Grok were at the forefront of the category at one point. However, compute, interconnect, and software limitations meant these services were often compromised by small context windows or small batch sizes. If any of this sounds familiar, that might be because Nvidia spent the first half of the year touting its own Groq-3-powered LPX racks which work on a similar principle. What sets Cerebras apart is its higher SRAM content, which means customers don't need nearly as much hardware. With just 500 MB of SRAM per chip, Nvidia needs at least 816 LPUs to serve Muse Spark Open (1,632 at native 8-bit precision). Cerebras, by comparison, needs around 10 CS-3 systems. Mix and match To tie the chips together, Gimlet has developed a custom inference platform for disaggregating workloads across different chips. The company is no stranger to combining chips from different vendors. As such, its platform not only supports hardware from various providers, but different kinds of disaggregation. \"There's all sorts of different ways to mix and match hardware to really leverage the strengths of the different types of hardware, and that's what we specialize in,\" Gimlet co-founder and hardware platforms chief Omid Azizi told El Reg in an exclusive interview. Getting the two vastly different systems to work together isn't just a matter of software, he said. \"When you're doing a disaggregated service, you start from the datacenter.\" The systems must be colocated in the same datacenter, networked, and then plumbed. While Cerebras' CS-3s and Nvidia's GB300s are both liquid cooled, they have different cooling requirements, Azizi explained. Alongside Cerebras' CS-3 accelerators, Gimlet will also be among the first to get its hands on the chip designer's next-gen CS-4 platform when it arrives in the new year. Announced in August, CS-4 promises a major uplift in performance. Instead of a single wafer-scale accelerator per box, each CS-4 rack system will pack three of its WSE-3Ts, each of which boast twice the bandwidth, compute, and I/O of its predecessor. This should translate into sizable performance gains and a much more compact footprint for deployments. For Cerebras, disaggregated compute is an opportunity to expand its offering beyond its own managed inference offerings. \"We have the Cerebras cloud ... but we're also partnering with clouds like Gimlet in order to distribute our inference platform more broadly,\" Cerebras SVP of product Angela Yeung said. \"It's a huge opportunity for inference infrastructure ... Right now, the whole world is constrained by megawatts,\" she argues. \"We think this is an extremely profitable solution for any neocloud or any customer that's constrained on megawatts because you can deliver more high-value fast tokens in the same megawatt footprint.\" Perhaps this is why Nvidia has been so open to the prospect of bringing third-party accelerators into the mix. Most of these partnerships have been announced alongside plans to integrate Nvidia's NVLink-Fusion interconnect tech into their platform. If you're curious how this model really works, we explored this IP offering in more detail earlier this year. To date, Nvidia has announced partnerships with MediaTek, Marvell, Qualcomm, Arm, Fujitsu, d-Matrx, and Amazon Web Services, enabling them to design and build chips and systems that slot directly into its open MGX rack infrastructure and NVSwitch interconnect fabrics. Cerebras could soon be among them. At Nvidia's GTC conference in Washington DC last month, the two companies announced they were working together to disaggregate inference across GPUs and Cerebras CS-3s using the same Dynamo framework Nvidia uses for its rack systems. The move isn't all that surprising, considering that Cerebras has announced similar partnerships with AWS and AMD to this end, although with the introduction of Amazon's Trainium-3SR accelerators it's not clear how closely tied Cerebras will remain to the cloud giant. Gimlet's disaggregated inference offering, meanwhile, is available in private preview with general availability slated for Q1. ®",
+   "date_published": "2026-12-16T16:04:35+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=233161&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76469d7956",
+   "_first_seen": "2026-12-16T16:05:02+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76469ea2ff": {
+   "title": "Die Jagd nach Gollum: Trailer des Herr-der-Ringe-Films zeigt neuen Schauspieler für Aragorn",
+   "url": "https://www.golem.de/news/die-jagd-nach-gollum-trailer-des-herr-der-ringe-films-zeigt-neuen-schauspieler-fuer-aragorn-2612-216470.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216470-614474-614472_rc.jpg\" width=\"416\" height=\"234\" alt=\"216470-614474-614472_rc.jpg\">Zwar wird Aragorn in Die Jagd nach Gollum neu besetzt, es kehren aber Gandalf, Frodo und Smeagol mit ihren bekannten Gesichtern zurück. (<a href=\"https://www.golem.de/specials/der-herr-der-ringe/\">Der Herr der Ringe</a>, <a href=\"https://www.golem.de/specials/unterhaltung-und-hobby/\">Unterhaltung &amp; Hobby</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216470&amp;page=1&amp;ts=1797436142\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-16T15:57:10+00:00",
+   "authors": [
+    {
+     "name": "Oliver Nickel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76469ea2ff",
+   "_first_seen": "2026-12-16T16:05:02+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646981970": {
+   "title": "Anzeige: Multifunktionsdrucker von Canon für nur 37,81 Euro bei Amazon",
+   "url": "https://www.golem.de/news/anzeige-multifunktionsdrucker-von-canon-fuer-nur-37-81-euro-bei-amazon-2612-216468.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216468-614469-614467_rc.jpg\" width=\"416\" height=\"234\" alt=\"216468-614469-614467_rc.jpg\">Der Multifunktionsdrucker Canon Pixma TS4150I mit WLAN, Apple Airprint und automatischem Duplexdruck ist bei Amazon reduziert. (<a href=\"https://www.golem.de/specials/drucker/\">Drucker</a>, <a href=\"https://www.golem.de/specials/canon/\">Canon</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216468&amp;page=1&amp;ts=1797435781\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-16T15:47:35+00:00",
+   "authors": [
+    {
+     "name": "Antje Lüth"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646981970",
+   "_first_seen": "2026-12-16T16:05:02+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76469994fb": {
+   "title": "Sachsen-Anhalt: AfD und BSW beschließen Kündigungsvorhaben der Medienstaatverträge",
+   "url": "https://www.golem.de/news/sachsen-anhalt-afd-und-bsw-beschliessen-kuendigungsvorhaben-der-medienstaatvertraege-2612-216467.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216467-614461-614459_rc.jpg\" width=\"416\" height=\"234\" alt=\"216467-614461-614459_rc.jpg\">Ein deutlich kleinerer \"Grundfunk\" statt ARD, ZDF und Deutschlandradio: Die Kritik an den Umbauplänen der AfD in Sachsen-Anhalt ist groß. (<a href=\"https://www.golem.de/specials/fernsehen/\">Fernsehen</a>, <a href=\"https://www.golem.de/specials/politik-recht/\">Politik</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216467&amp;page=1&amp;ts=1797435182\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-16T15:37:57+00:00",
+   "authors": [
+    {
+     "name": "Tobias Költzsch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76469994fb",
+   "_first_seen": "2026-12-16T16:05:02+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76469a4e9b": {
+   "title": "EU and UK issue fresh cyber sanctions",
+   "url": "https://databreaches.net/2026/12/16/eu-and-uk-issue-fresh-cyber-sanctions/",
+   "content_html": "Catalin Cimpanu reports: The EU and the UK on Monday both imposed separate sanctions on Iranian and Russian hackers, respectively, for cyberattacks that resulted in pretty serious consequences this year. The UK sanctioned FSB Center 16, a notorious cyberintelligence arm of the Russian Federal Security Service. UK officials said FSB cyber units hacked “a target...",
+   "date_published": "2026-12-16T15:33:24+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76469a4e9b",
+   "_first_seen": "2026-12-16T16:05:02+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76469ae36c": {
+   "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/16/vmware.jpg\" alt=\"vmware.jpg\"></p>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
+   "date_published": "2026-12-16T15:29:43+00:00",
+   "authors": [
+    {
+     "name": "Bill Toulas"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76469ae36c",
+   "_first_seen": "2026-12-16T16:05:02+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76469aeba9": {
+   "title": "USA: Bundesstaaten klagen gegen KI-Schwergewichte",
+   "url": "https://www.spiegel.de/netzwelt/usa-bundesstaaten-klagen-gegen-ki-schwergewichte-a-67067265-4a6f-4580-9251-0b240e472ac2#ref=rss",
+   "content_html": "Sie richten sich gegen OpenAI, Anthropic, Google, Meta oder SpaceX: Mehrere US-Bundesstaaten wollen große KI-Labore in die Schranken weisen. Der Vorwurf: Die Firmen spielten »russisches Roulette« mit Menschenleben.",
+   "date_published": "2026-12-16T15:29:32+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/8ae7b3f3-d01f-49a7-9972-2376ef62c5cb_w520_r2.08_fpx53.31_fpy49.99.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76469aeba9",
+   "_first_seen": "2026-12-16T16:05:02+00:00"
   }
  }
 }
