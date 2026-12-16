@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-16T07:44:54+00:00",
+ "updated": "2026-12-16T08:39:15+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-15T13:40:12+00:00",
-  "newest": "2026-12-16T07:26:35+00:00",
-  "new_items": 7
+  "oldest": "2026-12-15T14:16:47+00:00",
+  "newest": "2026-12-16T08:36:45+00:00",
+  "new_items": 15
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e76418b8dac": {
@@ -40,354 +40,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764175b262",
-   "_first_seen": "2026-12-11T09:02:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764176510c": {
-   "title": "Sicherheitslücken in FortiManager, IIS, PAN-OS und TeamCity attackiert",
-   "url": "https://www.heise.de/news/Sicherheitsluecken-in-FortiManager-IIS-PAN-OS-und-TeamCity-attackiert-11557204.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Sicherheitsluecken-in-FortiManager-IIS-PAN-OS-und-TeamCity-attackiert-11557204.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/8/4/8/2025-05-16-0101-Exploit-609a788880017130.jpeg\" alt=\"Das Wort EXPLOIT in roten Buchstaben inmitten von weißem Binärcode auf dunklem Hintergrund\"></a></p><p>Die US-Behörde CISA warnt vor Angriffen im Netz auf FortiManager, IIS, PAN-OS und TeamCity. Einige davon sind bereits bekannt.</p>",
-   "date_published": "2026-12-11T08:38:39+00:00",
-   "authors": [
-    {
-     "name": "Dirk Knop"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764176510c",
-   "_first_seen": "2026-12-11T09:02:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641765800": {
-   "title": "Softwareverteilung: Platform One des US-Militärs nur noch eingeschränkt zugänglich",
-   "url": "https://www.golem.de/news/softwareverteilung-platform-one-des-us-militaers-nur-noch-eingeschraenkt-zugaenglich-2612-216268.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216268-613517-613515_rc.jpg\" width=\"416\" height=\"234\" alt=\"216268-613517-613515_rc.jpg\">Die US-Luftwaffe limitiert den Zugriff auf ihre Plattform zur Softwareverteilung. Ein möglicher Grund: der Fund chinesischer Programmzeilen. (<a href=\"https://www.golem.de/specials/militaer/\">Militär</a>, <a href=\"https://www.golem.de/specials/politik-recht/\">Politik</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216268&amp;page=1&amp;ts=1796978042\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-11T08:38:23+00:00",
-   "authors": [
-    {
-     "name": "Przemyslaw Szymanski"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641765800",
-   "_first_seen": "2026-12-11T09:02:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764176d576": {
-   "title": "At ‘Stupid Idiot University,’ an academic turned a mouse upside down and then complained",
-   "url": "https://www.theregister.com/personal-tech/2026/12/11/at-stupid-idiot-university-an-academic-turned-a-mouse-upside-down-and-then-complained/5315786",
-   "content_html": "As we approach the back end of the year, The Register continues to front up each Friday with a new instalment of On Call – the reader-contributed column that shares your tech support stories. This week, meet a reader we’ll Regomize as \"Hector\" who told us he once worked at \"Stupid Idiot University.\" That sobriquet was not, of course, the institution’s name. Hector thinks the school earned it because it conducted a cost-cutting exercise that saw him become the sole survivor of a five-person tier three tech support team. \"It was always insanely busy,\" he told On Call, \"and academics have their own special brand of insanity when it comes to IT and IT problems.\" That’s the second reason he thinks the university earned its name. Not helping matters was the University’s population of remote users, one of whom called Hector to complain about issues with a word processor. Half an hour of telephonic triage didn’t produce useful information that gave Hector a clue about the nature of the situation, until the user chastised him for not knowing right from left. Hector dug into the matter and learned the user was using the right mouse button, which didn’t produce the contextual menu she expected to see. This user was not the sort of person who would tweak mouse settings to reverse the functions of a rodent’s twin buttons. Hector therefore asked which way did the user’s cursor move on screen when she moved the moved the mouse to the left. \"To the right, of course,\" came the derisive response. Hector made further inquiries and learned that the user’s mouse cord ran over the front edge of their desk and then into a PC whose backplane and array of ports faced towards the user. The user also complained that the PC’s CD-ROM drive was very inconveniently placed: It opened to the rear of the desk and was only accessible if one crawled under the furniture. These were clear symptoms of the PC having been installed backwards, and the user having the mouse oriented in the wrong direction. Hector spent the next few minutes explaining this to the user, and asking them to rotate the mouse 180 degrees – a strangely difficult thing to communicate. It turns out that the user did have a problem with their word processor, too. Hector fixed that by changing a single setting. Have your users turned tech the wrong way around, or flipped it when it should have flopped? Reverse whatever you’re doing now and click here to send your story to On Call! We could use some more stories as we head into the silly season. ® Have you x or y? If so, let us document your story by clicking here to send On Call an email so we can consider your story for a future column. ®",
-   "date_published": "2026-12-11T08:34:34+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5315791&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764176d576",
-   "_first_seen": "2026-12-11T09:02:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764177802b": {
-   "title": "Hyundai Nexo: Wasserstoffauto fährt fast 1.470 Kilometer ohne Tankstopp",
-   "url": "https://www.golem.de/news/hyundai-nexo-wasserstoffauto-faehrt-fast-1-470-kilometer-ohne-tankstopp-2612-216266.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216266-613513-613511_rc.jpg\" width=\"416\" height=\"234\" alt=\"216266-613513-613511_rc.jpg\">Ein Hyundai Nexo hat in Japan einen Guinness-Rekord aufgestellt. Toyotas Mirai liegt damit mehr als 100 Kilometer zurück. (<a href=\"https://www.golem.de/specials/brennstoffzellenauto/\">Brennstoffzellenauto</a>, <a href=\"https://www.golem.de/specials/brennstoffzelle/\">Brennstoffzelle</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216266&amp;page=1&amp;ts=1796977501\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-11T08:29:07+00:00",
-   "authors": [
-    {
-     "name": "Nils Matthiesen"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764177802b",
-   "_first_seen": "2026-12-11T09:02:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764177e622": {
-   "title": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
-   "url": "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2024/04/FBI-Surveillance.jpg\" alt=\"FBI-Surveillance.jpg\"></p><p>The information of White House personnel, federal judges and congressional staff was compromised.</p> \n<p>The post <a href=\"https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/\">Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-11T08:25:51+00:00",
-   "authors": [
-    {
-     "name": "Associated Press"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764177e622",
-   "_first_seen": "2026-12-11T09:02:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764177f6d8": {
-   "title": "Microsoft confirms Windows Hello issues after December updates",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/11/Windows_Hello-error.jpg\" alt=\"Windows_Hello-error.jpg\"></p>Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]",
-   "date_published": "2026-12-11T08:25:21+00:00",
-   "authors": [
-    {
-     "name": "Sergiu Gatlan"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764177f6d8",
-   "_first_seen": "2026-12-11T09:02:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764170c5e7": {
-   "title": "Neben NemesIIS: Weitere aktiv ausgenutzte IIS-Lücke gefährdet Windows-Server",
-   "url": "https://www.golem.de/news/neben-nemesiis-weitere-aktiv-ausgenutzte-iis-luecke-gefaehrdet-windows-server-2612-216265.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216265-613508-613506_rc.jpg\" width=\"416\" height=\"234\" alt=\"216265-613508-613506_rc.jpg\"> Microsoft warnt vor einer weiteren Lücke im IIS-Webserver, mit der sich Schadcode einschleusen lässt. Ein Notfallupdate soll es richten. (<a href=\"https://www.golem.de/specials/sicherheitsluecke/\">Sicherheitslücke</a>, <a href=\"https://www.golem.de/specials/microsoft/\">Microsoft</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216265&amp;page=1&amp;ts=1796976602\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-11T08:18:35+00:00",
-   "authors": [
-    {
-     "name": "Marc Stöckel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764170c5e7",
-   "_first_seen": "2026-12-11T09:02:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764171144f": {
-   "title": "„Fallout“: Erster Teaser für Staffel 3 zeigt Kampfkoloss Liberty Prime",
-   "url": "https://www.heise.de/news/Fallout-Erster-Teaser-fuer-Staffel-3-zeigt-Kampfkoloss-Liberty-Prime-11557226.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Fallout-Erster-Teaser-fuer-Staffel-3-zeigt-Kampfkoloss-Liberty-Prime-11557226.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/8/5/9/fallout-s3-hero-f6db37d0e224ae52.jpeg\" alt=\"Lucy MacLean im blau-gelben Vault-Anzug in Amazons Fallout-Serie. Im Hintergrund stehen mehrere gerüstete Gestalten.\"></a></p><p>Amazon zeigt erste Szenen aus der dritten „Fallout“-Staffel und bringt einen der bekanntesten Kampfroboter der Spielereihe auf den Bildschirm.</p>",
-   "date_published": "2026-12-11T08:16:11+00:00",
-   "authors": [
-    {
-     "name": "Josef Erl"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764171144f",
-   "_first_seen": "2026-12-11T09:02:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764171143f": {
-   "title": "heise+ | Erdwärme oder Luftwärme: Welche Wärmepumpe langfristig günstiger ist",
-   "url": "https://www.heise.de/hintergrund/Erdwaerme-oder-Luftwaerme-Welche-Waermepumpe-langfristig-guenstiger-ist-11547567.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Erdwaerme-oder-Luftwaerme-Welche-Waermepumpe-langfristig-guenstiger-ist-11547567.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/9/5/0/PXL_20260126_085310165.MP-9ba8e91b060467a7.jpeg\" alt=\"Bohrfahrzeug für Geothermie\"></a></p><p>Erdwärme ist für Wärmepumpen die elegantere Lösung, Luftwärme die günstigere. Es gibt aber Randszenarien, in denen Erdwärme langfristig günstiger sein kann.</p>",
-   "date_published": "2026-12-11T08:16:11+00:00",
-   "authors": [
-    {
-     "name": "Clemens Gleich"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764171143f",
-   "_first_seen": "2026-12-11T09:02:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641711435": {
-   "title": "i-Kfz-App: Digitaler Führerschein kommt am 16. Dezember",
-   "url": "https://www.heise.de/news/i-Kfz-App-Digitaler-Fuehrerschein-kommt-am-16-Dezember-11557090.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/i-Kfz-App-Digitaler-Fuehrerschein-kommt-am-16-Dezember-11557090.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/7/9/1/fuehrerschein-fcd2e7a810a22797-44304ab6a88c6ac4-551fc061e621b047.jpeg\" alt=\"Person hält Führerschein und Personalausweis in den Händen\"></a></p><p>Der Führerschein auf dem Smartphone in der i-Kfz-App soll künftig als Nachweis einer Fahrerlaubnis genügen. Der Termin steht für die Verfügbarkeit fest.</p>",
-   "date_published": "2026-12-11T08:16:11+00:00",
-   "authors": [
-    {
-     "name": "Andreas Floemer"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641711435",
-   "_first_seen": "2026-12-11T09:02:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764171142b": {
-   "title": "Nach Jahren der Unsicherheit: 2K enthüllt gleich zwei „BioShock“-Spiele",
-   "url": "https://www.heise.de/news/Bioshock-kehrt-gleich-doppelt-zurueck-Remake-und-Teil-4-starten-ab-2028-11557062.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Bioshock-kehrt-gleich-doppelt-zurueck-Remake-und-Teil-4-starten-ab-2028-11557062.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/7/7/7/Bioshock_Remake_und_Bioshock_4-HEADER-463744d8e1c17b9f.jpeg\" alt=\"Ein Big Daddy mit rot leuchtendem Taucherhelm und mächtigem Bohrer stürmt durch die Unterwasserstadt Rapture im BioShock-Remake.\"></a></p><p>Nach Jahren der Unsicherheit kündigt 2K den vierten Teil der „Bioshock“-Reihe neu an – vorher kommt jedoch ein Remake des Originals.</p>",
-   "date_published": "2026-12-11T08:16:11+00:00",
-   "authors": [
-    {
-     "name": "Josef Erl"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764171142b",
-   "_first_seen": "2026-12-11T09:02:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641711426": {
-   "title": "Jetzt anwenden: Weitere IIS-Lücke mit ungeplantem Windows-Update",
-   "url": "https://www.heise.de/news/Admin-Sonderschichten-Weitere-IIS-Luecke-mit-ungeplantem-Windows-Update-11557012.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Admin-Sonderschichten-Weitere-IIS-Luecke-mit-ungeplantem-Windows-Update-11557012.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/7/5/2/Windows-Probleme-73cb58731cec7d10.png\" alt=\"Ein Warnsymbol vor grünem Codehintergrund und einem verzerrtem Windows-Logo\"></a></p><p>Microsoft verteilt ein ungeplantes Update zum Stopfen einer weiteren attackierten IIS-Codeschmuggel-Lücke. </p>",
-   "date_published": "2026-12-11T08:16:11+00:00",
-   "authors": [
-    {
-     "name": "Dirk Knop"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641711426",
-   "_first_seen": "2026-12-11T09:02:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764171141e": {
-   "title": "Mercedes: Vorstand verzichtet auf Teile des Jahresbonus",
-   "url": "https://www.heise.de/news/Mercedes-Vorstand-verzichten-auf-Teile-des-Jahresbonus-11557008.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Mercedes-Vorstand-verzichten-auf-Teile-des-Jahresbonus-11557008.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/7/5/0/Stern-72e5209d8646f262.jpeg\" alt=\"Mercedes-Stern\"></a></p><p>Auch die Konzernspitze bei Mercedes trägt zur Senkung der Arbeitskosten etwas bei: Der Vorstand wird kleiner und verzichtet auf einen Teil des Bonus.</p>",
-   "date_published": "2026-12-11T08:16:11+00:00",
-   "authors": [
-    {
-     "name": "dpa"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764171141e",
-   "_first_seen": "2026-12-11T09:02:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764171f4f8": {
-   "title": "Anzeige: GIGABYTE AERO X16: Mit AMD Ryzen Prozessor und KI-Power produktiver arbeiten",
-   "url": "https://www.golem.de/news/anzeige-gigabyte-aero-x16-mit-amd-ryzen-prozessor-und-ki-power-produktiver-arbeiten-2612-216229.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216229-613324-613322_rc.jpg\" width=\"416\" height=\"234\" alt=\"216229-613324-613322_rc.jpg\">Ob lokale KI-Anwendungen, komplexe Multitasking-Aufgaben oder anspruchsvolle Content-Erstellung: Das schlanke 16-Zoll-Notebook von GIGABYTE vereint hohe Rechenleistung mit moderner KI-Beschleunigung und guter Mobilität. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>, <a href=\"https://www.golem.de/specials/gigabyte-technology/\">Gigabyte</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216229&amp;page=1&amp;ts=1796976004\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-11T08:09:08+00:00",
-   "authors": [
-    {
-     "name": "Gigabyte"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764171f4f8",
-   "_first_seen": "2026-12-11T09:02:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764171f4ec": {
-   "title": "CD Projekt Red: Was macht denn Lady Gaga in The Witcher 4?",
-   "url": "https://www.golem.de/news/cd-projekt-red-was-macht-denn-lady-gaga-in-the-witcher-4-2612-216264.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216264-613504-613502_rc.jpg\" width=\"416\" height=\"234\" alt=\"216264-613504-613502_rc.jpg\">Neben dem Popstar treten Schauspieler aus Harry Potter und Vikings in The Witcher 4 auf. (<a href=\"https://www.golem.de/specials/the-witcher-4/\">The Witcher 4</a>, <a href=\"https://www.golem.de/specials/rollenspiel/\">Rollenspiel</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216264&amp;page=1&amp;ts=1796976002\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-11T08:09:08+00:00",
-   "authors": [
-    {
-     "name": "Peter Steinlechner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764171f4ec",
-   "_first_seen": "2026-12-11T09:02:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641732b9d": {
-   "title": "Inoffizielle PC-Version: Mod bringt iOS 27 auf das Handy in GTA 6",
-   "url": "https://www.golem.de/news/inoffizielle-pc-version-mod-bringt-ios-27-auf-das-handy-in-gta-6-2612-216263.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216263-613500-613498_rc.jpg\" width=\"416\" height=\"234\" alt=\"216263-613500-613498_rc.jpg\">Ein Video zeigt das Spielhandy der inoffiziellen PC-Version von GTA 6 mit iOS 27. Sogar Youtube läuft darauf. (<a href=\"https://www.golem.de/specials/games/\">Spiele</a>, <a href=\"https://www.golem.de/specials/take2/\">Take-Two</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216263&amp;page=1&amp;ts=1796975461\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-11T07:59:00+00:00",
-   "authors": [
-    {
-     "name": "Nils Matthiesen"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641732b9d",
-   "_first_seen": "2026-12-11T09:02:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76417c2deb": {
-   "title": "Audible: Amazon streicht Browser-Downloads für gekaufte Hörbücher",
-   "url": "https://www.golem.de/news/audible-amazon-streicht-browser-downloads-fuer-gekaufte-hoerbuecher-2612-216262.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216262-613496-613494_rc.jpg\" width=\"416\" height=\"234\" alt=\"216262-613496-613494_rc.jpg\">Die Folgen sind besonders deutlich, wenn Audible-Hörbücher unter Linux oder bestimmten Macs genutzt werden. Bei Kindle-E-Books ging Amazon ähnlich vor. (<a href=\"https://www.golem.de/specials/audible/\">Audible</a>, <a href=\"https://www.golem.de/specials/urheberrecht/\">Urheberrecht</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216262&amp;page=1&amp;ts=1796974921\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-11T07:49:45+00:00",
-   "authors": [
-    {
-     "name": "Ingo Pakalski"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76417c2deb",
-   "_first_seen": "2026-12-11T09:02:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76417c455e": {
-   "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
-   "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
-   "content_html": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yesterday. \n \nSome functions of the spyware, including message theft, were designed to survive restarts and iOS updates. The lab has not attributed the attacks to any customer of the",
-   "date_published": "2026-12-11T07:48:56+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi4dhElWlsI8S-oV7PwEsybVU0COLdQ0gVBDy8oyWXQXtCBpGhybSqIg6RAOv5GgPz7ReCaUceyYkFrZFT5jiVvLN53nRiMmCBrVT2c0HgCB6XXdsXC5kAAE4wvB6Dn7zpEFoRbTs_A1OC-DDo-SezT3oKy9L0cG2UZxMYtXcZ8ncQQykc5mtOnXe5Qurc/s1600/iphone-spyware.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76417c455e",
-   "_first_seen": "2026-12-11T09:02:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76417c455a": {
-   "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
-   "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
-   "content_html": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. \n \n\"As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure development lifecycle by integrating advanced, AI-assisted code analysis to proactively identify and remediate potential",
-   "date_published": "2026-12-11T07:48:56+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh4opYCdqfXjieQEtLjsJBpvC2K29VypU6cZeFkbUh_vJ5cqsabKXmFOYcDcCaXsr35RkjsOCGNQkgqOiV0OvymK2J3BQamoIQPD8wvcGMjLmzNrJfj1qdztMH9gV_orHfkmd8L6LmnX-qZ2gJdn6zNOGCCmICfsAXEsq2o4JVr3EW-Yi37TwoeqgUNPYYR/s1600/citrix-flaws.png"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76417c455a",
-   "_first_seen": "2026-12-11T09:02:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76417c454a": {
-   "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
-   "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
-   "content_html": "Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week. \n \nThe kit, which the company calls WalletLink, runs inside the browser on a victim's Windows computer and changes the recipient, and sometimes the amount, of a transfer the victim makes themselves. \n \nIt is also",
-   "date_published": "2026-12-11T07:48:56+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhSzhaUXamuop4VSvpjcJN-4IbI5sTB7pqOWvWzvAYfxzQRxrpc3l1_FQf2mYN12-nJjepSHYMrglo4XHbmljpw96v9qxueSeZWBSAuXpguWcrZPUi302TrlirYPuf6w8tEfdNkyVSu83Z7dHUSIu5-pLJ9prEoCsnZ_Ce-kW-J83iyahyjF0qcKWndMLE/s1600/chrome-banking.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76417c454a",
-   "_first_seen": "2026-12-11T09:02:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76417c9a15": {
-   "title": "i-Kfz-App:: Digitaler Führerschein kommt am 16. Dezember",
-   "url": "https://www.heise.de/news/i-Kfz-App-Digitaler-Fuehrerschein-kommt-am-16-Dezember-11557090.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/i-Kfz-App-Digitaler-Fuehrerschein-kommt-am-16-Dezember-11557090.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/7/9/1/fuehrerschein-fcd2e7a810a22797-44304ab6a88c6ac4-551fc061e621b047.jpeg\" alt=\"Person hält Führerschein und Personalausweis in den Händen\"></a></p><p>Der Führerschein auf dem Smartphone in der i-Kfz-App soll künftig als Nachweis einer Fahrerlaubnis genügen. Der Termin steht für die Verfügbarkeit fest.</p>",
-   "date_published": "2026-12-11T07:45:54+00:00",
-   "authors": [
-    {
-     "name": "Andreas Floemer"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76417c9a15",
-   "_first_seen": "2026-12-11T09:02:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76417c9a14": {
-   "title": "Claude Duet startet in 153 Ländern, Europa muss noch warten",
-   "url": "https://www.heise.de/news/Claude-Duet-startet-in-153-Laendern-Europa-muss-noch-warten-11557094.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Claude-Duet-startet-in-153-Laendern-Europa-muss-noch-warten-11557094.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/7/9/3/shutterstock_2745004941-4c811e6f10025700.jpeg\" alt=\"Ein Smartphone-Bildschirm zeigt App-Symbole für Künstliche Intelligenz, darunter Claude AI.\"></a></p><p>Anthropics persönlicher KI-Agent Claude Duet verlässt die Testphase und erscheint regulär in 153 Ländern. Europa soll als Nächstes folgen.</p>",
-   "date_published": "2026-12-11T07:45:54+00:00",
-   "authors": [
-    {
-     "name": "Tomislav  Bezmalinović"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76417c9a14",
-   "_first_seen": "2026-12-11T09:02:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76417c9a13": {
-   "title": "„The Lord of the Rings: Legolas“: „Tomb Raider“-Studio macht Elben zum Helden",
-   "url": "https://www.heise.de/news/The-Lord-of-the-Rings-Legolas-Tomb-Raider-Studio-macht-Elben-zum-Helden-11557098.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/The-Lord-of-the-Rings-Legolas-Tomb-Raider-Studio-macht-Elben-zum-Helden-11557098.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/7/9/5/e717add0-0ef1-4100-b808-232544205c99-572340a1a5858cf0.jpeg\" alt=\"Eine kämpfende Person greift einen Drachen mit einem Schwert an.\"></a></p><p>Crystal Dynamics arbeitet an einem „Herr der Ringe“-Spiel: „The Lord of the Rings: Legolas“ erzählt die Vorgeschichte des Elben-Bogenschützen.</p>",
-   "date_published": "2026-12-11T07:45:54+00:00",
-   "authors": [
-    {
-     "name": "Daniel Herbig"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76417c9a13",
-   "_first_seen": "2026-12-11T09:02:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76417c9a10": {
-   "title": "„Bioshock“ kehrt gleich doppelt zurück: Remake und Teil 4 starten ab 2028",
-   "url": "https://www.heise.de/news/Bioshock-kehrt-gleich-doppelt-zurueck-Remake-und-Teil-4-starten-ab-2028-11557062.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Bioshock-kehrt-gleich-doppelt-zurueck-Remake-und-Teil-4-starten-ab-2028-11557062.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/7/7/7/Bioshock_Remake_und_Bioshock_4-HEADER-463744d8e1c17b9f.jpeg\" alt=\"Ein Big Daddy mit rot leuchtendem Taucherhelm und mächtigem Bohrer stürmt durch die Unterwasserstadt Rapture im BioShock-Remake.\"></a></p><p>Nach Jahren der Unsicherheit kündigt 2K den vierten Teil der „Bioshock“-Reihe neu an – vorher kommt jedoch ein Remake des Originals.</p>",
-   "date_published": "2026-12-11T07:45:54+00:00",
-   "authors": [
-    {
-     "name": "Josef Erl"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76417c9a10",
-   "_first_seen": "2026-12-11T09:02:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76417c9a0f": {
-   "title": "Admin-Sonderschichten: Weitere IIS-Lücke mit ungeplantem Windows-Update",
-   "url": "https://www.heise.de/news/Admin-Sonderschichten-Weitere-IIS-Luecke-mit-ungeplantem-Windows-Update-11557012.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Admin-Sonderschichten-Weitere-IIS-Luecke-mit-ungeplantem-Windows-Update-11557012.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/7/5/2/Windows-Probleme-73cb58731cec7d10.png\" alt=\"Ein Warnsymbol vor grünem Codehintergrund und einem verzerrtem Windows-Logo\"></a></p><p>Microsoft verteilt ein ungeplantes Update zum Stopfen einer weiteren attackierten IIS-Codeschmuggel-Lücke. </p>",
-   "date_published": "2026-12-11T07:45:54+00:00",
-   "authors": [
-    {
-     "name": "Dirk Knop"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76417c9a0f",
    "_first_seen": "2026-12-11T09:02:07+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e7641860c8e": {
@@ -9186,6 +8838,210 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76464011b0",
    "_first_seen": "2026-12-16T07:44:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76465cf1d3": {
+   "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/16/VMware.jpg\" alt=\"VMware.jpg\"></p>Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
+   "date_published": "2026-12-16T08:36:45+00:00",
+   "authors": [
+    {
+     "name": "Sergiu Gatlan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76465cf1d3",
+   "_first_seen": "2026-12-16T08:39:15+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76465d5c52": {
+   "title": "Security through obscurity is over: All software must now be open source",
+   "url": "https://www.theregister.com/security/2026/12/16/security-through-obscurity-is-over-all-software-must-now-be-open-source/5316906",
+   "content_html": "People don't like change, which means organisations – made up of people – don't like change squared. We'll keep plugging along at something long past its use-by date, because that's the way it's always been done, until it fails catastrophically. This looks to be where we find ourselves in 2026, after Mythos found more software flaws than anyone can handle and Artex made it easy to target them. We've tried to scale our defenses but it hasn't worked. Doing better and trying harder only take you so far. Beyond that point comes a top-down rethink of security. Start with the soft underbelly: closed-source software. Relying on vendors to stay ahead of every possible combination of exploits has turned out to be asking for trouble. By the time the vendor gets a patch out, it's already being exploited. Since the vendor is the only one with the source, they're the only one who can patch it. I know this may sound like crazy talk, but what if we abandon closed-source software altogether? That won't mean Microsoft or Oracle suddenly going bust; every large enterprise will still need someone to call, and, in the worst circumstances, someone to sue. They'll pay for that at the same rates they do today, but what they buy will change from a sealed box full of potential security threats to a partnership in stability and security, built on a foundation of openness. Call me a Pollyanna, but I reckon those closed-source vendors don't have long before they find themselves forced into opening their source code – not by their customers, but by those customers' cyber-insurers. Given the enormous payouts insurers face, they'll be looking for every way they can minimize their exposure. Open source gives them some cover. Open source is no panacea, nor does it guarantee software security. What it does is allow many more eyeballs to scrutinize software. Until this year that was of limited value, all those eyeballs being fully occupied on their own projects. With the takeoff of coding agents, there are a lot more eyeballs to spare. Open source gets a benefit from this that closed source can't match. The vendor could run its own agents over its closed-source, but with open source the customer – and the customer's downstream customer and upstream vendors – can do so as well. Everyone gets a look in and a chance to form their own opinion on the safety of any deployment. Everyone also gets the chance to recommend specific changes to improve safety. This is an 'all hands on deck' approach, as a counterpoint to the winner-takes-all of closed-source. Closed-source vendors could cut another kind of deal with cyber-insurers: they could agree to assume all liability for any security risks associated with their software. That's the price of remaining closed, and even the largest of those firms would be hard-pressed to pay it. This radical openness will reach deep into the enterprise. Banks will disclose the code for their core applications to prove to depositors and regulators that they're safe as houses. Ditto all other finance-sector firms. Businesses will learn that it isn't their “special sauce” making them uniquely valuable to their customers. Instead, it's their willingness to share. Most enterprises are light-years away from allowing access to code they consider to a key business asset. They'll deny, protest and bargain, before finally accepting a new commercial paradigm for software; that anything less than radical transparency opens the door to massive commercial liability. They will fight change, until they find themselves with no way forward. That can't be very far away. Until openness improves, the security beatings will continue. ®",
+   "date_published": "2026-12-16T08:33:32+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5316917&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76465d5c52",
+   "_first_seen": "2026-12-16T08:39:15+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76465d8402": {
+   "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+   "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+   "content_html": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable. \n \nAccording to ESET, the target of the attack was an Israeli construction and device manufacturing company with connections to the defense industry. The",
+   "date_published": "2026-12-16T08:32:17+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgE0P81S3HEtGtQqXVCMAICBPziIqUsSHpwqa1wq1KrtPu4VXdc10Iy0DYVFkPJ0uqun-Bo4XW8obvjEbE46uxcoi17mCJt-gI-GTQS-J37nQgdzTxOTLcOnEHgWHjyJxgm4sqEod3ZYrF7lf4uOrFY4ZwKHwB_v-Kl_pIA4vi0qdczrtMkgN21Wbgel8nA/s1600/randreaper.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76465d8402",
+   "_first_seen": "2026-12-16T08:39:15+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76465da9fc": {
+   "title": "IT-Sicherheit in Kommunen: Spielerisch gegen den Ernstfall",
+   "url": "https://www.golem.de/news/it-sicherheit-in-kommunen-spielerisch-gegen-den-ernstfall-2612-216391.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216391-614116-614114_rc.jpg\" width=\"416\" height=\"234\" alt=\"216391-614116-614114_rc.jpg\">Virtuell auf den Watzmann steigen und dabei Cyberangriffe abwehren: Zwei Projekte zeigen, wie Kommunen sicherer werden. Denn noch nie mussten Kommunen so viele Cyberangriffe abwehren wie heutzutage. Ein Bericht von Gerd Mischler (<a href=\"https://www.golem.de/specials/security/\">Security</a>, <a href=\"https://www.golem.de/specials/phishing/\">Phishing</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216391&amp;page=1&amp;ts=1797409802\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-16T08:31:09+00:00",
+   "authors": [
+    {
+     "name": "Gerd Mischler"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76465da9fc",
+   "_first_seen": "2026-12-16T08:39:15+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76465da9ee": {
+   "title": "Nvidia: Jensen Huang hat weitere Affären ins Ausland eingeräumt",
+   "url": "https://www.golem.de/news/nvidia-jensen-huang-hat-weitere-affaeren-ins-ausland-eingeraeumt-2612-216438.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216438-614320-614318_rc.jpg\" width=\"416\" height=\"234\" alt=\"216438-614320-614318_rc.jpg\">Der Nvidia-Chef hat weitere Seitensprünge zugegeben - und könnte sich mit seinen Aussagen in Widersprüche verstrickt haben. (<a href=\"https://www.golem.de/specials/jensenhuang/\">Jensen Huang</a>, <a href=\"https://www.golem.de/specials/nvidia/\">Nvidia</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216438&amp;page=1&amp;ts=1797409262\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-16T08:31:09+00:00",
+   "authors": [
+    {
+     "name": "Tobias Költzsch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76465da9ee",
+   "_first_seen": "2026-12-16T08:39:15+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76465de544": {
+   "title": "Angriffe auf Lücken in OnlyOffice, NetScaler und vCenter",
+   "url": "https://www.heise.de/news/Angriffe-auf-Luecken-in-OnlyOffice-NetScaler-und-vCenter-11562407.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Angriffe-auf-Luecken-in-OnlyOffice-NetScaler-und-vCenter-11562407.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/4/6/2/2025-05-16-0101-Exploit-609a788880017130.jpeg\" alt=\"Das Wort EXPLOIT inmitten von Binärcode auf einem Bildschirm\"></a></p><p>Aktuell laufen Attacken auf Sicherheitslücken in OnlyOffice, NetScaler und VMware vCenter. Admins sollten rasch handeln.</p>",
+   "date_published": "2026-12-16T08:29:14+00:00",
+   "authors": [
+    {
+     "name": "Dirk Knop"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76465de544",
+   "_first_seen": "2026-12-16T08:39:15+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76465e9b91": {
+   "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
+   "url": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2022/08/VMWare.jpg\" alt=\"VMWare.jpg\"></p><p>A threat actor cloned public PoC code and started exploiting the bug on November 29, five days after public disclosure.</p> \n<p>The post <a href=\"https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/\">Critical VMware vCenter Flaw Exploited in AI-Assisted Attack</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-16T08:23:29+00:00",
+   "authors": [
+    {
+     "name": "Ionut Arghire"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76465e9b91",
+   "_first_seen": "2026-12-16T08:39:15+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76465efc56": {
+   "title": "1 TByte in zehn Minuten: Googles KI-Agent schreibt SSDs im Rekordtempo voll",
+   "url": "https://www.golem.de/news/1-tbyte-in-zehn-minuten-googles-ki-agent-schreibt-ssds-im-rekordtempo-voll-2612-216437.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216437-614316-614314_rc.jpg\" width=\"416\" height=\"234\" alt=\"216437-614316-614314_rc.jpg\">Ein Logging-Fehler in Googles KI-Werkzeug Antigravity schreibt Protokolle ständig komplett neu. Für die Desktop-App gibt es daher ein Update. (<a href=\"https://www.golem.de/specials/google/\">Google</a>, <a href=\"https://www.golem.de/specials/speichermedien/\">Speichermedien</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216437&amp;page=1&amp;ts=1797408782\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-16T08:20:18+00:00",
+   "authors": [
+    {
+     "name": "Nils Matthiesen"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76465efc56",
+   "_first_seen": "2026-12-16T08:39:15+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764658440e": {
+   "title": "Admin-Zugriff möglich: Kritische VMware-Lücke wird aktiv ausgenutzt",
+   "url": "https://www.golem.de/news/admin-zugriff-moeglich-kritische-vmware-luecke-wird-aktiv-ausgenutzt-2612-216433.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216433-614303-614301_rc.jpg\" width=\"416\" height=\"234\" alt=\"216433-614303-614301_rc.jpg\"> Eine kritische Sicherheitslücke gefährdet mehrere VMware-Produkte. Anfällige Systeme werden mittels KI in Sekundenschnelle infiltriert. (<a href=\"https://www.golem.de/specials/sicherheitsluecke/\">Sicherheitslücke</a>, <a href=\"https://www.golem.de/specials/virtualisierung/\">Virtualisierung</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216433&amp;page=1&amp;ts=1797408121\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-16T08:10:23+00:00",
+   "authors": [
+    {
+     "name": "Marc Stöckel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764658440e",
+   "_first_seen": "2026-12-16T08:39:15+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764658532f": {
+   "title": "heise+ | 27.3 auf iPhone, Mac und iPad: So nutzen Sie die neuen Apple-Funktionen",
+   "url": "https://www.heise.de/ratgeber/27-3-auf-iPhone-Mac-und-iPad-So-nutzen-Sie-die-neuen-Apple-Funktionen-11560577.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/ratgeber/27-3-auf-iPhone-Mac-und-iPad-So-nutzen-Sie-die-neuen-Apple-Funktionen-11560577.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/5/5/5/mi_2_27_aufmacher_ios_27.3_tipps_quer_v2_digital-c5886f4e11b689f4.png\" alt=\", Apple, Cathrin Kapell / KI / heise medien\"></a></p><p>Mit dem Punkt-Update liefert Apple ungewöhnlich große Neuerungen. Welche Änderungen Sie kennen sollten und wie Sie die neuen Funktionen richtig nutzen.</p>",
+   "date_published": "2026-12-16T08:09:57+00:00",
+   "authors": [
+    {
+     "name": "Leo Becker"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764658532f",
+   "_first_seen": "2026-12-16T08:39:15+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764659c255": {
+   "title": "Simsalasim: Unbegrenzte Datenflatrate für 10 Euro startet in Kürze mit Rewards",
+   "url": "https://www.golem.de/news/simsalasim-unbegrenzte-datenflatrate-fuer-10-euro-startet-in-kuerze-mit-rewards-2612-216436.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216436-614312-614310_rc.jpg\" width=\"416\" height=\"234\" alt=\"216436-614312-614310_rc.jpg\">Wer den Simsalasim-Tarif buchen möchte, sollte sich besser werben lassen. Mit dem Prämienprogramm sind mehrere Gratismonate möglich. (<a href=\"https://www.golem.de/specials/simsalasim/\">Simsalasim</a>, <a href=\"https://www.golem.de/specials/mobilfunk/\">Mobilfunk</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216436&amp;page=1&amp;ts=1797407642\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-16T07:59:45+00:00",
+   "authors": [
+    {
+     "name": "Ingo Pakalski"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764659c255",
+   "_first_seen": "2026-12-16T08:39:15+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76465ad353": {
+   "title": "Raketenabwehr: Bundeswehr will Raketenstarts aus dem All erkennen",
+   "url": "https://www.golem.de/news/raketenabwehr-bundeswehr-will-raketenstarts-aus-dem-all-erkennen-2612-216435.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216435-614299-614297_rc.jpg\" width=\"416\" height=\"234\" alt=\"216435-614299-614297_rc.jpg\">Satelliten sollen ballistische Raketen schon beim Start erkennen. Der Haushaltsausschuss soll heute über 2,7 Milliarden Euro entscheiden. (<a href=\"https://www.golem.de/specials/bundeswehr/\">Bundeswehr</a>, <a href=\"https://www.golem.de/specials/politik-recht/\">Politik</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216435&amp;page=1&amp;ts=1797406984\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-16T07:49:59+00:00",
+   "authors": [
+    {
+     "name": "Nils Matthiesen"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76465ad353",
+   "_first_seen": "2026-12-16T08:39:15+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76465aedf8": {
+   "title": "Firefox für Linux: Ein Skript für fünf Installationswege",
+   "url": "https://www.heise.de/news/Firefox-fuer-Linux-Ein-Skript-fuer-fuenf-Installationswege-11562460.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Firefox-fuer-Linux-Ein-Skript-fuer-fuenf-Installationswege-11562460.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/4/8/9/Linux.width-1400-91e042e308f39514.jpeg\" alt=\"Ein Firefox-Logo auf einem aufgesperrten Karton in einem Browserfenster\"></a></p><p>Fünf Installationswege, ein Terminalbefehl: Mozillas neues Skript wählt automatisch, wie es Firefox unter Linux installiert.</p>",
+   "date_published": "2026-12-16T07:49:00+00:00",
+   "authors": [
+    {
+     "name": "Moritz Förster"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76465aedf8",
+   "_first_seen": "2026-12-16T08:39:15+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76465aedf7": {
+   "title": "heise-Angebot: BSI-Fristen im Blick: Webinar zur Migration auf quantensichere Kryptografie",
+   "url": "https://www.heise.de/news/Webinar-Der-Q-Tag-rueckt-naeher-jetzt-quantensicher-werden-11560312.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Webinar-Der-Q-Tag-rueckt-naeher-jetzt-quantensicher-werden-11560312.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/4/2/1/Quanten-sicher_ticker_1920x1080-c4cbe0709febb8b5.png\" alt=\"Aufmacherbild Quantensicherheits-Webinar\"></a></p><p>Ein heise-security-Webinar zeigt, wie Admins Krypto-Bestände erfassen, TLS-Dienste umstellen und Bibliotheken auf Post-Quanten-Verfahren migrieren.</p>",
+   "date_published": "2026-12-16T07:49:00+00:00",
+   "authors": [
+    {
+     "name": "Dr. Christopher Kunz"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76465aedf7",
+   "_first_seen": "2026-12-16T08:39:15+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76465aedf4": {
+   "title": "Werbedaten verweigert: Warum Meta in Frankreich zahlen soll",
+   "url": "https://www.heise.de/news/Frankreich-verhaengt-275-Millionen-Euro-Strafe-gegen-Meta-11562393.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Frankreich-verhaengt-275-Millionen-Euro-Strafe-gegen-Meta-11562393.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/4/5/5/shutterstock_1427641271-7e4b34e9354ade56.jpeg\" alt=\"Statue der Justitia mit Waage vor einem Bildschirm\"></a></p><p>Frankreichs Wettbewerbsbehörde legt Meta eine Geldstrafe von 275 Millionen Euro auf. Das Unternehmen habe seine marktbeherrschende Stellung missbraucht. </p>",
+   "date_published": "2026-12-16T07:49:00+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76465aedf4",
+   "_first_seen": "2026-12-16T08:39:15+00:00"
   }
  }
 }
