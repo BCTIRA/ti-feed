@@ -1,109 +1,12 @@
 {
- "updated": "2026-12-16T16:05:02+00:00",
+ "updated": "2026-12-16T16:44:13+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-16T09:48:14+00:00",
-  "newest": "2026-12-16T16:04:35+00:00",
-  "new_items": 7
+  "oldest": "2026-12-16T10:10:04+00:00",
+  "newest": "2026-12-16T16:39:59+00:00",
+  "new_items": 9
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7641cbd34e": {
-   "title": "Android Auto: Google schaltet neues Android Auto für erste Fahrzeuge frei",
-   "url": "https://www.golem.de/news/android-auto-google-schaltet-neues-android-auto-fuer-erste-fahrzeuge-frei-2612-216304.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216304-613692-613690_rc.jpg\" width=\"416\" height=\"234\" alt=\"216304-613692-613690_rc.jpg\">Google verteilt das neue Design von Android Auto. Bislang taucht es aber nur in einigen Betaversionen auf. (<a href=\"https://www.golem.de/specials/google/\">Google</a>, <a href=\"https://www.golem.de/specials/betriebssystem/\">Betriebssysteme</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216304&amp;page=1&amp;ts=1797006961\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-11T16:43:56+00:00",
-   "authors": [
-    {
-     "name": "Nils Matthiesen"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641cbd34e",
-   "_first_seen": "2026-12-11T16:55:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641b40a88": {
-   "title": "Ellison blames hospital differences as lawmakers grill Oracle over $17B VA deal hike",
-   "url": "https://www.theregister.com/public-sector/2026/12/11/ellison-blames-hospital-differences-as-lawmakers-grill-oracle-over-17b-va-deal-hike/5316155",
-   "content_html": "Larry Ellison blamed inconsistent procedures across Veterans Affairs hospitals for Oracle's troubled electronic health records rollout, as US lawmakers challenge a roughly $17 billion increase in the project's contract ceiling. The ceiling increase was agreed in August 2026, taking the contract's maximum value to approximately $26.94 billion. Appearing before the House Veterans' Affairs Committee, Oracle's co-founder, chairman, and CTO said the company had needed two years to redesign the system. Lawmakers questioned why Oracle hadn't understood the problems when it bought original contractor Cerner. Oracle acquired Cerner for $28.3 billion in June 2022. A Senate committee heard in July 2022 that the system was harming patients and the VA delayed pending deployments in October that year. In April 2023, the project was indefinitely suspended. However, in February 2025, the project was restarted with a $330 million payment to Oracle. The system is currently live in 11 percent of VA hospitals. \"We've spent two years completely redesigning the system with the VA. There were no standards in the beginning. Every VA hospital was different. There was a fundamental flaw… in the original VA design, where each individual hospital was different,\" he said. \"We've made the fix, and now you know now we're rolling it out again.\" Congressman Morgan McGarvey questioned how Oracle could have completed its acquisition of Cerner without understanding the scale of the problems. \"After a year of due diligence, four months after closing Oracle's largest ever acquisition... when you were on an analyst call, are you telling us you were really unaware of the scope of these problems? That you had not seen the VA Inspector General report detailing 140 cases of patient harm at the Spokane [Washington] VA Hospital caused by [Cerner]? Had no one briefed you on the veteran death in Columbus, Ohio, attributed to Oracle Software?\" he said. Ellison replied: \"We did not know the extent of the revisions to the software that would be required to serve the veterans properly. We knew there were problems. We didn't know the fix would require a two-year pause to redesign the system from scratch.\" McGarvey also pressed Ellison on why Mike Sicilia – then executive vice president at Oracle, now CEO – had told Congress that Oracle would bear the cost of overruns. Congresswoman Maxine Dexter, a former VA physician, told the Committee it was \"astounding\" that Ellison had asserted the VA lacked appropriate standards of care. \"You don't establish standards of care. Your system is supposed to empower the clinicians to meet the standards of care,\" she said. Dexter challenged Ellison's portrayal of Oracle's Department of Defense deployment as a success, arguing that rigid systems could prevent clinicians from adapting to changes in standards of care. \"[The system] is driving clinician burnout, and it's jeopardizing safety. That is why we are investigating the Trump administration's decision to give Oracle a $17 billion no-bid contract extension. Your system is failing, and yet you're getting more money,\" she said. Congressman Mark Takano pointed out that Ellison and Oracle have a close relationship with the Trump administration. \"In the lead-up to the 2024 election, you donated $25 million to a Trump-connected nonprofit,\" he said. \"In the weeks after he was elected, you donated another $10 million, and you topped off your donation to Trump with $10 million more in February 2025, after he was sworn in.\" Takano asked whether Ellison had discussed raising Oracle's contract ceiling with Trump, the White House, or VA officials. \"No, I did not,\" Ellison responded. He later said in the meeting that he considered Trump a friend. ®",
-   "date_published": "2026-12-11T16:42:30+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5316184&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641b40a88",
-   "_first_seen": "2026-12-11T16:55:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641b4592d": {
-   "title": "Vulnerabilities in six countries’ immigration systems allow broad access to passports",
-   "url": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare",
-   "content_html": "Researcher Eaton Zveare breached the passport systems of six countries and posted information about the vulnerabilities he exploited, as well as redacted images from celebrities' and politicians' passports.",
-   "date_published": "2026-12-11T16:40:23+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/passport_kit_formerly_convertkit_unsplash_5b58a920c0.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641b4592d",
-   "_first_seen": "2026-12-11T16:55:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641b5ab81": {
-   "title": "IEA senkt Prognose für Ölüberschuss 2027 um mehr als ein Drittel",
-   "url": "https://www.heise.de/news/IEA-senkt-Prognose-fuer-Oelueberschuss-2027-um-mehr-als-ein-Drittel-11558128.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/IEA-senkt-Prognose-fuer-Oelueberschuss-2027-um-mehr-als-ein-Drittel-11558128.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/3/1/5/Raffinerie_PCK_Schwedt-19dfe54efac759cb.jpeg\" alt=\"Raffinerie\"></a></p><p>Die Internationale Energieagentur rechnet 2027 mit deutlich weniger überschüssigem Öl. Angriffe auf Förderanlagen und Tanker bremsen das Angebot.</p>",
-   "date_published": "2026-12-11T16:31:34+00:00",
-   "authors": [
-    {
-     "name": "Florian Pillau"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641b5ab81",
-   "_first_seen": "2026-12-11T16:55:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641b6b5c9": {
-   "title": "Prinz Harry und Meghan, Tony Blair und Boris Johnson: Hacker erbeutet Passdaten",
-   "url": "https://www.spiegel.de/netzwelt/prinz-harry-und-meghan-tony-blair-und-boris-johnson-hacker-erbeutet-passdaten-a-21c3c69b-1409-4ffa-a8e0-71cd5381992f#ref=rss",
-   "content_html": "Daten von Reisepässen und Visumsanträgen zahlreicher Länder waren offenbar übers Netz abrufbar. Ein Forscher hatte Zugriff auf Millionen Datensätze. Suchergebnisse von Bing hatten ihn zu dem Hack inspiriert.",
-   "date_published": "2026-12-11T16:24:33+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/png",
-     "url": "https://cdn.prod.www.spiegel.de/images/6574f186-8a60-4d30-b09f-fbc35983b067_w496_r2.08_fpx47.38_fpy54.05.png"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641b6b5c9",
-   "_first_seen": "2026-12-11T16:55:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641b702af": {
-   "title": "Wasmdroid: Android 17 läuft vollständig im Browser",
-   "url": "https://www.golem.de/news/wasmdroid-android-17-laeuft-vollstaendig-im-browser-2612-216299.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216299-613683-613681_rc.jpg\" width=\"416\" height=\"234\" alt=\"216299-613683-613681_rc.jpg\">Die Ausführung von Android im Browser erfolgt lokal, erfordert jedoch einen größeren Download und mehrere Gigabyte Arbeitsspeicher. (<a href=\"https://www.golem.de/specials/android/\">Android</a>, <a href=\"https://www.golem.de/specials/browser/\">Browser</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216299&amp;page=1&amp;ts=1797005642\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-11T16:22:29+00:00",
-   "authors": [
-    {
-     "name": "Mike Faust"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641b702af",
-   "_first_seen": "2026-12-11T16:55:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641b09948": {
-   "title": "Anzeige: Begehrter Gaming-Monitor von Lenovo reduziert bei Amazon",
-   "url": "https://www.golem.de/news/anzeige-begehrter-gaming-monitor-von-lenovo-reduziert-bei-amazon-2612-216287.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216287-613606-613604_rc.jpg\" width=\"416\" height=\"234\" alt=\"216287-613606-613604_rc.jpg\">Den Gaming-Monitor Lenovo Legion 27QD-10 mit 27''-IPS-Display, QHD-Auflösung, 240 Hz und HDMI 2.1 gibt es zum Aktionspreis bei Amazon. (<a href=\"https://www.golem.de/specials/lenovo/\">Lenovo</a>, <a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216287&amp;page=1&amp;ts=1797005102\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-11T16:11:59+00:00",
-   "authors": [
-    {
-     "name": "Antje Lüth"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641b09948",
-   "_first_seen": "2026-12-11T16:55:44+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7641c17a7b": {
    "title": "Inspector General validates USPS whistleblower allegations on mail ballots",
    "url": "https://cyberscoop.com/usps-inspector-general-report-mail-in-ballot-rejection-rules/",
@@ -9244,6 +9147,137 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76469aeba9",
    "_first_seen": "2026-12-16T16:05:02+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764697c2d5": {
+   "title": "Anzeige: Mikrofon DJI Mic Mini mit Ladeschale reduziert bei Amazon",
+   "url": "https://www.golem.de/news/anzeige-mikrofon-dji-mic-mini-mit-ladeschale-reduziert-bei-amazon-2612-216462.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216462-614433-614431_rc.jpg\" width=\"416\" height=\"234\" alt=\"216462-614433-614431_rc.jpg\">Das kabellose Mikrofon DJI Mic Mini mit zwei Sendern und einem Empfänger gibt es mit Ladeschale zum Aktionspreis bei Amazon. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>, <a href=\"https://www.golem.de/specials/dji/\">DJI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216462&amp;page=1&amp;ts=1797438902\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-16T16:39:59+00:00",
+   "authors": [
+    {
+     "name": "Antje Lüth"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764697c2d5",
+   "_first_seen": "2026-12-16T16:44:13+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764697f4c7": {
+   "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+   "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+   "content_html": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. \n \nThe backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in October 2026. \n \n\"The stager fingerprints the host and waits as the server holds it in 'pending,' and",
+   "date_published": "2026-12-16T16:38:41+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-8aGadnhNF8tZk6x0qF21T5qiWcl88Y5v0nblSOOLWuC5LzCJ4r2MpVOmzeCAwwWQO5GaJHkmLp8fVphvzycy5FzaOpq1qe-1BqxtYez1AYnmaVIT8n_Re7tyU_C4cJmOiFxd0M2YJstz8ozwbnj3Fg6gLzxKGq8AmyiHMMFPR3LP9lj9dyaVwK8fbYst/s1600/rust-malware.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764697f4c7",
+   "_first_seen": "2026-12-16T16:44:13+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646916582": {
+   "title": "Saudi-Arabien: Electronic Arts soll in Savvy Entertainment aufgehen",
+   "url": "https://www.golem.de/news/saudi-arabien-electronic-arts-soll-in-savvy-entertainment-aufgehen-2612-216466.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216466-614478-614476_rc.jpg\" width=\"416\" height=\"234\" alt=\"216466-614478-614476_rc.jpg\">Saudi-Arabiens Staatsfonds PIF bündelt seine Spielefirmen. Neben EA gehört auch der in Köln gegründete E-Sport-Veranstalter ESL dazu. (<a href=\"https://www.golem.de/specials/electronic-arts/\">Electronic Arts</a>, <a href=\"https://www.golem.de/specials/games/\">Spiele</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216466&amp;page=1&amp;ts=1797438061\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-16T16:29:54+00:00",
+   "authors": [
+    {
+     "name": "Peter Steinlechner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646916582",
+   "_first_seen": "2026-12-16T16:44:13+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764692613c": {
+   "title": "KI soll iPhone-Code allein aus Tippbewegungen erraten",
+   "url": "https://www.heise.de/news/KI-soll-iPhone-Code-allein-aus-Tippbewegungen-erraten-11563561.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/KI-soll-iPhone-Code-allein-aus-Tippbewegungen-erraten-11563561.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/0/6/1/shutterstock_773534335-1a817410eaa66e10-751b1c885592bf0b.jpeg\" alt=\"Ein Smartphone mit Tastatursperre auf einem Holztisch neben Kaffeetasse und Tastatur\"></a></p><p>Im Netz kursiert ein Video, in dem iPhone-Codes anhand von Tipp-Handbewegungen ermittelt werden. Ganz so einfach ist es jedoch nicht.</p>",
+   "date_published": "2026-12-16T16:23:42+00:00",
+   "authors": [
+    {
+     "name": "Malte Kirchner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764692613c",
+   "_first_seen": "2026-12-16T16:44:13+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764692613b": {
+   "title": "Ubiquiti stellt UniFi Remote vor",
+   "url": "https://www.heise.de/news/Ubiquiti-stellt-UniFi-Remote-vor-11563528.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Ubiquiti-stellt-UniFi-Remote-vor-11563528.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/0/4/1/unifi_remote-fe180c497e294a62.png\" alt=\"Desktop eines MacBook in einer UniFi-Remote-Sitzung. Links zeigt ein Statusfenster Auflösung, Latenz und Bitrate.\"></a></p><p>Ubiquiti erweitert den UniFi Site Manager um Remote Desktop für PCs und Macs. Eine neue KVM-Box erlaubt den Zugriff bis ins BIOS.</p>",
+   "date_published": "2026-12-16T16:23:42+00:00",
+   "authors": [
+    {
+     "name": "Moritz Förster"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764692613b",
+   "_first_seen": "2026-12-16T16:44:13+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76469c1194": {
+   "title": "i-Kfz-App: Schon 150.000 digitale Führerscheine",
+   "url": "https://www.heise.de/news/i-Kfz-App-Schon-150-000-digitale-Fuehrerscheine-11563547.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/i-Kfz-App-Schon-150-000-digitale-Fuehrerscheine-11563547.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/0/5/4/shared_image_ausschnitt-f0b88dd608c4107f.jpeg\" alt=\"Karsten Wildberger, Richard Damm und Steffen Bilger präsentieren den digitalen Führerschein\"></a></p><p>150.000 Führerscheine haben Bundesbürger schon in die i-Kfz-App gefüttert – ganz zur Freude der verantwortlichen Minister. Fragen bleiben dennoch offen.</p>",
+   "date_published": "2026-12-16T16:13:16+00:00",
+   "authors": [
+    {
+     "name": "Falk Steiner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76469c1194",
+   "_first_seen": "2026-12-16T16:44:13+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76469c1193": {
+   "title": "Datenabfluss bei Abrechnungsdienstleister im Gesundheitswesen",
+   "url": "https://www.heise.de/news/Datenabfluss-bei-Abrechnungsdienstleister-im-Gesundheitswesen-11560623.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Datenabfluss-bei-Abrechnungsdienstleister-im-Gesundheitswesen-11560623.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/5/7/8/shutterstock_4229263739-67968e3c96436a4a.jpeg\" alt=\"Payment,Terminal,,Prescription,Document,,Computer,Resting,On,Pharmacy,Checkout,Counter.\"></a></p><p>Mehrere Unternehmen der Dr.-Güldener-Gruppe melden den Abfluss von Patientendaten. Bankdaten sind nach aktuellem Stand nicht betroffen.</p>",
+   "date_published": "2026-12-16T16:13:16+00:00",
+   "authors": [
+    {
+     "name": "Marie-Claire Koch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76469c1193",
+   "_first_seen": "2026-12-16T16:44:13+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76469cafe4": {
+   "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
+   "content_html": "The phishing campaign uses phony police lures and a legitimate RMM tool as a payload in an attack designed to blend in with typical enterprise operations.",
+   "date_published": "2026-12-16T16:09:27+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blta7ace73c64110fdb/6a873d0883b3a602b22efba9/GettyImages-2226845743.jpg?width=1600&amp;quality=80&amp;disable=upscale"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Elizabeth Montalbano"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76469cafe4",
+   "_first_seen": "2026-12-16T16:44:13+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76469ce8e0": {
+   "title": "Superheat I2C: Startup stellt GPU-beheizten Wasserboiler vor",
+   "url": "https://www.golem.de/news/superheat-i2c-startup-stellt-gpu-beheizten-wasserboiler-vor-2612-216469.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216469-614465-614463_rc.jpg\" width=\"416\" height=\"234\" alt=\"216469-614465-614463_rc.jpg\">Der Boiler soll mit der Abwärme von KI-Inferenz Wasser erhitzen. Die Ankündigung wirft allerdings einige Fragen auf, und Kunden könnten draufzahlen. (<a href=\"https://www.golem.de/specials/ki/\">KI</a>, <a href=\"https://www.golem.de/specials/computer/\">Computer</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216469&amp;page=1&amp;ts=1797437041\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-16T16:08:06+00:00",
+   "authors": [
+    {
+     "name": "Johannes Hiltscher"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76469ce8e0",
+   "_first_seen": "2026-12-16T16:44:13+00:00"
   }
  }
 }
