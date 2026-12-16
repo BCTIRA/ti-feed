@@ -1,32 +1,12 @@
 {
- "updated": "2026-12-16T21:28:52+00:00",
+ "updated": "2026-12-16T22:09:44+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-16T11:52:38+00:00",
-  "newest": "2026-12-16T21:17:14+00:00",
-  "new_items": 7
+  "oldest": "2026-12-16T11:59:12+00:00",
+  "newest": "2026-12-16T21:51:19+00:00",
+  "new_items": 3
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7641e8c77e": {
-   "title": "International Police Take Down Chaos Ransomware, Arrest 4",
-   "url": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
-   "content_html": "It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members.",
-   "date_published": "2026-12-11T21:29:33+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt486b8a4a3c6780be/6b1c576a5d1fbe67bf6348a3/Handcuffs-Devonyu-Getty.jpg?width=1600&amp;quality=80&amp;disable=upscale"
-    }
-   ],
-   "authors": [
-    {
-     "name": "Nate Nelson"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641e8c77e",
-   "_first_seen": "2026-12-11T21:56:22+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7641e2cf2c": {
    "title": "Meta, Nvidia team up to juice PyTorch training performance for Muse",
    "url": "https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245",
@@ -9281,6 +9261,45 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7646b614d9",
    "_first_seen": "2026-12-16T21:28:52+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646cf10d0": {
+   "title": "Kindern KI aufgezwungen: Google zahlt 1 Milliarde US-Dollar Strafe",
+   "url": "https://www.heise.de/news/Kindern-KI-aufgezwungen-Google-zahlt-1-Milliarde-US-Dollar-Strafe-11563762.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Kindern-KI-aufgezwungen-Google-zahlt-1-Milliarde-US-Dollar-Strafe-11563762.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/1/6/0/shutterstock_778799230-28a3acd689c02d96.jpeg\" alt=\"2 Kinder am Smartphone\"></a></p><p>Google hat Kindern ungefragt KI zugeschoben, bei der Suchmaschine und dem Chatbot Gemini. Das setzt die bislang höchste US-Strafe nach Kinderdatenschutz.</p>",
+   "date_published": "2026-12-16T21:51:19+00:00",
+   "authors": [
+    {
+     "name": "Daniel AJ Sokolov"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646cf10d0",
+   "_first_seen": "2026-12-16T22:09:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646cf10c8": {
+   "title": "Deutschlands Innenminister möchten IT-Sicherheitsforscher nicht mehr einsperren",
+   "url": "https://www.heise.de/news/Hackerparagraph-Innenminister-wollen-Straffreiheit-fuer-IT-Sicherheitsforscher-11563738.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Hackerparagraph-Innenminister-wollen-Straffreiheit-fuer-IT-Sicherheitsforscher-11563738.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/1/4/8/Grenze-19bbacccd224bbc4.jpeg\" alt=\"\"></a></p><p>Sogar die Innenministerkonferenz drängt, das Computerstrafrecht zu reformieren. Eine Klausel soll ethische Hacker vor Strafverfolgung schützen.</p>",
+   "date_published": "2026-12-16T21:51:19+00:00",
+   "authors": [
+    {
+     "name": "Stefan Krempl"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646cf10c8",
+   "_first_seen": "2026-12-16T22:09:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646c81739": {
+   "title": "Hostelworld data breach exposes guest bookings, contact details",
+   "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/16/hostelworld.jpg\" alt=\"hostelworld.jpg\"></p>Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+   "date_published": "2026-12-16T21:42:03+00:00",
+   "authors": [
+    {
+     "name": "Bill Toulas"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646c81739",
+   "_first_seen": "2026-12-16T22:09:44+00:00"
   }
  }
 }
