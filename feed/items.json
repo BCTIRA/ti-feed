@@ -1,186 +1,12 @@
 {
- "updated": "2026-12-16T12:55:35+00:00",
+ "updated": "2026-12-16T13:46:25+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-16T06:18:35+00:00",
-  "newest": "2026-12-16T12:51:53+00:00",
-  "new_items": 11
+  "oldest": "2026-12-16T07:11:53+00:00",
+  "newest": "2026-12-16T13:43:07+00:00",
+  "new_items": 8
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7641aded71": {
-   "title": "heise+ | Googles Nano Banana 3 im Test: Bilder gezielt verändern",
-   "url": "https://www.heise.de/tests/Googles-Nano-Banana-3-im-Test-Bilder-gezielt-veraendern-11556904.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "content_html": "<p><a href=\"https://www.heise.de/tests/Googles-Nano-Banana-3-im-Test-Bilder-gezielt-veraendern-11556904.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/6/9/6/Gemini_Generated_Image_99wtgd99wtgd99wt-8bf39624de17e06a.jpeg\" alt=\"\"></a></p><p>Nano Banana 3 bearbeitet einzelne Bildteile, ohne den Rest neu zu gestalten. Im Test gelingt das gut. Bei der Auflösung und bei Gesichtern hat die KI Schwächen.</p>",
-   "date_published": "2026-12-11T13:41:27+00:00",
-   "authors": [
-    {
-     "name": "Andre Kramer"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641aded71",
-   "_first_seen": "2026-12-11T13:48:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641ae1db8": {
-   "title": "Project Sanguis: Resident-Evil-Erfinder kehrt mit dreifachem Horror zurück",
-   "url": "https://www.golem.de/news/project-sanguis-resident-evil-erfinder-kehrt-mit-dreifachem-horror-zurueck-2612-216288.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216288-613623-613621_rc.jpg\" width=\"416\" height=\"234\" alt=\"216288-613623-613621_rc.jpg\">Shinji Mikami hat auf den Game Awards drei neue Spiele vorgestellt. Bei einem davon übernimmt der japanische Entwickler selbst die Regie. (<a href=\"https://www.golem.de/specials/shinji-mikami/\">Shinji Mikami</a>, <a href=\"https://www.golem.de/specials/games/\">Spiele</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216288&amp;page=1&amp;ts=1796996041\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-11T13:40:04+00:00",
-   "authors": [
-    {
-     "name": "Peter Steinlechner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641ae1db8",
-   "_first_seen": "2026-12-11T13:48:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641ae4223": {
-   "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
-   "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2024/03/GitHub.jpeg\" alt=\"GitHub.jpeg\"></p><p>A third-party review found names, business contacts and account details in some of the 4,300 internal repositories copied by hackers.</p> \n<p>The post <a href=\"https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/\">GitHub Confirms Customer Data Stolen in May Cyberattack</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-11T13:38:55+00:00",
-   "authors": [
-    {
-     "name": "Eduard Kovacs"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641ae4223",
-   "_first_seen": "2026-12-11T13:48:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641afa149": {
-   "title": "Server industry revenue nearly doubles as AI sucks the life out of everything else",
-   "url": "https://www.theregister.com/systems/2026/12/11/server-industry-revenue-nearly-doubles-as-ai-sucks-the-life-out-of-everything-else/5316095",
-   "content_html": "While PC and phone sales are shrinking, the server market is booming, with revenue nearly doubling to hit its largest ever quarterly total thanks to AI investment. The global server industry is making a mint, collectively pulling in $227.6 billion on new systems during the third quarter of 2026. This is an increase of 97.3 percent over the same period a year ago, and the highest ever quarterly total according to market watchers IDC. The previous record was for the second quarter of this year, when revenue hit $166.3 billion, a 52 percent increase over the same period in 2025, as The Register reported at the time. Investment in AI infrastructure is the primary driving force behind all this, as hyperscalers and large cloud providers continue to pump money into the costly high-specification kit required to support AI processing. As Reg readers know, all of this AI investment has been causing a memory crisis, with a shortage of standard components as chipmakers prefer to make the more profitable high performance types. Average server selling prices rose 51 percent, IDC says, reflecting both component price pressures and the mix of systems sold. Vendors continue to cite DRAM and NAND flash pricing, along with component allocation, as the principal drivers of price increases. But more expensive systems aren't the only factor behind the higher revenue figures. Actual unit shipments increased by 30.7 percent during the quarter as well, compared with last year. Compare this with the consumer market, where IDC expects both PC and smartphone shipments to fall by about 14 percent. \"Unit growth nearly doubled from last quarter, but rising prices across every class of server account for most of the revenue gain,\" said IDC research VP for Computing Platforms and Service Provider Infrastructure Kuba Stolarski. Cloud operators aren't the only buyers opening their wallets: enterprises are also investing in on-premises systems. \"Demand is also spreading beyond the largest hyperscalers. Neoclouds, sovereign AI programs, and enterprises moving inferencing and agentic workloads into production are committing capital early, and they buy mostly through branded OEMs,\" Stolarski added. Vendors that secure memory supply will be best positioned to capture demand, IDC says. This likely means the major suppliers such as HPE, Dell and Lenovo, which are able to negotiate long term contracts with the memory chip manufacturers. GPU-accelerated servers represented $130.4 billion or 57.3 percent of total revenue, while servers with other accelerator chips accounted for $27.3 billion, but this last segment was up by 134 percent compared with the same period last year. IDC's server league table has Dell in pole position with 14 percent of the market, followed by Supermicro on 7.9 percent, Lenovo on 5.1 percent and HPE in fourth place with just 3.3 percent. The top players seem to have gained market share from the ODM Direct segment, comprising systems sold directly by original design manufacturers, which collectively saw its proportion of the spoils drop from 60 percent to about 52 percent – while still actually increasing their revenue. At the same time, non-x86 servers are now approaching parity with those built with processors from Intel and AMD. In the third quarter they reached $110.9 billion in revenue, accounting for 48.7 percent of the total market figure. That is a slight increase on the 47.9 percent reported by IDC six months ago, and hints that they may catch up or even overtake sometime next year. ®",
-   "date_published": "2026-12-11T13:29:05+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5312623&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641afa149",
-   "_first_seen": "2026-12-11T13:48:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641a8aa82": {
-   "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
-   "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
-   "content_html": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. \n \nBut an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed an order for 1 cent, and the store confirmed it. \n \nThe investigation was part of a 202-minute assessment by Pentera",
-   "date_published": "2026-12-11T13:21:22+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgpo42tsZt0MMTFKzUF27Uy1hMHsEg2AcZO3FqiwnoOIrLsfiZp37W4eOOkCnZaru9ZHDAThfhIKUYEWrmXLffZUr6bTuzRDdAQp7clMElq65aYRcz3dz3pbvL-GnzPEZ2qrJKI-MQctbpYXRdgRmrQqQPBhd1v74mUu6iwScTm2AyEP8mmUayYStJHgo/s1600/pentera.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641a8aa82",
-   "_first_seen": "2026-12-11T13:48:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641a8aa5e": {
-   "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-   "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-   "content_html": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported. \n \nAffected customers were notified yesterday, when the Microsoft-owned developer platform published the findings of its completed review. \n \nThat information sat in the company's",
-   "date_published": "2026-12-11T13:21:22+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNHRRt27Z-yMlM0-hW4ADMrEfEL8kWTxRpqCcKrbo41rdmikNPBzCbc7lXodMo-HgfENbloFg8lMZDb7PwFu8_Kn-fXZerCOmLAT_DGenKfpnHrjyzetm9oUeSbwjt6WEoW6C-NIhVRkiW9zN9dAQZMHtqH0yt-kkeJ0Z7_WAjsLYpqjqsXnhMaoIVRqU/s1600/github-breach.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641a8aa5e",
-   "_first_seen": "2026-12-11T13:48:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641a8e8fd": {
-   "title": "Freestep: Maus aus dem 3D-Drucker wird mit Zehen gesteuert",
-   "url": "https://www.golem.de/news/freestep-maus-aus-dem-3d-drucker-wird-mit-zehen-gesteuert-2612-216290.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216290-613615-613613_rc.jpg\" width=\"416\" height=\"234\" alt=\"216290-613615-613613_rc.jpg\">Ein Bastler hat eine Maus entworfen, die sich nur mit dem Fuß bedienen lässt. Gedacht ist sie für Menschen mit eingeschränkter Handmotorik. (<a href=\"https://www.golem.de/specials/barrierefreiheit/\">Barrierefreiheit</a>, <a href=\"https://www.golem.de/specials/3d-drucker/\">3D-Drucker</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216290&amp;page=1&amp;ts=1796995021\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-11T13:19:30+00:00",
-   "authors": [
-    {
-     "name": "Nils Matthiesen"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641a8e8fd",
-   "_first_seen": "2026-12-11T13:48:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641a92a8d": {
-   "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
-   "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
-   "content_html": "<p><strong>Cryptomus</strong>, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus — currently transitioning to a new brand name “<strong>Enigmoss</strong>” — has adopted a botnet-like infrastructure that can rapidly swap in a new customer-facing storefront and brand if the exchange’s domains are seized or sanctioned.</p> \n<p>On October 8, the U.K. <a href=\"https://assets.publishing.service.gov.uk/media/6ac767c6e8ef5609e7c93369/Sanctions_Notice__Russia__8_October_2026.pdf\">issued sanctions</a> (PDF) against Cryptomus — previously known as <strong>Xeltox Enterprises</strong> and <strong>Certa Payments</strong> — for processing payments that benefit the Russian government and its financial institutions. The sanctions froze Cryptomus assets at U.K. banks, and barred British companies from offering it any business, virtual or otherwise.</p> \n<p>As noted in our 2024 investigation <a href=\"https://krebsonsecurity.com/2024/12/how-cryptocurrency-turns-to-cash-in-russian-banks/\">How Cryptocurrency Turns to Cash in Russian Banks</a>, Cryptomus has long been a key payment processor for dozens of cryptocurrency exchanges and websites hawking services advertised on cybercrime forums. The company has changed its name several times since emerging in 2022, most recently to “<strong>Heleket</strong>” last year after the Canadian government levied <a href=\"https://krebsonsecurity.com/2025/10/canada-fines-cybercrime-friendly-cryptomus-176m/\">a record CAD $176 million fine</a> against the platform for anti-money laundering (AML) violations.</p> \n<p>Canada’s financial regulators charged that Xeltox/Cryptomus emerged as a frequent conduit for payments originating from Iran in the latter half of 2024, and that it failed to report thousands of transactions linked to sanctions evasion, fraud, ransomware, darknet markets, and child exploitation.</p> \n<div style=\"width:760px;\"><img src=\"https://krebsonsecurity.com/wp-content/uploads/2026/12/cryptomus-heleket-appeal.png\" alt=\"\" width=\"750\" height=\"330\"><p>A table taken from a 2,000-page “appeal book” filed in August 2026 by Xeltox Enterprises Ltd., contesting a record CAD $176 million fine from Canadian regulators.</p></div> \n<p>In April 2026, the blockchain analysis firm <strong>TRM Labs</strong> <a href=\"https://www.trmlabs.com/resources/intel-library/cryptomus\">found</a> Cryptomus had processed more than $7 billion in transactions since its inception in 2022. TRM noted that Cryptomus’s transaction volume cratered after the platform instituted new “know your customer” or KYC rules, and that the cryptocurrency platform responded to the Canadian fines by launching Heleket as a parallel service that continued to offer no-KYC payment processing.</p> \n<p>Xeltox has <a href=\"https://www.theglobeandmail.com/business/economy/article-cryptocurrency-firm-appeals-176-million-fine-by-fintrac/\">appealed the record penalty</a> with Canada’s Federal Court, arguing that regulators erred in concluding that Xeltox and Cryptomus are “functionally the same entity.” Xeltox said it merely licenses the Cryptomus platform from a Panama-based company called Padel West S.A., and maintains that Xeltox shouldn’t be held responsible for transactions conducted by other licensees. Attorneys for Xeltox did not respond to a request for comment.</p> \n<p>An analysis of the domains invoked by Heleket’s mobile payment apps and APIs indicates that in the days surrounding the U.K. sanctions, the Heleket organization registered several dozen new payment-related names, including enigmoss[.]com, rootpeek[.]com, cryptomire[.]com, noctapay[.]com, amlkey[.]com, flagaml[.]com, tokenaml[.]com, zlatopay[.]com and zlatocard[.]com.</p> \n<p>All of the domains were registered in rapid bursts through <strong>Global Domain Group LLC</strong>, and most are currently pointing to the same Internet address — 70.34.245,42 — which is registered to a Florida internet provider and maps to a server in Poland, according to <strong>DomainTools.com</strong>.</p> \n<p>Between November 2 and 3, initial code commits landed in a brand new <a href=\"http://github.com/enigmoss\">Enigmoss account on GitHub</a>, advertising four “<strong>Enigmoss Project API v4</strong>” software development kits (SDKs) that integrate the exchange’s payment platform into mobile apps and websites. The Enigmoss SDK files are identical in name to the four SDKs on <a href=\"https://github.com/Heleket\">Heleket’s GitHub page</a>.</p> \n<p>On or around November 9, Heleket began halting withdrawals, with its Telegram account citing a “technical issue” amid <a href=\"https://blog.globalledger.io/research-investigations/heleket-wallets-drained\">press reports</a> of unauthorized attempted withdrawals. On November 13, Heleket’s registrar Namecheap placed heleket[.]com on client hold status, which blocked the domain from resolving.</p> \n<p>The following day, <strong>heleket[.]hk</strong> was registered at <strong>Eranet International Ltd.</strong>, the same registrar used by cryptomus[.]com. Less than 48 hours after Namecheap suspended Heleket’s .com domain, the <a href=\"https://github.com/enigmoss/python-sdk/blob/main/CHANGELOG.md\">new Enigmoss SDKs</a> — published across <strong>GitHub</strong>, <strong>Packagist</strong>, <strong>npm</strong> and <strong>PyPI</strong> — all added a fallback domain: <strong>tavrion[.]org</strong>.</p> \n<p>The new SDKs make it so that if a payment API or domain is seized or blocked, any merchant servers using the platform to process payments will automatically query tavrion[.]org within a few seconds to pull a signed replacement payment API domain while simultaneously swapping the customer-facing checkout brand. Curiously, this fallback domain is currently parked at the Russian-language domain and virtual private server reseller <strong>HQClouds</strong>, where the rest of Heleket’s new payment-themed domains reside.</p> \n<div style=\"width:759px;\"><img src=\"https://krebsonsecurity.com/wp-content/uploads/2026/12/enigmoss-python-sdk-tavrion.png\" alt=\"\" width=\"749\" height=\"505\"><p>The Tavrion fallback domain can be seen in the SDKs for Enigmoss, the new rebranded Cryptomus. Image: github.com/enigmoss</p></div> \n<p>Certificate transparency logs for the newly registered rootpeek[.]com and cryptomire[.]com show several live public API documentation portals for these domains that are verbatim from the documentation pages at heleket[.]hk, with the same five language options for the website and all set to Moscow Time (UTC+3).</p> \n<div style=\"width:759px;\"><img src=\"https://krebsonsecurity.com/wp-content/uploads/2026/12/sslmate-rootpeek.png\" alt=\"\" width=\"749\" height=\"295\"><p>Certificate transparency logs from sslmate.com reveal documentation portals with texts taken verbatim from Heleket documentation.</p></div> \n<p>Historical DNS records from DomainTools reveal a number of online merchants which previously relied on Heleket to process cryptocurrency transactions recently shifted to using and publicly referencing Enigmoss instead. For example, the disposable SMS number service <strong>MistSMS</strong> still references Heleket in its DNS records, but recent posts on the site state that payments are now being processed through Enigmoss. Ditto for the mobile number service <strong>eSIMgrove</strong>, which names Enigmoss and Cryptomus while its homepage HTML still carries meta tags for Heleket.<span></span><span></span></p> \n<p>There is a business in the United Kingdom named <strong>Tavrion Ltd </strong>that was incorporated just 12 days after Canada fined Cryptomus for anti-money laundering violations, although it remains unclear if there is any connection. The company’s site — tavrion[.]net — says it is a Northern Ireland-based UX/UI design firm specializing in e-commerce and payment platforms. According",
-   "date_published": "2026-12-11T13:17:37+00:00",
-   "authors": [
-    {
-     "name": "BrianKrebs"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641a92a8d",
-   "_first_seen": "2026-12-11T13:48:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641a9d887": {
-   "title": "Lady Gaga in »The Witcher 4«: Popstar übernimmt Rolle in Videospiel",
-   "url": "https://www.spiegel.de/netzwelt/games/lady-gaga-in-the-witcher-4-popstar-uebernimmt-rolle-in-videospiel-a-16ff00ee-28db-4a86-8694-8618d61ecc34#ref=rss",
-   "content_html": "Lady Gaga hat ihr Schauspieltalent schon mehrfach unter Beweis gestellt. Nun mimt sie in einem Videospiel eine blutrünstige Statthalterin. Damit könne sie sich identifizieren.",
-   "date_published": "2026-12-11T13:12:28+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://cdn.prod.www.spiegel.de/images/f4bdd658-7d25-4b13-87db-0df6ae62e318_w520_r2.08_fpx48.67_fpy45.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641a9d887",
-   "_first_seen": "2026-12-11T13:48:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641aa3021": {
-   "title": "Golem-Community: Gute Software entsteht nicht nur im eigenen Kosmos",
-   "url": "https://www.golem.de/news/golem-community-gute-software-entsteht-nicht-nur-im-eigenen-kosmos-2612-216004.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216004-612268-612266_rc.jpg\" width=\"416\" height=\"234\" alt=\"216004-612268-612266_rc.jpg\">Wir bringen erfahrene Softwareentwickler in unserer Community zusammen - unabhängig von Programmiersprache, Spezialisierung und Branche. (<a href=\"https://www.golem.de/specials/golem.de/\">In eigener Sache</a>, <a href=\"https://www.golem.de/specials/wissen/\">Wissen</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216004&amp;page=1&amp;ts=1796994001\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-11T13:10:04+00:00",
-   "authors": [
-    {
-     "name": "Andrea Pawlowski"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641aa3021",
-   "_first_seen": "2026-12-11T13:48:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641aa357d": {
-   "title": "heise-Angebot: iX-Workshop: Mit Kubernetes zur effizienten Container-Orchestrierung",
-   "url": "https://www.heise.de/news/iX-Workshop-Mit-Kubernetes-zur-effizienten-Container-Orchestrierung-11548517.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/iX-Workshop-Mit-Kubernetes-zur-effizienten-Container-Orchestrierung-11548517.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/4/2/9/kubernetes_fuer_linux-administratoren_ticker-1920x1080px-9aa6407887685c44.png\" alt=\"iX-Workshop: Linux-Server härten\"></a></p><p>Von der Automatisierung bis zur Wartung – ein praxisorientierter Einstieg in die Container-Orchestrierung mit Kubernetes.</p>",
-   "date_published": "2026-12-11T13:09:54+00:00",
-   "authors": [
-    {
-     "name": "Ilona Krause"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641aa357d",
-   "_first_seen": "2026-12-11T13:48:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641aa3574": {
-   "title": "Samba-Sicherheitsupdate stopft gravierende Sicherheitslücken",
-   "url": "https://www.heise.de/news/Sicherheitsreleases-Samba-Updates-stopfen-kritische-Sicherheitsluecke-11557639.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Sicherheitsreleases-Samba-Updates-stopfen-kritische-Sicherheitsluecke-11557639.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/0/6/9/2026-12-11-Samba-Logo-Sicheheit-Problem-0548e363b4dfeb0f.png\" alt=\"Das Wort SAMBA vor einem Hintergrund aus grünem Code\"></a></p><p>Das Samba-Entwicklerteam hat Updates für die quelloffene SMB-Software veröffentlicht. Admins sollten sie zügig anwenden.</p>",
-   "date_published": "2026-12-11T13:09:54+00:00",
-   "authors": [
-    {
-     "name": "Dirk Knop"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641aa3574",
-   "_first_seen": "2026-12-11T13:48:44+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7641b93fae": {
    "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
    "url": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
@@ -9220,6 +9046,117 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7646791542",
    "_first_seen": "2026-12-16T12:55:35+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76468aa37d": {
+   "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
+   "url": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
+   "content_html": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration roadmap to accelerate work on identity, digital signatures, and public/private keys.",
+   "date_published": "2026-12-16T13:43:07+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltdf57e923c66578ef/6b229390b448d9272e5771ee/Crisis-Planning-XiXinXing-Alamy.jpg?width=1600&amp;quality=80&amp;disable=upscale"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Jeffrey Schwartz"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76468aa37d",
+   "_first_seen": "2026-12-16T13:46:25+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76468ae08e": {
+   "title": "Von Openoffice bis Virtualbox: Was Oracle kaufen, aber nicht kontrollieren kann",
+   "url": "https://www.golem.de/news/von-openoffice-bis-virtualbox-was-oracle-kaufen-aber-nicht-kontrollieren-kann-2612-216450.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216450-614393-614391_rc.jpg\" width=\"416\" height=\"234\" alt=\"216450-614393-614391_rc.jpg\">MySQL, Java, Openoffice und andere Projekte nahmen unter Oracle sehr unterschiedliche Wege. Nicht alle blieben beim Konzern. Von Mike Faust (<a href=\"https://www.golem.de/specials/open-source/\">Open Source</a>, <a href=\"https://www.golem.de/specials/mysql/\">MySQL</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216450&amp;page=1&amp;ts=1797427802\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-16T13:41:26+00:00",
+   "authors": [
+    {
+     "name": "Mike Faust"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76468ae08e",
+   "_first_seen": "2026-12-16T13:46:25+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764676654c": {
+   "title": "heise-Angebot: iX-Workshop: Security Assessments mit lokaler KI durchführen",
+   "url": "https://www.heise.de/news/iX-Workshop-Security-Assessments-mit-lokaler-KI-durchfuehren-11546903.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/iX-Workshop-Security-Assessments-mit-lokaler-KI-durchfuehren-11546903.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/6/1/3/Security-Assessments_ticker_1920x1080-9da3823e9c2536e9.png\" alt=\"Security Assessments mit lokaler KI: Schwachstellen finden, verifizieren und bewerten\"></a></p><p>Lokale KI für Security Assessments einsetzen, Schwachstellen technisch verifizieren, Risiken bewerten und belastbare Prüfnachweise erstellen.</p>",
+   "date_published": "2026-12-16T13:17:15+00:00",
+   "authors": [
+    {
+     "name": "Ilona Krause"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764676654c",
+   "_first_seen": "2026-12-16T13:46:25+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646766549": {
+   "title": "Klassisches Outlook bleibt bis mindestens 2035",
+   "url": "https://www.heise.de/news/Klassisches-Outlook-bleibt-bis-mindestens-2035-11563224.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Klassisches-Outlook-bleibt-bis-mindestens-2035-11563224.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/8/8/5/2025-06-06-Startmenue-Neues-Outlook-6eab508278aff605.jpeg\" alt=\"Das Startmenü von Windows 11 zeigt die Suchleiste und Apps wie Outlook und Paint.\"></a></p><p>Seit längerem drängelt Microsoft Kunden zum „neuen Outlook“, das alle Daten in die Cloud verfrachtet. Nun folgt die Kehrtwende.</p>",
+   "date_published": "2026-12-16T13:17:15+00:00",
+   "authors": [
+    {
+     "name": "Dirk Knop"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646766549",
+   "_first_seen": "2026-12-16T13:46:25+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646766546": {
+   "title": "Audi-Werk in Georgia: VW-Aufsichtsrat genehmigt 4-Milliarden-Dollar-Projekt",
+   "url": "https://www.heise.de/news/VW-Aufsichtsrat-gibt-gruenes-Licht-Audi-baut-erstes-US-Werk-in-Georgia-11563170.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/VW-Aufsichtsrat-gibt-gruenes-Licht-Audi-baut-erstes-US-Werk-in-Georgia-11563170.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/8/5/8/zwischenablage-20261216-131859_ausschnitt-6b70227a6ef0c67f.png\" alt=\"Audi in den USA\"></a></p><p>Nach Audis Aufsichtsrat stimmt auch der von Volkswagen dem Werk in Georgia zu. Vier Milliarden Dollar sollen fließen, gebaut werden sollen große SUV-Modelle.</p>",
+   "date_published": "2026-12-16T13:17:15+00:00",
+   "authors": [
+    {
+     "name": "Florian Pillau"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646766546",
+   "_first_seen": "2026-12-16T13:46:25+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764676f041": {
+   "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
+   "url": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/10/Oracle.jpeg\" alt=\"Oracle.jpeg\"></p><p>Oracle rolled out 305 new security patches, including one for Oracle24Shell, a critical Database flaw lingering for 24 years.</p> \n<p>The post <a href=\"https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/\">Oracle Patches 797 Vulnerabilities With December 2026 CSPU</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-16T13:13:33+00:00",
+   "authors": [
+    {
+     "name": "Ionut Arghire"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764676f041",
+   "_first_seen": "2026-12-16T13:46:25+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646774cd1": {
+   "title": "Webinar: How browser-based attacks bypass traditional security defenses",
+   "url": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/15/web-browser-windows-attack.jpg\" alt=\"web-browser-windows-attack.jpg\"></p>Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [...]",
+   "date_published": "2026-12-16T13:10:59+00:00",
+   "authors": [
+    {
+     "name": "BleepingComputer"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646774cd1",
+   "_first_seen": "2026-12-16T13:46:25+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76467050df": {
+   "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
+   "url": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2025/12/cyber-security-investment.jpeg\" alt=\"cyber-security-investment.jpeg\"></p><p>The data security company has raised $2.4 billion this year and plans to accelerate its expansion in AI agent security.</p> \n<p>The post <a href=\"https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/\">$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-16T13:04:29+00:00",
+   "authors": [
+    {
+     "name": "SecurityWeek News"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76467050df",
+   "_first_seen": "2026-12-16T13:46:25+00:00"
   }
  }
 }
