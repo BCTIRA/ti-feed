@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-16T04:36:26+00:00",
+ "updated": "2026-12-16T05:18:49+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-15T12:41:17+00:00",
-  "newest": "2026-12-16T04:17:34+00:00",
-  "new_items": 1
+  "oldest": "2026-12-15T12:47:45+00:00",
+  "newest": "2026-12-16T05:15:55+00:00",
+  "new_items": 4
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764178c5f5": {
@@ -237,19 +237,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76416390a8",
-   "_first_seen": "2026-12-11T07:09:13+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76416c25e8": {
-   "title": "heise+ | Terminator im Heimkinotest: I’ll be back in 4K und Atmos",
-   "url": "https://www.heise.de/tests/Terminator-im-Heimkinotest-I-ll-be-back-in-4K-und-Atmos-11551342.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "content_html": "<p><a href=\"https://www.heise.de/tests/Terminator-im-Heimkinotest-I-ll-be-back-in-4K-und-Atmos-11551342.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/8/6/1/title_t00.mkv_snapshot_00.55.40.879-ed83f0ba4146e0ef.png\" alt=\"Terminator\"></a></p><p>Der erste Terminator ist der kompromissloseste und erhält in 4K erstmals deutschen Atmos-Ton. Wir prüfen, ob Camerons KI-Revisionismus zu weit geht.</p>",
-   "date_published": "2026-12-11T05:16:45+00:00",
-   "authors": [
-    {
-     "name": "Timo Wolters"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76416c25e8",
    "_first_seen": "2026-12-11T07:09:13+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e76418b8dac": {
@@ -9198,6 +9185,60 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764630b1b3",
    "_first_seen": "2026-12-16T04:36:26+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76464b60b0": {
+   "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/15/microsoft365.jpg\" alt=\"microsoft365.jpg\"></p>A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
+   "date_published": "2026-12-16T05:15:55+00:00",
+   "authors": [
+    {
+     "name": "Bill Toulas"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76464b60b0",
+   "_first_seen": "2026-12-16T05:18:49+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76464b6123": {
+   "title": "„Avengers: Doomsday“: Das allerletzte Aufgebot",
+   "url": "https://www.heise.de/meinung/Avengers-Doomsday-Das-allerletzte-Aufgebot-11562297.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/meinung/Avengers-Doomsday-Das-allerletzte-Aufgebot-11562297.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/4/0/7/20261216-022237-e4416699c8d58bbd.png\" alt=\"Doctor Doom steht im Nebel\"></a></p><p>Marvel bringt Avengers, X-Men und die Fantastic Four zurück ins Kino. Leider fehlte dafür eine gute Idee: „Avengers: Doomsday“ ist seelenloser Slop.</p>",
+   "date_published": "2026-12-16T05:15:54+00:00",
+   "authors": [
+    {
+     "name": "Volker Briegleb"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76464b6123",
+   "_first_seen": "2026-12-16T05:18:49+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764634d11a": {
+   "title": "Security vendor Trend Micro’s Japanese operation succumbs to NemesIIS attack",
+   "url": "https://www.theregister.com/security/2026/12/16/security-vendor-trend-micros-japanese-operation-succumbs-to-nemesiis-attack/5316920",
+   "content_html": "What’s the best metaphor here? A plumber with a leaky tap? Shoemaker’s children running around barefoot? Or perhaps a Reg reader with flaky Wi-Fi at home? We’re asking because security vendor Trend Micro has fallen victim to an attacker who exploited the so-called NemesIIS bug, the critical-rated flaw in Microsoft’s IIS and .NET Framework. On Tuesday, the Tokyo-headquartered company revealed unknown attackers exploited the flaw on one server and gained access to a partner portal. The attacker stole partner company names, usernames, email addresses, and passwords. The security company quickly changed all partners’ passwords and says it has found no unauthorized logins. Other Trend Micro customers may have something to worry about, too, as machine translation of the company’s announcement states “some customers” are also impacted. The document also includes a request for customers to consider changing any passwords they re-use, and to be careful of suspicious emails that might be impersonation attempts. While it’s obviously embarrassing for a security company to get hacked, this incident is also an example of how hard it is to defend infrastructure these days because Trend Micro says it identified “over 50,000 assets” that are susceptible to NemesIIS attacks and “immediately implemented defensive measures.” The post says Trend Micro also “detected and contained attack attempts at an early stage.” The company might take a little comfort in the fact that it is far from alone in having been nipped by NemesIIS. On Wednesday, rival security outfit Huntress said it’s spotted 2,945 organizations fall victim to attacks. Organizations including NASA and the US Department of Energy have also been the target of successful exploitation attempts. The outlook is grim for the unpatched because researchers have detected a worm named NemesIIS Autohunt that automates the process of finding exposed systems and then infecting them. ®",
+   "date_published": "2026-12-16T05:01:27+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=253100&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764634d11a",
+   "_first_seen": "2026-12-16T05:18:49+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646361edb": {
+   "title": "Urheberrechtsabgabe: GMX streicht Österreichern die Gratis-Cloud",
+   "url": "https://www.heise.de/news/Urheberrechtsabgabe-GMX-streicht-Oesterreichern-die-Gratis-Cloud-11562303.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Urheberrechtsabgabe-GMX-streicht-Oesterreichern-die-Gratis-Cloud-11562303.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/4/1/0/Harddrive-668efd306f34c143.jpeg\" alt=\"magentische Scheiben, darüver darüber ein Schreib-Lese-Kopf\"></a></p><p>4 Gigabyte Online-Speicher gibt es bei gebührenfreien GMX-Konten gratis dazu. In Österreich ist bald Schluss damit. Grund ist eine neue Urheberrechtsabgabe.</p>",
+   "date_published": "2026-12-16T04:46:28+00:00",
+   "authors": [
+    {
+     "name": "Daniel AJ Sokolov"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646361edb",
+   "_first_seen": "2026-12-16T05:18:49+00:00"
   }
  }
 }
