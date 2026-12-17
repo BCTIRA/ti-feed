@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-17T11:44:25+00:00",
+ "updated": "2026-12-17T12:20:58+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-16T21:17:14+00:00",
-  "newest": "2026-12-17T11:42:58+00:00",
-  "new_items": 11
+  "oldest": "2026-12-16T22:44:15+00:00",
+  "newest": "2026-12-17T12:16:04+00:00",
+  "new_items": 8
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e7640257bab": {
@@ -44,32 +44,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7640274f1a",
-   "_first_seen": "2026-12-12T13:09:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7640227057": {
-   "title": "heise-Angebot: Horizons by heise #27: Tickets für den Digitalkongress in Hannover sind online",
-   "url": "https://www.heise.de/news/Horizons-by-heise-27-Tickets-fuer-den-Digitalkongress-in-Hannover-sind-online-11557674.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Horizons-by-heise-27-Tickets-fuer-den-Digitalkongress-in-Hannover-sind-online-11557674.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/0/8/7/Horizons27_Ticker_1-e727f32f17b808e6.jpeg\" alt=\"\"></a></p><p>Am 14. September 2027 trifft sich die Digitalszene im Alten Rathaus Hannover. Der Vorverkauf für die Horizons by heise #27 hat begonnen.</p>",
-   "date_published": "2026-12-12T12:07:54+00:00",
-   "authors": [
-    {
-     "name": "Carla Maria Hoppe"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7640227057",
-   "_first_seen": "2026-12-12T13:09:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764022ddaf": {
-   "title": "Studie: Viele DSL-Kunden wollen Glasfaser - aber nicht mehr zahlen",
-   "url": "https://www.golem.de/news/studie-viele-dsl-kunden-wollen-glasfaser-aber-nicht-mehr-zahlen-2612-216314.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216314-613742-613740_rc.jpg\" width=\"416\" height=\"234\" alt=\"216314-613742-613740_rc.jpg\">Fast die Hälfte der DSL-Kunden will bis 2030 wechseln. Preisgarantien und monatliche Kündigungsmöglichkeiten sind ihnen wichtiger als Rabatte. (<a href=\"https://www.golem.de/specials/glasfaser/\">Glasfaser</a>, <a href=\"https://www.golem.de/specials/dsl/\">DSL</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216314&amp;page=1&amp;ts=1797076681\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-12T12:03:07+00:00",
-   "authors": [
-    {
-     "name": "Peter Steinlechner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764022ddaf",
    "_first_seen": "2026-12-12T13:09:31+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e76403db85a": {
@@ -10216,6 +10190,110 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7645139425",
    "_first_seen": "2026-12-17T11:44:25+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764529fd2d": {
+   "title": "Apple erlaubt App-Wechsel mit Datenübernahme unter iOS 27.2",
+   "url": "https://www.heise.de/news/Apple-erlaubt-App-Wechsel-mit-Datenuebernahme-unter-iOS-27-2-11564456.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Apple-erlaubt-App-Wechsel-mit-Datenuebernahme-unter-iOS-27-2-11564456.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/5/0/8/shutterstock_2425555977-5a24b1f0e854d144.jpeg\" alt=\"Nahaufnahme des App-Store-Symbols auf einem Smartphone-Bildschirm\"></a></p><p>Mit iOS 27.2 und iPadOS 27.2 können Entwickler Nutzern den Wechsel zu einer neuen App samt Daten und Einstellungen anbieten.</p>",
+   "date_published": "2026-12-17T12:16:04+00:00",
+   "authors": [
+    {
+     "name": "Malte Kirchner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764529fd2d",
+   "_first_seen": "2026-12-17T12:20:58+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76452a7d5e": {
+   "title": "Diebstahl von KI-Hardware: Polizei stellt Nvidia-Chips im Wert von über 200 Millionen US-Dollar sicher",
+   "url": "https://www.golem.de/news/diebstahl-von-ki-hardware-polizei-stellt-nvidia-chips-im-wert-von-ueber-200-millionen-us-dollar-sicher-2612-216502.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216502-614638-614636_rc.jpg\" width=\"416\" height=\"234\" alt=\"216502-614638-614636_rc.jpg\">Die US-Polizei konnte zwei Sattelauflieger voll Nvidia-Chips sicherstellen, den Diebstahl eines dritten verhindern und zwei Personen verhaften. (<a href=\"https://www.golem.de/specials/nvidia/\">Nvidia</a>, <a href=\"https://www.golem.de/specials/cpu/\">Prozessor</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216502&amp;page=1&amp;ts=1797509402\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-17T12:12:40+00:00",
+   "authors": [
+    {
+     "name": "Mike Faust"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76452a7d5e",
+   "_first_seen": "2026-12-17T12:20:58+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76452aeb2c": {
+   "title": "New Cryptanalytic Results Against ECC",
+   "url": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
+   "content_html": "<p>Eike Kiltz, a human cryptographer, just published a <a href=\"https://hexagonmath.org/pdf/2612.03048v1\">new cryptanalytic result</a> against ECC. He improved on <a href=\"https://hexagonmath.org/pdf/2612.02490v1\">another cryptanalytic result</a>, published by Kaiya Zhang, another human cryptographer, just a day earlier.</p> \n<p>Thomas Ptacek’s <a href=\"https://news.ycombinator.com/item?id=50926820\">comments</a>:</p> \n<blockquote><p>If this holds this is a huge result. The constant factor in Zhang’s attack from yesterday was sqrt(12), and at that bound the crossover point for this attack (where it starts beating Pollard’s rho) was impractical and past mainstream curve strength. At c=2, rather than c=sqrt(12), we’d be in “P-256 and secp256k1 are dead” terrain. But the bounds currently hide a huge constant factor that takes the attack off the table as stated.</p> \n<p>Still, a drastic change in the trajectory of this line of attacks, in the span of just 12-24 hours.</p> \n<p>Note that the author of this work and Zhang himself are both academic cryptographer/mathematicians.</p></blockquote> \n<p>Did either of these cryptographers use AI to help them with their research? I actually don’t care. It’s a really exciting time in cryptography right now.</p> \n<p>Related: An amusing <a href=\"//www.int08h.com/post/p-256-obituary/\">obituary</a> for ECC P-256.</p>",
+   "date_published": "2026-12-17T12:09:38+00:00",
+   "authors": [
+    {
+     "name": "Bruce Schneier"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76452aeb2c",
+   "_first_seen": "2026-12-17T12:20:58+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76452b44b1": {
+   "title": "Vibecoding comes to the mercenary spyware business",
+   "url": "https://cyberscoop.com/citizen-lab-candiru-vibecoding-ai-wechat-zero-click-exploit/",
+   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2304915683.jpg\" alt=\"GettyImages-2304915683.jpg\"></p><p>The mercenary spyware firms are vibecoding.</p> \n \n \n \n<p>Or, at least, that’s what one of them looks to have done in order to develop an exploit, according to research The Citizen Lab at the University of Toronto <a href=\"https://citizenlab.ca/research/candirus-zero-click-exploit-against-android-wechat-users/\">published Thursday</a>. And it was the vibecoding that helped clue the researchers to notice it.</p> \n \n \n \n<p>The firm Candiru developed an exploit, seemingly aided by artificial intelligence, to target users of the Chinese WeChat messaging app with the intention of infecting them with spyware. The developers left it exposed on the open internet, so when the researchers found their infrastructure during <a href=\"https://cyberscoop.com/adfection-zero-click-spyware-discover-tech/\">another investigation</a>, they were able to see the apparent vibe-coded panel.</p> \n \n \n \n<p>While it was their undoing this time, AI might become a tool that shakes up the spyware business, The Citizen Lab concluded.</p> \n \n \n \n<p>“AI has come to mercenary hacking, and it will boost attackers’ capability and agility,” said Bill Marczak, senior researcher. “Attackers will build and sell more exploit chains that can hack more users, and they will adapt faster when their bugs are patched.”</p> \n \n \n \n<p>“Mercenary hacking is no longer only a problem for the top global chat platforms,” he continued. “AI drastically reduces barriers to entry for exploit research and development against new targets. This means that more attackers can afford to hack their way further and further down the list of popular apps.”</p> \n \n \n \n<p>Candiru developed the prototype for a zero-click, remote code execution exploit and began putting it into production. The only thing a user would have had to do to get infected was open WeChat. But The Citizen Lab notified WeChat of the issue in October, and the company mitigated it.</p> \n \n \n \n<p>It’s usually difficult to determine which mercenary spyware firm customer is infecting victims.. Researchers who reviewed logs that were left publicly available on a server that appeared to be operated by Candiru saw evidence of the exploit being sent to WeChat numbers in China, Finland, Israel and Yemen.</p> \n \n \n \n<p>The exploit could’ve been useful to any governments who want to infect phones that have WeChat on them, Marczak said. “So probably a reasonable overlap of Chinese speaking people, and people in Southeast Asia,” he said. “We don’t have visibility on customer activity.”</p> \n \n \n \n<p>Chinese government surveillance of WeChat has long been a source of concern for governments outside China.</p> \n \n \n \n<p>Despite how the vibecoding exposed the exploit, there were signs of it being effectively crafted, the report noted.</p> \n \n \n \n<p>“The genius of this exploit chain is that each bug alone is simple, and offers little to an attacker.  But, when you chain them all together, the result is formidable and complex,” Marczak said. “The simplicity of the bugs that attackers found in WeChat is quite eye-opening.  It seems likely that beyond the top global chat apps, there is substantial low-hanging fruit for both attackers and defenders.”</p> \n \n \n \n<p>The report said the findings point to a potential fragmentation of the spyware industry going forward, making it harder for researchers to track abuses.</p> \n \n \n \n<p>“We expect a growing number of governments to experiment with using LLMs at various parts of</p> \n \n \n \n<p>the mercenary spyware pipeline, ranging from implant design, to analysis pipelines,” it states. “This shift will likely increase the demand for exploits, as well as for more modular pieces of mercenary spyware code, rather than turnkey services.”</p> \n \n \n \n<p></p> \n<p>The post <a href=\"https://cyberscoop.com/citizen-lab-candiru-vibecoding-ai-wechat-zero-click-exploit/\">Vibecoding comes to the mercenary spyware business</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
+   "date_published": "2026-12-17T12:07:10+00:00",
+   "authors": [
+    {
+     "name": "Tim Starks"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76452b44b1",
+   "_first_seen": "2026-12-17T12:20:58+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76451411cc": {
+   "title": "Beal-Vermutung: OpenAI will 1-Million-Dollar-Problem gelöst haben",
+   "url": "https://www.golem.de/news/beal-vermutung-openai-will-1-million-dollar-problem-geloest-haben-2612-216499.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216499-614624-614622_rc.jpg\" width=\"416\" height=\"234\" alt=\"216499-614624-614622_rc.jpg\">OpenAIs KI hat eine neue Veröffentlichung erstellt, die ein weiteres mathematisches Problem gelöst haben soll. Hierfür ist ein Preisgeld ausgesetzt. (<a href=\"https://www.golem.de/specials/innovation-und-forschung/\">Innovation &amp; Forschung</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216499&amp;page=1&amp;ts=1797508322\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-17T12:01:39+00:00",
+   "authors": [
+    {
+     "name": "Johannes Hiltscher"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76451411cc",
+   "_first_seen": "2026-12-17T12:20:58+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645147e09": {
+   "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+   "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/12/exploit-cyberattack-hacking.webp\" alt=\"exploit-cyberattack-hacking.webp\"></p><p>Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process.</p> \n<p>The post <a href=\"https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/\">Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-17T11:58:51+00:00",
+   "authors": [
+    {
+     "name": "Ionut Arghire"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645147e09",
+   "_first_seen": "2026-12-17T12:20:58+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764514e7a1": {
+   "title": "KI-Kritik von Fotografen: Adobe frickelt Panikknopf bei Photoshop rein",
+   "url": "https://www.heise.de/news/KI-Kritik-von-Fotografen-Adobe-frickelt-Panikknopf-bei-Photoshop-rein-11564390.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/KI-Kritik-von-Fotografen-Adobe-frickelt-Panikknopf-bei-Photoshop-rein-11564390.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/4/7/5/shutterstock_719314501-1ebb2a3adfec370d.jpeg\" alt=\"Das Adobe-Logo an einer Wand\"></a></p><p>Nach heftiger Kritik von Fotografen hat Adobe reagiert. Ein neuer Zentralschalter knipst nun KI bei Photoshop und Lightroom aus.</p>",
+   "date_published": "2026-12-17T11:55:55+00:00",
+   "authors": [
+    {
+     "name": "Jörg Breithut"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764514e7a1",
+   "_first_seen": "2026-12-17T12:20:58+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764516655d": {
+   "title": "Windows Server 2028 Preview ausprobiert",
+   "url": "https://www.heise.de/tests/Windows-Server-2028-Preview-ausprobiert-11562602.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/tests/Windows-Server-2028-Preview-ausprobiert-11562602.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/5/6/1/shutterstock_716644870-f4656bcb83398937.jpeg\" alt=\"Ein Microsoft-Logo leuchtet an der Glasfront eines Gebäudes, in dem Menschen sitzen.\"></a></p><p>Die Preview von Windows Server 2028 enthält gehärtete Voreinstellungen. Im Test zeigt sich, wo das Upgrade hakt und welche Altlasten Admins ablösen müssen.</p>",
+   "date_published": "2026-12-17T11:45:11+00:00",
+   "authors": [
+    {
+     "name": "Thomas Joos"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764516655d",
+   "_first_seen": "2026-12-17T12:20:58+00:00"
   }
  }
 }
