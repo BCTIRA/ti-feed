@@ -1,25 +1,12 @@
 {
- "updated": "2026-12-17T18:28:13+00:00",
+ "updated": "2026-12-17T19:16:14+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-17T12:07:10+00:00",
-  "newest": "2026-12-17T18:17:53+00:00",
-  "new_items": 5
+  "oldest": "2026-12-17T12:16:04+00:00",
+  "newest": "2026-12-17T19:14:22+00:00",
+  "new_items": 3
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e76405bba3a": {
-   "title": "Top 10: Die beste Heißluftfritteuse ab 50 € im Test – Cosori Airfryer vor Ninja",
-   "url": "https://www.heise.de/bestenlisten/testsieger/top-10-die-beste-heissluftfritteuse-ab-50-euro-im-test-cosori-airfryer-vor-ninja/c7y04fp?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p>Heißluftfritteusen erlauben einfaches, fettarmes Garen ab 50 Euro. Manche, wie der Testsieger Cosori, bieten sogar eine App.</p>",
-   "date_published": "2026-12-12T19:08:11+00:00",
-   "authors": [
-    {
-     "name": "heise online"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76405bba3a",
-   "_first_seen": "2026-12-12T19:49:08+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e76405db182": {
    "title": "Großbritannien: Atomenergiebehörde meldet Hackerangriff",
    "url": "https://www.spiegel.de/netzwelt/netzpolitik/grossbritannien-atomenergiebehoerde-meldet-hackerangriff-a-4fe06459-5a4a-4b0a-bbdd-4f13a6ce8c37#ref=rss",
@@ -11356,6 +11343,52 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76455fb40a",
    "_first_seen": "2026-12-17T18:28:13+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645550d31": {
+   "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+   "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+   "content_html": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. \n \nWhat's interesting this week is how little some of these attacks depend on new technology. Old bugs are still paying off.",
+   "date_published": "2026-12-17T19:14:22+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7Z6SCqJVoA-f_DEmWLBSgke6Yy0TZB1LtUZKK6sbZCZwkqbt64WWYWZtmt6T3aO6GQ50lATBv_VvNoQv65F0atZ-bea439drBQOPC8kQXst-19TE213F5QtDvffI6U3ZcfL-5mas0wAGoRtzHnYXPN3dEAaFhypIr-aeVsGL_SoUwF34oSy7_5kvOv-HO/s1600/recap-2026.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645550d31",
+   "_first_seen": "2026-12-17T19:16:14+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764555a0aa": {
+   "title": "Top 5: Die beste Partybox im Test – JBL, Teufel & Co. holen den Club nach Hause",
+   "url": "https://www.heise.de/bestenlisten/testsieger/top-5-die-beste-partybox-im-test-jbl-teufel-und-co-holen-den-club-nach-hause/rbt19wd?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p>Welche ist die beste Partybox? Im Test treten fünf Akku-Boxen von JBL, Teufel, Sony und Marshall an. Eine bringt Clubsound in Garten und Keller.</p>",
+   "date_published": "2026-12-17T19:09:55+00:00",
+   "authors": [
+    {
+     "name": "heise online"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764555a0aa",
+   "_first_seen": "2026-12-17T19:16:14+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645508d54": {
+   "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
+   "url": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
+   "content_html": "<p>The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws.</p> \n<p>The post <a href=\"https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/\">PHP Security Updates Resolve Critical Code Execution Vulnerabilities</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-17T18:46:56+00:00",
+   "authors": [
+    {
+     "name": "Ionut Arghire"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645508d54",
+   "_first_seen": "2026-12-17T19:16:14+00:00"
   }
  }
 }
