@@ -1,58 +1,12 @@
 {
- "updated": "2026-12-17T11:07:30+00:00",
+ "updated": "2026-12-17T11:44:25+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-16T19:34:46+00:00",
-  "newest": "2026-12-17T11:05:58+00:00",
-  "new_items": 10
+  "oldest": "2026-12-16T21:17:14+00:00",
+  "newest": "2026-12-17T11:42:58+00:00",
+  "new_items": 11
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e76402d34fe": {
-   "title": "Brasilien führt Digitalsteuer für Big-Tech-Konzerne ein",
-   "url": "https://www.heise.de/news/Brasilien-fuehrt-Digitalsteuer-fuer-Big-Tech-Konzerne-ein-11558492.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Brasilien-fuehrt-Digitalsteuer-fuer-Big-Tech-Konzerne-ein-11558492.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/4/9/9/shutterstock_1843818607-1951f698a28f06df.jpeg\" alt=\"Münzstapel auf einer Tastatur\"></a></p><p>Das Abgeordnetenhaus billigte den Gesetzentwurf: Ab April müssen Big-Tech-Firmen fünf Prozent ihres Umsatzes mit digitalen Diensten in Brasilien abführen.</p>",
-   "date_published": "2026-12-12T11:37:31+00:00",
-   "authors": [
-    {
-     "name": "dpa"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76402d34fe",
-   "_first_seen": "2026-12-12T11:38:20+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76402d8622": {
-   "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
-   "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
-   "content_html": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. \n \nHCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported unauthorized access to it. The incident page still listed a full outage today, with no date for",
-   "date_published": "2026-12-12T11:34:07+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjIWHRolW6VYP-ASE7_1pX5zTQyBV2aJUtmoYZudzBBODqG1Y9Bk53Z23jiwKmXiP9UN_Ax_Lj6Ip1268nELmrbKNtWurMzW-TDS97NdfVciOVgIMYvqeRBZM7h_WwUT-37iZr1d5Ewozw7zQqvUeGQUTKvfbZwmqPopbnog7m-RzCtJHLFVpQ2K-i-T3Y/s1600/hash-corp.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76402d8622",
-   "_first_seen": "2026-12-12T11:38:20+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76402f6dc0": {
-   "title": "CD Projekt Red: Ich finde Lady Gaga in The Witcher 4 eher gaga als gut",
-   "url": "https://www.golem.de/news/cd-projekt-red-ich-finde-lady-gaga-in-the-witcher-4-eher-gaga-als-gut-2612-216311.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216311-613734-613732_rc.jpg\" width=\"416\" height=\"234\" alt=\"216311-613734-613732_rc.jpg\">Keanu Reeves in Cyberpunk 2077 war eine geniale Besetzung. Lady Gaga in The Witcher 4 wirkt auf mich dagegen wie ein teurer Marketinggag. (<a href=\"https://www.golem.de/specials/the-witcher-4/\">The Witcher 4</a>, <a href=\"https://www.golem.de/specials/rollenspiel/\">Rollenspiel</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216311&amp;page=1&amp;ts=1797073922\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-12T11:13:57+00:00",
-   "authors": [
-    {
-     "name": "Peter Steinlechner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76402f6dc0",
-   "_first_seen": "2026-12-12T11:38:20+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7640257bab": {
    "title": "Anzeige: IT-Jobs in Administration, Softwareentwicklung und Cybersecurity",
    "url": "https://www.golem.de/news/anzeige-it-jobs-in-administration-softwareentwicklung-und-cybersecurity-2612-216271.html",
@@ -10119,6 +10073,149 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76451f60e2",
    "_first_seen": "2026-12-17T11:07:30+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764516b574": {
+   "title": "Anzeige: Wärmebildkamera für iOS und Android-Handys rund 50 Euro günstiger",
+   "url": "https://www.golem.de/news/anzeige-waermebildkamera-fuer-ios-und-android-handys-rund-50-euro-guenstiger-2612-216500.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216500-614628-614626_rc.jpg\" width=\"416\" height=\"234\" alt=\"216500-614628-614626_rc.jpg\">Mit Topdons Wärmebildkamera fürs Handy werden Wärmebrücken am Haus direkt gefunden. Bei Amazon ist sie für unter 260 Euro im Angebot. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>, <a href=\"https://www.golem.de/specials/amazon/\">Amazon</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216500&amp;page=1&amp;ts=1797507301\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-17T11:42:58+00:00",
+   "authors": [
+    {
+     "name": "Erik Körner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764516b574",
+   "_first_seen": "2026-12-17T11:44:25+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764517c952": {
+   "title": "TeamViewer: Lücken ermöglichen Rechteausweitung und Schreiben von Dateien",
+   "url": "https://www.heise.de/news/TeamViewer-Luecken-ermoeglichen-Rechteausweitung-und-Schreiben-von-Dateien-11564156.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/TeamViewer-Luecken-ermoeglichen-Rechteausweitung-und-Schreiben-von-Dateien-11564156.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/3/5/8/shutterstock_1460605943-e4e4fade762fe34f.jpeg\" alt=\"Das TeamViewer-Logo, betrachtet durch eine Lupe.\"></a></p><p>TeamViewer verteilt Updates, die hochriskante Schwachstellen in der Fernwartungssoftware schließen. Die Lücken erlauben etwa Rechteausweitung.</p>",
+   "date_published": "2026-12-17T11:35:17+00:00",
+   "authors": [
+    {
+     "name": "Dirk Knop"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764517c952",
+   "_first_seen": "2026-12-17T11:44:25+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764510444d": {
+   "title": "Social Media: EU verlangt Umbau von Tiktok und verhängt 1,9 Milliarden Euro Strafe",
+   "url": "https://www.golem.de/news/social-media-eu-verlangt-umbau-von-tiktok-und-verhaengt-1-9-milliarden-euro-strafe-2612-216498.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216498-614620-614618_rc.jpg\" width=\"416\" height=\"234\" alt=\"216498-614620-614618_rc.jpg\">Endlos scrollen bis tief in die Nacht: Die EU-Kommission hält Tiktok vor allem für Kinder für gesundheitsgefährdend und verlangt Änderungen. (<a href=\"https://www.golem.de/specials/tiktok/\">Tiktok</a>, <a href=\"https://www.golem.de/specials/socialnetwork/\">Soziales Netz</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216498&amp;page=1&amp;ts=1797506761\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-17T11:31:59+00:00",
+   "authors": [
+    {
+     "name": "Peter Steinlechner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764510444d",
+   "_first_seen": "2026-12-17T11:44:25+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764510f3b5": {
+   "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/10/Microsoft-IIS.jpg\" alt=\"Microsoft-IIS.jpg\"></p>Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
+   "date_published": "2026-12-17T11:27:24+00:00",
+   "authors": [
+    {
+     "name": "Sergiu Gatlan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764510f3b5",
+   "_first_seen": "2026-12-17T11:44:25+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645112813": {
+   "title": "Gemini Titanium: Googles neue Cyber-KI findet 140 unbekannte Chromium-Lücken",
+   "url": "https://www.heise.de/news/Gemini-Titanium-Googles-neue-Cyber-KI-findet-140-unbekannte-Chromium-Luecken-11564194.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Gemini-Titanium-Googles-neue-Cyber-KI-findet-140-unbekannte-Chromium-Luecken-11564194.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/3/7/7/Gemini-Titanium-52ba23f03e7d74d2.png\" alt=\"Weißer Schriftzug „Gemini Titanium“ mit Gemini-Logo vor einem stilisierten blauen Schutzschild.\"></a></p><p>Titanium wurde laut Google als erstes Gemini-Modell gezielt auf das Reverse Engineering von Schadsoftware und Sicherheitstests von KI-Systemen trainiert.</p>",
+   "date_published": "2026-12-17T11:26:00+00:00",
+   "authors": [
+    {
+     "name": "Tomislav  Bezmalinović"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645112813",
+   "_first_seen": "2026-12-17T11:44:25+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764511280e": {
+   "title": "AWS-Kosten: Einfach fragen statt Konten abklappern",
+   "url": "https://www.heise.de/news/AWS-FinOps-Agent-analysiert-Kosten-organisationsweit-11564146.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/AWS-FinOps-Agent-analysiert-Kosten-organisationsweit-11564146.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/3/5/3/cloud_finanz1__1_-79fe17dc2e4bdd33.jpeg\" alt=\"Euro-Banknoten in Wolkenformen am Himmel.\"></a></p><p>AWS erweitert die Preview seines FinOps-Agenten. Er wertet nun Kosten über alle Konten einer Organisation aus und beantwortet Fragen im Chat.</p>",
+   "date_published": "2026-12-17T11:26:00+00:00",
+   "authors": [
+    {
+     "name": "Moritz Förster"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764511280e",
+   "_first_seen": "2026-12-17T11:44:25+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764511d641": {
+   "title": "Forschung: Mechanischer Computer erkennt Muster über Vibrationen",
+   "url": "https://www.golem.de/news/forschung-mechanischer-computer-erkennt-muster-ueber-vibrationen-2612-216489.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216489-614508-614506_rc.jpg\" width=\"416\" height=\"234\" alt=\"216489-614508-614506_rc.jpg\">Ein Gitter aus Magneten speichert Muster mechanisch und erkennt sie über Vibrationen. Forscher sehen darin einen Schritt zu mechanischer Intelligenz. (<a href=\"https://www.golem.de/specials/metamaterial/\">Metamaterial</a>, <a href=\"https://www.golem.de/specials/wissenschaft/\">Wissenschaft</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216489&amp;page=1&amp;ts=1797506222\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-17T11:21:15+00:00",
+   "authors": [
+    {
+     "name": "Michael Linden"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764511d641",
+   "_first_seen": "2026-12-17T11:44:25+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764512a9f0": {
+   "title": "KI findet in einer Stunde Shakespeares unbekannte Schulden in Gerichtsakten",
+   "url": "https://www.heise.de/news/KI-findet-in-einer-Stunde-Shakespeares-unbekannte-Schulden-in-Gerichtsakten-11564084.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/KI-findet-in-einer-Stunde-Shakespeares-unbekannte-Schulden-in-Gerichtsakten-11564084.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/3/2/1/Shakespeare-3e537a301c9a7ea0.png\" alt=\"Handschriftlicher Text auf Papier mit einer roten Markierung\"></a></p><p>Ein weiterer Fall zeigt, dass KI-Modelle in kürzester Zeit Forschungsarbeit erledigen können, für die Menschen bislang Monate oder gar Jahre gebraucht haben.</p>",
+   "date_published": "2026-12-17T11:15:34+00:00",
+   "authors": [
+    {
+     "name": "Martin Holland"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764512a9f0",
+   "_first_seen": "2026-12-17T11:44:25+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764512a9ed": {
+   "title": "Neue PC-Spiele im Januar 2027: „Tropico 7“",
+   "url": "https://www.heise.de/news/Neue-PC-Spiele-im-Januar-2027-Tropico-7-11563320.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Neue-PC-Spiele-im-Januar-2027-Tropico-7-11563320.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/9/3/3/Tropico_7_Aufmacher-e773ad01f80230e7.jpeg\" alt=\"Artwork des Aufbauspiels Tropico 7\"></a></p><p>Im Januar gehen unter anderem „Warhammer 40,000: Dark Heresy“, „Stranger Than Heaven“ und „Tropico 7“ an den Start.</p>",
+   "date_published": "2026-12-17T11:15:34+00:00",
+   "authors": [
+    {
+     "name": "Sebastian Minnich"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764512a9ed",
+   "_first_seen": "2026-12-17T11:44:25+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764512a9ec": {
+   "title": "heise-Angebot: NIS-2 in der Praxis – Pflichten, Haftung und Risikomanagement für KMU",
+   "url": "https://www.heise.de/news/NIS-2-in-der-Praxis-Pflichten-Haftung-und-Risikomanagement-fuer-KMU-11548279.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/NIS-2-in-der-Praxis-Pflichten-Haftung-und-Risikomanagement-fuer-KMU-11548279.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/3/1/0/nis2-classroom-banner-ticker-1920x1080px-58ce96ca0e286ea8.png\" alt=\"\"></a></p><p>Ab dem 19. Januar lernen IT-Verantwortliche und Entscheider in vier Sessions, was NIS-2 verlangt – von Pflichten und Haftung bis zum „Stand der Technik“.</p>",
+   "date_published": "2026-12-17T11:15:34+00:00",
+   "authors": [
+    {
+     "name": "Christoph Böttcher"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764512a9ec",
+   "_first_seen": "2026-12-17T11:44:25+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645139425": {
+   "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
+   "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/12/Abbott.jpeg\" alt=\"Abbott.jpeg\"></p><p>Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences.</p> \n<p>The post <a href=\"https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/\">Abbott Data Breach Reportedly Impacts 14.5 Million People</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-17T11:09:36+00:00",
+   "authors": [
+    {
+     "name": "Eduard Kovacs"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645139425",
+   "_first_seen": "2026-12-17T11:44:25+00:00"
   }
  }
 }
