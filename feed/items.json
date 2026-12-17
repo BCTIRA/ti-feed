@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-17T07:01:27+00:00",
+ "updated": "2026-12-17T08:00:15+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-16T14:09:18+00:00",
-  "newest": "2026-12-17T06:49:44+00:00",
-  "new_items": 6
+  "oldest": "2026-12-16T14:37:47+00:00",
+  "newest": "2026-12-17T07:50:42+00:00",
+  "new_items": 7
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e76401d70c7": {
@@ -33,19 +33,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76401f1627",
-   "_first_seen": "2026-12-12T08:45:35+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76401b0da5": {
-   "title": "Developer-Häppchen: Android 18 – Observability-KI-Modell für Agenten von Grafana",
-   "url": "https://www.heise.de/news/Developer-Haeppchen-Android-18-Observability-KI-Modell-fuer-Agenten-von-Grafana-11556018.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Developer-Haeppchen-Android-18-Observability-KI-Modell-fuer-Agenten-von-Grafana-11556018.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/2/4/8/shutterstock_1308890458-62e2324ee1b8ebf8.jpeg\" alt=\"Verschiedene mexikanische Speisen und Zutaten auf einem Tisch\"></a></p><p>Kleine, aber interessante Meldungshäppchen vom News-Buffet zu Eclipse, Android, Postgres, Kotlin, Swift, Grafana, Ember, Kedro, Kyuubi und Amaro.</p>",
-   "date_published": "2026-12-12T07:28:21+00:00",
-   "authors": [
-    {
-     "name": "Matthias Parbel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76401b0da5",
    "_first_seen": "2026-12-12T08:45:35+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e764014c86d": {
@@ -9546,6 +9533,104 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7646f84134",
    "_first_seen": "2026-12-17T07:01:27+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646f5e4b1": {
+   "title": "Googlebook im Test: Google verbockt die \"Zukunft des Laptops\"",
+   "url": "https://www.golem.de/news/googlebook-im-test-google-verbockt-den-start-der-zukunft-des-laptops-2612-216457.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216457-614457-614455_rc.jpg\" width=\"416\" height=\"234\" alt=\"216457-614457-614455_rc.jpg\">Die neuen Googlebooks vereinen Android-Apps, Chrome OS und das Smartphone zu einer \"neuen Kategorie von Laptops\". Das Ergebnis ist ernüchternd. Ein Test von Tobias Költzsch (<a href=\"https://www.golem.de/specials/googlebook/\">Googlebook</a>, <a href=\"https://www.golem.de/specials/google/\">Google</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216457&amp;page=1&amp;ts=1797493442\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-17T07:50:42+00:00",
+   "authors": [
+    {
+     "name": "Tobias Költzsch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646f5e4b1",
+   "_first_seen": "2026-12-17T08:00:15+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646f7181d": {
+   "title": "Videotest: GPT-6.3 Astra errät iPhone-Entsperrcodes durch Handbewegungen",
+   "url": "https://www.golem.de/news/videotest-gpt-6-3-astra-erraet-iphone-entsperrcodes-durch-handbewegungen-2612-216477.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216477-614523-614521_rc.jpg\" width=\"416\" height=\"234\" alt=\"216477-614523-614521_rc.jpg\">Für fünf Versuche wurde die PIN-Eingabe am iPhone gefilmt. Trotz verdeckten Displays erriet OpenAIs neuestes Sprachmodell den Code mehrfach. (<a href=\"https://www.golem.de/specials/chatgpt/\">ChatGPT</a>, <a href=\"https://www.golem.de/specials/iphone/\">iPhone</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216477&amp;page=1&amp;ts=1797492721\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-17T07:39:52+00:00",
+   "authors": [
+    {
+     "name": "Przemyslaw Szymanski"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646f7181d",
+   "_first_seen": "2026-12-17T08:00:15+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646f03372": {
+   "title": "Patches kommen: PHP Foundation warnt vor kritischen PHP-Lücken",
+   "url": "https://www.golem.de/news/patches-kommen-php-foundation-warnt-vor-kritischen-php-luecken-2612-216476.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216476-614518-614516_rc.jpg\" width=\"416\" height=\"234\" alt=\"216476-614518-614516_rc.jpg\"> IT-Verantwortliche sollten sich auf das anstehende PHP-Release vorbereiten. Die PHP Foundation adressiert damit teils kritische Sicherheitslücken. (<a href=\"https://www.golem.de/specials/sicherheitsluecke/\">Sicherheitslücke</a>, <a href=\"https://www.golem.de/specials/php/\">PHP</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216476&amp;page=1&amp;ts=1797492121\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-17T07:30:04+00:00",
+   "authors": [
+    {
+     "name": "Marc Stöckel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646f03372",
+   "_first_seen": "2026-12-17T08:00:15+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646f15cc0": {
+   "title": "Nach Sachsen-Anhalt: AfD will auch Brandenburg aus den Medienstaatsverträgen führen",
+   "url": "https://www.golem.de/news/nach-sachsen-anhalt-afd-will-auch-brandenburg-aus-den-medienstaatsvertraegen-fuehren-2612-216475.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216475-614514-614512_rc.jpg\" width=\"416\" height=\"234\" alt=\"216475-614514-614512_rc.jpg\">Die AfD setzt auf Unterstützung durch das BSW. Es ist weniger wahrscheinlich, dass in Brandenburg gelingt, was in Sachsen-Anhalt passiert ist. (<a href=\"https://www.golem.de/specials/ard/\">ARD</a>, <a href=\"https://www.golem.de/specials/politik-recht/\">Politik</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216475&amp;page=1&amp;ts=1797491822\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-17T07:19:41+00:00",
+   "authors": [
+    {
+     "name": "Ingo Pakalski"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646f15cc0",
+   "_first_seen": "2026-12-17T08:00:15+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646f1b69a": {
+   "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+   "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+   "content_html": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. \n \nThe module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were released yesterday for the three supported branches and, as an exception, for Drupal 10, which reached",
+   "date_published": "2026-12-17T07:16:27+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEge8to8zXeGoKdfrHHLWIioSRuXyY6DkgnFIzzZlXZatnsVqFecN9arXeTn03AWFEhn9dHY60Y9P8z96q4stK5Ceb7meWwf68-44mRbXoQPkwRoRx0ezCSSjDO0STiaIJ66OW-h3EuxxddEs2_Oydm9PBzIrR2LIlcFm9l57fghKLU9oYlyXSholVnxwr8/s1600/drupal-api.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646f1b69a",
+   "_first_seen": "2026-12-17T08:00:15+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646f1f22c": {
+   "title": "heise-Angebot: iX-Workshop: KI-Workflows für Product Owner und Product Manager",
+   "url": "https://www.heise.de/news/iX-Workshop-KI-Workflows-fuer-Product-Owner-und-Product-Manager-11548654.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/iX-Workshop-KI-Workflows-fuer-Product-Owner-und-Product-Manager-11548654.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/4/9/9/KI-Agenten-ohne-Cloud_converted_ticker_1920x1080-83128c1afd9b4f44.png\" alt=\"Person vor einem Bildschirm, vor dem eine stilisierte Konversation in einem Messenger schwebt; links ein gelber Kreis mit weißer Schrift &quot;iX-Workshops&quot;\"></a></p><p>Erfahren Sie, wie Sie Routineaufgaben in Produktentwicklung und -management mit lokalen und cloudbasierten KI-Anwendungen effizient automatisieren.</p>",
+   "date_published": "2026-12-17T07:14:24+00:00",
+   "authors": [
+    {
+     "name": "Ilona Krause"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646f1f22c",
+   "_first_seen": "2026-12-17T08:00:15+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646f1f21c": {
+   "title": "„Das Ende von Anna’s Archive“: Schattenbibliothek verabschiedet sich",
+   "url": "https://www.heise.de/news/Schattenbibliothek-Anna-s-Archive-verliert-Server-und-stellt-Betrieb-ein-11563842.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Schattenbibliothek-Anna-s-Archive-verliert-Server-und-stellt-Betrieb-ein-11563842.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/2/0/0/shutterstock_2672608397-c4ceebb79a37f62c.jpeg\" alt=\"Bücherregale in einer Bibliothek\"></a></p><p>Die Schattenbibliothek Anna’s Archive ist offline. Die Betreiber sind nach eigenen Angaben von ihren Servern ausgesperrt und rechnen mit dem Ende des Projekts.</p>",
+   "date_published": "2026-12-17T07:14:24+00:00",
+   "authors": [
+    {
+     "name": "Daniel Herbig"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646f1f21c",
+   "_first_seen": "2026-12-17T08:00:15+00:00"
   }
  }
 }
