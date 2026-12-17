@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-17T22:02:13+00:00",
+ "updated": "2026-12-17T22:56:21+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-17T13:33:04+00:00",
-  "newest": "2026-12-17T22:00:18+00:00",
-  "new_items": 3
+  "oldest": "2026-12-17T13:38:04+00:00",
+  "newest": "2026-12-17T22:55:23+00:00",
+  "new_items": 2
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e76406515eb": {
@@ -11656,6 +11656,41 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76457af0ef",
    "_first_seen": "2026-12-17T22:02:13+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76457c971b": {
+   "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+   "content_html": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
+   "date_published": "2026-12-17T22:55:23+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltd931eebe6de030e9/6b24145e054c81d7676c5f32/Abbott-Sundry_Photography-Getty.jpg?width=1600&amp;quality=80&amp;disable=upscale"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Nate Nelson"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76457c971b",
+   "_first_seen": "2026-12-17T22:56:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645799947": {
+   "title": "Spyware maker vibe coded a zero-click exploit in WeChat",
+   "url": "https://www.theregister.com/research/2026/12/17/spyware-maker-vibe-coded-a-zero-click-exploit-in-wechat/5317501",
+   "content_html": "Spyware vendor Candiru used AI tools to exploit a zero-click attack in WeChat’s Android messaging app, according to Citizen Lab researchers, who say this appears to be “the first public signal” that spyware companies are using powerful commercial models to develop attack chains. Citizen Lab said it discovered a webpage called “Panel – WeChat Server” in late September with iCandiru infrastructure as part of its AdFection investigation. The panel, which appeared to be vibe-coded, looked like a WeChat attack that allowed any visitor to fire the exploit at any WeChat number, although the researchers note they did not test this functionality. CitizenLab calls the attack BadFriend. The panel also included logs that detailed the vulnerabilities used in the attack chain and indicated the exploit had been fired at Android WeChat users in China, Israel, Finland and Yemen – although it’s not clear if any of the phones were infected. “We tested the full exploit chain end-to-end against version 8.0.79 of the WeChat app from WeChat’s website, as well as version 8.0.77 from the Google Play store, and successfully achieved execution of an APK file we crafted,” the researchers said in a Thursday report. They disclosed the bugs to WeChat’s developer, Tencent, on October 1, and Tencent pushed a server-side mitigation to block the exploit chain before releasing a patch for several vulnerabilities soon after. A Tencent spokesperson told us that the company is aware of the Citizen Lab report, but declined to say if any users’ devices were infected via BadFriend. “The impact was limited, and a full fix has been implemented,” the spokesperson said. “Users do not need to take any action and can continue using WeChat as normal.” Six bugs, six steps to RCE In total, the exploit chain involves six bugs and requires six steps to execute. The first two bugs are on the WeChat server: a URL validation bug, and an XML attribute injection bug. The first step in the exploit chain requires the attacker to update their public avatar photo with a specially crafted URL that contained quote characters to trigger a later XML attribute injection on the WeChat servers. Next, the attacker sends a friend request to the victim. “This causes the WeChat servers to unsafely concatenate the attacker’s specially crafted text into the XML tag that carries the friend request (SERVER-BUG-2), and send the XML tag to the victim,” the researchers explain. This injects an attacker-controlled duplicate fromusername attribute. The next four bugs – and steps in the attack chain – are in the WeChat Android app and include a flaw in a third-party library. Specifically: a SQL injection in WeChat’s friend request flow, a SQL injection in the SQLCipher library, a path traversal issue in WeChat download code, and a logic bug with hash verification of WeChat downloads. In step 3, the WeChat servers push the friend request with the crafted fromusername to the victim’s WeChat app. This triggers the SQL injection that causes the victim’s device to unsafely craft a SELECT query. The query invokes a function, sqlcipher_export, that is part of the third-party SQLCipher library used by WeChat, and this function contained a second SQL injection flaw that allowed the attacker to inject an INSERT query to modify the EnMicroMsg.db database. The SQLCipher injection, tracked as CVE-2026-51936, was fixed in the SQLCipher 4.15.0 release on April 28, but WeChat’s copy was out-of-date. In step 4, SQLCipher executes the sqlcipher_export function. The second SQL injection flaw in this library allowed the attacker to inject an INSERT query to modify the EnMicroMsg.db database and queue up files to download from an attacker-controlled server. Step 5 requires the victim to open WeChat for the download to occur. Instead of putting the downloads in a special folder, a path-traversal bug in WeChat’s downloader code allows the attacker to place the files at arbitrary paths in the app’s container, and then a logic bug allows the files to bypass hash-validation. So instead of Android reporting an error, the files are downloaded onto the victim’s device, allowing the attacker to implant a malicious version of XWeb, WeChat’s custom WebView, within WeChat. Finally – step 6 – the victim must again open the app to force WeChat to load the malicious version of XWeb. This gives the attacker remote code execution on the victim’s phone. In addition to using AI to develop the exploit, models were also “highly useful” in helping the security researchers analyze the attack chain and find the bugs in WeChat’s app. “We provided WeChat’s APK to a variety of open-source and frontier models, asked questions about the app’s functionality, and asked the AI to write scripts to assist us in reproducing elements of the vulnerabilities we found,” Citizen Lab wrote. “Understanding WeChat’s behaviour helped us identify and report the vulnerabilities being exploited by the attackers.” This, they noted, gives defenders an advantage. Even if the network logs or device forensics are incomplete, this type of information with an AI boost can provide more information about attacker approaches, and help with threat hunting in your own environment. Citizen Lab also urges WeChat users to upgrade to the latest version that has fixed all of the vulnerabilities detailed in their report. ®",
+   "date_published": "2026-12-17T22:06:15+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=249321&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645799947",
+   "_first_seen": "2026-12-17T22:56:21+00:00"
   }
  }
 }
