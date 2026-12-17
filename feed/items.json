@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-16T23:57:36+00:00",
+ "updated": "2026-12-17T00:44:38+00:00",
  "last_snapshot": {
   "item_count": 100,
   "oldest": "2026-12-16T12:33:16+00:00",
-  "newest": "2026-12-16T23:10:09+00:00",
+  "newest": "2026-12-17T00:04:24+00:00",
   "new_items": 1
  },
  "items": {
@@ -9335,6 +9335,21 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7646c6bc3c",
    "_first_seen": "2026-12-16T23:57:36+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646d98304": {
+   "title": "Google zahlt eine Milliarde Dollar wegen KI in Schulen",
+   "url": "https://www.spiegel.de/netzwelt/google-zahlt-eine-milliarde-dollar-wegen-ki-in-schulen-a-206823cc-3287-4b67-97ff-572b9eccef2b#ref=rss",
+   "content_html": "Weil KI-Funktionen in seine Suchmaschine für Schulen integriert waren, muss Google in den USA eine Rekordstrafe zahlen. Die KI-Technologie als solche war dabei laut US-Regierung gar nicht das Problem.",
+   "date_published": "2026-12-17T00:04:24+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/70ea4508-4ba1-47dd-a3a7-09bc997847fa_w520_r2.08_fpx48.66_fpy54.99.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646d98304",
+   "_first_seen": "2026-12-17T00:44:38+00:00"
   }
  }
 }
