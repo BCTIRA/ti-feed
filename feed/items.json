@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-17T21:27:36+00:00",
+ "updated": "2026-12-17T22:02:13+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-17T13:10:35+00:00",
-  "newest": "2026-12-17T21:27:23+00:00",
-  "new_items": 8
+  "oldest": "2026-12-17T13:33:04+00:00",
+  "newest": "2026-12-17T22:00:18+00:00",
+  "new_items": 3
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e76406515eb": {
@@ -11610,6 +11610,52 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7645616b95",
    "_first_seen": "2026-12-17T21:27:36+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76457a4129": {
+   "title": "Datenlecks bei Flaconi, Douglas, Hostelworld und weiteren",
+   "url": "https://www.heise.de/news/Datenlecks-bei-Flaconi-Douglas-Hostelworld-und-weiteren-11565288.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Datenlecks-bei-Flaconi-Douglas-Hostelworld-und-weiteren-11565288.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/9/3/0/20260907_215634-d52ecf7c69181cef.jpeg\" alt=\"\"></a></p><p>Mehrere Firmen melden Datenlecks: Flaconi beim Dienstleister Yotpo, Douglas in seiner Kundendatenplattform, Hostelworld durch eine Sicherheitslücke.</p>",
+   "date_published": "2026-12-17T22:00:18+00:00",
+   "authors": [
+    {
+     "name": "Marie-Claire Koch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76457a4129",
+   "_first_seen": "2026-12-17T22:02:13+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76457a4120": {
+   "title": "Google-Suche: Ohne Login nur noch 30 Treffer",
+   "url": "https://www.heise.de/news/Google-zeigt-anonymen-Nutzern-nur-noch-30-Treffer-11565280.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Google-zeigt-anonymen-Nutzern-nur-noch-30-Treffer-11565280.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/9/2/6/Google_Anmelden-03d9367e6f1ae097.png\" alt=\"Screenshot mit Text: &quot;Zum Fortfahren anmelden - Melde dich an, um zu bestätigen, dass du ein Mensch bist, und um weitere Ergebnisse zu sehen.&quot; Darunter eine Schaltfläche &quot;Anmelden&quot;\"></a></p><p>Google schränkt die Ausgabe von Suchergebnissen auf Computern ein. Ohne Login ist nach 30 Treffern Schluss.</p>",
+   "date_published": "2026-12-17T22:00:18+00:00",
+   "authors": [
+    {
+     "name": "Daniel AJ Sokolov"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76457a4120",
+   "_first_seen": "2026-12-17T22:02:13+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76457af0ef": {
+   "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
+   "url": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+   "content_html": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
+   "date_published": "2026-12-17T21:53:32+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltea59a46a771e84a6/6b244e6627dc720e2440b7f1/airforce-aire_images-Getty-2268044162.jpg?width=1600&amp;quality=80&amp;disable=upscale"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Rob Wright, Alexander Culafi"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76457af0ef",
+   "_first_seen": "2026-12-17T22:02:13+00:00"
   }
  }
 }
