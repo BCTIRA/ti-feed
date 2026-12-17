@@ -1,40 +1,12 @@
 {
- "updated": "2026-12-17T08:00:15+00:00",
+ "updated": "2026-12-17T08:54:40+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-16T14:37:47+00:00",
-  "newest": "2026-12-17T07:50:42+00:00",
-  "new_items": 7
+  "oldest": "2026-12-16T15:14:08+00:00",
+  "newest": "2026-12-17T08:53:04+00:00",
+  "new_items": 13
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e76401d70c7": {
-   "title": "Rustifarians or cRustacean? Rust grows ever more important in Linux",
-   "url": "https://www.theregister.com/columnists/2026/12/12/rustifarians-or-crustacean-rust-grows-ever-more-important-in-linux/5316030",
-   "content_html": "With Linux 7.4, Android's Binder driver exists only in Rust. It is the clearest sign yet that Rust has moved from the kernel's fringe into code that billions of devices depend on. A year ago, Rust stopped being an experimental language in Linux. Now with the forthcoming Xmas release of Linux 7.4, the Rust version of Android Binder is replacing the C version. Not sitting to one side, not an optional version. It's replacing it lock, stock, and two smoking barrels. That's a huge honking deal. Why? Because Binder is Android's inter-process communication (IPC) driver. Binder handles every Android screen touch, permission check and cross-app message. In the pull request, Linux kernel stable maintainer Greg Kroah-Hartman wrote that the Rust version \"is stable and will be used going forward in a few billion devices. Great job.\"  Why did Binder become the first major Linux system written in C to be replaced by its Rust twin? Carlos Llamas, a prominent Google Android Kernel Software Engineer, explained in late October that the C version had been the target of many chained attacks against Android. Indeed, according to Google's internal Red Team, Binder had more Common Vulnerabilities and Exposures (CVEs) than any other Android subsystem. It needed to be replaced by a safer version as soon as possible. Besides, Llamas added in the pull request, \"For 15+ years, the C driver has grown increasingly complex, making it incredibly painful to maintain and land new features without tripping over vulnerabilities. The Rust implementation alleviates most of these issues, so it's time for a change.\" No wonder they jerked the C Binder out of Android! Earlier this year, at the 2026 Linux Plumbers Conference in Prague, Miguel Ojeda, maintainer of the Rust for Linux project, said it's \"the right time to try Rust, learn Rust.\" He'll get no argument from me. As far as I'm concerned, if you want to learn a system-level language today, Rust should be your first choice. As for those of you who are sure Linux C programmers are foaming at the mouth at the very idea of Rust moving in, sorry. There's no longer any drama here. Ojeda wants those of you who are sure there's a fight to get over it. He said: \"99.8 percent of the kernel maintainers and developers have been very open to Rust, and they have been helping us.\" He added: \"In fact, core maintainers have been helping us since the very beginning.\" So there! The adoption numbers back him up. Rust for Linux patch volume rose from 2,500 to 4,000 in a year. There are now 200 new Rust submitters. Rust-related entries in the kernel's MAINTAINERS file grew from 20 to 32, and the project's core team went from seven active members to 11. Ojeda also mentioned Debian Linux, which has now enabled Rust in its kernel. It's not just Debian, though; it's not the only Linux distro that believes in Rust. As Jon Seager, Canonical's VP of engineering for Ubuntu Linux, told me earlier this year, Ubuntu is embracing Rust for core Linux utilities and sudo-rs is already \"a rip‑roaring success.\"  Since we spoke, in Ubuntu 26.10, aka \"Stonking Stingray,\" Ubuntu switched out the old-school coreutils for 100 percent Rust Coreutils. These utilities, which duplicate the standard Unix/Linux commands we all know and love, come from the uutils project. This gives Ubuntu a memory-safe foundation of essential utilities. It also enables those utilities to take advantage of Rust's modern tooling and concurrency. Even with all that, Rust is still a small part of a very large kernel. After all, the kernel's total Rust code only came to 64,110 lines in 7.4-rc2. That's 0.22 percent of the kernel, or 0.46 percent if you include vendored crates. Even so, that's 84 times higher than in Linux 6.1. Ojeda ended his Plumbers talk by saying, for those who still doubt Rust: \"The major users are getting into production, like Rust Binder. It's a key user. It's now in production. \"What I'm trying to say is Rust in your kernel now is ready. You can start to use it. Don't worry about it. The performance is on par.\" For Android, the argument certainly is over. The question now is which kernel subsystem goes Rust next. One strong possibility is the future in-kernel Nvidia GPU driver – Nova from Nvidia and Red Hat. Another is modern Linux's graphics Direct Rendering Manager (DRM). Dave Airlie, DRM's maintainer, said last year that the project is \"about a year away\" from disallowing new C drivers and requiring Rust for new drivers. The plan is to \"require Rust and prohibit the use of C for new controllers\" in the graphics stack. We won't see Linux going all Rust anytime soon. But we will see more and more subsystems making the jump. And, to paraphrase an old joke, once a system goes Rust, it never goes back. ®",
-   "date_published": "2026-12-12T08:37:49+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5316057&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76401d70c7",
-   "_first_seen": "2026-12-12T08:45:35+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76401f1627": {
-   "title": "Stille, Abstraktion und Atmosphäre: Die Bilder der Woche 50",
-   "url": "https://www.heise.de/news/Stille-Abstraktion-und-Atmosphaere-Die-Bilder-der-Woche-50-11557994.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Stille-Abstraktion-und-Atmosphaere-Die-Bilder-der-Woche-50-11557994.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/2/4/8/0912_Energiewege-480a55f2246b518e.jpeg\" alt=\"Mehrere Strommasten und Freileitungen vor einem gefärbten Himmel\"></a></p><p>Grafische Muster, abstrakte Farbwelten und atmosphärische Lichtmomente – diese Woche zeigt sich die Fotografie von ihrer experimentellen Seite.</p>",
-   "date_published": "2026-12-12T08:18:13+00:00",
-   "authors": [
-    {
-     "name": "Hendrik Vatheuer"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76401f1627",
-   "_first_seen": "2026-12-12T08:45:35+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e764014c86d": {
    "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
    "url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
@@ -150,19 +122,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76401312ea",
-   "_first_seen": "2026-12-12T10:17:38+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76401cbee8": {
-   "title": "RCH-155 im Defense Radar: Wie der Drohnenkrieg die Artillerie verändert",
-   "url": "https://www.golem.de/news/rch-155-im-defense-radar-wie-der-drohnenkrieg-die-artillerie-veraendert-2612-216300.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216300-613675-613673_rc.jpg\" width=\"416\" height=\"234\" alt=\"216300-613675-613673_rc.jpg\">Die Bundeswehr führt eine neue Radhaubitze ein, die bereits in der Ukraine eingesetzt wird. Auch unbemannte Varianten sind denkbar, wie wir in unserem Youtube-Format Defense Radar erklären. (<a href=\"https://www.golem.de/specials/militaer/\">Militär</a>, <a href=\"https://www.golem.de/specials/politik-recht/\">Politik</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216300&amp;page=1&amp;ts=1797064502\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-12T08:46:10+00:00",
-   "authors": [
-    {
-     "name": "Golem"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76401cbee8",
    "_first_seen": "2026-12-12T10:17:38+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e76402d34fe": {
@@ -9631,6 +9590,182 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7646f1f21c",
    "_first_seen": "2026-12-17T08:00:15+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76450de5be": {
+   "title": "Gmail: Google streicht Gmailify und POP-Abruf, „Senden als“ bleibt",
+   "url": "https://www.heise.de/news/Gmail-Google-streicht-Gmailify-und-POP-Abruf-Senden-als-bleibt-11563928.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Gmail-Google-streicht-Gmailify-und-POP-Abruf-Senden-als-bleibt-11563928.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/2/4/3/gmail-web-ed060fd9ac153204.jpeg\" alt=\"Ein Notebook zeigt den Bildschirm des E-Mail-Dienstes Gmail im Webbrowser.\"></a></p><p>Google streicht zum Januar 2027 einige Funktionen aus seinem Maildienst Gmail. Gmailify und POP-Abruf fliegen raus, „Senden als“ bleibt jedoch.</p>",
+   "date_published": "2026-12-17T08:53:04+00:00",
+   "authors": [
+    {
+     "name": "Andreas Floemer"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76450de5be",
+   "_first_seen": "2026-12-17T08:54:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76450e56cc": {
+   "title": "VR-Headset: Apple-Angestellte beschreiben Vision Pro als \"tot\"",
+   "url": "https://www.golem.de/news/vr-headset-apple-angestellte-beschreiben-vision-pro-als-tot-2612-216481.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216481-614542-614540_rc.jpg\" width=\"416\" height=\"234\" alt=\"216481-614542-614540_rc.jpg\">Apple bietet das Vision Pro in den USA nur noch in drei Läden an - mit Wartezeit. Die Zeit für das Headset scheint abgelaufen. (<a href=\"https://www.golem.de/specials/visionpro/\">Vision Pro</a>, <a href=\"https://www.golem.de/specials/apple/\">Apple</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216481&amp;page=1&amp;ts=1797497041\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-17T08:50:33+00:00",
+   "authors": [
+    {
+     "name": "Tobias Költzsch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76450e56cc",
+   "_first_seen": "2026-12-17T08:54:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76450f26c4": {
+   "title": "Bungie: „Marathon“ bekommt im März eine kostenlose Starter-Edition",
+   "url": "https://www.heise.de/news/Bungie-Marathon-bekommt-im-Maerz-eine-kostenlose-Starter-Edition-11563876.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Bungie-Marathon-bekommt-im-Maerz-eine-kostenlose-Starter-Edition-11563876.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/2/1/7/ss_56d5dedc360ba2744057f5d58f577e40bcd1ac65.1920x1080-75de5eb45a18aac9.jpeg\" alt=\"Screenshot aus Marathon\"></a></p><p>Bungies Extraction-Shooter „Marathon“ bekommt im März 2027 eine Gratis-Version. Komplett Free2play wird das Spiel damit nicht.</p>",
+   "date_published": "2026-12-17T08:44:02+00:00",
+   "authors": [
+    {
+     "name": "Daniel Herbig"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76450f26c4",
+   "_first_seen": "2026-12-17T08:54:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76450f26c1": {
+   "title": "Quality Jobs Act: KI darf Beschäftigte bestrafen, Ausnahmen beim Feierabend",
+   "url": "https://www.heise.de/news/Quality-Jobs-Act-KI-darf-Beschaeftigte-bestrafen-Ausnahmen-beim-Feierabend-11563898.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Quality-Jobs-Act-KI-darf-Beschaeftigte-bestrafen-Ausnahmen-beim-Feierabend-11563898.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/2/2/8/shutterstock_2698112547-82da0da38429af9e.jpeg\" alt=\"Eine Hand berührt digital eingeblendete Symbole für Waage, KI-Gehirne und Chatblasen.\"></a></p><p>Die EU-Kommission will leichte algorithmische Strafen für Mitarbeiter ohne menschliche Prüfung erlauben. Beim Recht auf Nichterreichbarkeit plant sie Ausnahmen.</p>",
+   "date_published": "2026-12-17T08:44:02+00:00",
+   "authors": [
+    {
+     "name": "Stefan Krempl"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76450f26c1",
+   "_first_seen": "2026-12-17T08:54:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76450f26bf": {
+   "title": "heise+ | Meta Muse ausprobiert: Niedlicher KI-Freund oder gefährliche Datenkrake?",
+   "url": "https://www.heise.de/tests/Meta-Muse-ausprobiert-Niedlicher-KI-Agent-mit-verstecktem-Vibe-Coding-11561431.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/tests/Meta-Muse-ausprobiert-Niedlicher-KI-Agent-mit-verstecktem-Vibe-Coding-11561431.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/9/6/7/muse-artikel-titelbild-final-1920x1080-01d5d878ae5f35dc.png\" alt=\"\"></a></p><p>Mit Muse will Meta KI-Assistenten alltagstauglich machen. Wir erklären, welche Daten Sie dafür preisgeben sollen und wie das Vibe-Coding-Feature funktioniert.</p>",
+   "date_published": "2026-12-17T08:44:02+00:00",
+   "authors": [
+    {
+     "name": "Daniel Ziegener"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76450f26bf",
+   "_first_seen": "2026-12-17T08:54:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645085e97": {
+   "title": "Angriffe auf 22 Lücken etwa in Cisco ASA, FortiWeb, Veeam und SAP",
+   "url": "https://www.heise.de/news/Angriffe-auf-22-Luecken-etwa-in-Cisco-ASA-FortiWeb-Veeam-und-SAP-11563882.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Angriffe-auf-22-Luecken-etwa-in-Cisco-ASA-FortiWeb-Veeam-und-SAP-11563882.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/2/2/0/2025-05-16-0101-Attack-036535ee0766b3fc.jpeg\" alt=\"Das Wort &quot;ATTACK&quot; in roten Großbuchstaben inmitten von weißen Ziffern auf schwarzem Grund.\"></a></p><p>Die US-Behörde CISA hat in der Nacht Angriffe auf 22 Lücken gemeldet. Ziel sind etwa Backupsoftware, Firewalls und Webserver.</p>",
+   "date_published": "2026-12-17T08:34:42+00:00",
+   "authors": [
+    {
+     "name": "Dirk Knop"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645085e97",
+   "_first_seen": "2026-12-17T08:54:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645085e92": {
+   "title": "Weltraumspiel „Squadron 42“ soll am 30. Juni 2027 auf den Markt kommen",
+   "url": "https://www.heise.de/news/Squadron-42-Star-Citizen-Ableger-erscheint-am-30-Juni-2027-11563848.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Squadron-42-Star-Citizen-Ableger-erscheint-am-30-Juni-2027-11563848.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/2/0/3/ss_a36a5639521d8c9b3c41707ea4bf25a782117d39.1920x1080-637fc535118da941.jpeg\" alt=\"Ein Raumschiff fliegt im All durch einen blauen Nebel mit Blitzen.\"></a></p><p>„Squadron 42“ soll am 30. Juni 2027 erscheinen. Ursprünglich war der „Star Citizen“-Ableger für 2016 geplant – nun scheint es wirklich ernst zu werden.</p>",
+   "date_published": "2026-12-17T08:34:42+00:00",
+   "authors": [
+    {
+     "name": "Daniel Herbig"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645085e92",
+   "_first_seen": "2026-12-17T08:54:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764509bb94": {
+   "title": "heise+ | Meta Muse ausprobiert: Niedlicher KI-Agent mit verstecktem Vibe-Coding",
+   "url": "https://www.heise.de/tests/Meta-Muse-ausprobiert-Niedlicher-KI-Agent-mit-verstecktem-Vibe-Coding-11561431.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/tests/Meta-Muse-ausprobiert-Niedlicher-KI-Agent-mit-verstecktem-Vibe-Coding-11561431.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/9/6/7/muse-artikel-titelbild-final-1920x1080-01d5d878ae5f35dc.png\" alt=\"\"></a></p><p>Mit Muse will Meta KI-Assistenten alltagstauglich machen. Wir erklären, welche Daten Sie dafür preisgeben sollen und wie das Vibe-Coding-Feature funktioniert.</p>",
+   "date_published": "2026-12-17T08:24:06+00:00",
+   "authors": [
+    {
+     "name": "Daniel Ziegener"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764509bb94",
+   "_first_seen": "2026-12-17T08:54:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764509bb90": {
+   "title": "„Squadron 42“: „Star Citizen“-Ableger erscheint am 30. Juni 2027",
+   "url": "https://www.heise.de/news/Squadron-42-Star-Citizen-Ableger-erscheint-am-30-Juni-2027-11563848.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Squadron-42-Star-Citizen-Ableger-erscheint-am-30-Juni-2027-11563848.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/2/0/3/ss_a36a5639521d8c9b3c41707ea4bf25a782117d39.1920x1080-637fc535118da941.jpeg\" alt=\"Ein Raumschiff fliegt im All durch einen blauen Nebel mit Blitzen.\"></a></p><p>„Squadron 42“ soll am 30. Juni 2027 erscheinen. Ursprünglich war der „Star Citizen“-Ableger für 2016 geplant – nun scheint es wirklich ernst zu werden.</p>",
+   "date_published": "2026-12-17T08:24:06+00:00",
+   "authors": [
+    {
+     "name": "Daniel Herbig"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764509bb90",
+   "_first_seen": "2026-12-17T08:54:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76450a36d1": {
+   "title": "Gemini für Kinder: Google zahlt 1 Milliarde US-Dollar Rekordstrafe",
+   "url": "https://www.golem.de/news/gemini-fuer-kinder-google-zahlt-1-milliarde-us-dollar-rekordstrafe-2612-216479.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216479-614538-614536_rc.jpg\" width=\"416\" height=\"234\" alt=\"216479-614538-614536_rc.jpg\">Google soll Gemini für Kinder unter 13 Jahren ungefragt freigeschaltet haben. Die FTC setzt eine Rekordstrafe durch. (<a href=\"https://www.golem.de/specials/google/\">Google</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216479&amp;page=1&amp;ts=1797495241\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-17T08:20:15+00:00",
+   "authors": [
+    {
+     "name": "Nils Matthiesen"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76450a36d1",
+   "_first_seen": "2026-12-17T08:54:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76450b964a": {
+   "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+   "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+   "content_html": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. \n \nFiles copied from the system's databases are believed to include employees' phone numbers and text communications. The department has taken the system offline and says it was already being retired. \n \n\"The incident that",
+   "date_published": "2026-12-17T08:09:48+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEnnE3VvH4Yt7-WCjIAVqwZ6T3Icwt2YtA_UTmLp-SSQZGBy2e8bpgphQNjvAvkKD2ILV1dlk2TEpthB24ONd1ubFVThhb_Gke2PV5EYHt0QN0_NjoNVf7YRw-cq75JaNuCA-l5qi2vlZ2CZOTCvCfu12Xf1SM0lDkh0z8LhhZz2RizHi9tqPZ-aPHDcU/s1600/usdept.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76450b964a",
+   "_first_seen": "2026-12-17T08:54:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646f46193": {
+   "title": "heise+ | Element statt Teams: Wie schlägt sich die Alternative der Matrix-Macher?",
+   "url": "https://www.heise.de/tests/Element-statt-Teams-Wie-schlaegt-sich-die-Alternative-der-Matrix-Macher-11458839.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/tests/Element-statt-Teams-Wie-schlaegt-sich-die-Alternative-der-Matrix-Macher-11458839.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/1/6/7/9/4/5/gref.Videokonf-2036812517-jnac_ONLINE-fd1bffe4670bc6dc.jpeg\" alt=\"Eine Frau mit Kopfhörern und Brille sitzt an einem Bildschirm mit Videoanruf\"></a></p><p>Das Kommunikationstool Element basiert auf dem offenen Matrix-Standard. Zielgruppe sind Privatnutzer wie Großkunden; manches ist zunächst gewöhnungsbedürftig.</p>",
+   "date_published": "2026-12-17T08:03:44+00:00",
+   "authors": [
+    {
+     "name": "Greta Friedrich"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646f46193",
+   "_first_seen": "2026-12-17T08:54:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646f4c4ee": {
+   "title": "Microsoft 365: Outlook Classic darf bis 2035 bleiben",
+   "url": "https://www.golem.de/news/microsoft-365-outlook-classic-darf-bis-2035-bleiben-2612-216478.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216478-614534-614532_rc.jpg\" width=\"416\" height=\"234\" alt=\"216478-614534-614532_rc.jpg\">Microsoft unterstützt das klassische Outlook nun bis mindestens 2035. Den Zwangsumstieg im März 2027 streicht der Konzern. (<a href=\"https://www.golem.de/specials/outlook/\">Outlook</a>, <a href=\"https://www.golem.de/specials/microsoft/\">Microsoft</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216478&amp;page=1&amp;ts=1797494101\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-17T08:00:25+00:00",
+   "authors": [
+    {
+     "name": "Nils Matthiesen"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646f4c4ee",
+   "_first_seen": "2026-12-17T08:54:40+00:00"
   }
  }
 }
