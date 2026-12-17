@@ -1,25 +1,12 @@
 {
- "updated": "2026-12-17T02:35:32+00:00",
+ "updated": "2026-12-17T04:16:20+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-16T12:39:43+00:00",
-  "newest": "2026-12-17T02:30:23+00:00",
+  "oldest": "2026-12-16T12:51:53+00:00",
+  "newest": "2026-12-17T04:15:05+00:00",
   "new_items": 1
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e764009c1a3": {
-   "title": "“Kazu” arrested in Morocco over ManageMyHealth cyberattack",
-   "url": "https://databreaches.net/2026/12/11/kazu-arrested-in-morocco-over-managemyhealth-cyberattack/",
-   "content_html": "iNews reports: A person has been arrested by authorities in Morocco under suspicion of operating the ransomware group responsible for last year’s ManageMyHealth cyber-attack – the country’s largest ever health data breach. The attack in December 2025 affected approximately 99,416 current and former patients across the country and involved the alleged theft of sensitive personal...",
-   "date_published": "2026-12-12T04:03:39+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764009c1a3",
-   "_first_seen": "2026-12-12T04:58:49+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7640013194": {
    "title": "Googles KI-Brillen: Erste Tests sehen ernsthafte Konkurrenz für Meta",
    "url": "https://www.heise.de/news/Googles-KI-Brillen-Erste-Tests-sehen-ernsthafte-Konkurrenz-fuer-Meta-11558230.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -9372,6 +9359,19 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7646d4bc7c",
    "_first_seen": "2026-12-17T02:35:32+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646e3efd6": {
+   "title": "200-Millionen-Dollar-Diebstahl von Nvidia-Chips in Südkalifornien gestoppt",
+   "url": "https://www.heise.de/news/200-Millionen-Dollar-Diebstahl-von-Nvidia-Chips-in-Suedkalifornien-gestoppt-11563806.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/200-Millionen-Dollar-Diebstahl-von-Nvidia-Chips-in-Suedkalifornien-gestoppt-11563806.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/1/8/2/Uber-Freight-Lastwagen-LKW-6516ea61a86655f1.jpeg\" alt=\"Luftaufnahme eines LKW auf einer Autobahn\"></a></p><p>Zwei gestohlene Sattelzüge voller Nvidia-Chips wurden vor der illegalen Ausfuhr sichergestellt. Chip-Exportverbote sorgen für einen kriminellen Wachstumsmarkt.</p>",
+   "date_published": "2026-12-17T04:15:05+00:00",
+   "authors": [
+    {
+     "name": "Frank Schräer"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646e3efd6",
+   "_first_seen": "2026-12-17T04:16:20+00:00"
   }
  }
 }
