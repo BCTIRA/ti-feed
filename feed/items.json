@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-17T08:54:40+00:00",
+ "updated": "2026-12-17T09:37:45+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-16T15:14:08+00:00",
-  "newest": "2026-12-17T08:53:04+00:00",
-  "new_items": 13
+  "oldest": "2026-12-16T16:29:54+00:00",
+  "newest": "2026-12-17T09:36:51+00:00",
+  "new_items": 16
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764014c86d": {
@@ -70,58 +70,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7640179921",
-   "_first_seen": "2026-12-12T10:17:38+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7640119bd8": {
-   "title": "Ungeplantes Windows-Update und Update-Probleme",
-   "url": "https://www.heise.de/news/Ungeplantes-Windows-Update-und-Update-Probleme-11558454.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Ungeplantes-Windows-Update-und-Update-Probleme-11558454.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/4/8/0/Windows_Updates-Neustart_erforderlich-1bd049c452cea021.jpeg\" alt=\"Windows-Update-Einstellungen auf einem Bildschirm mit dem Hinweis zum Neustart.\"></a></p><p>Microsoft verteilt ein weiteres ungeplantes Windows-Update. Die Patchday-Updates können zudem Probleme machen.</p>",
-   "date_published": "2026-12-12T09:23:12+00:00",
-   "authors": [
-    {
-     "name": "Dirk Knop"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7640119bd8",
-   "_first_seen": "2026-12-12T10:17:38+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7640119bcb": {
-   "title": "Getty verliert, Banana schichtet, Roman staunt – Fotonews der Woche 50/26",
-   "url": "https://www.heise.de/news/Getty-verliert-Banana-schichtet-Roman-staunt-Fotonews-der-Woche-50-26-11557935.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Getty-verliert-Banana-schichtet-Roman-staunt-Fotonews-der-Woche-50-26-11557935.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/2/1/9/generated-image-1__1_-38936c286277f6ba.jpeg\" alt=\"Eine Waage, auf deren einer Seite klassische Gemälde und auf der anderen Seite digitale Lichtmuster liegen.\"></a></p><p>Getty scheitert in London erneut an Stability AI, Nano Banana 3 lernt Ebenen, Canon wehrt KI-Vorwürfe ab – und NASAs Roman liefert erste Gigapixel.</p>",
-   "date_published": "2026-12-12T09:23:12+00:00",
-   "authors": [
-    {
-     "name": "Thomas Hoffmann"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7640119bcb",
-   "_first_seen": "2026-12-12T10:17:38+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7640119bc3": {
-   "title": "heise-Angebot: iX-Workshop: Agentic Engineering statt Vibe Coding",
-   "url": "https://www.heise.de/news/iX-Workshop-Agentic-Engineering-statt-Vibe-Coding-11546853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/iX-Workshop-Agentic-Engineering-statt-Vibe-Coding-11546853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/5/8/8/Agentic-Engineering_ticker_1920x1080-d379baca2fdd87e9.png\" alt=\"Roboterarm setzt Bausteine mit Codezeilen darauf zu einer Mauer zusammen; rechts davon eine Lupe, in der sich Code spiegelt\"></a></p><p>Üben Sie praxisnah, wie Sie Coding-Agenten in einem professionellen Workflow steuern und von der Anforderung bis zur fertigen Anwendung führen.</p>",
-   "date_published": "2026-12-12T09:23:12+00:00",
-   "authors": [
-    {
-     "name": "Ilona Krause"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7640119bc3",
-   "_first_seen": "2026-12-12T10:17:38+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76401312ea": {
-   "title": "(g+) Agentic Coding: Erst Rausch, dann Rechnung",
-   "url": "https://www.golem.de/news/agentic-coding-erst-rausch-dann-rechnung-2612-216289.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216289-613611-613609_rc.jpg\" width=\"416\" height=\"234\" alt=\"216289-613611-613609_rc.jpg\">20 Kundenprojekte, Agenten in jeder Pipeline: Die Zeit, die beim Schreiben von Code frei wird, taucht beim Prüfen wieder auf. Was von Agentic Coding übrig bleibt, wenn der Lärm aus den Timelines verschwunden ist. Ein Erfahrungsbericht von Rene Koch (<a href=\"https://www.golem.de/specials/softwareentwicklung/\">Softwareentwicklung</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216289&amp;page=1&amp;ts=1797066001\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-12T09:06:05+00:00",
-   "authors": [
-    {
-     "name": "Rene Koch"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76401312ea",
    "_first_seen": "2026-12-12T10:17:38+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e76402d34fe": {
@@ -9766,6 +9714,237 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7646f4c4ee",
    "_first_seen": "2026-12-17T08:54:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764500275c": {
+   "title": "Kids' card details caught up in HyperJar payment processor breach",
+   "url": "https://www.theregister.com/security/2026/12/17/kids-card-details-caught-up-in-hyperjar-payment-processor-breach/5317049",
+   "content_html": "HyperJar has warned customers that a breach at its third-party card processor exposed personal information and card details belonging to adults and children. The prepaid card provider, which offers cards for under-16s linked to a parent's account, notified all customers on December 14 but has not disclosed how many were affected. HyperJar says its own systems were not breached. Parents whose children's data was accessed have been notified. HyperJar told The Register the exposed information included names, home and email addresses, telephone numbers, and \"some card details.\" The company says it has found no evidence that CVVs or PINs were accessed. Affected customers who contacted us with copies of the email notification they received from the company confirmed that the card details include the card number and expiry date. The email also confirmed that the same personal data points were exposed for both parents and children. \"Importantly, your child's date of birth was not accessed, so their data cannot be identified as belonging to a child,\" the email stated. The unidentified payment processor informed HyperJar of the breach on December 12, at which point the prepaid card provider temporarily halted card payments and transfers before notifying customers on December 14. In its statement, HyperJar said account transfers and chip-and-PIN payments are now re-enabled, as is in-store Apple Pay and Google Pay functionality. Online purchases will return, but HyperJar did not specify when. The company also said that it has no evidence to suggest that accounts were accessed or fraudulent transactions were authorized on customers' cards. \"Money in HyperJar accounts is held with a regulated e-money company and is unaffected,\" it said. \"Any unauthorized payments made on a customer card are refunded in full. \"We appreciate that this has impacted some customers' ability to use their cards and move money and we apologise for the concern and inconvenience this has caused. \"HyperJar customers have been emailed with information about what has happened and advice on spotting phishing and other scams.\" It warned customers to be wary of suspicious communications requesting more details from account holders, including children, and advised parents to educate their kids on the risks of phishing. HyperJar declined to identify the breached payment processor that exposed the data, but it's not the first organization in the past week to be affected by similar incidents. Three airlines disclosed data breaches on December 11, owing to a break-in at payment provider APEXX. Ryanair was the worst affected, with around 500,000 customers' data exposed, followed by Jet2 with 75,000. The breach nicked Virgin Atlantic too, although only around 100 fliers had their information compromised. This week, Spanish electronic payment platform Redsys also disclosed a cyberattack, which it first spotted on November 30. Responsible for handling around 21.55 billion transactions per year, Redsys is Spain's primary payment processor. Local media reported that the attack affected roughly 500,000 payment cards – 397,000 domestic and 103,000 international. In its December 14 disclosure, Redsys said it had detected no fraudulent activity resulting from the incident. Separately, El Confidencial reported that fraudulent payment attempts worth €200 million to €300 million had been detected and blocked. ®",
+   "date_published": "2026-12-17T09:36:51+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5317056&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764500275c",
+   "_first_seen": "2026-12-17T09:37:45+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764500669d": {
+   "title": "heise+ | Projekt Pi: Minimaler Coding-Agent zum Ausbauen im Test",
+   "url": "https://www.heise.de/tests/Projekt-Pi-Minimaler-Coding-Agent-zum-Ausbauen-im-Test-11545440.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/tests/Projekt-Pi-Minimaler-Coding-Agent-zum-Ausbauen-im-Test-11545440.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/1/8/8/1/pi_agent_toolkit_aufmacher_digital-897e9c3ca580017e.png\" alt=\",\"></a></p><p>Das freie Projekt Pi liefert einen einfachen, leicht zu erweiternden Agenten und darüber hinaus Komponenten, um eigene Agenten zu bauen. Wir haben es getestet.</p>",
+   "date_published": "2026-12-17T09:35:00+00:00",
+   "authors": [
+    {
+     "name": "Gerhard Völkl"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764500669d",
+   "_first_seen": "2026-12-17T09:37:45+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764500dcef": {
+   "title": "Google-Suche: Ab Seite vier herrscht Kontozwang",
+   "url": "https://www.golem.de/news/google-suche-ab-seite-vier-herrscht-kontozwang-2612-216484.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216484-614551-614549_rc.jpg\" width=\"416\" height=\"234\" alt=\"216484-614551-614549_rc.jpg\">Auf Smartphones und Tablets können wir weiterhin bei Google ohne Anmeldung mehr Suchtreffer abrufen. Am PC scheitert die Browser-Emulation. (<a href=\"https://www.golem.de/specials/google/\">Google</a>, <a href=\"https://www.golem.de/specials/suchmaschine/\">Suchmaschine</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216484&amp;page=1&amp;ts=1797499382\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-17T09:31:30+00:00",
+   "authors": [
+    {
+     "name": "Ingo Pakalski"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764500dcef",
+   "_first_seen": "2026-12-17T09:37:45+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764501488e": {
+   "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+   "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+   "content_html": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. \n \nThe security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC. \n \n\"These releases are part of PHP's regular four-week release cycle and will address security vulnerabilities affecting all supported PHP versions,\" the",
+   "date_published": "2026-12-17T09:28:22+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtsmXQ1QiSg8PN0mOHGkeKOT99NaZbVMYOOfHAkplGW89ERGBMYPwsc1GHVJR_tLjGemengEu5GT07M6YQ1sP1kC6aKrXclkZMzZgoYc41tZwMq769VLSkp8-R25NxjdiLIq7dXpb-6Y6q7RlWTTImnPP_F8Qdn_jBT_cf1N3-98Ufq7A9ZsX21bRbEgbz/s1600/php-score.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764501488e",
+   "_first_seen": "2026-12-17T09:37:45+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645014870": {
+   "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+   "content_html": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. \n \nThe appliances filter an organization's email. The company has released a patch and said it has \"identified exploitation activity affecting a limited number of ESG appliances.\" \n \nThe flaw, tracked",
+   "date_published": "2026-12-17T09:28:22+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEje9dG3vBGZAxqVueqx_a6oZ76LViPwb8Qg7CsqpG8TGLTKqAXSeaV3AV9FOPnkFErBW_bnZhyqidHQfrxl11XaWCmBO1a_f1B0CyQ0CVi_tcOvkKMvN-J4Hvh5TuBYl2G28jJ_2ud4LDWuhYFMwcTEchWah0tID9kPrLNVAuWEBvBI5RgNDQutrqtfq4E/s1600/Barracuda.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645014870",
+   "_first_seen": "2026-12-17T09:37:45+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645014862": {
+   "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+   "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+   "content_html": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory institutions that work with them. \n \nThe activity, observed by Proofpoint between November 2025 and September 2026, revolves",
+   "date_published": "2026-12-17T09:28:22+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNiDawotjbO0dNrkROOZvTtxqw6Lk0-QNgbfcZGJfxs5g5POipArnn3OLsqi2X08xywg9PmNv7rg4sg_9xfUKvS0Jcy99aqswJagGLHN7ecQHXDMSQ0kp30pfwwgxKLMu1dReB7o1icgvg0GWt95QFfncq7qDf1RcYCspLzX9S4zkjiBS8_oJZkaWqe-cX/s1600/phishing-hook.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645014862",
+   "_first_seen": "2026-12-17T09:37:45+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764501ce59": {
+   "title": "Elektronik-Architektur wird EU-tauglich: VW ermöglicht Import aus China",
+   "url": "https://www.heise.de/news/Elektronik-Architektur-wird-EU-tauglich-VW-ermoeglicht-Import-aus-China-11563922.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Elektronik-Architektur-wird-EU-tauglich-VW-ermoeglicht-Import-aus-China-11563922.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/2/4/0/VW_ID._Unyx-02dc1eb491741f1d.jpeg\" alt=\"VW ID. Unyx\"></a></p><p>VW will seine mit XPeng entwickelte Elektronik CEA für Europa anpassen. Importe aus China wären damit möglich. Modelle wurden aber noch nicht genannt.</p>",
+   "date_published": "2026-12-17T09:24:25+00:00",
+   "authors": [
+    {
+     "name": "Florian Pillau"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764501ce59",
+   "_first_seen": "2026-12-17T09:37:45+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764501ce58": {
+   "title": "VW beschleunigt Sparprogramm für 2027",
+   "url": "https://www.heise.de/news/Volkswagen-zieht-Sparziele-vor-11563996.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Volkswagen-zieht-Sparziele-vor-11563996.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/2/7/7/VW_ID._Polo-1d88739a70909ffc.jpeg\" alt=\"VW ID. Polo an einer Ladesäule\"></a></p><p>Die VW-Spitze will den Sparkurs im nächsten Jahr verschärfen und Ziele vorziehen. Zehn Hebel sollen Kosten senken, von Material bis Personal.</p>",
+   "date_published": "2026-12-17T09:24:25+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764501ce58",
+   "_first_seen": "2026-12-17T09:37:45+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645023b87": {
+   "title": "Oracle24Shell: 24 Jahre alte Sicherheitslücke gefährdet Oracle-Datenbankserver",
+   "url": "https://www.golem.de/news/oracle24shell-24-jahre-alte-sicherheitsluecke-gefaehrdet-oracle-datenbankserver-2612-216483.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216483-614555-614553_rc.jpg\" width=\"416\" height=\"234\" alt=\"216483-614555-614553_rc.jpg\"> Durch eine kritische Lücke in Oracle Database Server lässt sich Schadcode einschleusen. Alle seit 2002 veröffentlichten Versionen sind betroffen. (<a href=\"https://www.golem.de/specials/sicherheitsluecke/\">Sicherheitslücke</a>, <a href=\"https://www.golem.de/specials/datenbank/\">Datenbank</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216483&amp;page=1&amp;ts=1797498841\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-17T09:20:59+00:00",
+   "authors": [
+    {
+     "name": "Marc Stöckel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645023b87",
+   "_first_seen": "2026-12-17T09:37:45+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645033453": {
+   "title": "heise-Angebot: Weiterbildung: IT-Sicherheit in Produktionsanlagen von der Hochschule Hannover",
+   "url": "https://www.heise.de/news/Weiterbildung-IT-Sicherheit-in-Produktionsanlagen-von-der-Hochschule-Hannover-11515750.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Weiterbildung-IT-Sicherheit-in-Produktionsanlagen-von-der-Hochschule-Hannover-11515750.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/1/9/6/8/5/7/Industrie_4-c2e4aefa53caa5c8.jpeg\" alt=\"Industrieroboter in einer automatisierten Produktionsanlage, beispielhaft für vernetzte OT-Systeme und deren IT-Sicherheit.\"></a></p><p>Der Kurs vermittelt Grundlagen der IT- und OT-Security sowie Kenntnisse zu geltenden Standards und Normen für ein sicheres Anlagendesign.</p>",
+   "date_published": "2026-12-17T09:13:29+00:00",
+   "authors": [
+    {
+     "name": "Charel Hochmuth"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645033453",
+   "_first_seen": "2026-12-17T09:37:45+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764503344c": {
+   "title": "Volkswagen zieht Sparziele vor",
+   "url": "https://www.heise.de/news/Volkswagen-zieht-Sparziele-vor-11563996.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Volkswagen-zieht-Sparziele-vor-11563996.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/2/7/7/VW_ID._Polo-1d88739a70909ffc.jpeg\" alt=\"VW ID. Polo an einer Ladesäule\"></a></p><p>Die VW-Spitze will den Sparkurs im nächsten Jahr verschärfen und Ziele vorziehen. Zehn Hebel sollen Kosten senken, von Material bis Personal.</p>",
+   "date_published": "2026-12-17T09:13:29+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764503344c",
+   "_first_seen": "2026-12-17T09:37:45+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764503344b": {
+   "title": "Ohne Kamera: Wie KI Kakerlaken durch Hindernisse lenkt",
+   "url": "https://www.heise.de/news/KI-steuert-Cyborg-Kakerlaken-autonom-11563932.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/KI-steuert-Cyborg-Kakerlaken-autonom-11563932.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/2/4/5/Cyborg-Kakerlake-3e50fd87c765edbc.jpeg\" alt=\"Cyborg-Kakerlake trägt KI-Rucksack.\"></a></p><p>KI-gesteuerte Cyborg-Kakerlaken sollen in Katastrophenfällen nach verschütteten Menschen suchen. Die Steuerung kommt ohne externe Kameras aus.</p>",
+   "date_published": "2026-12-17T09:13:29+00:00",
+   "authors": [
+    {
+     "name": "Oliver Bünte"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764503344b",
+   "_first_seen": "2026-12-17T09:37:45+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764503a5bd": {
+   "title": "Ohne Widerstand: Supraleitung nahe am Gefrierpunkt erzeugt",
+   "url": "https://www.golem.de/news/ohne-widerstand-supraleitung-nahe-am-gefrierpunkt-erzeugt-2612-216480.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216480-614528-614526_rc.jpg\" width=\"416\" height=\"234\" alt=\"216480-614528-614526_rc.jpg\">Eine spezielle Legierung kann wiederholt und verlässig supraleitend werden. Das gelingt bereits bei -6 °C, allerdings mit hohem Aufwand. (<a href=\"https://www.golem.de/specials/supraleiter/\">Supraleiter</a>, <a href=\"https://www.golem.de/specials/kernfusion/\">Kernfusion</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216480&amp;page=1&amp;ts=1797498482\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-17T09:10:04+00:00",
+   "authors": [
+    {
+     "name": "Mario Petzold"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764503a5bd",
+   "_first_seen": "2026-12-17T09:37:45+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76450c72bb": {
+   "title": "KI steuert Cyborg-Kakerlaken autonom",
+   "url": "https://www.heise.de/news/KI-steuert-Cyborg-Kakerlaken-autonom-11563932.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/KI-steuert-Cyborg-Kakerlaken-autonom-11563932.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/2/4/5/Cyborg-Kakerlake-3e50fd87c765edbc.jpeg\" alt=\"Cyborg-Kakerlake trägt KI-Rucksack.\"></a></p><p>KI-gesteuerte Cyborg-Kakerlaken sollen in Katastrophenfällen nach verschütteten Menschen suchen. Die Steuerung kommt ohne externe Kameras aus.</p>",
+   "date_published": "2026-12-17T09:03:47+00:00",
+   "authors": [
+    {
+     "name": "Oliver Bünte"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76450c72bb",
+   "_first_seen": "2026-12-17T09:37:45+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76450c72b9": {
+   "title": "„Marathon“: Bungie öffnet Extraction-Shooter 2027 für Gratis-Spieler",
+   "url": "https://www.heise.de/news/Bungie-Marathon-bekommt-im-Maerz-eine-kostenlose-Starter-Edition-11563876.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Bungie-Marathon-bekommt-im-Maerz-eine-kostenlose-Starter-Edition-11563876.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/2/1/7/ss_56d5dedc360ba2744057f5d58f577e40bcd1ac65.1920x1080-75de5eb45a18aac9.jpeg\" alt=\"Screenshot aus Marathon\"></a></p><p>Bungies Extraction-Shooter „Marathon“ bekommt im März 2027 eine Gratis-Version. Komplett Free2play wird das Spiel damit nicht.</p>",
+   "date_published": "2026-12-17T09:03:47+00:00",
+   "authors": [
+    {
+     "name": "Daniel Herbig"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76450c72b9",
+   "_first_seen": "2026-12-17T09:37:45+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76450cf461": {
+   "title": "Star Citizens Einzelspielerkampagne: Squadron 42 kommt am 30. Juni 2027 heraus",
+   "url": "https://www.golem.de/news/star-citizens-einzelspielerkampagne-squadron-42-kommt-am-30-juni-2027-heraus-2612-216482.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216482-614546-614544_rc.jpg\" width=\"416\" height=\"234\" alt=\"216482-614546-614544_rc.jpg\">Die Macher von Star Citizen halten damit ihr Versprechen, das Spiel im zweiten Quartal 2027 zu bringen - allerdings am allerletzten Tag. (<a href=\"https://www.golem.de/specials/star-citizen/\">Star Citizen</a>, <a href=\"https://www.golem.de/specials/steam/\">Steam</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216482&amp;page=1&amp;ts=1797497522\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-17T08:59:51+00:00",
+   "authors": [
+    {
+     "name": "Oliver Nickel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76450cf461",
+   "_first_seen": "2026-12-17T09:37:45+00:00"
   }
  }
 }
