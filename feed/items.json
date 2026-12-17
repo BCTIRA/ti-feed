@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-17T19:16:14+00:00",
+ "updated": "2026-12-17T19:57:23+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-17T12:16:04+00:00",
-  "newest": "2026-12-17T19:14:22+00:00",
-  "new_items": 3
+  "oldest": "2026-12-17T12:53:34+00:00",
+  "newest": "2026-12-17T19:50:48+00:00",
+  "new_items": 6
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e76405db182": {
@@ -11389,6 +11389,90 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7645508d54",
    "_first_seen": "2026-12-17T19:16:14+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764568a4c7": {
+   "title": "Ihr Kind hängt am Smartphone wie ein Zombie? Jetzt muss TikTok eine Miliardenstrafe dafür zahlen",
+   "url": "https://www.spiegel.de/netzwelt/apps/ein-hinweis-auf-die-bildschirmzeit-den-man-mit-einem-klick-wegwischen-kann-duerfte-kaum-ausreichen-a-048ad6ed-d3f3-44de-98d4-b5f9aa26f0d4#ref=rss",
+   "content_html": "Rekordstrafe: TikTok muss fast zwei Milliarden Euro zahlen. Denn die EU findet: Das Design der App macht Jugendliche abhängig und schadet der Gesundheit. Was dran ist an den Vorwürfen. Und was Eltern jetzt tun sollten.",
+   "date_published": "2026-12-17T19:50:48+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/83ed0c44-83d3-4481-9ac4-ad57e5b243ff_w520_r2.08_fpx68.64_fpy55.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764568a4c7",
+   "_first_seen": "2026-12-17T19:57:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764569358c": {
+   "title": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
+   "url": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
+   "content_html": "The logs showed that the tool had been deployed against a small number of phone numbers in Israel, Finland, China and Yemen, though the researchers believe the server was used for development and testing rather than government surveillance.",
+   "date_published": "2026-12-17T19:45:57+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/wechat_a28d674e71.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764569358c",
+   "_first_seen": "2026-12-17T19:57:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645696ad6": {
+   "title": "Iranian espionage campaign targeting academics, former officials tracks alongside war",
+   "url": "https://cyberscoop.com/iranian-hackers-fake-cbs-news-atlantic-council-randapp-dotnetagent/",
+   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2296361235-1.jpg\" alt=\"GettyImages-2296361235-1.jpg\"></p><p>Likely Iranian government-linked hackers set up lookalike CBS News and Atlantic Council webpages to get espionage targets among former government officials and academics to register as guests or sign up for meetings, a cybersecurity firm said in a report published Thursday.</p> \n \n \n \n<p>The hackers would use the pages to lure prospective victims to install a backdoor, DotNetAgent, <a href=\"https://www.iru.com/blog/randapp-iranian-espionage-campaign#analysis\">the firm Iru</a> discovered earlier this month. The campaign’s delivery dates stretch back to July.</p> \n \n \n \n<p>“We assess with high confidence that the campaign was built to reach think-tank fellows, former officials, and outside experts whom news outlets ask for comment,” wrote Cristian Molina, a security researcher at Iru. “The CBS News domain later hosted a fake guest-invitation form, and both lures centered on invitations to guests.”</p> \n \n \n \n<p>Iru dubbed the campaign RandApp, named after the macOS download those lookalike sites serve. CBS News, the Atlantic Council and the RAND Corp. have no affiliation with the campaign, according to the firm.</p> \n \n \n \n<p>The U.S.-Israel war against Iran put cyber officials and researchers on <a href=\"https://cyberscoop.com/stryker-cyberattack-iranian-hackers-handala/\">high alert</a> for cyberattacks out of Iran, given its status as one of America’s chief cyber adversaries even prior to any bombings. But U.S. government officials have mostly gone silent on the Iranian hacking threat since this summer, when President Donald Trump <a href=\"https://cyberscoop.com/trump-blames-minnesota-water-cyberattacks-iran/\">lashed out</a> against the idea that Iran was behind a series of attacks on the domestic water sector.</p> \n \n \n \n<p>Iru said it concluded with moderate confidence that the cyberespionage campaign had an Iranian government nexus. Registration for the campaign’s domains began on Feb. 17, shortly before the U.S.-Israel attacks on Iran started, and continued through late July.</p> \n \n \n \n<p>“The campaign’s infrastructure tracks the war calendar,” Molina wrote. After the initial registrations, more activity came on May 20, “while a U.S. naval blockade of Iranian ports and a ceasefire were both in force, and VirusTotal first saw a RandApp build on July 5, three days before the ceasefire collapsed. News desks and think tanks seek out Iran experts during a war, so a fake guest form or meeting link would arrive among genuine requests.”</p> \n \n \n \n<p>Iru advised: “Security teams at think tanks, policy organizations and media outlets that work on Iran policy should treat a meeting or guest-booking page that asks visitors to paste a command into Terminal or the Windows Run box as malicious.”</p> \n<p>The post <a href=\"https://cyberscoop.com/iranian-hackers-fake-cbs-news-atlantic-council-randapp-dotnetagent/\">Iranian espionage campaign targeting academics, former officials tracks alongside war</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
+   "date_published": "2026-12-17T19:44:06+00:00",
+   "authors": [
+    {
+     "name": "Tim Starks"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645696ad6",
+   "_first_seen": "2026-12-17T19:57:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76456a6236": {
+   "title": "US power grid operator warns of rolling blackouts next summer due to datacenter electricity demand",
+   "url": "https://www.theregister.com/on-prem/2026/12/17/us-power-grid-operator-warns-of-rolling-blackouts-next-summer-due-to-datacenter-electricity-demand/5317437",
+   "content_html": "The US’ largest power grid operator wants the authority to throttle electricity demand from new datacenters - and is warning of possible rolling blackouts as early as summer 2027 amid growing pressure on the grid. PJM Interconnection, which serves all or parts of 13 US states from New Jersey to Illinois, as well as Washington, D.C., operates a grid encompassing the world's largest datacenter market in Northern Virginia, just west of the capital. Datacenter demand has helped drive up wholesale power costs across PJM, which rose 75.5 percent year over year in the first quarter of 2026. Growing demand has also helped put PJM at what its senior vice president of operations, Mike Bryson, described as a “reliability crossroads” in a December 16 company blog post. “Since 2023, PJM has been warning that the supply-and-demand balance that keeps power flowing is getting increasingly tight, threatening the reliability that our customers expect,” Bryson reflected. “What we once warned was a growing risk has become an operational reality.” Bryson said that it’s not only power generation that is being taxed across the Interconnection, but also transmission. PJM is aware of and working on both problems, but Bryson believes it will take years for generation and transmission infrastructure to catch up with demand. “Electricity demand is growing rapidly, driven by new data centers and other large energy users … [and] these facilities consume power at virtually constant levels 24 hours a day, seven days a week, year-round,” Bryson explained, adding that the region simply isn’t building transmission or generation capabilities fast enough to keep up. “We expect these conditions to persist until more generation and transmission are in service,” the PJM SVP said, and here comes the big warning: “Until new generation and transmission infrastructure catch up with electricity demand, the region must prepare for the possibility of temporary, controlled customer outages.” Those controlled outages could become a risk as soon as summer 2027 “in the most constrained areas of our footprint,” Bryson said, singling out parts of Maryland, Washington, D.C., and Northern Virginia. The way out PJM manages the power grid in the region it claims as its territory, but it doesn’t own generation facilities or build its own transmission lines. It, instead, balances power on the grid, runs wholesale energy markets, and plans the future of the power grid. Unfortunately, PJM doesn’t have standing authority to simply tell new large commercial customers to cut their power consumption before residential customers face outages. The Department of Energy has issued emergency orders authorizing PJM to direct certain large-load customers, including datacenters, to switch to backup generators. Bryson wants broader standing authority to require new large electricity users to cut consumption or switch to backup power before residential outages become imminent. “PJM needs a solution that allows us, with certainty, to either curtail new large electricity users or direct them to switch to their backup power source,” Bryson said. “Such a tool should be usable before we reach the precipice of widespread controlled service disruptions affecting residential customers, which is how the emergency order for use of backup generation currently works.” Bryson said PJM is working with state policymakers and other regulators to determine what steps can be taken to avoid rolling residential outages in coming years before the supply catches up with the demand. “The electric industry has overcome major reliability challenges before by confronting them directly, planning carefully and acting decisively,” Bryson said. “The challenges before us are significant, but they are not insurmountable.” When asked whether the states PJM operates in had the political appetite to support granting the Interconnection that authority, a spokesperson told The Register that the states do want a \"regional solution,\" something PJM is trying to obtain now. That has to go through the Federal Energy Regulatory Commission (FERC) in the form of an Interim Resource Adequacy Service (IRAS) proposal. PJM has already submitted one IRAS to FERC to get its curtailment right, but it was rejected, the Interconnection spokesperson told us. PJM plans to refile in 2027. \"The states still have the ability to tell data centers to leave the system before residential customers through their state utility tariffs,\" PJM spokesperson Jeffrey Shields explained in an email. \"Both [PJM curtailment power and tariffs] should work in conjunction with one another.\" In other words, there's a furious fight going on in datacenter land to keep bit barns from leaving other grid users in the dark; luckily, it seems there are multiple avenues to avoid rolling blackouts. Whether there's time to get them in place before summer is another matter altogether. ®",
+   "date_published": "2026-12-17T19:35:47+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5275246&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76456a6236",
+   "_first_seen": "2026-12-17T19:57:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76456bcdda": {
+   "title": "Schwachstellensuche mit KI: Airbus zählt 65 besonders kritische Sicherheitslücken",
+   "url": "https://www.golem.de/news/schwachstellensuche-mit-ki-airbus-zaehlt-65-besonders-kritische-sicherheitsluecken-2612-216524.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216524-614751-614749_rc.jpg\" width=\"416\" height=\"234\" alt=\"216524-614751-614749_rc.jpg\">Airbus muss einen deutlichen Anstieg kritischer Fälle in seiner Software verarbeiten und sich auf noch kürzere Reaktionszeiten einstellen. (<a href=\"https://www.golem.de/specials/security/\">Security</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216524&amp;page=1&amp;ts=1797535081\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-17T19:24:24+00:00",
+   "authors": [
+    {
+     "name": "Michael Linden"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76456bcdda",
+   "_first_seen": "2026-12-17T19:57:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76456bd2fd": {
+   "title": "Redis suffers security breach exposing customer database backups",
+   "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/16/redis.jpg\" alt=\"redis.jpg\"></p>Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+   "date_published": "2026-12-17T19:24:16+00:00",
+   "authors": [
+    {
+     "name": "Bill Toulas"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76456bd2fd",
+   "_first_seen": "2026-12-17T19:57:23+00:00"
   }
  }
 }
