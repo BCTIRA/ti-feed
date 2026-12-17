@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-17T15:12:16+00:00",
+ "updated": "2026-12-17T15:55:12+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-17T09:31:30+00:00",
-  "newest": "2026-12-17T15:11:34+00:00",
-  "new_items": 20
+  "oldest": "2026-12-17T10:21:11+00:00",
+  "newest": "2026-12-17T15:46:35+00:00",
+  "new_items": 14
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e7640358847": {
@@ -18,71 +18,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7640358847",
-   "_first_seen": "2026-12-12T15:59:24+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764030a26f": {
-   "title": "Principal Financial Group’s Attack-Related Outage Has Blocked Customer Access for Nine Days",
-   "url": "https://databreaches.net/2026/12/12/principal-financial-groups-attack-related-outage-has-blocked-customer-access-for-nine-days/",
-   "content_html": "Jasmine Li, Gina Heeb, and Miriam Gottfried report: A system outage at one of the nation’s largest 401(k) providers entered its ninth day Friday, leaving customers locked out of accounts and adding to the raft of technology gaffes hitting the financial system. Principal Financial Group said it identified suspicious activity on its systems Dec. 2....",
-   "date_published": "2026-12-12T15:26:14+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764030a26f",
-   "_first_seen": "2026-12-12T15:59:24+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764030a989": {
-   "title": "OpenWRT streicht Support-Zeiträume zusammen",
-   "url": "https://www.heise.de/news/OpenWRT-streicht-Support-Zeitraeume-zusammen-11558534.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/OpenWRT-streicht-Support-Zeitraeume-zusammen-11558534.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/5/2/0/2026-03-09-OpenWrt-25.12.0-AUfmacher-064f8902fa0690f1.png\" alt=\"OpenWrt-Willkommensbildschirm mit ASCII-Art und Versionsinformationen\"></a></p><p>Künftig wird nur noch die aktuellste Version gepflegt. Das Team nennt die Gründe.</p>",
-   "date_published": "2026-12-12T15:25:59+00:00",
-   "authors": [
-    {
-     "name": "Niklas Engelking"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764030a989",
-   "_first_seen": "2026-12-12T15:59:24+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764030aaa4": {
-   "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
-   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/11/robot-tetris.jpg\" alt=\"robot-tetris.jpg\"></p>AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
-   "date_published": "2026-12-12T15:25:55+00:00",
-   "authors": [
-    {
-     "name": "Bill Toulas"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764030aaa4",
-   "_first_seen": "2026-12-12T15:59:24+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764031ab81": {
-   "title": "Xtool O1 Omni Printer im Test: UV-Drucker sind „the next big thing“",
-   "url": "https://www.heise.de/bestenlisten/testbericht/xtool-o1-omni-printer-im-test-uv-drucker-sind-the-next-big-thing/pd5d51k?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p>Keramik, Magnete, Leinwand oder Metall: UV-Drucker bedrucken fast alles – und das richtig gut. Der Xtool O1 Omni Printer zeigt im Test, was alles geht.</p>",
-   "date_published": "2026-12-12T15:15:30+00:00",
-   "authors": [
-    {
-     "name": "heise online"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764031ab81",
-   "_first_seen": "2026-12-12T15:59:24+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764031ab7e": {
-   "title": "Kundendaten von Ryanair und anderen Airlines entwendet",
-   "url": "https://www.heise.de/news/Datenabfluss-bei-Zahlungsdienstleister-von-Ryanair-11558540.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Datenabfluss-bei-Zahlungsdienstleister-von-Ryanair-11558540.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/5/2/3/shutterstock_2450236703-6a257de8c6e2056b.jpeg\" alt=\"Eine Absperrung im Wartebereich eines Flughafens trägt eine Ryanair-Aufschrift.\"></a></p><p>Über den Dienstleister Apexx konnten Unbekannte Daten von über 500.000 Personen bei zwei Airlines abgreifen.</p>",
-   "date_published": "2026-12-12T15:15:30+00:00",
-   "authors": [
-    {
-     "name": "Nico Ernst"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764031ab7e",
    "_first_seen": "2026-12-12T15:59:24+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e76404bc0b2": {
@@ -10913,6 +10848,218 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76453dd14e",
    "_first_seen": "2026-12-17T15:12:16+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76454b522a": {
+   "title": "Neun Fritzboxen erhalten FritzOS 8.55",
+   "url": "https://www.heise.de/news/Neun-Fritzboxen-erhalten-FritzOS-8-55-11564926.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Neun-Fritzboxen-erhalten-FritzOS-8-55-11564926.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/7/4/6/AVM_Lifestyle_2023_0657_FRITZBox_4050-af9373fe246c9ef3-52648b97d422826d.jpeg\" alt=\"Ein Fritz!Box-Router steht auf einem weißen Tisch.\"></a></p><p>Fritz schließt eine kritische Sicherheitslücke per FritzOS-Update. Neun Modelle erhalten es in einem Schwung, darunter die Fritzbox 5690 Pro und 7590 (AX).</p>",
+   "date_published": "2026-12-17T15:46:35+00:00",
+   "authors": [
+    {
+     "name": "Mark Mantel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76454b522a",
+   "_first_seen": "2026-12-17T15:55:12+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76454b5217": {
+   "title": "Vollausbaurecht kommt: Was die TKG-Änderung für Mieter und Netzbetreiber bringt",
+   "url": "https://www.heise.de/news/Glasfaserausbau-Ein-Gesetz-das-helfen-koennte-11564829.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Glasfaserausbau-Ein-Gesetz-das-helfen-koennte-11564829.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/6/9/6/shutterstock_1039172032_overlay_kommentar-7a51c709b9bc1786.jpeg\" alt=\"Hände arbeiten an Glasfaserkabeln in einer Spleißkassette\"></a></p><p>Der Bundestag hat die TKG-Novelle beschlossen, der Glasfaserausbau könnte nun schneller werden. Richtig so – doch die Gretchenfrage folgt erst noch.</p>",
+   "date_published": "2026-12-17T15:46:35+00:00",
+   "authors": [
+    {
+     "name": "Falk Steiner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76454b5217",
+   "_first_seen": "2026-12-17T15:55:12+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76454b5215": {
+   "title": "Monatliches PHP-Update: Kritische Sicherheitslücken in untypischen Setups",
+   "url": "https://www.heise.de/news/PHP-Updates-stopfen-kritische-Luecken-fuer-untypische-Installationen-11564326.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/PHP-Updates-stopfen-kritische-Luecken-fuer-untypische-Installationen-11564326.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/4/4/3/shutterstock_1024804060-82eb26f154c33ca7.jpeg\" alt=\"Hand bedient Touchscreen eines Tablets.\"></a></p><p>Die PHP-Entwickler schließen kritische Schwachstellen, die Nicht-Standard-Konfigurationen betreffen. Sie drängen zum raschen Upgrade.</p>",
+   "date_published": "2026-12-17T15:46:35+00:00",
+   "authors": [
+    {
+     "name": "Dirk Knop"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76454b5215",
+   "_first_seen": "2026-12-17T15:55:12+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76454bc28c": {
+   "title": "US Justice Department caught up in AI-powered NemesIIS hacking spree",
+   "url": "https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290",
+   "content_html": "The US Department of Justice is investigating a cyberattack on an emergency notification system after researchers reported that hackers using AI tools had breached it. The intrusion is the latest in a string of attacks targeting US government agencies via NemesIIS (CVE-2026-142748), the the critical vulnerability affecting classic ASP.NET applications running on Microsoft's Internet Information Services (IIS) web server that has been giving sysadmins headaches since its disclosure last week. Researchers at Israeli cybersecurity outfit Gambit Security, whose findings Forbes first reported, discovered the intrusion after the hackers inadvertently left their own attack logs exposed online. The logs were found on a server running Artex, an offensive security framework that harnesses multiple AI models. According to Gambit, the attackers used AI to analyze weaknesses in the DOJ's systems and scout for other potential targets. According to the researchers, the attackers' logs showed files being copied from the emergency communications system on December 10, including from databases believed to contain government employees' phone numbers and text communications. A source familiar with the incident told Forbes there was evidence that data belonging to federal law enforcement personnel had been stolen. The DOJ subsequently confirmed the incident in a statement to Politico on Wednesday. \"The incident that occurred impacted a legacy system that was being decommissioned. It has been taken offline. The matter is under investigation, and there are no significant service disruptions to report at this time,\" the department said. The DOJ has yet to confirm what, if any, data was stolen or whether it has found evidence that the attackers used AI, but a department spokesperson told The Register: \"The incident that occurred impacted a legacy system that was being decommissioned. It has been taken offline. The matter is under investigation, and there are no significant service disruptions to report at this time.\" Microsoft told Forbes it had seen attackers using publicly available agentic AI tools such as Artex to hunt for unpatched systems en masse. \"The techniques are not new, but agentic offensive tools accelerate discovery, exploitation and post-compromise activity,\" a Microsoft spokesperson said. NemesIIS has made for a particularly miserable December for Uncle Sam. British cyber intelligence firm Infrawatch said last week that Chinese-speaking hackers had exploited the bug to compromise websites belonging to at least seven federal agencies, while dozens of state and municipal government organizations and several federal courts were also targeted. Whether the crooks behind the DoJ intrusion are actually the same bunch remains unclear. Microsoft issued a fix for NemesIIS last week, but attackers were already exploiting the flaw on a large scale within hours of its public disclosure. Ransomware operators have also joined in. Researchers at Palo Alto Networks' Unit 42 observed attackers exploiting the vulnerability to deploy Sorry ransomware, with file encryption beginning within seconds. The US Cybersecurity and Infrastructure Security Agency (CISA) gave federal civilian executive branch agencies until last Saturday to patch the bug. As the DOJ incident illustrates, however, getting the patch installed is only part of the cleanup for organizations that have already been compromised. ®",
+   "date_published": "2026-12-17T15:43:45+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5317293&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76454bc28c",
+   "_first_seen": "2026-12-17T15:55:12+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76454bf2a5": {
+   "title": "Anzeige: Flipper Zero zum Tiefstpreis bei Amazon",
+   "url": "https://www.golem.de/news/anzeige-flipper-zero-zum-tiefstpreis-bei-amazon-2612-216509.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216509-614680-614678_rc.jpg\" width=\"416\" height=\"234\" alt=\"216509-614680-614678_rc.jpg\">Was normalerweise mehrere spezialisierte Geräte erfordert, erledigt der Flipper Zero im Taschenformat. Bei Amazon kostet er rund 152 Euro. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>, <a href=\"https://www.golem.de/specials/amazon/\">Amazon</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216509&amp;page=1&amp;ts=1797522001\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-17T15:42:29+00:00",
+   "authors": [
+    {
+     "name": "Erik Körner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76454bf2a5",
+   "_first_seen": "2026-12-17T15:55:12+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764535061a": {
+   "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+   "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/17/e1f09b73-60a2-4475-851c-572b6aab6dab.jpg\" alt=\"e1f09b73-60a2-4475-851c-572b6aab6dab.jpg\"></p>The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
+   "date_published": "2026-12-17T15:35:10+00:00",
+   "authors": [
+    {
+     "name": "Bill Toulas"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764535061a",
+   "_first_seen": "2026-12-17T15:55:12+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76453639c2": {
+   "title": "Wie ein kleiner Backensensor unhörbares Gemurmel versteht",
+   "url": "https://www.heise.de/news/Wie-ein-kleiner-Backensensor-unhoerbares-Gemurmel-versteht-11564804.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Wie-ein-kleiner-Backensensor-unhoerbares-Gemurmel-versteht-11564804.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/6/8/3/Backengadget1-462ac28aa277d463.jpeg\" alt=\"Ein zahnärztliches Modell mit einer integrierten Elektronikkomponente am oberen Kiefer.\"></a></p><p>Ein Gadget in der Backentasche ermöglicht Privatgespräche mit der KI, die keiner mithört. Forscher der ETH Zürich wollen ihre Erfindung alltagstauglich machen.</p>",
+   "date_published": "2026-12-17T15:27:26+00:00",
+   "authors": [
+    {
+     "name": "Arne Grävemeyer"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76453639c2",
+   "_first_seen": "2026-12-17T15:55:12+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76453639bb": {
+   "title": "Frankreich bringt neues Social-Media-Verbot auf den Weg",
+   "url": "https://www.heise.de/news/Frankreich-bringt-neues-Social-Media-Verbot-auf-den-Weg-11564889.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Frankreich-bringt-neues-Social-Media-Verbot-auf-den-Weg-11564889.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/7/2/6/shutterstock_1926882518-e91100050b1cbe07.jpeg\" alt=\"Sechs nebeneinander auf einer Bank sitzende Kinder schauen auf ihre Smartphones.\"></a></p><p>Um Kinder vor süchtig machenden Netzwerken zu schützen, nimmt Frankreich erneut Anlauf auf ein Verbot. Ein erstes Gesetz war gestoppt worden.</p>",
+   "date_published": "2026-12-17T15:27:26+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76453639bb",
+   "_first_seen": "2026-12-17T15:55:12+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645378b72": {
+   "title": "Finland sounds alarm over Russian spies targeting Signal users",
+   "url": "https://cyberscoop.com/finland-supo-warns-russian-intelligence-signal-account-hijacking/",
+   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-1089910084.jpg\" alt=\"GettyImages-1089910084.jpg\"></p><p>Russian special services have attempted to hijack the Signal accounts of Finnish users across government,  industry and even social media influencers, the Finnish Security and Intelligence Service (SUPO) warned Thursday.</p> \n \n \n \n<p>“Intelligence-gathering in instant messaging applications has increased in 2026, targeting employees of the Finnish government, societal influencers, and private companies of interest to foreign intelligence services,” <a href=\"https://supo.fi/en/-/state-intelligence-gathering-in-messaging-applications-has-increased\">the agency said</a>. “SUPO is aware of several phishing campaigns during which Russian intelligence services have attempted to gain access to the accounts of Finnish users on instant messaging platforms. The attackers have targeted especially persons working in foreign and security policy in central government and the management of defence companies in the private sector.”</p> \n \n \n \n<p>The alert gives additional weight to other reports and alerts over <a href=\"https://cyberscoop.com/cisa-alert-draws-attention-to-spywares-targeting-of-messaging-apps/\">2025</a> and <a href=\"https://cyberscoop.com/fbi-cisa-issue-psa-on-russian-intelligence-campaign-to-target-messaging-apps/\">2026</a> that hackers are trying to get at users of messaging apps including Signal, viewed as a commercial leader of end-to-end encrypted communications.</p> \n \n \n \n<p>In particular, Russia targeting of messaging apps has been the subject of multiple warnings, with a <a href=\"https://www.ic3.gov/PSA/2026/PSA260626\">June update</a> from the Cybersecurity and Infrastructure Security Agency and the FBI cautioning that Russian intelligence services “continue to masquerade as automated CMA [commercial messaging apps] support accounts in updated phishing messages.”</p> \n \n \n \n<p>The Finnish alert details the methods by which the Russian spies are attempting intrusions into Signal accounts and fuel additional phishing attempts.</p> \n \n \n \n<p>“By hijacking a user account, an attacker could gain access to the messages of the original account holder and to the groups which the account holder has joined,” it wrote. “Even if the account holder does not share confidential information over messages, an attacker could still obtain other people’s contact information through the hijacked account and identify the networks of the account holder or get access to information and the operating methods of the account holder’s organisation.”</p> \n \n \n \n<p>It continued: “A hijacked account can also be used to send credible phishing messages to other persons who the account holder has contacted before.”</p> \n \n \n \n<p>The first method involves someone posing as Signal support to tell a user their account has been compromised, then tells the victim to send the 64-character recovery key through a chat. With access to the account, the attacker prevents the account holder from logging in to their own account.</p> \n \n \n \n<p>In the second, the attacker poses as someone the target knows and sends them a link to a QR code to scan in an attempt to add the attacker’s device as a trusted device.</p> \n \n \n \n<p>“What both hijacking methods have in common is the attempt at convincing the user that the attacker’s message is real and reliable,” SUPO said. “If you are suspicious of the intentions of the person who contacted you, make sure the message content is real through a different channel.”</p> \n<p>The post <a href=\"https://cyberscoop.com/finland-supo-warns-russian-intelligence-signal-account-hijacking/\">Finland sounds alarm over Russian spies targeting Signal users</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
+   "date_published": "2026-12-17T15:18:36+00:00",
+   "authors": [
+    {
+     "name": "Tim Starks"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645378b72",
+   "_first_seen": "2026-12-17T15:55:12+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764537a71e": {
+   "title": "Digitaler Bilderrahmen als Geschenk für Oma und Opa: E-Ink gegen LCD im Test",
+   "url": "https://www.heise.de/bestenlisten/ratgeber/digitaler-bilderrahmen-als-geschenk-fuer-oma-und-opa-e-ink-gegen-lcd-im-test/c57hf56?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p>Ein digitaler Bilderrahmen bringt Familienfotos zu Oma und Opa. Wir zeigen, ob E-Ink ohne Kabel oder ein leuchtendes LCD das bessere Geschenk ist.</p>",
+   "date_published": "2026-12-17T15:17:55+00:00",
+   "authors": [
+    {
+     "name": "heise online"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764537a71e",
+   "_first_seen": "2026-12-17T15:55:12+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764537f1db": {
+   "title": "PHP Patches Five Critical Flaws, Including Two Decades-Old Apache Command Execution Bugs",
+   "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+   "content_html": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today. \n \nWhere a server's setup allows it, each of the two lets an attacker without an account crash a worker process, and command execution has been",
+   "date_published": "2026-12-17T15:15:58+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg5l_5Vv8qF9riO02vLglsnjEcHOhW3FFZIWlcN7lgRQ24eVzK1cZtc7EnBed3rAU0YXZp3zHkhvU-yI2oqUXjvd78fueLkiq1eHPx7VjKVDeh8DpJb1tkhE7w0swnxfPFYfgKj5QTG8Q899xZiPd7l3jja5T5D-sHLx4jfQ6avq0VXIMFk-FIAxVNJQGGx/s1600/php-rce.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764537f1db",
+   "_first_seen": "2026-12-17T15:55:12+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764537f1c9": {
+   "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+   "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+   "content_html": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction. \n \nAt the heart of the attack lie AI agent skills,",
+   "date_published": "2026-12-17T15:15:58+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg756FCPOe04NWkn2HeBE-gXHkflhFGY7IyugfkgoAlxp68-LUQQrjiE1NDrMpcLzyvswW2drO8kNpCGrijuXEpIghqe0iPu6uztoep9EghsXRqTcPr6U9mR7B6VSC-eQD2CkS_TPO-8gpUCOY8TlIM7nUoikXpFc94V9fpVXEclrSJ10eHSquP6IDnM0FP/s1600/skill.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764537f1c9",
+   "_first_seen": "2026-12-17T15:55:12+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764537f1b5": {
+   "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+   "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+   "content_html": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. \n \nIts author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also cannot crack a real key faster than existing attacks, which are themselves far out of reach. \n \nEthereum's developers are",
+   "date_published": "2026-12-17T15:15:58+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRrxBEA9hTvYxOucT0dWqiUmJnPm3a-q_xhekcBU6BsK0AKmOcvFpbGHKS3b0obregRpSI6H3hvC3o40223PYbOr2vWhHG1DqSfiMoCJh-o8QS829PWYuR924PAtlkvqeC4ulfsQlXqZ30mkZVZ7D7x1t1Aox3InVVN7IpE48DqGNXgrwUzX51qZS2hjA/s1600/crypto.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764537f1b5",
+   "_first_seen": "2026-12-17T15:55:12+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764537f1ab": {
+   "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+   "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+   "content_html": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. \n \nResearchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru, and say Tencent fixed the underlying flaws in October. \n \nCandiru is an Israeli company that sells",
+   "date_published": "2026-12-17T15:15:58+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNMW-beVII0kTPHxj2akIKs61ym1efpm7LdG3nnn-2EXtRdM76IAvuwpzR0LQQU1k4dsPzLdZJ_nv4Vu-I6VeEbBibl5ZjFYzdzjYLY90Y8BryPPZJP3erA5NMLKR04VC4ePcPBfFqMtuPno5sY5ld4kh8GRzKFhvgeszob-odDUTf7AMx58xbXjluTVU/s1600/wechat-exploit.png"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764537f1ab",
+   "_first_seen": "2026-12-17T15:55:12+00:00"
   }
  }
 }
