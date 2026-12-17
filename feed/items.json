@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-17T06:08:23+00:00",
+ "updated": "2026-12-17T07:01:27+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-16T13:46:35+00:00",
-  "newest": "2026-12-17T06:07:51+00:00",
-  "new_items": 7
+  "oldest": "2026-12-16T14:09:18+00:00",
+  "newest": "2026-12-17T06:49:44+00:00",
+  "new_items": 6
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e76401d70c7": {
@@ -46,19 +46,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76401b0da5",
-   "_first_seen": "2026-12-12T08:45:35+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764006c4e4": {
-   "title": "30 Jahre Daggerfall: Als The Elder Scrolls die Grenzen der Open World sprengte",
-   "url": "https://www.golem.de/news/30-jahre-daggerfall-als-the-elder-scrolls-die-grenzen-der-open-world-sprengte-2612-216250.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216250-613426-613424_rc.jpg\" width=\"416\" height=\"234\" alt=\"216250-613426-613424_rc.jpg\">15.000 Schauplätze, enorme Freiheiten und gnadenlose Dungeons: Wir haben Bethesdas ambitioniertes Rollenspiel nach 30 Jahren erneut ausprobiert. Von Benedikt Plass-Fleßenkämper (<a href=\"https://www.golem.de/specials/the-elder-scrolls/\">The Elder Scrolls</a>, <a href=\"https://www.golem.de/specials/rollenspiel/\">Rollenspiel</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216250&amp;page=1&amp;ts=1797057001\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-12T06:39:19+00:00",
-   "authors": [
-    {
-     "name": "Benedikt Plass-Fleßenkämper"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764006c4e4",
    "_first_seen": "2026-12-12T08:45:35+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e764014c86d": {
@@ -9481,6 +9468,84 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7646e579f7",
    "_first_seen": "2026-12-17T06:08:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646fc9f5b": {
+   "title": "Gefechtsführungssystem Delta: Kriegssoftware der Ukraine weckt Interesse der Bundeswehr",
+   "url": "https://www.golem.de/news/gefechtsfuehrungssystem-delta-kriegssoftware-der-ukraine-weckt-interesse-der-bundeswehr-2612-216474.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216474-614496-614494_rc.jpg\" width=\"416\" height=\"234\" alt=\"216474-614496-614494_rc.jpg\">Die ukrainische Software Delta vernetzt Drohnen, Aufklärung und Kommandostellen. Auch die Bundeswehr zeigt Interesse. (<a href=\"https://www.golem.de/specials/ukraine-krieg/\">Ukrainekrieg</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216474&amp;page=1&amp;ts=1797490082\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-17T06:49:44+00:00",
+   "authors": [
+    {
+     "name": "Andreas Donath"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646fc9f5b",
+   "_first_seen": "2026-12-17T07:01:27+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646fd2372": {
+   "title": "heise+ | Solarertrag mit KI-Hilfe aus einem Balkonkraftwerk auslesen",
+   "url": "https://www.heise.de/ratgeber/Solarertrag-mit-KI-Hilfe-aus-einem-Balkonkraftwerk-auslesen-11373995.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/ratgeber/Solarertrag-mit-KI-Hilfe-aus-einem-Balkonkraftwerk-auslesen-11373995.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/1/2/1/5/3/7/aufmacher-e326612328d8ced5.jpeg\" alt=\"\"></a></p><p>Wenn die Hersteller-App des Wechselrichters nicht ausreichend genaue Werte herausgibt, ruft man die KI zu Hilfe. Programmierkenntnisse braucht man dafür nicht.</p>",
+   "date_published": "2026-12-17T06:44:38+00:00",
+   "authors": [
+    {
+     "name": "Lutz Labs"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646fd2372",
+   "_first_seen": "2026-12-17T07:01:27+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646fec959": {
+   "title": "Digitalisierung: Führerschein kommt in die i-Kfz-App",
+   "url": "https://www.golem.de/news/digitalisierung-fuehrerschein-kommt-in-die-i-kfz-app-2612-216473.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216473-614491-614489_rc.jpg\" width=\"416\" height=\"234\" alt=\"216473-614491-614489_rc.jpg\">Der Führerschein lässt sich jetzt in der i-Kfz-App speichern. Nötig sind ein Personalausweis mit Onlinefunktion und ein NFC-fähiges Smartphone. (<a href=\"https://www.golem.de/specials/e-personalausweis/\">E-Personalausweis</a>, <a href=\"https://www.golem.de/specials/bitkom/\">Bitkom</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216473&amp;page=1&amp;ts=1797488341\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-17T06:28:54+00:00",
+   "authors": [
+    {
+     "name": "Andreas Donath"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646fec959",
+   "_first_seen": "2026-12-17T07:01:27+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646ff2487": {
+   "title": "Schattenbibliothek: Anna’s Archive verliert Server und stellt Betrieb ein",
+   "url": "https://www.heise.de/news/Schattenbibliothek-Anna-s-Archive-verliert-Server-und-stellt-Betrieb-ein-11563842.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Schattenbibliothek-Anna-s-Archive-verliert-Server-und-stellt-Betrieb-ein-11563842.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/2/0/0/shutterstock_2672608397-c4ceebb79a37f62c.jpeg\" alt=\"Bücherregale in einer Bibliothek\"></a></p><p>Die Schattenbibliothek Anna’s Archive ist offline. Die Betreiber sind nach eigenen Angaben von ihren Servern ausgesperrt und rechnen mit dem Ende des Projekts.</p>",
+   "date_published": "2026-12-17T06:25:35+00:00",
+   "authors": [
+    {
+     "name": "Daniel Herbig"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646ff2487",
+   "_first_seen": "2026-12-17T07:01:27+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646ffd0f9": {
+   "title": "Anzeige: Mit KI Software nachbauen - ohne Programmierkenntnisse",
+   "url": "https://www.golem.de/news/anzeige-mit-ki-software-nachbauen-ohne-programmierkenntnisse-2612-216407.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216407-614185-614183_rc.jpg\" width=\"416\" height=\"234\" alt=\"216407-614185-614183_rc.jpg\">Reverse Engineering mit KI ermöglicht es, einzelne Softwarefunktionen ohne Programmierkenntnisse nachzubauen. Ein Online-Workshop zeigt die praktische Umsetzung. (<a href=\"https://www.golem.de/specials/golemakademie/\">Golem Karrierewelt</a>, <a href=\"https://www.golem.de/specials/programmiersprache/\">Programmiersprachen</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216407&amp;page=1&amp;ts=1797488102\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-17T06:19:19+00:00",
+   "authors": [
+    {
+     "name": "Golem Karrierewelt"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646ffd0f9",
+   "_first_seen": "2026-12-17T07:01:27+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646f84134": {
+   "title": "Viele würden ihren Job gern aus dem Ausland erledigen",
+   "url": "https://www.heise.de/news/Viele-wuerden-ihren-Job-gern-aus-dem-Ausland-erledigen-11563830.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Viele-wuerden-ihren-Job-gern-aus-dem-Ausland-erledigen-11563830.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/1/9/4/Homeoffice-dd6a43b58d77dc76.jpeg\" alt=\"Mensch am Laptop mit Kaffeetasse in der Hand.\"></a></p><p>Viele Arbeitnehmer wünschen sich, Arbeit und Urlaub miteinander zu verbinden – besonders im Winter. Doch viele Arbeitgeber gestatten das nicht.</p>",
+   "date_published": "2026-12-17T06:15:16+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646f84134",
+   "_first_seen": "2026-12-17T07:01:27+00:00"
   }
  }
 }
