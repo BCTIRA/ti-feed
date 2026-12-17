@@ -1,38 +1,12 @@
 {
- "updated": "2026-12-17T01:44:12+00:00",
+ "updated": "2026-12-17T02:35:32+00:00",
  "last_snapshot": {
   "item_count": 100,
   "oldest": "2026-12-16T12:39:43+00:00",
-  "newest": "2026-12-17T01:36:05+00:00",
-  "new_items": 2
+  "newest": "2026-12-17T02:30:23+00:00",
+  "new_items": 1
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7641f02ecf": {
-   "title": "Data breach impacts 500k customers – Ryanair",
-   "url": "https://databreaches.net/2026/12/11/data-breach-impacts-500k-customers-ryanair/",
-   "content_html": "Brian O’Donovan reports: A data ⁠breach at a third-party payment service ‌provider ⁠has affected ‌the personal data ⁠of ‌about 500,000 Ryanair customers, the airline has said. The company involved is APEXX and the affected personal data includes the names, contact details and booking reference numbers of customers. The airline said that no payment information has...",
-   "date_published": "2026-12-12T02:24:50+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641f02ecf",
-   "_first_seen": "2026-12-12T03:06:22+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7641f184d4": {
-   "title": "Maryland is 1st state to declare emergency over cyberattacks targeting government agencies",
-   "url": "https://databreaches.net/2026/12/11/maryland-is-1st-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies/",
-   "content_html": "Geoff Mulvihill and Marc Levy of the Associated Press report: Maryland Gov. Wes Moore declared a state of emergency Friday over the cyberattacks that touched off shutdowns of government web portals in states across the U.S. over the past week. Moore, a Democrat, is the first governor to take such action. He said it would...",
-   "date_published": "2026-12-12T02:04:48+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7641f184d4",
-   "_first_seen": "2026-12-12T03:06:22+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e764009c1a3": {
    "title": "“Kazu” arrested in Morocco over ManageMyHealth cyberattack",
    "url": "https://databreaches.net/2026/12/11/kazu-arrested-in-morocco-over-managemyhealth-cyberattack/",
@@ -9378,6 +9352,26 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7646d23f67",
    "_first_seen": "2026-12-17T01:44:12+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646d4bc7c": {
+   "title": "Srsly Risky Biz: Brace for impact",
+   "url": "https://risky.biz/SRB195/",
+   "content_html": "<p>Tom Uren and Amberleigh Jack talk about how, from a cyber security perspective, 2026 has been bad and 2027 will be worse. Cyber-capable AI models coupled with agentic hacking frameworks are resulting in a deluge of breaches. It is inevitable that some percentage of these breaches will snowball into serious disasters. Governments should prepare.</p> \n \n<p>They also discuss a report that a small number of European countries are carrying out disruptive cyber operations targeting the Russian military’s efforts in Ukraine. Great work, we say!</p> \n \n<p>This episode is also available on <a href=\"https://youtu.be/nvKxppPFq4o\">YouTube</a></p> \n \n                 \n                 \n                <h3>Show notes</h3> \n                \t",
+   "date_published": "2026-12-17T02:30:23+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "audio/mpeg",
+     "url": "https://dts.podtrac.com/redirect.mp3/media3.risky.biz/SRB195.mp3"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Risky Business Media"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646d4bc7c",
+   "_first_seen": "2026-12-17T02:35:32+00:00"
   }
  }
 }
