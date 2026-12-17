@@ -1,38 +1,12 @@
 {
- "updated": "2026-12-17T05:20:57+00:00",
+ "updated": "2026-12-17T06:08:23+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-16T13:10:59+00:00",
-  "newest": "2026-12-17T04:53:43+00:00",
-  "new_items": 2
+  "oldest": "2026-12-16T13:46:35+00:00",
+  "newest": "2026-12-17T06:07:51+00:00",
+  "new_items": 7
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7640013194": {
-   "title": "Googles KI-Brillen: Erste Tests sehen ernsthafte Konkurrenz für Meta",
-   "url": "https://www.heise.de/news/Googles-KI-Brillen-Erste-Tests-sehen-ernsthafte-Konkurrenz-fuer-Meta-11558230.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Googles-KI-Brillen-Erste-Tests-sehen-ernsthafte-Konkurrenz-fuer-Meta-11558230.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/3/6/8/Gentle-Monster-Warby-Parker-KI-Brillen-844f8270c2f6b2e5.png\" alt=\"Acht Models tragen verschiedene KI-Brillen von Warby Parker (links) und Gentle Monster (rechts).\"></a></p><p>Die ersten KI-Brillen von Google und Samsung überzeugen bei Design, Tragekomfort und Technik. Die Datenschutzbedenken bleiben davon unberührt.</p>",
-   "date_published": "2026-12-12T06:06:57+00:00",
-   "authors": [
-    {
-     "name": "Tomislav  Bezmalinović"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7640013194",
-   "_first_seen": "2026-12-12T06:31:37+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764002b15f": {
-   "title": "Was schenkt man IT-Nerds? | c’t uplink",
-   "url": "https://www.heise.de/news/Was-schenkt-man-IT-Nerds-c-t-uplink-11557476.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Was-schenkt-man-IT-Nerds-c-t-uplink-11557476.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/9/8/6/nerdige-dd8a0143e88e2fa8.jpeg\" alt=\"Aufmacherbild c't uplink zeigt Redakteur mit externen Datenträgern in der Hand\"></a></p><p>Im c’t uplink sprechen wir über unsere Geschenkideen für Technikfans.</p>",
-   "date_published": "2026-12-12T05:46:17+00:00",
-   "authors": [
-    {
-     "name": "Jan Schüßler"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764002b15f",
-   "_first_seen": "2026-12-12T06:31:37+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e76401d70c7": {
    "title": "Rustifarians or cRustacean? Rust grows ever more important in Linux",
    "url": "https://www.theregister.com/columnists/2026/12/12/rustifarians-or-crustacean-rust-grows-ever-more-important-in-linux/5316030",
@@ -9402,6 +9376,111 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7646e26b0f",
    "_first_seen": "2026-12-17T05:20:57+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646f90ee0": {
+   "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+   "content_html": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. \n \nThe vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to bypass authentication and execute any requests as an administrator. \n \nPatches for the vulnerability",
+   "date_published": "2026-12-17T06:07:51+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3fOj-YnV9sy8CJ8T8i8MyN-KRti0-PFMUxq2s9QA3_VKmsRHOabRgrn2ikkOE63E_5zSH-yBLukKVMbZDZ3khgjSbVBLBjZ12G1bSUGZ9wk_q0de6I_Z3NluLpiCZ7V_cozchu14TQ6gtfJSgrEnAGg08m4FHskAVihbVsLWMWzSO8I8-nkjwGt23wGu-/s1600/fortinet.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646f90ee0",
+   "_first_seen": "2026-12-17T06:08:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646f932fc": {
+   "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
+   "content_html": "A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.",
+   "date_published": "2026-12-17T06:06:33+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blta11624e3095180d4/6b22e95b4cf21522b00a6cf9/Saudi_money-Mohamed_Alhamami-Getty.jpg?width=1600&amp;quality=80&amp;disable=upscale"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Nate Nelson"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646f932fc",
+   "_first_seen": "2026-12-17T06:08:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646f95d9a": {
+   "title": "Beschwerde im Sampling-Streit um Kraftwerk-Beat unzulässig",
+   "url": "https://www.heise.de/news/Beschwerde-im-Sampling-Streit-um-Kraftwerk-Beat-unzulaessig-11563834.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Beschwerde-im-Sampling-Streit-um-Kraftwerk-Beat-unzulaessig-11563834.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/1/9/6/shutterstock_1865015590-513af902d9aa4609.jpeg\" alt=\"Statue der Justitia mit Waage und verbundenen Augen.\"></a></p><p>Seit fast 30 Jahren wandert der Streit um ein Kraftwerk-Sample durch die Instanzen. Das Bundesverfassungsgericht setzt wohl den Schlusspunkt.</p>",
+   "date_published": "2026-12-17T06:05:01+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646f95d9a",
+   "_first_seen": "2026-12-17T06:08:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646fb6181": {
+   "title": "Teslas Cybercab-Robotaxi verirrt sich in Fußgängerpromenade",
+   "url": "https://www.heise.de/news/Teslas-Cybercab-Robotaxi-verirrt-sich-in-Fussgaengerpromenade-11563824.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Teslas-Cybercab-Robotaxi-verirrt-sich-in-Fussgaengerpromenade-11563824.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/1/9/1/Cybercab_66-42aed2f38f23d926.jpeg\" alt=\"Tesla unterwegs auf einer Straße. Fußgänger laufen herum.\"></a></p><p>Kurz nach dem Debüt der fahrerlosen Cybercabs in Miami gibt es einen Zwischenfall: Den Wagen zieht es an den Strand.</p>",
+   "date_published": "2026-12-17T05:46:10+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646fb6181",
+   "_first_seen": "2026-12-17T06:08:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646e476bd": {
+   "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
+   "url": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2025/11/funding-investment-market-1.jpeg\" alt=\"funding-investment-market-1.jpeg\"></p><p>The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure.</p> \n<p>The post <a href=\"https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/\">Irregular Bags $200 Million at $1.5 Billion Valuation</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-17T05:36:19+00:00",
+   "authors": [
+    {
+     "name": "SecurityWeek News"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646e476bd",
+   "_first_seen": "2026-12-17T06:08:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646e579f9": {
+   "title": "Donnerstag: Milliardenstrafe für Google, Straffreiheit für Sicherheitsforscher",
+   "url": "https://www.heise.de/news/Donnerstag-Milliardenstrafe-fuer-Google-Straffreiheit-fuer-Sicherheitsforscher-11563816.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Donnerstag-Milliardenstrafe-fuer-Google-Straffreiheit-fuer-Sicherheitsforscher-11563816.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/1/8/7/thursday-3620f78a0a394c26.jpeg\" alt=\"Kleinkind mit Laptop blickt in Kamera\"></a></p><p>Teurer KI-Zwang für Kinder + Forderung nach Computerstrafrechtsreform + Millionen-Diebstahl von Nvidia-Chips + EA und Scopely als Teil von Savvy + #heiseshow</p>",
+   "date_published": "2026-12-17T05:26:16+00:00",
+   "authors": [
+    {
+     "name": "Frank Schräer"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646e579f9",
+   "_first_seen": "2026-12-17T06:08:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646e579f7": {
+   "title": "#heiseshow: Digitaler Führerschein, Bücherzerstörung und KI, Jahresrückblick",
+   "url": "https://www.heise.de/news/heiseshow-Digitaler-Fuehrerschein-Buecherzerstoerung-und-KI-Jahresrueckblick-11563633.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/heiseshow-Digitaler-Fuehrerschein-Buecherzerstoerung-und-KI-Jahresrueckblick-11563633.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/0/9/7/hs_thumb_26kw51-0006719baa699cb2.jpeg\" alt=\"Drei Männer stehen vor Textgrafiken und einer Darstellung eines digitalen Führerscheins.\"></a></p><p>In der #heiseshow: Was taugt der digitale Führerschein, warum zerstört Meta Bücher für KI und was waren unsere persönlichen Highlights 2026?</p>",
+   "date_published": "2026-12-17T05:26:16+00:00",
+   "authors": [
+    {
+     "name": "Malte Kirchner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646e579f7",
+   "_first_seen": "2026-12-17T06:08:23+00:00"
   }
  }
 }
