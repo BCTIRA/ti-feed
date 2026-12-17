@@ -1,38 +1,12 @@
 {
- "updated": "2026-12-17T15:55:12+00:00",
+ "updated": "2026-12-17T16:30:30+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-17T10:21:11+00:00",
-  "newest": "2026-12-17T15:46:35+00:00",
-  "new_items": 14
+  "oldest": "2026-12-17T10:48:41+00:00",
+  "newest": "2026-12-17T16:28:44+00:00",
+  "new_items": 4
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7640358847": {
-   "title": "Court of Appeals for the Ninth Circuit Lowers the Article III Hurdle for Certain Data-Breach Plaintiffs, but Defenses Remain",
-   "url": "https://databreaches.net/2026/12/12/court-of-appeals-for-the-ninth-circuit-lowers-the-article-iii-hurdle-for-certain-data-breach-plaintiffs-but-defenses-remain/",
-   "content_html": "Jack Altura, Tyler Bridegan, CIPP , CIPM, and Scott Hyman of Womble Bond Dickinson write: This is the fourth article in a series discussing how repeated compromises of personal information and dark-web evidence affect standing, traceability, damages, and class certification in data-breach litigation. The prior three articles are available here: Using the Dark Web to...",
-   "date_published": "2026-12-12T15:57:53+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7640358847",
-   "_first_seen": "2026-12-12T15:59:24+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76404bc0b2": {
-   "title": "Lex Netflix: Koalition einigt sich auf mildere Streaming-Investitionspflicht",
-   "url": "https://www.heise.de/news/Lex-Netflix-Koalition-einigt-sich-auf-mildere-Streaming-Investitionspflicht-11558579.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Lex-Netflix-Koalition-einigt-sich-auf-mildere-Streaming-Investitionspflicht-11558579.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/5/4/5/shutterstock_1089858731-fc540ab46c421dbb.jpeg\" alt=\"Dallas,,Texas/,United,States,-,05/10/2018:,(photograph,Of,Netflix,Logo\"></a></p><p>CDU/CSU und SPD haben sich auf die finale Fassung des „Lex Netflix“ genannten Gesetzes geeinigt – mit mehr Vertragsfreiheit für Streamingdienste.</p>",
-   "date_published": "2026-12-12T16:15:25+00:00",
-   "authors": [
-    {
-     "name": "Stefan Krempl"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76404bc0b2",
-   "_first_seen": "2026-12-12T17:10:44+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7640403497": {
    "title": "Reaktionsschnell ins All: Bund vergibt Aufträge für vier Schutz-Satelliten",
    "url": "https://www.heise.de/news/Reaktionsschnell-ins-All-Bund-vergibt-Auftraege-fuer-vier-Schutz-Satelliten-11558601.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -11060,6 +11034,60 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764537f1ab",
    "_first_seen": "2026-12-17T15:55:12+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76454ce7cd": {
+   "title": "Russland: EU verhängt neues Sanktionspaket, nimmt Krypto-Plattformen ins Visier",
+   "url": "https://www.heise.de/news/Russland-EU-verhaengt-neues-Sanktionspaket-nimmt-Krypto-Plattformen-ins-Visier-11564955.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Russland-EU-verhaengt-neues-Sanktionspaket-nimmt-Krypto-Plattformen-ins-Visier-11564955.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/7/6/1/shutterstock_1696906258-fb1ea126f1d6d0b6.jpeg\" alt=\"Eine Schranke mit Stoppschild vor einer Flagge\"></a></p><p>Die EU verschärft mit dem 22. Sanktionspaket den Druck auf Russland und verhängt erstmals ein Transaktionsverbot gegen Krypto-Plattformen in Kirgisistan.</p>",
+   "date_published": "2026-12-17T16:28:44+00:00",
+   "authors": [
+    {
+     "name": "Stefan Krempl"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76454ce7cd",
+   "_first_seen": "2026-12-17T16:30:30+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76454d9380": {
+   "title": "Illegales Sport-Streaming: Google hält 8.8.8.8 in Belgien aktiv und legt gegen DNS-Sperren Berufung ein",
+   "url": "https://www.golem.de/news/illegales-sport-streaming-google-haelt-8-8-8-8-in-belgien-aktiv-und-legt-gegen-dns-sperren-berufung-ein-2612-216519.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216519-614727-614725_rc.jpg\" width=\"416\" height=\"234\" alt=\"216519-614727-614725_rc.jpg\">Cloudflare verschiebt seine komplette DNS-Sperre nach Gesprächen mit Dazn auf Anfang Januar. (<a href=\"https://www.golem.de/specials/streaming/\">Streaming</a>, <a href=\"https://www.golem.de/specials/google/\">Google</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216519&amp;page=1&amp;ts=1797524282\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-17T16:24:20+00:00",
+   "authors": [
+    {
+     "name": "Mike Faust"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76454d9380",
+   "_first_seen": "2026-12-17T16:30:30+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76454f2688": {
+   "title": "Anzeige: Lego-Sets aus dem Star-Wars-Universum zum Amazon-Bestpreis",
+   "url": "https://www.golem.de/news/anzeige-lego-sets-aus-dem-star-wars-universum-zum-amazon-bestpreis-2612-216516.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216516-614708-614706_rc.jpg\" width=\"416\" height=\"234\" alt=\"216516-614708-614706_rc.jpg\">Wer sich als Lego-Fan weniger für Star Wars als für Star Trek interessiert, findet bei Amazon gerade auch ein zeitlich befristetes Angebot. (<a href=\"https://www.golem.de/specials/lego/\">Lego</a>, <a href=\"https://www.golem.de/specials/amazon/\">Amazon</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216516&amp;page=1&amp;ts=1797523861\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-17T16:14:03+00:00",
+   "authors": [
+    {
+     "name": "Ingo Pakalski"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76454f2688",
+   "_first_seen": "2026-12-17T16:30:30+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764548bcdf": {
+   "title": "From data to intelligence: How HPE AI Factory with NVIDIA turns AI ambition into business advantage",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/17/sponsored-from-data-to-intelligence-how-hpe-ai-factory-with-nvidia-turns-ai-ambition-into-business-advantage/5316786",
+   "content_html": "For every 33 AI proofs of concept launched, only four reach widescale deployment, and 88 percent do not. Every executive team hopes AI will shape its competitive advantage, yet they worry about meeting governance, security and ROI expectations. Investment is multiplying, but value stays trapped in isolated projects. The obstacle is rarely the model but the environment around it: fragmented data, infrastructure that cannot scale, slow governance, restrictive security requirements and scarce talent. As HPE's Head of Product, AI Factory Solutions, Bharath Ramesh, says, “deploying large-scale AI is a different beast from deploying large-scale traditional IT.” The answer is the HPE AI factory with NVIDIA portfolio that brings together infrastructure, accelerated computing, networking, storage, software and services together in one validated platform to build, deploy and manage AI securely and at scale. Agentic AI changes the economics Agents make token consumption, not compute alone, the main cost driver. NVIDIA’s Steve Stein, Senior Product Manager, recently shared that a chatbot exchange consumes roughly 500 tokens, while an agent can consume 43,000 to 47,000 tokens per task. One agent running 1,000 tasks a day could cost more than $1 million a year at common frontier-model API pricing, and some organizations have exhausted annual token budgets within weeks. Open models on owned infrastructure bring the variable cost of each additional token close to zero. Five pain points that stall AI, and how an AI factory helps resolve them Complexity and fragmentation. Disconnected tools and siloed data confine AI to departments. One operating model from data to inference reduces sprawl and speeds production.  Scarce expertise. AI demands skills in infrastructure, data engineering, MLOps, cybersecurity and model governance. Validated architectures, an intelligent control plane and HPE Services free IT talent to innovate rather than integrate.  Cost and utilization. Secure multi-tenancy, GPU partitioning and optimized workload placement let teams share one GPU estate, raising utilization.  Security and IP protection. Proprietary models and data are among an organization’s most valuable assets. Built-in security, zero-trust access and optional air-gapped deployments keep them under its control.  Governance, compliance and sovereignty. Regulated industries need flexible configurations that help them stay within the rules, from HIPAA and GDPR to DORA and the EU AI Act. Healthcare providers, financial institutions and public agencies must show where their data lives, who controls their models and how every output can be traced and audited, with governance, security and compliance built in from day one.  “Customers need an AI environment intentionally matched to their workloads, data, operating requirements and goals,” says Thierry Pienaar, HPE Fellow, Vice President &amp; CTO for HPC and AI Sales. Manufacturing, healthcare and life sciences, financial services and the public sector are all being transformed, each deriving value from its own workflows and business context. Manufacturing: turning plant-floor data into uptime and quality More than 77 percent of manufacturers have implemented some form of AI, yet 44 percent cite difficulty integrating it with existing systems as a barrier. Those that operationalize AI at scale will be best placed to improve productivity and resilience, but integrating IT and OT (operational technology) remains a daunting challenge. The use cases are practical: predictive maintenance, computer-vision quality inspection, production and supply chain planning, and digital twins of plants and processes. What holds them back is rarely the algorithm. Plant-floor data lives in operational systems never designed to talk to IT, workloads must perform reliably across many sites, and pilots built on fragmented tooling stall at a single line. The lesson is to treat AI as a shared, governed platform rather than a series of local experiments. An AI factory gives IT and OT a common foundation instead of another silo, scaling from a handful of GPUs to tens of thousands as successes spread, with secure multi-tenancy so that sites can share infrastructure without losing control. The payoff is what the plant floor cares about: fewer unplanned stoppages, more consistent quality and a repeatable way to move from one successful pilot to the next. Healthcare and life sciences: trusted insight without compromising trust Only 22 percent of healthcare organizations have deployed domain-specific AI tools, a sevenfold increase on 2024 that still leaves most short of production. Solutions must integrate with clinical and research workflows to deliver real-time, interpretable, trusted insights. Clinical and research teams are applying AI to medical imaging, ambient documentation that returns time to clinicians, faster radiology throughput, genomics and drug discovery. The barriers are as structural as they are technical: healthcare is a prime target for ransomware, legacy data centers cannot support GPU-intensive workloads, and data is siloed across EHR, PACS, LIS and claims systems, all while thin margins demand clear financial and clinical ROI. The organizations making progress keep sensitive data under their own control while still enabling collaboration, whether by sharing infrastructure securely across hospitals and research groups or by using federated learning so institutions can learn together without moving raw patient data. Trust, traceability and privacy have to be designed in, not bolted on. Financial services: AI on your terms According to a 2025 survey, 77 percent of banks have launched or soft-launched generative AI applications, up from 61 percent in 2023. Firms need infrastructure that delivers real-time results with impeccable security, control, compliance and resilience. Banks and insurers are using AI for credit analysis, risk assessment, claims processing and straight-through processing, as well as faster decisions and better customer experiences. The sticking point is where the work happens. Confidential data largely stays on-premise for reasons of control, jurisdiction and residency, and agentic AI is pushing compute, power and cooling beyond what traditional data centers were built for. Ramesh advises keeping regulated data “within your network under tight control”, a stance that satisfies regulators and auditors and removes the risk of data leakage or a third-party model being deprecated underneath you. With DORA, Dodd-Frank and the EU AI Act in play, the leaders will be institutions that own their models and pipelines as they would any other critical system. Public sector: sovereignty as a strategic advantage Only 26 percent of government organizations have integrated AI across their organization, even though 64 percent recognize it could deliver significant cost savings. Sovereignty, Ramesh stresses, is “way more than just putting everything on-premise and making it air-gapped”; it means control across facilities, infrastructure, platform and data. Agencies are applying AI to real-time cyber threat detection, flood and wildfire prediction, faster permitting, research, emergency response and citizen services. The constraint is rarely ambition. Data and models must stay within jurisdictional boundaries, compliance spans standards such as GDPR, HIPAA, FIPS, NIST and PCI, and authority-to-operate processes can take years. Sovereign AI is therefore less a technical choice than an operating principle: governance across the whole AI lifecycle, compliance built in, and secure environments that can serve a single agency or an entire nation. Done well, it can shorten the path to authority to operate from years toward months. Why HPE AI Factory with NVIDIA The HPE AI Factory with NVIDIA Portfolio is helping several customers successfully scale AI: HPE Private Cloud AI (turnkey AI factory) has been implemented with many customers including HPE. Universit",
+   "date_published": "2026-12-17T16:03:50+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5316788&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764548bcdf",
+   "_first_seen": "2026-12-17T16:30:30+00:00"
   }
  }
 }
