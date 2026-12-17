@@ -1,27 +1,12 @@
 {
- "updated": "2026-12-17T19:57:23+00:00",
+ "updated": "2026-12-17T20:30:10+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-17T12:53:34+00:00",
-  "newest": "2026-12-17T19:50:48+00:00",
-  "new_items": 6
+  "oldest": "2026-12-17T12:59:00+00:00",
+  "newest": "2026-12-17T20:23:04+00:00",
+  "new_items": 2
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e76405db182": {
-   "title": "Großbritannien: Atomenergiebehörde meldet Hackerangriff",
-   "url": "https://www.spiegel.de/netzwelt/netzpolitik/grossbritannien-atomenergiebehoerde-meldet-hackerangriff-a-4fe06459-5a4a-4b0a-bbdd-4f13a6ce8c37#ref=rss",
-   "content_html": "In einer britischen Kernforschungseinrichtung ist es zu einem IT-Vorfall gekommen. Die Störung hält angeblich weiter an. Die Betriebsstätten sollen jedoch sicher sein, heißt es.",
-   "date_published": "2026-12-12T20:24:02+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://cdn.prod.www.spiegel.de/images/1f035c83-70d4-45c5-8094-3acc23db1412_w520_r2.08_fpx54.56_fpy50.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76405db182",
-   "_first_seen": "2026-12-12T20:57:58+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e76406515eb": {
    "title": "EVE Online data breach exposes players’ real-world identities",
    "url": "https://databreaches.net/2026/12/12/eve-online-data-breach-exposes-players-real-world-identities/",
@@ -11473,6 +11458,32 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76456bd2fd",
    "_first_seen": "2026-12-17T19:57:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76456cd9c9": {
+   "title": "Booking.com warns of third-party breach exposing ID verification data",
+   "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/04/13/Booking.jpg\" alt=\"Booking.jpg\"></p>Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
+   "date_published": "2026-12-17T20:23:04+00:00",
+   "authors": [
+    {
+     "name": "Lawrence Abrams"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76456cd9c9",
+   "_first_seen": "2026-12-17T20:30:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76456e28f7": {
+   "title": "Ransomware im Gesundheitswesen: Mehr Verschlüsselung, längere Ausfälle",
+   "url": "https://www.heise.de/news/Ransomware-im-Gesundheitswesen-Mehr-Verschluesselung-laengere-Ausfaelle-11565168.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Ransomware-im-Gesundheitswesen-Mehr-Verschluesselung-laengere-Ausfaelle-11565168.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/8/6/8/shutterstock_2839481119-c4ec6fde56f92761.jpeg\" alt=\"Businessman tippend am Laptop, darüber ein Sicherheitsschloss und Sicherheitssymbole.\"></a></p><p>Gesundheitseinrichtungen brauchen nach Ransomware-Angriffen fast vier Wochen für die Erholung. Das liegt vor allem an Personalmangel.</p>",
+   "date_published": "2026-12-17T20:11:52+00:00",
+   "authors": [
+    {
+     "name": "Marie-Claire Koch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76456e28f7",
+   "_first_seen": "2026-12-17T20:30:10+00:00"
   }
  }
 }
