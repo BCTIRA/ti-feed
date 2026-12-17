@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-17T00:44:38+00:00",
+ "updated": "2026-12-17T01:44:12+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-16T12:33:16+00:00",
-  "newest": "2026-12-17T00:04:24+00:00",
-  "new_items": 1
+  "oldest": "2026-12-16T12:39:43+00:00",
+  "newest": "2026-12-17T01:36:05+00:00",
+  "new_items": 2
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e7641f02ecf": {
@@ -9350,6 +9350,34 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7646d98304",
    "_first_seen": "2026-12-17T00:44:38+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646d1626f": {
+   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+   "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2024/01/18/doj-header.jpg\" alt=\"doj-header.jpg\"></p>The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+   "date_published": "2026-12-17T01:36:05+00:00",
+   "authors": [
+    {
+     "name": "Lawrence Abrams"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646d1626f",
+   "_first_seen": "2026-12-17T01:44:12+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7646d23f67": {
+   "title": "HPE displaces VMware at Japanese managed cloud provider iNet",
+   "url": "https://www.theregister.com/virtualization/2026/12/17/hpe-displaces-vmware-at-japanese-managed-cloud-provider-inet/5317171",
+   "content_html": "Japanese managed cloud provider iNet has replaced its VMware infrastructure with HPE’s Morpheus virtualization platform. iNet runs a service called “Next Generation EASY Cloud” that it launched in 2016 and based on VMware’s software-defined datacenter products. Late last year, the company announced a plan to replace that service with “EASY Cloud 3.0” that it said would run a commercial version of the open source KVM hypervisor. “By installing KVM-based virtualization software on hardware configured by iNet, we provide a stable cloud infrastructure service from both a system and cost perspective,” the company’s announcement stated. In a Japanese-language case study published this week, iNet is quoted as saying it “selected a VMware-independent technology stack to realize a sustainable cloud service infrastructure” and aims to “break away from the VMware technology stack.” In various corporate filings lodged in the last couple of years, iNet has advised that one reason for its margins being lower than usual was the rising cost of virtualization software. The Japanese company is not alone in feeling VMware price pressure. AT&amp;T claimed VMware quoted it a price that represented a 1,050 percent increase. The European Cloud Competition Observatory claims to have seen quotes that represent price hikes of 800 to 1,500 percent. Retail giant Tesco says its bills rose by 175 percent. Broadcom, VMware’s new owner, argues that it cut the list price of its main product, Cloud Foundation (VCF). But Broadcom now seldom sells products other than VCF, and because it is a full suite of products that enables the creation and operation of a private cloud, it is often more expensive than the smaller collection of products many VMware users already operate. Broadcom argues those customers will be better off adopting VCF as the suite quickly pays for itself with more efficient and secure operations. That argument appears not to have worked at iNet, which on Wednesday announced it’s using HPE’s Morpheus virtualization suite to power EASY Cloud 3.0. HPE’s announcement points out that iNet has 4,300 customers and datacenters that house over 2,000 racks full of kit. It is unclear if they’re all going to run Morpheus instead of VMware, but this is still a solid win for HPE. Under Broadcom’s ownership, VMware has focused on its largest clients and parted ways with channel partners and cloud operators who are not prepared to go all-in on VCF. iNet probably fits into the large client category but has clearly decided it’s no longer keen on running a VMware-powered cloud because the cutoff date for operation of its VMware-powered cloud is March 2027. That’s when VMware will end its relationship with most of its current cloud provider partners. HPE didn’t say which version of its Morpheus product iNet has adopted, but did reveal that EASY Cloud 3.0 offers built-in multitenancy, which is only available in Morpheus Enterprise. iNet joins the likes of football club Tottenham Hotspur, insurance giant Allstate, T-Mobile, and Western Union in having decided to move from VMware. The virtualization giant points to blue-chip clients like the London Stock Exchange, Toyota, and Standard Chartered to demonstrate that VCF offers plenty of value and that customers are willing to pay for it. ®",
+   "date_published": "2026-12-17T01:26:13+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=261466&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7646d23f67",
+   "_first_seen": "2026-12-17T01:44:12+00:00"
   }
  }
 }
