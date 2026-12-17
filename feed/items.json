@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-17T10:23:30+00:00",
+ "updated": "2026-12-17T11:07:30+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-16T17:51:27+00:00",
-  "newest": "2026-12-17T10:22:26+00:00",
-  "new_items": 13
+  "oldest": "2026-12-16T19:34:46+00:00",
+  "newest": "2026-12-17T11:05:58+00:00",
+  "new_items": 10
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e76402d34fe": {
@@ -51,74 +51,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76402f6dc0",
-   "_first_seen": "2026-12-12T11:38:20+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76402b35f8": {
-   "title": "GPT-6.3 Astra: Astra hört zu und denkt länger nach",
-   "url": "https://www.golem.de/news/gpt-6-3-astra-astra-hoert-zu-und-denkt-laenger-nach-2612-216310.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216310-613722-613720_rc.jpg\" width=\"416\" height=\"234\" alt=\"216310-613722-613720_rc.jpg\">OpenAIs neues Modell GPT-6.3 Astra soll Audio und Video besser verstehen und technische Arbeiten erleichtern. (<a href=\"https://www.golem.de/specials/openai/\">OpenAI</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216310&amp;page=1&amp;ts=1797071342\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-12T10:34:47+00:00",
-   "authors": [
-    {
-     "name": "Andreas Donath"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76402b35f8",
-   "_first_seen": "2026-12-12T11:38:20+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76402b3892": {
-   "title": "Quantencomputer: US-Regierung beschränkt Export",
-   "url": "https://www.spiegel.de/netzwelt/netzpolitik/quantencomputer-us-regierung-beschraenkt-export-a-8a224bb9-179e-45cb-a75b-74c4632b39bd#ref=rss",
-   "content_html": "Eine neue Computergeneration könnte bestehende Sicherheitstechniken knacken. Die USA wollen ihren technischen Vorsprung mit neuen Vorschriften sichern.",
-   "date_published": "2026-12-12T10:34:42+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://cdn.prod.www.spiegel.de/images/37e25765-b1ca-4d1a-865d-9b0c99c111d5_w520_r2.08_fpx50.29_fpy50.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76402b3892",
-   "_first_seen": "2026-12-12T11:38:20+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76402b5267": {
-   "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
-   "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
-   "content_html": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. \n \nOn one server, the first command came about a second after the server compiled the attackers' code, and the searching ran for the next 21 minutes. The company does not say whether any of the",
-   "date_published": "2026-12-12T10:33:36+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAszTB_IqzyfMVgHSOlR9ygU44T0cVQF1FfTxlisII3cdR5HBN9_Z5QY9FpRA5ZWKotKLXSbv4ewWiXE94ImiI6sTtQEfjCRtplDfMU8vNymWidJHN5xhD3lJe_DYQaDfd6i3PWbZNrAWr1AP128T_7aBoQNK8DuKN_MjgfQbsmdqKDlTjNGZc-VDEqGM/s1600/artex-iis.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76402b5267",
-   "_first_seen": "2026-12-12T11:38:20+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76402b5265": {
-   "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-   "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
-   "content_html": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. \n \nBecause the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file. \n \nThe company's threat",
-   "date_published": "2026-12-12T10:33:36+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPT7k8yS5OMgvCluVBPZJyngig97R_Z7IQBp7TV4i8pq1LoHTn9Sst6xjhFaZ8lqbCwiy8Ah3qoGB6RgSa-x1-clzr2LQXrRvuyBncnhVIGZ0d7aS0-oGKa3IVGI2zo4astoLdbOk1Zx7yaiwvm0gNmrZ7zG_ufNNT1HyhwNvRzAKBI29Y8UBOmruDiJA/s1600/windows-csharp.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76402b5265",
    "_first_seen": "2026-12-12T11:38:20+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e7640257bab": {
@@ -10055,6 +9987,138 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7645077bf7",
    "_first_seen": "2026-12-17T10:23:30+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76451c1aae": {
+   "title": "heise+ | MS-Office-Dateien in LibreOffice: Font-Probleme beheben",
+   "url": "https://www.heise.de/ratgeber/MS-Office-Dateien-in-LibreOffice-Font-Probleme-beheben-11466298.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/ratgeber/MS-Office-Dateien-in-LibreOffice-Font-Probleme-beheben-11466298.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/1/7/1/7/1/8/swi.MS_Office-2036981025-uwei_ONLINE-a939ca0c8b58a7c2.jpeg\" alt=\"Zwei Hände halten Löffel mit Buchstaben über einem Suppenteller\"></a></p><p>Kaputte Layouts in MS-Office-Dokumenten, die in LibreOffice geladen werden, haben oft mit fehlenden Schriften zu tun. So greifen Sie kontrollierend ein.</p>",
+   "date_published": "2026-12-17T11:05:58+00:00",
+   "authors": [
+    {
+     "name": "Stefan Wischner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76451c1aae",
+   "_first_seen": "2026-12-17T11:07:30+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76451c93b3": {
+   "title": "IRL-Livestreams: Wenn die Bloßstellung von Passanten zum Geschäftsmodell wird",
+   "url": "https://www.golem.de/news/irl-livestreams-wenn-die-blossstellung-von-passanten-zum-geschaeftsmodell-wird-2612-216443.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216443-614343-614341_rc.jpg\" width=\"416\" height=\"234\" alt=\"216443-614343-614341_rc.jpg\">Auf der Twitchcon signalisieren Umhängebänder, wer nicht gefilmt werden will. Doch was hilft gegen ungewollte Aufnahmen auf der Straße? Ein Bericht von Lars Lubienetzki (<a href=\"https://www.golem.de/specials/datenschutz/\">Datenschutz</a>, <a href=\"https://www.golem.de/specials/socialnetwork/\">Soziales Netz</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216443&amp;page=1&amp;ts=1797505202\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-17T11:02:37+00:00",
+   "authors": [
+    {
+     "name": "Lars Lubienetzki"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76451c93b3",
+   "_first_seen": "2026-12-17T11:07:30+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76451c93b0": {
+   "title": "Dirty Wrap: Acht Jahre alte Root-Lücke im TLS-Modul des Linux-Kernels entdeckt",
+   "url": "https://www.golem.de/news/dirty-wrap-acht-jahre-alte-root-luecke-im-tls-modul-des-linux-kernels-entdeckt-2612-216493.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216493-614601-614599_rc.jpg\" width=\"416\" height=\"234\" alt=\"216493-614601-614599_rc.jpg\"> Seit 2018 klafft im Linux-Kernel eine Root-Lücke, die sich in Sekundenschnelle ausnutzen lässt. Auch Container-Ausbrüche sind damit möglich. (<a href=\"https://www.golem.de/specials/sicherheitsluecke/\">Sicherheitslücke</a>, <a href=\"https://www.golem.de/specials/ubuntu/\">Ubuntu</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216493&amp;page=1&amp;ts=1797504782\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-17T11:02:37+00:00",
+   "authors": [
+    {
+     "name": "Marc Stöckel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76451c93b0",
+   "_first_seen": "2026-12-17T11:07:30+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76451d8b1b": {
+   "title": "Interview: Über die Herausforderungen autonomer Roboter im Krankenhausbetrieb",
+   "url": "https://www.heise.de/hintergrund/Interview-Ueber-die-Herausforderungen-autonomer-Roboter-im-Krankenhausbetrieb-11547995.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Interview-Ueber-die-Herausforderungen-autonomer-Roboter-im-Krankenhausbetrieb-11547995.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/1/6/7/overlay-mixer-20261217-111617-e8983120679b9c9e.png\" alt=\"Roboter auf dem Weg zur Ladestation oder von der Ladestation weg.\"></a></p><p>In ersten Kliniken fahren Roboter verschiedener Hersteller. Elvios Gründer erklären, wie sie Aufzüge, Türen und Abläufe verbinden und wo die Grenzen liegen.</p>",
+   "date_published": "2026-12-17T10:55:43+00:00",
+   "authors": [
+    {
+     "name": "Marie-Claire Koch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76451d8b1b",
+   "_first_seen": "2026-12-17T11:07:30+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76451d8b19": {
+   "title": "AWS: FinOps-Agent analysiert Kosten organisationsweit",
+   "url": "https://www.heise.de/news/AWS-FinOps-Agent-analysiert-Kosten-organisationsweit-11564146.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/AWS-FinOps-Agent-analysiert-Kosten-organisationsweit-11564146.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/3/5/3/cloud_finanz1__1_-79fe17dc2e4bdd33.jpeg\" alt=\"Euro-Banknoten in Wolkenformen am Himmel.\"></a></p><p>AWS erweitert die Preview seines FinOps-Agenten. Er wertet nun Kosten über alle Konten einer Organisation aus und beantwortet Fragen im Chat.</p>",
+   "date_published": "2026-12-17T10:55:43+00:00",
+   "authors": [
+    {
+     "name": "Moritz Förster"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76451d8b19",
+   "_first_seen": "2026-12-17T11:07:30+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76451d8b18": {
+   "title": "Android 17 QPR3: Beta 6 mit Bugfixes für Pixel-Geräte",
+   "url": "https://www.heise.de/news/Android-17-QPR3-Beta-6-fuer-Pixel-6a-und-neuer-veroeffentlicht-11564138.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Android-17-QPR3-Beta-6-fuer-Pixel-6a-und-neuer-veroeffentlicht-11564138.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/3/4/9/android-logo-auf-smartphone-22d3391e7662e907.jpeg\" alt=\"Android-Logo auf Smartphone vor verschwommenem Hintergrund\"></a></p><p>Google hat die sechste Beta von Android 17 QPR3 veröffentlicht. Das Update enthält vornehmlich Bugfixes.</p>",
+   "date_published": "2026-12-17T10:55:43+00:00",
+   "authors": [
+    {
+     "name": "Andreas Floemer"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76451d8b18",
+   "_first_seen": "2026-12-17T11:07:30+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76451e6e74": {
+   "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
+   "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2024/07/Cisco-switches-network.jpeg\" alt=\"Cisco-switches-network.jpeg\"></p><p>CVE-2026-131524 allows remote attackers to execute code with root privileges on ASA and FTD firewall appliances.</p> \n<p>The post <a href=\"https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/\">Code Execution Flaw in Cisco Firewalls Exploited in Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-17T10:49:05+00:00",
+   "authors": [
+    {
+     "name": "Ionut Arghire"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76451e6e74",
+   "_first_seen": "2026-12-17T11:07:30+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76451e79e6": {
+   "title": "Switzerland warns of surge in cyberattacks on its critical infrastructure",
+   "url": "https://therecord.media/swiss-ncsc-warns-of-ai-driving-attacks-on-critical-infrastructure",
+   "content_html": "Critical infrastructure operators in Switzerland reported more cyberattacks in the first two weeks of December than in all of November, the government said Wednesday, blaming the surge at least in part to hackers using AI agents.",
+   "date_published": "2026-12-17T10:48:41+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/png",
+     "url": "http://cms.therecord.media/uploads/Screenshot_2026_12_17_at_10_40_21_d1e1293c80.png"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76451e79e6",
+   "_first_seen": "2026-12-17T11:07:30+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76451f60e6": {
+   "title": "Anmeldeprobleme: Microsoft meldet erneute Störungen in Office 365 und Teams",
+   "url": "https://www.golem.de/news/anmeldeprobleme-microsoft-meldet-erneute-stoerungen-in-office-365-und-teams-2612-216494.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216494-614597-614595_rc.jpg\" width=\"416\" height=\"234\" alt=\"216494-614597-614595_rc.jpg\">Offenbar können sich Personen teils nicht mehr in Onedrive und Teams anmelden. Das soll nur europäische Kunden betreffen. (<a href=\"https://www.golem.de/specials/office-365/\">Microsoft 365</a>, <a href=\"https://www.golem.de/specials/microsoft/\">Microsoft</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216494&amp;page=1&amp;ts=1797503642\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-17T10:42:08+00:00",
+   "authors": [
+    {
+     "name": "Oliver Nickel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76451f60e6",
+   "_first_seen": "2026-12-17T11:07:30+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76451f60e2": {
+   "title": "Anzeige: Saugroboter mit Wischfunktion zum Sparpreis bei Back Market",
+   "url": "https://www.golem.de/news/anzeige-saugroboter-mit-wischfunktion-zum-sparpreis-bei-back-market-2612-216491.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216491-614583-614581_rc.jpg\" width=\"416\" height=\"234\" alt=\"216491-614583-614581_rc.jpg\">Saugroboter mit Wischfunktion, LiDAR-Navigation und Multifunktionsdock gibt es professionell erneuert günstig bei Back Market. (<a href=\"https://www.golem.de/specials/saugroboter/\">Saugroboter</a>, <a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216491&amp;page=1&amp;ts=1797503522\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-17T10:42:08+00:00",
+   "authors": [
+    {
+     "name": "Antje Lüth"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76451f60e2",
+   "_first_seen": "2026-12-17T11:07:30+00:00"
   }
  }
 }
