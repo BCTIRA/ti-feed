@@ -1,51 +1,12 @@
 {
- "updated": "2026-12-17T12:20:58+00:00",
+ "updated": "2026-12-17T13:30:14+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-16T22:44:15+00:00",
-  "newest": "2026-12-17T12:16:04+00:00",
-  "new_items": 8
+  "oldest": "2026-12-17T06:25:35+00:00",
+  "newest": "2026-12-17T13:19:42+00:00",
+  "new_items": 18
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7640257bab": {
-   "title": "Anzeige: IT-Jobs in Administration, Softwareentwicklung und Cybersecurity",
-   "url": "https://www.golem.de/news/anzeige-it-jobs-in-administration-softwareentwicklung-und-cybersecurity-2612-216271.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216271-613535-613532_rc.jpg\" width=\"416\" height=\"234\" alt=\"216271-613535-613532_rc.jpg\">Von barrierefreien IT-Arbeitsplätzen bis zur Absicherung vernetzter IoT-Geräte: Sechs IT-Jobs bieten abwechslungsreiche berufliche Perspektiven. (<a href=\"https://www.golem.de/specials/golemakademie/\">Golem Karrierewelt</a>, <a href=\"https://www.golem.de/specials/wirtschaft/\">Wirtschaft</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216271&amp;page=1&amp;ts=1797080402\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-12T13:03:46+00:00",
-   "authors": [
-    {
-     "name": "Golem Karrierewelt"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7640257bab",
-   "_first_seen": "2026-12-12T13:09:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7640274f1c": {
-   "title": "Anzeige: Neue Bose-Soundbar für 219 Euro - Amazon verspricht eine Funktion zu viel",
-   "url": "https://www.golem.de/news/anzeige-neue-bose-soundbar-fuer-219-euro-amazon-verspricht-eine-funktion-zu-viel-2612-216246.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216246-613405-613403_rc.jpg\" width=\"416\" height=\"234\" alt=\"216246-613405-613403_rc.jpg\">Die zweite Generation der Soundbar Bose TV-Lautsprecher gibt es bei Amazon zum Bestpreis. Allerdings fehlt eine Funktion, die der Onlinehändler in der Produktbeschreibung erwähnt. (<a href=\"https://www.golem.de/specials/soundbar/\">Soundbar</a>, <a href=\"https://www.golem.de/specials/amazon/\">Amazon</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216246&amp;page=1&amp;ts=1797079202\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-12T12:43:06+00:00",
-   "authors": [
-    {
-     "name": "Claus Ludewig"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7640274f1c",
-   "_first_seen": "2026-12-12T13:09:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7640274f1a": {
-   "title": "OBI: Datenleck bei Obi: Diese Bestelldaten waren zugänglich",
-   "url": "https://www.golem.de/news/obi-datenleck-bei-obi-diese-bestelldaten-waren-zugaenglich-2612-216312.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216312-613756-613754_rc.jpg\" width=\"416\" height=\"234\" alt=\"216312-613756-613754_rc.jpg\">Obi meldet einen unbefugten Zugriff auf Bestelldaten. Kunden sollten unerwartete Nachrichten besonders kritisch prüfen. (<a href=\"https://www.golem.de/specials/datenleck/\">Datenleck</a>, <a href=\"https://www.golem.de/specials/datenschutz/\">Datenschutz</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216312&amp;page=1&amp;ts=1797078902\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-12T12:43:06+00:00",
-   "authors": [
-    {
-     "name": "Andreas Donath"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7640274f1a",
-   "_first_seen": "2026-12-12T13:09:31+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e76403db85a": {
    "title": "Sicherheit: USA verschärfen Exportregeln für Quantencomputing",
    "url": "https://www.golem.de/news/sicherheit-usa-verschaerfen-exportregeln-fuer-quantencomputing-2612-216317.html",
@@ -96,39 +57,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7640392ced",
-   "_first_seen": "2026-12-12T14:44:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76403b6553": {
-   "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
-   "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
-   "content_html": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. \n \nIt affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the devices. Updates are available, and users at risk are advised to install them and then move their",
-   "date_published": "2026-12-12T13:28:00+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhB0c1n3jza7Gj12G5r3LvSPBre5oa2CVFKTGzkEe7tDQuS7UsL5MNZgBqtm8NO4sOHS2X7QEF-Qm7SxsLS3rnVnHaMKzKS48C5kWrVzbWetJiVyBmlIFJayWiK_VeaZphL7jfJ7UOKjRq3yg3WCiSqNaO8SZpqlAQZx9je-q9eD2BvfVhroKo8i7t3DB3o/s1600/leger.png"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76403b6553",
-   "_first_seen": "2026-12-12T14:44:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764024b392": {
-   "title": "Relativity Space: Eric Schmidts Raketenfirma landet Amazon-Großauftrag",
-   "url": "https://www.golem.de/news/relativity-space-eric-schmidts-raketenfirma-landet-amazon-grossauftrag-2612-216315.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216315-613746-613744_rc.jpg\" width=\"416\" height=\"234\" alt=\"216315-613746-613744_rc.jpg\">Relativity Space hat einen Großauftrag von Amazon an Land gezogen. Nur ist die Rakete Terran R noch nie geflogen. (<a href=\"https://www.golem.de/specials/raumfahrt/\">Raumfahrt</a>, <a href=\"https://www.golem.de/specials/amazon/\">Amazon</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216315&amp;page=1&amp;ts=1797081061\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-12T13:12:57+00:00",
-   "authors": [
-    {
-     "name": "Andreas Donath"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764024b392",
    "_first_seen": "2026-12-12T14:44:46+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e7640358847": {
@@ -10294,6 +10222,248 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764516655d",
    "_first_seen": "2026-12-17T12:20:58+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764520cb57": {
+   "title": "Googles neue Dialog-KI kann gleichzeitig zuhören, sprechen und zuschauen",
+   "url": "https://www.heise.de/news/Googles-neue-Dialog-KI-kann-gleichzeitig-zuhoeren-sprechen-und-zuschauen-11564588.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Googles-neue-Dialog-KI-kann-gleichzeitig-zuhoeren-sprechen-und-zuschauen-11564588.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/5/7/4/Gemini-Live-Duplex-1-fce3f01b316dba09.png\" alt=\"Ein Mann zeichnet eine Person unter einem Apfelbaum auf ein Whiteboard, während eine Frau die Zeichnung der KI zeigt und mit ihr spricht.\"></a></p><p>Google zieht bei Vollduplex-Sprachmodellen mit OpenAI gleich und erweitert das Konzept um eine visuelle Komponente.</p>",
+   "date_published": "2026-12-17T13:19:42+00:00",
+   "authors": [
+    {
+     "name": "Tomislav  Bezmalinović"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764520cb57",
+   "_first_seen": "2026-12-17T13:30:14+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645219785": {
+   "title": "KI: Ex-Mitarbeiter werfen OpenAI und Anthropic Abstriche bei der Sicherheit vor",
+   "url": "https://www.golem.de/news/ki-ex-mitarbeiter-werfen-openai-und-anthropic-abstriche-bei-der-sicherheit-vor-2612-216507.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216507-614672-614670_rc.jpg\" width=\"416\" height=\"234\" alt=\"216507-614672-614670_rc.jpg\">Unter Wettbewerbsdruck sollen es große KI-Unternehmen nicht sonderlich genau mit der Sicherheit genommen haben. (<a href=\"https://www.golem.de/specials/ki/\">KI</a>, <a href=\"https://www.golem.de/specials/security/\">Security</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216507&amp;page=1&amp;ts=1797513122\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-17T13:14:12+00:00",
+   "authors": [
+    {
+     "name": "Tobias Költzsch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645219785",
+   "_first_seen": "2026-12-17T13:30:14+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645221fcf": {
+   "title": "Germany commandeers Android malware to warn victims of device infections",
+   "url": "https://therecord.media/germany-android-malware-infection",
+   "content_html": "Germany’s cybersecurity agency has commandeered the command-and-control infrastructure for a strain of malware that comes pre-installed on cheap Android tablets to send a pop-up warning owners that their devices are infected.",
+   "date_published": "2026-12-17T13:10:35+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/BSI_HQ_59467aac8b.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645221fcf",
+   "_first_seen": "2026-12-17T13:30:14+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645225b75": {
+   "title": "heise-Angebot: iX-Workshop: GenAI für Security – Auditierbare GRC-Assistenten und SOC-Reporting",
+   "url": "https://www.heise.de/news/iX-Workshop-GenAI-fuer-Security-Auditierbare-GRC-Assistenten-und-SOC-Reporting-11548672.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/iX-Workshop-GenAI-fuer-Security-Auditierbare-GRC-Assistenten-und-SOC-Reporting-11548672.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/5/0/8/Generative-KI-in-der-Security-Praxis_ticker_1920x1080-abc63ebefdbec4f6.png\" alt=\"Generative KI in der Security-Praxis – Governance-konforme Use Cases für GRC und SOC\"></a></p><p>Im Workshop entwickeln Sie einen GRC-Assistenten und ein SOC-Reporting – praxisnah, auditierbar und compliance-konform.</p>",
+   "date_published": "2026-12-17T13:09:00+00:00",
+   "authors": [
+    {
+     "name": "Ilona Krause"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645225b75",
+   "_first_seen": "2026-12-17T13:30:14+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645230cdf": {
+   "title": "Anzeige: Kindle E-Reader mit 16 GB zum Tiefpreis unter 125 Euro bei Amazon",
+   "url": "https://www.golem.de/news/anzeige-kindle-e-reader-mit-16-gb-zum-tiefpreis-unter-125-euro-bei-amazon-2612-216506.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216506-614662-614660_rc.jpg\" width=\"416\" height=\"234\" alt=\"216506-614662-614660_rc.jpg\">Der neue Kindle ist dünner, leichter und schneller als sein Vorgänger, bringt einen wechselbaren Akku mit und ist auf Tiefpreis-Niveau. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216506&amp;page=1&amp;ts=1797512041\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-17T13:04:12+00:00",
+   "authors": [
+    {
+     "name": "Boris Connemann"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645230cdf",
+   "_first_seen": "2026-12-17T13:30:14+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645231199": {
+   "title": "MySQL database dump left online for anyone to download",
+   "url": "https://www.theregister.com/security/2026/12/17/mysql-database-dump-left-online-for-anyone-to-download/5317143",
+   "content_html": "Welcome back to PWNED, where we take a closer look at others' mistakes so we can hopefully learn from them. Today, we're talking about a backup file placement that wasn't very smart. Our story of stupidity comes courtesy of Maxence Lassus, founder of AI customer response company Asterias. When Lassus was working for a client on a migration, he noticed something was wrong. \"A growing business hired me to migrate their monolithic web app to a containerized Docker setup,\" Lassus said. \"While doing a preliminary scan of their production virtual private server, I noticed their reverse proxy was serving static assets directly from a shared /var/www/ directory without any directory access restrictions.\" If you're not familiar with Linux web servers, /var/www is a common location for storing website files. If an administrator has misconfigured their reverse proxy to point at /var/www instead of a dedicated subfolder inside it, without access restrictions, anyone can get to them by typing https://www.thisdomain.com/filename. So Lassus pointed his web browser at https://www.clientsdomain.com/backup.sql to see what would happen, and a 4.2 GB file started downloading. Files with the .sql extension contain SQL statements and are commonly used to store database dumps, such as backups of MySQL databases. It's relatively easy to import such a dump into a compatible MySQL server and read the data it contains. And here the file was on the open web for anyone to download. The web server, which was Nginx, was configured to use a default MIME type for files with unrecognized extensions (including .sql), apparently prompting the browser to download the file rather than display its contents, as it would with a JPEG image. \"It turned out that six months earlier, a junior developer wanted to create a manual backup before performing a risky database schema migration. Rather than saving the MySQL dump to a protected directory outside the web root or piping it directly to an encrypted S3 bucket, they ran mysqldump &gt; backup.sql directly inside the public HTML directory,\" Lassus said. And this backup.sql file had user emails and phone numbers in cleartext, plaintext API credentials for internal services, and bcrypt password hashes. This was definitely enough info to cause a lot of trouble. Worse still, Lassus was able to tell that it had been accessed. \"When I checked their access logs, the URL had already been hit multiple times over several months by automated Chinese and Russian botnets scanning common file names like backup.sql, dump.sql, and db.tar.gz,\" he told us. \"The company had suffered a catastrophic data breach without ever realizing it, simply because someone dumped a database file directly into the public web root.\" To resolve the problem, Lassus took the server offline, wiped all files out of public directories, and rotated every secret that the company had. \"It is a classic lesson: sophisticated threat actors don't need zero-day exploits when teams literally leave raw database dumps on their public homepage,\" Lassus said. ®",
+   "date_published": "2026-12-17T13:04:03+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5317152&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645231199",
+   "_first_seen": "2026-12-17T13:30:14+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645231193": {
+   "title": "Hackers net Liverpool FC fans' personal data in Yotpo break-in",
+   "url": "https://www.theregister.com/security/2026/12/17/hackers-net-liverpool-fc-fans-personal-data-in-yotpo-break-in/5317253",
+   "content_html": "Liverpool FC fans have something other than their team's performance to worry about this Christmas after cybercrooks helped themselves to personal data held by one of the club's suppliers. In a data breach notification published this week, the club confirmed that an unauthorized third party accessed and downloaded data held by Yotpo, an e-commerce platform Liverpool and thousands of other businesses use for customer reviews and related services. The data potentially exposed includes supporters' names, email addresses, telephone numbers, postal addresses, and, in some cases, details of previous orders and products purchased. \"Importantly, Yotpo did not have access to Liverpool FC supporters' or customers' passwords, payment card details or bank details,\" the club said. \"We can therefore reassure you that none of this information was exposed as part of this incident.\" It's not just football fans who have been caught up in the breach. The All England Lawn Tennis Club (AELTC), which runs Wimbledon, told The Register that Yotpo informed it of an intrusion on December 12 and that it has since stopped sharing customer data with the company. \"We use Yotpo to support product review communications following purchases from The Wimbledon Shop and share certain customer information with it for this purpose,\" an AELTC spokesperson said. \"Yotpo's investigation is ongoing and we are working with them to further understand the incident.\" The AELTC said its own systems were unaffected and that it had written to customers who had previously made purchases from its online shop. The club also confirmed to The Register that it had reported the incident to the UK's Information Commissioner's Office (ICO), but did not say how many customers were affected. The Yotpo breach has also affected retailers in Australia, Finland, Ireland, the UK, and the US, with American bookseller Barnes &amp; Noble warning customers earlier this week that names, email addresses, and some telephone numbers had been exposed. Yotpo, which says it serves some 35,000 merchants worldwide, first alerted customers on December 10 after receiving claims that a third party had accessed its data, which its investigation subsequently confirmed. Two days later, the company sent affected merchants reports detailing which of their stores were impacted, along with lists of affected shoppers. The company has enlisted incident response outfit Code Blue to investigate the intrusion and says external cybersecurity specialists confirmed on Monday that the unauthorized access had been contained. However, it appears the perpetrators have been doing some outreach of their own. \"Some merchants have told us they received messages from this third party,\" Yotpo CEO and co-founder Tomer Tagrin said, advising customers not to respond to the messages or open any attachments. Yotpo hasn't said what the messages contain or whether the company or any of its customers have received ransom demands. It's also advising all customers to rotate their Yotpo API keys as a precaution, though it hasn't said whether any credentials were compromised. The Register contacted Yotpo and Liverpool FC for more information, but did not receive a response. Football and tennis fans aren't the only shoppers being warned to watch out for scammers in the run-up to Christmas. As The Register reported on Wednesday, The Range, Homebase, and Wilko have also been notifying customers of a data breach. Liverpool, meanwhile, is far from the first European football club to find itself dealing with the fallout from a cyberattack. Dutch side Ajax suffered a security breach earlier this year that allowed hackers to transfer match tickets and lift stadium bans, while Italian club Bologna FC was targeted by the RansomHub ransomware gang in 2024.®",
+   "date_published": "2026-12-17T13:04:03+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5317262&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645231193",
+   "_first_seen": "2026-12-17T13:30:14+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645231190": {
+   "title": "UK plans £150 BBC fee – even for households that don't watch",
+   "url": "https://www.theregister.com/offbeat/2026/12/17/uk-plans-150-bbc-fee-even-for-households-that-dont-watch/5317241",
+   "content_html": "The UK government plans to replace the TV license with a £150 annual media license from 2028, payable by all households whether or not they watch BBC. The Department for Digital, Culture, Media and Sport (DCMS) has published a white paper on its review of the BBC Royal Charter, the constitutional basis for the corporation's operations. The current Charter expires at the end of 2027, and its replacement will take effect at the start of 2028. According to the DCMS, the white paper sets out \"a bold, ambitious program of reforms to future-proof the BBC that will see it going further than ever before as an engine of the nations and regions.\" The reforms also aim to place the BBC on a sustainable financial footing and deliver a real difference to the role the broadcaster plays in the lives of Brits, it claims. Broadening the funding base would allow the standard annual charge to fall from £180 to £150, the government says. The new fee would then rise with inflation. The paper says: \"Currently 94 percent of UK adults regularly engage with BBC services, while only 80 percent of households shoulder the funding burden; this is not fair. The national media license will rebalance the scales, sharing the cost more equitably across households in recognition of how most of us actually use and benefit from what the BBC does.\" A proposed £100 basic tier would have its eligibility and scope determined through consultation. Options include an introductory offer for under-25s and provision for households unable to access the BBC's full services. The government also proposes BBC-funded hardship support. Existing concessions, including free licenses for eligible over-75s receiving Pension Credit, would remain. In return for this funding fix, the government promises it will strengthen the BBC's financial transparency and accountability, with greater openness around how public money is spent and a continued focus on delivering value for money. Earlier reports suggested the government might extend the TV license so that one would be required to access streamed content as well as broadcast programs. The proposal would also bring households that currently need no TV license into the payment system, including those watching only non-BBC on-demand services. For them, the advertised saving would instead be a new bill. The Institute of Economic Affairs said it amounts to a new tax burden on UK citizens. \"The government is presenting its BBC funding reforms as a saving for households, but for millions who have chosen not to pay for the BBC, this amounts to a new annual tax of up to £150,\" said chief economist Dr Valentin Boboc. \"The BBC should not be insulated from the competitive pressures that every other broadcaster faces. Its long-term future should depend on its ability to attract audiences and develop alternative sources of revenue, including subscriptions and advertising,\" he added. \"The government had an opportunity to modernize BBC funding. Instead, it has chosen to expand compulsory funding at the expense of consumer choice.\" The BBC nevertheless retains a substantial audience. Data from survey firm Barb Audiences indicates that BBC shows made up 7 of the 10 most-watched programs of 2026, and that the corporation has a larger viewership than all the subscription services combined. The proposed Charter would commit the BBC to shift commissioning out of London and into the regions, and expand its local news services. The local news expansion has raised concerns among commercial publishers about competition from the BBC. \"We welcome the decision to write support for independent local news into the BBC's Public Purposes, backed by a stronger duty to work with local publishers and a guarantee for the Local Democracy Reporting Service,\" said Theo Bamber, chief executive of the News Media Association. \"But partnership is no substitute for fair competition, and the new Public Purpose must not give the BBC carte blanche to crowd out commercial publishers. Universality must not mean expansion into markets that commercial publishers serve well, so the government is right that Ofcom should look harder at local news and at the BBC's cumulative impact.\" Lisa Nandy, Secretary of State for Digital, Culture, Media and Sport, focused on the positives in the proposed changes, including a lower standard fee for existing license payers. \"Our reforms will place the BBC on a sustainable financial footing for the first time in a generation and we will use this Charter to end the situation where the BBC's very existence is up for debate every decade, putting the BBC on a permanent footing for the first time in history,\" she wrote in the white paper foreword. \"But in exchange, we are seeking a new deal with the BBC. It will get a grip on high and inflated salaries, be truly accountable to the public it serves and deliver for all of our nations and regions.\" The proposed Charter would have no fixed expiry date, although Parliament could still alter or dissolve it through legislation. ®",
+   "date_published": "2026-12-17T13:04:03+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=261547&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645231190",
+   "_first_seen": "2026-12-17T13:30:14+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764523d572": {
+   "title": "Lizenz-Deal: Anker darf Qi-Ladegeräte wieder in Deutschland verkaufen",
+   "url": "https://www.heise.de/news/Lizenz-Deal-Anker-darf-Qi-Ladegeraete-wieder-in-Deutschland-verkaufen-11564534.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Lizenz-Deal-Anker-darf-Qi-Ladegeraete-wieder-in-Deutschland-verkaufen-11564534.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/5/4/7/shutterstock_2054059034-a6928d1f67fde7d1.jpeg\" alt=\"Eine kabellose Ladestation mit Kabel auf einem Tisch neben einer Notebook-Tastatur\"></a></p><p>Anker musste den Verkauf einiger Geräte für kabelloses Laden unter anderem in Deutschland wegen einer Patentklage einstellen. Nun sind die meisten zurück.</p>",
+   "date_published": "2026-12-17T12:59:00+00:00",
+   "authors": [
+    {
+     "name": "Andreas Floemer"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764523d572",
+   "_first_seen": "2026-12-17T13:30:14+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764523d570": {
+   "title": "BibTeX trifft Git: JabRef 6.0 räumt im Literaturverzeichnis auf",
+   "url": "https://www.heise.de/news/BibTeX-trifft-Git-JabRef-6-0-raeumt-im-Literaturverzeichnis-auf-11564484.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/BibTeX-trifft-Git-JabRef-6-0-raeumt-im-Literaturverzeichnis-auf-11564484.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/5/2/2/shutterstock_621157613-5ac32492bb90571a.jpeg\" alt=\"Ein Stapel verschiedener Bücher vor verschwommenem Hintergrund.\"></a></p><p>Die freie Literaturverwaltung JabRef 6.0 führt BibTeX-Änderungen per Git feldweise zusammen und tauscht in LibreOffice Zitate direkt mit Zotero aus.</p>",
+   "date_published": "2026-12-17T12:59:00+00:00",
+   "authors": [
+    {
+     "name": "Moritz Förster"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764523d570",
+   "_first_seen": "2026-12-17T13:30:14+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764523d56b": {
+   "title": "DSA-Rekordstrafe: TikTok muss Algorithmus und Design ändern",
+   "url": "https://www.heise.de/news/Suchtfaktor-Videofeed-EU-verhaengt-Milliardenstrafe-gegen-TikTok-11564348.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Suchtfaktor-Videofeed-EU-verhaengt-Milliardenstrafe-gegen-TikTok-11564348.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/4/5/4/P-066743_00-04_01-ORIGINAL-957716-00615e80b132b74a.jpeg\" alt=\"TikTok-CEO Shou Zi Chew und Kommissions-Vize Henna Virkkunen im Gespräch\"></a></p><p>Von TikTok geht für Teenies eine hohe Suchtgefahr aus, gegen die der Anbieter nicht genug unternimmt, meint die EU-Kommission – und verhängt eine Rekordstrafe.</p>",
+   "date_published": "2026-12-17T12:59:00+00:00",
+   "authors": [
+    {
+     "name": "Volker Briegleb"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764523d56b",
+   "_first_seen": "2026-12-17T13:30:14+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764523d569": {
+   "title": "ESA beschließt eigenes Transportsystem für Astronauten",
+   "url": "https://www.heise.de/news/Historischer-Tag-Europa-will-eigenstaendig-ins-All-fliegen-11564472.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Historischer-Tag-Europa-will-eigenstaendig-ins-All-fliegen-11564472.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/5/1/6/71493-ea382a6b3d0f298d.jpeg\" alt=\"Eine Rakete hebt ab und stößt Flammen und Rauch aus.\"></a></p><p>Um in der Raumfahrt wirklich unabhängig zu werden, will Europa alleine Astronauten ins All bringen. Erste Schritte sind gemacht, doch vieles ist noch ungewiss.</p>",
+   "date_published": "2026-12-17T12:59:00+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764523d569",
+   "_first_seen": "2026-12-17T13:30:14+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76452c94ef": {
+   "title": "Ghostbroker: Android-Malware verschafft sich mit Linux-Exploits Root-Zugriff",
+   "url": "https://www.golem.de/news/ghostbroker-android-malware-verschafft-sich-mit-linux-exploits-root-zugriff-2612-216504.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216504-614657-614655_rc.jpg\" width=\"416\" height=\"234\" alt=\"216504-614657-614655_rc.jpg\">Eine neue Android-Malware nimmt mit 133 Exploit-Profilen Smartphones verschiedener Hersteller ins Visier. Eine iOS-Variante gibt es ebenfalls. (<a href=\"https://www.golem.de/specials/malware/\">Malware</a>, <a href=\"https://www.golem.de/specials/smartphone/\">Smartphone</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216504&amp;page=1&amp;ts=1797511681\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-17T12:53:34+00:00",
+   "authors": [
+    {
+     "name": "Marc Stöckel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76452c94ef",
+   "_first_seen": "2026-12-17T13:30:14+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76452e978a": {
+   "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
+   "url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/12/US-Justice-Department.jpeg\" alt=\"US-Justice-Department.jpeg\"></p><p>Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases.</p> \n<p>The post <a href=\"https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/\">US Justice Department Reportedly Hacked via NemesIIS Vulnerability</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-17T12:39:07+00:00",
+   "authors": [
+    {
+     "name": "Eduard Kovacs"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76452e978a",
+   "_first_seen": "2026-12-17T13:30:14+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76452ebfc4": {
+   "title": "heise+ | Vom Report zum Datenprodukt: Die Zahlen sind da, die Einordnung fehlt",
+   "url": "https://www.heise.de/hintergrund/Vom-Report-zum-Datenprodukt-Die-Zahlen-sind-da-die-Einordnung-fehlt-11560168.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Vom-Report-zum-Datenprodukt-Die-Zahlen-sind-da-die-Einordnung-fehlt-11560168.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/3/4/7/aufmacher-report-zum-datenprodukt-e2ebe6a8e15d2522.jpeg\" alt=\"\"></a></p><p>Daten allein lösen keine Entscheidungen. Erst wenn Reports als verantwortete Datenprodukte mit klarer Governance laufen, entsteht Mehrwert.</p>",
+   "date_published": "2026-12-17T12:37:58+00:00",
+   "authors": [
+    {
+     "name": "Benjamin  Hinz"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76452ebfc4",
+   "_first_seen": "2026-12-17T13:30:14+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76452f0e7e": {
+   "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/11/12/Windows-11-blue.jpg\" alt=\"Windows-11-blue.jpg\"></p>Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
+   "date_published": "2026-12-17T12:35:53+00:00",
+   "authors": [
+    {
+     "name": "Sergiu Gatlan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76452f0e7e",
+   "_first_seen": "2026-12-17T13:30:14+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76452f6d9b": {
+   "title": "(g+) Container-Sicherheit im Praxistest: Wie Fortigate den Datenverkehr zwischen Containern absichert",
+   "url": "https://www.golem.de/news/container-sicherheit-im-praxistest-wie-fortigate-den-datenverkehr-zwischen-containern-absichert-2612-216452.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216452-614414-614412_rc.jpg\" width=\"416\" height=\"234\" alt=\"216452-614414-614412_rc.jpg\">Wir testen, wie Fortigate den Verkehr zwischen Containern auf Schadsoftware prüft und wo sich der Einsatz lohnt. Ein Ratgebertext von Konstantin Agouros (<a href=\"https://www.golem.de/specials/security/\">Security</a>, <a href=\"https://www.golem.de/specials/virtualisierung/\">Virtualisierung</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216452&amp;page=1&amp;ts=1797510605\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-17T12:33:19+00:00",
+   "authors": [
+    {
+     "name": "Konstantin Agouros"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76452f6d9b",
+   "_first_seen": "2026-12-17T13:30:14+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645288d28": {
+   "title": "„Historischer Tag“: Europa will eigenständig ins All fliegen",
+   "url": "https://www.heise.de/news/Historischer-Tag-Europa-will-eigenstaendig-ins-All-fliegen-11564472.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Historischer-Tag-Europa-will-eigenstaendig-ins-All-fliegen-11564472.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/5/1/6/71493-ea382a6b3d0f298d.jpeg\" alt=\"Eine Rakete hebt ab und stößt Flammen und Rauch aus.\"></a></p><p>Um in der Raumfahrt wirklich unabhängig zu werden, will Europa alleine Astronauten ins All bringen. Erste Schritte sind gemacht, doch vieles ist noch ungewiss.</p>",
+   "date_published": "2026-12-17T12:25:47+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645288d28",
+   "_first_seen": "2026-12-17T13:30:14+00:00"
   }
  }
 }
