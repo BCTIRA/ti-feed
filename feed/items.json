@@ -1,25 +1,12 @@
 {
- "updated": "2026-12-18T15:29:45+00:00",
+ "updated": "2026-12-18T16:10:21+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-18T09:21:35+00:00",
-  "newest": "2026-12-18T15:24:33+00:00",
-  "new_items": 10
+  "oldest": "2026-12-18T09:38:53+00:00",
+  "newest": "2026-12-18T15:59:34+00:00",
+  "new_items": 5
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7640a2a76a": {
-   "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
-   "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/11/cloudflare-belgium.jpg\" alt=\"cloudflare-belgium.jpg\"></p>Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
-   "date_published": "2026-12-13T15:43:59+00:00",
-   "authors": [
-    {
-     "name": "Bill Toulas"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7640a2a76a",
-   "_first_seen": "2026-12-13T16:34:39+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7640bf8563": {
    "title": "Rom: MrBeast sorgt mit »Beast Games«-Dreh im Kolosseum für Ärger",
    "url": "https://www.spiegel.de/netzwelt/web/rom-mrbeast-sorgt-mit-beast-games-dreh-im-kolosseum-fuer-aerger-a-35ce6cb2-1695-4e0f-8620-0503a0220b79#ref=rss",
@@ -13520,6 +13507,75 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7645ebe7b4",
    "_first_seen": "2026-12-18T15:29:45+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645e2e025": {
+   "title": "BGH: Cookie-Anbieter können selbst für fehlende Einwilligung haften",
+   "url": "https://www.heise.de/news/BGH-Cookie-Anbieter-koennen-selbst-fuer-fehlende-Einwilligung-haften-11566035.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/BGH-Cookie-Anbieter-koennen-selbst-fuer-fehlende-Einwilligung-haften-11566035.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/2/9/9/Weihnachtsgebaeck-d8401e44e423011f.jpeg\" alt=\"Teller mit verschiedenen Weihnachtsplätzchen\"></a></p><p>Der BGH stellt fest, dass neben einem Webseitenbetreiber auch die Anbieter der Cookies selbst für TDDDG-Verstöße haften können. Es kommt auf den Einzelfall an.</p>",
+   "date_published": "2026-12-18T15:59:34+00:00",
+   "authors": [
+    {
+     "name": "Volker Briegleb"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645e2e025",
+   "_first_seen": "2026-12-18T16:10:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645ec7af0": {
+   "title": "Anzeige: Macbook Neo jetzt so günstig wie seit Monaten nicht bei Amazon",
+   "url": "https://www.golem.de/news/anzeige-macbook-neo-jetzt-so-guenstig-wie-seit-monaten-nicht-bei-amazon-2612-216564.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216564-614946-614944_rc.jpg\" width=\"416\" height=\"234\" alt=\"216564-614946-614944_rc.jpg\">Das Macbook Neo bringt den A18 Pro aus dem iPhone in ein lüfterloses Alu-Notebook und ist bei Amazon so günstig wie seit Monaten nicht. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216564&amp;page=1&amp;ts=1797608402\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-18T15:48:21+00:00",
+   "authors": [
+    {
+     "name": "Boris Connemann"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645ec7af0",
+   "_first_seen": "2026-12-18T16:10:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645ee1d81": {
+   "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+   "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+   "content_html": "The Information Commission, Britain’s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 — an “easily exploitable” vulnerability in Oracle’s WebLogic server first disclosed in 2017.",
+   "date_published": "2026-12-18T15:36:48+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/hm_treasury_uk_8ea4a50221.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645ee1d81",
+   "_first_seen": "2026-12-18T16:10:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645ee1d7d": {
+   "title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
+   "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+   "content_html": "Orlen, which runs thousands of gas stations across Europe, reported a widely disruptive cyberattack. Tauron, a major Polish energy supplier, said it was investigating a data breach.",
+   "date_published": "2026-12-18T15:36:48+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/orlen_gas_station_pexels_merwak_raw_29e9335c01.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645ee1d7d",
+   "_first_seen": "2026-12-18T16:10:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645ef14a0": {
+   "title": "Collabora Office: Tippen ohne Warten auf den Server",
+   "url": "https://www.heise.de/news/Collabora-Office-Tippen-ohne-Warten-auf-den-Server-11566380.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Collabora-Office-Tippen-ohne-Warten-auf-den-Server-11566380.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/4/7/5/Vector-Rendering-Turbo-Layout-CODE-1536x864-3a857a2e311d6a19.png\" alt=\"Das Bild zeigt einen Monitor mit einem 3D-Modell und Bedienelementen.\"></a></p><p>Collabora verlagert die Darstellung von Dokumenten in den Browser. Der muss bei vielen Eingaben nicht mehr auf die Antwort des Servers warten.</p>",
+   "date_published": "2026-12-18T15:29:48+00:00",
+   "authors": [
+    {
+     "name": "Moritz Förster"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645ef14a0",
+   "_first_seen": "2026-12-18T16:10:21+00:00"
   }
  }
 }
