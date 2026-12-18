@@ -1,53 +1,12 @@
 {
- "updated": "2026-12-18T13:12:57+00:00",
+ "updated": "2026-12-18T14:04:46+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-18T05:34:25+00:00",
-  "newest": "2026-12-18T13:09:15+00:00",
-  "new_items": 18
+  "oldest": "2026-12-18T07:01:21+00:00",
+  "newest": "2026-12-18T14:01:56+00:00",
+  "new_items": 14
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7640948e67": {
-   "title": "»Beast Games«: Ärger um den Dreh im Kolosseum in Rom",
-   "url": "https://www.spiegel.de/netzwelt/web/beast-games-aerger-um-den-dreh-im-kolosseum-in-rom-a-35ce6cb2-1695-4e0f-8620-0503a0220b79#ref=rss",
-   "content_html": "Für den Internetstar ist das römische Kolosseum eine grandiose Kulisse für seine Show. Für italienische Politiker hingegen kommt der Dreh einer Beschmutzung des Kulturdenkmals gleich.",
-   "date_published": "2026-12-13T13:51:07+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://cdn.prod.www.spiegel.de/images/3e22651c-25f2-4914-870d-615de31d41c0_w520_r2.08_fpx66.93_fpy45.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7640948e67",
-   "_first_seen": "2026-12-13T13:57:38+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764094961d": {
-   "title": "Cyberangriff auf britische Atomenergiebehörde UKAEA",
-   "url": "https://www.heise.de/news/Cyberangriff-auf-britische-Atomenergiebehoerde-UKAEA-11558733.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Cyberangriff-auf-britische-Atomenergiebehoerde-UKAEA-11558733.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/6/2/2/shutterstock_1836077395-3142e31149a36dc1.jpeg\" alt=\"\"></a></p><p>Die britische Atomenergiebehörde UKAEA hat nach einem Cybervorfall vorsorglich Microsoft-Dienste abgeschaltet. Die Situation sei inzwischen unter Kontrolle.</p>",
-   "date_published": "2026-12-13T13:50:45+00:00",
-   "authors": [
-    {
-     "name": "dpa"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764094961d",
-   "_first_seen": "2026-12-13T13:57:38+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7640978850": {
-   "title": "LCRT: Nasa stellt Pläne für Radioteleskop auf dem Mond vor",
-   "url": "https://www.golem.de/news/lcrt-nasa-stellt-plaene-fuer-radioteleskop-auf-dem-mond-vor-2612-216325.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216325-613810-613808_rc.jpg\" width=\"416\" height=\"234\" alt=\"216325-613810-613808_rc.jpg\">Ein Radioteleskop auf dem Mond soll Beobachtungen machen, die auf der Erde unmöglich sind. Ein Nasa-Forschungsteam hat eine Machbarkeitsstudie erstellt. (<a href=\"https://www.golem.de/specials/innovation-und-forschung/\">Innovation &amp; Forschung</a>, <a href=\"https://www.golem.de/specials/nasa/\">Nasa</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216325&amp;page=1&amp;ts=1797167402\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-13T13:16:09+00:00",
-   "authors": [
-    {
-     "name": "Johannes Hiltscher"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7640978850",
-   "_first_seen": "2026-12-13T13:57:38+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7640a2a76a": {
    "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
    "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
@@ -13060,6 +13019,197 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7645c0a86b",
    "_first_seen": "2026-12-18T13:12:57+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645d3086d": {
+   "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
+   "url": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
+   "content_html": "The G7 Working Group on Cybersecurity says attacks on small and midsize enterprises (SMEs) put supply chains and the great economy at risk.",
+   "date_published": "2026-12-18T14:01:56+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt6c7a6b84a07d04bc/6b241ed0a26b6ca9368f4b2c/small-business-computer-SaiArLawKa2-shutterstock.jpg?width=1600&amp;quality=80&amp;disable=upscale"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Robert Lemos"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645d3086d",
+   "_first_seen": "2026-12-18T14:04:46+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645d3890a": {
+   "title": "Lego-2-x-4-Steine: Kombinationsmöglichkeiten für elf Legosteine ausgerechnet",
+   "url": "https://www.golem.de/news/lego-2-x-4-steine-kombinationsmoeglichkeiten-fuer-elf-legosteine-ausgerechnet-2612-216558.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216558-614920-614918_rc.jpg\" width=\"416\" height=\"234\" alt=\"216558-614920-614918_rc.jpg\">Ein Mathematiker hat nach 20 Jahren die Zahl der möglichen Kombinationen gefunden. Hochleistungrechner und KI haben geholfen. (<a href=\"https://www.golem.de/specials/lego/\">Lego</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216558&amp;page=1&amp;ts=1797601862\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-18T13:58:14+00:00",
+   "authors": [
+    {
+     "name": "Mario Petzold"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645d3890a",
+   "_first_seen": "2026-12-18T14:04:46+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645d3cab0": {
+   "title": "Reverse Engineering ist verrückt | c't 3003",
+   "url": "https://www.heise.de/news/Reverse-Engineering-ist-verrueckt-c-t-3003-11565744.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Reverse-Engineering-ist-verrueckt-c-t-3003-11565744.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/1/5/9/3-4e0147f0adf39f02.jpeg\" alt=\"Ein Redakteur steht neben auf dem Kopf angeordneten App-Icons\"></a></p><p>„Minecraft“ in „Elden Ring“ oder PhotoCraft: KI-gestütztes Reverse Engineering macht es möglich. c't 3003 hat ausprobiert, wie einfach das wirklich ist.</p>",
+   "date_published": "2026-12-18T13:56:15+00:00",
+   "authors": [
+    {
+     "name": "Sahin Erengil"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645d3cab0",
+   "_first_seen": "2026-12-18T14:04:46+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645d3caaf": {
+   "title": "Windows-Update-Fehler „0x800f081f“: Reparatur oder Überinstallation empfohlen",
+   "url": "https://www.heise.de/news/Windows-Update-Fehler-0x800f081f-Reparatur-oder-Ueberinstallation-empfohlen-11566169.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Windows-Update-Fehler-0x800f081f-Reparatur-oder-Ueberinstallation-empfohlen-11566169.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/3/6/7/Windows-Updates-Nicht_erfolgreich-91957ba22818ba8e.jpeg\" alt=\"Bildschirmanzeige der Windows-Update-Einstellungen mit der Meldung Updates nicht erfolgreich.\"></a></p><p>Die Installation der Dezember-Updates für Windows kann mit Fehler „0x800f081f“ abbrechen. Reparatur oder Reinstallation sollen helfen.</p>",
+   "date_published": "2026-12-18T13:56:15+00:00",
+   "authors": [
+    {
+     "name": "Dirk Knop"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645d3caaf",
+   "_first_seen": "2026-12-18T14:04:46+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645dd01c0": {
+   "title": "Bluesky lässt Nutzer Beiträge nach dem Posten bearbeiten",
+   "url": "https://www.heise.de/news/Bluesky-laesst-Nutzer-Beitraege-nach-dem-Posten-bearbeiten-11566047.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Bluesky-laesst-Nutzer-Beitraege-nach-dem-Posten-bearbeiten-11566047.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/3/0/5/shutterstock_2511526941-eb55aa6bc7f9f165.jpeg\" alt=\"Ein Smartphone liegt auf einem Tisch, umgeben von einem Gamepad, Tastatur und Kopfhörern.\"></a></p><p>Auf Bluesky lassen sich Beiträge jetzt nachträglich bearbeiten: Für fünf Minuten kann man so etwa Fehler korrigieren. Die Community hat das lange gefordert.</p>",
+   "date_published": "2026-12-18T13:47:12+00:00",
+   "authors": [
+    {
+     "name": "Martin Holland"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645dd01c0",
+   "_first_seen": "2026-12-18T14:04:46+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645dd01bd": {
+   "title": "systemd lernt Rust und sichert Festplatten doppelt ab",
+   "url": "https://www.heise.de/news/systemd-263-Doppelt-haelt-besser-auch-beim-Entsperren-11566031.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/systemd-263-Doppelt-haelt-besser-auch-beim-Entsperren-11566031.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/2/9/7/linux_tools-83051e93197fd2e2.png\" alt=\"Pinguin hält einen großen Schraubenschlüssel vor rotem Hintergrund\"></a></p><p>Verschlüsselte Datenträger doppelt absichern und Terminalsitzungen später fortsetzen: systemd 263 bringt neue Funktionen für Linux-Nutzer und Administratoren.</p>",
+   "date_published": "2026-12-18T13:47:12+00:00",
+   "authors": [
+    {
+     "name": "Moritz Förster"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645dd01bd",
+   "_first_seen": "2026-12-18T14:04:46+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645de37c6": {
+   "title": "Steam: PC-Spieler verbringen nur 10 Prozent ihrer Spielzeit mit Neuerscheinungen",
+   "url": "https://www.golem.de/news/steam-pc-spieler-verbringen-nur-10-prozent-ihrer-spielzeit-mit-neuerscheinungen-2612-216557.html",
+   "content_html": "<img src=\"https://www.golem.de/2611/215055-607783-607781_rc.jpg\" width=\"0\" height=\"0\" alt=\"215055-607783-607781_rc.jpg\">Während die Zahl der Neuerscheinungen auf Steam massiv steigt, verbringen PC-Spieler immer mehr Zeit mit älteren Titeln. (<a href=\"https://www.golem.de/specials/games/\">Spiele</a>, <a href=\"https://www.golem.de/specials/steam/\">Steam</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216557&amp;page=1&amp;ts=1797600842\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-18T13:38:00+00:00",
+   "authors": [
+    {
+     "name": "Peter Steinlechner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645de37c6",
+   "_first_seen": "2026-12-18T14:04:46+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645defb81": {
+   "title": "Woolworths cyberattack: online shopping shut until 2027 after A$180 million sales hit",
+   "url": "https://databreaches.net/2026/12/18/woolworths-cyberattack-online-shopping-shut-until-2027-after-a180-million-sales-hit/",
+   "content_html": "mltzm reports: Woolworths customers in Australia and New Zealand will do their Christmas shopping in physical stores this year. The supermarket group has confirmed its online shopping services will not be restored until the new year, after two cyberattacks in December forced it to take websites and apps offline and disrupted the systems that pick,...",
+   "date_published": "2026-12-18T13:32:20+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645defb81",
+   "_first_seen": "2026-12-18T14:04:46+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645df3cb6": {
+   "title": "Qualcomm puts Alphawave jobs on the chopping block a year after $2.4B takeover",
+   "url": "https://www.theregister.com/systems/2026/12/18/qualcomm-puts-alphawave-jobs-on-the-chopping-block-a-year-after-24b-takeover/5317696",
+   "content_html": "Qualcomm is delivering some decidedly un-festive news to staff in its datacenter business, confirming job cuts exactly a year after completing its $2.4 billion acquisition of Alphawave Semi. In a filing with the London Stock Exchange (LSE) on Friday, the US chipmaker said it expects around 5 percent of former Alphawave employees who now work in its datacenter unit to lose their jobs as part of a company-wide headcount reduction. The announcement was issued by Qualcomm and its acquisition subsidiary, Aqua Acquisition Sub LLC. \"These further headcount reductions do not impact Qualcomm's and Bidco's fundamental rationale for the Acquisition,\" the filing states. The cuts mark a change of tune for Qualcomm, which previously said it did not anticipate material reductions in Alphawave's headcount beyond some potential trimming of corporate and administrative functions associated with the company's delisting from the LSE. Qualcomm hasn't said how many jobs are at risk globally, or how many affected Alphawave staff are based in the UK. We've asked the chipmaker for more details. News of Qualcomm's wider redundancy plans first surfaced in October, when Reuters obtained an internal memo from CEO Cristiano Amon outlining plans for a \"performance-focused reduction\" following the company's annual employee reviews. Qualcomm is already preparing to shed more than 500 jobs in California. According to filings with the state's Employment Development Department, the chipmaker plans to cut 442 jobs in San Diego and another 75 in Santa Clara County, with most of the layoffs due to take effect on January 12. The layoffs at Alphawave are particularly noteworthy given how much Qualcomm has staked on its expansion beyond smartphones. The chipmaker announced its bid for Alphawave in June last year, shortly after confirming it was getting back into the datacenter silicon game. Qualcomm had abandoned its previous effort to crack the server processor market in 2018. Alphawave specializes in high-speed wired connectivity technologies, including custom silicon and chiplets, which Qualcomm sees as complementary to its Oryon CPUs and Hexagon neural processing units. When Qualcomm wrapped up the acquisition last December, a quarter ahead of schedule, it put Alphawave co-founder and CEO Tony Pialis in charge of its datacenter operations. Meanwhile, Qualcomm's bread-and-butter smartphone business is having a tougher time. Soaring memory prices are denting demand for consumer electronics, while Apple is increasingly ditching Qualcomm's modems in favor of its own silicon. That makes the timing of the cuts all the more curious, given Qualcomm spent $2.4 billion just a year ago to bolster the very business in which it's now shedding some staff. ®",
+   "date_published": "2026-12-18T13:30:22+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=227772&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645df3cb6",
+   "_first_seen": "2026-12-18T14:04:46+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645df89bd": {
+   "title": "systemd 263: Doppelt hält besser – auch beim Entsperren",
+   "url": "https://www.heise.de/news/systemd-263-Doppelt-haelt-besser-auch-beim-Entsperren-11566031.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/systemd-263-Doppelt-haelt-besser-auch-beim-Entsperren-11566031.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/2/9/7/linux_tools-83051e93197fd2e2.png\" alt=\"Pinguin hält einen großen Schraubenschlüssel vor rotem Hintergrund\"></a></p><p>Verschlüsselte Datenträger doppelt absichern und Terminalsitzungen später fortsetzen: systemd 263 bringt neue Funktionen für Linux-Nutzer und Administratoren.</p>",
+   "date_published": "2026-12-18T13:28:01+00:00",
+   "authors": [
+    {
+     "name": "Moritz Förster"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645df89bd",
+   "_first_seen": "2026-12-18T14:04:46+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645df89bb": {
+   "title": "heise+ | Airfolgskopfhörer: 10 Jahre Apple AirPods",
+   "url": "https://www.heise.de/hintergrund/Airfolgskopfhoerer-10-Jahre-Apple-AirPods-11552096.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Airfolgskopfhoerer-10-Jahre-Apple-AirPods-11552096.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/2/4/7/10-jahre-airpods-trkl-cd56ae22a28e412a.jpeg\" alt=\"AirPods mit iPhone\"></a></p><p>Von belächelten Zahnbürstenköpfen zum Marktführer: Mit den AirPods wurden True-Wireless-Kopfhörer salonfähig. Ein Blick auf die zehnjährige Erfolgsgeschichte.</p>",
+   "date_published": "2026-12-18T13:28:01+00:00",
+   "authors": [
+    {
+     "name": "Sebastian Trepesch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645df89bb",
+   "_first_seen": "2026-12-18T14:04:46+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645df89b9": {
+   "title": "iPhone 18, 18e und Air 2: Neue Dummy-Fotos zeigen mögliches Design",
+   "url": "https://www.heise.de/news/iPhone-18-18e-und-Air-2-Neue-Dummy-Fotos-zeigen-moegliches-Design-11566119.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/iPhone-18-18e-und-Air-2-Neue-Dummy-Fotos-zeigen-moegliches-Design-11566119.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/3/4/1/iPhones-2025_tre__3-3bc63cf4ea7c0341.jpeg\" alt=\"Nahaufnahme der Kamera auf der Rückseite eines Smartphones\"></a></p><p>Ein Leaker hat im sozialen Netzwerk X Fotos von Dummies veröffentlicht, die Aufschluss über Bauform und Kameras geben.</p>",
+   "date_published": "2026-12-18T13:28:01+00:00",
+   "authors": [
+    {
+     "name": "Malte Kirchner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645df89b9",
+   "_first_seen": "2026-12-18T14:04:46+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645d8ce89": {
+   "title": "KI-Exportkontrollen: Nvidia-Verwaltungsrat soll zu Chipschmuggel befragt werden",
+   "url": "https://www.golem.de/news/ki-exportkontrollen-nvidia-verwaltungsrat-soll-zu-chipschmuggel-befragt-werden-2612-216556.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216556-614908-614906_rc.jpg\" width=\"416\" height=\"234\" alt=\"216556-614908-614906_rc.jpg\">Nach Jensen Huang und dem US-Handelsminister soll sich auch der Verwaltungsrat von Nvidia zum Chipschmuggel äußern. (<a href=\"https://www.golem.de/specials/nvidia/\">Nvidia</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216556&amp;page=1&amp;ts=1797599642\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-18T13:18:26+00:00",
+   "authors": [
+    {
+     "name": "Tobias Költzsch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645d8ce89",
+   "_first_seen": "2026-12-18T14:04:46+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645d8f727": {
+   "title": "heise-Angebot: iX-Workshop IT-Grundschutz-Praktiker mit Zertifikat",
+   "url": "https://www.heise.de/news/iX-Workshop-IT-Grundschutz-Praktiker-mit-Zertifikat-11548682.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/iX-Workshop-IT-Grundschutz-Praktiker-mit-Zertifikat-11548682.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/5/1/3/IT-Grundschutz-Praktiker-Ticker-Header-16-9-3b25514de35f3d8a.jpeg\" alt=\"Online-Workshops: Systematische Sicherheit mit dem IT-Grundschutz des BSI\"></a></p><p>Erhalten Sie einen umfassenden Einblick in die Praxis der IT-Grundschutz-Methodik des BSI. Mit anschließender Prüfung und Zertifizierung.</p>",
+   "date_published": "2026-12-18T13:17:15+00:00",
+   "authors": [
+    {
+     "name": "Ilona Krause"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645d8f727",
+   "_first_seen": "2026-12-18T14:04:46+00:00"
   }
  }
 }
