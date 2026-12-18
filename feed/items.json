@@ -1,27 +1,12 @@
 {
- "updated": "2026-12-18T19:35:07+00:00",
+ "updated": "2026-12-18T20:24:48+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-18T11:16:30+00:00",
-  "newest": "2026-12-18T19:15:08+00:00",
-  "new_items": 5
+  "oldest": "2026-12-18T11:21:00+00:00",
+  "newest": "2026-12-18T20:13:34+00:00",
+  "new_items": 2
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7640b54f00": {
-   "title": "ChatGPT, Claude und Co.: Bin ich ein schlechter Mensch, weil ich KI-Chatbots nutze?",
-   "url": "https://www.spiegel.de/netzwelt/web/chatgpt-claude-und-co-bin-ich-ein-schlechter-mensch-weil-ich-ki-chatbots-nutze-a-6074644f-a8fb-4416-9110-a794b090f2c7#ref=rss",
-   "content_html": "Zusammengeklautes Trainingsmaterial, der Energieverbrauch, Sorgen vor einem Ende des Selbstdenkens oder gar der Menschheit: Gegen KI-Chatbots wird vieles ins Feld geführt. Ist es verwerflich, sie zu benutzen?",
-   "date_published": "2026-12-13T19:37:40+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://cdn.prod.www.spiegel.de/images/48c92389-eb68-4d53-8762-55728723bc9d_w520_r2.08_fpx68.69_fpy55.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7640b54f00",
-   "_first_seen": "2026-12-13T19:47:01+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7640c02d70": {
    "title": "Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream services",
    "url": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267",
@@ -13836,6 +13821,32 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76440b76a9",
    "_first_seen": "2026-12-18T19:35:07+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7644017635": {
+   "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+   "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/18/energy.jpg\" alt=\"energy.jpg\"></p>Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
+   "date_published": "2026-12-18T20:13:34+00:00",
+   "authors": [
+    {
+     "name": "Bill Toulas"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7644017635",
+   "_first_seen": "2026-12-18T20:24:48+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76440291ee": {
+   "title": "Side-channel attack could leak 1Password vault data to any site",
+   "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/18/1password.jpg\" alt=\"1password.jpg\"></p>A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
+   "date_published": "2026-12-18T20:03:20+00:00",
+   "authors": [
+    {
+     "name": "Bill Toulas"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76440291ee",
+   "_first_seen": "2026-12-18T20:24:48+00:00"
   }
  }
 }
