@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-18T06:05:23+00:00",
+ "updated": "2026-12-18T06:59:32+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-17T14:41:43+00:00",
-  "newest": "2026-12-18T05:34:25+00:00",
-  "new_items": 4
+  "oldest": "2026-12-17T15:05:25+00:00",
+  "newest": "2026-12-18T06:59:18+00:00",
+  "new_items": 12
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e76407548d7": {
@@ -25,19 +25,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76407548d7",
-   "_first_seen": "2026-12-13T07:00:38+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76407731bb": {
-   "title": "Smarte Weihnachtsbeleuchtung: Der Baum blinkt, die Kugel singt",
-   "url": "https://www.golem.de/news/smarte-weihnachtsbeleuchtung-der-baum-blinkt-die-kugel-singt-2612-216294.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216294-613644-613642_rc.jpg\" width=\"416\" height=\"234\" alt=\"216294-613644-613642_rc.jpg\">Mit smarter Beleuchtung lassen sich Wohnung, Haus und Garten für die Festtagszeit verschönern. Wir zeigen, wie sich auf moderne Weise ein besinnliches Ambiente schaffen lässt. Ein Ratgebertext von Andre Reinhardt (<a href=\"https://www.golem.de/specials/smarthome/\">Smart Home</a>, <a href=\"https://www.golem.de/specials/philips/\">Philips</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216294&amp;page=1&amp;ts=1797143401\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-13T06:31:15+00:00",
-   "authors": [
-    {
-     "name": "Andre Reinhardt"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76407731bb",
    "_first_seen": "2026-12-13T07:00:38+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e76408c1189": {
@@ -11967,6 +11954,180 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764592098c",
    "_first_seen": "2026-12-18T06:05:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645a8b1f1": {
+   "title": "Erstmals in der 27-jährigen Firmengeschichte: Streik bei OVHcloud in Frankreich",
+   "url": "https://www.heise.de/news/Erstmals-in-der-27-jaehrigen-Firmengeschichte-Streik-bei-OVHcloud-in-Frankreich-11565416.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Erstmals-in-der-27-jaehrigen-Firmengeschichte-Streik-bei-OVHcloud-in-Frankreich-11565416.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/9/9/4/2019_DEC_FR_PARIS_IMAGE_0116_BD-91be822bfd29db96.jpeg\" alt=\"Das Logo des Unternehmens OVHcloud an einer schwarzen Wand\"></a></p><p>An drei Standorten von OVHcloud in Frankreich wird seit Tagen gestreikt. Die Streikenden fordern mehr Geld und bessere Arbeitsbedingungen.</p>",
+   "date_published": "2026-12-18T06:59:18+00:00",
+   "authors": [
+    {
+     "name": "Martin Holland"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645a8b1f1",
+   "_first_seen": "2026-12-18T06:59:32+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645a8f108": {
+   "title": "Three critical VMware vulns allow attackers to execute code on the host",
+   "url": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592",
+   "content_html": "VMware on Thursday revealed its key products contain critical vulnerabilities that can allow an attacker to execute code on the host. CVE-2026-149556 is a 9.3-rated SVGA out-of-bounds memory access vulnerability in the company’s flagship ESX hypervisor and Cloud Foundation suite, plus the Workstation and Fusion desktop hypervisors. It’s the worst of the lot because it’s a VM escape – the worst case scenario in which an attacker with access to a guest VM can execute code on a host. The culprit is a virtual SVGA device, and the flaw is only present in VMs that have 3D graphics enabled. If exploited, a malicious actor with local administrative privileges on a virtual machine could execute code on the host. VMware has updated its software to address the issues. If it’s not possible to install that new code – VMware acknowledges that the pre-holiday timing of its advisory is “not optimal” – users can disable 3D graphics in a VM. VMware warns that doing so “requires a guest operating system reboot for every virtual machine that has 3D graphics enabled.” CVE-2026-149557 only effects Workstation and Fusion. It’s also a 9.3-rated a heap-overflow vulnerability that can facilitate to executing code on the host. The vulnerability is in the Plan 9 Filesystem Protocol, which enables communication between guest and host and is disabled by default. CVE-2026-149558 also earned a 9.3 rating and only impacts Workstation and Fusion. It’s an easier one to handle as it is only present in the VMXNET3 virtual network adapter. No other vNIC has the problem. Also on Thursday, VMware addressed CVE-2026-126533, a 9.9-rated Kubernetes flaw present in its vSphere Supervisor, Data Services Manager, vSphere Kubernetes, Cloud Foundation, vSphere Foundation and VMware Telco Cloud Platform products. The flaw is present in Kubernetes' kube-controller-manager and k8s.io/client-go tools, which expose the garbage collector's privileged service account and grant cluster-wide access across every namespace of an affected cluster and of any Kubernetes clusters it manages. VMware’s products aren’t immune to that, so the Broadcom business unit has recommended mitigation strategies that we can’t see as Virtzilla’s knowledge base articles are only accessible to those with appropriate product licenses. The Kubernetes project advises upgrading to patched versions of kube-controller-manager and k8s.io/client-go v0.37.4. At a guess, VMware offers the same advice, with some details on how to do the upgrade for its products. ®",
+   "date_published": "2026-12-18T06:56:53+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5305212&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645a8f108",
+   "_first_seen": "2026-12-18T06:59:32+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645a8f105": {
+   "title": "Micron says memory prices will keep rising, DRAM supply will get worse, and it’s sold next year’s HBM already",
+   "url": "https://www.theregister.com/systems/2026/12/18/micron-says-memory-prices-will-keep-rising-dram-supply-will-get-worse-and-its-sold-next-years-hbm-already/5317583",
+   "content_html": "Memory-maker Micron has good news and bad news, depending on who you are. If you’re an investor, the news is mostly good – more on that later – because the company just posted $63.6 billion in revenue for Q1 FY27, a 366 percent leap from last year’s $13.6 billion. Gross margin was up 611 percent to a whopping $55.15 billion and net income came in at $47.2 billion, a 758 percent jump. If you’re a memory buyer, the news is not so nice. CEO Sanjay Mehrotra said the supply of DRAM will be even tighter in 2027 than it was in 2026. NAND will continue to be as hard to come by as it was this year. If you want to buy high-bandwidth memory from Micron next year and haven’t already done a deal, fuhgeddaboudit. The company has already found buyers for all the chips it will make at “significantly higher” prices than it charged last year. Micron signs Strategic Customer Agreements (SCAs) with its biggest buyers, and those agreements and other contracts account for 80 percent of its output. Mehrotra said the company’s latest SCAs “have even higher floors and ceilings,” meaning Micron will charge even higher prices for its products. That will continue into 2028, as the CEO said “about half” of Micron’s output in that year is already pre-sold to thanks to SCAs and other commitments. “This is really extremely strong demand, and yet the industry just remains totally undersupplied. Demand is much higher than supply.” Mehrotra sees no end in sight to memory price and supply pain. “We do not see when in the future supply catches up with demand,” he said on the company’s earnings call. “It is all supply constrained.” “Even when new clean rooms start coming online, it takes several quarters before you are getting full output. They ramp up gradually, and industry is severely short of clean room space, and that is what is leading to the shortage in the industry.” When new clean rooms do come online, they’re used to create the HBM needed for AI hardware, not the memory needed in servers, PCs, or smartphones. “HBM is growing fast across all customers, and HBM demand just continues to go up,” he said. Demand for smartphone memory is showing signs of recovery. Chief operating officer Manish Bhatia said Micron saw “declines here in the high teens across 2026, especially in the second half of the year.” He thinks that trend will continue in the first half of 2027, before returning to modest growth in 2027. Slow smartphone sales mean manufacturers won’t need to buy memory for a while, he said. The company predicted Q2 revenue will come in at $68 billion, plus or minus $1.5 billion. That’s a record but represents slower growth than company has recently experienced. Expenses for the next quarter will rise by $3 billion due to “higher incentive compensation and R&amp;D program activity.” The combination of slower growth, low smartphone demand and higher costs may be why Micron shares slid seven percent in after-hours trading. AI paying for itself Another piece of welcome news from the earnings call came when CFO Mark Murphy offered insight into how the company uses AI. “We do have broad deployment in the company,” he said. “We’re using it across all functions, and it’s extensive use driving tangible results.” “Given the complexity and the data volume that we have in the company, it’s well-suited to drive value,” Murphy said. “We expect to increase token costs going forward as we drive more and higher value use cases,” he added. “I think over the last 18 months, we’ve got a lot of visibility on that token cost. We knew it was coming, and it’s happening, and the good thing is we know it by employee. We have technologies to optimize our costs. We can manage it and control that cost and drive it to the highest value use cases.” Murphy said Micron’s use of AI means “We’re able to have people deal with more problems rather than have more people at problems.” “We’re very disciplined in our use of AI,” he added, “and the spend as we go forward will be very disciplined, and we believe it’s very high payback as we see in our experience.” If other businesses have the same experience, maybe the high memory prices Micron can charge won’t be too burdensome. ®",
+   "date_published": "2026-12-18T06:56:53+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=4093671&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645a8f105",
+   "_first_seen": "2026-12-18T06:59:32+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645a90bb0": {
+   "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+   "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+   "content_html": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday. \n \nThe company found no evidence that encrypted vaults or the keys that protect them were accessed or downloaded. \n \nThe company disclosed the theft on",
+   "date_published": "2026-12-18T06:55:48+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRgiJ31s_mFRow_oefACK3zkL8DMPMtD9kkcgQnfRGXzIoE-B7Xls8CzWefpbnQdOkMjvJwfLBO7nJgqk_QgoJeZF_1cenZswlpuStQPq5YdDl2vi_FdWCZAbuO6CbKVATzbW3j5w_v3oahc1WSG0twk00J4jvgfyKkxxpdMhmMfskEJwIesiaaQq4fH4/s1600/1PASS.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645a90bb0",
+   "_first_seen": "2026-12-18T06:59:32+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645a90ba3": {
+   "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+   "content_html": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel &amp; WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. \n \nBoth are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an affected Linux hosting server could use them to gain more access. A fixed build, 1.9.3.1039, is",
+   "date_published": "2026-12-18T06:55:48+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimgBem7SHlGWmeiqhEBWr414io5nzOYpwmHbHd8UP9CiioFv0tKd_D07RUXMSaooicsCCrZ3LMv1EPKldGvW7-cMrEuKKcV8-pHTEVvah5hgbAq2OROt6eRxA6kKc_M2Bf2tF-JCFhM-Fe_2eD7B6gF-UdofVU8_ieeMHGCT224L_wAv2mwXOfs_MggVg/s1600/cp.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645a90ba3",
+   "_first_seen": "2026-12-18T06:59:32+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645a98360": {
+   "title": "US-Gesetz gegen China-Technik: Was auf Mercedes, BMW und VW zukommt",
+   "url": "https://www.golem.de/news/us-gesetz-gegen-china-technik-was-auf-mercedes-bmw-und-vw-zukommt-2612-216527.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216527-614774-614772_rc.jpg\" width=\"416\" height=\"234\" alt=\"216527-614774-614772_rc.jpg\">Der US-Kongress will chinesische Autotechnik ausbremsen. Das könnte auch deutsche Hersteller und Lieferketten treffen. (<a href=\"https://www.golem.de/specials/china/\">China</a>, <a href=\"https://www.golem.de/specials/datenschutz/\">Datenschutz</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216527&amp;page=1&amp;ts=1797576541\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-18T06:51:16+00:00",
+   "authors": [
+    {
+     "name": "Andreas Donath"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645a98360",
+   "_first_seen": "2026-12-18T06:59:32+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645aae123": {
+   "title": "heise+ | Eigene Abnehm-App mit KI-Agent bauen",
+   "url": "https://www.heise.de/ratgeber/Eigene-Abnehm-App-mit-KI-Agent-bauen-11532503.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/ratgeber/Eigene-Abnehm-App-mit-KI-Agent-bauen-11532503.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/5/3/3/0/DgiGuteVors_-2038862861-B-THORSTEN_HUEBNER_ONLINE-b9a4c6b931de511e.jpeg\" alt=\"Per Smartphone den inneren Schweinehund überwinden: Wir zeigen, wie Sie eine Abnehm-App vibecoden.\"></a></p><p>Die perfekte Abnehm-App gibt es nicht? Dann bauen Sie sie eben selbst – mit Claude Code, Android Studio und unserem Kilocoach-Projekt als Vorlage.</p>",
+   "date_published": "2026-12-18T06:38:22+00:00",
+   "authors": [
+    {
+     "name": "Denny Gille"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645aae123",
+   "_first_seen": "2026-12-18T06:59:32+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645ab9efc": {
+   "title": "Joint Venture mit EMP: Foxconn will E-Autos in Polen fertigen",
+   "url": "https://www.golem.de/news/joint-venture-mit-emp-foxconn-will-e-autos-in-polen-fertigen-2612-216526.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216526-614770-614768_rc.jpg\" width=\"416\" height=\"234\" alt=\"216526-614770-614768_rc.jpg\">Foxconn und Electromobility Poland wollen gemeinsam Elektroautos in Jaworzno fertigen. Dort sollen drei Mittelklassemodelle entstehen. (<a href=\"https://www.golem.de/specials/elektroauto/\">Elektroauto</a>, <a href=\"https://www.golem.de/specials/foxconn/\">Foxconn</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216526&amp;page=1&amp;ts=1797575282\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-18T06:31:25+00:00",
+   "authors": [
+    {
+     "name": "Andreas Donath"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645ab9efc",
+   "_first_seen": "2026-12-18T06:59:32+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645949ed5": {
+   "title": "Anzeige: Ein eigenes KI-Labor für IT und Cybersecurity aufbauen",
+   "url": "https://www.golem.de/news/anzeige-ein-eigenes-ki-labor-fuer-it-und-cybersecurity-aufbauen-2612-216409.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216409-614193-614191_rc.jpg\" width=\"416\" height=\"234\" alt=\"216409-614193-614191_rc.jpg\">Ein lokales KI-Labor ermöglicht die Analyse von Logdateien und Skripten auf eigener Hardware. Ein Workshop zeigt den Aufbau mit Ollama und Open WebUI. (<a href=\"https://www.golem.de/specials/golemakademie/\">Golem Karrierewelt</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216409&amp;page=1&amp;ts=1797574502\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-18T06:22:06+00:00",
+   "authors": [
+    {
+     "name": "Golem Karrierewelt"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645949ed5",
+   "_first_seen": "2026-12-18T06:59:32+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645949ecc": {
+   "title": "Gemeinsamer Bundesausschuss: Teilkrankschreibung soll ab 2028 kommen",
+   "url": "https://www.golem.de/news/gemeinsamer-bundesausschuss-teilkrankschreibung-soll-ab-2028-kommen-2612-216525.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216525-614780-614764_rc.jpg\" width=\"416\" height=\"234\" alt=\"216525-614780-614764_rc.jpg\">Wer länger krank ist, soll ab Juli 2028 freiwillig 25, 50 oder 75 Prozent der bisherigen Arbeitszeit arbeiten können. (<a href=\"https://www.golem.de/specials/it-jobs/\">Arbeit</a>, <a href=\"https://www.golem.de/specials/politik-recht/\">Politik</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216525&amp;page=1&amp;ts=1797574441\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-18T06:22:06+00:00",
+   "authors": [
+    {
+     "name": "Andreas Donath"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645949ecc",
+   "_first_seen": "2026-12-18T06:59:32+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764595faaf": {
+   "title": "Das passiert mit allen Informationen, die man Muse, dots und ChatGPT gibt",
+   "url": "https://www.heise.de/news/Das-passiert-mit-allen-Informationen-die-man-Muse-dots-und-ChatGPT-gibt-11556128.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Das-passiert-mit-allen-Informationen-die-man-Muse-dots-und-ChatGPT-gibt-11556128.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/3/0/3/shutterstock_2735914303-b4de5a047707c603.jpeg\" alt=\"Hände tippen auf einer Tastatur, darüber leuchtet eine KI-Gehirngrafik mit Datenverbindungen.\"></a></p><p>Die Datenschutzrichtlinien von Muse, dots und ChatGPT haben es in sich. Was jeder über sie wissen sollte – wir haben es zusammengetragen.</p>",
+   "date_published": "2026-12-18T06:09:44+00:00",
+   "authors": [
+    {
+     "name": "Carolin Riethmüller"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764595faaf",
+   "_first_seen": "2026-12-18T06:59:32+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764595faa5": {
+   "title": "Erstmals in den USA: New York zwingt Amazon zu Regeln für Paketboten",
+   "url": "https://www.heise.de/news/Erstmals-in-den-USA-New-York-zwingt-Amazon-zu-Regeln-fuer-Paketboten-11565408.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Erstmals-in-den-USA-New-York-zwingt-Amazon-zu-Regeln-fuer-Paketboten-11565408.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/9/9/0/shutterstock_1742839835-bcf5d5e365d36f3b.jpeg\" alt=\"Ein Stapel Amazon-Pakete.\"></a></p><p>Amazon macht Subunternehmen strikte Vorgaben, übernimmt aber keine Verantwortung. Das soll ein neues Gesetz in New York City bald ändern.</p>",
+   "date_published": "2026-12-18T06:09:44+00:00",
+   "authors": [
+    {
+     "name": "Martin Holland"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764595faa5",
+   "_first_seen": "2026-12-18T06:59:32+00:00"
   }
  }
 }
