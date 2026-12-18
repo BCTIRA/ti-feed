@@ -1,27 +1,12 @@
 {
- "updated": "2026-12-18T17:26:43+00:00",
+ "updated": "2026-12-18T17:58:26+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-18T10:25:32+00:00",
-  "newest": "2026-12-18T17:20:29+00:00",
-  "new_items": 4
+  "oldest": "2026-12-18T10:40:34+00:00",
+  "newest": "2026-12-18T17:51:01+00:00",
+  "new_items": 3
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7640bf8563": {
-   "title": "Rom: MrBeast sorgt mit »Beast Games«-Dreh im Kolosseum für Ärger",
-   "url": "https://www.spiegel.de/netzwelt/web/rom-mrbeast-sorgt-mit-beast-games-dreh-im-kolosseum-fuer-aerger-a-35ce6cb2-1695-4e0f-8620-0503a0220b79#ref=rss",
-   "content_html": "Für den Internetstar ist das römische Kolosseum eine grandiose Kulisse für seine Show. Für italienische Politiker hingegen kommt der Dreh einer Beschmutzung des Kulturdenkmals gleich.",
-   "date_published": "2026-12-13T17:35:31+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://cdn.prod.www.spiegel.de/images/3e22651c-25f2-4914-870d-615de31d41c0_w520_r2.08_fpx66.93_fpy45.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7640bf8563",
-   "_first_seen": "2026-12-13T18:00:25+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7640b54f00": {
    "title": "ChatGPT, Claude und Co.: Bin ich ein schlechter Mensch, weil ich KI-Chatbots nutze?",
    "url": "https://www.spiegel.de/netzwelt/web/chatgpt-claude-und-co-bin-ich-ein-schlechter-mensch-weil-ich-ki-chatbots-nutze-a-6074644f-a8fb-4416-9110-a794b090f2c7#ref=rss",
@@ -13659,6 +13644,49 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7645f8dfd5",
    "_first_seen": "2026-12-18T17:26:43+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645f2225d": {
+   "title": "Anzeige: Mit Vibe Coding und ChatGPT eigene Anwendungen entwickeln",
+   "url": "https://www.golem.de/news/anzeige-mit-vibe-coding-und-chatgpt-eigene-anwendungen-entwickeln-2612-216419.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216419-614235-614233_rc.jpg\" width=\"416\" height=\"234\" alt=\"216419-614235-614233_rc.jpg\">Mit Vibe Coding lassen sich Anwendungen in natürlicher Sprache entwickeln. Ein Online-Workshop zeigt, wie mit ChatGPT eine eigene App für den Arbeitsalltag entsteht. (<a href=\"https://www.golem.de/specials/golemakademie/\">Golem Karrierewelt</a>, <a href=\"https://www.golem.de/specials/programmiersprache/\">Programmiersprachen</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216419&amp;page=1&amp;ts=1797615902\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-18T17:51:01+00:00",
+   "authors": [
+    {
+     "name": "Golem Karrierewelt"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645f2225d",
+   "_first_seen": "2026-12-18T17:58:26+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645fc72b9": {
+   "title": "EFF asks Google to make AI Overviews optional for everyone, not just kids",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/18/eff-asks-google-to-make-ai-overviews-optional-for-everyone-not-just-kids/5317788",
+   "content_html": "The Electronic Frontier Foundation (EFF) wants everyone to be able to get a version of Google search without generative AI features, much like the one the tech giant has agreed to make available to schools and families under a proposed FTC settlement. In a Thursday blog post, the EFF’s open access director Rory Mir and staff technologist Lena Cohen focused mostly on AI Overviews, the dreaded, often frustrating Google-generated summaries that appear atop many search results pages. Forcing the rest of Google’s search users to deal with AI Overviews without a dedicated off switch amounts to “clumsy self-preferencing,” the pair argue. Now that the FTC has accused Google of acting deceptively and unfairly by adding Gemini chatbot features to search for children without giving parents or schools the ability to disable them, it’s time to consider whether the same applies to adult users, too. The EFF wants Google to let users disable AI Overviews without logging in or installing additional software. It also wants users to have granular control over AI features and developers to be able to automate those preferences on their behalf. “Before Google insults its own engineers by arguing any of these are not feasible, we’d like to point out that user-respecting alternatives like DuckDuckGo and Brave search already do this, and our extension shows that it is possible for Google right now,” the pair charged. The extension they refer to is Just the Links, which blocks AI search summaries on both Google and Bing. El Reg’s US editor Avram Piltch has also developed a similar Chrome add-on called Bye Bye, Google AI that blocks Google AI Overviews, sponsored links, and more. Whether Google will be willing to listen to the EFF’s suggestions on extending AI tool toggles to the general public is another matter entirely. We reached out to the company to ask, but didn’t hear back. “Our ask is for it to just take the win and make these changes available to everyone,” Mir told The Register in an email. “Reports suggest AI Overviews are hurting Google's own advertising revenue, so walking back these changes with a user setting could recover some losses while tempering the growing backlash to AI Overview.” In other words, Google could have a financial incentive to offer an off switch, provided it decides that’s worth admitting some people think AI Overviews suck. At the end of the day, Mir told us that the only truly effective way to deal with Google and other tech giants shoving AI tools down people’s throats whether they like them or not is to rein in the big players. “The best way to handle Google's influence over search is with effective antitrust enforcement,” Mir said. “In a more fair and competitive environment, Google's decisions would have less weight since users could more easily get the same results from a competitor—some of which have these AI controls already, or lack AI features entirely.” ®",
+   "date_published": "2026-12-18T17:33:35+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=258252&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645fc72b9",
+   "_first_seen": "2026-12-18T17:58:26+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645fc72b1": {
+   "title": "Anthropic offers scientists $100 million to find out whether its AI is talking nonsense",
+   "url": "https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779",
+   "content_html": "Anthropic is offering scientists up to $100 million to find out whether its AI has made hundreds of scientific discoveries or simply come up with some rather convincing nonsense. The AI biz this week unveiled Claude Conjectures, a collection of several hundred proposed biological discoveries that it wants researchers to investigate in the lab. Among the questions Claude has thrown up are whether sharks owe their famously keen sense of smell to a previously overlooked family of receptors, and whether hummingbirds get by without a type of immune cell found in other land vertebrates. The conjectures are the product of two months of work involving thousands of AI agents and Anthropic's molecular biologists. The agents combed through publicly available genetic and protein data, generating tens of thousands of potential discoveries. Anthropic had its bots scrutinize one another's findings before passing the more promising ideas to its human researchers. The company isn't claiming that everything that made the cut is either correct or original. \"Some will undoubtedly prove false; others may already be known to scientists,\" Anthropic acknowledged. Academics and researchers at nonprofit institutions can apply for an initial $120,000 grant, with up to $20,000 covering indirect costs. They'll also receive $100,000 worth of Claude credits – a handy way for Anthropic to get its wares into more research labs. There's a catch, though: applicants must already have access to Claude through one of the company's eligible paid plans. Anthropic says scientists will be free to conduct their experiments as they see fit and will retain ownership of their findings. It also wants researchers to make their results public within six months, even if they find that Claude was barking up the wrong tree. The company has started testing some of the conjectures in its own lab and claims to have found preliminary evidence supporting four of them. Biology is the latest scientific discipline in which Anthropic is hoping to demonstrate that its models can do more than regurgitate their training data. Last month, an Anthropic researcher claimed to have used Claude to prove the Riemann Hypothesis, a mathematical problem that has eluded researchers for more than 150 years. As The Register noted, the resulting proof ran to the equivalent of 250,000 pages and was anything but easy for humans to digest. Whether Claude's foray into biology yields anything quite so monumental is unanswered. At least there'll be some money for scientists to tell it when it's wrong.®",
+   "date_published": "2026-12-18T17:33:35+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5317783&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645fc72b1",
+   "_first_seen": "2026-12-18T17:58:26+00:00"
   }
  }
 }
