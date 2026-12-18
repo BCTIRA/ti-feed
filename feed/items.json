@@ -1,25 +1,12 @@
 {
- "updated": "2026-12-18T10:15:46+00:00",
+ "updated": "2026-12-18T10:57:47+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-17T17:36:28+00:00",
-  "newest": "2026-12-18T10:08:52+00:00",
-  "new_items": 8
+  "oldest": "2026-12-17T19:24:16+00:00",
+  "newest": "2026-12-18T10:50:41+00:00",
+  "new_items": 12
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e764085865a": {
-   "title": "Zahlungsdienstleister gehackt: Ryanair-Datenpanne betrifft 500.000 Kunden",
-   "url": "https://www.golem.de/news/zahlungsdienstleister-gehackt-ryanair-datenpanne-betrifft-500-000-kunden-2612-216320.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216320-613786-613784_rc.jpg\" width=\"416\" height=\"234\" alt=\"216320-613786-613784_rc.jpg\">Beim Zahlungsdienstleister von Ryanair wurden Namen, Adressen und Buchungsnummern von rund 500.000 Menschen gestohlen. (<a href=\"https://www.golem.de/specials/datenleck/\">Datenleck</a>, <a href=\"https://www.golem.de/specials/datenschutz/\">Datenschutz</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216320&amp;page=1&amp;ts=1797157561\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-13T10:30:03+00:00",
-   "authors": [
-    {
-     "name": "Andreas Donath"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764085865a",
-   "_first_seen": "2026-12-13T10:54:43+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e76409ebb48": {
    "title": "Huawei-VP: China plant für 2027 KI-Modelle mit zehn Billionen Parametern",
    "url": "https://www.golem.de/news/huawei-vp-china-plant-fuer-2027-ki-modelle-mit-zehn-billionen-parametern-2612-216323.html",
@@ -12474,6 +12461,166 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7645bf1f5b",
    "_first_seen": "2026-12-18T10:15:46+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645b4bfba": {
+   "title": "Superkondensatoren speichern mehr Energie mithilfe von Babassu-Nussschalen",
+   "url": "https://www.heise.de/news/Superkondensatoren-speichern-mehr-Energie-mithilfe-von-Babassu-Nussschalen-11565732.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Superkondensatoren-speichern-mehr-Energie-mithilfe-von-Babassu-Nussschalen-11565732.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/1/5/3/Babassu-Schalen-7000188435d9dd66.jpeg\" alt=\"Schalen von Babassu-Nüssen.\"></a></p><p>Die Steigerung der Energiedichte von Superkondensatoren ist eine Herausforderung. Ein Abfallprodukt von Babassu-Nüssen könnte das ändern.</p>",
+   "date_published": "2026-12-18T10:50:41+00:00",
+   "authors": [
+    {
+     "name": "Oliver Bünte"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645b4bfba",
+   "_first_seen": "2026-12-18T10:57:47+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645b4bfaf": {
+   "title": "Apps Lab: Neues Tool vereinfacht Nutzung von Linux-Apps auf Googlebooks",
+   "url": "https://www.heise.de/news/Apps-Lab-Neues-Tool-vereinfacht-Nutzung-von-Linux-Apps-auf-Googlebooks-11565801.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Apps-Lab-Neues-Tool-vereinfacht-Nutzung-von-Linux-Apps-auf-Googlebooks-11565801.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/1/8/8/goolgebook-introducing-apps-lab-run-linux-apps-alongside-android-apps-9c74d89162d658ee.jpeg\" alt=\"Ein Screenshot eines Bildbearbeitungsprogramms mit geöffnetem Kontextmenü und einer Androidfigur.\"></a></p><p>Mit Apps Lab erhalten Googlebooks besseren Support für Linux-Anwendungen. Diese sollen sich dann mehr wie native Anwendungen anfühlen, sagt Google.</p>",
+   "date_published": "2026-12-18T10:50:41+00:00",
+   "authors": [
+    {
+     "name": "Andreas Floemer"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645b4bfaf",
+   "_first_seen": "2026-12-18T10:57:47+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645b5182c": {
+   "title": "Vertrauliche Beweismittel und KI: Gericht untersagt Codex-Zugriff auf Airbnb-Akten",
+   "url": "https://www.golem.de/news/vertrauliche-beweismittel-und-ki-gericht-untersagt-codex-zugriff-auf-airbnb-akten-2612-216544.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216544-614867-614865_rc.jpg\" width=\"416\" height=\"234\" alt=\"216544-614867-614865_rc.jpg\">Auch wer einem KI-Agenten lediglich Zugriff auf einen lokalen Ordner gewährt, kann damit gegen Geheimhaltungsvorschriften verstoßen. (<a href=\"https://www.golem.de/specials/ki/\">KI</a>, <a href=\"https://www.golem.de/specials/datenschutz/\">Datenschutz</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216544&amp;page=1&amp;ts=1797590762\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-18T10:48:07+00:00",
+   "authors": [
+    {
+     "name": "Mike Faust"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645b5182c",
+   "_first_seen": "2026-12-18T10:57:47+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645b61346": {
+   "title": "Model-Schau: Neue Modelle, Architekturen und Ideen",
+   "url": "https://www.heise.de/hintergrund/Model-Schau-Neue-Modelle-Architekturen-und-Ideen-11565444.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Model-Schau-Neue-Modelle-Architekturen-und-Ideen-11565444.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/0/0/8/llm-ed4e3d53ffefeab5.png\" alt=\"Chatbot und Menschen\"></a></p><p>Auch kurz vor Weihnachten steht die LLM-Welt ganz und gar nicht still. Neben neuen Modellen gibt es neue Architekturen und Ideen, auch aus Deutschland.</p>",
+   "date_published": "2026-12-18T10:40:34+00:00",
+   "authors": [
+    {
+     "name": "Dr. Christian Winkler"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645b61346",
+   "_first_seen": "2026-12-18T10:57:47+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645b61342": {
+   "title": "Spritpreisdeckel kommt: Bundesrat stimmt zu",
+   "url": "https://www.heise.de/news/Spritpreisdeckel-passiert-Bundesrat-11565756.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Spritpreisdeckel-passiert-Bundesrat-11565756.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/1/6/5/Aral_Zapfpistole-bb14843ad84276ac.jpeg\" alt=\"Mehrere Zapfpistolen hängen an einer Zapfsäule bei Nacht\"></a></p><p>Die Bundesregierung macht den Ländern beim Spritpreisdeckel noch Zugeständnisse. Dadurch wird ein Vermittlungsverfahren verhindert.</p>",
+   "date_published": "2026-12-18T10:40:34+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645b61342",
+   "_first_seen": "2026-12-18T10:57:47+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645b61340": {
+   "title": "Vollausbaurecht kommt: Was die TKG-Änderung für Mieter und Netzbetreiber bringt",
+   "url": "https://www.heise.de/meinung/Glasfaserausbau-Ein-Gesetz-das-helfen-koennte-11565853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/meinung/Glasfaserausbau-Ein-Gesetz-das-helfen-koennte-11565853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/6/9/6/shutterstock_1039172032_overlay_kommentar-7a51c709b9bc1786.jpeg\" alt=\"Hände arbeiten an Glasfaserkabeln in einer Spleißkassette\"></a></p><p>Der Bundestag hat die TKG-Novelle beschlossen, der Glasfaserausbau könnte nun schneller werden. Richtig so, meint Falk Steiner – doch die Gretchenfrage bleibt.</p>",
+   "date_published": "2026-12-18T10:40:34+00:00",
+   "authors": [
+    {
+     "name": "Falk Steiner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645b61340",
+   "_first_seen": "2026-12-18T10:57:47+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645b6629f": {
+   "title": "Hiroki Totoki: Sony hat es mit der Playstation 6 nicht eilig",
+   "url": "https://www.golem.de/news/hiroki-totoki-sony-hat-es-mit-der-playstation-6-nicht-eilig-2612-216543.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216543-614857-614855_rc.jpg\" width=\"416\" height=\"234\" alt=\"216543-614857-614855_rc.jpg\">Mehr als 100 Millionen verkaufte PS5 trotz Preiserhöhungen: Sony-Chef Hiroki Totoki sieht keinen Grund, den Generationswechsel zu forcieren. (<a href=\"https://www.golem.de/specials/playstation-6/\">Playstation 6</a>, <a href=\"https://www.golem.de/specials/sony/\">Sony</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216543&amp;page=1&amp;ts=1797589681\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-18T10:38:09+00:00",
+   "authors": [
+    {
+     "name": "Peter Steinlechner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645b6629f",
+   "_first_seen": "2026-12-18T10:57:47+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645b7677e": {
+   "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+   "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/18/Deloitte.jpg\" alt=\"Deloitte.jpg\"></p>Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
+   "date_published": "2026-12-18T10:30:21+00:00",
+   "authors": [
+    {
+     "name": "Sergiu Gatlan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645b7677e",
+   "_first_seen": "2026-12-18T10:57:47+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645b009d8": {
+   "title": "Google: Wer mehr als drei Ergebnisseiten sehen will, braucht jetzt einen Account",
+   "url": "https://www.spiegel.de/netzwelt/web/google-wer-mehr-als-drei-ergebnisseiten-sehen-will-braucht-jetzt-einen-account-a-232f5b9b-56a5-45c1-a645-c565ead9efa5#ref=rss",
+   "content_html": "Viele Leute meinen, früher war das Internet besser. Google liefert ihnen nun einen weiteren Beleg: Ohne Log-in zeigt die Desktopvariante seiner Suchmaschine nur noch wenige Ergebnisse.",
+   "date_published": "2026-12-18T10:25:32+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/png",
+     "url": "https://cdn.prod.www.spiegel.de/images/b494bd67-86ad-4868-96da-6644f272a355_w520_r2.08_fpx46.67_fpy52.95.png"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645b009d8",
+   "_first_seen": "2026-12-18T10:57:47+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645b0b436": {
+   "title": "When changing a Windows network setting could set your laptop on fire",
+   "url": "https://www.theregister.com/offbeat/2026/12/18/when-changing-a-windows-network-setting-could-set-your-laptop-on-fire/5317284",
+   "content_html": "Windows was hot stuff in the late '90s. So hot, in fact, that under certain conditions, changing a network card's settings could make the laptop catch fire. Veteran engineer Raymond Chen recounted the tale of a developer whose debugging budget included ten potentially disposable laptops. The incident occurred in the late 1990s and required a specific laptop model and a specific PCMCIA card. Changing the card's settings while it was transmitting or receiving data could fry a chip on the laptop's motherboard. As Chen recalled a developer saying when questioned why ten laptops and PCMCIA cards were required: \"It bursts into flame.\" The developer explained: \"A non-socketed chip on the motherboard burns out, and there's smoke, and then the machine is dead, and I can't test the fix. So I need, um, like ten of them to ensure that I can code up the right fix.\" PCMCIA stood for Personal Computer Memory Card International Association – a bit of a mouthful, hence the simpler \"PC Card\" name. The removable cards added storage, networking, and other capabilities to laptops, before eventually giving way to ExpressCard and USB peripherals. Hence the need to resolve a real-world example of Halt and Catch Fire. We can imagine the pressure the poor developer was under. There were nine chances to investigate the problem. On the tenth go, it had to work. Oh, and the laptop itself was held together by more than a dozen screws, all of which had to be securely in place before it would switch on. Chen recalled: \"You could hear swearing from the developer's office when it was time to unscrew all of the screws in order to access the motherboard. \"And then more swearing when it was time to put the screws back in. \"And still more swearing when it turns out that some screws were overlooked.\" It's enough to bring a tear to the iFixit team's eye. \"Fortunately,\" wrote Chen, \"the developer came through and was able to come up with a fix and validate it before literally 'burning through' the last laptop. Disaster averted. Fire averted.\" To which we'd add \"opportunity missed.\" A Windows setting that would release magical smoke seems like an excellent way to ward off unwanted attention to one's hardware. Then again, considering the state of malware these days and the nefarious activities of miscreants, perhaps an option that would set fire to a computer isn't such a fun idea after all. Think of the refrigerators. ®",
+   "date_published": "2026-12-18T10:20:25+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5317296&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645b0b436",
+   "_first_seen": "2026-12-18T10:57:47+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645b0cae3": {
+   "title": "Spritpreisdeckel passiert Bundesrat",
+   "url": "https://www.heise.de/news/Spritpreisdeckel-passiert-Bundesrat-11565756.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Spritpreisdeckel-passiert-Bundesrat-11565756.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/1/6/5/Aral_Zapfpistole-bb14843ad84276ac.jpeg\" alt=\"Mehrere Zapfpistolen hängen an einer Zapfsäule bei Nacht\"></a></p><p>Die Bundesregierung macht den Ländern beim Spritpreisdeckel noch Zugeständnisse. Dadurch wird ein Vermittlungsverfahren verhindert.</p>",
+   "date_published": "2026-12-18T10:19:48+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645b0cae3",
+   "_first_seen": "2026-12-18T10:57:47+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645b0da3a": {
+   "title": "Offshore-Windpark: Schwimmende Windräder könnten Mittelmeer erschließen",
+   "url": "https://www.golem.de/news/offshore-windpark-schwimmende-windraeder-koennten-mittelmeer-erschliessen-2612-216542.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216542-614853-614851_rc.jpg\" width=\"416\" height=\"234\" alt=\"216542-614853-614851_rc.jpg\">Anfang 2027 soll das Pilotprojekt mit schwimmenden Windrädern starten, finanziert auch von der EU. Das Potenzial wäre groß. (<a href=\"https://www.golem.de/specials/windkraft/\">Windkraft</a>, <a href=\"https://www.golem.de/specials/start-up/\">Start-up</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216542&amp;page=1&amp;ts=1797588841\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-18T10:19:19+00:00",
+   "authors": [
+    {
+     "name": "Mario Petzold"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645b0da3a",
+   "_first_seen": "2026-12-18T10:57:47+00:00"
   }
  }
 }
