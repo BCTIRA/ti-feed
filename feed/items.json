@@ -1,25 +1,12 @@
 {
- "updated": "2026-12-18T01:43:55+00:00",
+ "updated": "2026-12-18T04:38:18+00:00",
  "last_snapshot": {
   "item_count": 100,
   "oldest": "2026-12-17T14:14:30+00:00",
-  "newest": "2026-12-18T01:08:36+00:00",
-  "new_items": 5
+  "newest": "2026-12-18T04:23:56+00:00",
+  "new_items": 2
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e76406515eb": {
-   "title": "EVE Online data breach exposes players’ real-world identities",
-   "url": "https://databreaches.net/2026/12/12/eve-online-data-breach-exposes-players-real-world-identities/",
-   "content_html": "Lawrence Abrams reports: Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. […] The exposed information includes players’ email addresses, account usernames, character names, full names, and dates of birth. While passwords and payment...",
-   "date_published": "2026-12-13T02:41:29+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76406515eb",
-   "_first_seen": "2026-12-13T02:43:45+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e76407548d7": {
    "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
    "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
@@ -11835,6 +11822,39 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7645897e71",
    "_first_seen": "2026-12-18T01:43:55+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76459ffa71": {
+   "title": "Risky Bulletin: Your fancy keyboard may get you pwned",
+   "url": "https://risky.biz/RBNEWS648/",
+   "content_html": "<p>Your fancy keyboard might get you hacked, a Dutch STI testing service goes offline after a hack, Google releases its Gemini Titanium cyber model, and Candiru vibe-codes a WeChat exploit.</p> \n \n                 \n                 \n                <h3>Show notes</h3> \n                \t<ul> \n                  \t \n                    \t<li><a href=\"https://risky.biz/risky-bulletin-your-fancy-keyboard-may-get-you-pwned/\">Risky Bulletin: Your fancy keyboard may get you pwned</a></li> \n\t\t\t\t\t\t\t\t\t\t \n                 \t</ul>",
+   "date_published": "2026-12-18T04:23:56+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "audio/mpeg",
+     "url": "https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RBNEWS648.mp3"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Risky Business Media"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76459ffa71",
+   "_first_seen": "2026-12-18T04:38:18+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645993397": {
+   "title": "Auch Nvidia-Vorstand und US-Wächter für Tech-Exporte sollen im US-Senat aussagen",
+   "url": "https://www.heise.de/news/Auch-Nvidia-Vorstand-und-US-Waechter-fuer-Tech-Exporte-sollen-im-US-Senat-aussagen-11565376.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Auch-Nvidia-Vorstand-und-US-Waechter-fuer-Tech-Exporte-sollen-im-US-Senat-aussagen-11565376.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/9/7/4/shutterstock_2815368747-7fcb878bba4f4691.jpeg\" alt=\"Nvidia-Logo auf einem Schild vor einem Bürogebäude, im Hintergrund eine US-amerikanische Flagge.\"></a></p><p>Nach den Nvidia-Affären laden US-Senatoren auch den Konzernvorstand und den für Exportkontrollen zuständigen Staatssekretär zu öffentlichen Befragungen ein.</p>",
+   "date_published": "2026-12-18T04:09:18+00:00",
+   "authors": [
+    {
+     "name": "Frank Schräer"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645993397",
+   "_first_seen": "2026-12-18T04:38:18+00:00"
   }
  }
 }
