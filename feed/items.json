@@ -1,32 +1,12 @@
 {
- "updated": "2026-12-18T06:59:32+00:00",
+ "updated": "2026-12-18T07:58:32+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-17T15:05:25+00:00",
-  "newest": "2026-12-18T06:59:18+00:00",
-  "new_items": 12
+  "oldest": "2026-12-17T15:18:36+00:00",
+  "newest": "2026-12-18T07:58:27+00:00",
+  "new_items": 9
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e76407548d7": {
-   "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-   "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
-   "content_html": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target  Tibetan organizations with an aim to deliver the Sliver implant. \n \nThe targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps with clusters known as Bronze Highland,",
-   "date_published": "2026-12-13T07:00:09+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiPC6u4vOwsk9BhT2hvoh4709QHIc6_3io-JyRkAC2jgL2SgbXHGyzpOmmYV9e674P6GvMgKS5hY5bG3_j0TQkniuNxtSRUXvAMao0lLf_cYgRsVPU2Es62YgvqTdPO-F03UBXqmROOOHXo1XstJC5rznpR4U2B3Yg6gBGUWnJGakuu_8ExGgSOJczbMMdJ/s1600/chinese-nepal.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76407548d7",
-   "_first_seen": "2026-12-13T07:00:38+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e76408c1189": {
    "title": "heise-Angebot: iX-Workshop: Linux-Server härten mit Verschlüsselung und Zugriffskontrolle",
    "url": "https://www.heise.de/news/iX-Workshop-Linux-Server-haerten-mit-Verschluesselung-und-Zugriffskontrolle-11546865.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -12128,6 +12108,123 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764595faa5",
    "_first_seen": "2026-12-18T06:59:32+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645a23a4f": {
+   "title": "Angriffe auf Barracuda ESG, Drupal, PingAM und SonicWall",
+   "url": "https://www.heise.de/news/Angriffe-auf-Barracuda-ESG-Drupal-PingAM-und-SonicWall-11565434.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Angriffe-auf-Barracuda-ESG-Drupal-PingAM-und-SonicWall-11565434.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/0/0/3/shutterstock_680078968-630ceadbe35732f6.jpeg\" alt=\"Ein Bildschirm mit Programmcode und einer grafischen Anzeige mit der Aufschrift Attack Successful\"></a></p><p>Sicherheitslücken in Barracuda ESG, Drupal, PingAM und SonicWall stehen derzeit im Fokus von Angreifern im Netz. Updates helfen.</p>",
+   "date_published": "2026-12-18T07:58:27+00:00",
+   "authors": [
+    {
+     "name": "Dirk Knop"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645a23a4f",
+   "_first_seen": "2026-12-18T07:58:32+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645a23a42": {
+   "title": "„Grüne Hölle“: BYDs elektrischer Denza Z schubst Porsche vom Nürburgring-Thron",
+   "url": "https://www.heise.de/news/BYD-Elektro-Sportwagen-Denza-Z-knackt-Elektroauto-Rekord-auf-der-Nordschleife-11565464.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/BYD-Elektro-Sportwagen-Denza-Z-knackt-Elektroauto-Rekord-auf-der-Nordschleife-11565464.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/0/1/8/DENZA_Z_14-e9b14d84ef5bd7c4.jpeg\" alt=\"Denza Z Racing auf einer Rennstrecke.\"></a></p><p>Der chinesische Autokonzern BYD hat mit einem Denza Z Racing einen Rundenrekord für Elektro-Serienfahrzeuge auf der Nordschleife des Nürburgrings aufgestellt.</p>",
+   "date_published": "2026-12-18T07:58:27+00:00",
+   "authors": [
+    {
+     "name": "Oliver Bünte"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645a23a42",
+   "_first_seen": "2026-12-18T07:58:32+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645a34637": {
+   "title": "Filialabholung: Bei Media Markt bestellt - und plötzlich unter Zeitdruck",
+   "url": "https://www.golem.de/news/filialabholung-bei-media-markt-bestellt-und-ploetzlich-unter-zeitdruck-2612-216503.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216503-614642-614640_rc.jpg\" width=\"416\" height=\"234\" alt=\"216503-614642-614640_rc.jpg\">Media Markt macht widersprüchliche Angaben zur Abholfrist. Gerade über Weihnachten kann aber ein Tag entscheidend sein. Ein Erfahrungsbericht von Ingo Pakalski (<a href=\"https://www.golem.de/specials/media-markt/\">Media Markt</a>, <a href=\"https://www.golem.de/specials/wirtschaft/\">Wirtschaft</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216503&amp;page=1&amp;ts=1797579602\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-18T07:48:36+00:00",
+   "authors": [
+    {
+     "name": "Ingo Pakalski"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645a34637",
+   "_first_seen": "2026-12-18T07:58:32+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645ac3221": {
+   "title": "„GTA 6“ ist der umsatzstärkste Spiele-Launch der US-Geschichte",
+   "url": "https://www.heise.de/news/GTA-6-ist-der-umsatzstaerkste-Spiele-Launch-der-US-Geschichte-11565440.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/GTA-6-ist-der-umsatzstaerkste-Spiele-Launch-der-US-Geschichte-11565440.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/0/0/6/Image-147d987894fe2cf8.jpeg\" alt=\"Menschen gehen durch einen mit Werbung für ein Videospiel gestalteten U-Bahntunnel\"></a></p><p>„GTA 6“ hat in den USA den umsatzstärksten Spiele-Launch aller Zeiten hingelegt. Der US-Spielemarkt erlebte dadurch einen Rekord-November.</p>",
+   "date_published": "2026-12-18T07:39:58+00:00",
+   "authors": [
+    {
+     "name": "Daniel Herbig"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645ac3221",
+   "_first_seen": "2026-12-18T07:58:32+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645ac3dd2": {
+   "title": "Nach Update-Panne: Microsoft rät zur Neuinstallation von Windows 11",
+   "url": "https://www.golem.de/news/nach-update-panne-microsoft-raet-zur-neuinstallation-von-windows-11-2612-216532.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216532-614808-614806_rc.jpg\" width=\"416\" height=\"234\" alt=\"216532-614808-614806_rc.jpg\">Das Dezember-Update für Windows 11 bricht häufig mit dem Fehlercode 0x800f081f ab. Microsoft verteilt nun einen Fix. Der hilft aber nicht immer. (<a href=\"https://www.golem.de/specials/windows-11/\">Windows 11</a>, <a href=\"https://www.golem.de/specials/microsoft/\">Microsoft</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216532&amp;page=1&amp;ts=1797579301\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-18T07:39:30+00:00",
+   "authors": [
+    {
+     "name": "Marc Stöckel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645ac3dd2",
+   "_first_seen": "2026-12-18T07:58:32+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645ad3b5d": {
+   "title": "Für Blackberry- und Palm-Fans: Clicks Communicator mit echter Tastatur kommt später und kostet mehr",
+   "url": "https://www.golem.de/news/fuer-blackberry-und-palm-fans-clicks-communicator-mit-echter-tastatur-kommt-spaeter-und-kostet-mehr-2612-216528.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216528-614796-614794_rc.jpg\" width=\"416\" height=\"234\" alt=\"216528-614796-614794_rc.jpg\">Wer das Smartphone mit Blackberry- und Palm-Genen jetzt bestellt, muss bis zum zweiten Quartal warten, bis es ausgeliefert wird. (<a href=\"https://www.golem.de/specials/smartphone/\">Smartphone</a>, <a href=\"https://www.golem.de/specials/android/\">Android</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216528&amp;page=1&amp;ts=1797578882\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-18T07:30:22+00:00",
+   "authors": [
+    {
+     "name": "Ingo Pakalski"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645ad3b5d",
+   "_first_seen": "2026-12-18T07:58:32+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645ad3b50": {
+   "title": "KI-Training: BGH lässt EuGH über Fotos in KI-Datensätzen entscheiden",
+   "url": "https://www.golem.de/news/ki-training-bgh-laesst-eugh-ueber-fotos-in-ki-datensaetzen-entscheiden-2612-216531.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216531-614804-614802_rc.jpg\" width=\"416\" height=\"234\" alt=\"216531-614804-614802_rc.jpg\">Ein Fotograf wehrt sich gegen die Nutzung seines Bildes für KI-Trainingsdaten. Der BGH gibt die Grundsatzfragen an den EuGH ab. (<a href=\"https://www.golem.de/specials/urheberrecht/\">Urheberrecht</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216531&amp;page=1&amp;ts=1797578401\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-18T07:30:22+00:00",
+   "authors": [
+    {
+     "name": "Nils Matthiesen"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645ad3b50",
+   "_first_seen": "2026-12-18T07:58:32+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645ae6116": {
+   "title": "heise-Angebot: Open-Weight-Modelle in der Praxis – KI-Anwendungen und Agents lokal betreiben",
+   "url": "https://www.heise.de/news/Open-Weight-Modelle-in-der-Praxis-KI-Anwendungen-und-Agents-lokal-betreiben-11552165.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Open-Weight-Modelle-in-der-Praxis-KI-Anwendungen-und-Agents-lokal-betreiben-11552165.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/2/8/4/openweightmodelle_classroom-banner-ticker-1920x1080px2-eb7bebeeb03f0406.png\" alt=\"\"></a></p><p>In vier Sessions entwickeln Teilnehmende ab dem 8. März einen praxistauglichen Wissensassistenten auf lokaler Hardware – ohne Cloud-Zwang.</p>",
+   "date_published": "2026-12-18T07:19:49+00:00",
+   "authors": [
+    {
+     "name": "Christoph Böttcher"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645ae6116",
+   "_first_seen": "2026-12-18T07:58:32+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645a87cf4": {
+   "title": "Klimaschutz: EU-Staaten vertagen Entscheidung zum Verbrenner-Aus",
+   "url": "https://www.golem.de/news/klimaschutz-eu-staaten-vertagen-entscheidung-zum-verbrenner-aus-2612-216529.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216529-614791-614789_rc.jpg\" width=\"416\" height=\"234\" alt=\"216529-614791-614789_rc.jpg\">Die EU-Staaten sind bei der Zulassung neuer Verbrenner nach 2035 weiter uneins. Offen ist etwa, wie flexibel die CO2-Vorgaben sein sollen. (<a href=\"https://www.golem.de/specials/verbrennerverbot/\">Verbrennerverbot</a>, <a href=\"https://www.golem.de/specials/greenit/\">GreenIT</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216529&amp;page=1&amp;ts=1797577201\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-18T07:01:21+00:00",
+   "authors": [
+    {
+     "name": "Przemyslaw Szymanski"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645a87cf4",
+   "_first_seen": "2026-12-18T07:58:32+00:00"
   }
  }
 }
