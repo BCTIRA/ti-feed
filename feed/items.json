@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-18T14:04:46+00:00",
+ "updated": "2026-12-18T14:50:14+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-18T07:01:21+00:00",
-  "newest": "2026-12-18T14:01:56+00:00",
-  "new_items": 14
+  "oldest": "2026-12-18T08:57:45+00:00",
+  "newest": "2026-12-18T14:45:25+00:00",
+  "new_items": 15
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e7640a2a76a": {
@@ -13210,6 +13210,205 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7645d8f727",
    "_first_seen": "2026-12-18T14:04:46+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645d52f7f": {
+   "title": "Fake Job Interview Led to 1Password Data Breach",
+   "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/11/1password.jpeg\" alt=\"1password.jpeg\"></p><p>A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code.</p> \n<p>The post <a href=\"https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/\">Fake Job Interview Led to 1Password Data Breach</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-18T14:45:25+00:00",
+   "authors": [
+    {
+     "name": "Ionut Arghire"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645d52f7f",
+   "_first_seen": "2026-12-18T14:50:14+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645d6ab78": {
+   "title": "LLMs aus Europa: Die neuen Mistral-Modelle können mit der Konkurrenz mithalten",
+   "url": "https://www.heise.de/news/LLMs-aus-Europa-Die-neuen-Mistral-Modelle-koennen-mit-der-Konkurrenz-mithalten-11565950.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/LLMs-aus-Europa-Die-neuen-Mistral-Modelle-koennen-mit-der-Konkurrenz-mithalten-11565950.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/2/5/6/shutterstock_2430993715-8b876d2b29c6f5ed.jpeg\" alt=\"Mistral-Logo auf einem Smartphone-Bildschirm, im Hintergrund nochmal das Mistral-Logo auf weißem Hintergrund.\"></a></p><p>Mistral hat die Preview seiner neuen NemoChonk-Modelle veröffentlicht, die neben Texten auch Bilder verarbeiten.</p>",
+   "date_published": "2026-12-18T14:34:19+00:00",
+   "authors": [
+    {
+     "name": "Dr. Christian Winkler"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645d6ab78",
+   "_first_seen": "2026-12-18T14:50:14+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645d6ab76": {
+   "title": "Spielsperre durch gebrauchte CPU: So nicht passiert, aber trotzdem möglich",
+   "url": "https://www.heise.de/news/Spielsperre-durch-gebrauchte-CPU-So-nicht-passiert-aber-trotzdem-moeglich-11566193.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Spielsperre-durch-gebrauchte-CPU-So-nicht-passiert-aber-trotzdem-moeglich-11566193.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/3/7/9/DSC05828_3-0c4134c52df90fee.jpeg\" alt=\"Ein AMD Ryzen 7 5800X3D Prozessor liegt auf einem CPU-Kühler.\"></a></p><p>Ein gebrauchter Prozessor eines Cheaters sollte zu einer Spielsperre geführt haben. Dieser konkrete Fall hat sich als Scherz herausgestellt.</p>",
+   "date_published": "2026-12-18T14:34:19+00:00",
+   "authors": [
+    {
+     "name": "Mark Mantel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645d6ab76",
+   "_first_seen": "2026-12-18T14:50:14+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645d6ab74": {
+   "title": "IPFire zeigt, wo es im Netzwerk hakt",
+   "url": "https://www.heise.de/news/Firewall-Distribution-IPFire-bekommt-neues-Netzwerk-Monitoring-11566223.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Firewall-Distribution-IPFire-bekommt-neues-Netzwerk-Monitoring-11566223.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/3/9/4/ipfirelogo-03d0a93a2fd20fce.png\" alt=\"Schriftzug IPFire auf schwarzem Hintergrund\"></a></p><p>Wie stark ist der VPN-Tunnel ausgelastet, warum lahmt das WLAN? Mit Core Update 207 liefert IPFire neue Messwerte für die Fehlersuche.</p>",
+   "date_published": "2026-12-18T14:34:19+00:00",
+   "authors": [
+    {
+     "name": "Moritz Förster"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645d6ab74",
+   "_first_seen": "2026-12-18T14:50:14+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645d6b8ed": {
+   "title": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
+   "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+   "content_html": "1Password is retiring Linux computers from its internal device fleet after a developer's encounter with a bogus recruiter led to the theft of customer data and the password manager's private source code. The Canadian security biz, which disclosed the breach last month, published its root cause analysis and a technical breakdown of the intrusion on Thursday, revealing a series of security shortcomings that allowed the intruder to get as far as its production environment. The trouble began when a 1Password developer was approached on LinkedIn by a bogus recruiter purporting to be hiring for a backend engineering role at a major European fintech firm. On November 14, the developer ran a malicious coding exercise supplied by the recruiter on their personal computer. The company's investigation indicates that the attacker used an existing SSH connection to move from the compromised personal computer to the developer's corporate Linux machine, which lacked the full suite of mandatory security tools. Having pinched the developer's GitHub authentication token, the intruder began downloading private source code repositories on November 17. Two days later, they got their own code running in production. While 1Password required code changes to be reviewed before they could be merged, its release process allowed code to be tagged for deployment without going through those same checks. The attacker was also able to get their hands on repository-level secrets through workflows running on unreviewed branches. The malicious code was live for 24 minutes before 1Password rolled back the affected backend service. That was enough time for the intruder to make off with customer names, email addresses, account metadata, and tokens used in some account recovery and invitation emails. 1Password still hasn't put a figure on the number of customers affected, although it confirmed the stolen records came exclusively from its US environment. Its European and Canadian environments run on separate infrastructure. The company says its investigation found no evidence that encrypted password vaults were accessed or downloaded and that none of the stolen data, including the recovery tokens, is sufficient on its own to access customer accounts. Recovery and provisioning also require a separate confirmation code sent by email, 1Password says. It has increased those codes from six numeric digits to ten alphanumeric characters. Until its corporate Linux machines are retired, 1Password says they must run the full mandatory security tooling stack to access sensitive company resources. Inbound remote connections to corporate devices, previously prohibited by company policy, are now technically blocked. 1Password has also tightened its release controls and restricted access to publishing credentials. The use of bogus job interviews to compromise developers' machines is a well-worn tactic among North Korean hackers, notably those behind the Contagious Interview campaign, although 1Password has not publicly attributed the intrusion. The password manager says its own investigation is complete, but has enlisted CrowdStrike to independently verify its findings and the effectiveness of its remediation efforts. That work is ongoing. ®",
+   "date_published": "2026-12-18T14:33:54+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5265729&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645d6b8ed",
+   "_first_seen": "2026-12-18T14:50:14+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645d7b518": {
+   "title": "FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks",
+   "url": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
+   "content_html": "In an alert published on Thursday evening, the FBI said North Korean hacking group TraderTraitor has used CITA Lab to “lure targets into fraudulent employment interviews and ‘code review tests’ that surreptitiously installed malware on victims' computers” since July.",
+   "date_published": "2026-12-18T14:26:35+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/david_trinks_Vvh_9ooe_EZ_0_unsplash_b2cf67bd03.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645d7b518",
+   "_first_seen": "2026-12-18T14:50:14+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645d7f4c4": {
+   "title": "„Metall auf Metall“: Pelham gibt Sampling-Streit mit Kraftwerk nicht auf",
+   "url": "https://www.heise.de/news/Metall-auf-Metall-Pelham-gibt-Sampling-Streit-mit-Kraftwerk-nicht-auf-11566241.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Metall-auf-Metall-Pelham-gibt-Sampling-Streit-mit-Kraftwerk-nicht-auf-11566241.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/4/0/3/shutterstock_1860209500-0dd3f2ded955661f.jpeg\" alt=\"Ein Richterhammer vor einer Justizstatue\"></a></p><p>Der seit fast 30 Jahren währende Streit um eine Tonfolge aus „Metall auf Metall“ geht in die Verlängerung. An wen sich die Pelham-Seite nun wendet.</p>",
+   "date_published": "2026-12-18T14:24:50+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645d7f4c4",
+   "_first_seen": "2026-12-18T14:50:14+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645d7f4b9": {
+   "title": "KI-Update Deep-Dive: Sprechende KI-Agenten verändern den Kundenservice",
+   "url": "https://www.heise.de/news/KI-Update-Deep-Dive-Sprechende-KI-Agenten-veraendern-den-Kundenservice-11555608.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/KI-Update-Deep-Dive-Sprechende-KI-Agenten-veraendern-den-Kundenservice-11555608.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/0/3/9/KIupdate_Titel_122023-40c6bd56627dea8a.jpeg\" alt=\"KI-Update-Logo\"></a></p><p>Natürlichere Gespräche, schnellere Antworten: Parloa und OpenAI wollen gemeinsam KI im Kundenservice verbessern.  </p>",
+   "date_published": "2026-12-18T14:24:50+00:00",
+   "authors": [
+    {
+     "name": "Isabel Grünewald"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645d7f4b9",
+   "_first_seen": "2026-12-18T14:50:14+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645d7f4b3": {
+   "title": "Firewall-Distribution IPFire bekommt neues Netzwerk-Monitoring",
+   "url": "https://www.heise.de/news/Firewall-Distribution-IPFire-bekommt-neues-Netzwerk-Monitoring-11566223.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Firewall-Distribution-IPFire-bekommt-neues-Netzwerk-Monitoring-11566223.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/3/9/4/ipfirelogo-03d0a93a2fd20fce.png\" alt=\"Schriftzug IPFire auf schwarzem Hintergrund\"></a></p><p>Wie stark ist der VPN-Tunnel ausgelastet, warum lahmt das WLAN? Mit Core Update 207 liefert IPFire neue Messwerte für die Fehlersuche.</p>",
+   "date_published": "2026-12-18T14:24:50+00:00",
+   "authors": [
+    {
+     "name": "Moritz Förster"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645d7f4b3",
+   "_first_seen": "2026-12-18T14:50:14+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645d7f4ae": {
+   "title": "Ist Reverse Engineering wirklich so einfach? | c't 3003",
+   "url": "https://www.heise.de/news/Reverse-Engineering-ist-verrueckt-c-t-3003-11565744.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Reverse-Engineering-ist-verrueckt-c-t-3003-11565744.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/1/5/9/3-4e0147f0adf39f02.jpeg\" alt=\"Ein Redakteur steht neben auf dem Kopf angeordneten App-Icons\"></a></p><p>„Minecraft“ in „Elden Ring“ oder PhotoCraft: KI-gestütztes Reverse Engineering macht es möglich. c't 3003 hat ausprobiert, wie einfach das wirklich ist.</p>",
+   "date_published": "2026-12-18T14:24:50+00:00",
+   "authors": [
+    {
+     "name": "Sahin Erengil"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645d7f4ae",
+   "_first_seen": "2026-12-18T14:50:14+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645d7f4ac": {
+   "title": "heise-Angebot: iX-Workshop: IT-Sicherheit – Systeme härten und Angriffe erkennen",
+   "url": "https://www.heise.de/news/iX-Workshop-IT-Sicherheit-Systeme-haerten-und-Angriffe-erkennen-11548676.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/iX-Workshop-IT-Sicherheit-Systeme-haerten-und-Angriffe-erkennen-11548676.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/5/1/0/Active-Defense-und-Hardening_ticker_1920x1080-179332987f932e20.png\" alt=\"Stilisierter Serverraum, davor ein stilisierter Ritter mit rot leuchtendem Schwert und blau leuchtendem Schutzschild. Oben links ein gelber Kreis mit weißer Schrift: iX-Workshops\"></a></p><p>Üben Sie in einer praxisnahen Laborumgebung, wie Sie Schwachstellen in Ihrer IT-Infrastruktur finden und Ihre Systeme gegen Angriffe effektiv absichern können.</p>",
+   "date_published": "2026-12-18T14:24:50+00:00",
+   "authors": [
+    {
+     "name": "Ilona Krause"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645d7f4ac",
+   "_first_seen": "2026-12-18T14:50:14+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645d1d855": {
+   "title": "US State Department takes some systems offline following ‘potential security incident,’ internal memo shows",
+   "url": "https://databreaches.net/2026/12/18/us-state-department-takes-some-systems-offline-following-potential-security-incident-internal-memo-shows/",
+   "content_html": "Raphael Satter and Humeyra Pamuk report: The US State Department has taken some of its systems offline following a “potential security incident,” according to an internal memo seen by Reuters on Thursday. The State Department’s Cyber ‌Incident Response Team was investigating, the memo said, adding that the affected systems would remain deactivated “while investigation and...",
+   "date_published": "2026-12-18T14:10:53+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645d1d855",
+   "_first_seen": "2026-12-18T14:50:14+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645d1d846": {
+   "title": "AT&T pays $59M to settle lawsuits over data breaches after hackers took 39M Social Security numbers and call logs",
+   "url": "https://databreaches.net/2026/12/18/att-pays-59m-to-settle-lawsuits-over-data-breaches-after-hackers-took-39m-social-security-numbers-and-call-logs/",
+   "content_html": "Reuters and David Shepardson report: AT&amp;T on Thursday agreed to a $59 million settlement with 43 state attorneys general to resolve allegations the telecom firm failed to protect its customers’ personal information from two major data breaches. The states — led by Illinois, Maryland, New York and Texas — said the breaches exposed tens of...",
+   "date_published": "2026-12-18T14:10:53+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645d1d846",
+   "_first_seen": "2026-12-18T14:50:14+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645d24470": {
+   "title": "Anzeige: Ankers extradünne und beliebte MagSafe Powerbank für 40 Euro bei Amazon",
+   "url": "https://www.golem.de/news/anzeige-ankers-extraduenne-und-beliebte-magsafe-powerbank-fuer-40-euro-bei-amazon-2612-216560.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216560-614924-614922_rc.jpg\" width=\"416\" height=\"234\" alt=\"216560-614924-614922_rc.jpg\">Die Anker Nano-MagSafe-Powerbank ist besonders dünn und leicht. Sie lädt den Smartphone-Akku zügig auf und ist gerade im Preis reduziert. (<a href=\"https://www.golem.de/specials/anker/\">Anker</a>, <a href=\"https://www.golem.de/specials/amazon/\">Amazon</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216560&amp;page=1&amp;ts=1797602402\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-18T14:07:46+00:00",
+   "authors": [
+    {
+     "name": "Ingo Pakalski"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645d24470",
+   "_first_seen": "2026-12-18T14:50:14+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645d2904c": {
+   "title": "heise+ | Nvidia RTX Spark im Gaming-Test: Ob 6144 CUDA-Cores RTX-5070-Performance bringen",
+   "url": "https://www.heise.de/tests/Nvidia-RTX-Spark-im-Gaming-Test-Ob-6144-CUDA-Cores-RTX-5070-Performance-bringen-11544995.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/tests/Nvidia-RTX-Spark-im-Gaming-Test-Ob-6144-CUDA-Cores-RTX-5070-Performance-bringen-11544995.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/1/6/5/8/mue.ErstesNot-2037124295-MS-wod_goebserl_frei-c7144bd20294db20_Kopie-1ed82e9a29aff037.png\" alt=\"\"></a></p><p>Nvidias RTX Spark bringt eine wahre Flut an CUDA-Cores mit. Doch reichen die, um nicht nur bei der Rechenleistung mit Gaming-Karten gleichzuziehen?</p>",
+   "date_published": "2026-12-18T14:05:34+00:00",
+   "authors": [
+    {
+     "name": "Carsten Spille"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645d2904c",
+   "_first_seen": "2026-12-18T14:50:14+00:00"
   }
  }
 }
