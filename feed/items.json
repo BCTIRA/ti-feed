@@ -1,25 +1,12 @@
 {
- "updated": "2026-12-18T11:32:46+00:00",
+ "updated": "2026-12-18T12:13:30+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-17T21:14:38+00:00",
-  "newest": "2026-12-18T11:21:06+00:00",
+  "oldest": "2026-12-17T22:55:23+00:00",
+  "newest": "2026-12-18T12:10:03+00:00",
   "new_items": 10
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e76409ebb48": {
-   "title": "Huawei-VP: China plant für 2027 KI-Modelle mit zehn Billionen Parametern",
-   "url": "https://www.golem.de/news/huawei-vp-china-plant-fuer-2027-ki-modelle-mit-zehn-billionen-parametern-2612-216323.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216323-613802-613800_rc.jpg\" width=\"416\" height=\"234\" alt=\"216323-613802-613800_rc.jpg\">Auch ohne Nvidia-Hardware sollen chinesische KI-Entwickler den Anschluss zu den USA halten - mit Servern von Huawei. (<a href=\"https://www.golem.de/specials/ki/\">KI</a>, <a href=\"https://www.golem.de/specials/nvidia/\">Nvidia</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216323&amp;page=1&amp;ts=1797162421\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-13T11:51:33+00:00",
-   "authors": [
-    {
-     "name": "Johannes Hiltscher"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76409ebb48",
-   "_first_seen": "2026-12-13T12:02:23+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7640948e67": {
    "title": "»Beast Games«: Ärger um den Dreh im Kolosseum in Rom",
    "url": "https://www.spiegel.de/netzwelt/web/beast-games-aerger-um-den-dreh-im-kolosseum-in-rom-a-35ce6cb2-1695-4e0f-8620-0503a0220b79#ref=rss",
@@ -12749,6 +12736,138 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7645cb87f9",
    "_first_seen": "2026-12-18T11:32:46+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645c1f4d8": {
+   "title": "Anthropics neuer Forschungsansatz: KI liefert Ideen, Wissenschaftler prüfen sie",
+   "url": "https://www.heise.de/news/Anthropics-neuer-Forschungsansatz-KI-liefert-Ideen-Wissenschaftler-pruefen-sie-11566009.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Anthropics-neuer-Forschungsansatz-KI-liefert-Ideen-Wissenschaftler-pruefen-sie-11566009.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/2/8/6/shutterstock_1922200124-6c215659a0c27895.jpeg\" alt=\"Eine Forscher sitzt in einen Labor und schaut in ein Mikroskop.\"></a></p><p>Anthropic veröffentlicht einen großen Katalog KI-generierter Hypothesen aus der Biologie und fördert deren Überprüfung mit bis zu 100 Millionen US-Dollar.</p>",
+   "date_published": "2026-12-18T12:10:03+00:00",
+   "authors": [
+    {
+     "name": "Tomislav  Bezmalinović"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645c1f4d8",
+   "_first_seen": "2026-12-18T12:13:30+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645c26986": {
+   "title": "AI Used to Recover Shredded Documents",
+   "url": "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
+   "content_html": "<p>This technology isn’t new, but now it’s <a href=\"https://archive.codenewsletter.ai/2132926162313920640\">commonly available</a>:</p> \n<blockquote><p>6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds. i shredded four documents with a cross cut (secure) shredder. they were recovered perfectly in just 20 minutes. it had no prior context on the documents, or even how many!</p></blockquote> \n<p>The way I know this is done is that all the documents are put in a large clear-sided box and blown around, while a strobe-light camera takes photos. That eliminates the step of separating the pieces. I’m sure the model can deal with a few thousand photos as input as well.</p>",
+   "date_published": "2026-12-18T12:06:45+00:00",
+   "authors": [
+    {
+     "name": "Bruce Schneier"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645c26986",
+   "_first_seen": "2026-12-18T12:13:30+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645c345c3": {
+   "title": "Gasspeicher: Bundesnetzagentur rät zu sparsamer Gasnutzung",
+   "url": "https://www.golem.de/news/gasspeicher-bundesnetzagentur-raet-zu-sparsamer-gasnutzung-2612-216549.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216549-614880-614878_rc.jpg\" width=\"416\" height=\"234\" alt=\"216549-614880-614878_rc.jpg\">So leer wie jetzt waren die deutschen Gasspeicher im Dezember noch nie seit der Datenerfassung. Grund zur Sorge gibt es nicht, außer im Süden. (<a href=\"https://www.golem.de/specials/infrastruktur/\">Infrastruktur</a>, <a href=\"https://www.golem.de/specials/bundesnetzagentur/\">Bundesnetzagentur</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216549&amp;page=1&amp;ts=1797595082\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-18T12:00:28+00:00",
+   "authors": [
+    {
+     "name": "Mario Petzold"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645c345c3",
+   "_first_seen": "2026-12-18T12:13:30+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645cc816e": {
+   "title": "SpaceX will 1000 Starlink-Satelliten verglühen lassen: Warum das nötig ist",
+   "url": "https://www.heise.de/news/SpaceX-will-1000-Starlink-Satelliten-vergluehen-lassen-Warum-das-noetig-ist-11565946.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/SpaceX-will-1000-Starlink-Satelliten-vergluehen-lassen-Warum-das-noetig-ist-11565946.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/2/5/4/shutterstock_2786248627-16ead154176bacad.jpeg\" alt=\"SpaceX-Logo auf einem Smartphone\"></a></p><p>SpaceX holt rund 1000 Starlink-Satelliten kontrolliert aus dem Orbit. Sie sollen in der Erdatmosphäre verglühen – weil sie nicht mehr stets Bodenkontakt haben.</p>",
+   "date_published": "2026-12-18T11:51:05+00:00",
+   "authors": [
+    {
+     "name": "Marvin Fuhrmann"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645cc816e",
+   "_first_seen": "2026-12-18T12:13:30+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645cc86b8": {
+   "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+   "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2025/07/CISA-KEV.jpg\" alt=\"CISA-KEV.jpg\"></p><p>An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access.</p> \n<p>The post <a href=\"https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/\">Critical Ping Identity Vulnerability Exploited in Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-18T11:50:56+00:00",
+   "authors": [
+    {
+     "name": "Ionut Arghire"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645cc86b8",
+   "_first_seen": "2026-12-18T12:13:30+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645ccb859": {
+   "title": "Anzeige: Tefal Dual Easy Fry Heißluftfritteuse mit zwei Kammern unter 100 Euro bei Amazon",
+   "url": "https://www.golem.de/news/anzeige-tefal-dual-easy-fry-heissluftfritteuse-mit-zwei-kammern-unter-100-euro-bei-amazon-2612-216551.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216551-614884-614882_rc.jpg\" width=\"416\" height=\"234\" alt=\"216551-614884-614882_rc.jpg\">Die Tefal Dual Easy Fry gart in zwei getrennten Schubladen Hauptgericht und Beilage gleichzeitig und ist bei Amazon gerade stark reduziert. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216551&amp;page=1&amp;ts=1797594420\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-18T11:49:28+00:00",
+   "authors": [
+    {
+     "name": "Boris Connemann"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645ccb859",
+   "_first_seen": "2026-12-18T12:13:30+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645ccb84f": {
+   "title": "Passwortmanager: 1Password durch Fake-Bewerbungsprozess gehackt",
+   "url": "https://www.golem.de/news/passwortmanager-1password-durch-fake-bewerbungsprozess-gehackt-2612-216548.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216548-614875-614873_rc.jpg\" width=\"416\" height=\"234\" alt=\"216548-614875-614873_rc.jpg\">Ein Angreifer ist kürzlich an Nutzerdaten des Passwortmanagers 1Password gelangt. Der Zugriff erfolgte über einen Privat-PC eines Mitarbeiters. (<a href=\"https://www.golem.de/specials/passwortmanager/\">Passwortmanager</a>, <a href=\"https://www.golem.de/specials/cyberwar/\">Cyberwar</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216548&amp;page=1&amp;ts=1797594122\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-18T11:49:28+00:00",
+   "authors": [
+    {
+     "name": "Marc Stöckel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645ccb84f",
+   "_first_seen": "2026-12-18T12:13:30+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645cdcd7b": {
+   "title": "„Dirty Wrap“: Linux-Lücke verschafft Root-Rechte",
+   "url": "https://www.heise.de/news/Dirty-Wrap-Linux-Luecke-verschafft-Root-Rechte-11565544.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Dirty-Wrap-Linux-Luecke-verschafft-Root-Rechte-11565544.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/0/5/8/2026-05-15-Tux-by_Larry_Ewing-GIMP-Linux_Problem-Aufmacher-cd3b314077a30a54.png\" alt=\"Linux-Maskottchen Tux vor grünem Code\"></a></p><p>Lokale Nutzer können sich unter Linux aufgrund einer Schwachstelle Root-Rechte verschaffen. Der Entdecker nennt sie „Dirty Wrap“.</p>",
+   "date_published": "2026-12-18T11:41:24+00:00",
+   "authors": [
+    {
+     "name": "Dirk Knop"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645cdcd7b",
+   "_first_seen": "2026-12-18T12:13:30+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645ce1642": {
+   "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/18/Barracuda.jpg\" alt=\"Barracuda.jpg\"></p>Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
+   "date_published": "2026-12-18T11:39:30+00:00",
+   "authors": [
+    {
+     "name": "Sergiu Gatlan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645ce1642",
+   "_first_seen": "2026-12-18T12:13:30+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7645cee17f": {
+   "title": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
+   "url": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
+   "content_html": "At least 22 brands operating in Britain have warned customers of cyber incidents in the past 10 days, with hackers potentially obtaining personal data from home addresses to medical prescriptions, often through breaches at shared technology suppliers.",
+   "date_published": "2026-12-18T11:33:39+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/png",
+     "url": "http://cms.therecord.media/uploads/Screenshot_2026_12_18_at_11_22_20_9111280f93.png"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7645cee17f",
+   "_first_seen": "2026-12-18T12:13:30+00:00"
   }
  }
 }
