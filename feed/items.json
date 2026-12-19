@@ -1,40 +1,12 @@
 {
- "updated": "2026-12-19T02:39:51+00:00",
+ "updated": "2026-12-19T05:31:08+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-18T11:50:56+00:00",
-  "newest": "2026-12-19T02:06:43+00:00",
+  "oldest": "2026-12-18T11:51:05+00:00",
+  "newest": "2026-12-19T05:16:34+00:00",
   "new_items": 1
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7640e21f33": {
-   "title": "Cisco says Belgian copyright law is offside, will pull OpenDNS on Dec 17",
-   "url": "https://www.theregister.com/networks/2026/12/14/cisco-says-belgian-copyright-law-is-offside-will-pull-opendns-on-dec-17/5316299",
-   "content_html": "Cisco has followed Cloudflare and decided to stop offering DNS services in Belgium. A brief knowledge base article dated December 10 delivered the news. “Effective December 17, 2026: Due to a court order in Belgium requiring the implementation of blocking measures to prevent access within Belgium to certain domains, the OpenDNS service will not be available to users in Belgium,” the document reads. “Cisco has appealed this decision, and the legal proceedings remain ongoing.” As The Register reported last week, the proceedings involve DAZN and The 12th Player, which have secured a court order that allows them to request DNS-level blocks on entities that facilitate access to online content that infringes copyright. DAZN is a streaming platform that pays billions for the rights to show football and other sports. The 12th Player is its Belgian partner. Both want to prevent access to pirate sites that illegally stream sports and last year convinced a Belgian court that DNS resolvers – service providers that map website addresses to IP addresses – must act to block access to pirate sites whenever asked. DNS providers argue it’s not their job to police the web by blocking access to sites that DAZN or anyone else says is dodgy. Cloudflare quit Belgium rather than take on the role of content regulator and now Cisco has done likewise. Both Cloudflare and Cisco offer free DNS services for consumers and some businesses. Cisco offers its OpenDNS service – accessible at 208.67.222.222 and 208.67.220.220 – as an important adjunct to some of its other security offerings. Quitting Belgium therefore makes life a little harder for Cisco’s security sales force. David Huberman, a Technical Engagement Director in the office of the CTO and ICANN, used his personal LinkedIn page to lament the situation. “Each of these decisions is an outcome of ill-considered court orders that require recursive resolver operators to change DNS answers whenever an intellectual property rights holder asks,” he wrote on Sunday. “Each exit leaves fewer resolver choices in Europe.” Huberman also thinks the bans are futile. “Pirated streams, meanwhile, are still available at the source, and EU users only need change a few settings to access them,” he wrote, before offering an alternative course of action. “The stability and resilience of the DNS continue to be weakened by EU courts bowing to the enforcement choices of intellectual property rights holders. Enforcement needs to happen closer to the source, via the infrastructure elements that have contracts with operators of pirated streams.” That passes the problem to entities such as hosting companies and carriers – ICANN recently strengthened its policies around DNS abuse – which it defines as facilitating malware, botnets, pharming, phishing, or spam – but explicitly rules out acting as a content regulator because it feels that’s a role other institutions already have a mandate to perform. Sorting out the Belgian situation is therefore a job for Brussels, not ICANN – despite Huberman’s position that this matter weakens the DNS system. ®",
-   "date_published": "2026-12-14T05:12:49+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5316304&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7640e21f33",
-   "_first_seen": "2026-12-14T05:17:29+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7640ee30ee": {
-   "title": "WhatsApp erlaubt Austausch von Fotos in Originalqualität, aber nur mit Plus-Abo",
-   "url": "https://www.heise.de/news/WhatsApp-erlaubt-Austausch-von-Fotos-in-Originalqualitaet-aber-nur-mit-Plus-Abo-11558871.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/WhatsApp-erlaubt-Austausch-von-Fotos-in-Originalqualitaet-aber-nur-mit-Plus-Abo-11558871.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/6/9/1/shutterstock_2207791035-00669cf524cfa1ea.jpeg\" alt=\"WhatsApp-Logo auf einem Smartphone, das in einer Hand liegt.\"></a></p><p>Der Download von Bildern in Originalqualität bei WhatsApp ist mit zahlungspflichtigem Abo bereits möglich. Der Upload steckt aber noch im Beta-Status.</p>",
-   "date_published": "2026-12-14T04:25:41+00:00",
-   "authors": [
-    {
-     "name": "Frank Schräer"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7640ee30ee",
-   "_first_seen": "2026-12-14T05:17:29+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7640fd0e40": {
    "title": "Zahlreiche Störungen bei Instagram und Whatsapp gemeldet",
    "url": "https://www.heise.de/news/Zahlreiche-Stoerungen-bei-Instagram-und-Whatsapp-gemeldet-11559027.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -208,19 +180,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7640e526ff",
-   "_first_seen": "2026-12-14T07:38:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7640e11100": {
-   "title": "Montag: OpenAI-Börsengang 2027 trotz Umsatzbremse, Kiew-Strategiespiel per KI",
-   "url": "https://www.heise.de/news/Montag-OpenAI-Boersengang-2027-trotz-Umsatzbremse-Kiew-Strategiespiel-per-KI-11558885.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Montag-OpenAI-Boersengang-2027-trotz-Umsatzbremse-Kiew-Strategiespiel-per-KI-11558885.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/6/9/8/monday-7b2804f020b49a8c.jpeg\" alt=\"Smartphone mit Aktien-App und Laptop mit Börsenkursen; Montag: OpenAI-Börsenpläne, Kiew-Simulation, WhatsApp-Bildqualität, Windows-Probleme &amp; Wikileaks-Jubiläum\"></a></p><p>IPO des KI-Vorreiters wohl 2027 + Ukraine-Simulation mit Claude Code + WhatsApp-Bildqualität per Abo + Windows-Updates und -Probleme + Wikileaks wird 20 Jahre</p>",
-   "date_published": "2026-12-14T05:23:50+00:00",
-   "authors": [
-    {
-     "name": "Frank Schräer"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7640e11100",
    "_first_seen": "2026-12-14T07:38:44+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e76470222f6": {
@@ -13886,6 +13845,19 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764422a4a1",
    "_first_seen": "2026-12-19T02:39:51+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76443e3c37": {
+   "title": "Heimkino-Jahresrückblick: Diese Filme sahen 2026 am besten aus",
+   "url": "https://www.heise.de/meinung/Heimkino-Jahresrueckblick-Diese-Filme-sahen-2026-am-besten-aus-11565042.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/meinung/Heimkino-Jahresrueckblick-Diese-Filme-sahen-2026-am-besten-aus-11565042.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/8/0/5/Bestes_Bild-da911c81afedcdaf.jpeg\" alt=\"Jahresrückblick: Bestes Bild\"></a></p><p>Alles Nolan, oder was? Während IMAX Millionen ins Kino lockt, zeigen zu Hause andere Filme, wie beeindruckend Heimkino aussehen kann – selbst in 16 mm.</p>",
+   "date_published": "2026-12-19T05:16:34+00:00",
+   "authors": [
+    {
+     "name": "Hartmut Gieselmann"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76443e3c37",
+   "_first_seen": "2026-12-19T05:31:08+00:00"
   }
  }
 }
