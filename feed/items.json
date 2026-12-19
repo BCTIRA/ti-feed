@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-19T11:58:48+00:00",
+ "updated": "2026-12-19T12:44:37+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-18T13:18:26+00:00",
-  "newest": "2026-12-19T11:40:49+00:00",
-  "new_items": 2
+  "oldest": "2026-12-18T13:47:12+00:00",
+  "newest": "2026-12-19T12:26:32+00:00",
+  "new_items": 7
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764722e422": {
@@ -219,143 +219,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76472a237a",
-   "_first_seen": "2026-12-14T13:49:27+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76471441c3": {
-   "title": "heise+ | Warum Quantencomputer die Wissenschaft stärker beeinflussen werden als KI",
-   "url": "https://www.heise.de/hintergrund/Quantenforscher-Mikhail-Lukin-ueber-die-Zukunft-von-Quantencomputing-und-KI-11534391.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Quantenforscher-Mikhail-Lukin-ueber-die-Zukunft-von-Quantencomputing-und-KI-11534391.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/6/2/8/9/computer_Kopie-7ac188c961568e92.jpeg\" alt=\"Ein Mann steht lächelnd vor einem violetten Hintergrund\"></a></p><p>KI wälzt bereits die Forschung um. Harvard-Professor Mikhail Lukin erzählt, wie gewaltig der Effekt sein könnte, wenn sich KI und Quantencomputing zusammentun.</p>",
-   "date_published": "2026-12-14T12:39:31+00:00",
-   "authors": [
-    {
-     "name": "Dr. Sabrina Patsch"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76471441c3",
-   "_first_seen": "2026-12-14T13:49:27+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76471441ba": {
-   "title": "Wero startet an der Ladenkasse: Praxistest bei Edeka",
-   "url": "https://www.heise.de/news/Wero-ohne-viel-Aufhebens-im-Supermarkt-gestartet-11559608.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Wero-ohne-viel-Aufhebens-im-Supermarkt-gestartet-11559608.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/0/6/2/shutterstock_2662120999-ba9a5b385f1a0ae3.jpeg\" alt=\"Wero-App auf einem Smartphone\"></a></p><p>Mit Wero kann man nun auch an der Ladenkasse bezahlen. Den Start macht Edeka in der hauseigenen App. Wir haben uns das Verfahren angesehen und ordnen ein.</p>",
-   "date_published": "2026-12-14T12:39:31+00:00",
-   "authors": [
-    {
-     "name": "Markus Montz"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76471441ba",
-   "_first_seen": "2026-12-14T13:49:27+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764714d32b": {
-   "title": "(g+) Workflow-Orchestrierung mit Kestra: Wann Kestra n8n, Airflow und Cron überflüssig macht",
-   "url": "https://www.golem.de/news/workflow-orchestrierung-mit-kestra-wann-kestra-n8n-airflow-und-cron-ueberfluessig-macht-2612-216343.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216343-613879-613877_rc.jpg\" width=\"416\" height=\"234\" alt=\"216343-613879-613877_rc.jpg\">Anhand eines Bestellimports zeigen wir, wann Kestra n8n, Airflow und Cron ersetzen kann und wann sich der Einsatz mehrerer Werkzeuge weiterhin lohnt. Ein Ratgebertext von Philip Lorenz (<a href=\"https://www.golem.de/specials/softwareentwicklung/\">Softwareentwicklung</a>, <a href=\"https://www.golem.de/specials/api/\">API</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216343&amp;page=1&amp;ts=1797251402\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-14T12:35:27+00:00",
-   "authors": [
-    {
-     "name": "Philip Lorenz"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764714d32b",
-   "_first_seen": "2026-12-14T13:49:27+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76471507c1": {
-   "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
-   "url": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
-   "content_html": "CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should be governed like any other privileged identity. \n \nA typical deployment job might retrieve a cloud credential, publish a container image and update a production service. If a third-party component",
-   "date_published": "2026-12-14T12:34:00+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiguFMsoD-KSk8Xr41SntD7YxvawSE1mQeJNb9VlMbRH_uJvYgt7LJr3SzpRpJ5Xu-rXFRYyMayWw47k-4KGATCiFvgHktPqqYciwyEci7YN8YvuLYbsDQpe2RiC7YwPPaaStZbvJzCK_KnAu488jI4i5vXJCc0L2ro_4ugaZFuWvxfPb1CcRYYY0Nh-SY/s1600/keeper-sec.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76471507c1",
-   "_first_seen": "2026-12-14T13:49:27+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76471633c7": {
-   "title": "MedCom Solutions Data Breach Affects 500,000 People",
-   "url": "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2024/05/healthcare-medical-data-breach-.jpeg\" alt=\"healthcare-medical-data-breach-.jpeg\"></p><p>Hackers stole patient information from MedCom servers hosted and managed by a third-party service provider.</p> \n<p>The post <a href=\"https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/\">MedCom Solutions Data Breach Affects 500,000 People</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-14T12:25:30+00:00",
-   "authors": [
-    {
-     "name": "Eduard Kovacs"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76471633c7",
-   "_first_seen": "2026-12-14T13:49:27+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647177167": {
-   "title": "Deloitte Notifies US Employees of Payroll Data Breach",
-   "url": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2024/09/Deloitte.jpeg\" alt=\"Deloitte.jpeg\"></p><p>In September, a threat actor accessed Deloitte’s payroll records, which contain employees’ personal and financial information.</p> \n<p>The post <a href=\"https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/\">Deloitte Notifies US Employees of Payroll Data Breach</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-14T12:16:05+00:00",
-   "authors": [
-    {
-     "name": "Ionut Arghire"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647177167",
-   "_first_seen": "2026-12-14T13:49:27+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647179ca4": {
-   "title": "Anzeige: Verschiedene beliebte Philips-Hue-Lampen bei Amazon im Angebot",
-   "url": "https://www.golem.de/news/anzeige-verschiedene-beliebte-philips-hue-lampen-bei-amazon-im-angebot-2612-216345.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216345-613892-613890_rc.jpg\" width=\"416\" height=\"234\" alt=\"216345-613892-613890_rc.jpg\">Philips-Hue-Lampen können der Einstieg in die Smart-Home-Welt sein - und damit ein Weihnachtsgeschenk. Einige beliebte Modelle gibt es mit Rabatt. (<a href=\"https://www.golem.de/specials/philips-hue/\">Hue</a>, <a href=\"https://www.golem.de/specials/amazon/\">Amazon</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216345&amp;page=1&amp;ts=1797249961\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-14T12:14:51+00:00",
-   "authors": [
-    {
-     "name": "Ingo Pakalski"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647179ca4",
-   "_first_seen": "2026-12-14T13:49:27+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764710bcde": {
-   "title": "AI Solves J.O. Mauborgone’s 1915 Cipher",
-   "url": "https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html",
-   "content_html": "<p>Another historical cipher is <a href=\"https://cyphersolver.com/mauborgne1915.html\">solved</a> using AI.</p> \n<blockquote><p>The cipher: A challenge cipher of 499 letters in 100 groups, sent from Manila on 21 October 1915 by First Lieutenant J. O. Mauborgne, 8th Infantry, to the Director of the Army Signal School at Fort Leavenworth; the school circulated it on 13 December 1915. Two sealed envelopes, the plaintext and the method, were to be opened months later; neither is known.</p> \n<p>Where: The original sheet is lost. Louis Kruh found it among Army Signal School papers in the New York Public Library and printed it in 1993; the library could not find it again. No image is known.</p> \n<p>The system: A running key with odd shifts: each plaintext letter is moved back by an odd number of places set by the key letter under it, so every cipher letter has the opposite alphabet parity to its plaintext letter. The key text is the first two paragraphs of Part V, p. 357, of the Engineer Field Manual, with “Field fortification” replaced by “It”.</p> \n<p>How it was deciphered: By the contributor’s record, Claude Fable 5.2 (Anthropic), working at his direction, found the key text and the plaintext from the ciphertext alone on 11 November 2026. Checked here with a second decoder: the rule reproduces 489 of 499 letters, and 495 positions have an odd shift.</p></blockquote> \n<p>AI’s ability to go through an enormous amount of data, and combining different sources of data in different ways, make it uniquely capable of solving these historical systems.</p>",
-   "date_published": "2026-12-14T12:06:29+00:00",
-   "authors": [
-    {
-     "name": "Bruce Schneier"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764710bcde",
-   "_first_seen": "2026-12-14T13:49:27+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764711025a": {
-   "title": "KI & Energie: US-Armee verpachtet Flächen für Kraftwerke und Rechenzentren",
-   "url": "https://www.golem.de/news/ki-energie-us-armee-verpachtet-flaechen-fuer-kraftwerke-und-rechenzentren-2612-216342.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216342-613888-613886_rc.jpg\" width=\"416\" height=\"234\" alt=\"216342-613888-613886_rc.jpg\">Flächen für neue Rechenzentren und die benötigten Kraftwerke sind in den USA zunehmend schwierig zu finden. Land in öffentlicher Hand soll helfen. (<a href=\"https://www.golem.de/specials/energie-und-klima/\">Energie &amp; Klima</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216342&amp;page=1&amp;ts=1797249182\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-14T12:04:27+00:00",
-   "authors": [
-    {
-     "name": "Johannes Hiltscher"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764711025a",
-   "_first_seen": "2026-12-14T13:49:27+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76471132d1": {
-   "title": "Wero ohne viel Aufhebens im Supermarkt gestartet",
-   "url": "https://www.heise.de/news/Wero-ohne-viel-Aufhebens-im-Supermarkt-gestartet-11559608.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Wero-ohne-viel-Aufhebens-im-Supermarkt-gestartet-11559608.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/0/6/2/shutterstock_2662120999-ba9a5b385f1a0ae3.jpeg\" alt=\"Wero-App auf einem Smartphone\"></a></p><p>Mit Wero kann man nun auch an der Ladenkasse bezahlen. Den Start macht Edeka in der hauseigenen App. Wir haben uns das Verfahren angesehen und ordnen ein.</p>",
-   "date_published": "2026-12-14T12:03:05+00:00",
-   "authors": [
-    {
-     "name": "Markus Montz"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76471132d1",
    "_first_seen": "2026-12-14T13:49:27+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e764733b2c4": {
@@ -13111,6 +12974,99 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7644590f4b",
    "_first_seen": "2026-12-19T11:58:48+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7644525ec6": {
+   "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+   "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2024/03/hacker-sentenced-prison.jpeg\" alt=\"hacker-sentenced-prison.jpeg\"></p><p>Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems.</p> \n<p>The post <a href=\"https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/\">Russian Jailed in US for Role in ICS Hacking Spree</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-19T12:26:32+00:00",
+   "authors": [
+    {
+     "name": "Ionut Arghire"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7644525ec6",
+   "_first_seen": "2026-12-19T12:44:37+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764452d1cf": {
+   "title": "FAA: Flugsicherung in den USA bereitet offenbar umfassenden KI-Einsatz vor",
+   "url": "https://www.golem.de/news/faa-flugsicherung-in-den-usa-bereitet-offenbar-umfassenden-ki-einsatz-vor-2612-216571.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216571-614990-614985_rc.jpg\" width=\"416\" height=\"234\" alt=\"216571-614990-614985_rc.jpg\">Die FAA plant, in der Flugsicherung umfangreich KI einzusetzen. Dabei sollen Menschen nur noch in Notfällen eingreifen. (<a href=\"https://www.golem.de/specials/luftfahrt/\">Luftfahrt</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216571&amp;page=1&amp;ts=1797682621\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-19T12:21:23+00:00",
+   "authors": [
+    {
+     "name": "Tobias Költzsch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764452d1cf",
+   "_first_seen": "2026-12-19T12:44:37+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7644532a70": {
+   "title": "Angst vor künstlicher Intelligenz: Anthropic schränkt das Training von Claude ein",
+   "url": "https://www.spiegel.de/netzwelt/web/angst-vor-kuenstlicher-intelligenz-anthropic-schraenkt-das-training-von-claude-ein-a-b986d426-19a2-4ea9-8f0b-69c9e82aac40#ref=rss",
+   "content_html": "Die führenden KI-Firmen ringen mit der Sicherheit ihrer mächtigsten Modelle: Anthropic schränkt die Forschung mit seiner nächsten Version von Claude ein, bei Google kündigt ein weiterer Forscher.",
+   "date_published": "2026-12-19T12:17:26+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/8781c5a2-fb6e-4109-99e1-f94f9b9a11c0_w520_r2.08_fpx70_fpy44.98.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7644532a70",
+   "_first_seen": "2026-12-19T12:44:37+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764453c7c1": {
+   "title": "heise-Angebot: iX-Workshop: BCM – Notfallplanung und Notfallübungen",
+   "url": "https://www.heise.de/news/iX-Workshop-BCM-Notfallplanung-und-Notfalluebungen-11548690.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/iX-Workshop-BCM-Notfallplanung-und-Notfalluebungen-11548690.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/5/1/7/Notfallplanung-Ticker-Header-16-9-244600d9999341cb.jpeg\" alt=\"Online-Workshop: BCM-Notfallplanung für den Security-Ernstfall\"></a></p><p>Erstellen Sie für Ihr Unternehmen einen Leitfaden zur professionellen IT-Notfallplanung im interaktiven Workshop.</p>",
+   "date_published": "2026-12-19T12:10:29+00:00",
+   "authors": [
+    {
+     "name": "Ilona Krause"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764453c7c1",
+   "_first_seen": "2026-12-19T12:44:37+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764453c7bd": {
+   "title": "Nvidia-Affäre: USA bereiten Anklage gegen Alice Huang vor",
+   "url": "https://www.heise.de/news/Nvidia-Affaere-USA-bereiten-Anklage-gegen-Alice-Huang-vor-11566956.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Nvidia-Affaere-USA-bereiten-Anklage-gegen-Alice-Huang-vor-11566956.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/7/6/2/shutterstock_2586173003-44ba24207c26c2cd.jpeg\" alt=\"US-Handelsminister Howard Lutnick sitzt an einem Pult mit einem Mikrofon.\"></a></p><p>US-Handelsminister Howard Lutnick wurde im US-Senat zum Schmuggel von Nvidia-Chips nach China befragt. Zum Auftakt gab es eine überraschende Ankündigung.</p>",
+   "date_published": "2026-12-19T12:10:29+00:00",
+   "authors": [
+    {
+     "name": "Nico Ernst"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764453c7bd",
+   "_first_seen": "2026-12-19T12:44:37+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76445cc03c": {
+   "title": "Shelly Cloud: Rücksetzen der Zugangsdaten nach Cybervorfall",
+   "url": "https://www.heise.de/news/Shelly-Cloud-Ruecksetzen-der-Zugangsdaten-nach-Cybervorfall-11566942.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Shelly-Cloud-Ruecksetzen-der-Zugangsdaten-nach-Cybervorfall-11566942.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/7/5/5/shutterstock_2780112095-521309ae441a0601.jpeg\" alt=\"Mehrere Shelly-Smart-Home-Geräte auf einer Hutschiene in einem Schaltschrank\"></a></p><p>Wer die Shelly Cloud etwa zur Fernsteuerung der Heimautomatisierung nutzt, muss wegen eines IT-Vorfalls neue Zugangsdaten erstellen.</p>",
+   "date_published": "2026-12-19T12:00:20+00:00",
+   "authors": [
+    {
+     "name": "Dirk Knop"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76445cc03c",
+   "_first_seen": "2026-12-19T12:44:37+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76445cc031": {
+   "title": "Cyberangriff trifft Polens Energiekonzern Orlen in mehreren Ländern",
+   "url": "https://www.heise.de/news/Cyberangriff-auf-Mineraloelkonzern-Orlen-stoert-Kartenzahlungen-11566595.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Cyberangriff-auf-Mineraloelkonzern-Orlen-stoert-Kartenzahlungen-11566595.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/5/8/1/shutterstock_2070351383-0ddd3070fe28b76d.jpeg\" alt=\"Zapfsäulen mit Schläuchen und Heck eines Autos\"></a></p><p>Eine Cyberattacke auf Polens größten Energiekonzern stört Kartenzahlungen, Tanklager und den Flughafen Warschau. Die Raffinerien laufen weiter.</p>",
+   "date_published": "2026-12-19T12:00:20+00:00",
+   "authors": [
+    {
+     "name": "Stefan Krempl"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76445cc031",
+   "_first_seen": "2026-12-19T12:44:37+00:00"
   }
  }
 }
