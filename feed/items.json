@@ -1,118 +1,12 @@
 {
- "updated": "2026-12-19T19:31:31+00:00",
+ "updated": "2026-12-19T20:29:06+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-18T14:45:25+00:00",
-  "newest": "2026-12-19T19:13:14+00:00",
-  "new_items": 2
+  "oldest": "2026-12-18T14:54:56+00:00",
+  "newest": "2026-12-19T20:12:09+00:00",
+  "new_items": 1
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e76476adb36": {
-   "title": "Niederlage für Apple: Oberstes Gericht der USA lehnt Einspruch ab",
-   "url": "https://www.heise.de/news/Niederlage-fuer-Apple-Oberstes-Gericht-der-USA-lehnt-Einspruch-ab-11560645.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Niederlage-fuer-Apple-Oberstes-Gericht-der-USA-lehnt-Einspruch-ab-11560645.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/5/8/9/United_States_Supreme_Court_Building_on_a_Clear_Day-509768112a12c1a3.jpeg\" alt=\"Klassizistisches Gebäude, davor Springbrunnen\"></a></p><p>Der US Supreme Court wird Apple im Patentstreit um eine Blutsauerstoffmessfunktion der Apple Watch nicht anhören. Die Umgehungslösung bleibt somit bestehen.</p>",
-   "date_published": "2026-12-14T20:23:14+00:00",
-   "authors": [
-    {
-     "name": "Andreas Knobloch"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76476adb36",
-   "_first_seen": "2026-12-14T20:45:54+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76476baf79": {
-   "title": "Kazu ransomware suspect arrested in Morocco after US, New Zealand take down infrastructure",
-   "url": "https://therecord.media/ransomware-kazu-morocco-arrest",
-   "content_html": "An alleged key operator behind the Kazu ransomware gang was arrested in Morocco after several law enforcement agencies partnered to dismantle the group’s operation this weekend.",
-   "date_published": "2026-12-14T20:15:58+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/Kazu_seizure_761fe741f0.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76476baf79",
-   "_first_seen": "2026-12-14T20:45:54+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76475589c1": {
-   "title": "DeepSeek hasn't kicked its Nvidia habit yet, but it's spreading the wealth to Huawei NPUs",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/14/deepseek-hasnt-kicked-its-nvidia-habit-yet-but-its-spreading-the-wealth-to-huawei-npus/5316510",
-   "content_html": "Under pressure from Beijing to reduce its reliance on Western GPUs, Chinese AI darling DeepSeek has revealed that its latest model had been trained using a combination of Huawei NPUs and Nvidia GPUs. According to DeepSeek's release notes, V4.1-Flash \"was jointly trained on NVIDIA and Ascend 950DT GPUs.\" It's no secret DeepSeek has been transitioning to Huawei accelerators. Access to Nvidia GPUs has become heavily constrained since the Trump administration briefly blocked sales of older Hopper generation chips last year, though newer Blackwell GPUs can reportedly be had through black market smuggling operations. DeepSeek doesn't name which Nvidia GPUs it used to train the model. The extent to which DeepSeek now relies on Huawei remains unclear. Early attempts to train its models on Huawei accelerators reportedly met with setbacks, which forced the Chinese model dev back to Nvidia, relegating its Ascend accelerators to inference duty. DeepSeek, it seems, has worked through those early teething pains and is now using Huawei's Ascend accelerators for training. To what extent Huawei accelerators have replaced Nvidia GPUs is harder to say. Modern LLM training is a multi-step process involving pre- and post-training as well as reinforcement learning (RL) to teach models skills like chain-of-thought \"reasoning\" across multiple checkpoints. This process is ongoing. Following a release, it's not uncommon for model devs to roll back to an earlier pre-trained checkpoint in order to tweak the post-training or RL recipe. That's exactly what the model dev appears to have done with its latest release, DeepSeek-V4.1-Flash-1214. This process also presents several opportunities to swap Nvidia GPUs for Huawei NPUs. Inference-optimized chips are often employed for reinforcement learning. Similarly, DeepSeek could be using Nvidia GPUs for the initial training run and Huawei NPUs for post-training. DeepSeek's choice of NPUs doesn't tell us much. The DT-series parts are Huawei's general purpose accelerators, which means that they are well suited to either reinforcement learning or training. As we've previously reported, the Ascend 950DT boasts up to 2 petaFLOPS of FP4 compute, complemented by 144 GB of memory, good for 4 TB/s of bandwidth, making it significantly more powerful than Nvidia's China-spec H20s, and slower than the H200. Huawei's 950-series NPUs support \"superpods\" of up to 8,192 accelerators, which would make for a meaningfully larger training cluster. As you may recall, DeepSeek V3 and R1, the models that put the model house on the map back in early 2025, were trained on 2,048 H800s, delivering roughly half the FP8 compute performance of Huawei's 950 Superpod. As for the model itself, the 1214 model introduces several quality improvements over the original September release. According to DeepSeek, the model delivers sizable gains across a number of benchmarks, including Terminal Bench 4.1, Terminal Bench Science, SWE-sweep, OSWorld V2.1, and THU-ResearchMath. DeepSeek says that the model is also much better at computer use and project development. ®",
-   "date_published": "2026-12-14T20:00:32+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5304014&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76475589c1",
-   "_first_seen": "2026-12-14T20:45:54+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76475589bb": {
-   "title": "Windows Task Manager loses track of CPU speed after update",
-   "url": "https://www.theregister.com/systems/2026/12/14/windows-task-manager-loses-track-of-cpu-speed-after-update/5316436",
-   "content_html": "Microsoft has confirmed that a Windows 11 update can leave Task Manager reporting an incorrect CPU speed. Far from increasing Windows performance, recent updates can make it seem like the operating system isn't taking full advantage of modern CPUs. A processor's frequency might be soaring, but as far as Task Manager reporting is concerned, it is firmly stuck on the ground. According to Microsoft, Task Manager may show a processor stuck at its base frequency or another fixed low value, rather than reflecting normal changes in clock speed. Other monitoring tools may still report those changes correctly. \"Ouch,\" was original Task Manager developer Dave Plummer's reaction. \"This one makes me wince a little.\" Plummer now develops TMOG, a modern alternative to his creation. While Plummer's original Task Manager prized compact code, its modern successor has grown in size and functionality. Neither ought to prevent it from reporting a CPU's clock speed correctly. Another update tripping up Microsoft's own software is hardly reassuring for developers trying to keep their applications working. Plummer recommended that affected users live with the broken reporting until a fix ships, or use an alternative tool in the meantime. According to Microsoft, the issue was introduced in the November 2026 non-security preview update and has persisted. Affected releases include Windows 11 24H2, 25H2, 26H1, and 26H2. The Windows behemoth said it is \"working on a resolution for this issue, which is planned for a future Windows update.\" ®",
-   "date_published": "2026-12-14T20:00:32+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5290518&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76475589bb",
-   "_first_seen": "2026-12-14T20:45:54+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76475589b0": {
-   "title": "Windows Server 2016, Win 10 LTSC 2021 reach end of support next month, says Microsoft",
-   "url": "https://www.theregister.com/software/2026/12/14/windows-server-2016-win-10-ltsc-2021-reach-end-of-support-next-month-says-microsoft/5316490",
-   "content_html": "Microsoft would like to remind you that, in just about a month, support is ending for Windows Server 2016 and Windows 10 Enterprise long-term servicing channel (LTSC) 2021. It might be time to upgrade, but there's a way to continue receiving security updates for eligible editions of both. Redmond updated the Windows Message Center on Friday with reminders about upcoming support changes for both platforms, as well as Windows 10 IoT Enterprise LTSC 2021. The support status of all three will change on January 13, 2027, though not in the same way. In the case of Server 2016 and Win 10 LTSC 2021, the January 2027 security update will be the last provided under their standard support lifecycles. Customers who want to keep using eligible editions of either OS after that date can pay for Microsoft’s Extended Security Updates (ESU) program, which the company announced for Server 2016 in February 2026 and subsequently extended to Win 10 Enterprise LTSC 2021. In both cases, Microsoft would prefer customers to upgrade to either Server 2025 or some enterprise variant of Windows 11, though many have put off upgrading desktops, as Windows 11 comes with numerous hardware requirements that, in many cases, necessitate an upgrade to newer machines. Microsoft also warned Server 2016 customers that the Essentials variant of the OS, designed for small businesses, is reaching end of support, along with its Essentials-specific services. That includes Remote Web Access and its associated remotewebaccess.com domain. “Any Windows Server 2016 Essentials capability that continues to function after end of support should be treated as unsupported,” Microsoft said. “Customers should not depend on continued availability, reliability, or support after the end-of-support date.” In other words, anyone who needs those Essentials services might want to consider migrating to a newer server OS and finding supported alternatives for those features. As for Windows 10 IoT Enterprise LTSC 2021, customers using that Win 10 variant have more breathing room: Security updates for it will continue under extended support until January 14, 2032. Other than that, consider this another upgrade warning for those systems before January 13 unless you want to start paying for continued security updates, which will be available until January 8, 2030, for Win 10 Enterprise LTSC 2021 and eligible editions of Windows Server 2016. As we noted when Microsoft announced ESUs for Server 2016 and Windows 10 Enterprise 2016 LTSB earlier this year, the price for the latter was $61 per device for the first year, but pricing wasn’t mentioned for Server 2016. Microsoft has since confirmed the same starting price for Win 10 Enterprise LTSC 2021. Enterprise OS ESU offerings aren’t likely to be cheap, though. According to an ESU support page, Server 2012 ESUs for on-premises and hosted environments cost 100 percent of the full license price per year. Server 2016 ESUs pricing isn’t mentioned in the support doc. We asked Microsoft how much Server 2016 ESUs will cost customers, but didn’t hear back. ®",
-   "date_published": "2026-12-14T20:00:32+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=231774&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76475589b0",
-   "_first_seen": "2026-12-14T20:45:54+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764756744c": {
-   "title": "Between Two Nerds: AI hacker pathologies",
-   "url": "https://risky.biz/BTN194/",
-   "content_html": "<p>In this edition of Between Two Nerds Tom Uren and The Grugq discuss “agent pathologies”, the inherent properties of LLMs that makes agentic hacking frameworks susceptible to being detected or misled.</p> \n \n<p>This epsiode is also available on <a href=\"https://youtu.be/Vg_d2aG8HqE\">YouTube</a>.</p> \n \n                 \n                 \n                <h3>Show notes</h3> \n                \t<ul> \n                  \t \n                    \t<li><a href=\"https://gambit.security/blog-posts/ai-cyberattacks-autonomous-agents\">Eyal Sela on hundreds of AI attacks</a></li> \n\t\t\t\t\t\t\t\t\t\t \n                 \t</ul>",
-   "date_published": "2026-12-14T19:52:45+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "audio/mpeg",
-     "url": "https://dts.podtrac.com/redirect.mp3/media3.risky.biz/BTN194.mp3"
-    }
-   ],
-   "authors": [
-    {
-     "name": "Risky Business Media"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764756744c",
-   "_first_seen": "2026-12-14T20:45:54+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764757c834": {
-   "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
-   "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/14/Python.jpg\" alt=\"Python.jpg\"></p>A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]",
-   "date_published": "2026-12-14T19:41:34+00:00",
-   "authors": [
-    {
-     "name": "Bill Toulas"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764757c834",
-   "_first_seen": "2026-12-14T20:45:54+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7647631e67": {
    "title": "Design für die nächste Serie von Euro-Banknoten steht fest",
    "url": "https://www.heise.de/news/Design-fuer-die-naechste-Serie-von-Euro-Banknoten-steht-fest-11560691.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -12174,6 +12068,19 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764475704a",
    "_first_seen": "2026-12-19T19:31:31+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764488cf08": {
+   "title": "iOS 27.4: Siri AI könnte auf den HomePod kommen",
+   "url": "https://www.golem.de/news/ios-27-4-siri-ai-koennte-auf-den-homepod-kommen-2612-216574.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216574-615009-615007_rc.jpg\" width=\"416\" height=\"234\" alt=\"216574-615009-615007_rc.jpg\">Der Code der ersten Beta von iOS 27.4 deutet auf Siri AI auf dem Homepod und acht neue Sprachen für Apple Intelligence hin. (<a href=\"https://www.golem.de/specials/ios/\">iOS</a>, <a href=\"https://www.golem.de/specials/apple/\">Apple</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216574&amp;page=1&amp;ts=1797710582\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-19T20:12:09+00:00",
+   "authors": [
+    {
+     "name": "Andreas Donath"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764488cf08",
+   "_first_seen": "2026-12-19T20:29:06+00:00"
   }
  }
 }
