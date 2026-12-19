@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-19T05:31:08+00:00",
+ "updated": "2026-12-19T06:44:15+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-18T11:51:05+00:00",
-  "newest": "2026-12-19T05:16:34+00:00",
-  "new_items": 1
+  "oldest": "2026-12-18T12:10:03+00:00",
+  "newest": "2026-12-19T06:38:24+00:00",
+  "new_items": 3
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e7640fd0e40": {
@@ -96,90 +96,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7640ff236b",
-   "_first_seen": "2026-12-14T07:38:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7640f954f5": {
-   "title": "heise+ | BMW 3er und Mercedes C-Klasse im Vergleich: Das E-Auto ist erheblich günstiger",
-   "url": "https://www.heise.de/ratgeber/BMW-3er-und-Mercedes-C-Klasse-im-Vergleich-Das-E-Auto-ist-erheblich-guenstiger-11552654.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "content_html": "<p><a href=\"https://www.heise.de/ratgeber/BMW-3er-und-Mercedes-C-Klasse-im-Vergleich-Das-E-Auto-ist-erheblich-guenstiger-11552654.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/5/3/1/collage__2_-94608633cf6c9590.jpeg\" alt=\"BMW i3 und Mercedes-Benz C-Klasse\"></a></p><p>Verbrenner oder Elektro: BMW und Mercedes bieten in der Mittelklasse beides an. Bei den Kosten haben Benziner und Diesel aber kaum noch eine Chance. </p>",
-   "date_published": "2026-12-14T06:42:42+00:00",
-   "authors": [
-    {
-     "name": "Patrick Bellmer"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7640f954f5",
-   "_first_seen": "2026-12-14T07:38:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7640f9af01": {
-   "title": "Instagram, WhatsApp, Facebook: Nutzer melden zahlreiche Störungen bei Meta-Diensten",
-   "url": "https://www.spiegel.de/netzwelt/instagram-whatsapp-facebook-nutzer-melden-zahlreiche-stoerungen-bei-meta-diensten-a-7fc86bf6-2da5-4c9b-9036-9317e256d620#ref=rss",
-   "content_html": "User von Instagram, Facebook und WhatsApp berichten seit dem frühen Morgen über zahlreiche Störungen. Vom Mutterkonzern Meta gab es zunächst keine Informationen.",
-   "date_published": "2026-12-14T06:39:11+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://cdn.prod.www.spiegel.de/images/5aff2d5d-afe4-4845-89c2-fbb75286bbf8_w520_r2.08_fpx49.12_fpy44.99.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7640f9af01",
-   "_first_seen": "2026-12-14T07:38:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7640fa5383": {
-   "title": "Consultant replaced flying toasters screensaver with flying password humiliation",
-   "url": "https://www.theregister.com/software/2026/12/14/consultant-replaced-flying-toasters-screensaver-with-flying-password-humiliation/5316010",
-   "content_html": "Welcome to another working week, which The Register likes to open by asking the question \"Who, Me?\" – which is also the name of this very column in which we share your stories of workplace mistakes, japes, and escapes. This week, we meet a reader we'll Regomize as \"Sherman,\" who told us that in the late 1990s he worked for a US-based consultancy that was growing so fast its recruitment processes became a bit hit and miss. \"They hired people who may have had some of the technical skills but lacked management skills... and all people skills for that matter,\" Sherman told The Register. On one job, Sherman was sent out of state to perform a massive project moving a Novell Netware and Groupwise ship to Windows NT and Exchange. Before he left, Sherman heard through the company grapevine that the project lead was not a pleasant chap. \"Upon arrival, I found him overbearing,\" Sherman wrote. \"He treated everyone else on the team as his kids – in a deprecating way.\" This leader also liked to brag about his amazing technical and security skills, and how he was born to do this job. Those who worked with him quickly found many reasons to dispute the manager's self-assessment. \"It was quickly apparent that he was one of those hires the firm had made because they needed a skill set at any cost, regardless of the personality baggage that was dragged along with it,\" Sherman suggested. The team working on the project settled into a routine. Each morning they would set up their laptops around a large U-shaped desk and the project lead would brag about his work on other gigs, before turning to the state of the project. The consultants would then get a coffee and get to work. After about a week of watching the project lead preen, Sherman's residual annoyance got the better of him and he decided to have some fun. His weapon of choice was the Windows screensaver, which at the time could be deactivated with its own password – a credential that back in the day was unique and was not required to log onto a PC or network. Sherman told us that Windows stored the screensaver password in a known location, with weak encryption that a well-known utility quickly defeated. The consultancy's security was also a little shabby because the asset sticker on each company laptop included the machine's hostname. That piece of information and some lax permission settings meant Sherman could access the folder containing the screensaver password, which he then decrypted. During a moment when the project leader left his laptop unattended, Sherman used the password and changed the screensaver from the iconic Flying Toasters animation to an endlessly scrolling string of text: the stolen password. Sherman got this all set up before the next meeting around the U-shaped table, in anticipation of his fellow consultants appreciating the prank \"I watched him out of the corner of my eye, to catch his reaction, and it was almost immediate,\" Sherman confessed. \"I enjoyed watching him look around a little panicked, and in disbelief. He was probably wondering if he had somehow made a flub with his screensaver, or maybe had a virus?\" Sherman watched on as the project lead rapidly logged on, changed passwords, and reinstated Flying Toasters as his screensaver. \"I was tempted to do this trick again, but I got enough of a laugh out of it, and that was good enough,\" he admitted. Why not do the same? Simply click here to send us an email so we can tell your tale on a future Monday. You've been kind enough to share some classic yarns for us to use in the next few weeks, but we could use a few more to kick off the new year in style! ®",
-   "date_published": "2026-12-14T06:33:01+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=247949&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7640fa5383",
-   "_first_seen": "2026-12-14T07:38:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7640fa5382": {
-   "title": "AI tripled our hardware bills in a year, wails Wikimedia Foundation",
-   "url": "https://www.theregister.com/on-prem/2026/12/14/ai-tripled-our-hardware-bills-in-a-year-wails-wikimedia-foundation/5316307",
-   "content_html": "The Wikimedia Foundation has revealed that its hardware bills have tripled in the last year and that it sees “no sign of easing in the near future.” The foundation operates 13 open knowledge projects, among them Wikipedia, Wiktionary, the Wikimedia Commons image library and the open source data repository Wikidata. Those projects attract billions of users each year and traffic-watchers rate the foundation’s sites as the 10th or 11th most visited in the world. The foundation proudly points out it is the only non-profit to operate such popular sites. Wikimedia hosts its services on a fleet of around 2,500 servers and says doing so is cheaper than using a public cloud and helps to preserve user privacy. But it’s not cheap. “Hardware prices have skyrocketed over the past year because of a global shortage of memory chips, processors, and data storage components driven by the rise of AI data centers,” the org wrote in a post published last Friday. “For the last couple of years, we have spent $4 to $5 million annually on hardware purchases alone, now rising to $13 million this fiscal year, with costs likely increasing further in the future.” “We now face a new reality,” the post continues. “In a world where even large, for-profit companies are struggling to compete with global tech giants for hardware components, the Wikimedia Foundation is also having to allocate a greater proportion of our budget toward infrastructure.” Some of that spending goes on hardware to serve the AI bots and other scrapers that visit the foundation’s sites and have “driven up costs over the last two years.” “Even with improved filtering to block abusive traffic, we still see periodic spikes in automated traffic that threaten to consume a disproportionate share of resources,” the post states. The org isn’t opposed to all forms of AI: its post reveals that it’s working on self-hosted LLMs it will offer to “trusted community developers … to support the responsible use of AI.” One such use is a tool called AI Source Verifier that can check if sources cited in Wikipedia articles accurately describe claims on the page. “We want to make the platform available to more community members for similar projects – but again, all of this will require more server capacity and hence more hardware (in this case also including GPUs),” the post notes. To make this all happen, the foundation has started using various ways to cut costs, including “adding other suppliers and streamlining server configurations to allow us to buy more in bulk.” “We have purchased equipment up front to secure pricing ahead of further increases, and substituted alternative components that are less constrained in supply,” the post adds. Another tactic is considering if the foundation can use some equipment for longer, and considering “which servers are best retired earlier.” “We are also exploring potential strategies to use hardware to support mission-critical tasks within the first few years of implementation and then switch to less critical tasks during their last years of life,” the post states. ®",
-   "date_published": "2026-12-14T06:33:01+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5316312&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7640fa5382",
-   "_first_seen": "2026-12-14T07:38:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7640fb0800": {
-   "title": "Anzeige: KI-Governance im Unternehmen aufbauen",
-   "url": "https://www.golem.de/news/anzeige-ki-governance-im-unternehmen-aufbauen-2612-216104.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216104-612742-612740_rc.jpg\" width=\"416\" height=\"234\" alt=\"216104-612742-612740_rc.jpg\">Mit KI-Governance regeln Unternehmen, wer KI-Anwendungen prüft und freigibt. Ein Online-Workshop zeigt, wie sie Risiken bewerten und Kontrollen ableiten. (<a href=\"https://www.golem.de/specials/golemakademie/\">Golem Karrierewelt</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216104&amp;page=1&amp;ts=1797228902\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-14T06:26:05+00:00",
-   "authors": [
-    {
-     "name": "Golem Karrierewelt"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7640fb0800",
-   "_first_seen": "2026-12-14T07:38:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7640e526ff": {
-   "title": "Telekom übersetzt Handytelefonate live per KI, bis Juni 2027 gratis",
-   "url": "https://www.heise.de/news/Telekom-uebersetzt-Handytelefonate-live-per-KI-bis-Juni-2027-gratis-11558889.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Telekom-uebersetzt-Handytelefonate-live-per-KI-bis-Juni-2027-gratis-11558889.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/7/0/0/shutterstock_793720930-7fbaec3b3be20164.jpeg\" alt=\"Ein Mensch hält ein Smartphone an das Ohr.\"></a></p><p>So etwas gibt es bislang nur in Südkorea: Bei der Telekom kann man ab Dienstag einen KI-Assistenten buchen, der Telefonate live übersetzt und mehr kann.</p>",
-   "date_published": "2026-12-14T06:04:32+00:00",
-   "authors": [
-    {
-     "name": "Martin Holland"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7640e526ff",
    "_first_seen": "2026-12-14T07:38:44+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e76470222f6": {
@@ -13858,6 +13774,45 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76443e3c37",
    "_first_seen": "2026-12-19T05:31:08+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7644305707": {
+   "title": "RC-Auto Arrma Limitless 120 im Test: Komplett absurd und schneller als ein echtes Auto",
+   "url": "https://www.golem.de/news/rc-auto-arrma-limitless-120-im-test-komplett-absurd-und-schneller-als-ein-echtes-auto-2612-216517.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216517-614722-614720_rc.jpg\" width=\"416\" height=\"234\" alt=\"216517-614722-614720_rc.jpg\">Der Limitless 120 soll 190 km/h schnell sein und hat mich erst einmal stutzen lassen. Ich habe mich als Laie trotzdem ans Steuer gewagt. Ein Erfahrungsbericht von Oliver Nickel (<a href=\"https://www.golem.de/specials/unterhaltung-und-hobby/\">Unterhaltung &amp; Hobby</a>, <a href=\"https://www.golem.de/specials/luefter/\">Lüfter</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216517&amp;page=1&amp;ts=1797661802\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-19T06:38:24+00:00",
+   "authors": [
+    {
+     "name": "Oliver Nickel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7644305707",
+   "_first_seen": "2026-12-19T06:44:15+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7644320b81": {
+   "title": "Kommentar: Die KI-Revolution frisst ihre Kinder",
+   "url": "https://www.heise.de/meinung/Kommentar-Die-KI-Revolution-frisst-ihre-Kinder-11566522.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/meinung/Kommentar-Die-KI-Revolution-frisst-ihre-Kinder-11566522.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/5/4/4/shutterstock_1706180383_overlay_kommentar-13eb80d6d9baeab1.jpeg\" alt=\"Eine weiße Flagge mit rotem Logo und der Aufschrift Agentur für Arbeit vor einem Gebäude.\"></a></p><p>Ein Informatikstudium galt lange als Jobgarantie. Mit dem Siegeszug der KI ist diese Gewissheit dahin, meint Oliver Diedrich.</p>",
+   "date_published": "2026-12-19T06:15:23+00:00",
+   "authors": [
+    {
+     "name": "Dr. Oliver Diedrich"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7644320b81",
+   "_first_seen": "2026-12-19T06:44:15+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76443c24cf": {
+   "title": "Der optimale Selbstbau-PC – trotz Speicherkrise | c’t uplink",
+   "url": "https://www.heise.de/news/Der-optimale-Selbstbau-PC-trotz-Speicherkrise-c-t-uplink-11565258.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Der-optimale-Selbstbau-PC-trotz-Speicherkrise-c-t-uplink-11565258.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/9/1/5/uplink_OptiPC-c65258720a3311fe.jpeg\" alt=\"Ein Mann hält einen Computer auf seinen Händen, links steht der Text Krisenfest.\"></a></p><p>Der Podcast erklärt, wie ihr euren PC auf Engpässe checkt und passend  aufrüstet. Als Selbstbauvorschlag stellen wir einen besonders leisen  Allrounder vor.</p>",
+   "date_published": "2026-12-19T05:45:34+00:00",
+   "authors": [
+    {
+     "name": "Jörg Wirtgen"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76443c24cf",
+   "_first_seen": "2026-12-19T06:44:15+00:00"
   }
  }
 }
