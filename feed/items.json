@@ -1,79 +1,12 @@
 {
- "updated": "2026-12-19T09:33:25+00:00",
+ "updated": "2026-12-19T10:28:52+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-18T13:00:00+00:00",
-  "newest": "2026-12-19T09:31:30+00:00",
-  "new_items": 8
+  "oldest": "2026-12-18T13:00:44+00:00",
+  "newest": "2026-12-19T10:09:35+00:00",
+  "new_items": 2
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e76470222f6": {
-   "title": "KDE Linux und Gnome OS: Desktop-Projekte werden zur Ubuntu-Konkurrenz",
-   "url": "https://www.golem.de/news/kde-linux-und-gnome-os-desktop-projekte-werden-zur-ubuntu-konkurrenz-2612-216335.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216335-613849-613847_rc.jpg\" width=\"416\" height=\"234\" alt=\"216335-613849-613847_rc.jpg\">Beide Linux-Projekte setzen auf unveränderliche Systemabbilder und Flatpak, haben aber noch einen weiten Weg vor sich. (<a href=\"https://www.golem.de/specials/linux-distribution/\">Linux-Distribution</a>, <a href=\"https://www.golem.de/specials/ubuntu/\">Ubuntu</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216335&amp;page=1&amp;ts=1797241681\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-14T09:57:25+00:00",
-   "authors": [
-    {
-     "name": "Mike Faust"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76470222f6",
-   "_first_seen": "2026-12-14T10:04:06+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764703de02": {
-   "title": "Vogelgrippe: Biosensor soll Influenza-A-Viren in Geflügelfarmen erkennen",
-   "url": "https://www.heise.de/news/Vogelgrippe-Biosensor-soll-Influenza-A-Viren-in-Gefluegelfarmen-erkennen-11558971.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Vogelgrippe-Biosensor-soll-Influenza-A-Viren-in-Gefluegelfarmen-erkennen-11558971.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/7/4/1/shutterstock_1502479196-4989269306d4fe42.jpeg\" alt=\"Kopf eines Hahns.\"></a></p><p>Vogelgrippe verursacht in Geflügelfarmen hohe Verluste. Ein neuer Biosensor soll Influenza-A-Viren binnen fünf Minuten erkennen – trotz Staub und Schmutz.</p>",
-   "date_published": "2026-12-14T09:44:40+00:00",
-   "authors": [
-    {
-     "name": "Oliver Bünte"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764703de02",
-   "_first_seen": "2026-12-14T10:04:06+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76470ccbcd": {
-   "title": "Aus Firmware: KI-Agent extrahiert ein Dutzend HDCP-Schlüssel",
-   "url": "https://www.golem.de/news/aus-firmware-ki-agent-extrahiert-ein-dutzend-hdcp-schluessel-2612-216334.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216334-613836-613834_rc.jpg\" width=\"416\" height=\"234\" alt=\"216334-613836-613834_rc.jpg\">Gebrochen ist die Verschlüsselung für HDMI nicht. Mit einem FPGA lässt sie sich aber entschlüsseln, Gegenmaßnahmen sind schwierig. (<a href=\"https://www.golem.de/specials/reverse-engineering/\">Reverse Engineering</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216334&amp;page=1&amp;ts=1797240902\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-14T09:37:22+00:00",
-   "authors": [
-    {
-     "name": "Johannes Hiltscher"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76470ccbcd",
-   "_first_seen": "2026-12-14T10:04:06+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76470d0d9a": {
-   "title": "Kommentar: Agentensturm auf Europa",
-   "url": "https://www.heise.de/meinung/Kommentar-Agentensturm-auf-Europa-11558236.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/meinung/Kommentar-Agentensturm-auf-Europa-11558236.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/3/7/1/Europa01_overlay_kommentar-9e048bbd293d77bb.jpeg\" alt=\"Die Europaflagge liegt auf einer strukturierten Oberfläche, teilweise eingerahmt.\"></a></p><p>Meta, OpenAI und Mistral bringen ihre KI-Agenten nach Europa. Lieber noch nicht abhängig machen, meint Kornelius Kindermann</p>",
-   "date_published": "2026-12-14T09:35:19+00:00",
-   "authors": [
-    {
-     "name": "Kornelius Kindermann"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76470d0d9a",
-   "_first_seen": "2026-12-14T10:04:06+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76470d3c0f": {
-   "title": "Custom AI chips could teach Broadcom's customers to cut it out",
-   "url": "https://www.theregister.com/columnists/2026/12/14/custom-ai-chips-could-teach-broadcoms-customers-to-cut-it-out/5316068",
-   "content_html": "Determined to remind the world that other chip company CEOs still exist, Broadcom's Hock Tan stirred the pot on his company's Q4 earnings last week. Column-inch jealousy might not have been the motive: his accusations of architectural inefficiency in general-purpose GPUs conveniently flatter Broadcom's own AI boom. The valuation gap between it and Nvidia has narrowed from around $3 trillion to $1.7 trillion since mid-2026. Other factors have dominated here, of course. Correlation is not causation, but Nvidia's share-price decline does track closely with Huang's indiscretions. Tan's argument is that general-purpose GPUs waste time and energy multiplying by zero when training mixture-of-experts (MoE) models. Different experts receive different numbers of tokens, and some implementations pad their workloads with zeros to make them fit fixed-size computations. Custom silicon, he says, can skip that wasted work. Result: profit. It's a neat pitch, but like Huang's answers to Congress, it omits a lot of relevant factors. GPU software can also reduce padding overhead, while Nvidia's hardware already supports some forms of zero-skipping. MoE workloads can be limited by memory bandwidth and communication between chips, not just compute. During training, tokens must travel between the machines hosting different experts. Broadcom's networking expertise is a big factor in the popularity of its co-designed AI accelerators, but perhaps that's too spicy for an earnings call. Other nuances don't feed into Tan's narrative. MoE is advancing rapidly, with plenty of software and hardware innovations changing the state of the art faster than new silicon can be spun up. Different labs are taking different approaches, and even by AI's fog of war roadmap standards it's hard to predict where MoE goes next. The biggest factor, though, is what custom accelerators do to the supply chain. As well as custom AI accelerators, Broadcom sells chips on the open market, and is thus very sensitive to supply chain developments. No surprise that it may want to \"Look! A squirrel!\" its way out of discussing them. For hyperscalers developing their own AI accelerators – Google's TPU, Amazon's Trainium, Microsoft's Maia, Meta's MTIA – the attractions are greater control over the stack and less money handed to an external chip vendor. The upfront R&amp;D bill also keeps competitors without deep pockets out of the game. If this sounds familiar, it should do – this parallels Apple's strategy with its transition to Apple Silicon. It might seem incongruous to compare the economics of iPads and MacBooks to those of planetary-mind machinery, but they feed on the same fruit and, like mice and elephants, share many of the same diseases. The problem for Broadcom and other chipmakers is that moves to take value out of the traditional supply chain and vendor relationships increase risk without broadening the market. As a co-developer, your value is in the IP you contribute and the design skills you bring. Your position as the interface between your custom AI accelerator customers and the fab begins to look like another supply chain optimization waiting to happen. Once your customers learn to do their own IP licensing deals and bring chip design chops in-house, you begin to look less like silicon superheroes and more like Intel transfixed by Arm's headlights on the Roadkill Highway. There's also the wildcard of openness. One of the less-remarked features of the early days of microprocessors was the democratization of knowledge and empowerment. More and more companies learned that making their own chip designs was not just possible but preferable. Motorola's big expert teams couldn't save the 68k family, while the original Arm design team could and did sit around a single table in a Cambridge pub. Look how that went. With so many AI techniques and technologies being open, there's a fair chance that the AI masters of today are in an analogous position to the mainframe masters of computing in the 1960s and 1970s. In the mainframe to mini to micro timeline, Moore's Law was a primary driver. Today, that engine is slowing. In its place, knowledge and designs can spread faster, accelerating development. That and the disintermediation of the supply chain are bigger than they appear. As for Apple, it was there at the tipping point of the first timeline, and it looks like being there at the tipping point of this. Not bad for a company that can't do AI. ®",
-   "date_published": "2026-12-14T09:33:52+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=1685778&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76470d3c0f",
-   "_first_seen": "2026-12-14T10:04:06+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e764711e095": {
    "title": "Travelodge checks in with customers after booking system breach",
    "url": "https://www.theregister.com/cyber-crime/2026/12/14/travelodge-checks-in-with-customers-after-booking-system-breach/5316320",
@@ -386,98 +319,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7647055682",
-   "_first_seen": "2026-12-14T11:58:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764706587a": {
-   "title": "Rotes Rathaus betroffen: Hack von Berliner Landes-IT größer als bisher bekannt",
-   "url": "https://www.golem.de/news/rotes-rathaus-betroffen-hack-von-berliner-landes-it-groesser-als-bisher-bekannt-2612-216337.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216337-613857-613855_rc.jpg\" width=\"416\" height=\"234\" alt=\"216337-613857-613855_rc.jpg\">Berlins Regierungszentrale ist ebenfalls vom Hack der IT-Systeme betroffen. Das digitale Postbuch des Regierenden Bürgermeisters ist abgeflossen. (<a href=\"https://www.golem.de/specials/security/\">Security</a>, <a href=\"https://www.golem.de/specials/cyberwar/\">Cyberwar</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216337&amp;page=1&amp;ts=1797243722\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-14T10:26:37+00:00",
-   "authors": [
-    {
-     "name": "Friedhelm Greis"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764706587a",
-   "_first_seen": "2026-12-14T11:58:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764706a9ff": {
-   "title": "Ferrari und Teamchef Vasseur trennen sich",
-   "url": "https://www.heise.de/news/Ferrari-und-Teamchef-Vasseur-trennen-sich-11559592.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Ferrari-und-Teamchef-Vasseur-trennen-sich-11559592.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/0/5/4/14-26ca729cf23b7be3.jpeg\" alt=\"Frédéric Vasseur\"></a></p><p>Seit fast 20 Jahren jagt Ferrari in der Formel 1 einem WM-Titel hinterher. Die Wende konnte auch Fred Vasseur nicht einleiten. Die Scuderia zieht Konsequenzen.</p>",
-   "date_published": "2026-12-14T10:24:13+00:00",
-   "authors": [
-    {
-     "name": "dpa"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764706a9ff",
-   "_first_seen": "2026-12-14T11:58:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764706a9f9": {
-   "title": "Biofouling-resistenter Biosensor erkennt Vogelgrippeviren in fünf Minuten",
-   "url": "https://www.heise.de/news/Vogelgrippe-Biosensor-soll-Influenza-A-Viren-in-Gefluegelfarmen-erkennen-11558971.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Vogelgrippe-Biosensor-soll-Influenza-A-Viren-in-Gefluegelfarmen-erkennen-11558971.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/7/4/1/shutterstock_1502479196-4989269306d4fe42.jpeg\" alt=\"Kopf eines Hahns.\"></a></p><p>Vogelgrippe verursacht in Geflügelfarmen hohe Verluste. Ein neuer Biosensor soll Influenza-A-Viren binnen fünf Minuten erkennen – trotz Staub und Schmutz.</p>",
-   "date_published": "2026-12-14T10:24:13+00:00",
-   "authors": [
-    {
-     "name": "Oliver Bünte"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764706a9f9",
-   "_first_seen": "2026-12-14T11:58:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764707a59c": {
-   "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
-   "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
-   "content_html": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Services (IIS), known as NemesIIS and IIS2Bleed, respectively. \n \n\"In light of the recently disclosed NemesIIS vulnerability (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705)",
-   "date_published": "2026-12-14T10:16:51+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgw746_jxrU3OTbYNuxrqemhYbOjMzxtbmKby75sPivuICLfn147kfgPafLDZ37SitSqnZx1_01BvmbMTwjDdaOgWgz4HP8fNP-KHeE9VDpp0uKy-kdQiv8QMm92hxQMuS1rDN8uHLQtjTkqzesokCTsdOgBby2Buci4CheSQt4qp8CaTBE2HuD6ov6Kdje/s1600/etherscan.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764707a59c",
-   "_first_seen": "2026-12-14T11:58:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764707a588": {
-   "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
-   "url": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
-   "content_html": "The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1, 2027. \n \n\"Effective 1 January 2027, the app providers are required to create new user accounts only with SIM binding and to carry out SIM binding for user accounts already existing on 31 December 2026 in an automated manner",
-   "date_published": "2026-12-14T10:16:51+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEirhomM3jS3rkSuKPXtQ5Ekv_sxJw5yj6x4ncXkcxTr79Yy4Lz2eNEawJq6aWQ4MuqIheymC2fJUVOwEFzkBiZI405_9gyoXEm_eQI8XrfMDkKEviMjukcEGHcHJT56Aw867Q2J-gTCdGlqwGNcg3dCaiIPd7SnudUA9lMu02peLm5ZnruWNAG7TrsvFDmp/s1600/sim-binding.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764707a588",
-   "_first_seen": "2026-12-14T11:58:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764707c8c1": {
-   "title": "Smartwatch: Apple will die Apple Watch grundlegend verändern",
-   "url": "https://www.golem.de/news/smartwatch-apple-will-die-apple-watch-grundlegend-veraendern-2612-216336.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216336-613853-613851_rc.jpg\" width=\"416\" height=\"234\" alt=\"216336-613853-613851_rc.jpg\">Alle Modellreihen der Apple Watch könnten 2027 ein neues Design erhalten. Bei WatchOS soll der Schwerpunkt stärker auf Fitness liegen. (<a href=\"https://www.golem.de/specials/applewatch/\">Apple Watch</a>, <a href=\"https://www.golem.de/specials/apple/\">Apple</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216336&amp;page=1&amp;ts=1797242821\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-14T10:15:48+00:00",
-   "authors": [
-    {
-     "name": "Peter Steinlechner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764707c8c1",
    "_first_seen": "2026-12-14T11:58:19+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e764722e422": {
@@ -13504,6 +13345,32 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76444ec6a5",
    "_first_seen": "2026-12-19T09:33:25+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e764446d05b": {
+   "title": "Datenpanne bei Identitätsprüfung: Booking.com warnt vor Diebstahl von Ausweisdaten",
+   "url": "https://www.golem.de/news/datenpanne-bei-identitaetspruefung-booking-com-warnt-vor-diebstahl-von-ausweisdaten-2612-216567.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216567-614977-614975_rc.jpg\" width=\"416\" height=\"234\" alt=\"216567-614977-614975_rc.jpg\">Booking.com warnt vor einer Datenpanne bei einem Prüfdienstleister. Es könnten Ausweisdaten und Verifizierungsbilder betroffen sein. (<a href=\"https://www.golem.de/specials/booking.com/\">Booking.com</a>, <a href=\"https://www.golem.de/specials/datenschutz/\">Datenschutz</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216567&amp;page=1&amp;ts=1797674881\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-19T10:09:35+00:00",
+   "authors": [
+    {
+     "name": "Andreas Donath"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e764446d05b",
+   "_first_seen": "2026-12-19T10:28:52+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76444166c6": {
+   "title": "Nürburgring: BYD verdrängt Porsche vom Nordschleifen-Thron",
+   "url": "https://www.golem.de/news/nuerburgring-byd-verdraengt-porsche-vom-nordschleifen-thron-2612-216568.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216568-614969-614967_rc.jpg\" width=\"416\" height=\"234\" alt=\"216568-614969-614967_rc.jpg\">Porsche ist um 4,569 Sekunden langsamer: BYDs Denza Z Racing hat in der Grünen Hölle am Nürburgring einen neuen Rekord aufgestellt. (<a href=\"https://www.golem.de/specials/byd/\">BYD</a>, <a href=\"https://www.golem.de/specials/elektroauto/\">Elektroauto</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216568&amp;page=1&amp;ts=1797672841\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-19T09:39:55+00:00",
+   "authors": [
+    {
+     "name": "Tobias Költzsch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76444166c6",
+   "_first_seen": "2026-12-19T10:28:52+00:00"
   }
  }
 }
