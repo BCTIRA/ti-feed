@@ -1,229 +1,12 @@
 {
- "updated": "2026-12-19T11:02:07+00:00",
+ "updated": "2026-12-19T11:58:48+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-18T13:09:15+00:00",
-  "newest": "2026-12-19T10:51:19+00:00",
+  "oldest": "2026-12-18T13:18:26+00:00",
+  "newest": "2026-12-19T11:40:49+00:00",
   "new_items": 2
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e764711e095": {
-   "title": "Travelodge checks in with customers after booking system breach",
-   "url": "https://www.theregister.com/cyber-crime/2026/12/14/travelodge-checks-in-with-customers-after-booking-system-breach/5316320",
-   "content_html": "Travelodge has had an unwelcome guest in its booking system, potentially exposing customers' personal information and details of their hotel stays. In an email sent to affected customers, seen by The Register, the budget hotel chain confirmed that an unauthorized party gained access to its booking system and may have taken guests' names, phone numbers, postal addresses, email addresses, and booking information, including hotel locations and stay dates. “We recently identified a cyber security incident in which some customer information may have been accessed by an unauthorised party,” a Travelodge spokesperson told The Register. “Based on our investigation to date, there is no indication that any payment card details or financial information were accessed.” Travelodge declined to say how many customers were affected, when the intrusion took place, or how its systems were compromised. The news comes just one week after Premier Inn reported spotting unauthorized access to some guest booking information – again leaking names, phone numbers, email addresses, hotel locations, and stay dates. A Reg reader and Premier Inn customer sent an email to us showing that the hotel chain was issuing new Booking Reference Numbers for all upcoming bookings taking place after today (December 14th). The email said \"The new booking reference number will be sent in a new confirmation email which will arrive in the coming days.\" So not going to look at all like a phishing attempt then. It added: \"As a reminder, we do not proactively use WhatsApp to contact our guests and will never ask for payment via link over WhatsApp or email. Please remain vigilant. If you receive a WhatsApp or email asking you for information about your booking, please: Do not click on any payment link, Do not make any payments, Do not respond to any messages, Contact your bank or payment card provider immediately if you've already made a payment in response to a suspicious message.\" The hotel chain says it has brought in independent cybersecurity specialists to investigate the incident and notified the UK's Information Commissioner's Office (ICO). In the meantime, customers looking to amend or cancel their bookings will have to do so by email. Travelodge has temporarily disabled both functions on its website as a precaution while it investigates the intrusion. The company says existing reservations remain valid and customers who have already requested a cancellation or amendment to a flexible-rate booking won't be penalized if Travelodge takes a while to get back to them. Of particular concern is the prospect of crooks getting their hands on details of customers' upcoming stays. Beyond giving scammers much of the information they'd need to put together a convincing phishing email, the data could also tell them when someone is likely to be away from home. Travelodge hasn't specified whether future bookings are among those affected, but is warning customers to be particularly wary of unsolicited messages referring to their reservations. \"For example, someone may attempt to impersonate Travelodge, refer to your booking details to make their communications appear genuine, or persuade you to disclose additional personal or payment information,\" the email, signed by Travelodge's head of customer services Paul Gernon, reads. Travelodge specifically notes that it doesn't proactively contact guests via WhatsApp and says it will never ask customers to verify their bookings, update their personal details, or make a payment via email, phone, or messaging services. Travelodge also tells customers there's no need to contact the company if they receive a suspicious message. Those wanting to cancel their stay, on the other hand, will have to join the customer service queue. The hotel chain says it typically takes one to three business days to respond. ®",
-   "date_published": "2026-12-14T11:58:01+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5316337&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764711e095",
-   "_first_seen": "2026-12-14T11:58:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76471269ef": {
-   "title": "Microsoft says December security updates may fail on some PCs",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/14/Windows-Update-error.jpg\" alt=\"Windows-Update-error.jpg\"></p>Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October. [...]",
-   "date_published": "2026-12-14T11:53:53+00:00",
-   "authors": [
-    {
-     "name": "Sergiu Gatlan"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76471269ef",
-   "_first_seen": "2026-12-14T11:58:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764713cd0b": {
-   "title": "AWS sucht Schlupflöcher in den Regeln für KI-Agenten",
-   "url": "https://www.heise.de/news/AWS-sucht-Schlupfloecher-in-den-Regeln-fuer-KI-Agenten-11559764.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/AWS-sucht-Schlupfloecher-in-den-Regeln-fuer-KI-Agenten-11559764.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/1/4/0/26-IDP-NON-AWSGreenlightThumbnail-SocialMedia-YouTube-Illustration-en-US-1280x720-FINAL.2fd66c08f83d083925352c02ea329da16715a626-9c1d69fa372461d5.png\" alt=\"Der Schriftzug AWS Greenlight und vier Symbole mit sich vergrößernden Quadraten.\"></a></p><p>Mit Greenlight will AWS Regeln für KI-Agenten vor dem Einsatz mathematisch prüfen. Zudem erhalten Agenten eigene Identitäten in IAM.</p>",
-   "date_published": "2026-12-14T11:43:36+00:00",
-   "authors": [
-    {
-     "name": "Prof. Jonas Härtfelder"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764713cd0b",
-   "_first_seen": "2026-12-14T11:58:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764713cd03": {
-   "title": "MIT: Roboter navigiert ohne GPS mittels geografischer Kartierung",
-   "url": "https://www.heise.de/news/MIT-Roboter-navigiert-ohne-GPS-mittels-geografischer-Kartierung-11559702.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/MIT-Roboter-navigiert-ohne-GPS-mittels-geografischer-Kartierung-11559702.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/1/0/9/MIT_Meridian-4af3ce7c8a95f24a.jpeg\" alt=\"Das Foto links zeigt ein Tablet mit einer Übersichtskarte, das Foto rechts den vierrädrigen Roboter, mit denen die Test durchgeführt wurden.\"></a></p><p>Ohne GPS geht bei der Navigation kaum etwas. Das MIT ändert das mit einer speziellen Art der Cross-View-Geolokalisierung.</p>",
-   "date_published": "2026-12-14T11:43:36+00:00",
-   "authors": [
-    {
-     "name": "Oliver Bünte"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764713cd03",
-   "_first_seen": "2026-12-14T11:58:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76471cec0f": {
-   "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
-   "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
-   "content_html": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend. \n \nThe malware gave a potential attacker a way into an affected computer, and the company cannot confirm whether anyone used it. Genuine and tampered packages carried the same version number, 4.38.2, so",
-   "date_published": "2026-12-14T11:35:19+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiyjufa4WH-gwZG87Nx0CJ_YmG5Bl46lkaI5zcJjhbr-0KbGKT38S4h4cHPw1YYPS3Koi9QUpLWViVaVhr_dhS5_v-UPTQYrpBe6-urLNhip6pY2PMNXpPtgfrb7e7TkY3cOuK6wYl6GMTOUjR1IjKe04m_UEvfxITL5SSIyQ6Ptcep1Ux44Y69PoOb6LU/s1600/mailbird.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76471cec0f",
-   "_first_seen": "2026-12-14T11:58:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76471e5c63": {
-   "title": "AOK-Statistik: Junge Männer haben sich zum GTA-6-Launch 31 Prozent mehr krank gemeldet",
-   "url": "https://www.golem.de/news/aok-statistik-junge-maenner-haben-sich-zum-gta-6-launch-31-prozent-mehr-krank-gemeldet-2612-216339.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216339-613861-613859_rc.jpg\" width=\"416\" height=\"234\" alt=\"216339-613861-613859_rc.jpg\">Gerade Männer der Gen-Z freuten sich offenbar so sehr über GTA 6, dass sie spontan mit Attest arbeitsunfähig wurden. (<a href=\"https://www.golem.de/specials/gta-6/\">GTA 6</a>, <a href=\"https://www.golem.de/specials/games/\">Spiele</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216339&amp;page=1&amp;ts=1797247322\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-14T11:25:08+00:00",
-   "authors": [
-    {
-     "name": "Oliver Nickel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76471e5c63",
-   "_first_seen": "2026-12-14T11:58:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76471e5c58": {
-   "title": "Anzeige: Bestseller-Dashcam fürs Auto mit 4K, HDR, GPS zum Tiefpreis bei Amazon",
-   "url": "https://www.golem.de/news/anzeige-bestseller-dashcam-fuers-auto-mit-4k-hdr-gps-zum-tiefpreis-bei-amazon-2612-216340.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216340-613870-613868_rc.jpg\" width=\"416\" height=\"234\" alt=\"216340-613870-613868_rc.jpg\">Eine beliebte Dashcam fürs Auto mit 4K-Auflösung, HDR-Technologie, GPS und 4G-Option zur Fernüberwachung ist bei Amazon reduziert. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>, <a href=\"https://www.golem.de/specials/gps/\">GPS</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216340&amp;page=1&amp;ts=1797246901\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-14T11:25:08+00:00",
-   "authors": [
-    {
-     "name": "Antje Lüth"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76471e5c58",
-   "_first_seen": "2026-12-14T11:58:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76471eb14c": {
-   "title": "Speicherkrise: Kosten für Hardware bei Wikimedia haben sich verdreifacht",
-   "url": "https://www.heise.de/news/Speicherkrise-Kosten-fuer-Hardware-bei-Wikimedia-haben-sich-verdreifacht-11559431.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Speicherkrise-Kosten-fuer-Hardware-bei-Wikimedia-haben-sich-verdreifacht-11559431.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/9/7/2/1-1024px-Wikimedia_Foundation_Servers_2015-54-ef34a11985f0ae64.jpeg\" alt=\"Fischaugenaufnahme eines gefüllten Serverschranks mit Verkabelung\"></a></p><p>Die Speicherkrise und explodierende Kosten für IT-Hardware treffen auch die Wikipedia. Laut Wikimedia haben sich die Hardwareausgaben verdreifacht.</p>",
-   "date_published": "2026-12-14T11:22:45+00:00",
-   "authors": [
-    {
-     "name": "Martin Holland"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76471eb14c",
-   "_first_seen": "2026-12-14T11:58:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76471eb14a": {
-   "title": "heise-Angebot: Microsoft-Cloud: Tokens in Entra ID absichern",
-   "url": "https://www.heise.de/news/heise-security-Webinar-Die-Tokens-der-Microsoft-Cloud-sichern-11557664.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/heise-security-Webinar-Die-Tokens-der-Microsoft-Cloud-sichern-11557664.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/0/8/2/Entra-Tokens_ticker_1920x1080-b1cbba796cab4781.png\" alt=\"\"></a></p><p>Tokens sind die Achillesferse von Entra. Dieses Webinar zeigt, wie Angreifer sie missbrauchen. Sie lernen, wie Sie das verhindern und Ihre Cloud absichern.</p>",
-   "date_published": "2026-12-14T11:22:45+00:00",
-   "authors": [
-    {
-     "name": "Jürgen Schmidt"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76471eb14a",
-   "_first_seen": "2026-12-14T11:58:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76471eb148": {
-   "title": "1000 US-Dollar gespendet, 60 angekommen: GitHub zahlt Maintainern nach",
-   "url": "https://www.heise.de/news/GitHub-Sponsors-Abrechnungsfehler-verbuchte-Einmalspenden-als-Gebuehren-11559486.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/GitHub-Sponsors-Abrechnungsfehler-verbuchte-Einmalspenden-als-Gebuehren-11559486.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/0/0/0/shutterstock_1569354004-8931fa75d91a910d.jpeg\" alt=\"Github-Logo an Gebäudewand\"></a></p><p>Bei einmaligen Spenden landete in einigen Fällen nur der Gebührenanteil oder gar nichts bei den Empfängern. GitHub hat den Fehler behoben und zahlt nach.</p>",
-   "date_published": "2026-12-14T11:22:45+00:00",
-   "authors": [
-    {
-     "name": "Matthias Parbel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76471eb148",
-   "_first_seen": "2026-12-14T11:58:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76471fcc3a": {
-   "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
-   "url": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/12/exploit-cyberattack-hacking.webp\" alt=\"exploit-cyberattack-hacking.webp\"></p><p>A Chinese-speaking actor likely leveraged Artex to plant webshells as ransomware groups started exploiting NemesIIS.</p> \n<p>The post <a href=\"https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/\">US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-14T11:14:50+00:00",
-   "authors": [
-    {
-     "name": "Ionut Arghire"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76471fcc3a",
-   "_first_seen": "2026-12-14T11:58:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764718f0a5": {
-   "title": "The FCC must secure the nervous system of the AI age",
-   "url": "https://cyberscoop.com/fcc-chinese-optical-transceivers-ai-data-center-security-op-ed/",
-   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2300520140.jpg\" alt=\"GettyImages-2300520140.jpg\"></p><p>America is racing to build the world’s most powerful artificial intelligence infrastructure. Amazon, Google, Meta and Microsoft are investing hundreds of billions of dollars in advanced chips, data centers, power and high-speed networks. But securing the chip does not secure the system.</p> \n \n \n \n<p>The most advanced graphics processing unit is of little value if it cannot communicate with thousands of other processors. That communication depends on optical transceivers, devices that convert electrical signals into light and back across fiber-optic networks. Modern modules may contain firmware, microcontrollers, memory and digital signal processing.</p> \n \n \n \n<p>At AI scale, these components are not accessories. They are part of the nervous system of modern computing.</p> \n \n \n \n<p>That is why the Federal Communications Commission is right to examine restrictions on new Chinese optical transceivers, and why America’s technology leaders should help make that policy workable.</p> \n \n \n \n<p>The strongest case for action does not depend on sensational claims or proof that a Chinese transceiver has already compromised an American hyperscale data center. National security policy should not wait for catastrophe before addressing structural vulnerabilities. We verify aircraft components before they fail, protect nuclear supply chains before sabotage and diversify energy supplies before dependence becomes coercion. We should apply the same common sense to AI.</p> \n \n \n \n<p>Counterpoint Research estimates that Chinese suppliers, including Zhongji Innolight and Eoptolink, account for roughly two-thirds of global optical transceiver supply. Hyperscale data centers need enormous numbers of these devices, so such concentration warrants scrutiny.</p> \n \n \n \n<p>The question is simple: Should the United States deepen its reliance on suppliers under the jurisdiction of a major geopolitical competitor for an indispensable layer of American AI infrastructure?</p> \n \n \n \n<p>This is not an accusation against every Chinese manufacturer. It is risk management across four dimensions: confidentiality, meaning unauthorized disclosure of information; integrity, meaning manipulation of firmware and communications; availability, meaning disruption and shortages in a crisis; and strategic dependency, meaning adversarial leverage over technology America cannot readily replace.</p> \n \n \n \n<p>The last may be the most consequential. An adversary need not compromise a single device if it can constrain the supply of components essential to American prosperity, military readiness and technological leadership.</p> \n \n \n \n<p>The hyperscalers have a legitimate concern: trusted alternatives cannot immediately match today’s volumes. Policymakers must weigh manufacturing capacity, qualification cycles, materials and costs. But difficulty of substitution is not a case for permanent dependence. It is evidence of vulnerability. If replacement takes years, diversification must begin now.</p> \n \n \n \n<p>Huawei offers a cautionary lesson. Addressing security concerns after telecommunications equipment becomes deeply embedded can require costly, prolonged replacement. The technologies and risks are not identical, but the principle holds: prevention is cheaper than rip-and-replace.</p> \n \n \n \n<p>The FCC has an important role through its national security authorities, including the Covered List and its equipment-authorization framework. Any restriction must rest on applicable law and be tailored to specific products and risks. The goal is neither an indiscriminate overnight ban nor the unnecessary removal of existing equipment. It is a disciplined transition.</p> \n \n \n \n<p>The FCC should advance restrictions on new high-risk Chinese models, particularly next-generation products, before they become entrenched. Existing deployments warrant pragmatic treatment. Critical components need verifiable hardware, firmware and ownership provenance, while government and industry establish measurable milestones tied to trusted-supplier capacity and realistic qualification schedules.</p> \n \n \n \n<p>Security must be the objective. Practical implementation must be the discipline.</p> \n \n \n \n<p>Restrictions alone are not enough. Washington must pair them with an industrial strategy that expands trusted manufacturing in America and allied nations. Applied Optoelectronics, Coherent and Lumentum are part of the solution, alongside trusted international partners. Durable diversification also requires attention to lasers, materials, advanced packaging, testing, qualification and skilled workers.</p> \n \n \n \n<p>The objective is not self-sufficiency. America need not make every component at home. It needs a resilient supply base that no single adversary can threaten.</p> \n \n \n \n<p>The AI buildout presents an extraordinary opportunity. Demand for optics, networking and photonics can rebuild trusted industrial capacity, provided government offers a credible transition path and industry invests in resilience. A secure supply policy can strengthen American competitiveness rather than slow it.</p> \n \n \n \n<p>This should not be partisan. Congress, the FCC, national security agencies and technology leaders share a responsibility that transcends administrations. A great nation should not voluntarily place the foundations of its future power outside its control.</p> \n \n \n \n<p>America should trade globally, build with allies and compete on innovation, price and performance. But the cheapest component today may carry the highest national cost tomorrow. The hyperscalers should be part of the solution, not merely opponents of restrictions.</p> \n \n \n \n<p>FCC Chairman Brendan Carr should act decisively within the commission’s lawful authority, while Congress and the administration support trusted domestic and allied capacity. America cannot win the AI race by securing the brain of the system while surrendering strategic control over its nervous system.</p> \n \n \n \n<p>America should not enter the AI age dependent on a potential adversary for the nervous system of its most critical computing infrastructure.</p> \n \n \n \n<p><em>Philip Niedermair is chairman of the Technology Advancement Center Advisory Board and a senior adviser to the Cyberspace Solarium Commission 2.0 and to CyKor.</em></p> \n \n \n \n<p><em>Glenn Faillace is a career U.S. Intelligence Community officer who recently retired from the National Security Agency. He held multiple assignments in the Executive Office of the President, the Office of the Director of National Intelligence and the Defense Department, focusing on technology, cybersecurity, operations and strategy development.</em></p> \n<p>The post <a href=\"https://cyberscoop.com/fcc-chinese-optical-transceivers-ai-data-center-security-op-ed/\">The FCC must secure the nervous system of the AI age</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
-   "date_published": "2026-12-14T11:06:50+00:00",
-   "authors": [
-    {
-     "name": "Greg Otto"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764718f0a5",
-   "_first_seen": "2026-12-14T11:58:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764718f9ed": {
-   "title": "Fünf Jahre Energy Sharing: Wie das Stromteilen in Österreich zum Massenphänomen wird",
-   "url": "https://www.golem.de/news/fuenf-jahre-energy-sharing-wie-das-stromteilen-in-oesterreich-zum-massenphaenomen-wird-2612-216330.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216330-613832-613830_rc.jpg\" width=\"416\" height=\"234\" alt=\"216330-613832-613830_rc.jpg\">Fast 18.000 Energiegemeinschaften gibt es inzwischen in Österreich. Warum ein solcher Boom in Deutschland ausbleibt. Ein Bericht von Erich Moechel (<a href=\"https://www.golem.de/specials/energie-und-klima/\">Energie &amp; Klima</a>, <a href=\"https://www.golem.de/specials/smartgrid/\">Smart Grid</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216330&amp;page=1&amp;ts=1797246002\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-14T11:06:34+00:00",
-   "authors": [
-    {
-     "name": "Erich Moechel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764718f9ed",
-   "_first_seen": "2026-12-14T11:58:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76471974b8": {
-   "title": "heise+ | Günstig zocken trotz Konsolen-Preisexplosion: Diese Alternativen gibt es",
-   "url": "https://www.heise.de/ratgeber/Guenstig-zocken-trotz-Konsolen-Preisexplosion-Diese-Alternativen-gibt-es-11501840.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "content_html": "<p><a href=\"https://www.heise.de/ratgeber/Guenstig-zocken-trotz-Konsolen-Preisexplosion-Diese-Alternativen-gibt-es-11501840.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/1/8/9/7/8/9/shutterstock_2126090801-f6ac752f5212d720.jpeg\" alt=\"Two,Children,Small,Caucasian,Brother,And,Sister,Happy,Children,Siblings\"></a></p><p>Aktuelle PC- und Konsolen-Hardware scheinen bald unbezahlbar. Doch Spaß hat man auch mit gebrauchter und alter Hardware. Tipps fürs Gaming mit wenig Budget.</p>",
-   "date_published": "2026-12-14T11:03:06+00:00",
-   "authors": [
-    {
-     "name": "Alexander Spier"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76471974b8",
-   "_first_seen": "2026-12-14T11:58:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76471974b7": {
-   "title": "GitHub Sponsors: Abrechnungsfehler verbuchte Einmalspenden als Gebühren",
-   "url": "https://www.heise.de/news/GitHub-Sponsors-Abrechnungsfehler-verbuchte-Einmalspenden-als-Gebuehren-11559486.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/GitHub-Sponsors-Abrechnungsfehler-verbuchte-Einmalspenden-als-Gebuehren-11559486.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/0/0/0/shutterstock_1569354004-8931fa75d91a910d.jpeg\" alt=\"Github-Logo an Gebäudewand\"></a></p><p>Bei einmaligen Spenden landete in einigen Fällen nur der Gebührenanteil oder gar nichts bei den Empfängern. GitHub hat den Fehler behoben und zahlt nach.</p>",
-   "date_published": "2026-12-14T11:03:06+00:00",
-   "authors": [
-    {
-     "name": "Matthias Parbel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76471974b7",
-   "_first_seen": "2026-12-14T11:58:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76471974b6": {
-   "title": "Teils kritische Lücken in Citrix NetScaler und SecurAccess gestopft",
-   "url": "https://www.heise.de/news/Citrix-stopft-Sicherheitsluecken-in-NetScaler-und-SecurAccess-11559480.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Citrix-stopft-Sicherheitsluecken-in-NetScaler-und-SecurAccess-11559480.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/9/9/7/shutterstock_2200566215-75c6b9c4fb7e33e2.jpeg\" alt=\"Eine Lupe mit einem Warnsymbol auf blauem Hintergrund\"></a></p><p>Citrix hat seinen ersten Patchday begangen und stopft diverse Sicherheitslücken in mehreren Produkten. Einige ermöglichen Codeeinschleusung.</p>",
-   "date_published": "2026-12-14T11:03:06+00:00",
-   "authors": [
-    {
-     "name": "Dirk Knop"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76471974b6",
-   "_first_seen": "2026-12-14T11:58:19+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e764722e422": {
    "title": "Duo-Gram: App erzeugt schwebende Bilder auf iPhone Duo",
    "url": "https://www.golem.de/news/duo-gram-app-erzeugt-schwebende-bilder-auf-iphone-duo-2612-216353.html",
@@ -13302,6 +13085,32 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76445bf1d3",
    "_first_seen": "2026-12-19T11:02:07+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76445e7afd": {
+   "title": "GPT-Live-1.2: ChatGPT tritt in die physische Welt ein",
+   "url": "https://www.golem.de/news/gpt-live-1-2-chatgpt-tritt-in-die-physische-welt-ein-2612-216566.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216566-614994-614992_rc.jpg\" width=\"416\" height=\"234\" alt=\"216566-614994-614992_rc.jpg\">ChatGPT schaut jetzt durch die Kamera und redet live mit. OpenAI selbst warnt allerdings vor Fehlern. (<a href=\"https://www.golem.de/specials/chatgpt/\">ChatGPT</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216566&amp;page=1&amp;ts=1797680042\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-19T11:40:49+00:00",
+   "authors": [
+    {
+     "name": "Andreas Donath"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76445e7afd",
+   "_first_seen": "2026-12-19T11:58:48+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7644590f4b": {
+   "title": "Gemini Helium: Google präsentiert die nächste KI",
+   "url": "https://www.heise.de/news/Gemini-Helium-Google-praesentiert-die-naechste-KI-11566710.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Gemini-Helium-Google-praesentiert-die-naechste-KI-11566710.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/6/3/9/google-gemini-shutterstock-8ca59f6731c08865.jpeg\" alt=\"Finger schwebt über Gemini-App-Icon auf dem Smartphone-Bildschirm.\"></a></p><p>Googles neues KI-Modell Gemini Helium soll seinen Vorgänger Hydrogen in bestimmten Punkten deutlich toppen.</p>",
+   "date_published": "2026-12-19T11:12:07+00:00",
+   "authors": [
+    {
+     "name": "Niklas Engelking"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7644590f4b",
+   "_first_seen": "2026-12-19T11:58:48+00:00"
   }
  }
 }
