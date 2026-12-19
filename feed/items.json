@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-19T15:59:25+00:00",
+ "updated": "2026-12-19T16:38:23+00:00",
  "last_snapshot": {
   "item_count": 100,
   "oldest": "2026-12-18T14:24:50+00:00",
-  "newest": "2026-12-19T15:28:39+00:00",
-  "new_items": 4
+  "newest": "2026-12-19T16:37:31+00:00",
+  "new_items": 1
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764743f5d0": {
@@ -174,90 +174,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764749a6e9",
-   "_first_seen": "2026-12-14T17:16:39+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76474a4298": {
-   "title": "Anzeige: Kopfhörer mit Live-Übersetzung für 37,99 Euro bei Amazon",
-   "url": "https://www.golem.de/news/anzeige-kopfhoerer-mit-live-uebersetzung-fuer-37-99-euro-bei-amazon-2612-216367.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216367-613987-613985_rc.jpg\" width=\"416\" height=\"234\" alt=\"216367-613987-613985_rc.jpg\">Kabellose Kopfhörer mit Live-Übersetzung, Hi-Res-Audio, LDAC und ANC für Musik und Konferenz gibt es zum Sparpreis bei Amazon. (<a href=\"https://www.golem.de/specials/kopfhoerer/\">Kopfhörer</a>, <a href=\"https://www.golem.de/specials/audio-video/\">Audio/Video</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216367&amp;page=1&amp;ts=1797265862\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-14T16:34:31+00:00",
-   "authors": [
-    {
-     "name": "Antje Lüth"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76474a4298",
-   "_first_seen": "2026-12-14T17:16:39+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76474b2213": {
-   "title": "Akira: Ermittler melden Erfolg gegen berüchtigte Cyber-Erpresser",
-   "url": "https://www.spiegel.de/netzwelt/web/akira-ermittler-melden-erfolg-gegen-beruechtigte-cyber-erpresser-a-65b826a9-851a-48d3-9b5b-0c6a7254e8b2#ref=rss",
-   "content_html": "Die Ransomware-Gruppierung Akira soll für Schäden in Höhe Hunderter Millionen Euro verantwortlich sein. Jetzt hat eine internationale Behördenaktion die Kommunikation der Cyberkriminellen getroffen.",
-   "date_published": "2026-12-14T16:28:53+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://cdn.prod.www.spiegel.de/images/8ef96569-2b36-4769-8d1a-a445e16d9261_w520_r2.08_fpx68.16_fpy44.98.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76474b2213",
-   "_first_seen": "2026-12-14T17:16:39+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764734acb3": {
-   "title": "British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June",
-   "url": "https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/",
-   "content_html": "<p>The British government did not give details of the attack but said it had only a limited impact and did not threaten the energy supply.</p> \n<p>The post <a href=\"https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/\">British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-14T16:18:57+00:00",
-   "authors": [
-    {
-     "name": "Associated Press"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764734acb3",
-   "_first_seen": "2026-12-14T17:16:39+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764735fb93": {
-   "title": "Microsoft-Störung: Microsoft meldet erneut Probleme mit Onlinediensten",
-   "url": "https://www.spiegel.de/netzwelt/web/microsoft-stoerung-microsoft-meldet-erneut-probleme-mit-onlinediensten-a-ab151c71-5713-4c7b-bfb9-9885f686d58d#ref=rss",
-   "content_html": "Erst vor wenigen Wochen gab es einen lang andauernden Ausfall von Microsoft-Systemen. Seit dem Montagmorgen berichten Nutzer von neuen Problemen. Nun hat sich der Konzern geäußert.",
-   "date_published": "2026-12-14T16:10:31+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://cdn.prod.www.spiegel.de/images/ac7477db-d946-42bd-88be-64f668cc73eb_w520_r2.08_fpx47.98_fpy50.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764735fb93",
-   "_first_seen": "2026-12-14T17:16:39+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76473700bf": {
-   "title": "Hohe Speicherpreise: Corsair verschickt DDR5-RAM statt RGB-Attrappen",
-   "url": "https://www.golem.de/news/hohe-speicherpreise-corsair-verschickt-ddr5-ram-statt-rgb-attrappen-2612-216363.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216363-613975-613973_rc.jpg\" width=\"416\" height=\"234\" alt=\"216363-613975-613973_rc.jpg\">Ein Corsair-Kunde hat für 50 US-Dollar ein RGB-Set bestellt. Die Lieferung war allerdings mehr wert. (<a href=\"https://www.golem.de/specials/ram/\">RAM</a>, <a href=\"https://www.golem.de/specials/rechenzentrum/\">Rechenzentrum</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216363&amp;page=1&amp;ts=1797263641\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-14T16:03:49+00:00",
-   "authors": [
-    {
-     "name": "Mike Faust"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76473700bf",
-   "_first_seen": "2026-12-14T17:16:39+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647374dac": {
-   "title": "There’s a swarm of agents at work in your enterprise — who they are and what are they doing?",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/14/sponsored-theres-a-swarm-of-agents-at-work-in-your-enterprise-who-they-are-and-what-are-they-doing/5315796",
-   "content_html": "Anyone running a business knows that managing people is difficult. Deciding who should do what and who's doing what they shouldn't is challenging enough. Now imagine that those people work at digital speed everywhere in the business. They're taking it into their own hands to visit parts of the building where they shouldn't go and sharing credentials to gain access. And there are tens or even hundreds of thousands of them. That's the problem facing organizations in an era of agentic AI. We're in a period of unprecedented sprawl as small autonomous digital agents spread across teams and environments with no consistent way to oversee them. It's the next stage of shadow AI, and it has Brian Trzupek, SVP of product at DigiCert, worried. Agentic AI is evolving so quickly that the shape of the problem is changing too quickly for organizations to keep up, he warns. \"Every two weeks there is a whole new class of agents that was born without you even understanding that it happened,\" he says. \"That pace of change is introducing new ways for things to execute at a rate that detection can't keep up with.\" The volume of agents is set to grow exponentially based on AI deployment figures. According to the DigiCert AI Trust Outlook 2026, 75 percent of respondents had deployed four or more AI-powered systems in six months, and 35 percent had deployed more than ten. Yet the inventory process lags the deployment significantly. Only 64 percent of respondents to the survey had even started identifying and inventorying their AI systems. Agents that anyone can spin up can go rogue or be hijacked or simply forgotten. That leaves lingering risks in your infrastructure. And you can't control them if you don't know what's there. How did organizations end up in this situation, and how do they start fixing the problem and getting control of the agentic landscape? How agent sprawl happens Agent sprawl may be huge but it starts small. A single employee experiment can quickly bloom into an army of disconnected, unsecured agents. How organizations identify those agents may be different. Some will count MCP servers and tool calls as agentic. Some focus on APIs. Endpoint tools may just see the application as a macro shell, but the agents are the sessions running inside it. \"That session can also have child sessions, and so everything about that first session is true for all the children,\" Trzupek adds. To find the agents, organizations tend to corral one area and look for blind spots before moving on. The problem is that the tools change too quickly for that to be effective, and the agent volume is rising quickly. Trzupek gives scheduled tasks in Claude as an example. \"I can create scheduled tasks that are agents with authority and privilege and authorization, and a month ago there was really no detection for that,\" he says. Anthropic now gives enterprise admins the ability to manage scheduled tasks. Inherited credentials and hijacked agents The danger here is that an agent using an employee's credentials can interact with production systems and sensitive data they contain. Child agents can inherit their parent agent's credentials, and this is a frequent occurrence. The DigiCert report found that fewer than half of respondents gave every agent its own identity. These credentials can give agents that a person didn't create themselves access to confidential information. And with dangers such as prompt injection, there's also a risk of agent hijacking. Agent autonomy — which is one of agentic AI's basic tenets — means that nobody is watching each step to identify inappropriate actions. Every new agentic experiment adds more identities and credentials that teams can't easily inventory, making the problem worse. The DigiCert report found that 78 percent of respondents had already suffered from AI-related security incidents or found AI-related vulnerabilities. Agents can also stay active for a long time. An employee who creates a dashboard fed by AI agents will potentially want to keep it working for years and will rely on the agents to keep feeding it. \"So you end up with a boatload of agents behind that thing that are gathering the data, keeping it live, and refreshing it,\" he says. And of course, it's unlikely that employee will be collaborating with others on the same thing. Somewhere, half a company away, another employee will be doing something similar, drawing on the same data, but using agents of their own. Forgotten agents and the bill they run up Because these agents are so cheap to build and run, there's little incentive for employees to find and clean them, even after they outlive their purpose. Trzupek has personal experience of this. He recalls an incident where a Node.js vulnerability was disclosed. \"The security team hit me up and said, 'Hey, Trzupek, here's these nine agents that you've authored and they have this Node vulnerability,'\" he remembers wryly. \"They're just ephemeral artifacts of a journey I took at one point. They were not even being used and I forgot they were even there.\" Zombie agents don't just cost security effort. They also burn through far more tokens than code reasoning and code chat (up to 1,000 times more, according to the Stanford Digital Economy Lab). They do so unpredictably, busting AI budgets in strange and unusual ways. The same Stanford study found that a single task can vary by a factor of 30 in its token use, and that more tokens don't necessarily lead to more accuracy. No wonder then that McKinsey found 93 percent of organizations exceeding their AI budgets. That budgetary load can be hidden on the budget sheet. For example, agents might be generating data and using up storage resources with long-lived files and accounts that the organization doesn't really need. The compliance exposure According to the DigiCert report, only 53 percent of organizations can fully trace AI decisions back to the models and data behind them. If you can't list your agents and show how you control them, that makes it difficult to talk convincingly with auditors about them. With regulation moving toward continuous compliance rather than point-in-time audits, that's becoming more worrisome for the average organization. More guidance is focusing on AI specifically, such as Singapore's non-binding Model AI Governance Framework for Agentic AI, which recommends that individuals be held accountable for specific agents. These join existing regulations that are already strict about internal controls. \"There are already policies about attestation of data sovereignty and about data execution within the U.S. federal world,\" says Trzupek. \"You're now seeing some laddering up of access controls.\" Why legacy identity management falls short Existing identity management controls won't cut it in the era of agentic AI sprawl. They were built for humans and deterministic software, not agents that spawn sub-agents, points out DigiCert's New Trust Architecture for AI white paper. NIST also points out that bearer tokens and static API keys are not proofs of identity. These things are broad and unscoped and open to theft. A blueprint for regaining control Instead, suggests Trzupek, what's needed is a blueprint for regaining control. It contains four areas: Discovery and visibility That starts with inventory by prioritization. \"Go figure out the most important area to investigate, and learn about that to build your inventory. That's how you get to know what you don't know,\" he says. \"Then you can take that learning and apply it to the next area and the next area.\" Prioritize agents holding auth tokens that outlive a single request and that touch corporate resources, he advises. It's also worth differentiating agents you build versus agents that you buy via SaaS. They will provide different network signals, and you control the compute for one but not the other. Identity management Trzupek describes this as the day-one guardrail. If the agent exists in a known context, such as on a laptop ",
-   "date_published": "2026-12-14T16:01:52+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5315798&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647374dac",
    "_first_seen": "2026-12-14T17:16:39+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e76475941d4": {
@@ -12560,6 +12476,19 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764463f14b",
    "_first_seen": "2026-12-19T15:59:25+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e76447bcf0f": {
+   "title": "Oxnard Union confirms data breach two weeks after cyberattack",
+   "url": "https://databreaches.net/2026/12/19/oxnard-union-confirms-data-breach-two-weeks-after-cyberattack/",
+   "content_html": "Here’s another recent breach where threat actors reached out directly to those affected when a district didn’t respond to their demands. Makena Huey reports: Oxnard Union High School District administration confirmed Dec. 18 that some student’s and staff member’s personal data was compromised in a cyberattack two weeks earlier. The confirmation came in a message...",
+   "date_published": "2026-12-19T16:37:31+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e76447bcf0f",
+   "_first_seen": "2026-12-19T16:38:23+00:00"
   }
  }
 }
