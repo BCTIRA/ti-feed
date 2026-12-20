@@ -1,119 +1,12 @@
 {
- "updated": "2026-12-20T16:51:23+00:00",
+ "updated": "2026-12-20T17:47:38+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-18T22:04:29+00:00",
-  "newest": "2026-12-20T16:47:33+00:00",
-  "new_items": 4
+  "oldest": "2026-12-18T22:12:54+00:00",
+  "newest": "2026-12-20T17:08:11+00:00",
+  "new_items": 2
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7647fc6169": {
-   "title": "Mailbird tells Windows users to reinstall OS after malware found in official downloads",
-   "url": "https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702",
-   "content_html": "Email client maker Mailbird is advising some Windows users to reinstall their operating system after hackers slipped malware into its official software downloads and in-app updates. In a security advisory, the company said Windows x64 installation and update packages for version 4.38.2 of Mailbird Next, its newer email client, had been modified to include malware. The dodgy downloads and their legitimate counterparts both carried the 4.38.2 version number, so running that version doesn't necessarily mean a user's machine is infected. Mailbird says it has notified all potentially affected customers, but hasn't said how many there are and didn’t respond to The Register’s questions. Mac and mobile users escaped the attack. The company released version 4.39.1, which automatically checks for and removes the identified malware and displays an in-app security alert if it finds anything nasty lurking on the machine. However, Mailbird is recommending that customers whose computers were infected go one step further and perform a clean installation of Windows, since removing the malware doesn't rule out the possibility that attackers made other changes to their machines. The malware appears to have given whoever was behind the attack a foothold on infected computers rather than being designed specifically to pilfer emails. \"It was a broad access malware and not specifically targeting Mailbird email/data,\" the company said. \"We cannot confirm whether that potential access was used on any individual computer.\" Affected customers are also being advised to change passwords for email and other sensitive accounts from a separate, trusted device, revoke active sessions and app passwords where possible, and review which applications have access to their accounts. Mailbird said it removed the compromised downloads from their original URLs and notified Cloudflare and the relevant DNS providers in an effort to disrupt the malware's communications. The company has also published two domains associated with the malware and the SHA-256 hash of the tampered installer to help enterprise security teams identify potentially compromised machines. It cautioned, however, that connections to the primary malware domain aren't necessarily evidence of data theft, and that an absence of such connections in logs doesn't rule out compromise. While Mailbird says it has investigated the root cause of the incident, reverse-engineered the malware, and introduced additional security measures, it hasn't publicly explained how the attackers were able to tamper with its software packages in the first place, or how long the malicious downloads were available. Mailbird did not respond to The Register's questions. For Mailbird, customers who dutifully kept their software up to date, the prospect of reinstalling an entire operating system as a result is a particularly bitter pill to swallow. ®",
-   "date_published": "2026-12-15T17:36:06+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5316712&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647fc6169",
-   "_first_seen": "2026-12-15T17:45:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647fcc278": {
-   "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
-   "url": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/12/Doppel.jpg\" alt=\"Doppel.jpg\"></p><p>Doppel’s platform protects companies and individuals from AI impersonation, deception, phishing, and fraud.</p> \n<p>The post <a href=\"https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/\">Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-15T17:33:40+00:00",
-   "authors": [
-    {
-     "name": "Ionut Arghire"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647fcc278",
-   "_first_seen": "2026-12-15T17:45:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647fe1c50": {
-   "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-   "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
-   "content_html": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. \n \nThe malicious commits made to the repository \"plant credential-harvesting hooks in four continuous integration (CI) scripts and patch the repository's own log redactor to let the stolen data through — converting its public GitHub",
-   "date_published": "2026-12-15T17:24:31+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjbHvEFIj2ZdbM1hjNCqqefREg3Gp6CbdobbbFPmFBq1ba3uS2wagC5DZGwgO5AdYJqX2T93A-O72mXr0tR8GlhJgbXcUjHUIFghio_2FNnWCyAFiaNQbWvb-Z9XNY0YaLEYv_ctGExQjncFvJ0sMOLQ6rq5hkFD13zHFxoZ3-n91FB98y35tpeaC3Asu8V/s1600/bex.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647fe1c50",
-   "_first_seen": "2026-12-15T17:45:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647fe1c45": {
-   "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
-   "url": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
-   "content_html": "Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week. \n \nThose keys held about 102.83 BTC in August, and each key alone is sufficient to move any Bitcoin it holds. The researchers never used the keys, and they are not publishing them or the addresses they",
-   "date_published": "2026-12-15T17:24:31+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh2twyvoA5J5un4Ux9nHdaa2Bgok-JKxSBV-X19OY1_6Z4rxQVCtUH_lJarI6_j2DOW4o89zORemDpGy_8eT93lVuZjSqWy8bLSJqeSJz-s3ikhgjWbMJMS7qbPj_jmTkWi3pjkA8EVakhpDjrUIy5DebSXm_c3zHtjOQOLDl7HLARwO7_IXfvwKCmNlI0/s1600/bitcoin-taproot.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647fe1c45",
-   "_first_seen": "2026-12-15T17:45:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647f8e181": {
-   "title": "Anzeige: Steelseries Apex 3 RGB-Gaming-Tastatur jetzt unter 50 Euro bei Amazon",
-   "url": "https://www.golem.de/news/anzeige-steelseries-apex-3-rgb-gaming-tastatur-jetzt-unter-50-euro-bei-amazon-2612-216412.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216412-614209-614207_rc.jpg\" width=\"416\" height=\"234\" alt=\"216412-614209-614207_rc.jpg\">Die Steelseries Apex 3 tippt dank Membrantechnik leise, übersteht verschüttete Getränke und bringt eine magnetische Handballenauflage mit. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216412&amp;page=1&amp;ts=1797354002\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-15T17:05:53+00:00",
-   "authors": [
-    {
-     "name": "Boris Connemann"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647f8e181",
-   "_first_seen": "2026-12-15T17:45:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647f90ac6": {
-   "title": "EU-Parlament beschließt neue Regeln gegen Zahlungsbetrug",
-   "url": "https://www.heise.de/news/EU-Parlament-beschliesst-neue-Regeln-gegen-Zahlungsbetrug-11562073.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/EU-Parlament-beschliesst-neue-Regeln-gegen-Zahlungsbetrug-11562073.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/2/9/4/shutterstock_2258159717-1759722f9ae26448.jpeg\" alt=\"Ein älterer Mann sitzt vor einem Laptop und hält eine Karte in der Hand.\"></a></p><p>Das EU-Parlament hat Zahlungsdiensteverordnung und PSD3 verabschiedet: mehr Betrugsschutz, Transparenz und Pflichten für Banken und Plattformen.</p>",
-   "date_published": "2026-12-15T17:04:51+00:00",
-   "authors": [
-    {
-     "name": "Stefan Krempl"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647f90ac6",
-   "_first_seen": "2026-12-15T17:45:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647faa8d0": {
-   "title": "Seagate: HDDs für 2027 weitgehend verkauft, Preisdecke nicht erreicht",
-   "url": "https://www.heise.de/news/Seagate-HDDs-fuer-2027-weitgehend-verkauft-Preisdecke-nicht-erreicht-11562049.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Seagate-HDDs-fuer-2027-weitgehend-verkauft-Preisdecke-nicht-erreicht-11562049.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/2/8/0/shutterstock_1489921727-d6c89bed1be1d5f5.jpeg\" alt=\"Draufsicht auf geöffnete Festplatten mit Platten und Schreib-Lese-Köpfen.\"></a></p><p>Festplatten bleiben 2027 knapp. Nicht zugewiesene Kapazitäten will Seagate teuer verkaufen, um die Zahlungsbereitschaft zu ermitteln.</p>",
-   "date_published": "2026-12-15T16:54:32+00:00",
-   "authors": [
-    {
-     "name": "Mark Mantel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647faa8d0",
-   "_first_seen": "2026-12-15T17:45:19+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e76460b227b": {
    "title": "Oracle AI cloud backlog takes a hit from US chip restrictions",
    "url": "https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690",
@@ -10429,6 +10322,34 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7644d276ef",
    "_first_seen": "2026-12-20T16:51:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7644e9fbc9": {
+   "title": "„Fast Tech“ als Weihnachtsgeschenk – die versteckten Risiken",
+   "url": "https://www.heise.de/news/Fast-Tech-als-Weihnachtsgeschenk-die-versteckten-Risiken-11567324.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Fast-Tech-als-Weihnachtsgeschenk-die-versteckten-Risiken-11567324.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/9/4/6/black-friday-01-c814ff5fa45ad1f3.jpeg\" alt=\"Ein Mitarbeiter von DHL steht in einem Versandzentrum vor Massen an Paketen.\"></a></p><p>Kleine LED-Leselampen, elektrische Handwärmer oder blinkende Leuchtdeko: Viele solcher Gadgets haben einen unsichtbaren Preis.</p>",
+   "date_published": "2026-12-20T17:08:11+00:00",
+   "authors": [
+    {
+     "name": "Larissa Schwedes"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7644e9fbc9",
+   "_first_seen": "2026-12-20T17:47:38+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7644eb2f0e": {
+   "title": "Senate approves FISA renewal, sending it to Trump",
+   "url": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
+   "content_html": "Lawmakers voted 73-25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act in a final flurry of legislating before Democrats retake control of Congress next month.",
+   "date_published": "2026-12-20T16:55:43+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/capitol_congress_a241a30d9b.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7644eb2f0e",
+   "_first_seen": "2026-12-20T17:47:38+00:00"
   }
  }
 }
