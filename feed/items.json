@@ -1,107 +1,12 @@
 {
- "updated": "2026-12-20T15:32:57+00:00",
+ "updated": "2026-12-20T16:51:23+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-18T20:03:20+00:00",
-  "newest": "2026-12-20T15:19:19+00:00",
+  "oldest": "2026-12-18T22:04:29+00:00",
+  "newest": "2026-12-20T16:47:33+00:00",
   "new_items": 4
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7647e202fe": {
-   "title": "Strompreise: Schweden redet über Kernkraft und vergisst Energieausbau",
-   "url": "https://www.golem.de/news/strompreise-schweden-redet-ueber-kernkraft-und-vergisst-energieausbau-2612-216416.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216416-614227-614225_rc.jpg\" width=\"416\" height=\"234\" alt=\"216416-614227-614225_rc.jpg\">In Schweden steigen die Strompreise und das Land sieht die Schuld im deutschen Atomausstieg. Die tatsächlichen Gründe sind vertraut. (<a href=\"https://www.golem.de/specials/strom/\">Strom</a>, <a href=\"https://www.golem.de/specials/rechenzentrum/\">Rechenzentrum</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216416&amp;page=1&amp;ts=1797350761\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-15T16:07:51+00:00",
-   "authors": [
-    {
-     "name": "Mario Petzold"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647e202fe",
-   "_first_seen": "2026-12-15T16:12:09+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647e2876e": {
-   "title": "AI agents: be prepared to fail",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/15/sponsored-ai-agents-be-prepared-to-fail/5315802",
-   "content_html": "Imagine a car insurer using an AI agent to process simple claims like windscreen damage. After a seamless start, staff discover that too many claims are being approved that should have been flagged for further investigation. The insurer has to suspend the automated claims processing and switch to manual handling while different teams investigate whether compromised credentials, a faulty update or incorrect reference documents caused the problem. And they can’t simply restore a database to fix incorrect permissions or reverse payments. Security, developers and data specialists must establish what changed, while the claims team identifies incorrect decisions and traces payments. Before automation resumes, they need to confirm the whole workflow runs correctly. But who should coordinate the work and authorise a restart? As more organisations delegate workflows like this to agents, they will need to account for failures in agentic processes within their business continuity strategy. An IBM study found that 55 percent of organisations are developing or deploying an agentic AI operating model, and that 76 percent say AI decision-making will be critical to competitive advantage. BCG estimates that by 2030, 42 percent of companies expect to grant agents genuine autonomy, but warns that only 5 percent have the full set of controls in place today. Gartner predicts that by 2027, 40 percent of enterprises will demote or decommission autonomous AI agents due to governance failures. Gartner analyst Shiva Varma writes, “Enterprises are treating AI agent governance as binary, either locked down or fully trusted, and that is the root cause of failure.” Separate research suggests recovery preparation is lagging behind deployment of AI systems. A Commvault-Sentinel Nexus study found that 82 percent reported deploying AI beyond pilots, but only 9 percent said their resilience programme had been formally updated for AI-specific failure modes. More components means more decisions The challenge of recovering from an AI failure is the number of touchpoints that must be checked or restored. An agent may retrieve information from one system, apply instructions maintained by another, and use external services to change records or initiate transactions. Recovering that process requires understanding which data, configurations, permissions, and connections were affected, and which versions will work together. Some components may belong to a model provider, SaaS supplier, or cloud operator. And just because the services are available, it doesn’t mean that the complete workflow now functions correctly. A hacker could exploit any of these weaknesses, but that’s only one possible cause. Perhaps the agent is taking an inappropriate action within its authorised permissions or propagating a mistake introduced through a faulty update or human config. Many organisations will not have protected all the components they would need to restore. The Commvault-Sentinel Nexus survey found 30 percent of respondents reported backing up agent workflows and orchestration configurations, while 38 percent said they backed up underlying infrastructure but not AI-specific components. As workflows become more connected, decisions about what and how to recover from an outage cross organisational boundaries and interrupted operations, incorrect transactions and the work of investigation and reconciliation can incur high costs. This means they should be elevated to board level and considered alongside any decision to automate the process in the first place. Recovery requires a leader Michael Thelander, senior director of product marketing at Commvault, argues that the person leading AI recovery needs to understand the organisation’s technical dependencies. “It needs to be somebody that understands how your systems work and ideally has a systems thinking background,” he says. In the Commvault-Sentinel Nexus survey, 40 percent placed formal accountability with the CIO or IT operations, 13 percent with the CISO or security team, and 23 percent with a cross-functional team. Fifteen percent had assigned it to no one. Whichever executive takes the role needs the resources and the authority to resolve competing demands. Commvault believes that organisations should adopt ResOps, a cross-functional programme for dealing with recovery from cyberattacks, IT outages, natural disasters and now AI-driven failures. The framework includes a ‘council’, a charter, agreed disruption tolerances and links between resilience objectives and funding. Members from security, infrastructure and operations are involved, as well as representatives responsible for critical business services. For an AI-dependent process, the council should also involve developers, AI and data specialists, and those managing relevant suppliers. The leader should set priorities and resolve disagreements while council members contribute the knowledge and decisions needed to recover the whole operation. “However your organisation works and wants to manage it, this is not a line-manager or director-level organisational unit thing. This is an enterprise thing,” says Thelander. “The organisation decides who it’s going to give that charter to.” He also feels enterprises should include recovery and resilience in the business case when evaluating agentic workflows, especially autonomous ones. For instance, they should consider how long operations can tolerate disruption and what damage an incorrect process could cause. The ResOps council gives business and technical leaders a place to weigh those consequences together. “We have to figure out how to direct more investment towards resilience and recovery. That doesn’t necessarily mean spending less on prevention. It means buying preventive tools that directly aid your recovery,” he says. He points to application configuration information that can help teams rebuild systems. The ResOps council can assess where spending on prevention, impact mitigation and recovery will most effectively reduce business exposure. Rehearse the restore To be ready for agentic failure, the staff responsible for recovering failed processes will need an up-to-date map of systems and suppliers, supported by records showing what changed. They will need relevant configuration versions, agent permissions, data provenance and action logs to help identify what needs restoring or correcting. They also need communication arrangements that will work if the systems normally used to coordinate a response are unavailable. The plan should identify the minimum services needed to keep the business operating and the order in which their dependencies must be restored. Identity and access systems, for example, may need to be recovered before staff can use other applications. Yet 34 percent of Commvault-Sentinel Nexus respondents said they hadn’t formalised a shared AI recovery plan across security operations, IT operations and AI or data teams. Another 22 percent reported informal alignment without a documented shared plan. The ResOps council should agree on how teams will assess whether recovery has succeeded. Availability and data-loss targets are useful, but an AI-dependent process also needs checks on its behaviour and outputs. “You have to decide in advance: what does clean look like? Do we have a recovery point that we know worked before the problem occurred? That’s a risk decision you make depending on the criticality of those systems and the kind of organisation you are,” Thelander says. The council should agree on what evidence is required before a service resumes and who has the authority to accept any remaining risk. To prepare for failure, Commvault recommends using tabletop exercises to rehearse escalation, decision-making and coordination with external partners. For instance, what happens if the person authorised to approve recovery is unavailable? When should customers be notified? These discussions need to be backed by practical tests that ",
-   "date_published": "2026-12-15T16:05:12+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5315804&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647e2876e",
-   "_first_seen": "2026-12-15T16:12:09+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647e2c8e5": {
-   "title": "Trend Micro discloses data breach after NemesIIS attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/15/0_trend-micro-header.jpg\" alt=\"0_trend-micro-header.jpg\"></p>Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
-   "date_published": "2026-12-15T16:03:35+00:00",
-   "authors": [
-    {
-     "name": "Lawrence Abrams"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647e2c8e5",
-   "_first_seen": "2026-12-15T16:12:09+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647ed4304": {
-   "title": "KI im US-Verteidigungsministerium: IT-Chefin des Pentagon hält Anthropic-Aktien",
-   "url": "https://www.golem.de/news/ki-im-us-verteidigungsministerium-it-chefin-des-pentagon-haelt-anthropic-aktien-2612-216415.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216415-614223-614221_rc.jpg\" width=\"416\" height=\"234\" alt=\"216415-614223-614221_rc.jpg\">Zuvor half Kirsten Davies, Anthropic im Pentagon zu verbieten. Die Aktien sollen verkauft werden, falls sie als Cyberdirektorin der USA bestätigt wird. (<a href=\"https://www.golem.de/specials/ki/\">KI</a>, <a href=\"https://www.golem.de/specials/politik-recht/\">Politik</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216415&amp;page=1&amp;ts=1797349321\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-15T15:46:58+00:00",
-   "authors": [
-    {
-     "name": "Mike Faust"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647ed4304",
-   "_first_seen": "2026-12-15T16:12:09+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647ed62d5": {
-   "title": "Apple delays Watch features that overheard more than wearers bargained for",
-   "url": "https://www.theregister.com/security/2026/12/15/apple-delays-watch-features-that-overheard-more-than-wearers-bargained-for/5316696",
-   "content_html": "Apple has delayed the public release of two Apple Watch features that listen to conversations and generate transcripts or summaries following privacy complaints and scrutiny from US state authorities. Siri Recap and Live Rewind were omitted from watchOS 27.3, released on Monday. Apple says both will remain available in developer and public betas while it addresses feedback. The features were announced in September to help wearers recall details from conversations. Live Rewind displays a transcript of the preceding 15 seconds when the wearer double-presses the Digital Crown. Siri Recap generates conversation summaries throughout the day. Both features require the wearer to opt in. Both make use of the new audio processing capabilities on Apple's S11 chip and rely on the device actively listening to users' conversations to gather the data. In a privacy overview document [PDF] published this month, Apple offered various explanations for how it plans to respect those who interact with Watch wearers. Apple says audio is encrypted and transferred between protected processing environments on the Watch and paired iPhone, rather than retained as playable recordings. The features do not identify individual speakers. For Siri Recap, condensed text is sent to Private Cloud Compute to generate summaries and filter sensitive information. The resulting summaries return to the user's devices and sync through iCloud with end-to-end encryption. Live Rewind plays an audible chime when activated, alerting people nearby. Apple sees this, combined with the gesture required to activate the feature and the visible animation displayed on the device when the Digital Crown is double-pressed, as an effective privacy notification. Siri Recap has none of these kinds of indicators, however. Apple's approach to preserving privacy here involves not producing a verbatim transcript, not attributing speakers, and only summarizing conversations that it believes the user is a part of, or lectures the user is taking. However, 404 Media's Joseph Cox reported that his Watch summarized nearby conversations he wasn't participating in. New Hampshire's Department of Justice has contacted Apple as part of a review of the features' potential implications under state law, 404 Media reported. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community,\" an Apple spokesperson told CNBC. \"Both features will remain in the developer and public betas and we look forward to bringing them to more users soon.\" ®",
-   "date_published": "2026-12-15T15:46:11+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=202657&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647ed62d5",
-   "_first_seen": "2026-12-15T16:12:09+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647eec8ac": {
-   "title": "Anzeige: Kabelloser Etikettendrucker mit App für nur 16,14 Euro bei Amazon",
-   "url": "https://www.golem.de/news/anzeige-kabelloser-etikettendrucker-mit-app-fuer-nur-16-14-euro-bei-amazon-2612-216414.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216414-614214-614212_rc.jpg\" width=\"416\" height=\"234\" alt=\"216414-614214-614212_rc.jpg\">Mit dem kabellosen Etikettendrucker Nelko P21 lassen sich Etiketten per App gestalten. Bei Amazon gibt es ihn zum Schnäppchenpreis. (<a href=\"https://www.golem.de/specials/epson/\">Epson</a>, <a href=\"https://www.golem.de/specials/drucker/\">Drucker</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216414&amp;page=1&amp;ts=1797348841\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-15T15:36:38+00:00",
-   "authors": [
-    {
-     "name": "Antje Lüth"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647eec8ac",
-   "_first_seen": "2026-12-15T16:12:09+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647ef0704": {
-   "title": "Private Cloud Compute: Apple rüstet angeblich KI-Server für neue Geräte auf",
-   "url": "https://www.heise.de/news/Private-Cloud-Compute-Apple-ruestet-angeblich-KI-Server-fuer-neue-Geraete-auf-11561908.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Private-Cloud-Compute-Apple-ruestet-angeblich-KI-Server-fuer-neue-Geraete-auf-11561908.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/2/0/6/sstk-2796378879-das-siri-ai-logo-wird-am-8-juni-2026-in-bangalor-e93526b2566eb5ac.jpeg\" alt=\"Siri AI auf einem iPhone (Illustration)\"></a></p><p>Laut einem Bericht will Apple 2027 seine Private Cloud Compute deutlich aufrüsten. Sie läuft bislang teils noch auf dem M2 Ultra.</p>",
-   "date_published": "2026-12-15T15:35:07+00:00",
-   "authors": [
-    {
-     "name": "Malte Kirchner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647ef0704",
-   "_first_seen": "2026-12-15T16:12:09+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7647fc6169": {
    "title": "Mailbird tells Windows users to reinstall OS after malware found in official downloads",
    "url": "https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702",
@@ -207,142 +112,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7647faa8d0",
-   "_first_seen": "2026-12-15T17:45:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647e5a872": {
-   "title": "Aurascape Raises $55 Million in Series B Funding",
-   "url": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/",
-   "content_html": "<p>The company plans to expand its sales, channel, and customer success teams and to enter new markets worldwide.</p> \n<p>The post <a href=\"https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/\">Aurascape Raises $55 Million in Series B Funding</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-15T16:35:29+00:00",
-   "authors": [
-    {
-     "name": "Ionut Arghire"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647e5a872",
-   "_first_seen": "2026-12-15T17:45:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647e5db6e": {
-   "title": "heise+ | Bit-Rauschen: RAM-Krise, neue CPU-Start-ups – So lief das Chipjahr 2026",
-   "url": "https://www.heise.de/hintergrund/Bit-Rauschen-RAM-Krise-neue-CPU-Start-ups-So-lief-das-Chipjahr-2026-11421108.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Bit-Rauschen-RAM-Krise-neue-CPU-Start-ups-So-lief-das-Chipjahr-2026-11421108.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/1/5/0/7/8/2/Aufmacher-Prozessorkolumne_Bitrauschen-c8eae93a187617c9.jpeg\" alt=\"Aufmacher Kolumne Bit-Rauschen\"></a></p><p>Eine externe Start-up-Firma entwickelt stärkere CPU-Kerne für Intel. Wir schauen zurück auf die Tops und Flops 2026: spannende Prozessoren, aber auch RAM-Krise.</p>",
-   "date_published": "2026-12-15T16:34:19+00:00",
-   "authors": [
-    {
-     "name": "Christof Windeck"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647e5db6e",
-   "_first_seen": "2026-12-15T17:45:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647e5db5c": {
-   "title": "Vernetzte Medizingeräte: Warum der Standard SDC im Klinikalltag kaum ankommt",
-   "url": "https://www.heise.de/hintergrund/Vernetzte-Medizingeraete-Warum-der-Standard-SDC-im-Klinikalltag-kaum-ankommt-11537802.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Vernetzte-Medizingeraete-Warum-der-Standard-SDC-im-Klinikalltag-kaum-ankommt-11537802.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/8/0/1/6/Press-release-delier-D-3344-2024-1024x683-9f191261d3de6c1c.jpeg\" alt=\"Personen an Computer und weiteren mobilen Endgeräten auf der Intensivstation. Dort ist ein Bett mit Schläuchen.\"></a></p><p>An Klinikbetten hängen Geräte vieler Hersteller, die kaum miteinander sprechen. Der Standard SDC soll das ändern – doch der Weg in den Klinikalltag ist lang.</p>",
-   "date_published": "2026-12-15T16:34:19+00:00",
-   "authors": [
-    {
-     "name": "Marie-Claire Koch"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647e5db5c",
-   "_first_seen": "2026-12-15T17:45:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647e5e21c": {
-   "title": "Windows 11 throws a TPM tantrum after November update",
-   "url": "https://www.theregister.com/os-platforms/2026/12/15/windows-11-throws-a-tpm-tantrum-after-november-update/5316678",
-   "content_html": "Microsoft is investigating high CPU usage, slow sign-ins, and freezes on some Windows 11 devices without a Trusted Platform Module (TPM) or using certain third-party virtual TPM configurations following November's security update. The Windows Service Host process, svchost.exe, which hosts background services, might show high CPU usage in Task Manager, and there's a chance Event Viewer will report repeated KeyPreGenTask failures with error codes 0x80090010 or 0x80090030. Microsoft says the issue can also affect virtual desktop infrastructure (VDI) environments. Windows 11 requires TPM 2.0, although workarounds allow installation without meeting that requirement. The reported problems involve missing TPMs and some virtual implementations, but Microsoft has not yet explained the underlying fault. Microsoft recommends enabling TPM 2.0 where available. Administrators unable to do so immediately can apply a Known Issue Rollback through a configured Group Policy, followed by a restart. Hotpatched devices require additional steps before the rollback can apply. In 2024, Microsoft doubled down on TPM 2.0, calling it \"a necessity for a secure and future-proof Windows 11\" and a \"key requirement.\" Some older PCs lack TPM 2.0 support, while others simply need an existing firmware TPM enabled. Virtual machines can use a vTPM, as supported by VMware's vSphere [PDF], but some third-party configurations are affected by this fault. We asked Microsoft which ones, but the company has yet to respond. This isn't evidence of a new crackdown on unsupported installations. But anyone who bypassed the TPM check has another reminder that getting Windows 11 installed and keeping it running smoothly are different propositions. ®",
-   "date_published": "2026-12-15T16:34:10+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5230480&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647e5e21c",
-   "_first_seen": "2026-12-15T17:45:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647e5e20b": {
-   "title": "AI can write the code. But what will it take to trust what ships?",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/11/sponsored-ai-can-write-the-code-but-what-will-it-take-to-trust-what-ships/5316766",
-   "content_html": "Although it may not be entirely clear how much of the world's software is currently generated by AI, what is certain is that it is a lot - particularly in the relatively short timescales that such tools have been available. What is also certain is that these tools have resulted in software developer output going through the roof. Salil Mohan Bansal is senior product manager at agentic change management platform provider, CodeRabbit. \"I'd say at least 20 times more code is being output by developers now than it was before the use of AI tooling, which is just a function of how quickly AI coding agents can write code,\" he explains. \"We, as an industry, have been able to train these agents on an enormous, existing software data set, so they're really good at churning code out at a speed no human ever could.\" But despite this situation, software delivery times do not appear to have increased as much as expected so far, leading to disappointing returns on investment (ROI). A now infamous MIT report revealed last year, for instance, that 95 percent of organizations were actually obtaining zero return on their collective generative AI investments of between $30bn and $40bn. Interestingly, says Bansal, many of the executives questioned in the survey were likely to have been engineering leads. This, he indicates, is because \"AI as a broad-based technology has really landed in software as writing code is a slam dunk use case\". While the technology may have produced some benefits in a marketing and design context too, the same is not true in other areas of the business, such as sales, Bansal adds. \"So, a lot of VPs and CIOs and CTOs are saying, 'well, we signed a million dollar check for Anthropic or OpenAI Codex last year and I don't think we've shipped out many more software features this year than we did before AI',\" Bansal says. \"Maybe 10 percent or 15 percent more, but we expected a lot more based on the investments we'd put into using AI for code generation.\" Development bottlenecks impact business value A big problem here though is that the resources pumped into code generation have failed to flow into the rest of the software development lifecycle. This has led to the creation of bottlenecks elsewhere, which is significantly slowing down how much code can be shipped. \"There simply aren't enough human hours in the day to keep up with the volume, the explosion of the code that human engineers need to review, test, validate, and secure.\" Bansal explains. \"The world now needs to move past the writing code part and think about how to resolve these bottlenecks so the huge amount of code being written can translate into more business value.\" But there are other considerations here too. These include the potential risks organizations face should code go out into the wild without being properly reviewed, tested, and verified. On talking to developers about the issue, a common theme becomes clear here, says Bansal: \"They're saying, 'I have no idea what I'm shipping because I can't read all this code as there's just so much of it'.\" In other words, the traditional approach of reading lines of code to debug it \"is now out the window\". \"You can't do things the way they were done before,\" Bansal points out. \"If you keep doing that, you'll just end up with a backlog of software that's waiting for you to come and read, and you'll never get past that backlog.\" Finding a third way The upshot of this situation is that many software engineering leaders are now stuck between a rock and a hard place. While they could require their teams to manually sift through lots of code, there are \"just not enough human hours in the day to do that\", Bansal points out. The unsavoury alternative is to ship unverified, or semi-verified, software, which they can neither validate nor fully trust. As Bansal warns: \"That's very risky because you, the developer, are still responsible for it. You won't be able to turn round and say, 'Oh, it's Anthropic's problem' or whatever. Because, no - it's your problem.\" A key issue here is that if developers fail to understand what has been created, validate outputs, or own execution, it can end up costing the organization, or its customers, significant amounts of money. While it may be almost impossible to estimate the impact of an individual software bug, even relatively insignificant flaws impacting only a few hundred users can still cause thousands of dollars-worth of damage. But there is a third way. This entails re-evaluating how the software development lifecycle works and automating governance processes. To explain, Bansal breaks the \"software development funnel\" into four main parts: planning, generating code, reviewing the code, and securing it. The planning segment, he says, will largely remain the same. \"You go into a conference room, do a whiteboarding session and understand what the business needs and what customers want,\" he explains. \"A lot of the planning part will remain very human-centric.\" The code generation element, on the other hand, has already been mostly automated, apart from in organizations such as government agencies, healthcare, and mom and pop shops. But the same is not true of the reviewing and securing code elements of the process, and it is here that change needs to be made. Introducing governance guardrails It is also where technology, such as CodeRabbit's agentic AI-based code review and governance platform, comes in. This consists of five different components: CodeRabbit Review, Verify, Explain, and Secure. \"We provide the governance and control layer for agentic software, so we bring in the governance guardrails,\" explains Bansal. \"We understand what your business wants and needs, what you're allowed to do, and then validate whether your code matches these criteria.\" CodeRabbit does this by undertaking context engineering. This two-phased approach entails using agents to build an understanding of the organization's codebase and then evaluate the context in which it operates. In the first instance, the agents read through the entire codebase to understand what it does and how it operates. They then break the codebase down into smaller elements, such as databases or web interfaces, to understand how they interact with each other. This enables the system to build what Bansal describes as a \"mental map\" of what the code is doing. In the second instance, to understand the context of this codebase, software engineers are then asked to share their aims and requirements with CodeRabbit. This can either be in a natural language format or in the form of content, such as project requirement documents and Jira or Linear tickets. Once developers have uploaded their code to GitHub and the repository issues a pull request, CodeRabbit steps in. The review agent uses a variety of different large language models to assess the code. If there are any issues, it also sends an alert to the reviewer detailing the problem and offering suggestions of ways to improve it. Potential issues here include if a bug has been discovered, the code fails to do what is expected of it or is considered likely to break under certain conditions. The reviewer then evaluates the CodeRabbit feedback and either activates or refuses the suggested change. \"That's where the time saving comes in,\" Bansal says. \"Customers have reported anywhere between 25 percent and 60 percent in time savings here - and that's just the review part.\" Reimaging the software development pipeline The next step in the process is Verify. Here a quality assurance testing agent simulates the user journey to verify that the application in its entirety is meeting expectations in terms of user experience. The third phase is Explain. By asking the agent pertinent questions, developers can respond swiftly to technical queries about their code, which includes how it operates and how it has been implemented. \"These questions aren't new, but in the pre-AI world, you'd have to answer them by literall",
-   "date_published": "2026-12-15T16:34:10+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5316768&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647e5e20b",
-   "_first_seen": "2026-12-15T17:45:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647e74d3d": {
-   "title": "BetterSPICE: Schaltungssimulator lässt Mikrocontroller-Code live mitlaufen",
-   "url": "https://www.heise.de/news/BetterSPICE-Schaltungssimulator-laesst-Mikrocontroller-Code-live-mitlaufen-11561824.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/BetterSPICE-Schaltungssimulator-laesst-Mikrocontroller-Code-live-mitlaufen-11561824.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/1/6/4/Aufimachi-b8544fe43a5509ef.png\" alt=\"Benutzeroberfläche des Elektronik-Schaltungssimulators BetterSpice mit einer Schaltung aus Mikrocontroller und Echtzeituhr.\"></a></p><p>BetterSPICE simuliert Schaltungen live beim Zeichnen und integriert Mikrocontroller. Im Browser oder als Desktop-App, kostenlos.</p>",
-   "date_published": "2026-12-15T16:25:13+00:00",
-   "authors": [
-    {
-     "name": "Carsten Wartmann"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647e74d3d",
-   "_first_seen": "2026-12-15T17:45:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647e74d38": {
-   "title": "Private Cloud Compute: Apple rüstet angeblich KI-Server massiv auf",
-   "url": "https://www.heise.de/news/Private-Cloud-Compute-Apple-ruestet-angeblich-KI-Server-fuer-neue-Geraete-auf-11561908.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Private-Cloud-Compute-Apple-ruestet-angeblich-KI-Server-fuer-neue-Geraete-auf-11561908.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/2/0/6/sstk-2796378879-das-siri-ai-logo-wird-am-8-juni-2026-in-bangalor-e93526b2566eb5ac.jpeg\" alt=\"Siri AI auf einem iPhone (Illustration)\"></a></p><p>Laut einem Bericht will Apple 2027 seine Private Cloud Compute deutlich aufrüsten. Sie läuft bislang teils noch auf dem M2 Ultra.</p>",
-   "date_published": "2026-12-15T16:25:13+00:00",
-   "authors": [
-    {
-     "name": "Malte Kirchner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647e74d38",
-   "_first_seen": "2026-12-15T17:45:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647e04c5f": {
-   "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/15/microsoft365.jpg\" alt=\"microsoft365.jpg\"></p>A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
-   "date_published": "2026-12-15T16:18:49+00:00",
-   "authors": [
-    {
-     "name": "Bill Toulas"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647e04c5f",
-   "_first_seen": "2026-12-15T17:45:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647e07018": {
-   "title": "Anzeige: So günstig gab es Boses neue Quiet Comfort 2 noch nie",
-   "url": "https://www.golem.de/news/anzeige-so-guenstig-gab-es-boses-neue-quiet-comfort-2-noch-nie-2612-216411.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216411-614201-614199_rc.jpg\" width=\"416\" height=\"234\" alt=\"216411-614201-614199_rc.jpg\">Der Quiet Comfort 2 Kopfhörer ist das neue Bose-Modell und bietet praktische Funktionen des teuren Ultra-Modells. Amazon-Kunden sparen 110 Euro. (<a href=\"https://www.golem.de/specials/bose/\">Bose</a>, <a href=\"https://www.golem.de/specials/amazon/\">Amazon</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216411&amp;page=1&amp;ts=1797351302\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-15T16:17:53+00:00",
-   "authors": [
-    {
-     "name": "Ingo Pakalski"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647e07018",
-   "_first_seen": "2026-12-15T17:45:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647e086aa": {
-   "title": "Healthcare imaging giant RadNet reports multiple AI-backed cyber intrusions",
-   "url": "https://therecord.media/radnet-radiology-company-reports-cyberattacks",
-   "content_html": "A report to the SEC by RadNet lists three incidents in October, November and December — each of which likely exposed patient data.",
-   "date_published": "2026-12-15T16:17:24+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/mri_radiology_curated_lifestyle_unsplash_242cf2a055.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647e086aa",
    "_first_seen": "2026-12-15T17:45:19+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e76460b227b": {
@@ -10599,6 +10368,67 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7644dde9cf",
    "_first_seen": "2026-12-20T15:32:57+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7644d4020c": {
+   "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
+   "url": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
+   "content_html": "Recent warnings about cryptographic weaknesses have security leaders accelerating the post-quantum cryptography migration plans, but moving faster without breaking things is hard.",
+   "date_published": "2026-12-20T16:47:33+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltecb7c262cbfa9b05/64f171cf2263b30895ad2627/race_car-James_Forrester-Alamy.jpg?width=1600&amp;quality=80&amp;disable=upscale"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Jeffrey Schwartz"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7644d4020c",
+   "_first_seen": "2026-12-20T16:51:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7644d41309": {
+   "title": "Meta Muse Glimmer 1.5: Neues offenes KI-Modell für Coding",
+   "url": "https://www.heise.de/news/Meta-Muse-Glimmer-1-5-Neues-offenes-KI-Modell-fuer-Coding-11567304.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Meta-Muse-Glimmer-1-5-Neues-offenes-KI-Modell-fuer-Coding-11567304.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/9/3/6/shutterstock_2648970427-621a4a7490d99947.jpeg\" alt=\"Leuchtendes Meta-Logo auf einem dunklen Bildschirm, umgeben von blau beleuchteten Tastaturtasten.\"></a></p><p>Metas neues KI-Modell Muse Glimmer 1.5 läuft lokal und überzeugt beim Coden. Bei reinem Faktenwissen zeigt es jedoch Schwächen.</p>",
+   "date_published": "2026-12-20T16:46:52+00:00",
+   "authors": [
+    {
+     "name": "Niklas Engelking"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7644d41309",
+   "_first_seen": "2026-12-20T16:51:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7644d6386c": {
+   "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
+   "url": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
+   "content_html": "Kirsten Davies, the nominee to be the new National Cyber Director, wasn’t taken up by Congress — and it’s unclear whether she will be before Democrats retake the majority in January.",
+   "date_published": "2026-12-20T16:25:41+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/kirsten_davies_billington_2026_aab4faaf40.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7644d6386c",
+   "_first_seen": "2026-12-20T16:51:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7644d276ef": {
+   "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+   "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/10/08/Hacker_prison.jpg\" alt=\"Hacker_prison.jpg\"></p>A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
+   "date_published": "2026-12-20T15:40:07+00:00",
+   "authors": [
+    {
+     "name": "Bill Toulas"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7644d276ef",
+   "_first_seen": "2026-12-20T16:51:23+00:00"
   }
  }
 }
