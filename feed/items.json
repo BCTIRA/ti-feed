@@ -1,66 +1,12 @@
 {
- "updated": "2026-12-20T02:36:57+00:00",
+ "updated": "2026-12-20T05:31:09+00:00",
  "last_snapshot": {
   "item_count": 100,
   "oldest": "2026-12-18T15:03:55+00:00",
-  "newest": "2026-12-20T01:52:56+00:00",
+  "newest": "2026-12-20T05:11:19+00:00",
   "new_items": 1
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7647855322": {
-   "title": "Cloudflare says the world doesn’t have enough CPUs to run agents, so it wants to use yours",
-   "url": "https://www.theregister.com/systems/2026/12/15/cloudflare-says-the-world-doesnt-have-enough-cpus-to-run-agents-so-it-wants-to-use-yours/5316603",
-   "content_html": "Cloudflare has created a version of some services that can run in customers’ on-prem infrastructure. Called “Cloudflare Everywhere,” the new offering means users can run “the building blocks of Cloudflare's platform in a private cloud or an on-premises data center.” The company is pitching the offering as necessary to scale agentic workloads. “Demand for the processors (CPUs) that power agents is outpacing what the industry can build,” Cloudflare asserts. “There are not enough CPUs to give hundreds of millions, let alone billions, of agents their own virtual machines or containerized compute environments. Agents need a lighter way to run.” Cloudflare’s preferred lighter way is its serverless “Workers” and “Durable Objects” – Workers with persistent storage. The company will only offer Everywhere to “select companies and sovereign entities.” We’ve asked Cloudflare for details on what infrastructure is needed to adopt the service and will update this story if we receive a substantive reply. For what it’s worth, Cloudflare’s 13th-generation servers – the boxen it uses to run its services – pack a 192-core AMD EPYC Turin 9965 processor, 768 GB of DDR5-6400 memory, 24 TB of PCIe 5.0 NVMe storage, and dual 100 GbE port network interface card. Each server consumes 850W during typical operations. The Register used Dell’s server configuration tools and built a machine with a similar spec. The price came in at around $110,000, which we mention to show that running Cloudflare Everywhere won’t be cheap. On a busy day for Cloudflare, it also announced an $8.6 billion deal with “a leading U.S.-based AI company” that it will provide with $7.9 billion worth of “CPU compute infrastructure” and another $750 million of other cloud services. The latter sum represents “an expansion of the customer's commitment.” ®",
-   "date_published": "2026-12-15T04:17:16+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5224165&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647855322",
-   "_first_seen": "2026-12-15T04:25:33+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764785e530": {
-   "title": "300 Server offline: Schlag gegen Ransomwarebande Akira",
-   "url": "https://www.heise.de/news/300-Server-offline-Schlag-gegen-Ransomwarebande-Akira-11560735.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/300-Server-offline-Schlag-gegen-Ransomwarebande-Akira-11560735.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/6/3/4/261214-AKIRA-4.jpeg-41d3ff35e0683e08.jpeg\" alt=\"Viel Bargeld, ausgebreitet auf einem Tisch. Darüber liegen Aufnäher verschiedener Polizeibehörden.\"></a></p><p>3 Jahre Vorbereitung, koordinierte Zugriffe in 13 Ländern: Behörden beschlagnahmen Hunderte Server und Millionen in Kryptowährung der Ransomwarebande Akira.</p>",
-   "date_published": "2026-12-15T04:10:31+00:00",
-   "authors": [
-    {
-     "name": "Daniel AJ Sokolov"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764785e530",
-   "_first_seen": "2026-12-15T04:25:33+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764798ddcc": {
-   "title": "Europaparlament: Countdown zum Verbrenner-Aus und Made in Europe",
-   "url": "https://www.golem.de/news/europaparlament-countdown-zum-verbrenner-aus-und-made-in-europe-2612-216365.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216365-613979-613977_rc.jpg\" width=\"416\" height=\"234\" alt=\"216365-613979-613977_rc.jpg\">Das Europaparlament stimmt heute über das Verbrenner-Aus und Made in Europe ab. Es geht um CO2-Ziele, Biokraftstoffe und darum, wer dazugehört. Ein Bericht von Franz W. Rother (<a href=\"https://www.golem.de/specials/verbrennerverbot/\">Verbrennerverbot</a>, <a href=\"https://www.golem.de/specials/auto/\">Auto</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216365&amp;page=1&amp;ts=1797310801\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-15T05:08:02+00:00",
-   "authors": [
-    {
-     "name": "Franz W. Rother"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764798ddcc",
-   "_first_seen": "2026-12-15T05:30:32+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76479a4bad": {
-   "title": "Aus für GSM in Frankreich",
-   "url": "https://www.heise.de/news/Aus-fuer-GSM-in-Frankreich-11560745.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Aus-fuer-GSM-in-Frankreich-11560745.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/6/3/9/Mobilfunk-eecabd94fd11f6b5.jpeg\" alt=\"Antennen auf einem Masten\"></a></p><p>Die letzten französischen GSM-Netze gehen am Dienstag außer Betrieb. Vorgeschrieben wäre das nicht.</p>",
-   "date_published": "2026-12-15T04:51:53+00:00",
-   "authors": [
-    {
-     "name": "Daniel AJ Sokolov"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76479a4bad",
-   "_first_seen": "2026-12-15T05:30:32+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7647941823": {
    "title": "heise-Angebot: iX-Workshop: Lokale KI effizient betreiben und Prozesse automatisieren",
    "url": "https://www.heise.de/news/iX-Workshop-Lokale-KI-effizient-betreiben-und-Prozesse-automatisieren-11548475.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -11875,6 +11821,19 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7644917549",
    "_first_seen": "2026-12-20T02:36:57+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7644ae297d": {
+   "title": "Heimkino-Jahresrückblick: Die besten Restaurationen 2026",
+   "url": "https://www.heise.de/meinung/Heimkino-Jahresrueckblick-Die-besten-Restaurationen-2026-11566559.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/meinung/Heimkino-Jahresrueckblick-Die-besten-Restaurationen-2026-11566559.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/5/6/3/Restaurationen_2026-648d5c1b6f030a6d.jpeg\" alt=\"Filmrestaurationen 2026\"></a></p><p>Wenn Streaming-Slop nervt, locken aufpolierte Klassiker in 4K. Wir stellen die wichtigsten Restaurationen des Jahres vor.</p>",
+   "date_published": "2026-12-20T05:11:19+00:00",
+   "authors": [
+    {
+     "name": "Hartmut Gieselmann"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7644ae297d",
+   "_first_seen": "2026-12-20T05:31:09+00:00"
   }
  }
 }
