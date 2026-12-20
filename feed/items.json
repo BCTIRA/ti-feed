@@ -1,181 +1,12 @@
 {
- "updated": "2026-12-20T17:47:38+00:00",
+ "updated": "2026-12-20T19:37:28+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-18T22:12:54+00:00",
-  "newest": "2026-12-20T17:08:11+00:00",
-  "new_items": 2
+  "oldest": "2026-12-18T22:50:00+00:00",
+  "newest": "2026-12-20T19:11:35+00:00",
+  "new_items": 1
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e76460b227b": {
-   "title": "Oracle AI cloud backlog takes a hit from US chip restrictions",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/15/oracle-ai-cloud-backlog-takes-a-hit-from-us-chip-restrictions/5316690",
-   "content_html": "Oracle's contracted revenue backlog fell by $26 billion in its latest quarter as it delivered services and removed contracts affected by new US restrictions on remote access to advanced chips. Big Red posted total quarterly revenues of $22.1 billion for Q2 of its 2027 financial year, up 38 percent on the same period last year. Operating income, a measure of profit, was up 57 percent to $7.4 billion for the quarter, which ended November 30. Remaining performance obligations (RPO), a measure of contracted revenue yet to be recognized, fell from $664 billion in Q1 to $638 billion in Q2, despite $42 billion in new cloud infrastructure contracts. The backlog remained $115 billion above its year-earlier level. Speaking to investors, Oracle CFO Hilary Maxson said some of the RPOs had been translated into actual revenue, but others had been canceled. \"RPO at the end of this Q2 does reflect the removal of certain contracts following the US Department of Commerce's new interim final rule addressing remote access to advanced semiconductors,\" she said. RPOs have become a focus of Oracle's push to supply datacenter capacity to AI companies. In September 2025, the company's valuation ballooned after it told investors its RPOs increased 359 percent to $455 billion. Among those contracts was a deal with OpenAI to provide $300 billion in datacenter capacity. According to a Congressional Research Service report, \"US Export Controls and China: Advanced Semiconductors,\" Chinese tech conglomerate Tencent reportedly signed a five-year lease with Oracle for access to multiple Oracle datacenters in Southeast Asia to train its AI models on advanced Nvidia chips not available in China because of US export controls. \"In November 2026, Oracle reportedly canceled the deal in response to pressure from the Trump Administration,\" the report said. Maxson said Oracle replaced most of the removed contracts' value during the quarter at similar or better terms, then signed enough additional business in early December to replace the remainder. Those later contracts were not reflected in the quarter-end RPO figure. The CFO added: \"We canceled some contracts or removed them from our RPO following an update in regulations. We don't expect other material adjustments to the RPO going forward – at least [under] the regulations as we understand them today. During the course of the quarter itself, based on the extremely strong demand environment, we were able to re-contract in value and in many cases, in actual locations, those same contracts at similar or better rates.\" Also on its earnings call, Oracle said it had completed the datacenter in Abilene, Texas, for OpenAI ahead of schedule. It is one of several projects within the $300 billion contract with the LLM builder. ®",
-   "date_published": "2026-12-15T18:43:47+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5225140&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76460b227b",
-   "_first_seen": "2026-12-15T18:56:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647f4304c": {
-   "title": "MetLife confirms cyberattack that exposed data on employee benefits portals",
-   "url": "https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals",
-   "content_html": "The New York City-based insurance giant told the Securities and Exchange Commission Tuesday that it took certain systems offline for several hours after discovering the incident, but those systems are now “operational and stable.”",
-   "date_published": "2026-12-15T18:35:50+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/metlife_building_vinny_weisman_unsplash_3269c3c21a.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647f4304c",
-   "_first_seen": "2026-12-15T18:56:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647f5d56c": {
-   "title": "Apple: iOS 27.3 mit neuen Funktionen und eingeschränkter KI",
-   "url": "https://www.golem.de/news/apple-ios-27-3-mit-neuen-funktionen-und-eingeschraenkter-ki-2612-216423.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216423-614257-614250_rc.jpg\" width=\"416\" height=\"234\" alt=\"216423-614257-614250_rc.jpg\">Apple erneuert Safari, Health und den Standby-Modus. Bei Siri AI und den Audio-Funktionen bleibt die EU außen vor. (<a href=\"https://www.golem.de/specials/ios/\">iOS</a>, <a href=\"https://www.golem.de/specials/apple/\">Apple</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216423&amp;page=1&amp;ts=1797358682\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-15T18:24:01+00:00",
-   "authors": [
-    {
-     "name": "Andreas Donath"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647f5d56c",
-   "_first_seen": "2026-12-15T18:56:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647f69c59": {
-   "title": "Praxis EMR Listed by Three Threat Groups",
-   "url": "https://databreaches.net/2026/12/15/praxis-emr-listed-by-three-threat-groups/",
-   "content_html": "Good catch by Steve Alder over on HIPAA Journal: Three threat actors (two ransomware groups and one data theft and extortion group) have added Praxis EMR to their data leak sites. The Insomnia ransomware group added Praxis EMR to its data leak site in early October 2026. Insomnia’s attack is estimated to have occurred on...",
-   "date_published": "2026-12-15T18:18:04+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647f69c59",
-   "_first_seen": "2026-12-15T18:56:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647f01a80": {
-   "title": "i-Kfz-App ist bereit für den digitalen Führerschein",
-   "url": "https://www.heise.de/news/i-Kfz-App-ist-bereit-fuer-den-digitalen-Fuehrerschein-11562136.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/i-Kfz-App-ist-bereit-fuer-den-digitalen-Fuehrerschein-11562136.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/3/2/6/Screenshot_2026-12-15_at_18.12.19-bf78e73d6deaff58.png\" alt=\"Screenshot der i-Kfz-App im Play Store mit einem Bild des Führerscheins in der App.\"></a></p><p>Am Mittwoch will die Bundesregierung den digitalen Führerschein offiziell vorstellen, die i-Kfz-App ist jetzt schon so weit.</p>",
-   "date_published": "2026-12-15T18:07:15+00:00",
-   "authors": [
-    {
-     "name": "Volker Briegleb"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647f01a80",
-   "_first_seen": "2026-12-15T18:56:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647f01a7c": {
-   "title": "EU-Abgeordnete nehmen Banken und Plattformen bei Zahlungsbetrug in die Pflicht",
-   "url": "https://www.heise.de/news/EU-Parlament-beschliesst-neue-Regeln-gegen-Zahlungsbetrug-11562073.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/EU-Parlament-beschliesst-neue-Regeln-gegen-Zahlungsbetrug-11562073.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/2/9/4/shutterstock_2258159717-1759722f9ae26448.jpeg\" alt=\"Ein älterer Mann sitzt vor einem Laptop und hält eine Karte in der Hand.\"></a></p><p>Das EU-Parlament hat Zahlungsdiensteverordnung und PSD3 verabschiedet: mehr Betrugsschutz, Transparenz und Pflichten für Banken und Plattformen.</p>",
-   "date_published": "2026-12-15T18:07:15+00:00",
-   "authors": [
-    {
-     "name": "Stefan Krempl"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647f01a7c",
-   "_first_seen": "2026-12-15T18:56:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647f01a7a": {
-   "title": "Radlader fährt auf zwei Rädern: Wie KI einem Baufahrzeug Tricks beibringt",
-   "url": "https://www.heise.de/news/Radlader-faehrt-auf-zwei-Reifen-Wie-KI-einem-Baufahrzeug-Tricks-beibringt-11561644.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Radlader-faehrt-auf-zwei-Reifen-Wie-KI-einem-Baufahrzeug-Tricks-beibringt-11561644.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/0/7/4/Radlader-Tricks-KI-Lorentz_et_al_-_Science_Robotics-DOI-10.1126_scirobotics.aef089-0a2b8599f4c10da1.png\" alt=\"Ein in der Mitte geteiltes Bild: Auf beiden Bildhälften sind Radlader zu sehen, die auf ihren zwei Vorderrädern stehen. Die Bilder unterscheiden sich in der Positionierung der Fahrzeuge.\"></a></p><p>Forscher der ETH Zürich haben einem Radlader beigebracht, selbstständig auf zwei Rädern zu fahren. Das war mithilfe von Reinforcement Learning möglich.</p>",
-   "date_published": "2026-12-15T18:07:15+00:00",
-   "authors": [
-    {
-     "name": "Eike Kühl"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647f01a7a",
-   "_first_seen": "2026-12-15T18:56:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647f067de": {
-   "title": "MacBook jiggles caught on sensors let researchers log keystrokes",
-   "url": "https://www.theregister.com/security/2026/12/15/macbook-jiggles-caught-on-sensors-let-researchers-log-keystrokes/5316780",
-   "content_html": "If you're reading this on a recent Apple silicon MacBook, its sensors can feel the vibrations from your typing, allowing software to infer your keystrokes without a traditional keylogger. French software developer and security researcher Kimi Kuc demonstrates in an open source app he calls “keytremor” how that’s possible using the accelerometer and gyroscope inside an Apple silicon MacBook. Kuc’s keytremor is his own independent implementation of a side-channel attack dubbed BRUTUS, which was described in a preprint paper posted in September. Both BRUTUS and keytremor rely on Apple silicon MacBook inertial measurement units, or IMUs, which consist of the aforementioned accelerometer and gyroscope. Both methods use neural networks to interpret the data coming out of the IMU, then use language models to refine those predictions and get a pretty accurate estimate of what was typed. “Every keystroke shakes the laptop a tiny bit, and each key shakes it a little differently because it sits at a different spot on the chassis,” Kuc wrote on GitHub. The BRUTUS paper claims the researchers' method achieved character-level accuracy ranging from 89.1 to 97.5 percent. Unfortunately for the cybersecurity community, the researchers didn’t publish any of their code, hence keytremor being Kuc’s own independent implementation of BRUTUS - and he claims to have achieved some pretty solid results. “The precise figure is 87.9% of characters recovered, on typing sessions the model never saw in training, after a language model cleans up the guesses,” Kuc told The Register in an email. He added that keytremor had to be aware of keypress timing to achieve that level of accuracy too, and that highlights the key problem that both Kuc and the BRUTUS team are pointing to with this entire episode: Sensor data shouldn’t just be handed out to any caller. “On macOS 26.6.2, any ordinary app, script or package dependency can read the accelerometer and gyroscope about 800 times a second,” Kuc told us. “There's no permission prompt and nothing shows up in Privacy &amp; Security.” Kuc added that testing on iOS 27.3 produces the same results. Like the IMU, the macOS HIDIdleTime counter that resets on every keypress can also be accessed without permission or a user alert. Kuc told us that BRUTUS could be weaponized for snooping, but right now software like keytremor is more of a proof of concept than a practical tool due to one major drawback: It has to be trained on individual users in order to pick out their individual keystrokes. “Right now the model needs labelled typing from the same person on the same laptop, so in my setup users train it on themselves through a short typing game,” Kuc explained to us. “A real attacker wouldn't do it that way.” The data Kuc’s collected come from plenty of keystrokes, but so far, as he put it, it’s mostly just been him on a single MacBook Air M5. “The obvious next step is to collect typing from many people on many MacBooks and train one large model that generalizes, instead of a personal one like mine,” Kuc said, adding that he wouldn’t count on this preventing potential abuse. “I'd still treat the training requirement as a hurdle for an attacker, not real protection.” So, what can be done to prevent potential side-channel keylogging like this? Kuc said he included a couple of defensive modules in the keytremor repo, specifically a module that lists all processes reading the motion sensor, and a buzzer that buzzes the trackpad haptic motor to throw off sensor data. “I haven't proven the jammer works against an attacker who retrains with it running, so people shouldn't rely on it yet,” Kuc said. At the end of the day, the hope is that Apple takes this seriously and makes changes to how macOS treats the IMU. “The real fix would be for macOS to put the motion sensors behind a permission prompt,” Kuc told us. We reached out to Apple, but didn’t hear back. ®",
-   "date_published": "2026-12-15T18:04:57+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=241339&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647f067de",
-   "_first_seen": "2026-12-15T18:56:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647f1b32c": {
-   "title": "Anzeige: Star Trek - Publikumsliebling unter den neueren Serien jetzt günstiger",
-   "url": "https://www.golem.de/news/anzeige-star-trek-publikumsliebling-unter-den-neueren-serien-jetzt-guenstiger-2612-216420.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216420-614243-614241_rc.jpg\" width=\"416\" height=\"234\" alt=\"216420-614243-614241_rc.jpg\">Lower Decks mauserte sich zum Fanliebling unter den modernen Star-Trek-Serien. Nun gibt es die Serie befristet unter Vergleichspreis. (<a href=\"https://www.golem.de/specials/star-trek/\">Star Trek</a>, <a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216420&amp;page=1&amp;ts=1797357122\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-15T17:55:27+00:00",
-   "authors": [
-    {
-     "name": "Benjamin Gründken"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647f1b32c",
-   "_first_seen": "2026-12-15T18:56:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647f1b32a": {
-   "title": "Anzeige: Microsoft 365 sicher administrieren und Daten schützen",
-   "url": "https://www.golem.de/news/anzeige-microsoft-365-sicher-administrieren-und-daten-schuetzen-2612-216370.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216370-614020-614018_rc.jpg\" width=\"416\" height=\"234\" alt=\"216370-614020-614018_rc.jpg\">Microsoft 365 Security umfasst den Schutz von Identitäten, Endgeräten und Daten. Ein dreitägiger Online-Workshop vermittelt die Konfiguration der Sicherheitsdienste. (<a href=\"https://www.golem.de/specials/golemakademie/\">Golem Karrierewelt</a>, <a href=\"https://www.golem.de/specials/verschluesselung/\">Verschlüsselung</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216370&amp;page=1&amp;ts=1797356702\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-15T17:55:27+00:00",
-   "authors": [
-    {
-     "name": "Golem Karrierewelt"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647f1b32a",
-   "_first_seen": "2026-12-15T18:56:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647f1c65e": {
-   "title": "Justice, Treasury strike out at Southeast Asia scam compound abetters",
-   "url": "https://cyberscoop.com/doj-treasury-sanctions-charges-southeast-asia-scam-compounds-laos-mobile/",
-   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2293541461.jpg\" alt=\"GettyImages-2293541461.jpg\"></p><p>The departments of Justice and Treasury took joint action Tuesday against people and companies accused of helping provide communications infrastructure and other assistance to Asian scam compounds that defraud Americans.</p> \n \n \n \n<p><a href=\"https://www.justice.gov/usao-dc/pr/strike-force-unseals-charges-against-chinese-national-facilitating-internet-burma-scam\">DOJ’s Scam Center Strike Force</a> announced it had unsealed charges against a Chinese man, Wu Huagang, for managing or controlling Laos Mobile. Laos Mobile is accused of helping provide connectivity and proxy services to scammers operating from a Myanmar compound.</p> \n \n \n \n<p><a href=\"https://home.treasury.gov/news/press-releases/sb0711/\">Treasury’s Office of Foreign Assets Control</a>, meanwhile, announced sanctions against Laos Mobile and five security companies that allegedly provide services to scam compounds in Cambodia: Leap Somnang Security, Security Response Cambodia, ZD Security, Dara Security Service and Best Cambodia Security Service. It also designated two men, Phat Kimleap and Ban Sophat, said to run Leap Somnang Security.</p> \n \n \n \n<p>The charges against Wu are part of a <a href=\"https://cyberscoop.com/fbi-silent-push-operation-blackout-scam-centers-bangkok/\">recent law enforcement focus</a> on scam compounds in Tai Chang, a part of Myanmar near the border with Thailand which U.S. authorities say houses a collection of large fraud operations. Earlier this month, U.S. law enforcement and Thai law enforcement teamed with the private sector on a Disruption Week focused on the region.</p> \n \n \n \n<p>“Scam compounds do not operate in a vacuum,” said U.S. Attorney Jeanine Pirro. “They depend on communications providers, money launderers and criminal facilitators who keep the lights on while Americans are robbed of their savings.”</p> \n \n \n \n<p><a href=\"https://www.state.gov/releases/office-of-the-spokesman/2026/12/targeting-networks-that-protect-and-power-scam-centers-in-southeast-asia/\">The State Department</a> heralded the joint action in Southeast Asia.</p> \n \n \n \n<p>“Cyber scams steal billions of dollars from American victims and fraudulently recruit and force human trafficking victims to engage in illegal scams, while powerful companies and people enable these activities,” said spokesman Thomas Pigott. “The United States remains committed to dismantling these scam operations and calls on governments in the region to take action to do the same.”</p> \n \n \n \n<p>DOJ and Treasury coordinated the joint action with the FBI’s San Diego field office and the legal attaché office in Bangkok.</p> \n<p>The post <a href=\"https://cyberscoop.com/doj-treasury-sanctions-charges-southeast-asia-scam-compounds-laos-mobile/\">Justice, Treasury strike out at Southeast Asia scam compound abetters</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
-   "date_published": "2026-12-15T17:54:56+00:00",
-   "authors": [
-    {
-     "name": "Tim Starks"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647f1c65e",
-   "_first_seen": "2026-12-15T18:56:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647f1d73f": {
-   "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
-   "url": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
-   "content_html": "AutoHunt NemesIIS could speed up attacks on the critical Microsoft .NET flaw that is already under widespread exploitation.",
-   "date_published": "2026-12-15T17:54:29+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blte501832a54d78d89/6ad8ee8ba10b5733db901071/worms-Tatiana_Maksimova-Getty-2162542629.jpg?width=1600&amp;quality=80&amp;disable=upscale"
-    }
-   ],
-   "authors": [
-    {
-     "name": "Elizabeth Montalbano"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647f1d73f",
-   "_first_seen": "2026-12-15T18:56:46+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e764605f476": {
    "title": "NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers",
    "url": "https://www.theregister.com/security/2026/12/15/nemesiis-worm-comes-alive-hunts-and-infects-unpatched-microsoft-iis-servers/5316807",
@@ -217,19 +48,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764603e331",
-   "_first_seen": "2026-12-15T20:41:28+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76460eab34": {
-   "title": "Top 10: Die beste Smartwatch mit EKG im Test – Herzgesundheit im Blick",
-   "url": "https://www.heise.de/bestenlisten/testsieger/top-10-die-beste-smartwatch-mit-ekg-im-test-herzgesundheit-im-blick/02n25tj?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p>Vorhofflimmern bleibt oft unbemerkt, die richtige Gesundheitsuhr kann Hinweise darauf geben. Wir zeigen die besten Smartwatches mit EKG aus unseren Tests.</p>",
-   "date_published": "2026-12-15T19:18:23+00:00",
-   "authors": [
-    {
-     "name": "heise online"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76460eab34",
    "_first_seen": "2026-12-15T20:41:28+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e76461f866b": {
@@ -10350,6 +10168,19 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7644eb2f0e",
    "_first_seen": "2026-12-20T17:47:38+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7644e76080": {
+   "title": "Top 10: Die beste Powerstation im Test – Energie für Stromausfall & Camping",
+   "url": "https://www.heise.de/bestenlisten/testsieger/top-10-die-beste-powerstation-im-test-energie-fuer-stromausfall-und-camping/1f379f0?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p>Mobile Solargeneratoren liefern netzunabhängig Strom – unterwegs oder daheim. Wir zeigen die besten zehn Powerstations aus über 60 Tests.</p>",
+   "date_published": "2026-12-20T19:11:35+00:00",
+   "authors": [
+    {
+     "name": "heise online"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7644e76080",
+   "_first_seen": "2026-12-20T19:37:28+00:00"
   }
  }
 }
