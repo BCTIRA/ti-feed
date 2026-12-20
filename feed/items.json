@@ -1,177 +1,12 @@
 {
- "updated": "2026-12-20T11:58:22+00:00",
+ "updated": "2026-12-20T12:47:56+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-18T17:03:42+00:00",
-  "newest": "2026-12-20T11:53:34+00:00",
+  "oldest": "2026-12-18T17:33:35+00:00",
+  "newest": "2026-12-20T12:42:57+00:00",
   "new_items": 4
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7647c0e9f4": {
-   "title": "(g+) Opencode im Praxistest: Wie viel Programmierer braucht ein KI-Programmierassistent?",
-   "url": "https://www.golem.de/news/opencode-im-praxistest-wie-viel-programmierer-braucht-ein-ki-programmierassistent-2612-216398.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216398-614147-614145_rc.jpg\" width=\"416\" height=\"234\" alt=\"216398-614147-614145_rc.jpg\">Duplikate entfernen, Kundendaten sortieren: Wir stellen mehreren KI-Modellen eine einfache Aufgabe und prüfen ihre Lösungen. Ein Praxistest von Frank Hofmann und Thomas Osterried (<a href=\"https://www.golem.de/specials/ki/\">KI</a>, <a href=\"https://www.golem.de/specials/python/\">Python</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216398&amp;page=1&amp;ts=1797337861\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-15T12:36:45+00:00",
-   "authors": [
-    {
-     "name": "Frank Hofmann"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647c0e9f4",
-   "_first_seen": "2026-12-15T12:37:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647c13c4e": {
-   "title": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
-   "url": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2025/09/Apple-MacBook-iPhone.jpeg\" alt=\"Apple-MacBook-iPhone.jpeg\"></p><p>Most of the flaws impact macOS, including bugs that can lead to remote code execution, root access, and Gatekeeper bypasses.</p> \n<p>The post <a href=\"https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/\">Vulnerability Exploited in Chrome Among 347 Fixed by Apple</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-15T12:34:25+00:00",
-   "authors": [
-    {
-     "name": "Eduard Kovacs"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647c13c4e",
-   "_first_seen": "2026-12-15T12:37:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647c30581": {
-   "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
-   "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
-   "content_html": "TL;DR: \n \n \n  The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. \n  Your riskiest new developers sit in finance and marketing: AI assistants let anyone build an app in minutes, and agents copy-paste keys into code, logs, and transcripts, far from",
-   "date_published": "2026-12-15T12:22:06+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnsKgact25qvh_zA6qdji1mLMTu7wKiP2yUXgC3MATsQVa3xOo-zF2Ar1NJIuIAhu3m2mDcloGRJhyphenhyphenaSELL8rKMfYwkDyFSi44b6gKCBDpuPAnwpyymCcZiQRUgNV_n-5SQhEioyjM8nzt0ns_DEU0DtzlY2SI7GB3bqUyU0Tb8drDYfErUfoI9AuN-h4/s1600/git-main.gif"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647c30581",
-   "_first_seen": "2026-12-15T12:37:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647c3c323": {
-   "title": "Personalausweis und Behördendokumente: Bargeld ist auf manchen deutschen Ämtern unerwünscht",
-   "url": "https://www.golem.de/news/personalausweis-und-behoerdendokumente-bargeld-ist-auf-manchen-deutschen-aemtern-unerwuenscht-2612-216395.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216395-614130-614128_rc.jpg\" width=\"416\" height=\"234\" alt=\"216395-614130-614128_rc.jpg\">Mehr als ein Drittel der Befragten rechnet mit weiteren Einschränkungen. Einige Kommunen könnten die Barzahlung ganz abschaffen. (<a href=\"https://www.golem.de/specials/politik-recht/\">Politik</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216395&amp;page=1&amp;ts=1797336782\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-15T12:16:59+00:00",
-   "authors": [
-    {
-     "name": "Ingo Pakalski"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647c3c323",
-   "_first_seen": "2026-12-15T12:37:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647cc4b8c": {
-   "title": "AI Recovers Typing from Audio",
-   "url": "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html",
-   "content_html": "<p><a href=\"https://www.reddit.com/r/OpenAI/comments/1yj4jm9/astra_63_can_figure_out_what_i_am_typing_from/?solution=421f1b8b0be1bce6421f1b8b0be1bce6&amp;js_challenge=1&amp;jsc_token=2824be10929bdc604753c70a67a1c331571413c1e03923fd4b0f2dd85f821087&amp;jsc_orig_r=\">Here’s</a> someone who asked GPT Astra 6.3 to recover typing from a video.</p> \n<p>This isn’t new—we already know this is possible—but now it is easy and available to everyone.</p>",
-   "date_published": "2026-12-15T12:13:05+00:00",
-   "authors": [
-    {
-     "name": "Bruce Schneier"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647cc4b8c",
-   "_first_seen": "2026-12-15T12:37:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647cc7228": {
-   "title": "Modellpflege für die Triumph Tiger 900: Mehr Kraft, Komfort und Assistenz",
-   "url": "https://www.heise.de/news/Modellpflege-fuer-die-Triumph-Tiger-900-Mehr-Kraft-Komfort-und-Assistenz-11561119.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Modellpflege-fuer-die-Triumph-Tiger-900-Mehr-Kraft-Komfort-und-Assistenz-11561119.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/8/1/9/01-89f23d68fed6ac79.jpeg\" alt=\"Triumph[ ]Tiger[ ]900\"></a></p><p>Triumph überarbeitet die Reiseenduro Tiger 900 und gibt ihr mehr Kraft und Komfort, drei Versionen, Radar und ein 7-Zoll-Touchscreen. </p>",
-   "date_published": "2026-12-15T12:12:07+00:00",
-   "authors": [
-    {
-     "name": "Ingo Gach"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647cc7228",
-   "_first_seen": "2026-12-15T12:37:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647cd0d4a": {
-   "title": "Microsoft hotpatches a hotpatch again",
-   "url": "https://www.theregister.com/os-platforms/2026/12/15/microsoft-hotpatches-a-hotpatch-again/5316625",
-   "content_html": "Microsoft has released an emergency hotpatch after December's Windows hotpatch update left some enterprise devices unable to start following a restart. The company said it discovered the problem internally: affected devices displayed error 0xC0000428 because Windows could not verify the signatures of certain hotpatched startup drivers. Microsoft said it had observed the problem only on a limited number of enterprise devices within its own environment, with no external reports. At the rate things are going, administrators may be approaching hotpatching with caution. The company states that the updates \"help protect your organization from the evolving landscape of cyberattacks, while minimizing user disruptions.\" Hotpatching allows security fixes to take effect without restarting Windows, although periodic baseline updates still require a reboot. This fault appears when a device subsequently restarts, rather than during installation. Windows Server was the first to enable hotpatching, followed by Windows 11 24H2. According to Microsoft, the update package size is \"significantly smaller than the standard cumulative updates\" and existing ring configurations are honored. There's also a \"hotpatch quality update report,\" but this is all about the statuses for devices that receive hotpatch updates rather than the quality of the code Microsoft is releasing. The trouble is that Microsoft keeps issuing emergency fixes for its hotpatches. On November 25, for example, it released an out-of-band hotpatch update to deal with Windows Server 2025 stop errors that were themselves triggered by the November 2026 Windows security hotpatch update. Microsoft is automatically deploying the fix to eligible enterprise devices enrolled in hotpatching as a precaution. Installing it does not require a restart. Separate hotpatch packages cover Windows 11 24H2, 25H2, and 26H2 (KB5144098), and Windows Server 2025 (KB5143994). ®",
-   "date_published": "2026-12-15T12:07:56+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=254208&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647cd0d4a",
-   "_first_seen": "2026-12-15T12:37:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647cd5ccc": {
-   "title": "Webinar Today: Testing and Verifying AI Agents",
-   "url": "https://www.securityweek.com/webinar-today-testing-and-verifying-ai-agents/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/12/schellman_12_15_1-scaled.jpg\" alt=\"schellman_12_15_1-scaled.jpg\"></p><p>From Policy to Proof: Inside Legora’s SOC 2 + AIUC-1 Examination</p> \n<p>The post <a href=\"https://www.securityweek.com/webinar-today-testing-and-verifying-ai-agents/\">Webinar Today: Testing and Verifying AI Agents</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-15T12:05:40+00:00",
-   "authors": [
-    {
-     "name": "SecurityWeek News"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647cd5ccc",
-   "_first_seen": "2026-12-15T12:37:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647cdfbe9": {
-   "title": "State of CMS: WordPress verliert, stirbt aber nicht",
-   "url": "https://www.heise.de/news/State-of-CMS-WordPress-verliert-stirbt-aber-nicht-11560969.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/State-of-CMS-WordPress-verliert-stirbt-aber-nicht-11560969.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/7/5/1/shutterstock_1301676742-994b08e2c464905e.jpeg\" alt=\"Ein WordPress-Logo als metallenes Emblem auf dunklem Untergrund\"></a></p><p>Jeder Vierte wechselte 2026 sein CMS – die Hälfte davon weg von WordPress. Und 92 Prozent setzen inzwischen KI ein.</p>",
-   "date_published": "2026-12-15T12:01:19+00:00",
-   "authors": [
-    {
-     "name": "Moritz Förster"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647cdfbe9",
-   "_first_seen": "2026-12-15T12:37:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647cdfbde": {
-   "title": "heise-Angebot: betterCode() Agentic AI: Noch Frühbucherticket für Online-Konferenz sichern",
-   "url": "https://www.heise.de/news/betterCode-Agentic-AI-Noch-Fruehbucherticket-fuer-Online-Konferenz-sichern-11559329.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/betterCode-Agentic-AI-Noch-Fruehbucherticket-fuer-Online-Konferenz-sichern-11559329.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/9/2/1/bc__-AgenticAI-2027-Ticker-Header-16-9-cf35eb657687c7ef.jpeg\" alt=\"Linien und Kanten, betterCode()\"></a></p><p>Im Januar stehen Context Engineering und Verifikation im Fokus der Online-Konferenz betterCode() Agentic AI. Frühbuchertickets gibt es bis zum 23. Dezember. \n \n</p>",
-   "date_published": "2026-12-15T12:01:19+00:00",
-   "authors": [
-    {
-     "name": "Rainald Menge-Sonnentag"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647cdfbde",
-   "_first_seen": "2026-12-15T12:37:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647cdfbd7": {
-   "title": "EU: grünes Licht für Teslas neues Fahrassistenzsystem",
-   "url": "https://www.heise.de/news/EU-gruenes-Licht-fuer-Teslas-neues-Fahrassistenzsystem-11561397.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/EU-gruenes-Licht-fuer-Teslas-neues-Fahrassistenzsystem-11561397.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/9/5/0/040-2f43f3a344c75f71.jpeg\" alt=\"Tesla Assisted Driving\"></a></p><p>Jahre nach dem US-Start steht Teslas verbessertes Fahrassistenzsystem kurz vor der Zulassung in der gesamten EU: Ein Fachausschuss spricht sich dafür aus.</p>",
-   "date_published": "2026-12-15T12:01:19+00:00",
-   "authors": [
-    {
-     "name": "dpa"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647cdfbd7",
-   "_first_seen": "2026-12-15T12:37:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647cdfbd1": {
-   "title": "UEFI-Zwang: Microsoft wirft Legacy-BIOS-Unterstützung über Bord",
-   "url": "https://www.heise.de/news/Microsoft-wirft-Legacy-BIOS-Unterstuetzung-ueber-Bord-11560829.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Microsoft-wirft-Legacy-BIOS-Unterstuetzung-ueber-Bord-11560829.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/6/8/1/2025-05-14-Collage-Windows-Update-25904fe10fde972c.png\" alt=\"Ein blauer Bildschirm mit einem schwarzen Matrix-Muster in Form eines Windows-Logos\"></a></p><p>Künftige Windows-Versionen unterstützen kein Legacy-BIOS mehr. Grund ist die fehlende Secure-Boot-Unterstützung. UEFI wird Pflicht.</p>",
-   "date_published": "2026-12-15T12:01:19+00:00",
-   "authors": [
-    {
-     "name": "Dirk Knop"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647cdfbd1",
-   "_first_seen": "2026-12-15T12:37:23+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7647d2a554": {
    "title": "Ukraine busts call center networks that used deepfakes, dating scams to steal money",
    "url": "https://therecord.media/ukraine-sbu-operation-against-scam-centers",
@@ -632,73 +467,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7647c5aef3",
-   "_first_seen": "2026-12-15T14:32:09+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647c7509a": {
-   "title": "UK PM warns dangerous AI incident could be weeks away, still wants tech in every public service",
-   "url": "https://www.theregister.com/public-sector/2026/12/15/uk-pm-warns-dangerous-ai-incident-could-be-weeks-away-still-wants-tech-in-every-public-service/5316631",
-   "content_html": "British Prime Minister Andy Burnham has said he wants to embed AI in every public service, a day after warning that the world could be just weeks away from a dangerous incident involving the technology. Downing Street said on Tuesday that Burnham's 10-year Plan for Britain, due to be published in full on Thursday, will put AI at the heart of the country's economy and public services. Among the government's ambitions are using AI to screen for cancers, tailor tuition to individual schoolchildren, speed up planning decisions, and identify children in need of additional support. No 10 reckons the technology will leave doctors, teachers, and police officers with more time to do their actual jobs. However, Burnham's own assessment of the risks posed by AI might not do much to reassure Brits about the technology having a hand in decisions about their health, education, and access to public services. Speaking to reporters at the G20 summit in Miami on Monday, following a meeting with tech executives including OpenAI's Sam Altman and Apple's Tim Cook, Burnham warned that the world was \"potentially months, possibly weeks, away from quite a dangerous incident.\" The PM hasn't elaborated on what such an incident might look like, though his concerns about AI-enabled cyberattacks are well documented. Burnham has told Parliament that AI tools were likely used in the attack on the Department for Work and Pensions (DWP), which knocked some of the department's services offline. No 10 is promising safeguards for the government's own use of AI. Brits will be told when the technology has played a significant role in an important public service decision, given an explanation of that decision, and afforded access to a human capable of correcting any errors. The government also says it will be able to shut down AI systems that are causing harm, though Tuesday's announcement is light on detail as to how this will work in practice. Burnham also hopes to use Britain's G20 presidency next year to get other countries to sign up to four AI safety principles. He wants humans to be able to intervene when AI goes awry, and developers to be upfront about the risks their systems pose and quick to report incidents. Independent experts should also be able to verify that developers are managing those risks, while safeguards should prevent misuse by criminals and other bad actors. Britain's AI Security Institute (AISI), which has evaluated more than 55 advanced AI systems since November 2023, published draft technical standards last week to help developers put those principles into practice. Compliance, however, would be voluntary. Closer to home, Burnham's plan also calls for the establishment of AI clusters across the UK, including in Scotland, Wales, and the northeast of England, in an effort to spread the economic benefits of the technology beyond London and the South East. Scotland's existing technology cluster could receive up to £100 million in funding, while the government has promised to prioritize investment in domestically developed AI hardware at the next Spending Review. Each of the AI clusters will be deemed vital to Britain's national security. Keeping them secure could prove quite the job, given the recent spate of attacks on government systems and the PM's own warnings about AI-assisted hacking. ®",
-   "date_published": "2026-12-15T12:47:45+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5301929&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647c7509a",
-   "_first_seen": "2026-12-15T14:32:09+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647c7562c": {
-   "title": "Desktop-Virtualisierung: Virtualbox-Entwickler können offizielles Repository nicht mehr aktualisieren",
-   "url": "https://www.golem.de/news/desktop-virtualisierung-virtualbox-entwickler-koennen-offizielles-repository-nicht-mehr-aktualisieren-2612-216394.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216394-614134-614132_rc.jpg\" width=\"416\" height=\"234\" alt=\"216394-614134-614132_rc.jpg\">Zwei wichtige Entwickler arbeiten nicht mehr für Oracle, und zur Zukunft von Virtualbox schweigt der Konzern. (<a href=\"https://www.golem.de/specials/virtualbox/\">VirtualBox</a>, <a href=\"https://www.golem.de/specials/virtualisierung/\">Virtualisierung</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216394&amp;page=1&amp;ts=1797338522\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-15T12:47:34+00:00",
-   "authors": [
-    {
-     "name": "Mike Faust"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647c7562c",
-   "_first_seen": "2026-12-15T14:32:09+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647c7561b": {
-   "title": "Anzeige: Bonai-Set mit 24 AA- und AAA-Akkus für nur 22,49 Euro bei Amazon",
-   "url": "https://www.golem.de/news/anzeige-bonai-set-mit-24-aa-und-aaa-akkus-fuer-nur-22-49-euro-bei-amazon-2612-216396.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216396-614138-614136_rc.jpg\" width=\"416\" height=\"234\" alt=\"216396-614138-614136_rc.jpg\">Das Bonai-Set kombiniert zwölf AA- und zwölf AAA-Akkus mit geringer Selbstentladung und soll bis zu 1.200 Ladezyklen überstehen. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216396&amp;page=1&amp;ts=1797338222\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-15T12:47:34+00:00",
-   "authors": [
-    {
-     "name": "Boris Connemann"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647c7561b",
-   "_first_seen": "2026-12-15T14:32:09+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647c0410e": {
-   "title": "heise+ | Secure Brick: Mainboard-Tod durch Secure Boot",
-   "url": "https://www.heise.de/hintergrund/Secure-Brick-Mainboard-Tod-durch-Secure-Boot-11421558.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Secure-Brick-Mainboard-Tod-durch-Secure-Boot-11421558.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/1/5/1/0/1/3/mid.SecureBri-2037083073-jnac_ONLINE-4fe544487386b310.jpeg\" alt=\"Ein in der Mitte zerrissenes Mainboard mit elektronischen Bauteilen.\"></a></p><p>Secure Boot prüft vor dem Bootloader auch die BIOS-Komponenten. Bei gelöschtem oder zurückgezogenem Zertifikat wird schlimmstenfalls das Mainboard unbrauchbar.</p>",
-   "date_published": "2026-12-15T12:41:17+00:00",
-   "authors": [
-    {
-     "name": "Mirko Dölle"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647c0410e",
-   "_first_seen": "2026-12-15T14:32:09+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647c0410c": {
-   "title": "Broadcom schränkt Zugang zu VMware-Wissensdatenbank massiv ein",
-   "url": "https://www.heise.de/news/Broadcom-schraenkt-Zugang-zu-VMware-Wissensdatenbank-massiv-ein-11561457.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Broadcom-schraenkt-Zugang-zu-VMware-Wissensdatenbank-massiv-ein-11561457.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/9/8/0/shutterstock_1224746881_ausschnitt-8d9304ef0891c1f7.jpeg\" alt=\"Ein Smartphone mit dem VMware-Logo auf dem Bildschirm\"></a></p><p>Früher reichte meist eine Google-Suche. Jetzt verlangt Broadcom für VMware-Supportartikel ein Enterprise-Konto mit passender Produktberechtigung.</p>",
-   "date_published": "2026-12-15T12:41:17+00:00",
-   "authors": [
-    {
-     "name": "Moritz Förster"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647c0410c",
    "_first_seen": "2026-12-15T14:32:09+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e7647e202fe": {
@@ -11140,6 +10908,60 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7644ca8f87",
    "_first_seen": "2026-12-20T11:58:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7644c20177": {
+   "title": "Hugendubel und ebook.de erneut von Cyberangriff betroffen",
+   "url": "https://www.heise.de/news/Hugendubel-und-ebook-de-erneut-von-Cyberangriff-betroffen-11567198.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Hugendubel-und-ebook-de-erneut-von-Cyberangriff-betroffen-11567198.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/8/8/3/Bildschirmfoto_2026-12-20_um_13.02.35-a6e601c962525e61.png\" alt=\"Hinweis auf den aktuellen Hackerangriff auf der Hugendubel-Webseite\"></a></p><p>Nach einer Attacke sind die Shops von Hugendubel und ebook.de vorerst nicht erreichbar. Schon im November gab es einen ähnlichen Vorfall.</p>",
+   "date_published": "2026-12-20T12:42:57+00:00",
+   "authors": [
+    {
+     "name": "Niklas Engelking"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7644c20177",
+   "_first_seen": "2026-12-20T12:47:56+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7644c312f9": {
+   "title": "»Timmy«, James Bond und Jensen Huang: Diese Memes und Momente haben Social Media 2026 geprägt",
+   "url": "https://www.spiegel.de/netzwelt/web/timmy-james-bond-und-jensen-huang-diese-memes-und-momente-haben-social-media-2026-gepraegt-a-561899e2-ee89-4b5c-8665-f438cf59cca2#ref=rss",
+   "content_html": "»Timmy«, der Wal, Du bist gut genug, ein neuer James Bond und Jensen Huangs Affären: Über diese und weitere Themen haben Menschen 2026 in sozialen Medien diskutiert, gelacht und gespottet.",
+   "date_published": "2026-12-20T12:30:19+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/da689a6f-3a7f-4b99-ad43-3a0461892606_w520_r2.08_fpx59.22_fpy45.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7644c312f9",
+   "_first_seen": "2026-12-20T12:47:56+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7644cc7212": {
+   "title": "heise-Angebot: secIT 2027: Workshops für Security-Einsteiger – von Bedrohungen bis Notfallplan",
+   "url": "https://www.heise.de/news/secIT-2027-Workshops-fuer-Security-Einsteiger-von-Bedrohungen-bis-Notfallplan-11564180.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/secIT-2027-Workshops-fuer-Security-Einsteiger-von-Bedrohungen-bis-Notfallplan-11564180.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/3/7/0/secit27_ho_ticker_1920x1080-25c4a7a94c79c79c.jpeg\" alt=\"\"></a></p><p>Nicht nur für Profis: Die secIT im März 2027 zeigt Neulingen in der IT-Sicherheit, was sie über Ransomware, Social Engineering und KI-Risiken wissen müssen.</p>",
+   "date_published": "2026-12-20T12:13:46+00:00",
+   "authors": [
+    {
+     "name": "Dennis Schirrmacher"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7644cc7212",
+   "_first_seen": "2026-12-20T12:47:56+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7644cda6be": {
+   "title": "Batteriespeicher: Speicherboom in den USA vorhergesagt",
+   "url": "https://www.golem.de/news/batteriespeicher-speicherboom-in-den-usa-vorhergesagt-2612-216581.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216581-615057-615055_rc.jpg\" width=\"416\" height=\"234\" alt=\"216581-615057-615055_rc.jpg\">Immer mehr Batteriespeicher an Rechenzentren und Umspannwerken dürften in den kommenden fünf Jahren zusammen fast eine Terawattstunde erreichen. (<a href=\"https://www.golem.de/specials/energiewende/\">Energiewende</a>, <a href=\"https://www.golem.de/specials/rechenzentrum/\">Rechenzentrum</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216581&amp;page=1&amp;ts=1797767522\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-20T11:59:55+00:00",
+   "authors": [
+    {
+     "name": "Mario Petzold"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7644cda6be",
+   "_first_seen": "2026-12-20T12:47:56+00:00"
   }
  }
 }
