@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-20T10:28:59+00:00",
+ "updated": "2026-12-20T11:01:44+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-18T15:48:21+00:00",
-  "newest": "2026-12-20T10:23:40+00:00",
+  "oldest": "2026-12-18T16:37:28+00:00",
+  "newest": "2026-12-20T10:53:25+00:00",
   "new_items": 3
  },
  "items": {
@@ -18,47 +18,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7647b5ea7c",
-   "_first_seen": "2026-12-15T11:06:24+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647b6d23c": {
-   "title": "Harmony: Nach zehn Minuten reagiert die Fernbedienung auf einen Tastendruck - wegen Logitechs Cloud",
-   "url": "https://www.golem.de/news/harmony-nach-zehn-minuten-reagiert-die-fernbedienung-auf-einen-tastendruck-wegen-logitechs-cloud-2612-216389.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216389-614104-614102_rc.jpg\" width=\"416\" height=\"234\" alt=\"216389-614104-614102_rc.jpg\">Mitunter hat es zehn Minuten gedauert, bis ein Tastendruck auf der Harmony-Fernbedienung reagiert hat. Logitech schweigt zur Ursache des Ausfalls. (<a href=\"https://www.golem.de/specials/logitech/\">Logitech</a>, <a href=\"https://www.golem.de/specials/smarthome/\">Smart Home</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216389&amp;page=1&amp;ts=1797331742\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-15T10:57:29+00:00",
-   "authors": [
-    {
-     "name": "Ingo Pakalski"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647b6d23c",
-   "_first_seen": "2026-12-15T11:06:24+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647b1a1ee": {
-   "title": "Satellite sovereignty gains ground as European buyers weigh local control",
-   "url": "https://www.theregister.com/networks/2026/12/15/satellite-sovereignty-gains-ground-as-european-buyers-weigh-local-control/5316375",
-   "content_html": "European ownership or presence narrowly topped reliability as the main consideration when buying critical communications infrastructure in a survey commissioned by satellite company Open Cosmos. Censuswide surveyed 613 senior decision-makers in infrastructure, telecoms, energy, and utilities across the UK, Greece, Portugal, and Spain in August 2026 for the company's Mission Europe report [PDF]. Open Cosmos claims that 92 percent of those senior business leaders have reviewed their resilience plans following \"geopolitical events\" and recent attacks on critical infrastructure, while 78 percent are worried about disruption to communications. The report also cites restrictions on the satellite services used by Ukraine's armed forces recently, which have disrupted the country's ability to counter Russian attacks and mount its own drone reconnaissance and strike operations. European ownership or presence was the top procurement consideration for 31 percent of respondents, followed by reliability at 29 percent, security at 20 percent, and cost at 11 percent. Separately, 38 percent said their organizations rely on remote asset monitoring, which the report categorizes as a space-enabled service. \"Space infrastructure is becoming as critical as energy and transport networks,\" says Open Cosmos founder and CEO Rafel Jordà Siquier. \"Resilience means having control over critical data and infrastructure, but also having alternatives when systems fail or access is disrupted. That needs to be at the heart of how Europe invests, works with industry and builds partnerships internationally,\" he added. The report notes that Europe has built its infrastructure up for decades under the assumption that the world would remain open, and that global partners would remain dependable. That is no longer the case, it says. Asked about Europe's approach to space infrastructure, 34 percent favored continuing to use global providers, 33 percent preferred combining European and international capabilities, and 32 percent wanted greater investment in Europe's own infrastructure. When it comes to European alternatives, the EU is funding the Infrastructure for Resilience, Interconnectivity and Security by Satellite (IRIS²) platform to provide secure communications for EU institutions, as well as supporting businesses and consumers. Early services are expected to start from 2030. Then there is Eutelsat, which announced last year that it wanted to grow its low Earth orbit (LEO) network to take on the US-owned Starlink and benefit from anticipated growth in demand for connectivity. Open Cosmos itself was approved this year as a supplier under the UK's TacSys communications framework, through which it can compete for contracts involving its ConnectedCosmos constellation. Gartner distinguished VP analyst Bill Ray is skeptical that IRIS² will solve Europe's dependence on overseas providers. \"The project is already 50 percent over budget, and the fact that Germany is building its own constellation for communications signals a lack of faith in it. Europe has a decent satellite manufacturing industry, what's lacking are large operating companies like SpaceX, and the launch capacity, which would follow if the operating companies were in place,\" he told The Register. Government procurement can help stimulate private investment, with NASA contracts playing a major role in SpaceX's growth. \"Perhaps encouraging the private sector would make more sense than direct investment,\" Ray said, adding that \"having an independent presence in space, for communications and observations, will be essential for anyone wanting to remain of importance on the international stage.\" \"US companies will remain under the control of a government with priorities which may not align with European policy, so the importance of a European option will remain.\" ®",
-   "date_published": "2026-12-15T10:38:08+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=4094220&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647b1a1ee",
-   "_first_seen": "2026-12-15T11:06:24+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647b26322": {
-   "title": "Collabora Office: Vom Browser auf den Desktop",
-   "url": "https://www.heise.de/news/Collabora-Office-Vom-Browser-auf-den-Desktop-11561185.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Collabora-Office-Vom-Browser-auf-den-Desktop-11561185.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/8/4/4/Collabora-Office-for-Desktop-Enterprise-Background-3-2048x1152-b405cddb0dbcc4a2.png\" alt=\"Laptop zeigt Dokument in Collabora Office for Desktop mit einem Dialogfenster zur Auswahl des Bearbeitungsmodus.\"></a></p><p>Collabora Office für den Desktop für Unternehmen ist da: Das Paket kombiniert Offline-Arbeit mit Echtzeit-Kollaboration und unterstützt mehrere Cloudanbieter.</p>",
-   "date_published": "2026-12-15T10:32:39+00:00",
-   "authors": [
-    {
-     "name": "Moritz Förster"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647b26322",
    "_first_seen": "2026-12-15T11:06:24+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e7647c0e9f4": {
@@ -11218,6 +11177,49 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7644b21c86",
    "_first_seen": "2026-12-20T10:28:59+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7644cb5f76": {
+   "title": "Cybercrime: Australien meldet Hackerangriff auf Innenministerium",
+   "url": "https://www.spiegel.de/netzwelt/australien-meldet-hackerangriff-auf-innenministerium-a-64915165-29e8-4469-b710-922c2bda8c12#ref=rss",
+   "content_html": "Supermärkte, Onlinehändler – und jetzt wieder eine Attacke auf Server der Regierung: In Australien häufen sich die Angriffe von Cyberkriminellen. Die Regierung weiß, warum.",
+   "date_published": "2026-12-20T10:53:25+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/f1336092-1a16-4859-bbf1-35a79f31b5ec_w520_r2.08_fpx55.33_fpy54.98.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7644cb5f76",
+   "_first_seen": "2026-12-20T11:01:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7644b43498": {
+   "title": "»GTA 6«: Iran untersagt Verkauf wegen »Gewalt, Nacktheit und Drogenkonsum«",
+   "url": "https://www.spiegel.de/netzwelt/games/gta-6-iran-untersagt-verkauf-wegen-gewalt-nacktheit-und-drogenkonsum-a-3701757b-7c05-4563-8a44-662ef3f21584#ref=rss",
+   "content_html": "Das Videospiel »GTA 6« ist auch in Iran beliebt. Die Justiz des Regimes hat den Verkauf nun trotzdem verboten, aus einer ganzen Reihe von Gründen. Doch die Durchsetzung dürfte schwer werden.",
+   "date_published": "2026-12-20T10:43:29+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/cd0d2294-cab6-4152-a3c3-f6a32b2e89ba_w520_r2.08_fpx39_fpy51.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7644b43498",
+   "_first_seen": "2026-12-20T11:01:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7644b4bbde": {
+   "title": "Raspberry Pi Store schließt: Pop-up-Stores sollen die Lücke füllen",
+   "url": "https://www.heise.de/news/Raspberry-Pi-Store-schliesst-Pop-up-Stores-sollen-die-Luecke-fuellen-11567152.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Raspberry-Pi-Store-schliesst-Pop-up-Stores-sollen-die-Luecke-fuellen-11567152.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/8/6/0/MAKING-SOMETHING-FUN-2048x1365-1-1024x683-bcf5d21927b00e83.jpeg\" alt=\"Menschen stehen im Raspberry-Pi-Store vor mehreren der Computer mit angeschlossenen Displays.\"></a></p><p>Abschied von einem Techniktreffpunkt: Der Raspberry Pi Store in Cambridge schließt. Pop-up-Stores sollen die Community weiterhin unterstützen.</p>",
+   "date_published": "2026-12-20T10:37:10+00:00",
+   "authors": [
+    {
+     "name": "Lutz Labs"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7644b4bbde",
+   "_first_seen": "2026-12-20T11:01:44+00:00"
   }
  }
 }
