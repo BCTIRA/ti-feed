@@ -1,55 +1,12 @@
 {
- "updated": "2026-12-20T19:37:28+00:00",
+ "updated": "2026-12-20T20:48:35+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-18T22:50:00+00:00",
-  "newest": "2026-12-20T19:11:35+00:00",
+  "oldest": "2026-12-19T02:06:43+00:00",
+  "newest": "2026-12-20T20:43:55+00:00",
   "new_items": 1
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e764605f476": {
-   "title": "NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers",
-   "url": "https://www.theregister.com/security/2026/12/15/nemesiis-worm-comes-alive-hunts-and-infects-unpatched-microsoft-iis-servers/5316807",
-   "content_html": "Attackers exploiting NemesIIS, the critical code-injection vulnerability in Microsoft's .NET Framework, are using a worm named NemesIIS Autohunt to automate victim discovery and infection, according to ESET researchers. “The worm is designed to discover, exploit, and report internet-facing Microsoft IIS / ASP.NET web servers,” the endpoint security shop warned in a series of posts on X. The worm delivers a downloader designed to fetch and execute additional malware, according to ESET principal malware researcher Anton Cherepanov. “Attackers may deliver different payloads to different victims,” Cherepanov told The Register. “In some cases, we observed the attackers behind this worm deploying a Monero cryptocurrency miner,” he said. “However, this does not mean it is the only payload they can deliver to compromised systems.” ESET has observed “a few dozen” instances of the worm, in addition to 91 web shells deployed across 48 vulnerable servers. The worm campaign “is likely more widespread, as our visibility is limited to systems running ESET security software,” Cherepanov said. NemesIIS Autohunt appears to have been written by a Chinese-speaking author, as all progress and status messages are in Simplified Chinese. The malware allows the attacker to specify victims, or it can automate that piece, too. For auto-targeting, the worm randomly selects countries but has a roughly 70 percent probability of choosing from a preferred list of 34. These include the US, UK, China, Russia, France, Germany, the Netherlands, Canada, Australia, and Japan. The full list, however, includes 108 countries and territories. “The worm then downloads the selected country's IP zone list from the legitimate www.ipdeny[.]com service, randomly selects a /16 block, and exhaustively scans it on ports 80 and 443 using 512 concurrent threads,” the researchers said on X. It then identifies servers running IIS with ASP.NET and attempts to exploit those vulnerable to NemesIIS. ESET also published a list of indicators of compromise, so check those out to assist in worm hunts. Meet your NemesIIS Microsoft disclosed and patched NemesIIS (CVE-2026-142748) during last week’s Patch Tuesday event, and, within hours of disclosure, the bug was under widespread exploitation, with attackers abusing the vulnerability to deploy web shells, execute commands, steal credentials, and drop other malware including Cobalt Strike. ThreatLocker CEO Danny Jenkins, in an earlier interview with The Register, called NemesIIS “one of the most dangerous vulnerabilities I’ve seen in my career.” “I was on the phone with the FBI on Wednesday and they said 3 million businesses are currently vulnerable,” Jenkins said. “We saw exploit attempts within three minutes of the announcement, and have seen at least 100 attempted cases. I expect we will see those for some time.” Over the weekend, ransomware crews joined in, abusing the flaw to infect systems with data-locking malware. Additionally, at least three separate security firms found exposed attack servers that indicate Chinese-speaking attackers exploited the CVE to plant web shells on upwards of 90 US government servers belonging to organizations including NASA, the US Department of Energy, national laboratories, and national security facilities. Researchers also said that their analysis indicates that attackers are using ARTEX or another agentic AI framework to exploit NemesIIS. ®",
-   "date_published": "2026-12-15T20:31:28+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5316835&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764605f476",
-   "_first_seen": "2026-12-15T20:41:28+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646009e98": {
-   "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/15/deutz.jpg\" alt=\"deutz.jpg\"></p>Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
-   "date_published": "2026-12-15T20:08:32+00:00",
-   "authors": [
-    {
-     "name": "Bill Toulas"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646009e98",
-   "_first_seen": "2026-12-15T20:41:28+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764603e331": {
-   "title": "Chinese national charged for providing internet services to Myanmar scam compounds",
-   "url": "https://therecord.media/myanmar-scam-centers-chinese-national-charged-internet-services",
-   "content_html": "U.S. prosecutors said Wu Huagang ran Laos Mobile, a company set up to offer internet access and proxy services to scam centers located in Myanmar.",
-   "date_published": "2026-12-15T19:40:39+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/wu_huagang_3a1103ea77.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764603e331",
-   "_first_seen": "2026-12-15T20:41:28+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e76461f866b": {
    "title": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
    "url": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
@@ -10181,6 +10138,21 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7644e76080",
    "_first_seen": "2026-12-20T19:37:28+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7644f89933": {
+   "title": "Google-Mutter Alphabet zahlt kaum Steuern in Europa",
+   "url": "https://www.spiegel.de/netzwelt/google-mutter-alphabet-zahlt-kaum-steuern-in-europa-a-9f3919f6-9a7e-44d0-a42b-a8c0aafa9d4c#ref=rss",
+   "content_html": "Rund 100 Milliarden Dollar Erlös hat das Mutterunternehmen von Google in Europa im Jahr 2025 erwirtschaftet. Die Ertragssteuern fallen jedoch deutlich niedriger aus, als bei so einer Summe vorgesehen sind.",
+   "date_published": "2026-12-20T20:43:55+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/1c5ce59a-afe4-4dd5-b1e8-db5336f23c04_w520_r2.08_fpx33.33_fpy49.99.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7644f89933",
+   "_first_seen": "2026-12-20T20:48:35+00:00"
   }
  }
 }
