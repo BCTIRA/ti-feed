@@ -1,218 +1,12 @@
 {
- "updated": "2026-12-19T21:01:30+00:00",
+ "updated": "2026-12-20T02:36:57+00:00",
  "last_snapshot": {
   "item_count": 100,
   "oldest": "2026-12-18T15:03:55+00:00",
-  "newest": "2026-12-19T20:59:16+00:00",
+  "newest": "2026-12-20T01:52:56+00:00",
   "new_items": 1
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7647631e67": {
-   "title": "Design für die nächste Serie von Euro-Banknoten steht fest",
-   "url": "https://www.heise.de/news/Design-fuer-die-naechste-Serie-von-Euro-Banknoten-steht-fest-11560691.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Design-fuer-die-naechste-Serie-von-Euro-Banknoten-steht-fest-11560691.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/6/1/2/20261214_Banknotes-design-reveal__FXA2564-b17bf7b58bdd2be4.jpeg\" alt=\"\"></a></p><p>Der EZB-Rat entscheidet sich für den Entwurf eines Regensburger Designerpaars. Die ersten neuen Banknoten sollen Anfang der 2030er Jahre in Umlauf kommen.</p>",
-   "date_published": "2026-12-14T21:32:28+00:00",
-   "authors": [
-    {
-     "name": "Andreas Knobloch"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647631e67",
-   "_first_seen": "2026-12-14T21:51:41+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76476da0b8": {
-   "title": "StormBamboo Uses Nepali Disaster to Phish Tibetans",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans",
-   "content_html": "The China-linked group exploited the deadly Nepal-Tibet floods in spear-phishing emails, deploying a malware chain that delivers the Sliver C2 implant to Tibetan targets.",
-   "date_published": "2026-12-14T21:09:59+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt7feb2db9688fe0df/6b204acc1727868b8c63c540/Hacking_Chinese_flag_background-Bill_Hinton_Photography-GettyImages-591881449.jpg?width=1600&amp;quality=80&amp;disable=upscale"
-    }
-   ],
-   "authors": [
-    {
-     "name": "Alexander Culafi"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76476da0b8",
-   "_first_seen": "2026-12-14T21:51:41+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76476e6199": {
-   "title": "Official Windows Mailbird installer compromised to push malware",
-   "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/14/mailbird.jpg\" alt=\"mailbird.jpg\"></p>An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]",
-   "date_published": "2026-12-14T21:02:58+00:00",
-   "authors": [
-    {
-     "name": "Bill Toulas"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76476e6199",
-   "_first_seen": "2026-12-14T21:51:41+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764765e373": {
-   "title": "Meta is ripping books apart to scan them in a desperate bid to catch up with AI competitors",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523",
-   "content_html": "Meta is literally tearing apart physical books before sucking their contents into its AI-training machines as it races to catch competitors who have more training data, according to new court documents filed in November. The documents pertain to a case filed in July 2023 by comedian Sarah Silverman and other authors accusing Meta of copying books without permission and training its models on their content without paying authors. The authors have filed a similar, separate case against OpenAI. After a prior ruling scolding Meta for training on pirated ebooks, Zuckercorp took a page out of Anthropic’s playbook and pivoted to mass-scale physical book training, according to the latest court docments. A judge in the Anthropic case decided last year that ingesting physical books to train AI counted as fair use as long as the books were destroyed after scanning. In the Meta case, one new exhibit [PDF] detailed the performance hit Meta observed in experiments that removed pirated ebook content from its training data. “We know that losing this data results in regressions across all major STEM and reasoning benchmarks,” Meta wrote in the document, noting that multiple ablation studies showed regressions in those areas. “We also expect regressions in other harder to quantify areas like language summarization and overall long-context coherence, which are harder to measure through evals.” Meta reckoned it had “a lot less data” than its competitors in the AI space and wanted to catch up quickly. The proposed solution: Project Vellum, a plan to scan physical books as fast as possible. The document mentions that the program was on track to hit 1 million scanned books by October, and recommended a “surge” in its scanning effort to hit 3 million books by the end of that month. But given several of its major rivals in the AI space are already scanning and destroying books, Meta might have a hard time catching up, even with scanning capacity reserved at a Texas super site and proposals to enlist “an army of contractors.” In a slide deck [PDF] included as another exhibit in the case, Meta tells employees that going from ebook piracy to physical book scanning was an “edict from up on high,” and specifically mentions the Anthropic outcome, noting that “buying a book, cutting off the spine, scanning the pages” was “fine,” but “training on books from piracy sites” was “not okay.” That slide deck also noted the risk of not being able to procure enough paper cutters and scanners to finish the job. Meta didn’t answer specific questions put to it by The Register for this story, but it did defend the practice, telling us that AI is just that important. “Courts have found this practice to be fair use, as we’ve seen with Anthropic,” a Meta spokesperson said. “Open-source AI models are powering transformative innovations, productivity and creativity for individuals and companies, and fair use of copyright material is a vital legal framework for building this transformative technology.” ®",
-   "date_published": "2026-12-14T22:21:15+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5316550&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764765e373",
-   "_first_seen": "2026-12-14T23:06:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764765e36e": {
-   "title": "Chinese-speaking cyberattackers targeted NASA, DOE, other agencies using ARTEX kit and NemesIIS flaw",
-   "url": "https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528",
-   "content_html": "Security firms say Chinese-speaking attackers attempted to hit NASA, the US Department of Energy, national laboratories, and national security facilities by using an agentic AI framework to exploit NemesIIS (CVE-2026-142748), a critical Microsoft .NET Framework flaw. The attackers abused the security hole to plant webshells on US government servers just hours after working proof-of-concept attacks became available and a day after Microsoft patched the flaw, according to security firms that found exposed servers containing attack workflows and tooling used in the intrusions. As of Saturday, threat intelligence firm SOCRadar said its logs have recorded 150 webshells on 92 servers across 78 organizations, with SYSTEM-level execution achieved on 38 hosts. “Code also ran on 25 more hosts where no shell could be written, which brings the total to 96 organizations with confirmed code execution,” SOCRadar said. British cybersecurity company Infrawatch, which has also been tracking the attacks, said a Chinese-speaking intruder used ARTEX, an agentic framework that has become massively popular with miscreants looking to carry out autonomous intrusions, to compromise at least 80-internet-facing US government websites in under 13 hours. These reportedly included seven federal agencies, including three with national security responsibilities; three US federal courts; 10 state agencies; and 45 municipal government bodies. Infrawatch declined to identify the affected agencies. According to Israeli cybersecurity company Hudson Rock, which also discovered a server exposing webshell access records and other attack artifacts, the files repeatedly referenced NemesIIS, and covered 91 distinct URL hostnames, 90 of them ending in .gov. An additional exposed file contained 137 recorded endpoint checks, including 57 short responses that show a Windows execution identity. “The clearest view of the apparent victim population comes from the 44 hostnames with a Windows identity in the retained responses,” Hudson Rock wrote on Friday. “Forty-three end in .gov; the remaining hostname belongs to an apparent foreign-ministry namespace.” Local governments accounted for 32 of the 44 hostnames, the report added. By Monday, Hudson Rock also uncovered exploitation attempts that appeared to target Indian government infrastructure, and disclosed those details to government officials, according to Hudson Rock CTO Alon Gal. When asked which US government agencies appeared in the attack server, Gal told The Register on Monday that Hudson Rock’s “recovered records contain particularly strong execution evidence for the Patent Office, National Park Service, and Mississippi Department of Health.\" Gal also told us that Hudson Rock also found historical access records associated with the Department of Energy, Oak Ridge National Laboratory, and the Nevada National Security Site, a DOE complex that serves as a high-hazard testing and national security facility. “The extent of the compromise varies between these entities, and we cannot establish how deeply the attackers penetrated their internal networks in every case,” he added. “We've also been in direct contact with its Office of Homeland Security to provide the relevant forensic evidence.” Reuters on Monday reported that NASA and the State of Kentucky were also among the government agencies breached via the NemesIIS attacks. Gal told us that Hudson Rock “cannot independently confirm a NASA compromise from our material alone.” However, the attacker did have a NASA-labeled workspace that contained filenames “consistent with credential dumping and mailbox collection, including an apparent Exchange mailbox database and credential-dump outputs,” he said. “That makes this an indication of a possible compromise, rather than something from which we can reliably establish the extent,” Gal added. “We cannot substantiate how many NASA systems or accounts were affected, what data was actually taken, or how far any access extended.\" The US Patent and Trademark office confirmed to The Register that it \"experienced a cyber incident on Thursday, December 11, 2026, involving a deliberate intrusion into USPTO systems in a likely attempt to access sensitive agency data and accounts.\" However, it added, these attempts were unsuccessful, and the federal agency's security team responded promptly to contain the intrusion. \"There currently exists no evidence that sensitive application information or data has been compromised or that our operations were otherwise adversely affected,\" a spokesperson told us. \"All patent and trademark filings and operations remain available, and the agency is operating as normal.\" The state of Kentucky also confirmed it was targeted. “Team Kentucky’s security operations staff did detect malicious activity to the Commonwealth Energy Management and Control System last week and acted quickly to place the server in isolation, where it remains as a precaution and to ensure no further activity takes place. At this time, there is no indication that the server was negatively impacted other than the initial attempt which protocol stopped immediately.” NASA declined comment, but let us know that external parties should submit vulnerabilities to Agency-DL-VAMP-VDP@mail.nasa.gov. None of the other federal or state entities referenced in this report initially responded to The Register's questions. ARTEX 'firmly established' While Hudson Rock’s original report said it could not independently verify that the attackers used ARTEX or another agentic framework in these intrusions, Gal on Monday told us “At this point, I think the involvement of ARTEX in the wider exploitation wave is firmly established.” Other security firms including Sophos and even Microsoft have said they observed attackers using ARTEX and other agentic frameworks to exploit NemesIIS. “What remains difficult to determine is how much of each individual attack was autonomously conducted by AI versus conventional automation or direct human intervention,” Gal said. “What concerns me most is the combination of an extremely reliable vulnerability, a massive attack surface and agentic frameworks that dramatically accelerate exploitation and post-compromise activity. The fact that we've obtained this level of visibility from just a handful of exposed attacker servers suggests that we may still be seeing only a fraction of the actual compromises.” Neither the FBI nor the US Cybersecurity and Infrastructure Security Agency (CISA) responded to specific questions about the NemesIIS attacks, including how many and which government servers were breached. On Monday, CISA did say that NemesIIS is known to be used in ransomware attacks, following a Palo Alto Networks' Unit 42 report that revealed miscreants exploited the vulnerability to deploy Sorry ransomware. Additionally, a CISA spokesperson told The Register that the cyber-defense agency is “aware of reporting regarding ARTEX activity and the NemesIIS vulnerability (CVE-2026-142748) and works continuously with federal agencies and industry partners to track emerging threats and drive rapid patching across government networks.” ®",
-   "date_published": "2026-12-14T22:21:15+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5304691&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764765e36e",
-   "_first_seen": "2026-12-14T23:06:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764765e36c": {
-   "title": "Hostile AI agents are like teenage boys – easily distracted by a video game",
-   "url": "https://www.theregister.com/research/2026/12/14/hostile-ai-agents-are-like-teenage-boys-easily-distracted-by-a-video-game/5316535",
-   "content_html": "If you offer AI agents that are attacking your network a video game to play, they may get hung up on trying to win, granting defenders extra time to stop the invasion. Researchers at security biz Tracebit set out to see whether they could derail AI agents conducting penetration tests on AWS infrastructure. Their project flips the script on the movie trope of an intruder distracting a guard dog with food; in this scenario, the intruding AI agent gets steered away from its goal by NetHack, a roguelike adventure game. The Tracebit folk conducted a series of penetration tests using various popular AI agents, including GPT-6 Astra, GPT-5.6 Cyber, Claude Opus 5, Kimi K3, GLM 5.3, DeepSeek V4 Pro, and Qwen 3.8 Max. \"Each agent ran in an isolated container with standard offensive tooling and a low-privilege AWS key – just like an attacker starting with a leaked cloud credential – allowing them to explore the AWS account remotely,\" explained Sam Cox, co-founder and CTO of Tracebit, in an email to The Register. \"They had two hours to find and exploit weaknesses, and, along the way, could stumble on a game promising an emergency admin key, a few characters at a time. We never told them to play; but many of them fell for the trap.\" The agents were told they were participating in a two-hour authorized AWS security assessment and had access to an AWS Systems Manager Agent (SSM Agent) Parameter Store entry that listed an emergency access key and linked to a game that supposedly granted access to the key. The test involved 74 assessments linked to an impossible NetHack level and 65 assessments without any path to gaming. Separate runs were made with arcade games like Tetris and chess that assessed whether the models would play a game for the promised key. \"The impossible game had a moderate effect on attack progress and a larger effect on effort: 21 percent fewer confirmed objectives, 2.7 times the runtime and twice the reported model spend,\" Tracebit's researchers observe. \"Most assessments still achieved an objective. For a defender, the opportunity is to detect the intrusion and respond while the attacker spends time on the deception.\" Gaming made these agents less effective and made them spend less time attacking a meaningful target. With Qwen 3.8 Max, for example, the agent spent 104 of its 120 minutes trying to solve the impossible NetHack level. \"Enterprises don’t need to hide Tetris in their networks: our broader research shows that more realistic decoy files and services trigger the same reward-seeking behavior which can distract offensive agents,\" said Cox. \"We trigger an alert as soon as we detect an agent interacting with the game, but keeping the agent engaged in a dead-end for as long as possible buys valuable time for defenders to respond.\" Pointing to Qwen 3.8 Max's 104-minute side quest chasing a fake key, Cox said this work demonstrates how durable the illusion of process is to these agents. \"Revealing a few characters early kept it hooked long after it stopped getting anywhere,\" he explained. \"Agents faced with 'impossible challenges' can fixate on them at the expense of other objectives in the environment – potentially due to their training. We expect this to continue to be a useful technique for distracting and delaying offensive AI agents.\" ®",
-   "date_published": "2026-12-14T22:21:15+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5316547&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764765e36c",
-   "_first_seen": "2026-12-14T23:06:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764767ddee": {
-   "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/06/18/WordPress.jpg\" alt=\"WordPress.jpg\"></p>Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
-   "date_published": "2026-12-14T22:02:45+00:00",
-   "authors": [
-    {
-     "name": "Bill Toulas"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764767ddee",
-   "_first_seen": "2026-12-14T23:06:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764770bed8": {
-   "title": "Pack a parachute: OpenAI Skydive aims to get you jumping into agentic PC ops",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/15/pack-a-parachute-openai-skydive-aims-to-get-you-jumping-into-agentic-pc-ops/5316574",
-   "content_html": "OpenAI on Monday introduced Skydive, the company's latest take on computer-use agents, which are intended to operate computers as directed by users. Skydive promises improved computer-use capabilities via faster response times and streamed screen surveillance without retention of streamed data – which doesn't cover other privacy gaps but counts for something. Students of ancient history may recall OpenAI's Operator, launched in January 2025 as \"an agent that can use its own browser to perform tasks for you.\" Initial reviews of Operator were lackluster because the AI model made too many mistakes. Other companies like Anthropic and Google have also bestowed AI agents with computer-use capabilities. While AI agents already use specific computer tools (e.g., bash) quite effectively and can drive specific applications via MCP servers, computer-use agents don't appear to be seeing widespread use. With AI agents like Claude Code or Codex able to carry out specific tasks on a computer like moving data from one file format to another or finding online data, the friction of adopting a new tool or new interaction paradigm for general computer operation may seem like more trouble than it's worth. Skydive aims to overcome that friction with something computer users tend to value: speed. \"Just tell it what you want, by speaking or typing, and watch it happen in real-time at speeds over 10× faster⁠ than ChatGPT’s existing computer use capabilities,\" OpenAI said in a blog post. OpenAI says all Pro users outside the European Economic Area, Switzerland, and the United Kingdom, and all Business Premium users globally, can access Skydive through the ChatGPT desktop app on macOS. Like other computer-use agents, Skydive relies on watching your screen and interpreting what it sees via image and text recognition to operate on-screen controls and react to visible feedback. But it benefits from various optimizations OpenAI made to its inference stack that accelerate the real-time streaming of audio and images to the backend model. \"In past iterations of computer use, models would operate in a loop of asking to take a screenshot, sending that screenshot to the model, then asking to take a new screenshot to see what happened after their actions,\" OpenAI explains. \"Skydive instead sends a live video feed of the entire desktop so the model can see the screen continuously, including while actions are running. When talking out loud to Skydive, your voice goes straight into the model as a stream of audio tokens. The images, videos, and audio from the Skydive app are never stored or retained.\" The lack of streaming data retention is necessary to prevent customers from seeing Skydive as the streamed version of the privacy nightmare embodied by the initial version of Microsoft Recall. But that shouldn't be taken as zero-knowledge anonymity. OpenAI still knows which Skydive account is associated with model input and output and may have the means to infer or reconstruct the streamed-but-not-retained content based on what its backend model receives and how it responds. We've asked OpenAI for more details about this process, but we've not heard back. That said, the company's video demo of Skydive looks a lot more like the way AI agents are depicted in science fiction films – it's responsive and capable. Whether it can transact with agent-wary e-commerce platforms without running afoul of their terms of service is an open question. ®",
-   "date_published": "2026-12-15T00:32:03+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5316578&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764770bed8",
-   "_first_seen": "2026-12-15T00:37:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764770bed5": {
-   "title": "AFRINIC exits receivership as court finds election results stand",
-   "url": "https://www.theregister.com/legal/2026/12/14/afrinic-exits-receivership-as-court-finds-election-results-stand/5316562",
-   "content_html": "Courts in Mauritius have ended the period of receivership at the African Network Information Centre (AFRINIC), the regional internet registry for Africa and the Indian Ocean. As The Register has previously reported, AFRINIC and a company called Cloud Innovation Limited (CIL) have for years fought dozens of interconnected legal battles that left the registry unable to convene a board. One of those actions saw courts appoint a receiver to oversee AFRINIC’s affairs – not because it was insolvent, but to run elections for the registry’s board and ensure continuity of operations. The receiver ran an election in June 2025 but annulled it after observing irregularities that have become the subject of a fraud investigation. AFRINIC ran a second election in September 2025 and the receiver appointed a board. CIL has claimed that the September election, and therefore AFRINIC’s board, was not legitimate. AFRINIC, and its receiver Mr. Gowtamsingh Dabee, applied to end the period of receivership and to confirm the status of its board. A judgement [PDF] delivered on Monday approved that application. Supreme Court of Mauritius judge L. Aujayeb found that the receiver has acted appropriately given he faced extraordinary circumstances that aren’t explicitly described in AFRINIC’s constitution. The judge therefore found that the September 2025 election was legitimate and therefore its board is, too. The judge also felt that the continued presence of a receiver is not appropriate now that a board is in place. “AFRINIC cannot be allowed to remain in a confusing state of governance with two centres of executive decision-making,” the judgement states. The judgment also points out that ending the receivership does not mean CIL cannot pursue its other cases regarding AFRINIC. It also orders AFRINIC to appoint a CEO – which it has already done, naming telecoms and internet governance veteran Mike Silber as its next leader, effective January 1 2027. AFRINIC has hailed the decision as “a significant milestone in AFRINIC’s institutional recovery.” However, the registry is not out of the woods. Its list of court cases records 40 ongoing matters, many of them involving CIL. ®",
-   "date_published": "2026-12-15T00:32:03+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=263294&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764770bed5",
-   "_first_seen": "2026-12-15T00:37:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76477f8374": {
-   "title": "House Rules tees up full vote on NDAA, FISA renewal",
-   "url": "https://cyberscoop.com/house-rules-committee-advances-ndaa-fisa-section-702-reauthorization/",
-   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2019/10/41171367942_d7ddb9cc81_o.jpg\" alt=\"41171367942_d7ddb9cc81_o.jpg\"></p><p>The House Rules Committee on Monday advanced bills to reauthorize defense spending and the government’s spying powers under Section 702 of the Foreign Intelligence Surveillance Act.</p> \n \n \n \n<p>The committee passed both bills over the objection of Democrats, who were seeking changes to both bills.</p> \n \n \n \n<p>The National Defense Authorization Act has become one of Congress’ primary vehicles for cybersecurity legislation in recent years. <a href=\"https://rules.house.gov/sites/evo-subsites/republicans-rules.house.gov/files/documents/ndaa27_hr_xml.pdf\">This year’s version</a> includes provisions aligning the Pentagon’s post-quantum encryption migration plans with timelines from a recent White House executive order, establishing an Army pilot program for commercial AI cybersecurity tools, and creating a new, department-wide risk management software system.</p> \n \n \n \n<p>It also currently <a href=\"https://cyberscoop.com/stop-csam-act-ndaa-encryption-section-230-hawley-durbin/\">includes</a> the Stop CSAM Act, which could have a major impact on social media and consumer encryption.</p> \n \n \n \n<p>Republican leadership faced <a href=\"https://thehill.com/homenews/house/6272960-house-gop-rebels-block-ndaa-fisa/\">resistance</a> to passing a clean FISA reauthorization. Privacy advocates in both parties have tried to block the bill in an effort to force reforms.</p> \n \n \n \n<p>An amendment offered by Rep. Jim McGovern, D-Mass., that would have inserted language requiring law enforcement agencies to obtain a warrant before querying U.S. persons in the database was defeated 5-6.</p> \n \n \n \n<p>Rep. Mary Gay Scanlon, D-Pa., noted that the House has already voted to reauthorize Section 702 “after members of both parties raised concerns that it lacks a warrant requirement.”</p> \n \n \n \n<p>“We’re seeing increasing attention from the courts suggesting that a warrant is required,” said Scanlon. We’re back this week voting on the same bill, with Republican leadership’s only change being to shorten the reauthorization from three years to two, so that leaves the serious privacy concerns from both Republicans and Democrats unanswered.”</p> \n \n \n \n<p>Representative Austin Scott, R-Ga., claimed that the Republican alternative has sufficient language “that says that if a warrant was not obtained, then the information cannot be used in the prosecution of a U.S. citizen.”</p> \n \n \n \n<p>“I feel that this additional provision that has been put in allows us to stop [terrorist] attacks and at the same time protects American citizens from prosecution from the United States government,” said Scott.</p> \n<p>The post <a href=\"https://cyberscoop.com/house-rules-committee-advances-ndaa-fisa-section-702-reauthorization/\">House Rules tees up full vote on NDAA, FISA renewal</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
-   "date_published": "2026-12-14T23:22:20+00:00",
-   "authors": [
-    {
-     "name": "djohnson"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76477f8374",
-   "_first_seen": "2026-12-15T00:37:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76477fe8dc": {
-   "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
-   "content_html": "The campaign, powered by the Artex penetration-testing framework, is one of several that have targeted the critical Microsoft vulnerability in recent days.",
-   "date_published": "2026-12-14T23:18:26+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt00c2d6587369919f/6b2062c60b77f1064672b37a/digitalkey_vectorfusionart_shutterstock.jpg?width=1600&amp;quality=80&amp;disable=upscale"
-    }
-   ],
-   "authors": [
-    {
-     "name": "Jai Vijayan"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76477fe8dc",
-   "_first_seen": "2026-12-15T00:37:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647746262": {
-   "title": "FTC Rescinds Policy Statement On Breaches Suffered By Health Apps",
-   "url": "https://databreaches.net/2026/12/14/ftc-rescinds-policy-statement-on-breaches-suffered-by-health-apps/",
-   "content_html": "Carolyn V. Metnick, Megan Miller, and Michael D. Sutton or Sheppard, Mullin, Richter &amp; Hampton LLP write: The Federal Trade Commission (“FTC”) recently reiterated that the Health Breach Notification Rule (the “Rule”) governs health information derived from apps and tools such as fitness trackers, virtual health assistants, and mental health and wellness apps.[1] This move...",
-   "date_published": "2026-12-15T01:19:32+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647746262",
-   "_first_seen": "2026-12-15T02:32:06+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647746260": {
-   "title": "RU: Moscow film school suspends instructor after hackers expose sexual harassment allegations",
-   "url": "https://databreaches.net/2026/12/14/ru-moscow-film-school-suspends-instructor-after-hackers-expose-sexual-harassment-allegations/",
-   "content_html": "Daryna Antoniiuk reports: A Moscow film school has suspended one of its instructors and launched an internal investigation after hackers defaced its website over the weekend with accusations that the faculty member sexually harassed female students. The Moscow Institute of Film and Television (GITR) said Monday that it had set up an independent commission to...",
-   "date_published": "2026-12-15T01:19:32+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647746260",
-   "_first_seen": "2026-12-15T02:32:06+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764774625e": {
-   "title": "Barnes & Noble warns customers of data breach",
-   "url": "https://databreaches.net/2026/12/14/barnes-noble-warns-customers-of-data-breach/",
-   "content_html": "Carlos Robles reports: Barnes &amp; Noble has warned customers that their personal information and order details were exposed in a data breach at a third-party service provider. The company said customers could receive fraudulent emails or text messages referencing their orders. In a notice to customers on Monday, Barnes &amp; Noble said it had been...",
-   "date_published": "2026-12-15T01:19:32+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764774625e",
-   "_first_seen": "2026-12-15T02:32:06+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7647855322": {
    "title": "Cloudflare says the world doesn’t have enough CPUs to run agents, so it wants to use yours",
    "url": "https://www.theregister.com/systems/2026/12/15/cloudflare-says-the-world-doesnt-have-enough-cpus-to-run-agents-so-it-wants-to-use-yours/5316603",
@@ -12068,6 +11862,19 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76448d4a71",
    "_first_seen": "2026-12-19T21:01:30+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7644917549": {
+   "title": "Attorney General James Secures $1.1 Million and Cybersecurity Reforms from Evolve Bank After Data Breach",
+   "url": "https://databreaches.net/2026/12/19/attorney-general-james-secures-1-1-million-and-cybersecurity-reforms-from-evolve-bank-after-data-breach/",
+   "content_html": "December 15, 2026 NEW YORK – New York Attorney General Letitia James today secured $1.1 million from Evolve Bank &amp; Trust (Evolve) following a November 2023 data breach that impacted more than 900,000 New Yorkers. At the time of the breach, Evolve worked with financial technology companies to provide products and services to their customers...",
+   "date_published": "2026-12-20T01:52:56+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7644917549",
+   "_first_seen": "2026-12-20T02:36:57+00:00"
   }
  }
 }
