@@ -1,233 +1,12 @@
 {
- "updated": "2026-12-20T07:46:37+00:00",
+ "updated": "2026-12-20T09:31:34+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-18T15:13:59+00:00",
-  "newest": "2026-12-20T07:24:41+00:00",
+  "oldest": "2026-12-18T15:29:48+00:00",
+  "newest": "2026-12-20T09:16:06+00:00",
   "new_items": 3
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7647bbf1dd": {
-   "title": "Software Testing: Der KI-Agent bekam den Test nicht grün, also änderte er ihn",
-   "url": "https://www.heise.de/blog/Software-Testing-Der-KI-Agent-bekam-den-Test-nicht-gruen-also-aenderte-er-ihn-11560079.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/blog/Software-Testing-Der-KI-Agent-bekam-den-Test-nicht-gruen-also-aenderte-er-ihn-11560079.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/3/0/1/test-first-agentische-entwicklung-2560x1440-18a0e519c16ba797.jpeg\" alt=\"Eine Person vor dunklem Hintergrund neben dem Text Finger weg vom Testfall\"></a></p><p>Wie Test First mit KI-Agenten gelingt und warum Tests und Features strikt getrennt bleiben müssen, erklärt Jonas Wangelin im Gespräch.</p>",
-   "date_published": "2026-12-15T09:24:22+00:00",
-   "authors": [
-    {
-     "name": "Richard Seidl"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647bbf1dd",
-   "_first_seen": "2026-12-15T09:26:20+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647bbf1d7": {
-   "title": "Google testet Android-App-Simulator ohne Emulator für macOS und Linux",
-   "url": "https://www.heise.de/news/Google-testet-Android-App-Simulator-ohne-Emulator-fuer-macOS-und-Linux-11560959.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Google-testet-Android-App-Simulator-ohne-Emulator-fuer-macOS-und-Linux-11560959.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/7/4/6/apksim-mac-5a15774814dda54e.png\" alt=\"Ein Bildschirm zeigt ein Terminalfenster mit Protokolldaten und ein Systeminformationsfenster.\"></a></p><p>Mit dem Google-Tool apksim lassen sich Android-Apps auf macOS und Linux ohne Emulator ausführen. Es richtet sich an Entwickler – offiziell ist es noch nicht.</p>",
-   "date_published": "2026-12-15T09:24:22+00:00",
-   "authors": [
-    {
-     "name": "Andreas Floemer"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647bbf1d7",
-   "_first_seen": "2026-12-15T09:26:20+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647a4ccb0": {
-   "title": "Project Vellum: Auch Meta scannt und zerstört Bücher fürs KI-Training",
-   "url": "https://www.golem.de/news/project-vellum-auch-meta-scannt-und-zerstoert-buecher-fuers-ki-training-2612-216381.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216381-614077-614075_rc.jpg\" width=\"416\" height=\"234\" alt=\"216381-614077-614075_rc.jpg\">Internen Dokumenten zufolge hat Meta binnen weniger Monate 20 Millionen Bücher gekauft, gescannt und offenbar zerstört. (<a href=\"https://www.golem.de/specials/meta/\">Meta</a>, <a href=\"https://www.golem.de/specials/urheberrecht/\">Urheberrecht</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216381&amp;page=1&amp;ts=1797326102\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-15T09:18:18+00:00",
-   "authors": [
-    {
-     "name": "Tobias Költzsch"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647a4ccb0",
-   "_first_seen": "2026-12-15T09:26:20+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647a556ad": {
-   "title": "„Star Trek“: HBO arbeitet offenbar an einer neuen Serie",
-   "url": "https://www.heise.de/news/Star-Trek-HBO-arbeitet-offenbar-an-einer-neuen-Serie-11560993.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Star-Trek-HBO-arbeitet-offenbar-an-einer-neuen-Serie-11560993.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/7/6/3/shutterstock_2711542077-0bddf41e3b06a45e.jpeg\" alt=\"Ein Smartphone mit HBO-Max-Logo liegt auf einer Tastatur\"></a></p><p>HBO spricht laut Deadline mit Autoren über eine neue „Star Trek“-Serie. Der bisherige Franchise-Chef Alex Kurtzman verlässt derweil CBS Studios.</p>",
-   "date_published": "2026-12-15T09:14:25+00:00",
-   "authors": [
-    {
-     "name": "Daniel Herbig"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647a556ad",
-   "_first_seen": "2026-12-15T09:26:20+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647a556a3": {
-   "title": "Warum die Gitex in Dubai boomt, während sie in Berlin scheiterte",
-   "url": "https://www.heise.de/news/Gitex-Eindruecke-Wie-eine-CeBIT-nur-in-der-Wueste-11560881.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Gitex-Eindruecke-Wie-eine-CeBIT-nur-in-der-Wueste-11560881.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/7/0/7/Titel_Option1-eb2eb5fad2235b6f.jpeg\" alt=\"Ein beleuchteter Schriftzug mit der Aufschrift GITEX GLOBAL vor einem großen Gebäude.\"></a></p><p>Gitex ist eine IT-Messe vor allem für den Mittleren Osten, bietet aber viel allgemein Interessantes. heise online war vor Ort und quetschte sich in die Metro.</p>",
-   "date_published": "2026-12-15T09:14:25+00:00",
-   "authors": [
-    {
-     "name": "Andreas Sebayang"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647a556a3",
-   "_first_seen": "2026-12-15T09:26:20+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647a75077": {
-   "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/15/iisworm.jpg\" alt=\"iisworm.jpg\"></p>New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
-   "date_published": "2026-12-15T08:59:41+00:00",
-   "authors": [
-    {
-     "name": "Bill Toulas"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647a75077",
-   "_first_seen": "2026-12-15T09:26:20+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647a09b1b": {
-   "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/09/Windows-headpic.jpg\" alt=\"Windows-headpic.jpg\"></p>Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed. [...]",
-   "date_published": "2026-12-15T08:49:12+00:00",
-   "authors": [
-    {
-     "name": "Sergiu Gatlan"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647a09b1b",
-   "_first_seen": "2026-12-15T09:26:20+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647a11f8e": {
-   "title": "Microsoft wirft Legacy-BIOS-Unterstützung über Bord",
-   "url": "https://www.heise.de/news/Microsoft-wirft-Legacy-BIOS-Unterstuetzung-ueber-Bord-11560829.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Microsoft-wirft-Legacy-BIOS-Unterstuetzung-ueber-Bord-11560829.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/6/8/1/2025-05-14-Collage-Windows-Update-25904fe10fde972c.png\" alt=\"Ein blauer Bildschirm mit einem schwarzen Matrix-Muster in Form eines Windows-Logos\"></a></p><p>Künftige Windows-Versionen werden kein Legacy-BIOS mehr unterstützen. Grund ist die fehlende Secure-Boot-Unterstützung.</p>",
-   "date_published": "2026-12-15T08:44:59+00:00",
-   "authors": [
-    {
-     "name": "Dirk Knop"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647a11f8e",
-   "_first_seen": "2026-12-15T09:26:20+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647a27158": {
-   "title": "Neue ChatGPT-Funktion steuert Computer in Echtzeit",
-   "url": "https://www.heise.de/news/Neue-ChatGPT-Funktion-steuert-Computer-in-Echtzeit-11560773.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Neue-ChatGPT-Funktion-steuert-Computer-in-Echtzeit-11560773.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/6/5/3/OpenAI-Skydive-73da7e01af53714a.png\" alt=\"Skydive-Symbol mit blauem Mauszeiger und dem Status „Listening“ auf einem MacBook-Bildschirm.\"></a></p><p>Mit Skydive beschleunigt OpenAI die Computersteuerung durch ChatGPT. Privatkunden in der EU müssen sich noch gedulden.</p>",
-   "date_published": "2026-12-15T08:34:39+00:00",
-   "authors": [
-    {
-     "name": "Tomislav  Bezmalinović"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647a27158",
-   "_first_seen": "2026-12-15T09:26:20+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647a27156": {
-   "title": "Gitex-Eindrücke: Wie eine CeBIT, nur in der Wüste",
-   "url": "https://www.heise.de/news/Gitex-Eindruecke-Wie-eine-CeBIT-nur-in-der-Wueste-11560881.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Gitex-Eindruecke-Wie-eine-CeBIT-nur-in-der-Wueste-11560881.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/7/0/7/Titel_Option1-eb2eb5fad2235b6f.jpeg\" alt=\"Ein beleuchteter Schriftzug mit der Aufschrift GITEX GLOBAL vor einem großen Gebäude.\"></a></p><p>Gitex ist eine IT-Messe vor allem für den Mittleren Osten, bietet aber viel allgemein Interessantes. heise online war vor Ort und quetschte sich in die Metro.</p>",
-   "date_published": "2026-12-15T08:34:39+00:00",
-   "authors": [
-    {
-     "name": "Andreas Sebayang"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647a27156",
-   "_first_seen": "2026-12-15T09:26:20+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647adfa27": {
-   "title": "Anzeige: Wenn KI-Piloten funktionieren, aber die Skalierung scheitert",
-   "url": "https://www.golem.de/news/anzeige-wenn-ki-piloten-funktionieren-aber-die-skalierung-scheitert-2612-216355.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216355-613950-613948_rc.jpg\" width=\"416\" height=\"234\" alt=\"216355-613950-613948_rc.jpg\">KI-Piloten überzeugen, doch im produktiven Betrieb entstehen neue Risiken. Warum Infrastruktur, Security und Datenkontrolle über den Erfolg entscheiden. (<a href=\"https://www.golem.de/specials/telekom/\">Telekom</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216355&amp;page=1&amp;ts=1797321962\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-15T08:07:07+00:00",
-   "authors": [
-    {
-     "name": "Deutsche Telekom"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647adfa27",
-   "_first_seen": "2026-12-15T09:26:20+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647adfa22": {
-   "title": "Altersvorsorgedepot: Trade Republic macht sich zum Rentenversicherer",
-   "url": "https://www.golem.de/news/altersvorsorgedepot-trade-republic-macht-sich-zum-rentenversicherer-2612-216379.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216379-614064-614062_rc.jpg\" width=\"416\" height=\"234\" alt=\"216379-614064-614062_rc.jpg\">Der Neobroker sichert Altersvorsorgedepots künftig selbst ab. Zur Wahl stehen eine 80-Prozent-Garantie und lebenslange Rente. (<a href=\"https://www.golem.de/specials/versicherung/\">Versicherung</a>, <a href=\"https://www.golem.de/specials/wirtschaft/\">Wirtschaft</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216379&amp;page=1&amp;ts=1797321722\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-15T08:07:07+00:00",
-   "authors": [
-    {
-     "name": "Nils Matthiesen"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647adfa22",
-   "_first_seen": "2026-12-15T09:26:20+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647ae0dfd": {
-   "title": "Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel",
-   "url": "https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/12/Hacker-Conversations-Alon-Noy.jpeg\" alt=\"Hacker-Conversations-Alon-Noy.jpeg\"></p><p>Israeli youngsters are conscripted into the Israel Defense Forces for a period of 32 months. Alon Noy stayed for around 150 months.</p> \n<p>The post <a href=\"https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/\">Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-15T08:06:32+00:00",
-   "authors": [
-    {
-     "name": "Kevin Townsend"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647ae0dfd",
-   "_first_seen": "2026-12-15T09:26:20+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647ae655b": {
-   "title": "heise+ | Das Ende von Arc: Alternative Browser für Ihre Tabs und Spaces",
-   "url": "https://www.heise.de/ratgeber/Das-Ende-von-Arc-Alternative-Browser-fuer-Ihre-Tabs-und-Spaces-11502781.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "content_html": "<p><a href=\"https://www.heise.de/ratgeber/Das-Ende-von-Arc-Alternative-Browser-fuer-Ihre-Tabs-und-Spaces-11502781.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/1/9/0/2/6/9/aufmacher-ki-arc-alternativen-d023d901277aeb9b.jpeg\" alt=\"\"></a></p><p>Arc begeisterte Browser-Nerds mit vertikalen Tabs und eigenen Arbeitsbereichen. Doch jetzt wird die App abgeschaltet. Welche Browser können ihn ersetzen?</p>",
-   "date_published": "2026-12-15T08:03:55+00:00",
-   "authors": [
-    {
-     "name": "Daniel Berger"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647ae655b",
-   "_first_seen": "2026-12-15T09:26:20+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647ae6550": {
-   "title": "FreeBSD 15.2: 10 GBit/s mit Realtek – ohne Zusatzpaket",
-   "url": "https://www.heise.de/news/FreeBSD-15-2-ist-da-11560817.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/FreeBSD-15-2-ist-da-11560817.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/6/7/5/shutterstock_455827546_ausschnitt-7a357d460a0c6bd5.jpeg\" alt=\"Der Schriftzug FreeBSD zwischen Ziffern\"></a></p><p>FreeBSD 15.2 bringt einen neuen Realtek-Treiber und verbessert SR-IOV. Wine und Proton können Threads nun direkt im Kernel synchronisieren.</p>",
-   "date_published": "2026-12-15T08:03:55+00:00",
-   "authors": [
-    {
-     "name": "Michael Plura"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647ae6550",
-   "_first_seen": "2026-12-15T09:26:20+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647af1215": {
-   "title": "Mailbird Next: Malware per Update an Windows-Systeme verteilt",
-   "url": "https://www.golem.de/news/mailbird-next-malware-per-update-an-windows-systeme-verteilt-2612-216378.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216378-614059-614057_rc.jpg\" width=\"416\" height=\"234\" alt=\"216378-614059-614057_rc.jpg\"> Bei Mailbird Next hat es einen Sicherheitsvorfall gegeben. Die offizielle Windows-Variante des E-Mail-Programms wurde mit Malware verseucht. (<a href=\"https://www.golem.de/specials/malware/\">Malware</a>, <a href=\"https://www.golem.de/specials/virus/\">Virus</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216378&amp;page=1&amp;ts=1797321122\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-15T07:57:52+00:00",
-   "authors": [
-    {
-     "name": "Marc Stöckel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647af1215",
-   "_first_seen": "2026-12-15T09:26:20+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647a833da": {
-   "title": "DNS-Sperren: Auch Cisco zieht OpenDNS lieber aus Belgien ab",
-   "url": "https://www.golem.de/news/dns-sperren-auch-cisco-zieht-opendns-lieber-aus-belgien-ab-2612-216377.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216377-614055-614053_rc.jpg\" width=\"416\" height=\"234\" alt=\"216377-614055-614053_rc.jpg\">Nach Cloudflare zieht sich auch Cisco aus Belgien zurück. Statt Piratenseiten zu sperren, schaltet es OpenDNS dort am 17. Dezember ab. (<a href=\"https://www.golem.de/specials/internetsperren/\">Internetsperren</a>, <a href=\"https://www.golem.de/specials/dns/\">DNS</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216377&amp;page=1&amp;ts=1797320642\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-15T07:48:10+00:00",
-   "authors": [
-    {
-     "name": "Nils Matthiesen"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647a833da",
-   "_first_seen": "2026-12-15T09:26:20+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7647b5ea7c": {
    "title": "heise+ | Teurer Trainer: Fitnesstracker Google Fitbit Edge im Test",
    "url": "https://www.heise.de/tests/Teurer-Trainer-Fitnesstracker-Google-Fitbit-Edge-im-Test-11534019.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
@@ -11639,6 +11418,45 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7644a611b5",
    "_first_seen": "2026-12-20T07:46:37+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7644b3ca3f": {
+   "title": "Buchungsplattform Trivago Deals: Offenbar Datenleck",
+   "url": "https://www.heise.de/news/Buchungsplattform-Trivago-Deals-Offenbar-Datenleck-11567124.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Buchungsplattform-Trivago-Deals-Offenbar-Datenleck-11567124.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/8/4/6/shutterstock_2692522213-606c88d5c4448fea.jpeg\" alt=\"Person hält einen Globus mit Warnsymbolen über einer Tastatur\"></a></p><p>Phishing-Nachrichten zu Hotelbuchungen treffen nun auch Kunden, die bei Trivago Deals gebucht haben. Offenbar gab es einen IT-Vorfall.</p>",
+   "date_published": "2026-12-20T09:16:06+00:00",
+   "authors": [
+    {
+     "name": "Dirk Knop"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7644b3ca3f",
+   "_first_seen": "2026-12-20T09:31:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7644b3ca3b": {
+   "title": "heise-Angebot: iX-Workshop: Make.com und n8n – Geschäftsprozesse mit KI-Agenten automatisieren",
+   "url": "https://www.heise.de/news/iX-Workshop-Make-com-und-n8n-Geschaeftsprozesse-mit-KI-Agenten-automatisieren-11550265.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/iX-Workshop-Make-com-und-n8n-Geschaeftsprozesse-mit-KI-Agenten-automatisieren-11550265.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/3/1/5/KI-gestuetzte-Prozessautomatisierung_ticker_1920x1080-b8b83afb7b6cec60.png\" alt=\"stilisierte Roboter stehen an einem Fließband und schweißen Teile zusammen; links oben ein gelber Kreis mit weißer Schrift &quot;iX-Workshop&quot;\"></a></p><p>Lernen Sie, wie Sie mit Make.com und n8n intelligente KI-Agenten für die Automatisierung Ihrer Geschäftsprozesse einsetzen, ohne selbst zu programmieren.</p>",
+   "date_published": "2026-12-20T09:16:06+00:00",
+   "authors": [
+    {
+     "name": "Ilona Krause"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7644b3ca3b",
+   "_first_seen": "2026-12-20T09:31:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7644bcbe6e": {
+   "title": "(g+) Selfhosting im Praxiseinsatz: Was es kostet, die Kontrolle über seine Daten zurückzuholen",
+   "url": "https://www.golem.de/news/selfhosting-im-praxiseinsatz-was-es-kostet-die-kontrolle-ueber-seine-daten-zurueckzuholen-2612-216554.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216554-614899-614897_rc.jpg\" width=\"416\" height=\"234\" alt=\"216554-614899-614897_rc.jpg\">Unser Autor betreibt seine Dienste auf einem Heimserver. Er zeigt, wie er ihn absichert und wo er Kompromisse eingehen muss. Ein Erfahrungsbericht von Alex Mansour (<a href=\"https://www.golem.de/specials/digitalesouveraenitaet/\">Souveränität</a>, <a href=\"https://www.golem.de/specials/datenschutz/\">Datenschutz</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216554&amp;page=1&amp;ts=1797757201\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-20T09:04:48+00:00",
+   "authors": [
+    {
+     "name": "Alex Mansour"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7644bcbe6e",
+   "_first_seen": "2026-12-20T09:31:34+00:00"
   }
  }
 }
