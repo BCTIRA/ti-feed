@@ -1,25 +1,12 @@
 {
- "updated": "2026-12-20T11:01:44+00:00",
+ "updated": "2026-12-20T11:58:22+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-18T16:37:28+00:00",
-  "newest": "2026-12-20T10:53:25+00:00",
-  "new_items": 3
+  "oldest": "2026-12-18T17:03:42+00:00",
+  "newest": "2026-12-20T11:53:34+00:00",
+  "new_items": 4
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7647b5ea7c": {
-   "title": "heise+ | Teurer Trainer: Fitnesstracker Google Fitbit Edge im Test",
-   "url": "https://www.heise.de/tests/Teurer-Trainer-Fitnesstracker-Google-Fitbit-Edge-im-Test-11534019.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "content_html": "<p><a href=\"https://www.heise.de/tests/Teurer-Trainer-Fitnesstracker-Google-Fitbit-Edge-im-Test-11534019.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/6/0/9/8/GoogleFitbit-wod_mibu_frei_digi-cdd2abd65c7a2103.jpeg\" alt=\"Ein Fitnessarmband mit ovalem Display liegt auf einem blauen Untergrund\"></a></p><p>Der Fitbit Edge sammelt Gesundheits- und Sportdaten – und hält eine ganze Woche ohne Aufladen durch. Gemessen am Preis fehlen aber wichtige Funktionen.</p>",
-   "date_published": "2026-12-15T11:04:11+00:00",
-   "authors": [
-    {
-     "name": "Steffen Herget"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647b5ea7c",
-   "_first_seen": "2026-12-15T11:06:24+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7647c0e9f4": {
    "title": "(g+) Opencode im Praxistest: Wie viel Programmierer braucht ein KI-Programmierassistent?",
    "url": "https://www.golem.de/news/opencode-im-praxistest-wie-viel-programmierer-braucht-ein-ki-programmierassistent-2612-216398.html",
@@ -183,125 +170,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7647cdfbd1",
-   "_first_seen": "2026-12-15T12:37:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647cfbc34": {
-   "title": "Vodafone Ziggo: Zahlreiche Modems durch Cyberangriff dauerhaft zerstört",
-   "url": "https://www.golem.de/news/vodafone-ziggo-zahlreiche-modems-durch-cyberangriff-dauerhaft-zerstoert-2612-216393.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216393-614125-614123_rc.jpg\" width=\"416\" height=\"234\" alt=\"216393-614125-614123_rc.jpg\">Durch eine Sicherheitslücke sind in den Niederlanden Modems von Vodafone Ziggo beschädigt worden. Rund 11.000 Geräte mussten ausgetauscht werden. (<a href=\"https://www.golem.de/specials/sicherheitsluecke/\">Sicherheitslücke</a>, <a href=\"https://www.golem.de/specials/cyberwar/\">Cyberwar</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216393&amp;page=1&amp;ts=1797334742\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-15T11:48:23+00:00",
-   "authors": [
-    {
-     "name": "Marc Stöckel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647cfbc34",
-   "_first_seen": "2026-12-15T12:37:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647c81ceb": {
-   "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
-   "url": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/01/spyware-predator.jpg\" alt=\"spyware-predator.jpg\"></p><p>Kryptos Logic allegedly continued supplying exploits to Intellexa even after the spyware maker was blacklisted by the US government.</p> \n<p>The post <a href=\"https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/\">US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-15T11:45:37+00:00",
-   "authors": [
-    {
-     "name": "Eduard Kovacs"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647c81ceb",
-   "_first_seen": "2026-12-15T12:37:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647c914d3": {
-   "title": "Anzeige: Videotürklingel mit Dual-Kamera und Kartenslot reduziert bei Amazon",
-   "url": "https://www.golem.de/news/anzeige-videotuerklingel-mit-dual-kamera-und-kartenslot-reduziert-bei-amazon-2612-216392.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216392-614120-614118_rc.jpg\" width=\"416\" height=\"234\" alt=\"216392-614120-614118_rc.jpg\">Eine Videotürklingel mit Dual-Kamera, 2K-Auflösung, Paketerkennung und Kartenslot gibt es zum Aktionspreis bei Amazon. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>, <a href=\"https://www.golem.de/specials/anker/\">Anker</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216392&amp;page=1&amp;ts=1797334262\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-15T11:38:43+00:00",
-   "authors": [
-    {
-     "name": "Antje Lüth"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647c914d3",
-   "_first_seen": "2026-12-15T12:37:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647c914ce": {
-   "title": "Autohersteller: Faraday Future gibt nach 12 Jahren den Autobau auf",
-   "url": "https://www.golem.de/news/autohersteller-faraday-future-gibt-nach-12-jahren-den-autobau-auf-2612-216390.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216390-614112-614110_rc.jpg\" width=\"416\" height=\"234\" alt=\"216390-614112-614110_rc.jpg\">Faraday Future hat viele Jahre lang versucht, seine Vision eines Elektroautos auf die Straße zu bekommen. Künftig soll der Fokus auf Robotik liegen. (<a href=\"https://www.golem.de/specials/faraday-future/\">Faraday Future</a>, <a href=\"https://www.golem.de/specials/robots/\">Roboter</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216390&amp;page=1&amp;ts=1797334081\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-15T11:38:43+00:00",
-   "authors": [
-    {
-     "name": "Tobias Költzsch"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647c914ce",
-   "_first_seen": "2026-12-15T12:37:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647c9a636": {
-   "title": "Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested",
-   "url": "https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2025/05/Ransomware-Alert-threat.jpg\" alt=\"Ransomware-Alert-threat.jpg\"></p><p>Investigators arrested a suspect in Romania, seized or disrupted over 300 servers and domains, and seized over $3.2 million.</p> \n<p>The post <a href=\"https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/\">Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-15T11:34:38+00:00",
-   "authors": [
-    {
-     "name": "Ionut Arghire"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647c9a636",
-   "_first_seen": "2026-12-15T12:37:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647cb7a99": {
-   "title": "Woolworths reports $180 million sales loss after cyberattacks",
-   "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/15/Woolworths.jpg\" alt=\"Woolworths.jpg\"></p>Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
-   "date_published": "2026-12-15T11:21:39+00:00",
-   "authors": [
-    {
-     "name": "Sergiu Gatlan"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647cb7a99",
-   "_first_seen": "2026-12-15T12:37:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647cbec94": {
-   "title": "Konkurrenz für Meta Muse und OpenAI Dots: Google baut Gemini zum persönlichen KI-Agenten um",
-   "url": "https://www.golem.de/news/konkurrenz-fuer-meta-muse-und-openai-dots-google-baut-gemini-zum-persoenlichen-ki-agenten-um-2612-216387.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216387-614108-614106_rc.jpg\" width=\"416\" height=\"234\" alt=\"216387-614108-614106_rc.jpg\">Der überarbeitete Gemini-Agent kann online einkaufen, Unternehmen anrufen und Informationen aus Kalender und E-Mail-Postfach auswerten. (<a href=\"https://www.golem.de/specials/ki/\">KI</a>, <a href=\"https://www.golem.de/specials/google/\">Google</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216387&amp;page=1&amp;ts=1797333182\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-15T11:18:35+00:00",
-   "authors": [
-    {
-     "name": "Mike Faust"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647cbec94",
-   "_first_seen": "2026-12-15T12:37:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647b41754": {
-   "title": "The pundits are wrong – this year's AWS re:Invent was one of the best",
-   "url": "https://www.theregister.com/paas-and-iaas/2026/12/15/the-pundits-are-wrong-this-years-aws-reinvent-was-one-of-the-best/5316559",
-   "content_html": "I've seen some takes floating around over the past week or so that AWS' annual re:Invent conference was disappointing along a number of different lines. I've seen claims that it was proof AWS wasn't taking big swings anymore, that AWS was out of ideas, that Microsoft refugees have taken over and turned it into a marketing operation, that AWS was no longer a technology powerhouse, etc. It is my considered opinion that these positions are crap. What is re:Invent for? Years ago, Andy Jassy (then AWS' CEO, now Amazon's CEO) started his re:Invent keynote by asking what the purpose of re:Invent was. \"Is it a developer conference? Is it a sales conference? It's my belief that it's an educational conference,\" was the gist of what he said. This take is, today, also crap. Back when he said it, it was less crap but still highly controversial. The truth is that re:Invent has grown to a scale – nearly 70,000 attendees is the number I heard bandied about this year – well beyond a point where it can have any sense of itself anymore. Spread across six distinct hotels/casinos/layers of hell, re:Invent has always struggled to be all things to all people, and in so doing succeeded at remarkably little of it. This isn't new; it's the way of re:Invent. It usually takes me until roughly March for my opinion of the conference to settle into something durable. Partly this is my problem: as in many walks of life, I don't fit in anywhere. This year I had a booth, I gave a breakout session, I politely declined an invitation to its Analyst Summit mini-event, I live-tweeted AWS CEO Matt Garman's keynote, I hosted my annual meet-and-greet midway through the event, I dressed like a cloud-themed rodeo cowboy, I talked to a bunch of customers, I talked to a bunch of AWS employees, I talked to friends, and by the end of the trip I was talking to the voices in my head who kept urging me to start fires, and so on. There is no theory of \"re:Invent attendee\" that addresses even half of those points; as a result, I've always felt that re:Invent wasn't quite \"for me.\" This isn't an AWS problem; if I suggested the shape of such an attendee to any conference organizer, I'd likely be fired for my delusions. But re:Invent is, to me, always a fever dream of wild swings between contexts from minute to minute. Talking to other folks, I've found that this isn't strictly a me-shaped problem. Lots of us don't feel like we belong there. We've largely made our peace with it. All of which is to say, re:Invent 2026 was probably one of my favorite re:Invents yet. Something for everyone 2023 was the first year F1 was in Las Vegas during the modern era. It was the week before re:Invent, AWS was a big sponsor, and GenAI was really feeling the peak of its hype cycle. Naturally, I showed up the week after the race in a custom F1 race suit and claimed I was late to the race just like AWS was late to GenAI. I'm told I found it far funnier than AWS did. That year was frankly abysmal. AWS had very little to show that resonated with customers; it all felt either far behind or else so aspirational it may as well not have existed. This year, though? AWS was at its best across a variety of things, with a little something for everyone. Those of us who still think of the cloud as a bunch of abstraction models on top of infrastructure were delighted to see EBS Adaptive Volumes, EBS multi-AZ volumes, and my long-requested ability to set Intelligent Tiering as a default storage class on an S3 bucket instead of having to do it per-object. I particularly note that Adaptive Volumes is AWS voluntarily changing how it charges customers for unused disk space. That's kind of wild! Those of us who have given up in disgust on Amplify's previous two generations can, if we manage to get past our historical disgust, see that the new v3 of Amplify is meaningfully different and worth exploring in some depth. Those of us who care about bad AWS service names were delighted by AWS Greenlight, a service whose entire job is to stop things. Those of us who had assumed that their public layoff of a bunch of the scientists in their AGI division meant they were leaving the model business were treated to the release of Ergo, an open-weight model with some interesting properties I'll be going into in the coming weeks. Those of us who've seen Amazon take big swings that start with small steps might want to look closely at a very boring release called Systems Manager Cloud Extensions, which under scrutiny begins to look like the first step of a much grander, bolder vision. View this as the Serverless App Repo that should have existed instead of this crap-ass thing we get. I'm not saying that SAR is neglected, but as of this writing in December of 2026, the copyright footer on that page still says 2020. If AWS doesn't care about it, I certainly don't see why the rest of us should. So instead picture a bigger version, with a grander vision, in two years' time. I think it's a pretty big swing. And those of us who care about databases (which should be all of us; everything is a database) will find the idea that DuckDB SQL is becoming the universal AWS analytics SQL dialect over the next year to be intriguing.  And so...  AWS is big. I mean, really big. It runs a truly boggling portion of the internet for every shape of entity on and occasionally off the planet. It has to get the basics right. What this re:Invent got right is that not only was there something for everyone, but nobody this side of engagement farming is likely to leave with second thoughts about trusting AWS with their business' infrastructure, worry that AWS has lost interest in the fundamentals that propelled it into this position, or somehow think that their work with AWS closes the door for the future of their own businesses. Large and small, there was something for every shape of re:Invent attendee this year. That's no small thing. Remember the tension of \"it's so big it doesn't know what it's for?\" That's more true than ever, yet somehow AWS did a great job pulling off an event that left no particular constituency disappointed, with the possible exception of \"the pundit class.\" Heck, I don't think re:Invent is \"for me\" and yet this was one of my favorite years! But I confess, I'd have appreciated a photo of me in cowboy regalia on the Las Vegas Sphere this year. ®",
-   "date_published": "2026-12-15T11:17:24+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5316569&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647b41754",
-   "_first_seen": "2026-12-15T12:37:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7647b571eb": {
-   "title": "Digitale Souveränität: Windows-Anwendungen bremsen den Wechsel zu Linux",
-   "url": "https://www.golem.de/news/digitale-souveraenitaet-windows-anwendungen-bremsen-den-wechsel-zu-linux-2612-216364.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216364-613971-613969_rc.jpg\" width=\"416\" height=\"234\" alt=\"216364-613971-613969_rc.jpg\">Die Niederlande setzen bei ihrem Behördenarbeitsplatz auf NixOS. Ihre Erfahrungen zeigen, warum Deutschland schon vor dem Linux-Umstieg seine betriebskritische Software auf den Prüfstand stellen sollte. Ein Bericht von Lars Lubienetzki (<a href=\"https://www.golem.de/specials/digitalesouveraenitaet/\">Souveränität</a>, <a href=\"https://www.golem.de/specials/microsoft/\">Microsoft</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216364&amp;page=1&amp;ts=1797332642\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-15T11:07:37+00:00",
-   "authors": [
-    {
-     "name": "Lars Lubienetzki"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7647b571eb",
    "_first_seen": "2026-12-15T12:37:23+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e7647d2a554": {
@@ -11220,6 +11088,58 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7644b4bbde",
    "_first_seen": "2026-12-20T11:01:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7644ce2c9d": {
+   "title": "Booking.com warnt Kunden vor Datenleck bei Dienstleister",
+   "url": "https://www.heise.de/news/Booking-com-warnt-Kunden-vor-Datenleck-bei-Dienstleister-11567156.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Booking-com-warnt-Kunden-vor-Datenleck-bei-Dienstleister-11567156.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/8/6/2/shutterstock_2394380157-15a8d6b2a504b121.jpeg\" alt=\"Booking.com\"></a></p><p>Bei einem Partner von Booking.com könnten Ausweisdaten in fremde Hände gelangt sein. Betroffene sollten auf Phishing- und Betrugsversuche achten.</p>",
+   "date_published": "2026-12-20T11:53:34+00:00",
+   "authors": [
+    {
+     "name": "Niklas Engelking"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7644ce2c9d",
+   "_first_seen": "2026-12-20T11:58:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7644cf0b96": {
+   "title": "Datenrettung nach Insolvenz: US-Sender sichert wertvolles Archiv",
+   "url": "https://www.heise.de/news/Datenrettung-nach-Insolvenz-US-Sender-sichert-wertvolles-Archiv-11567182.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Datenrettung-nach-Insolvenz-US-Sender-sichert-wertvolles-Archiv-11567182.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/8/7/5/a6331a70b3_SLIDER-NinePBSSkyline-1920-f166716e295b166e.jpeg\" alt=\"Das Logo von Nine PBS vor einer Skyline\"></a></p><p>50 Terabyte historischer TV-Daten waren durch die Pleite eines Cloudanbieters in Gefahr. Ein US-Sender konnte sie retten – mit großem Aufwand.</p>",
+   "date_published": "2026-12-20T11:43:23+00:00",
+   "authors": [
+    {
+     "name": "Lutz Labs"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7644cf0b96",
+   "_first_seen": "2026-12-20T11:58:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7644c9a2f9": {
+   "title": "KI-Sicherheit: Anthropic bremst Claude aus",
+   "url": "https://www.golem.de/news/ki-sicherheit-anthropic-bremst-claude-aus-2612-216575.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216575-615015-615013_rc.jpg\" width=\"416\" height=\"234\" alt=\"216575-615015-615013_rc.jpg\">Aus Sorge vor dem Entstehen neuer, mächtiger KI von Dritten sperrt Anthropic Claude für Teile der KI-Forschung aus. (<a href=\"https://www.golem.de/specials/anthropic/\">Anthropic</a>, <a href=\"https://www.golem.de/specials/google/\">Google</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216575&amp;page=1&amp;ts=1797764641\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-20T11:13:18+00:00",
+   "authors": [
+    {
+     "name": "Andreas Donath"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7644c9a2f9",
+   "_first_seen": "2026-12-20T11:58:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e7644ca8f87": {
+   "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+   "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/11/Mitel.jpeg\" alt=\"Mitel.jpeg\"></p><p>CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days.</p> \n<p>The post <a href=\"https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/\">Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-20T11:02:44+00:00",
+   "authors": [
+    {
+     "name": "Ionut Arghire"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e7644ca8f87",
+   "_first_seen": "2026-12-20T11:58:22+00:00"
   }
  }
 }
