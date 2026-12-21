@@ -1,79 +1,12 @@
 {
- "updated": "2026-12-21T15:30:29+00:00",
+ "updated": "2026-12-21T16:24:23+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-21T07:54:39+00:00",
-  "newest": "2026-12-21T15:25:22+00:00",
-  "new_items": 10
+  "oldest": "2026-12-21T09:46:26+00:00",
+  "newest": "2026-12-21T16:20:00+00:00",
+  "new_items": 16
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e76469d7956": {
-   "title": "Gimlet Labs serves up Nvidia GPUs on Cerebras' dinner-plate-sized chips for super-fast inference",
-   "url": "https://www.theregister.com/systems/2026/12/16/gimlet-labs-serves-up-nvidia-gpus-on-cerebras-dinner-plate-sized-chips-for-super-fast-inference/5316845",
-   "content_html": "Gimlet Labs unveiled a new inference offering this week capable of serving Meta's 816-billion parameter Muse Spark Open, an open weight model, at over 1,600 tokens per second by combining Nvidia GPU racks with Cerebras' dinner plate-sized AI accelerators. The offering, which is now live on Gimlet Cloud, works by breaking model serving down into two parts, a process called disaggregated inference. Compute-heavy prompt processing, also known as prefill, runs on Nvidia NVL72 racks, while token-generation, aka decode, is offloaded to Cerebras' CS-3 systems. With the advent of AI agents and code assistants, ultra-low-latency inference and long-context reasoning have fueled demand for these kinds of disaggregated compute architectures and offered many chip startups a second chance to make their mark. Higher interactivity means less waiting on multi-step agentic workflows and is therefore worth a premium — or that's the idea anyway. Gimlet co-founder Natalie Serrino compares the shift to the move from dial-up internet to broadband. \"It's unlocking experiences that are literally not possible today.\" Inference is predominantly a memory bandwidth-bound workload, which means the faster your memory, the faster you can churn out tokens. Cerebras does not lack for memory bandwidth. Each of its third-gen wafer-scale engines (WSE-3) boast 21.6 PB/s — and no that's not a typo — of SRAM bandwidth, making its memory 1,000x faster than Nvidia's newly minted Rubin GPUs. The result is an inference platform that achieves substantially higher interactivity (tok/s) per user, without sacrificing throughput. Ultra-low-latency inference isn't new. Cerebras, SambaNova, and Grok were at the forefront of the category at one point. However, compute, interconnect, and software limitations meant these services were often compromised by small context windows or small batch sizes. If any of this sounds familiar, that might be because Nvidia spent the first half of the year touting its own Groq-3-powered LPX racks which work on a similar principle. What sets Cerebras apart is its higher SRAM content, which means customers don't need nearly as much hardware. With just 500 MB of SRAM per chip, Nvidia needs at least 816 LPUs to serve Muse Spark Open (1,632 at native 8-bit precision). Cerebras, by comparison, needs around 10 CS-3 systems. Mix and match To tie the chips together, Gimlet has developed a custom inference platform for disaggregating workloads across different chips. The company is no stranger to combining chips from different vendors. As such, its platform not only supports hardware from various providers, but different kinds of disaggregation. \"There's all sorts of different ways to mix and match hardware to really leverage the strengths of the different types of hardware, and that's what we specialize in,\" Gimlet co-founder and hardware platforms chief Omid Azizi told El Reg in an exclusive interview. Getting the two vastly different systems to work together isn't just a matter of software, he said. \"When you're doing a disaggregated service, you start from the datacenter.\" The systems must be colocated in the same datacenter, networked, and then plumbed. While Cerebras' CS-3s and Nvidia's GB300s are both liquid cooled, they have different cooling requirements, Azizi explained. Alongside Cerebras' CS-3 accelerators, Gimlet will also be among the first to get its hands on the chip designer's next-gen CS-4 platform when it arrives in the new year. Announced in August, CS-4 promises a major uplift in performance. Instead of a single wafer-scale accelerator per box, each CS-4 rack system will pack three of its WSE-3Ts, each of which boast twice the bandwidth, compute, and I/O of its predecessor. This should translate into sizable performance gains and a much more compact footprint for deployments. For Cerebras, disaggregated compute is an opportunity to expand its offering beyond its own managed inference offerings. \"We have the Cerebras cloud ... but we're also partnering with clouds like Gimlet in order to distribute our inference platform more broadly,\" Cerebras SVP of product Angela Yeung said. \"It's a huge opportunity for inference infrastructure ... Right now, the whole world is constrained by megawatts,\" she argues. \"We think this is an extremely profitable solution for any neocloud or any customer that's constrained on megawatts because you can deliver more high-value fast tokens in the same megawatt footprint.\" Perhaps this is why Nvidia has been so open to the prospect of bringing third-party accelerators into the mix. Most of these partnerships have been announced alongside plans to integrate Nvidia's NVLink-Fusion interconnect tech into their platform. If you're curious how this model really works, we explored this IP offering in more detail earlier this year. To date, Nvidia has announced partnerships with MediaTek, Marvell, Qualcomm, Arm, Fujitsu, d-Matrx, and Amazon Web Services, enabling them to design and build chips and systems that slot directly into its open MGX rack infrastructure and NVSwitch interconnect fabrics. Cerebras could soon be among them. At Nvidia's GTC conference in Washington DC last month, the two companies announced they were working together to disaggregate inference across GPUs and Cerebras CS-3s using the same Dynamo framework Nvidia uses for its rack systems. The move isn't all that surprising, considering that Cerebras has announced similar partnerships with AWS and AMD to this end, although with the introduction of Amazon's Trainium-3SR accelerators it's not clear how closely tied Cerebras will remain to the cloud giant. Gimlet's disaggregated inference offering, meanwhile, is available in private preview with general availability slated for Q1. ®",
-   "date_published": "2026-12-16T16:04:35+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=233161&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76469d7956",
-   "_first_seen": "2026-12-16T16:05:02+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76469ea2ff": {
-   "title": "Die Jagd nach Gollum: Trailer des Herr-der-Ringe-Films zeigt neuen Schauspieler für Aragorn",
-   "url": "https://www.golem.de/news/die-jagd-nach-gollum-trailer-des-herr-der-ringe-films-zeigt-neuen-schauspieler-fuer-aragorn-2612-216470.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216470-614474-614472_rc.jpg\" width=\"416\" height=\"234\" alt=\"216470-614474-614472_rc.jpg\">Zwar wird Aragorn in Die Jagd nach Gollum neu besetzt, es kehren aber Gandalf, Frodo und Smeagol mit ihren bekannten Gesichtern zurück. (<a href=\"https://www.golem.de/specials/der-herr-der-ringe/\">Der Herr der Ringe</a>, <a href=\"https://www.golem.de/specials/unterhaltung-und-hobby/\">Unterhaltung &amp; Hobby</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216470&amp;page=1&amp;ts=1797436142\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-16T15:57:10+00:00",
-   "authors": [
-    {
-     "name": "Oliver Nickel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76469ea2ff",
-   "_first_seen": "2026-12-16T16:05:02+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646981970": {
-   "title": "Anzeige: Multifunktionsdrucker von Canon für nur 37,81 Euro bei Amazon",
-   "url": "https://www.golem.de/news/anzeige-multifunktionsdrucker-von-canon-fuer-nur-37-81-euro-bei-amazon-2612-216468.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216468-614469-614467_rc.jpg\" width=\"416\" height=\"234\" alt=\"216468-614469-614467_rc.jpg\">Der Multifunktionsdrucker Canon Pixma TS4150I mit WLAN, Apple Airprint und automatischem Duplexdruck ist bei Amazon reduziert. (<a href=\"https://www.golem.de/specials/drucker/\">Drucker</a>, <a href=\"https://www.golem.de/specials/canon/\">Canon</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216468&amp;page=1&amp;ts=1797435781\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-16T15:47:35+00:00",
-   "authors": [
-    {
-     "name": "Antje Lüth"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646981970",
-   "_first_seen": "2026-12-16T16:05:02+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76469994fb": {
-   "title": "Sachsen-Anhalt: AfD und BSW beschließen Kündigungsvorhaben der Medienstaatverträge",
-   "url": "https://www.golem.de/news/sachsen-anhalt-afd-und-bsw-beschliessen-kuendigungsvorhaben-der-medienstaatvertraege-2612-216467.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216467-614461-614459_rc.jpg\" width=\"416\" height=\"234\" alt=\"216467-614461-614459_rc.jpg\">Ein deutlich kleinerer \"Grundfunk\" statt ARD, ZDF und Deutschlandradio: Die Kritik an den Umbauplänen der AfD in Sachsen-Anhalt ist groß. (<a href=\"https://www.golem.de/specials/fernsehen/\">Fernsehen</a>, <a href=\"https://www.golem.de/specials/politik-recht/\">Politik</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216467&amp;page=1&amp;ts=1797435182\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-16T15:37:57+00:00",
-   "authors": [
-    {
-     "name": "Tobias Költzsch"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76469994fb",
-   "_first_seen": "2026-12-16T16:05:02+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76469a4e9b": {
-   "title": "EU and UK issue fresh cyber sanctions",
-   "url": "https://databreaches.net/2026/12/16/eu-and-uk-issue-fresh-cyber-sanctions/",
-   "content_html": "Catalin Cimpanu reports: The EU and the UK on Monday both imposed separate sanctions on Iranian and Russian hackers, respectively, for cyberattacks that resulted in pretty serious consequences this year. The UK sanctioned FSB Center 16, a notorious cyberintelligence arm of the Russian Federal Security Service. UK officials said FSB cyber units hacked “a target...",
-   "date_published": "2026-12-16T15:33:24+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76469a4e9b",
-   "_first_seen": "2026-12-16T16:05:02+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e764697c2d5": {
    "title": "Anzeige: Mikrofon DJI Mic Mini mit Ladeschale reduziert bei Amazon",
    "url": "https://www.golem.de/news/anzeige-mikrofon-dji-mic-mini-mit-ladeschale-reduziert-bei-amazon-2612-216462.html",
@@ -118,91 +51,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7646916582",
-   "_first_seen": "2026-12-16T16:44:13+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764692613c": {
-   "title": "KI soll iPhone-Code allein aus Tippbewegungen erraten",
-   "url": "https://www.heise.de/news/KI-soll-iPhone-Code-allein-aus-Tippbewegungen-erraten-11563561.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/KI-soll-iPhone-Code-allein-aus-Tippbewegungen-erraten-11563561.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/0/6/1/shutterstock_773534335-1a817410eaa66e10-751b1c885592bf0b.jpeg\" alt=\"Ein Smartphone mit Tastatursperre auf einem Holztisch neben Kaffeetasse und Tastatur\"></a></p><p>Im Netz kursiert ein Video, in dem iPhone-Codes anhand von Tipp-Handbewegungen ermittelt werden. Ganz so einfach ist es jedoch nicht.</p>",
-   "date_published": "2026-12-16T16:23:42+00:00",
-   "authors": [
-    {
-     "name": "Malte Kirchner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764692613c",
-   "_first_seen": "2026-12-16T16:44:13+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764692613b": {
-   "title": "Ubiquiti stellt UniFi Remote vor",
-   "url": "https://www.heise.de/news/Ubiquiti-stellt-UniFi-Remote-vor-11563528.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Ubiquiti-stellt-UniFi-Remote-vor-11563528.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/0/4/1/unifi_remote-fe180c497e294a62.png\" alt=\"Desktop eines MacBook in einer UniFi-Remote-Sitzung. Links zeigt ein Statusfenster Auflösung, Latenz und Bitrate.\"></a></p><p>Ubiquiti erweitert den UniFi Site Manager um Remote Desktop für PCs und Macs. Eine neue KVM-Box erlaubt den Zugriff bis ins BIOS.</p>",
-   "date_published": "2026-12-16T16:23:42+00:00",
-   "authors": [
-    {
-     "name": "Moritz Förster"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764692613b",
-   "_first_seen": "2026-12-16T16:44:13+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76469c1194": {
-   "title": "i-Kfz-App: Schon 150.000 digitale Führerscheine",
-   "url": "https://www.heise.de/news/i-Kfz-App-Schon-150-000-digitale-Fuehrerscheine-11563547.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/i-Kfz-App-Schon-150-000-digitale-Fuehrerscheine-11563547.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/0/5/4/shared_image_ausschnitt-f0b88dd608c4107f.jpeg\" alt=\"Karsten Wildberger, Richard Damm und Steffen Bilger präsentieren den digitalen Führerschein\"></a></p><p>150.000 Führerscheine haben Bundesbürger schon in die i-Kfz-App gefüttert – ganz zur Freude der verantwortlichen Minister. Fragen bleiben dennoch offen.</p>",
-   "date_published": "2026-12-16T16:13:16+00:00",
-   "authors": [
-    {
-     "name": "Falk Steiner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76469c1194",
-   "_first_seen": "2026-12-16T16:44:13+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76469c1193": {
-   "title": "Datenabfluss bei Abrechnungsdienstleister im Gesundheitswesen",
-   "url": "https://www.heise.de/news/Datenabfluss-bei-Abrechnungsdienstleister-im-Gesundheitswesen-11560623.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Datenabfluss-bei-Abrechnungsdienstleister-im-Gesundheitswesen-11560623.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/5/7/8/shutterstock_4229263739-67968e3c96436a4a.jpeg\" alt=\"Payment,Terminal,,Prescription,Document,,Computer,Resting,On,Pharmacy,Checkout,Counter.\"></a></p><p>Mehrere Unternehmen der Dr.-Güldener-Gruppe melden den Abfluss von Patientendaten. Bankdaten sind nach aktuellem Stand nicht betroffen.</p>",
-   "date_published": "2026-12-16T16:13:16+00:00",
-   "authors": [
-    {
-     "name": "Marie-Claire Koch"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76469c1193",
-   "_first_seen": "2026-12-16T16:44:13+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76469cafe4": {
-   "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
-   "content_html": "The phishing campaign uses phony police lures and a legitimate RMM tool as a payload in an attack designed to blend in with typical enterprise operations.",
-   "date_published": "2026-12-16T16:09:27+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blta7ace73c64110fdb/6a873d0883b3a602b22efba9/GettyImages-2226845743.jpg?width=1600&amp;quality=80&amp;disable=upscale"
-    }
-   ],
-   "authors": [
-    {
-     "name": "Elizabeth Montalbano"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76469cafe4",
-   "_first_seen": "2026-12-16T16:44:13+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76469ce8e0": {
-   "title": "Superheat I2C: Startup stellt GPU-beheizten Wasserboiler vor",
-   "url": "https://www.golem.de/news/superheat-i2c-startup-stellt-gpu-beheizten-wasserboiler-vor-2612-216469.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216469-614465-614463_rc.jpg\" width=\"416\" height=\"234\" alt=\"216469-614465-614463_rc.jpg\">Der Boiler soll mit der Abwärme von KI-Inferenz Wasser erhitzen. Die Ankündigung wirft allerdings einige Fragen auf, und Kunden könnten draufzahlen. (<a href=\"https://www.golem.de/specials/ki/\">KI</a>, <a href=\"https://www.golem.de/specials/computer/\">Computer</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216469&amp;page=1&amp;ts=1797437041\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-16T16:08:06+00:00",
-   "authors": [
-    {
-     "name": "Johannes Hiltscher"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76469ce8e0",
    "_first_seen": "2026-12-16T16:44:13+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e7646ab9f3f": {
@@ -9503,6 +9351,229 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bb5677cc",
    "_first_seen": "2026-12-21T15:30:29+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb62aa3c": {
+   "title": "OpenAI: KI-Agenten feiern virtuelle Hochzeit – schon wieder ein Sicherheitsvorfall",
+   "url": "https://www.spiegel.de/netzwelt/netzpolitik/openai-ki-agenten-feiern-virtuelle-hochzeit-schon-wieder-ein-sicherheitsvorfall-a-7e7a6586-db15-4146-a951-63bc48be0134#ref=rss",
+   "content_html": "Sie sollten Computerchips optimieren, bald jedoch generierten KI-Agenten Lieder und Gedichte. Ein neuer Vorfall klingt skurril. Und er wirft ein schlechtes Licht auf das Sicherheitskonzept von OpenAI.",
+   "date_published": "2026-12-21T16:20:00+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/a6e8f432-addd-4092-b252-a213765f5eee_w520_r2.08_fpx40.5_fpy49.99.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb62aa3c",
+   "_first_seen": "2026-12-21T16:24:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb6300be": {
+   "title": "EUDI-Wallet d-you: Bundesregierung reagiert auf Bedrohungen für Verschlüsselung",
+   "url": "https://www.heise.de/news/EUDI-Wallet-d-you-Bundesregierung-reagiert-auf-Bedrohungen-fuer-Verschluesselung-11568380.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/EUDI-Wallet-d-you-Bundesregierung-reagiert-auf-Bedrohungen-fuer-Verschluesselung-11568380.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/4/8/5/dyou-350ee8890fbdbdc5.jpeg\" alt=\"Der Digitalminister bei der Vorstellung von d-you.\"></a></p><p>Vor dem Start der Wallet-App d-you wachsen die Zweifel an den kryptografischen Verfahren. Nun erklärt der Bund, wann er auf Alternativen umsteigen will. </p>",
+   "date_published": "2026-12-21T16:17:24+00:00",
+   "authors": [
+    {
+     "name": "Christian Wölbert"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb6300be",
+   "_first_seen": "2026-12-21T16:24:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb63e4e5": {
+   "title": "Quest says data stolen in October cyberattack affects more than 2.4 million people",
+   "url": "https://therecord.media/quest-cyberattack-data-sec",
+   "content_html": "Nearly two-and-a-half million people had sensitive data stolen during a cyberattack on a key system used by Quest Diagnostics to manage medical test results, the company told the Securities and Exchange Commission.",
+   "date_published": "2026-12-21T16:10:50+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/quest_diagnostics_9f0b065b16.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb63e4e5",
+   "_first_seen": "2026-12-21T16:24:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb63f33c": {
+   "title": "LastPass warns of new phishing attacks targeting master passwords",
+   "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/06/23/lastpass.jpg\" alt=\"lastpass.jpg\"></p>LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
+   "date_published": "2026-12-21T16:10:23+00:00",
+   "authors": [
+    {
+     "name": "Bill Toulas"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb63f33c",
+   "_first_seen": "2026-12-21T16:24:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb6c4b15": {
+   "title": "Why longer lifecycles, not bigger budgets, are the answer to rising infrastructure hardware costs",
+   "url": "https://www.theregister.com/storage/2026/12/21/sponsored-why-longer-lifecycles-not-bigger-budgets-are-the-answer-to-rising-infrastructure-hardware-costs/5317236",
+   "content_html": "For the past three years – since its acquisition by Broadcom – VMware customers have been obliged to undergo successive waves of disruptive change. First came price hikes – driven by the shift from perpetual to bundled subscriptions – followed by rising support costs, technology and channel partner ecosystem shrinkage, and then divisive overhauls to partner programs. On top of these impositions comes the October 2027 deadline ending general support (including bug fixes and security patches) for VMware vSphere 8. After that date, customers face the prospect of shifting to a bundled subscription model widely seen as pricier and geared toward enterprise installs. These pressures have not occurred in isolation. At the same time IT teams are having to keep pace with relentless business demands. Most pressingly, they are tasked with facilitating deployment of agentic AI and cloud-native applications alongside modern containers and existing workloads running on traditional or virtualized infrastructure. And all of this while working around limitations in new hardware availability due to the global memory shortages causing higher prices, supply chain chokes and fulfillment uncertainty. IDC’s latest ‘Enterprise Storage Systems Market Insights’ tracker, for example, shows enterprise storage demand and spending increasing due to the surge in AI workloads. New and evolving compliance requirements in highly regulated sectors are also heightening data storage requirements. Mandates such as GDPR, HIPAA and SOX require companies to retain more sensitive records for longer. Traditional refresh model limitations For IT planners this string of industry upheavals means that traditional storage hardware refresh cycles – which once served as a predictable concomitant to VMware migrations – are becoming untenable. In such a high-stakes scenario enterprises can no longer expect scheduled delivery of backordered hardware. Instead, they are exploring alternative approaches to serve as both immediate stopgaps and longer-term strategic solutions. “Traditional, rigid storage models can’t keep pace – especially where their scalability and flexibility remain restrictively coupled to processors,” according to Ketan Shah, Vice President of Products at Nutanix. “With supply chain constraints and new urgencies affecting a VMware exit strategy, enterprises are thinking twice about replacing perfectly functional server and storage infrastructure,” Shah says. Importantly, adds Shah, they are realizing that they do not necessarily need to extensively refresh their hardware infrastructure in order to replatform their software infrastructure. “With the architectural flexibility of decoupled compute and storage, organizations can replatform the virtualization layer while extending the lifecycle of their installed storage arrays,” Shah says. Decoupling as evolution of replatforming In enterprise IT terms, decoupling compute and storage means separating where data is processed from where it is stored into two independent, individually scalable layers. By pairing compute-only nodes with external storage arrays, organizations can scale high-throughput CPU and GPU resources precisely when demand spikes without overprovisioning storage capacity. Shah cites the advantages of compute/storage decoupling to meet the exacting demands of emergent IT operating models supporting agentic AI. “In environments where compute and storage were fixed into the same physical servers, if you needed more disk space you had to buy more servers that also came with extra processors you didn’t need,” Shah points out. “Nutanix Cloud Platform [NCP], by the way, is designed to enable enterprises to fully decouple compute and storage, and to optimize their existing storage arrays in innovative ways, driving ROI.” NCP also provisions a governed, dual-native architecture which runs traditional VMs and containerized/Kubernetes-based AI workloads concurrently on a single, consistent infrastructure. Operational benefits of decoupling Decoupling opens up a modular architecture that better supports the scalable agility required for high-throughput, latency-sensitive workloads, while still constituting a foundation for tomorrow’s advanced analytics and data-intensive enterprise applications. As Shah explains, “Organizations can independently scale up high-density CPU and GPU resources to provision demanding AI pipelines while maintaining their external enterprise storage assets.” Upgrading enterprise storage in line with future AI requirements can deliver a compelling ROI in the long term, argues Shah, because it pays back when businesses are scaling multi-agent inference workloads that hit storage bottlenecks or stringent data governance. IT teams know that overprovisioning incurs unnecessary cost. They must nonetheless provision against AI project delivery delays caused by technological capability shortfalls. Decoupling may enable them to achieve this without procuring more IT than they need. “Customers are realizing that by decoupling they can scale storage without having to buy surplus compute power,” Shah says. “Astute customers see this not as simply augmenting existing storage, but as underwriting the long-term value of their IT architecture.\" Storage steps up to meet evolved needs Generative AI and agentic AI place fundamentally different demands on storage infrastructure. Generative AI typically treats storage as a passive source for training datasets, model weights or read-heavy retrieval. Agentic AI turns storage into an active, stateful, high-frequency reasoning and memory layer with continuous read/write execution loops across multiple data sources. While traditional generative AI operates like a stateless content engine (prompt in, response out), agentic AI functions as an autonomous system that plans, executes tools, verifies outcomes, and – importantly – retains memory across multi-step workflows. This distinction is not always recognized in the race to AI implementation, Shah suspects: “Because agentic AI is, of course, stateful in a way generative AI is not, it pulls on storage resources much more.” Early generative AI operated largely as a stateless prediction engine, explains Shah: “Because those early models treated each prompt like a blank slate, storage was seen merely as a static archive for raw training data, rather than an active, real-time part of the intelligence loop.” As they navigate a host of commercial shifts, while also modernizing applications and innovating with agentic AI, Shah sees stark challenges ahead for VMware migrators. “While it’s always critical that IT keeps pace with business dynamics, many of them just want to restabilize operations before they’re hit by any more technology supplier curveballs,” says Shah. Shah continues: “Our unified platform now extends well beyond standard hyperconverged infrastructure (HCI), enabling organizations to integrate their disaggregated server and storage investments, and build an agile foundation for VMs, containers and agentic AI. And with Nutanix Cloud Infrastructure (NCI), we are breaking down silos again – this time between the compute and storage layers.” NCI, with its built-in AHV enterprise-grade hypervisor, provides the infrastructural foundation of Nutanix Cloud Platform, enabling enterprises to run and manage workloads across hybrid cloud environments, explains Shah: “NCI brings together compute, storage, networking and virtualization capabilities to provide a consistent operating model across different infrastructural environments.” Being named a Leader in the 2026 Gartner ‘Magic Quadrant for Server Virtualization Platforms’ highlights how Nutanix continues to support a broad range of workloads by offering deployment architectures across an expanding list of server and storage hardware, reports Shah. More specifically, Nutanix external storage integration allows its compute and virtualization to run with external storage arrays instead of ",
+   "date_published": "2026-12-21T16:07:43+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5317398&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb6c4b15",
+   "_first_seen": "2026-12-21T16:24:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb6c5c16": {
+   "title": "Pünktlichkeit der Bahn so schlecht wie nie",
+   "url": "https://www.heise.de/news/Puenktlichkeit-der-Bahn-so-schlecht-wie-nie-11568538.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Puenktlichkeit-der-Bahn-so-schlecht-wie-nie-11568538.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/5/6/8/shutterstock_124099447-f2ed6f1477dbd1aa.jpeg\" alt=\"Zugsignale, Oberleitungen und ein Schienennetz im Gegenlicht\"></a></p><p>Nur 57 Prozent der Fernzüge und 82 Prozent der Nahverkehrszüge kamen 2025 pünktlich an. Die Bundesnetzagentur legt ihre Marktuntersuchung Eisenbahnen 2026 vor.</p>",
+   "date_published": "2026-12-21T16:07:10+00:00",
+   "authors": [
+    {
+     "name": "Malte Kirchner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb6c5c16",
+   "_first_seen": "2026-12-21T16:24:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb6c5c14": {
+   "title": "Wettbewerb: EU-Kommission prüft Nvidias Milliardenübernahme von Hugging Face",
+   "url": "https://www.heise.de/news/Wettbewerb-EU-Kommission-prueft-Nvidias-Milliardenuebernahme-von-Hugging-Face-11568524.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Wettbewerb-EU-Kommission-prueft-Nvidias-Milliardenuebernahme-von-Hugging-Face-11568524.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/5/6/1/shutterstock_1742705531-9eff1da32d26760b.jpeg\" alt=\"Das Nvidia-Logo an einem Firmengebäude\"></a></p><p>Die EU-Kommission prüft Nvidias Kauf der KI-Plattform Hugging Face – auf eigenen Wunsch des Chipkonzerns.</p>",
+   "date_published": "2026-12-21T16:07:10+00:00",
+   "authors": [
+    {
+     "name": "Stefan Krempl"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb6c5c14",
+   "_first_seen": "2026-12-21T16:24:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb6c5c13": {
+   "title": "VW-Tarifrunde eskaliert: IG Metall droht mit Warnstreiks nach Jahreswechsel",
+   "url": "https://www.heise.de/news/Tarifkonflikt-bei-Volkswagen-Gewerkschaft-stimmt-fuer-Arbeitsniederlegungen-11568514.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Tarifkonflikt-bei-Volkswagen-Gewerkschaft-stimmt-fuer-Arbeitsniederlegungen-11568514.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/5/5/6/VW-Werk_Wolfsburg-5a8ca0ae6faa0da3.jpeg\" alt=\"VW-Werk Wolfsburg\"></a></p><p>In den Tarifverhandlungen mit Volkswagen erhöht die IG Metall den Druck und stimmt für Warnstreiks. Wann legen die Beschäftigten los?</p>",
+   "date_published": "2026-12-21T16:07:10+00:00",
+   "authors": [
+    {
+     "name": "Julian Weber"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb6c5c13",
+   "_first_seen": "2026-12-21T16:24:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb6cd710": {
+   "title": "Spiele auf Discs: Playstation löscht romantisierendes Weihnachtsposting nach Shitstorm",
+   "url": "https://www.golem.de/news/spiele-auf-discs-playstation-loescht-romantisierendes-weihnachtsposting-nach-shitstorm-2612-216626.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216626-615255-615253_rc.jpg\" width=\"416\" height=\"234\" alt=\"216626-615255-615253_rc.jpg\">Sony will ab 2028 keine neuen Playstation-Spiele auf Discs veröffentlichen - erinnert in einem Weihnachtsposting aber an alte Zeiten. (<a href=\"https://www.golem.de/specials/playstation/\">Playstation</a>, <a href=\"https://www.golem.de/specials/sony/\">Sony</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216626&amp;page=1&amp;ts=1797868381\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-21T16:03:27+00:00",
+   "authors": [
+    {
+     "name": "Tobias Költzsch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb6cd710",
+   "_first_seen": "2026-12-21T16:24:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb6d1e13": {
+   "title": "Microsoft’s Nadella says cyber defense is becoming a ‘permanent tax’ on the world",
+   "url": "https://cyberscoop.com/satya-nadella-microsoft-ai-cyber-defense-economics-permanent-tax/",
+   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2299101893-1.jpg\" alt=\"GettyImages-2299101893-1.jpg\"></p><p>Microsoft CEO Satya Nadella says artificial intelligence has broken the economics of cyber defense, with attackers exploiting software flaws faster than defenders can fix them, and each AI advance raising the cost of staying secure.</p> \n \n \n \n<p>The essay posted <a href=\"https://x.com/satyanadella/status/2134674194805731805\">on X</a> and <a href=\"https://www.linkedin.com/feed/update/urn:li:activity:7540441598204186624/\">LinkedIn</a>, echoes a quote from JPMorgan Chase CEO Jamie Dimon, <a href=\"https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1?syn-25a6b1a6=1\">who said in November</a> that paying frontier AI labs for cyber defense amounts to “buying a fire extinguisher from the arsonists.” Nadella wrote one of his biggest concerns is whether AI is “breaking more things than we’re building.”</p> \n \n \n \n<p>“We should all be wary of a world in which every time a frontier lab releases a more powerful model, a business has to pay more, just to be as secure as it was the day before,” Nadella wrote. “Left unchecked, every advance in AI capability raises what everyone else has to spend on defense, imposing a permanent tax on the world.”</p> \n \n \n \n<p>Moving forward, Nadella suggested “a cyber model system that could orchestrate and use all leading frontier models and was priced at the cost of compute (vs. tokens with high margins) for all defenders across the economy,” an outcome he said “requires industry standards and market incentives that force an outcome like this.”</p> \n \n \n \n<p>The cybersecurity industry has been overwhelmed with AI’s effects on technology, especially in the past few weeks as attackers use agentic offensive frameworks like ARTEX to breach thousands of organizations, both in the public and private sector. One particular flaw discovered recently <a href=\"https://cyberscoop.com/nemesiis-cve-2026-142748-microsoft-aspnet-vulnerability-exploited/\">in Microsoft’s ASP.NET software</a> has <a href=\"https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/\">been an entry point</a> in many recent security incidents.</p> \n \n \n \n<p>“AI models are finding vulnerabilities everywhere, and things are getting broken faster than they can be fixed. The floor for cyberattacks has fallen,” Nadella wrote. “Someone can now send a simple message to an AI agent and unleash a persistent attacker with capabilities that once required a nation-state.”</p> \n \n \n \n<p>Nadella also calls for frontier AI labs to do more when it comes to their role in this new cybersecurity paradigm.</p> \n \n \n \n<p>“I wish frontier labs put more of their effort into defensive advances, such as verification by design, rather than into finding exploits in binaries,” Nadella wrote.</p> \n \n \n \n<p>He proposed policies that “give defenders trusted early access to the most advanced AI capabilities while restricting their use by malicious actors,” and asked that governments use “diplomatic and national security channels” to make clear to state actors that attacks “will have consequences.”</p> \n \n \n \n<p>The cost curve is visible in Microsoft’s own numbers. The company said <a href=\"https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/\">earlier this month</a> that it had fixed more than 5,500 critical or important vulnerabilities in the first 11 months of 2026, roughly 4.5 times the amount it fixed in 2025.</p> \n \n \n \n<p>“Humanity learned to harness fire by getting better at containing it,” he wrote. “This time, we have to build the hearths and the fire codes while the fire is already burning.”</p> \n<p>The post <a href=\"https://cyberscoop.com/satya-nadella-microsoft-ai-cyber-defense-economics-permanent-tax/\">Microsoft’s Nadella says cyber defense is becoming a ‘permanent tax’ on the world</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
+   "date_published": "2026-12-21T16:01:24+00:00",
+   "authors": [
+    {
+     "name": "Greg Otto"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb6d1e13",
+   "_first_seen": "2026-12-21T16:24:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb6f0d9d": {
+   "title": "Failed December update install? Microsoft suggests the nuclear option: reinstall Windows",
+   "url": "https://www.theregister.com/os-platforms/2026/12/21/failed-december-update-install-microsoft-suggests-the-nuclear-option-reinstall-windows/5317933",
+   "content_html": "Microsoft has a solution for customers struggling to install the December 2026 security update – reinstall Windows, and the problem might go away. The reinstallation option appears at the end of a list of possible solutions, where devices encounter errors such as 0x800f081f during the update installation. According to Microsoft, \"Devices that encounter this issue now initiate an automatic repair through Windows Update, allowing updates to be installed successfully.\" If that doesn't work? Do not worry, there's the built-in Windows Update recovery option to repair Windows without removing apps, personal files, or settings. And if that isn't there? Well, then there's the nuclear option – reinstall the current version of Windows. For many longtime users of Windows, the \"nuke it from orbit\" option has long been the fallback position when Windows gets its knickers in a twist after prolonged usage, or if (as in this instance) something has gone amiss related to an update. As for fixing the problem itself, Microsoft wrote it \"plans to resolve the problem that is triggering the installation error in a future Windows update.\" The installation problem is connected to the October 2026 preview update. Unlike the December 2026 security update, this was not a mandatory update, but users who installed it might be affected by the subsequent issues. Initially, Microsoft stated it was investigating reports from affected users. Things have now moved on somewhat, and the Windows behemoth has admitted there is indeed a problem that requires attention from the company's automatic repair functionality or, worst case, a reinstall. 2026 was supposed to be the year Microsoft dealt with longstanding quality and stability issues in Windows. Judging by the relentless flow of problems, some of which required emergency out-of-band updates to fix, the company has yet to succeed. Microsoft is not as nimble as it once was, and changing the trajectory of a product like Windows can be likened to adjusting the course of a supertanker. However, letting users move the taskbar around the screen again is a poor substitute for a distinct lack of update quality. Particularly when those updates are mandatory. ®",
+   "date_published": "2026-12-21T15:46:23+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=228060&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb6f0d9d",
+   "_first_seen": "2026-12-21T16:24:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb6f1fc1": {
+   "title": "Tarifkonflikt bei Volkswagen: Gewerkschaft stimmt für Arbeitsniederlegungen",
+   "url": "https://www.heise.de/news/Tarifkonflikt-bei-Volkswagen-Gewerkschaft-stimmt-fuer-Arbeitsniederlegungen-11568514.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Tarifkonflikt-bei-Volkswagen-Gewerkschaft-stimmt-fuer-Arbeitsniederlegungen-11568514.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/5/5/6/VW-Werk_Wolfsburg-5a8ca0ae6faa0da3.jpeg\" alt=\"VW-Werk Wolfsburg\"></a></p><p>In den Tarifverhandlungen mit Volkswagen erhöht die IG Metall den Druck und stimmt für Warnstreiks. Wann legen die Beschäftigten los?</p>",
+   "date_published": "2026-12-21T15:45:51+00:00",
+   "authors": [
+    {
+     "name": "Julian Weber"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb6f1fc1",
+   "_first_seen": "2026-12-21T16:24:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb6f73a5": {
+   "title": "Anzeige: USB-C-Sicherheitsschlüssel mit NFC von Yubico für unter 35 Euro bei Amazon",
+   "url": "https://www.golem.de/news/anzeige-usb-c-sicherheitsschluessel-mit-nfc-von-yubico-fuer-unter-35-euro-bei-amazon-2612-216613.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216613-615205-615203_rc.jpg\" width=\"416\" height=\"234\" alt=\"216613-615205-615203_rc.jpg\">Der Security Key C NFC von Yubico ermöglicht auch die Anmeldung ohne Passwort. Am Smartphone funktioniert das sogar kontaktlos. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>, <a href=\"https://www.golem.de/specials/amazon/\">Amazon</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216613&amp;page=1&amp;ts=1797867602\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-21T15:43:19+00:00",
+   "authors": [
+    {
+     "name": "Erik Körner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb6f73a5",
+   "_first_seen": "2026-12-21T16:24:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb6844d8": {
+   "title": "Coinbase data breach exposes customer KYC verification information",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/21/coinbase.jpg\" alt=\"coinbase.jpg\"></p>Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
+   "date_published": "2026-12-21T15:36:51+00:00",
+   "authors": [
+    {
+     "name": "Sergiu Gatlan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb6844d8",
+   "_first_seen": "2026-12-21T16:24:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb68ae47": {
+   "title": "Fortnite: Epic wirft Palworld aus dem Store und verschenkt es an Käufer",
+   "url": "https://www.golem.de/news/fortnite-epic-wirft-palworld-aus-dem-store-und-verschenkt-es-an-kaeufer-2612-216625.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216625-615251-615249_rc.jpg\" width=\"416\" height=\"234\" alt=\"216625-615251-615249_rc.jpg\">Nur drei Tage nach der Veröffentlichung ist Palworld nicht mehr im Epic Games Store. Eine Zusammenarbeit mit Fortnite ist geplatzt. (<a href=\"https://www.golem.de/specials/palworld/\">Palworld</a>, <a href=\"https://www.golem.de/specials/epic-games/\">Epic Games</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216625&amp;page=1&amp;ts=1797866702\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-21T15:33:41+00:00",
+   "authors": [
+    {
+     "name": "Peter Steinlechner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb68ae47",
+   "_first_seen": "2026-12-21T16:24:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb68d163": {
+   "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+   "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+   "content_html": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. \n \nThe newer stuff isn't much more reassuring. A job interview can end in a company breach. An official software download can come with malware. Even a simple friend request can put a phone at risk without the owner",
+   "date_published": "2026-12-21T15:32:33+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgntqM-6C_RYTtrnhQNz1nYBrnbCbZ2j6Q0X8LgFz9O6LTkY-dERoQ0fCNodzgWeoMBziweSvQpxTJ8quP0aIFKExlIu58iEbbQDl2ior61v92fkXDE2boWwAINiHVit2L1tONXvr1k7X5vVSaLIFZTxU63fOoZV914QhY8PV5I0eRBxong_goRQCLqQTpA/s1600/recap-dec-last.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb68d163",
+   "_first_seen": "2026-12-21T16:24:23+00:00"
   }
  }
 }
