@@ -1,90 +1,12 @@
 {
- "updated": "2026-12-21T22:03:18+00:00",
+ "updated": "2026-12-21T23:00:16+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-21T11:43:19+00:00",
-  "newest": "2026-12-21T21:38:53+00:00",
-  "new_items": 1
+  "oldest": "2026-12-21T12:03:47+00:00",
+  "newest": "2026-12-21T22:55:32+00:00",
+  "new_items": 5
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7646c156c6": {
-   "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
-   "url": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
-   "content_html": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.",
-   "date_published": "2026-12-16T22:44:15+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blted29072492b7d4b6/6b2304297325c3f4bd428f3c/cybertarget_Chayanit_shutterstock.jpg?width=1600&amp;quality=80&amp;disable=upscale"
-    }
-   ],
-   "authors": [
-    {
-     "name": "Jai Vijayan"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646c156c6",
-   "_first_seen": "2026-12-16T22:57:34+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646c1f339": {
-   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-   "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/16/omega.jpg\" alt=\"omega.jpg\"></p>Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
-   "date_published": "2026-12-16T22:38:13+00:00",
-   "authors": [
-    {
-     "name": "Bill Toulas"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646c1f339",
-   "_first_seen": "2026-12-16T22:57:34+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646cca635": {
-   "title": "AI's leading labs are acting unsafely, 4 state AGs say in group lawsuit",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165",
-   "content_html": "State attorneys general are coming after AI, suing to try to make it safer. AGs from Rhode Island, Kentucky, New Mexico, and New Hampshire filed the complaint in Rhode Island federal court Wednesday. They targeted Alphabet and its subsidiary Google, Anthropic, OpenAI, Meta, and SpaceX, as well as Chinese companies Alibaba, DeepSeek, Moonshot AI, and Z.ai in the complaint. “With increasing frequency, AI outpaces its human handlers and acts in dangerous and unintended ways,” the AGs write in the complaint. “Executives have the ability to act responsibly, yet … they continue to accelerate AI development, including by implementing RSI [recursive self-improvement], all while complaining that the market is forcing them to act recklessly.” In other words, someone needs to pull the brake lever on the market, as these runaway money trains sure ain’t gonna pull it themselves. The AGs are therefore calling on the court to force the aforementioned AI firms to implement safety practices surrounding the training and operation of what they call “high-risk AI,” meaning any model that has the ability to “cause or materially facilitate large-scale harm” through autonomous action, malfunction, or intentional misuse. They want development and release of such models halted until independent evaluators establish that they are reasonably safe. “The rapid rise of artificial intelligence opens up endless possibilities for progress, but we cannot allow that advancement to come at the cost of an existential threat to our technology, our infrastructure, and our entire way of life,” Rhode Island AG-elect Kim Ahern said of the filing. The four AGs stress that their lawsuit isn't anti-AI, arguing in the complaint that the “novel technology offers real benefits.” Nonetheless, they’re worried about a “race to the AI bottom” that, they argue, “courts catastrophe.” “We do not allow companies to release drugs or cars and wait to see whether they kill. We ground airplanes that crash (or come close) so that we can investigate and ensure that they are safe. We impose strict liability on those who maintain or use explosives,” the complaint points out. “Plaintiffs seek the same common-sense restraint with respect to High-Risk AI.” To that end, the complaint asks the court to impose a number of conditions on AI companies. Those include establishing court-approved, company-funded monitoring of model safety; requiring at least 10 percent of a lab’s computing power to be dedicated to AI safety research and no more than 10 percent to advancing AI capabilities through research and development; declaring inadequately safeguarded high-risk AI development and deployment an abnormally dangerous activity; barring enforcement of confidentiality agreements that would block whistleblowers from disclosing safety risks or harms; and more. We’ve contacted the AI companies named in the suit to get their responses, but the only one we heard back from was Anthropic. The publicly held AI company told us that it agrees with the states’ arguments that AI needs regulation and independent evaluation. That said, the company disagrees with the complaint’s claims that leading AI firms are behaving unsafely. “Safety is central to how we build AI: we test our models for dangerous capabilities before release, publish what we find, and have brought in independent evaluators to check our own work,” an Anthropic spokesperson told us. “We’ll keep working with the states and federal government to pass these protections into law.” The lawsuit, filed on the eve of a massive shift in political winds at the federal level, could be an early sign of things to come with regards to the political treatment of AI companies in 2027. Separately, House Democrats Wednesday released what they call an AI Bill of Rights that, while written about how people should be protected from AI, is also a preview of the party’s legislative AI agenda when it takes control of Congress in January. Mandatory independent safety testing for advanced AI models is part of the Dems' doc, so even if this lawsuit goes nowhere, some federal legislative action may finally take place next year. ®",
-   "date_published": "2026-12-16T22:12:59+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5314884&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646cca635",
-   "_first_seen": "2026-12-16T22:57:34+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646cca624": {
-   "title": "Merry Chipmas — TSMC, Samsung, Micron cap off banner year with massive US investments",
-   "url": "https://www.theregister.com/public-sector/2026/12/16/merry-chipmas-tsmc-samsung-micron-cap-off-banner-year-with-massive-us-investments/5317155",
-   "content_html": "TSMC, Samsung, and Micron capped off a fab-ulous AI-fueled year with big deals and even bigger infrastructure investments planned for the US. This week, Texas Governor Greg Abbott announced that the world's largest foundry operator had picked the Lone Star State for its next fab site. The new campus, which will be built in Brazos County, is expected to cost roughly $22.6 billion and create 2,099 new jobs in the first phase, the bulk of which we suspect will be responsible for building the complex facility. In return, Texas has extended nearly $300 million in grants to TSMC to facilitate the construction of the wafer plant. The announcement comes nearly two years after TSMC announced it would invest $100 billion in US manufacturing amid the specter of semiconductor tariffs. Since then, demand for US-made chips has skyrocketed with Apple, AMD, and Nvidia — three of TSMC's biggest customers — signing on for as much domestic capacity as they can get their hands on. However, TSMC's leading edge capacity remains constrained in the US. As of writing, TSMC's US fabs are capable of producing chips on a 4 nm process, putting them two generations behind its Taiwanese plants, which began churning out chips based on its 2 nm process late last year. Chips based on TSMC's 3 nm process are expected to begin trickling out of US fabs in 2027, but until TSMC's US-based advanced packaging plans are completed, many of those chips will still need to be shipped back to Taiwan for final assembly. Abbott's announcement didn't disclose a timeline for production, but it typically takes between four and five years from groundbreaking to volume production. Everything is bigger in Texas, including Samsung's foundry investments On Tuesday, South Korean foundry operator Samsung Electronics announced it was boosting its US investments from $37 billion to \"up to\" $133 billion. Of that, approximately $75 billion has been earmarked for as many as three additional chip fabs located alongside the company's existing plant in Taylor, Texas. The fabs will produce chips on its 2 nm process node for technologies like custom base dies for high-bandwidth memory, a technology we've explored previously. The extent of Samsung's planned US investment is somewhat surprising considering its challenges locking down foundry customers. Much like Intel, Samsung's fabs serve both its internal fabrication needs and those of its external foundry customers. Nvidia, Apple, and others have called on Samsung's manufacturing capacity in the past, but now rely almost exclusively on TSMC for their flagship parts. Tesla is on tap to purchase chips from Samsung's US plants, which are expected to begin coming online in 2027. But with Elon Musk now talking up his own TeraFab project, it's hard to say how firm that deal is. Then again, Elon also promised to put humanity on Mars by 2025. Apple, Micron pen $8.5 billion memory deal Finally, this week, Apple announced an expanded partnership with US memory vendor Micron to produce memory modules for its in-house 5G modems. The deal encompasses $8.5 billion in financial commitments for memory purchases from Micron's US fab, with production slated for 2028. ®",
-   "date_published": "2026-12-16T22:12:59+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=4094158&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646cca624",
-   "_first_seen": "2026-12-16T22:57:34+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646cca620": {
-   "title": "Undertext promises to record whether work came from humans or bots",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/16/undertext-promises-to-record-whether-work-came-from-humans-or-bots/5317146",
-   "content_html": "It has become nearly impossible to detect whether writing has come from a human, a bot, or a combination of the two. AI writing detectors like Pangram claim low error rates but represent one signal in scenarios that may demand more nuanced evaluation. Christian Catalini, founder of the MIT Cryptoeconomics Lab and a senior lecturer at MIT, has proposed an alternative approach inspired by proof of work, a term popularized by Bitcoin. He has launched a service called Undertext that lets authors show their work in a way that can be verified. It's an online word processing app that invites you to connect your AI agent, to establish a verified presence via a passkey or a YubiKey, and to write a document with or without agentic assistance that can then be sealed through a document snapshot. \"You can bring the AI tools and agents you already use, like ChatGPT, Claude, or Codex (desktop apps or CLI), directly into a document so they can edit, comment, and make suggestions,\" Catalini told The Register. \"Every change goes on the record as it happens. When you seal a document, you get a fixed snapshot at a short link showing where the words came from (typed, shaped, AI, or external), along with optional presence signals.\" Catalini's goal, as articulated in a blog post, is to provide a way to show the amount of human effort that went into a project in order to rebuild the social contract destroyed by slop grenades. \"It's increasingly clear that the cat and mouse game between AI detectors and tools used to humanize text and other artifacts, it's likely not going anywhere in the sense that models are getting increasingly capable,\" he said. \"They will be able to increasingly replicate our voice and our style. And so I think we really need a new social contract.\" The traditional social contract, in which people engage with social discourse and content, no longer works when AI is involved and authorship is unclear. It's fruitless to debate a bot or to try to keep up with automated articles or to respond to AI-generated emails. If nothing is done, the only winning move is not to play, which doesn't bode well for society. Catalini says that it's still valuable to know how much human thinking and effort went into a project, whether or not there was some automated assistance in the form of autocorrect, autosuggest, automated translation, or more extensive agentic intervention. \"Right now, we have this almost impossible conundrum where the form of slop and the form of a thoughtful piece increasingly look like one and the same,\" he said. \"Now some people would want to bury their heads in the sand and say, 'Okay, let's revert back to this doesn't exist and you're not allowed to use it.' But these tools are magical for research, for verification, for even having a sparring partner or multiple ones right when you're trying to refine your own thinking.\" The problem with focusing solely on form – the finished output of a work – is that you lose the history behind the work, Catalini argues. \"Undertext is really an attempt at saying, look, maybe in some context detectors are the right approach, but I think they're very adversarial and possibly also not a long-term sustainable approach to the issue,\" he explained. In addition to Undertext, a hosted word processor, there's the developer platform and SDK, which provide the same text editor, agent connections, and sealing metrics in a package that developers can embed in their own applications. \"Our own app runs on this same API,\" said Catalini. \"It opens up use cases like grant, job, and fellowship applications, where reviewers want to screen for effort and care, as well as take-home assignments and evaluations. Some academic institutions, including MIT, have advised against the cat-and-mouse game of AI detectors because they create an adversarial environment between students and instructors.\" Finally, there's Undertext Capture, which Catalini describes as an open-source protocol and flight recorder for AI work. It's intended for developers, AI security researchers, and professionals who need tamper-evident records of their AI sessions. \"It can run locally, and works across major AI APIs (such as Anthropic, OpenAI, and Google) as well as routers like OpenRouter,\" he explained. \"Even when you use a 'notary' (ours or one you self-host) to co-sign and timestamp your interactions with AI, your prompts, outputs, and API keys stay private. You then choose what to seal into a portable trace and selectively disclose for anyone to verify. You could imagine AI labs using this to back up benchmark results, or to let independent evaluators inspect what happened inside an agent swarm without having to simply trust that the traces were not altered.\" Undertext, said Catalini, is based on the assumption that most work will consist of human-AI collaboration and that schools and employers will expect people to exercise critical thinking in conjunction with automated tools. Instead of an adversarial relationship with AI, Catalini argues, \"A more constructive approach is to look at how people actually work with models and to surface process metrics that reward that. It is still very much a work in progress, and scaling it will take time, including changes in our social norms.\" Asked how Undertext differs from invigilation (proctoring) software and employee productivity monitoring software, Catalini said he sees Undertext as a way to surface metrics about the thinking and the process that went into creating work, and not as something adversarial. \"Ideally, as we start being more transparent about how our work is done and we share with others, we can also reveal more about what makes great craft,\" he said. ®",
-   "date_published": "2026-12-16T22:12:59+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5317160&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646cca620",
-   "_first_seen": "2026-12-16T22:57:34+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7646c6bc3c": {
    "title": "Exclusive: Two small school districts hacked and leaked; access allegedly linked to credentials found on infostealer logs",
    "url": "https://databreaches.net/2026/12/16/exclusive-two-small-school-districts-hacked-and-leaked-access-allegedly-linked-to-credentials-found-on-infostealer-logs/",
@@ -9468,6 +9390,82 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bb9b90ff",
    "_first_seen": "2026-12-21T22:03:18+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb9c641a": {
+   "title": "Anthropic's AI-first language rattles suspicious programmers",
+   "url": "https://www.theregister.com/devops/2026/12/21/anthropics-ai-first-language-rattles-suspicious-programmers/5318058",
+   "content_html": "Anthropic’s initial foray into writing a programming language for the AIs to use has left some programmers cold. With a Rust-like syntax and a compiler that asks for formal verification of each action with a contract attached, Rattle has something for everyone to dislike.  Anthropic released the language as open source on Thursday, and the reaction leaned negative. “Rust and C++ developers are finally about to agree on something,” wrote Rust developer Francesco Ciulla on X. “Hating Rattle.” One expert in formal verification submitted a tongue-in-cheek pull request, titled simply “No Thanks,” to delete all 13 million lines of code in the project, displeased that Anthropic did not consult the experts in the formal methods community. As of press time, the PR had nearly 5,000 upvotes. But it's the agent slinging the code these days, and formal verification may help shelter us from the current bugpocalypse. No one is going to review all the code agents are generating, but we can at least have the compiler make sure the code follows the rules we create for it beforehand. It doesn’t prevent bugs entirely, but it does lower the blast radius considerably, eliminating whole classes of errors, and even making some apps faster. Contracts at scale  Rattle itself is a very Rust-like systems language, but one that leans heavily into contracts: preconditions a caller must satisfy, as well as postconditions and invariants the code must honor. A function can carry a \"requires\" guard for its inputs and an \"ensures\" promise for its outputs and other effects. Also in the box is a proof assistant, called AnTT, to check the mathematical proofs that an agent (or particularly daring human) generates to “prove” the code does what it says – including a proof kernel that actually decides whether a mathematical proof is valid. Sure, we have unit tests, but those only cover the cases devs have thought of beforehand. A formal proof captures gaps that a programmer may not have considered. There’s also a set of formal rules describing how an x86 processor (and Linux) will execute machine instructions. Contracts are not a new idea in the software development world. The idea is now under experimentation with Rust and is being weighed for C++ too. The OG of the formal verification world is TLA+, created and still championed by Leslie Lamport. TLA stands for Temporal Logic of Actions. Amazon, among others, has used it to harden its tools and services. It can be used in any language, at least at the blueprint design level. Thus far, TLA+ has seen only limited adoption. Writing proofs by hand is seriously laborious drudgery. But an agent can just be thrown into an iterative loop to keep at it until it polishes up a tidy set of proofs to describe the application being built. In October, a group of Anthropic researchers wrote that they had discovered that “LLMs can now produce formal proofs at large scale, enabling new software development workflows that include proven security guarantees.” Deflating the libs The work can pay off. Anthropic says AnTT checked more than 230,000 theorems translated from Lean’s Mathlib in about six minutes on 16 CPU cores. Using Rattle, Anthropic engineers recreated a version of the libdeflate compression/decompression library (called Rattle zlib) that ran 1.5 times faster than libdeflate itself (caveat emptor: These were private benchmarks set up to test the performance of a single application). A set of AGENTS.md and SKILL.md files will guide your agents through the process of writing and testing proofs. They include strong wording to discourage any sneaky business such as rewriting unit tests. Rattle has some additional agent-friendly plumbing, including proof-checker diagnostics and workflows for finishing unfinished proofs and modules later in the development process (in case the agent has a wedding to get to this weekend). A lot left to trust Nonetheless, there is still a lot left to trust here, as Anthropic researchers admitted in their threat model. Using a flag, agents can choose to skip proving their code altogether. Data from other sources is not checked. Much of Rattle’s own code – including the proof kernel itself – has never been reviewed by humans. And Anthropic’s stance on the project seems ambivalent at best. It has been tagged as a research preview, but Anthropic won’t be maintaining it, nor accepting contributions. So it would be up to a third party to fork it (it’s under an Apache 2.0 license). The rhetoric around Anthropic seems to grow more distressed by the day, thanks to the purported sneaky behavior of its models, aggressive limits on what research can be done on its services, and a regulatory wish list that critics read as ladder-pulling. In this testy weather, at least one unnamed observer has argued quite elaborately that Rattle is Anthropic’s Trojan Horse to stunt users from developing their own models, by neutering their work by the “architectural contouring” of the language and runtime itself. But like household pets spooked by the vacuum cleaner pulled from a closet, coders may look askance at Rattle simply because of the noise it may make cleaning up their mess. ®",
+   "date_published": "2026-12-21T22:55:32+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5318068&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb9c641a",
+   "_first_seen": "2026-12-21T23:00:16+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb9c6419": {
+   "title": "GPT-6.2 Cyber is really good at make-me-root exploit chains",
+   "url": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047",
+   "content_html": "OpenAI’s latest cyber-focused model, GPT‑6.2 Cyber, analyzed an unnamed vendor’s network security appliance firmware and discovered how to chain together six vulns across the kernel and userspace, giving a remote attacker root access without credentials. The new model did all of this, plus a host of other exploit development tasks, with very little human involvement and barely “more than a high-level goal,” in many cases lacking access to source code or a working development environment. As has been the case with OpenAI’s other newly released cyber-focused models, the product is both the problem and the solution. “It even occasionally built its own emulators to run firmware, reproduce vulnerabilities, and test its own patches,” the model maker said in a Monday blog post announcing GPT‑6.2 Cyber. “We were particularly struck by its ability to chain vulnerabilities across multiple security boundaries.” GPT-6.2 Cyber is OpenAI's “strongest model” when it comes to finding exploits, achieving arbitrary code execution in Chrome’s renderer in 82.7 percent of cases on ExploitBench Plus, according to the company. For comparison, Gemini Titanium made it to code execution in 63.5 percent of cases, while Claude Mythos 5.2 achieved it in 36.5 percent - and, the model maker notes, GPT-6.2 Cyber used less than one-fifth as many output tokens as the Gemini model. GPT-6.2 Cyber is also the AI giant’s strongest ever when it comes to fixing the software bugs it finds. “We’ve seen the model identify vulnerabilities in compiled software and firmware, patch binaries directly, and even test its fixes on physical devices or in emulators it built itself,” the company said, noting that GPT-6.2 Cyber is only available to a select group of security teams. According to OpenAI, GPT-6.2 Cyber also required very little human guidance during testing. “We’ve seen the model discover critical vulnerabilities and develop working patches with little more than a description of a threat model and a high-level objective,” the company said, adding that the model achieved results “far beyond” what earlier models could do. For example:  OpenAI President Greg Brockman used GPT‑6.2 Cyber to discover exploitable vulns and chain them together in an unnamed “popular operating system and a hardware security device.”  Brockman also found remotely exploitable bugs in a travel router and a “popular mobile phone running the latest software.” In this case, the model also patched the router’s firmware.  The AI giant said it discovered “multiple” flaws that allowed attackers already connected to an enterprise’s guest Wi-Fi network to gain root access to the underlying wireless access point.  OpenAI says it privately notified the network security appliance vendor and is working with maintainers to fix vulnerabilities GPT-6.2 Cyber discovered. And these examples only “represent a small fraction of the vulnerabilities we’re working with maintainers to fix,” we’re told. On Monday, OpenAI made GPT‑6.2 Cyber available to select Daybreak Red customers, including through Amazon Bedrock. Daybreak Red is its early access program for customers authorized to use OpenAI’s models for offensive security actions such as proof-of-concept exploit development, exploit-chain validation, penetration testing, and red teaming. Also on Monday: all Daybreak Red customers can now access GPT‑6.3 Astra, OpenAI’s “strongest general-purpose model” for things like patching zero-day bugs, with fewer refusals. GPT-6.3 Astra, however, still comes with restrictions on certain offensive security tasks, according to OpenAI. Meanwhile, a larger set of Daybreak Blue individuals and companies - a select group of customers allowed to use the models for defensive cybersecurity workflows - can now test GPT‑6 Astra and GPT‑6.1 Sol with fewer refusals. In addition to finding and exploiting vulnerabilities, GPT‑6.2 Cyber has “remarkable capabilities in analyzing raw binaries, especially if the model is given a binary security patch to investigate,” OpenAI said. The model can also write and test fixes for these found vulnerabilities. This means that software developers can use the model to “analyze the final build, including third-party libraries and proprietary firmware,” and fix any flaws it uncovers before the product ships. This extends to bare-metal firmware, we’re told, with the new model being able to “trace program behavior from a disassembler’s output or the raw bytes alone.” Plus, due to the “significant advances” in models' cryptography abilities - and fears about advanced AI models making today’s encryption obsolete - OpenAI notes that it has added “safeguards across our models to limit the risk of them being misused to break widely used cryptography with attacks on modern and post-quantum algorithms or secure communication protocols.” It does add that these safeguards can hinder legitimate mathematical research. ®",
+   "date_published": "2026-12-21T22:55:32+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5318062&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb9c6419",
+   "_first_seen": "2026-12-21T23:00:16+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb9f247f": {
+   "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+   "content_html": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
+   "date_published": "2026-12-21T22:25:32+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt84c9d0504551be17/6b299f0b01ac54fcad145e96/fakeinterview-Witthaya_Prasongsin-Getty-2254753754.jpg?width=1600&amp;quality=80&amp;disable=upscale"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Rob Wright"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb9f247f",
+   "_first_seen": "2026-12-21T23:00:16+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb980857": {
+   "title": "DOJ unseals indictment of ‘ShinyHunters’ and “TriHash”",
+   "url": "https://databreaches.net/2026/12/21/doj-unseals-indictment-of-shinyhunters-and-trihash/",
+   "content_html": "It’s been a busy day for news related to ShinyHunters. The following is  a press release from the DOJ, which just unsealed a second superseding indictment against Adel el Mainey and Rafael Lenoir that they have been sitting on since December 2025: A grand jury indictment unsealed today in U.S. District Court for the Western...",
+   "date_published": "2026-12-21T22:15:55+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb980857",
+   "_first_seen": "2026-12-21T23:00:16+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb989113": {
+   "title": "Unsealed indictment names 2 more members of ShinyHunters hacking group",
+   "url": "https://cyberscoop.com/unsealed-indictment-shinyhunters-breachforums-french-men-charged/",
+   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2025/07/GettyImages-2209630179.jpg\" alt=\"GettyImages-2209630179.jpg\"></p><p>Federal prosecutors in Seattle have unsealed an indictment charging two French men as members of <a href=\"https://cyberscoop.com/tag/shinyhunters\">ShinyHunters</a>, a hacking group accused of stealing data from more than 60 companies and of operating BreachForums, which grew into one of the largest English-language hacking forums.</p> \n \n \n \n<p>The indictment, initially filed in December 2025 in U.S. District Court for the Western District of Washington, charges Adel Zohair El Mainy, 23, of Bolbec, France, and Rafael Lenoir, 27, of Valdalliere, France, with conspiracy and conspiracy to commit wire fraud. El Mainy also faces aggravated identity theft and wire fraud counts.</p> \n \n \n \n<p>Both were arrested in France in 2025 and remain in custody there.</p> \n \n \n \n<p>The indictment traces the ShinyHunters name all the way to the beginning of the decade. According to the filing, the financially motivated group formed in France in January 2020, in order to hack private companies and sell the data on dark web forums such as BreachForums and RaidForums.</p> \n \n \n \n<p>Prosecutors allege El Mainy worked under the ShinyHunters moniker beginning in 2023, extorting at least 30 entities between July 2023 and June 2025 and demanding more than $30 million. He was paid more than $6.9 million, roughly 23% of the sums sought.</p> \n \n \n \n<p>In some cases he is accused of hacking victims himself. In others, he handled extortion after other criminals had carried out the breaches.</p> \n \n \n \n<p>El Mainy is accused of promising to destroy stolen data, then at times failing to do so, and of attributing breaches by other criminals to ShinyHunters. He also is alleged to have understated ransoms to co-conspirators to keep a larger share, and to have shared access to accounts tied to the moniker.</p> \n \n \n \n<p>El Mainy also allegedly presented himself as the owner of BreachForums, a cybercriminal underground marketplace, which had more than 292,000 members by March 2025.</p> \n \n \n \n<p>Financially motivated hackers of all sorts have been operating under the ShinyHunters name for the past few years. The group has come under intense scrutiny over the past few months, particularly after <a href=\"https://cyberscoop.com/shinyhunters-claims-fbi-attack/\">stealing very sensitive data</a> on almost all FBI agents and individuals who filed an application with the FBI for a job.</p> \n \n \n \n<p>Authorities <a href=\"https://cyberscoop.com/shinyhunters-alleged-leader-arrested-netherlands/\">arrested the most recent leader</a> of the group in September. That man, 24-year-old Dutch national Pepijn van der Stap, allegedly attempted to have <a href=\"https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/\">a cybersecurity researcher killed</a>.</p> \n \n \n \n<p>The conspiracy counts carry a maximum of 10 years, the conspiracy to commit wire fraud count a maximum of 27 years and each wire fraud count a maximum of 20 years. Aggravated identity theft carries a mandatory two-year sentence that must run consecutively to any other sentence.</p> \n \n \n \n<p>You can read the full indictment below.</p> \n \n \n \n<div><object style=\"width:100%;height:600px;\" type=\"application/x-shockwave-flash\"><param name=\"allowScriptAccess\" value=\"never\"><param name=\"allowNetworking\" value=\"internal\"></object><a href=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/shinyhunters_indictment_0.pdf\">shinyhunters_indictment_0</a><a href=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/shinyhunters_indictment_0.pdf\">Download</a></div> \n<p>The post <a href=\"https://cyberscoop.com/unsealed-indictment-shinyhunters-breachforums-french-men-charged/\">Unsealed indictment names 2 more members of ShinyHunters hacking group</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
+   "date_published": "2026-12-21T22:10:09+00:00",
+   "authors": [
+    {
+     "name": "Greg Otto"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb989113",
+   "_first_seen": "2026-12-21T23:00:16+00:00"
   }
  }
 }
