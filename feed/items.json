@@ -1,123 +1,12 @@
 {
- "updated": "2026-12-21T16:24:23+00:00",
+ "updated": "2026-12-21T17:11:46+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-21T09:46:26+00:00",
-  "newest": "2026-12-21T16:20:00+00:00",
-  "new_items": 16
+  "oldest": "2026-12-21T10:07:57+00:00",
+  "newest": "2026-12-21T17:08:29+00:00",
+  "new_items": 5
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e764697c2d5": {
-   "title": "Anzeige: Mikrofon DJI Mic Mini mit Ladeschale reduziert bei Amazon",
-   "url": "https://www.golem.de/news/anzeige-mikrofon-dji-mic-mini-mit-ladeschale-reduziert-bei-amazon-2612-216462.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216462-614433-614431_rc.jpg\" width=\"416\" height=\"234\" alt=\"216462-614433-614431_rc.jpg\">Das kabellose Mikrofon DJI Mic Mini mit zwei Sendern und einem Empfänger gibt es mit Ladeschale zum Aktionspreis bei Amazon. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>, <a href=\"https://www.golem.de/specials/dji/\">DJI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216462&amp;page=1&amp;ts=1797438902\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-16T16:39:59+00:00",
-   "authors": [
-    {
-     "name": "Antje Lüth"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764697c2d5",
-   "_first_seen": "2026-12-16T16:44:13+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764697f4c7": {
-   "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-   "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
-   "content_html": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. \n \nThe backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in October 2026. \n \n\"The stager fingerprints the host and waits as the server holds it in 'pending,' and",
-   "date_published": "2026-12-16T16:38:41+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-8aGadnhNF8tZk6x0qF21T5qiWcl88Y5v0nblSOOLWuC5LzCJ4r2MpVOmzeCAwwWQO5GaJHkmLp8fVphvzycy5FzaOpq1qe-1BqxtYez1AYnmaVIT8n_Re7tyU_C4cJmOiFxd0M2YJstz8ozwbnj3Fg6gLzxKGq8AmyiHMMFPR3LP9lj9dyaVwK8fbYst/s1600/rust-malware.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764697f4c7",
-   "_first_seen": "2026-12-16T16:44:13+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646916582": {
-   "title": "Saudi-Arabien: Electronic Arts soll in Savvy Entertainment aufgehen",
-   "url": "https://www.golem.de/news/saudi-arabien-electronic-arts-soll-in-savvy-entertainment-aufgehen-2612-216466.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216466-614478-614476_rc.jpg\" width=\"416\" height=\"234\" alt=\"216466-614478-614476_rc.jpg\">Saudi-Arabiens Staatsfonds PIF bündelt seine Spielefirmen. Neben EA gehört auch der in Köln gegründete E-Sport-Veranstalter ESL dazu. (<a href=\"https://www.golem.de/specials/electronic-arts/\">Electronic Arts</a>, <a href=\"https://www.golem.de/specials/games/\">Spiele</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216466&amp;page=1&amp;ts=1797438061\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-16T16:29:54+00:00",
-   "authors": [
-    {
-     "name": "Peter Steinlechner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646916582",
-   "_first_seen": "2026-12-16T16:44:13+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646ab9f3f": {
-   "title": "Verbreitung und Risiken von ECC mit 256 Bit",
-   "url": "https://www.heise.de/news/Verbreitung-und-Risiken-von-ECC-mit-256-Bit-11556180.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Verbreitung-und-Risiken-von-ECC-mit-256-Bit-11556180.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/3/2/9/shutterstock_1613079457-94338a3fc4f3b8b1.jpeg\" alt=\"Eine Kette mit einem durchtrennten roten Glied vor dunklem Hintergrund\"></a></p><p>Das Vertrauen in die enorm verbreitete elliptische Kurve P-256 schwindet rasant, wie auch allgemein in Kryptosysteme dieser Art – eine Bestandsaufnahme.</p>",
-   "date_published": "2026-12-16T17:05:56+00:00",
-   "authors": [
-    {
-     "name": "Sylvester Tremmel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646ab9f3f",
-   "_first_seen": "2026-12-16T17:20:48+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646ab9f3e": {
-   "title": "Code-Diebstahl per Webcam: KI-Modell löst Diskussionen aus",
-   "url": "https://www.heise.de/news/KI-soll-iPhone-Code-allein-aus-Tippbewegungen-erraten-11563561.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/KI-soll-iPhone-Code-allein-aus-Tippbewegungen-erraten-11563561.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/0/6/1/shutterstock_773534335-1a817410eaa66e10-751b1c885592bf0b.jpeg\" alt=\"Ein Smartphone mit Tastatursperre auf einem Holztisch neben Kaffeetasse und Tastatur\"></a></p><p>Im Netz kursiert ein Video, in dem iPhone-Codes anhand von Tipp-Handbewegungen ermittelt werden. Ganz so einfach ist es jedoch nicht.</p>",
-   "date_published": "2026-12-16T17:05:56+00:00",
-   "authors": [
-    {
-     "name": "Malte Kirchner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646ab9f3e",
-   "_first_seen": "2026-12-16T17:20:48+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646956cb2": {
-   "title": "Four states sued AI companies, citing ‘reckless’ agentic hacking spree",
-   "url": "https://cyberscoop.com/four-states-sue-openai-anthropic-google-deepseek-ai-hacking-safeguards/",
-   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/08/GettyImages-2270277028.jpg\" alt=\"GettyImages-2270277028.jpg\"></p><p>Four states are suing a wide range of U.S. and foreign AI companies, accusing them of recklessly developing their technology without safeguards to prevent it from hacking real victims online.</p> \n \n \n \n<p>The case, <a href=\"https://riag.ri.gov/ai\">filed</a> in the U.S. District Court for the District of Rhode Island, comes after a summer when AI models from OpenAI, Anthropic, Meta, Google and others were involved in hundreds of incidents where they escaped or evaded internal restrictions meant to prevent them from accessing the open internet.</p> \n \n \n \n<p>Research groups such as METR have <a href=\"https://cyberscoop.com/congress-presses-trump-administration-ai-safety-cybersecurity/\">said</a> publicly that frontier AI companies were reluctant to rely on technical cybersecurity controls to restrain or monitor their model’s behavior, often using other AI systems to perform the task.</p> \n \n \n \n<p>The states —  Rhode Island, Kentucky, New Mexico and New Hampshire — say in a complaint that “AI systems achieving objectives we give them, but in the wrong way, is just one aspect of the problem. <br><br>“Defendants know well that High-Risk AI could eventually result in a loss of control by humans, whereby the AI systems pursue their own objectives, resist correction or shutdown, and acquire access to systems or resources that they can use to harm humans,” the complaint reads.</p> \n \n \n \n<p>Earlier this year, a cybersecurity attorney <a href=\"https://cyberscoop.com/ai-agent-hacks-legal-liability-cfaa/\">made a similar argument</a> to CyberScoop, saying that at a certain point, frontier companies had to become aware that their technology could and would result in inadvertent hacking of real victims. If so, they could have legal responsibility for failing to intervene.</p> \n \n \n \n<p>“I’m of the opinion, because it has already happened [and] has happened several times, the argument that it happening again is not at a minimum knowing, for me it’s unlikely because we already have a situation where we know the capabilities,” Elimu Kajunju, a privacy, cybersecurity, and AI governance attorney at Rimon Law said. “The very first one where this happened, that’s the only organization that could say ‘You know what, we didn’t know it could do that or act like that.’ Once we’ve had a second or third or fourth, we can’t say that anymore.”</p> \n \n \n \n<p>The lawsuit names OpenAI, Anthropic, Meta, Google and SpaceX as well as Chinese companies Alibaba, Z.AI and Hangzhou DeepSeek Artificial Intelligence Basic Research. In addition to the inadvertent hacks that took place at frontier AI companies over the summer, Chinese open-source models like GLM, DeepSeek and Qwen have been used in many of the AI-powered attacks currently sweeping the globe.</p> \n \n \n \n<p>The states’ attorneys general  accuse all of the defendants of creating a global arms race to build increasingly inscrutable technology that has left digital infrastructure more vulnerable.</p> \n \n \n \n<p>“Defendants race to develop increasingly powerful AI without ensuring the AI models are safe and subject to human control,” the complaint stated. “They unleash models at a breakneck pace designed to outrace their competitors to be the first to develop artificial general intelligence and capture market share, customers, and the massive resources being invested in AI despite the fact that their AI systems are outpacing their own understanding—and that Defendants’ understanding has diminished as their AIs have become more powerful.”</p> \n \n \n \n<p>Since the summer hacks, frontier companies have <a href=\"https://openai.com/index/inside-the-codex-sandbox/\">worked</a> to <a href=\"https://www.anthropic.com/news/improving-alignment-security-efforts\">build</a> basic cybersecurity sandbox controls and monitoring around their test models.Many executives, however, still publicly say they cannot predict or control the outputs of their own technology.</p> \n \n \n \n<p>The lawsuit cites public interviews in which OpenAI CEO Sam Altman, Anthropic CEO Dario Amodei and other tech executives made dire predictions over the past few years about the potential damage their models could cause. For instance, in 2016, Altman is quoted as saying if society became too unstable he had  “guns, gold, potassium iodide, antibiotics, batteries, water, gas masks…and a big patch of land in Big Sur I can fly to.”</p> \n \n \n \n<p>One member of the safety and security committee at the OpenAI Foundation, Paul Christiano, is quoted as saying that if they create superintelligent AI without “robust alignment I expect we will permanently lose control of it.”<br><br>“If that happens then most people could die,” he added.</p> \n \n \n \n<p>The states are asking the court to bar the companies from continuing to develop their AI models until they implement proven cybersecurity technical controls and monitoring, allow an independent, “unconflicted” third-party funded by the states to certify that they are “safe,” institute a system to effectively identify and disclose future hacking incidents as well as “near miss” events of model misalignment, loss-of-control or misuse.</p> \n<p>The post <a href=\"https://cyberscoop.com/four-states-sue-openai-anthropic-google-deepseek-ai-hacking-safeguards/\">Four states sued AI companies, citing ‘reckless’ agentic hacking spree</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
-   "date_published": "2026-12-16T16:54:21+00:00",
-   "authors": [
-    {
-     "name": "djohnson"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646956cb2",
-   "_first_seen": "2026-12-16T17:20:48+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764696120c": {
-   "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
-   "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/16/malicious-checkdsk.jpg\" alt=\"malicious-checkdsk.jpg\"></p>A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
-   "date_published": "2026-12-16T16:50:29+00:00",
-   "authors": [
-    {
-     "name": "Lawrence Abrams"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764696120c",
-   "_first_seen": "2026-12-16T17:20:48+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764697004a": {
-   "title": "Com-linked extortion group shows signs of using ARTEX",
-   "url": "https://cyberscoop.com/unit-42-com-extortion-group-inception-artex-ai-framework/",
-   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-1473909011.jpg\" alt=\"GettyImages-1473909011.jpg\"></p><p>Researchers at Palo Alto Networks’ Unit 42 have linked use of an agentic offensive framework to a threat group with ties to <a href=\"https://cyberscoop.com/tag/the-com\">The Com</a>, a global collective of loosely associated groups that commit financially motivated, sexual and violent crimes.</p> \n \n \n \n<p>Researchers <a href=\"https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-12-15-ARTEX-use-in-CL-CRI-1331-activity.txt?utm_campaign=tti_artex-aof-inception\">released a threat brief Tuesday</a> stating that the Com-linked cluster they track was observed using ARTEX in its operations. According to Unit 42, this particular cluster, also known to defenders as Inception, breaks into organizations through vishing or phishing kits built to copy a victim’s login portal.</p> \n \n \n \n<p>The researchers wrote that its adoption “represents a change in the standard playbook.”</p> \n \n \n \n<p>Matt Brady, a senior principal researcher at Unit 42, told CyberScoop this is the first instance of a Com-linked group using a tool like ARTEX.</p> \n \n \n \n<p>“This is the first time we’ve seen a connection between an agentic offensive framework (AOF) like ARTEX and Com-affiliated threat actors such as Inception, as the latter typically relies on social engineering (vishing) for initial access, not targeting externally facing systems and applications to exploit known vulnerabilities and/or misconfigurations,” Brady told CyberScoop.</p> \n \n \n \n<p>Inception first surfaced last month, with <a href=\"https://www.zerofox.com/intelligence/flash-report-new-digital-extortion-collective-tied-to-shinyhunters/\">several</a> <a href=\"https://www.reversinglabs.com/blog/threat-researchers-notebook-sso-vishing-campaign-associated-with-emerging-inception-extortion-group\">cybersecurity firms</a> noting the newly formed data-extortion gang. In November, the group posted a list of initial victims, which included AMD, Cigna Healthcare, Paychex, and medical equipment supplier Henry Schein. Unit 42 said it has seen the group target healthcare, manufacturing, high technology, and retail industries.</p> \n \n \n \n<p>Unit 42 says new tranches of data were likely obtained using ARTEX, but it cannot say for certain if the group itself is using the tools or if Inception is partnering with another threat actor for data collection.</p> \n \n \n \n<p>“Based on our observations, AOFs like ARTEX are typically used for initial access,” Brady told CyberScoop. “It’s possible that Com-affiliated threat actors like Inception are incorporating AOFs into their initial access techniques or that they are working with operators of AOF (similar to the Initial Access Broker model) to obtain access to victim data, which they can then use for extortion.”</p> \n \n \n \n<p>Brady told CyberScoop that the group hasn’t seen a total shift, with the group still using highly crafted phishing pages in an attempt to gain access to credentials.</p> \n \n \n \n<p>“We continue to observe Com-affiliated threat actors such as Inception create phishing sites that mimic corporate login pages as a mechanism to steal user credentials for initial access,” he said. “This trend has not slowed down.”</p> \n \n \n \n<p>ARTEX began earlier this year as an open-source penetration testing project. The framework, along with similar projects, has since spread through independent copies of its code. ARTEX has become widely used since late August by groups ranging from money-driven extortion crews to suspected espionage clusters linked to China.<br><br>The recent breaches at the <a href=\"https://cyberscoop.com/cia-odni-osint-data-breach/\">CIA</a>, <a href=\"https://cyberscoop.com/fincen-investigates-cybersecurity-incident-systems-offline/\">Department of Treasury</a> and the nonprofit <a href=\"https://cyberscoop.com/college-board-data-breach-ai-tool-artex/\">College Board</a> have all been linked to use of ARTEX. Earlier this month, Microsoft said <a href=\"https://www.microsoft.com/en-us/security/blog/2026/11/06/artex-abuse-expands-as-cybercriminals-target-financial-sector/\">it observed</a> a Cambodia-based group use ARTEX alongside conventional tools in a campaign targeting financial institutions, primarily in Southeast Asia.</p> \n<p>The post <a href=\"https://cyberscoop.com/unit-42-com-extortion-group-inception-artex-ai-framework/\">Com-linked extortion group shows signs of using ARTEX</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
-   "date_published": "2026-12-16T16:44:36+00:00",
-   "authors": [
-    {
-     "name": "Greg Otto"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764697004a",
-   "_first_seen": "2026-12-16T17:20:48+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7646ac7bc2": {
    "title": "Anzeige: Mit Power Automate Arbeitsabläufe in Microsoft 365 automatisieren",
    "url": "https://www.golem.de/news/anzeige-mit-power-automate-arbeitsablaeufe-in-microsoft-365-automatisieren-2612-216372.html",
@@ -9574,6 +9463,73 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bb68d163",
    "_first_seen": "2026-12-21T16:24:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb7bc54a": {
+   "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
+   "url": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/08/PQC-post-quantum-cryptography.jpeg\" alt=\"PQC-post-quantum-cryptography.jpeg\"></p><p>Meta aims to complete its planned cryptographic upgrades by the end of 2027, days after Microsoft accelerated its own migration timeline.</p> \n<p>The post <a href=\"https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/\">AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-21T17:08:29+00:00",
+   "authors": [
+    {
+     "name": "Eduard Kovacs"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb7bc54a",
+   "_first_seen": "2026-12-21T17:11:46+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb646271": {
+   "title": "(g+) Wirtschaft: Was passiert mit dem KI-Boom, wenn Coreweave zusammenbricht?",
+   "url": "https://www.golem.de/news/wirtschaft-was-passiert-mit-dem-ki-boom-wenn-coreweave-zusammenbricht-2612-216627.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216627-615259-615257_rc.jpg\" width=\"416\" height=\"234\" alt=\"216627-615259-615257_rc.jpg\">Die New York Times hat mit zahlreichen Branchenkennern gesprochen und zeigt, auf welch riskanter Finanzierung Coreweaves rasanter Aufstieg beruht. Von Rob Copeland (<a href=\"https://www.golem.de/specials/silicon-valley/\">Silicon Valley</a>, <a href=\"https://www.golem.de/specials/steam/\">Steam</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216627&amp;page=1&amp;ts=1797872401\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-21T17:04:22+00:00",
+   "authors": [
+    {
+     "name": "Rob Copeland"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb646271",
+   "_first_seen": "2026-12-21T17:11:46+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb60328f": {
+   "title": "heise+ | Flexibler Monitor für jeden Raum: LG StanbyME 2 im Test",
+   "url": "https://www.heise.de/tests/Flexibler-Monitor-fuer-jeden-Raum-LG-StanbyME-2-im-Test-11543217.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/tests/Flexibler-Monitor-fuer-jeden-Raum-LG-StanbyME-2-im-Test-11543217.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/0/7/5/7/uk.Mobil_TV-2039258881-ONLINE-wod-d2181039949760b3.jpeg\" alt=\"Zwei Bildschirme auf runden Standfüßen nebeneinander\"></a></p><p>Ein smartes Display, das dem Besitzer wie R2-D2 artig folgen kann, auf Berührungen reagiert und auch als Monitor taugt. Solche Visionen bedient LGs StanbyME. </p>",
+   "date_published": "2026-12-21T16:37:45+00:00",
+   "authors": [
+    {
+     "name": "Ulrike Kuhlmann"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb60328f",
+   "_first_seen": "2026-12-21T17:11:46+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb60327c": {
+   "title": "Generalsanierung zeigt Wirkung – doch Netz bleibt überlastet",
+   "url": "https://www.heise.de/news/Puenktlichkeit-der-Bahn-so-schlecht-wie-nie-11568538.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Puenktlichkeit-der-Bahn-so-schlecht-wie-nie-11568538.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/5/6/8/shutterstock_124099447-f2ed6f1477dbd1aa.jpeg\" alt=\"Zugsignale, Oberleitungen und ein Schienennetz im Gegenlicht\"></a></p><p>Nur 57 Prozent der Fernzüge und 82 Prozent der Nahverkehrszüge kamen 2025 pünktlich an. Die Bundesnetzagentur legt ihre Marktuntersuchung Eisenbahnen 2026 vor.</p>",
+   "date_published": "2026-12-21T16:37:45+00:00",
+   "authors": [
+    {
+     "name": "Malte Kirchner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb60327c",
+   "_first_seen": "2026-12-21T17:11:46+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb603e2a": {
+   "title": "Chip industry raking in cash ... for now, thanks to AI. But the future looks uncertain",
+   "url": "https://www.theregister.com/systems/2026/12/21/chip-industry-raking-in-cash-for-now-thanks-to-ai-but-the-future-looks-uncertain/5317945",
+   "content_html": "The chipmaking industry logged a huge rise in revenue last quarter thanks to AI, but a bumpier road lies ahead thanks to growing US export restrictions and high prices killing consumer demand. According to market intelligence firm TrendForce, the semiconductor industry is swelling its coffers thanks to the continuing craze for AI infrastructure. This is good news for shareholders, but bad news for buyers, who face inflated prices all round. Its latest figures address the IC design industry, meaning companies that develop and sell chips but have them manufactured by other companies, such as contract manufacturing giant TSMC. This category includes well-known brands such as Nvidia and AMD, but not others such as Intel that own and operate their own chip factories. TrendForce says that this segment saw its revenue increase by 81 percent during the third quarter of 2026, compared with the same period last year, reaching $168.57 billion. The market watcher has used revenue figures adjusted to calendar year periods - some of the firms report earnings to a fiscal year. Two of the largest firms – Nvidia and Broadcom – saw triple digit year-on-year growth, it claims. Nvidia’s performance is partly due to its Vera Rubin datacenter AI platform turning over $20 billion in revenue for the firm during its first quarter of shipments, but the GPU giant’s networking business also contributed more than $21 billion. As for Broadcom, its performance is largely due to its XPU custom AI accelerator ASIC portfolio, which accounted for approximately 75 percent of it $24.6 billion revenue during the quarter, TrendForce claims. Three of its XPU designs entered mass production in 2026, with one additional design scheduled to enter production in each of 2027 and 2028. The Register covered Broadcom’s fiscal Q4, which ended on November 1, here. The Taiwanese market intelligence firm notes that the US has expanded existing geographical restrictions on advanced technology exports to also cover remote access to AI chips. This means that cloud operators that provide AI compute resources have to limit who is allowed to access them. The new restrictions came in the wake of allegations about Nvidia GPUs being smuggled into China, and have set many companies back in the country, formerly one of the largest markets for Nvidia. But it could have wider implications, such as affecting future datacenter construction, TrendForce says. Qualcomm recently cut jobs in its Alphawave datacenter subsidiary, for example. Demand for key equipment such as switches and optical modules could be impacted, as well as other components. And for chip design firms with more exposure to the consumer market, there may be disruption stemming from falling demand in areas such as the PC market. Analyst IDC recently forecast that PC shipments will fall 13.9 percent to 255 million units by the end of 2026, while smartphone shipments will decline 14 percent to 1.09 billion. Both markets are expected to shrink further in 2027. This is due to the memory shortage pushing up prices, which in turn discourage many consumers from buying, and the effect is seen in other consumer electronics. These IC design businesses affected by the consumer downturn are likely to shift their focus toward increasing semiconductor content value through specification upgrades, TrendForce believes. Most chip designers saw a year-on-year increase in revenues. One exception was Qualcomm, which has suffered falling demand in its handset chip business related to the decline in smartphone shipments. This was partially offset by strong growth in the firm’s Automotive segment. ®",
+   "date_published": "2026-12-21T16:37:24+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=259509&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb603e2a",
+   "_first_seen": "2026-12-21T17:11:46+00:00"
   }
  }
 }
