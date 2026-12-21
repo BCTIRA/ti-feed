@@ -1,123 +1,12 @@
 {
- "updated": "2026-12-21T12:54:47+00:00",
+ "updated": "2026-12-21T13:51:40+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-20T13:31:39+00:00",
-  "newest": "2026-12-21T12:52:20+00:00",
-  "new_items": 14
+  "oldest": "2026-12-20T19:11:35+00:00",
+  "newest": "2026-12-21T13:49:46+00:00",
+  "new_items": 17
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e76468aa37d": {
-   "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
-   "url": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
-   "content_html": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration roadmap to accelerate work on identity, digital signatures, and public/private keys.",
-   "date_published": "2026-12-16T13:43:07+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltdf57e923c66578ef/6b229390b448d9272e5771ee/Crisis-Planning-XiXinXing-Alamy.jpg?width=1600&amp;quality=80&amp;disable=upscale"
-    }
-   ],
-   "authors": [
-    {
-     "name": "Jeffrey Schwartz"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76468aa37d",
-   "_first_seen": "2026-12-16T13:46:25+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76468ae08e": {
-   "title": "Von Openoffice bis Virtualbox: Was Oracle kaufen, aber nicht kontrollieren kann",
-   "url": "https://www.golem.de/news/von-openoffice-bis-virtualbox-was-oracle-kaufen-aber-nicht-kontrollieren-kann-2612-216450.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216450-614393-614391_rc.jpg\" width=\"416\" height=\"234\" alt=\"216450-614393-614391_rc.jpg\">MySQL, Java, Openoffice und andere Projekte nahmen unter Oracle sehr unterschiedliche Wege. Nicht alle blieben beim Konzern. Von Mike Faust (<a href=\"https://www.golem.de/specials/open-source/\">Open Source</a>, <a href=\"https://www.golem.de/specials/mysql/\">MySQL</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216450&amp;page=1&amp;ts=1797427802\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-16T13:41:26+00:00",
-   "authors": [
-    {
-     "name": "Mike Faust"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76468ae08e",
-   "_first_seen": "2026-12-16T13:46:25+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764676654c": {
-   "title": "heise-Angebot: iX-Workshop: Security Assessments mit lokaler KI durchführen",
-   "url": "https://www.heise.de/news/iX-Workshop-Security-Assessments-mit-lokaler-KI-durchfuehren-11546903.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/iX-Workshop-Security-Assessments-mit-lokaler-KI-durchfuehren-11546903.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/6/1/3/Security-Assessments_ticker_1920x1080-9da3823e9c2536e9.png\" alt=\"Security Assessments mit lokaler KI: Schwachstellen finden, verifizieren und bewerten\"></a></p><p>Lokale KI für Security Assessments einsetzen, Schwachstellen technisch verifizieren, Risiken bewerten und belastbare Prüfnachweise erstellen.</p>",
-   "date_published": "2026-12-16T13:17:15+00:00",
-   "authors": [
-    {
-     "name": "Ilona Krause"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764676654c",
-   "_first_seen": "2026-12-16T13:46:25+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646766549": {
-   "title": "Klassisches Outlook bleibt bis mindestens 2035",
-   "url": "https://www.heise.de/news/Klassisches-Outlook-bleibt-bis-mindestens-2035-11563224.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Klassisches-Outlook-bleibt-bis-mindestens-2035-11563224.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/8/8/5/2025-06-06-Startmenue-Neues-Outlook-6eab508278aff605.jpeg\" alt=\"Das Startmenü von Windows 11 zeigt die Suchleiste und Apps wie Outlook und Paint.\"></a></p><p>Seit längerem drängelt Microsoft Kunden zum „neuen Outlook“, das alle Daten in die Cloud verfrachtet. Nun folgt die Kehrtwende.</p>",
-   "date_published": "2026-12-16T13:17:15+00:00",
-   "authors": [
-    {
-     "name": "Dirk Knop"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646766549",
-   "_first_seen": "2026-12-16T13:46:25+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646766546": {
-   "title": "Audi-Werk in Georgia: VW-Aufsichtsrat genehmigt 4-Milliarden-Dollar-Projekt",
-   "url": "https://www.heise.de/news/VW-Aufsichtsrat-gibt-gruenes-Licht-Audi-baut-erstes-US-Werk-in-Georgia-11563170.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/VW-Aufsichtsrat-gibt-gruenes-Licht-Audi-baut-erstes-US-Werk-in-Georgia-11563170.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/8/5/8/zwischenablage-20261216-131859_ausschnitt-6b70227a6ef0c67f.png\" alt=\"Audi in den USA\"></a></p><p>Nach Audis Aufsichtsrat stimmt auch der von Volkswagen dem Werk in Georgia zu. Vier Milliarden Dollar sollen fließen, gebaut werden sollen große SUV-Modelle.</p>",
-   "date_published": "2026-12-16T13:17:15+00:00",
-   "authors": [
-    {
-     "name": "Florian Pillau"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646766546",
-   "_first_seen": "2026-12-16T13:46:25+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764676f041": {
-   "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
-   "url": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/10/Oracle.jpeg\" alt=\"Oracle.jpeg\"></p><p>Oracle rolled out 305 new security patches, including one for Oracle24Shell, a critical Database flaw lingering for 24 years.</p> \n<p>The post <a href=\"https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/\">Oracle Patches 797 Vulnerabilities With December 2026 CSPU</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-16T13:13:33+00:00",
-   "authors": [
-    {
-     "name": "Ionut Arghire"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764676f041",
-   "_first_seen": "2026-12-16T13:46:25+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646774cd1": {
-   "title": "Webinar: How browser-based attacks bypass traditional security defenses",
-   "url": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/15/web-browser-windows-attack.jpg\" alt=\"web-browser-windows-attack.jpg\"></p>Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [...]",
-   "date_published": "2026-12-16T13:10:59+00:00",
-   "authors": [
-    {
-     "name": "BleepingComputer"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646774cd1",
-   "_first_seen": "2026-12-16T13:46:25+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76467050df": {
-   "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
-   "url": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2025/12/cyber-security-investment.jpeg\" alt=\"cyber-security-investment.jpeg\"></p><p>The data security company has raised $2.4 billion this year and plans to accelerate its expansion in AI agent security.</p> \n<p>The post <a href=\"https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/\">$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-16T13:04:29+00:00",
-   "authors": [
-    {
-     "name": "SecurityWeek News"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76467050df",
-   "_first_seen": "2026-12-16T13:46:25+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e76468c3570": {
    "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
    "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
@@ -257,47 +146,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7646883bc2",
-   "_first_seen": "2026-12-16T14:34:43+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646898ec8": {
-   "title": "Kernfusion: Rätsel der Plasmastabilisierung in Fusionsreaktoren gelöst",
-   "url": "https://www.golem.de/news/kernfusion-raetsel-der-plasmastabilisierung-in-fusionsreaktoren-geloest-2612-216458.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216458-614418-614416_rc.jpg\" width=\"416\" height=\"234\" alt=\"216458-614418-614416_rc.jpg\">Experimente zur Energieerzeugung in Fusionskraftwerken lieferten teils paradoxe Ergebnisse. Die Erklärung könnte die praktische Nutzung ermöglichen. (<a href=\"https://www.golem.de/specials/kernfusion/\">Kernfusion</a>, <a href=\"https://www.golem.de/specials/supercomputer/\">Supercomputer</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216458&amp;page=1&amp;ts=1797428762\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-16T13:51:06+00:00",
-   "authors": [
-    {
-     "name": "Mario Petzold"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646898ec8",
-   "_first_seen": "2026-12-16T14:34:43+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764689c755": {
-   "title": "Sicherheitsexperte knackt Kopierschutz mit KI-Hilfe: HDCP 2.x entschlüsselt",
-   "url": "https://www.heise.de/news/Sicherheitsexperte-knackt-Kopierschutz-mit-KI-Hilfe-HDCP-2-x-entschluesselt-11563248.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Sicherheitsexperte-knackt-Kopierschutz-mit-KI-Hilfe-HDCP-2-x-entschluesselt-11563248.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/8/9/7/HDMI_Stecker2-caced3072146dc7e.jpeg\" alt=\"Foto eines HDMI-Steckers\"></a></p><p>Das Schlüsselmaterial für HDCP ließ sich aus Firmwares von Fernsehern und PC-Monitoren extrahieren und mit KI-Hilfe entstand ein FPGA-Decoder.</p>",
-   "date_published": "2026-12-16T13:49:29+00:00",
-   "authors": [
-    {
-     "name": "Christof Windeck"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764689c755",
-   "_first_seen": "2026-12-16T14:34:43+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76468a2c3f": {
-   "title": "Scottish health board warned twice before hackers stole two decades of patient data",
-   "url": "https://therecord.media/nhs-cyberattack-scotland-ransomware",
-   "content_html": "Britain’s data protection regulator fined a Scottish health board over a ransomware attack in 2024 that compromised personal information on hundreds of thousands of people — including children’s mental health records, genetic test results and sexual health information.",
-   "date_published": "2026-12-16T13:46:35+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/Dumfries_and_Galloway_Royal_Infirmary_6f6ddbfb97.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76468a2c3f",
    "_first_seen": "2026-12-16T14:34:43+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e764684ced7": {
@@ -9535,6 +9383,245 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bb4d3590",
    "_first_seen": "2026-12-21T12:54:47+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb5f32b7": {
+   "title": "Deal mit Micron: Apple kauft Modemspeicher für Milliarden – made in USA",
+   "url": "https://www.heise.de/news/Deal-mit-Micron-Apple-kauft-Modemspeicher-fuer-Milliarden-made-in-USA-11568223.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Deal-mit-Micron-Apple-kauft-Modemspeicher-fuer-Milliarden-made-in-USA-11568223.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/4/0/5/aufmacher-1797856227354-7c0bd0fc873320be.png\" alt=\"DRAM-Wafer von Micron\"></a></p><p>Apple hat mit dem Speicherproduzenten Micron einen neuen Deal abgeschlossen. Dieser soll in Virginia LPDDR5X-RAM bauen – für Apples Modems.</p>",
+   "date_published": "2026-12-21T13:49:46+00:00",
+   "authors": [
+    {
+     "name": "Ben Schwan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb5f32b7",
+   "_first_seen": "2026-12-21T13:51:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb5f32b4": {
+   "title": "macOS 27.3: Wie Nutzer das neue Privacy-Icon loswerden",
+   "url": "https://www.heise.de/news/macOS-27-3-Neues-Datenschutzsymbol-in-der-Menueleiste-nervt-Nutzer-11568180.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/macOS-27-3-Neues-Datenschutzsymbol-in-der-Menueleiste-nervt-Nutzer-11568180.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/3/8/1/Dramatischer_Zoomwirbel_um_die_zentrale_schwarze_Pille-c0c436286aadf96c.png\" alt=\"Ein schwarzes Element mit einem blauen Stapel-Symbol und der Zahl 2 vor einem unscharfen Hintergrund.\"></a></p><p>Nach dem Update auf macOS 27.3 taucht ein neues Symbol in der Menüleiste auf. Komplett abschalten lässt es sich nicht mit Bordmitteln, doch ein Tool hilft.</p>",
+   "date_published": "2026-12-21T13:49:46+00:00",
+   "authors": [
+    {
+     "name": "Malte Kirchner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb5f32b4",
+   "_first_seen": "2026-12-21T13:51:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb5f32b3": {
+   "title": "Halo wird Kinofilm, Warcraft Serie: Erweiterte Skydance-Partnerschaft mit Xbox",
+   "url": "https://www.heise.de/news/Xbox-plant-mit-Skydance-Film-und-Serie-zu-Halo-und-Warcraft-11568172.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Xbox-plant-mit-Skydance-Film-und-Serie-zu-Halo-und-Warcraft-11568172.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/3/7/7/ss_e1f9f5b15a726408d9ac4ce7e5c9633fa16eafd8.1920x1080.jpg-238d5477f0f4cdaf-1ab9fa468281aa69.jpeg\" alt=\"Eine maskierte Person hält eine Waffe.\"></a></p><p>Xbox und Skydance planen Neuauflagen von Warcraft und Halo – mit vertauschten Rollen: Halo wird ein Film, Warcraft eine Serie.</p>",
+   "date_published": "2026-12-21T13:49:46+00:00",
+   "authors": [
+    {
+     "name": "Andreas Floemer"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb5f32b3",
+   "_first_seen": "2026-12-21T13:51:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb58499b": {
+   "title": "Why it took months — and a U.S. court deadline — for Navigate360 to warn victims of its hack",
+   "url": "https://databreaches.net/2026/12/21/why-it-took-months-and-a-u-s-court-deadline-for-navigate360-to-warn-victims-of-its-hack/",
+   "content_html": "Valérie Ouellet reports: Navigate360 was facing a court-set deadline and mounting judicial pressure when it publicly admitted on Oct. 23 it had been hacked, more than seven months after it discovered the breach in March, according to U.S. federal court filings obtained by CBC News. The Ohio-based company had been hired by Crime Stoppers programs...",
+   "date_published": "2026-12-21T13:41:01+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb58499b",
+   "_first_seen": "2026-12-21T13:51:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb589e87": {
+   "title": "ESA BepiColombo suffers sunshield attachment issues",
+   "url": "https://www.theregister.com/science/2026/12/21/esa-bepicolombo-suffers-sunshield-attachment-issues/5317887",
+   "content_html": "The European Space Agency's (ESA) BepiColombo Mercury orbiter has suffered another glitch after ESA confirmed that the spacecraft's sunshield remains attached after a planned ejection. The sunshield, the Magnetospheric Orbiter Sunshield and Interface (MOSIF), was designed to protect the JAXA probe, Mio, during the spacecraft's lengthy cruise. Mio successfully separated as planned on December 9, and MOSIF was to be ejected last week, leaving ESA's Mercury Planetary Orbiter (MPO) to continue its science mission. On December 16, ESA announced that the separation was successful but, by December 18, it wasn't so sure. Telemetry initially indicated that all was well but, according to ESA, \"in the following hours, the processing of additional indirect observables led the team to conclude that the sunshield is still attached.\" The agency had planned for springs to gently push the redundancy shield away from the spacecraft, but it has remained connected, and ESA has yet to confirm how firm the attachment is. The agency said it would share an update on next steps and the course of action by mid-January at the latest. In the meantime, the spacecraft remains healthy and, according to ESA, is \"ready to proceed with the next planned steps of the Mercury arrival sequence.\" This includes a lengthy eclipse season and a solar conjunction, which will prevent communication with Earth. The glitch is the latest headache for mission controllers. The separation of Mio and MPO went off without a hitch, but the mission has suffered problems elsewhere. In November, a software fault cut short the spacecraft's Mercury orbit insertion burn, achieving 77 percent of the planned velocity change. Because of this, the orbit took 75 hours instead of the planned 58. Subsequent thruster firings were adjusted as planned to reflect the change. Thruster problems also resulted in an arrival delay of almost a year, from December 2025 to November 2026, after engineers tweaked the trajectory of the spacecraft following power problems. If the shield remains attached, its extra mass could affect the propellant needed to change MPO's orbit. It could also affect the vehicle's instrument payload. The mission's science phase is expected to begin in April 2027. While engineers study data from MPO and consider the impact of the shield separation glitch, JAXA's Mio has continued commissioning. On November 21, the spacecraft's team reported that the Swedish-developed Mercury Electric Field In-Situ Tool (MEFISTO) wire antenna for the Plasma Wave Investigation (PWI) instrument was confirmed as deployed. ®",
+   "date_published": "2026-12-21T13:38:10+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=1681073&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb589e87",
+   "_first_seen": "2026-12-21T13:51:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb596385": {
+   "title": "Bahnsteigsperren geplant: Noch ein Grund mehr, seinen Zug zu verpassen",
+   "url": "https://www.golem.de/news/bahnsteigsperren-geplant-noch-ein-grund-mehr-seinen-zug-zu-verpassen-2612-216609.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216609-615214-615212_rc.jpg\" width=\"416\" height=\"234\" alt=\"216609-615214-615212_rc.jpg\">Verkehrsminister Bilger will Ticketschranken in ausgewählten Bahnhöfen testen. Doch das bringt bei der Deutschen Bahn vermutlich wenig. Ein IMHO von Friedhelm Greis (<a href=\"https://www.golem.de/specials/deutsche-bahn/\">Deutsche Bahn</a>, <a href=\"https://www.golem.de/specials/politik-recht/\">Politik</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216609&amp;page=1&amp;ts=1797859801\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-21T13:31:54+00:00",
+   "authors": [
+    {
+     "name": "Friedhelm Greis"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb596385",
+   "_first_seen": "2026-12-21T13:51:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb5a9479": {
+   "title": "CH: Hackers posted police and judges’ data stolen from a Swiss canton’s staff database",
+   "url": "https://databreaches.net/2026/12/21/ch-hackers-posted-police-and-judges-data-stolen-from-a-swiss-cantons-staff-database/",
+   "content_html": "Saptam Modak reports: A criminal group calling itself Ven0m posted what it says is data lifted from the civil servants’ database of Wallis, the Swiss canton, late on Saturday, 19 December. AFP reported the breach on Sunday, 20 December, at 8:21 pm IST (9:51 am EST). Ven0m claims 20,000 email addresses. More than half are...",
+   "date_published": "2026-12-21T13:22:21+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb5a9479",
+   "_first_seen": "2026-12-21T13:51:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb5a9478": {
+   "title": "Attorney General James Secures $59 Million from AT&T for Failing to Protect Customers from Two Major Data Breaches",
+   "url": "https://databreaches.net/2026/12/21/attorney-general-james-secures-59-million-from-att-for-failing-to-protect-customers-from-two-major-data-breaches/",
+   "content_html": "December 17, 2026 NEW YORK – New York Attorney General Letitia James today led a bipartisan coalition of 42 other attorneys general in securing $59 million from AT&amp;T, Inc. (AT&amp;T) to settle allegations that AT&amp;T failed to protect its customers’ personal information from two major data breaches. The breaches exposed tens of millions of AT&amp;T...",
+   "date_published": "2026-12-21T13:22:21+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb5a9478",
+   "_first_seen": "2026-12-21T13:51:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb5ab728": {
+   "title": "Max-Severity Vulnerabilities Patched in Apache Traffic Server",
+   "url": "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2023/12/Apache-exploit-scaled-e1724835583910.jpeg\" alt=\"Apache-exploit-scaled-e1724835583910.jpeg\"></p><p>Fresh ATS updates resolve 39 vulnerabilities, including five rated important, 33 moderate, and one low.</p> \n<p>The post <a href=\"https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/\">Max-Severity Vulnerabilities Patched in Apache Traffic Server</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-21T13:21:15+00:00",
+   "authors": [
+    {
+     "name": "Ionut Arghire"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb5ab728",
+   "_first_seen": "2026-12-21T13:51:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb5acc55": {
+   "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
+   "url": "https://therecord.media/eurostar-cyberattack-europe-trains",
+   "content_html": "European high-speed rail operator Eurostar disclosed that some customers’ personal and travel information may have been compromised in a cybersecurity incident involving a third-party software provider.",
+   "date_published": "2026-12-21T13:20:35+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/Eurostar_b251805594.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb5acc55",
+   "_first_seen": "2026-12-21T13:51:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb5b0154": {
+   "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+   "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+   "content_html": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. \n \nThe campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install counts that the researchers say look artificial. \n \nA coding agent that installs one of the skills is",
+   "date_published": "2026-12-21T13:18:49+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiEeRMVia-zKiVO87L-tNtNjsWLVoEHbfxCPAP2xWuB6w81-R6xlNXQA_W_EKc1y-rSI-TXuOo3biWUJInaimD-p6wTIzruksZP0nr_7KoLAjydLPJNjfCs59Eek4xbAvUd0J6YYtGzMXxB9k4SCZaQiNASsT6HZXoP9GvUJmVZpYyEZbPYb6hl41ptl3o/s1600/skills.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb5b0154",
+   "_first_seen": "2026-12-21T13:51:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb5b0148": {
+   "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+   "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+   "content_html": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. \n \nThe clearest exposure is the API key that the Gemini CLI's test jobs use, which one script captured in an encrypted file that anyone could download. No stolen secret has been confirmed from",
+   "date_published": "2026-12-21T13:18:49+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3HWSk1WRQE1S_uaOJyLPYNB6r4zjA6QETxjCbtiS809bG8FyrqjkVFEtKfuB-mvRE3UlvnrQCUvyug6FFUYS0-vJCFWgu2v75cEPL5CE4UUHs_9dzOXyGkDv6j7oyUYdMcY56oV7rUUZcMbX2Tt0gLhSgAt-iLkJPaqVMir1WvPnn6R-_WQtOKeWTDIo/s1600/key.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb5b0148",
+   "_first_seen": "2026-12-21T13:51:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb440c61": {
+   "title": "heise-Angebot: iX-Workshop: Schutz für M365 und Entra ID – Rechteausweitung gezielt verhindern",
+   "url": "https://www.heise.de/news/iX-Workshop-Schutz-fuer-M365-und-Entra-ID-Rechteausweitung-gezielt-verhindern-11550277.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/iX-Workshop-Schutz-fuer-M365-und-Entra-ID-Rechteausweitung-gezielt-verhindern-11550277.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/3/2/1/Tiering-Entra-ID-M365_ticker_1920x1080-a6611d11b764675a.png\" alt=\"Horizontal dreigeteilte Pyramide, die Ebenen von oben nach unten in rot, gelb und grün vor einer Wolke\"></a></p><p>Lernen Sie praxisnah, wie Sie Entra ID, Microsoft 365 und hybride Infrastrukturen mit dem Tiering-Modell effektiv schützen.</p>",
+   "date_published": "2026-12-21T13:10:18+00:00",
+   "authors": [
+    {
+     "name": "Ilona Krause"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb440c61",
+   "_first_seen": "2026-12-21T13:51:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb440c5e": {
+   "title": "Single-Sign-on-System Keycloak: Lücke ermöglicht Kontoübernahme",
+   "url": "https://www.heise.de/news/Single-Sign-on-System-Keycloak-Luecke-ermoeglicht-Kontouebernahme-11568152.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Single-Sign-on-System-Keycloak-Luecke-ermoeglicht-Kontouebernahme-11568152.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/3/6/7/shutterstock_2602293623-21846d4f46c972bc.jpeg\" alt=\"Eine Hand tippt auf ein Display mit Warnsymbol\"></a></p><p>In Keycloak klafft eine kritische Lücke, die Angreifern aus dem Netz die Übernahme von Konten ermöglicht. Ein Update ist verfügbar.</p>",
+   "date_published": "2026-12-21T13:10:18+00:00",
+   "authors": [
+    {
+     "name": "Dirk Knop"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb440c5e",
+   "_first_seen": "2026-12-21T13:51:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb449c92": {
+   "title": "Nestlé data breach exposed information of 1 million accounts",
+   "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/21/Nestle_headpic.jpg\" alt=\"Nestle_headpic.jpg\"></p>Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts. [...]",
+   "date_published": "2026-12-21T13:05:37+00:00",
+   "authors": [
+    {
+     "name": "Sergiu Gatlan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb449c92",
+   "_first_seen": "2026-12-21T13:51:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb455910": {
+   "title": "macOS 27.3: Neues Datenschutzsymbol in der Menüleiste nervt Nutzer",
+   "url": "https://www.heise.de/news/macOS-27-3-Neues-Datenschutzsymbol-in-der-Menueleiste-nervt-Nutzer-11568180.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/macOS-27-3-Neues-Datenschutzsymbol-in-der-Menueleiste-nervt-Nutzer-11568180.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/3/8/1/Dramatischer_Zoomwirbel_um_die_zentrale_schwarze_Pille-c0c436286aadf96c.png\" alt=\"Ein schwarzes Element mit einem blauen Stapel-Symbol und der Zahl 2 vor einem unscharfen Hintergrund.\"></a></p><p>Nach dem Update auf macOS 27.3 taucht ein neues Symbol in der Menüleiste auf. Komplett abschalten lässt es sich nicht mit Bordmitteln, doch ein Tool hilft.</p>",
+   "date_published": "2026-12-21T12:59:49+00:00",
+   "authors": [
+    {
+     "name": "Malte Kirchner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb455910",
+   "_first_seen": "2026-12-21T13:51:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb45590e": {
+   "title": "Xbox plant mit Skydance Film und Serie zu Halo und Warcraft",
+   "url": "https://www.heise.de/news/Xbox-plant-mit-Skydance-Film-und-Serie-zu-Halo-und-Warcraft-11568172.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Xbox-plant-mit-Skydance-Film-und-Serie-zu-Halo-und-Warcraft-11568172.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/3/7/7/ss_e1f9f5b15a726408d9ac4ce7e5c9633fa16eafd8.1920x1080.jpg-238d5477f0f4cdaf-1ab9fa468281aa69.jpeg\" alt=\"Eine maskierte Person hält eine Waffe.\"></a></p><p>Xbox und Skydance planen Neuauflagen von Warcraft und Halo – mit vertauschten Rollen: Halo wird ein Film, Warcraft eine Serie.</p>",
+   "date_published": "2026-12-21T12:59:49+00:00",
+   "authors": [
+    {
+     "name": "Andreas Floemer"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb45590e",
+   "_first_seen": "2026-12-21T13:51:40+00:00"
   }
  }
 }
