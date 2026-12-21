@@ -1,218 +1,12 @@
 {
- "updated": "2026-12-21T14:43:35+00:00",
+ "updated": "2026-12-21T15:30:29+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-21T05:29:53+00:00",
-  "newest": "2026-12-21T14:42:45+00:00",
-  "new_items": 9
+  "oldest": "2026-12-21T07:54:39+00:00",
+  "newest": "2026-12-21T15:25:22+00:00",
+  "new_items": 10
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e764684ced7": {
-   "title": "Anzeige: Xbox-Wireless-Controller in Carbon Black jetzt unter 50 Euro bei Amazon",
-   "url": "https://www.golem.de/news/anzeige-xbox-wireless-controller-in-carbon-black-jetzt-unter-50-euro-bei-amazon-2612-216465.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216465-614452-614450_rc.jpg\" width=\"416\" height=\"234\" alt=\"216465-614452-614450_rc.jpg\">Der Xbox-Wireless-Controller läuft an PC, Smartphone und Konsole, hält bis zu 40 Stunden mit AA-Zellen und ist wieder im Angebot. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>, <a href=\"https://www.golem.de/specials/spielekonsole/\">Spielekonsole</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216465&amp;page=1&amp;ts=1797433682\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-16T15:17:10+00:00",
-   "authors": [
-    {
-     "name": "Boris Connemann"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764684ced7",
-   "_first_seen": "2026-12-16T15:20:40+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764685431c": {
-   "title": "Hacker’s server reveals 742,000 Frontier Airlines booking records and payment-card data",
-   "url": "https://databreaches.net/2026/12/16/hackers-server-reveals-742000-frontier-airlines-booking-records-and-payment-card-data/",
-   "content_html": "Vilius Petkauskas reports about a leak discovered by the CyberNews team: A hacker left a server publicly accessible, exposing files taken from Frontier Airlines. Our research team discovered that the malicious actor stole over 742,000 flight booking records, some of which included full payment card details. The team discovered the server on September 15th, 2026....",
-   "date_published": "2026-12-16T15:14:08+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764685431c",
-   "_first_seen": "2026-12-16T15:20:40+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646854318": {
-   "title": "UK: Scottish health board warned twice before hackers stole two decades of patient data",
-   "url": "https://databreaches.net/2026/12/16/uk-scottish-health-board-warned-twice-before-hackers-stole-two-decades-of-patient-data/",
-   "content_html": "Alexander Martin reports: A ransomware group that broke into a Scottish health board’s network in 2024 stole sensitive personal information on hundreds of thousands of people — including children’s mental health records, genetic test results and sexual health information — Britain’s data protection regulator has found. The Information Commission — formerly the Information Commissioner’s Office...",
-   "date_published": "2026-12-16T15:14:08+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646854318",
-   "_first_seen": "2026-12-16T15:20:40+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646854317": {
-   "title": "Almost 150,000 hit in latest data leak through VodafoneZiggo’s vendor",
-   "url": "https://databreaches.net/2026/12/16/almost-150000-hit-in-latest-data-leak-through-vodafoneziggos-vendor/",
-   "content_html": "Dutch News reports: Names and email addresses of some 148,000 VodafoneZiggo customers and staff have been leaked after hackers attacked a company the telecoms firm uses to issue vouchers. The attack hit Frontwave, an external partner that handles VodafoneZiggo’s voucher scheme, broadcaster NOS reported. In some cases, mobile phone numbers, customer numbers and voucher details...",
-   "date_published": "2026-12-16T15:14:08+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646854317",
-   "_first_seen": "2026-12-16T15:20:40+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646854316": {
-   "title": "JPN: Outgoing Park24 Chief Apologizes for Times Car Data Breach",
-   "url": "https://databreaches.net/2026/12/16/jpn-outgoing-park24-chief-apologizes-for-times-car-data-breach/",
-   "content_html": "Jiji Press reports that Koichi Nishikawa. the outgoing Park24 Co.,  has apologized Wednesday for a personal data breach affecting users of its Times Car car-sharing service. Speaking to reporters for the first time since the incident, Nishikawa said he “felt responsible” for the leakage of personal information due to unauthorized access. The company is making...",
-   "date_published": "2026-12-16T15:14:08+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646854316",
-   "_first_seen": "2026-12-16T15:20:40+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646854314": {
-   "title": "UK: The Range, Homebase and Wilko warn customer data breached in cyber attack",
-   "url": "https://databreaches.net/2026/12/16/uk-the-range-homebase-and-wilko-warn-customer-data-breached-in-cyber-attack/",
-   "content_html": "Miranda Pell reports: Customers of The Range, Homebase and Wilko have been warned that some data has been breached in the latest of a spate of high street businesses to deal with a cyber incident. It comes just one day after supermarket giant Sainsbury’s announced that some customer data was breached after a cyber attack...",
-   "date_published": "2026-12-16T15:14:08+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646854314",
-   "_first_seen": "2026-12-16T15:20:40+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646854313": {
-   "title": "Hong Kong Proposes 48-Hour Mandatory Data Breach Reporting, Fines up to $8M",
-   "url": "https://databreaches.net/2026/12/16/hong-kong-proposes-48-hour-mandatory-data-breach-reporting-fines-up-to-8m/",
-   "content_html": "TVB News reports: The government is amending the Privacy Ordinance to require organisations to report data breaches within 48 hours. Data leaks is becoming a serious problem, with organisations in Hong Kong being hacked almost daily. Currently, the Personal Data (Privacy) Ordinance does not specify when or whether organisations must report breaches. […] The proposal...",
-   "date_published": "2026-12-16T15:14:08+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646854313",
-   "_first_seen": "2026-12-16T15:20:40+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646854311": {
-   "title": "Japanese cybersecurity giant Trend Micro breached through NemesIIS vulnerability",
-   "url": "https://databreaches.net/2026/12/16/japanese-cybersecurity-giant-trend-micro-breached-through-nemesiis-vulnerability/",
-   "content_html": "Alexander Martin reports: Hackers exploited a critical Microsoft vulnerability to steal passwords and other personal information from Trend Micro’s partner portal, the Japanese cybersecurity company said Tuesday. The vulnerability, known as NemesIIS and tracked as CVE-2026-142748, has driven a surge in cyberattacks since Microsoft released a fix earlier this month. It carries a severity rating...",
-   "date_published": "2026-12-16T15:14:08+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646854311",
-   "_first_seen": "2026-12-16T15:20:40+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764686038b": {
-   "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
-   "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/14/vulnerability-countdown-72-hours.jpg\" alt=\"vulnerability-countdown-72-hours.jpg\"></p>As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize remediation. [...]",
-   "date_published": "2026-12-16T15:10:06+00:00",
-   "authors": [
-    {
-     "name": "Sponsored by RapidFort"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764686038b",
-   "_first_seen": "2026-12-16T15:20:40+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646861397": {
-   "title": "Bosgame M5 im Test: Potenter Mini-PC für lokale KI mit 128 GB RAM für 3000 Euro",
-   "url": "https://www.heise.de/bestenlisten/testbericht/bosgame-m5-im-test-potenter-mini-pc-fuer-lokale-ki-mit-128-gb-ram-fuer-3000-euro/m4szpdc?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p>Ryzen AI Max+ 395, 128 GB RAM und eine starke Radeon-iGPU: Der Workstation-Mini-PC Bosgame M5 bringt große KI-Modelle lokal auf den Schreibtisch.</p>",
-   "date_published": "2026-12-16T15:09:41+00:00",
-   "authors": [
-    {
-     "name": "heise online"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646861397",
-   "_first_seen": "2026-12-16T15:20:40+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646861392": {
-   "title": "KI-Desaster: Prepper rüsten sich für Ausfälle",
-   "url": "https://www.heise.de/news/KI-Desaster-Prepper-ruesten-sich-fuer-Ausfaelle-11560059.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/KI-Desaster-Prepper-ruesten-sich-fuer-Ausfaelle-11560059.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/2/9/1/shutterstock_2692522213-606c88d5c4448fea.jpeg\" alt=\"Ein digitaler Globus mit Warnsymbolen über einem Laptop.\"></a></p><p>Die Sorge vor KI-Schäden und Cyberangriffen auf kritische Infrastrukturen treibt Behörden und Tech-Prepper um. Londons KI-Minister rät zum Backup-Bankkonto.</p>",
-   "date_published": "2026-12-16T15:09:41+00:00",
-   "authors": [
-    {
-     "name": "Carolin Riethmüller"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646861392",
-   "_first_seen": "2026-12-16T15:20:40+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764687f28a": {
-   "title": "Czech PM blames years of security failures for Interior Ministry cyberattack",
-   "url": "https://therecord.media/czech-republic-cyberattack-babis",
-   "content_html": "Czech Prime Minister Andrej Babiš said a cyberattack last week on the country's Interior Ministry was a “systemic failure” that could have inflicted major damage.",
-   "date_published": "2026-12-16T14:57:23+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/Andrej_Babis_396a7ed121.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764687f28a",
-   "_first_seen": "2026-12-16T15:20:40+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764687f2e2": {
-   "title": "Europäische Raumfahrt: Zehn Milliarden Euro für europäische Raumkapseln",
-   "url": "https://www.golem.de/news/europaeische-raumfahrt-zehn-milliarden-euro-fuer-europaeische-raumkapseln-2612-216464.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216464-614448-614446_rc.jpg\" width=\"416\" height=\"234\" alt=\"216464-614448-614446_rc.jpg\">Die Mitglieder der Esa beschließen, selbst Astronauten in den Orbit befördern zu wollen. Das wird aber noch dauern. (<a href=\"https://www.golem.de/specials/esa/\">ESA</a>, <a href=\"https://www.golem.de/specials/nasa/\">Nasa</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216464&amp;page=1&amp;ts=1797432542\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-16T14:57:22+00:00",
-   "authors": [
-    {
-     "name": "Mario Petzold"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764687f2e2",
-   "_first_seen": "2026-12-16T15:20:40+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646814605": {
-   "title": "Autonomy for the Europeans: ESA given the go for astro launching",
-   "url": "https://www.theregister.com/offbeat/2026/12/16/autonomy-for-the-europeans-esa-given-the-go-for-astro-launching/5316972",
-   "content_html": "The European Space Agency (ESA) plans to develop its own means of sending astronauts to space after receiving the green light from member states, although major budget decisions are still a few years away. The resolution [PDF] from the agency's Intermediate Ministerial Meeting 2026 (IMM26) gives approval to ambitions that include an autonomous European human space transport capability, astronauts and science on the Moon, and robotic exploration of Mars. \"Imagine that ten years from now,\" said ESA boss Josef Aschbacher [PDF], \"December 2036, a European astronaut is preparing to launch into orbit aboard a European spacecraft, on a European rocket, from a European launch base.\" Stirring stuff, but the devil is in the detail. Yesterday's resolution was just that – a resolution. The real funding (likely to be €10 billion or more) won't be decided or approved until a meeting in two years. This week, the resolution was all about kicking off studies and reallocating funds. €100 million is to go to \"preparatory studies and technology development towards a future European crew transportation capability.\" Ariane 6 is to be the reference launch system. €100 million is for robotic and human lunar activities, and working out what to do with the Gateway habitation element that NASA doesn't want anymore – the US space agency abruptly canceled the lunar Gateway space station earlier this year. At the time, an ESA spokesperson told The Register that the agency would \"assess the implications of the announcement.\" €60 million will be spent on \"additional industrial activities related to European Service Modules 7 and 8.\" The European Service Module (ESM) is a key part of NASA's Artemis program, and spending cash on ESM 7 and 8 suggests ESA anticipates a future requirement. An objective of the resolution is ESA astronauts working on the lunar surface, \"with ESMs and their evolutions as among the enabling infrastructure.\" The decision reflects the geopolitical upheavals of recent years. In May, Aschbacher asked, \"Are we pilots or passengers?\" in a thinly veiled swipe at NASA and US policy. A space agency insider told The Register that dealing with parts of NASA was becoming extremely problematic because of uncertainty over when and how the agency might lash out. ESA has already backed away from Russia and removed reliance on the country for missions such as ExoMars. The agency's problem is that it remains reliant on the US space industry to get its astronauts into space, and its ExoMars rover launched (the rover was also given a nod in the decision). As the environment continues to change, ESA is seeking greater autonomy, and the decision lets it begin work toward achieving it. Readers with long memories will remember ESA being here before. In the 1980s, the agency began development of the Hermes spaceplane (which bore a superficial resemblance to Boeing's X-20). The vehicle was intended to launch on an Ariane 5, but development was canceled in the 1990s when ESA joined the International Space Station (ISS) project. A decision we suspect some within ESA regret, given how things have turned out. ®",
-   "date_published": "2026-12-16T14:47:49+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5317005&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646814605",
-   "_first_seen": "2026-12-16T15:20:40+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646815b39": {
-   "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
-   "url": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
-   "content_html": "Rapid adoption of artificial intelligence (AI) has introduced data privacy risks that many organizations are still unprepared to handle.",
-   "date_published": "2026-12-16T14:47:13+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltdcc1be18531482a3/64f0a38a3f0a224d5f9e1257/private-1647769_1920.jpg?width=1600&amp;quality=80&amp;disable=upscale"
-    }
-   ],
-   "authors": [
-    {
-     "name": "Arielle Waldman"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646815b39",
-   "_first_seen": "2026-12-16T15:20:40+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e76469d7956": {
    "title": "Gimlet Labs serves up Nvidia GPUs on Cerebras' dinner-plate-sized chips for super-fast inference",
    "url": "https://www.theregister.com/systems/2026/12/16/gimlet-labs-serves-up-nvidia-gpus-on-cerebras-dinner-plate-sized-chips-for-super-fast-inference/5316845",
@@ -278,34 +72,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76469a4e9b",
-   "_first_seen": "2026-12-16T16:05:02+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76469ae36c": {
-   "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/16/vmware.jpg\" alt=\"vmware.jpg\"></p>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
-   "date_published": "2026-12-16T15:29:43+00:00",
-   "authors": [
-    {
-     "name": "Bill Toulas"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76469ae36c",
-   "_first_seen": "2026-12-16T16:05:02+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76469aeba9": {
-   "title": "USA: Bundesstaaten klagen gegen KI-Schwergewichte",
-   "url": "https://www.spiegel.de/netzwelt/usa-bundesstaaten-klagen-gegen-ki-schwergewichte-a-67067265-4a6f-4580-9251-0b240e472ac2#ref=rss",
-   "content_html": "Sie richten sich gegen OpenAI, Anthropic, Google, Meta oder SpaceX: Mehrere US-Bundesstaaten wollen große KI-Labore in die Schranken weisen. Der Vorwurf: Die Firmen spielten »russisches Roulette« mit Menschenleben.",
-   "date_published": "2026-12-16T15:29:32+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://cdn.prod.www.spiegel.de/images/8ae7b3f3-d01f-49a7-9972-2376ef62c5cb_w520_r2.08_fpx53.31_fpy49.99.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76469aeba9",
    "_first_seen": "2026-12-16T16:05:02+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e764697c2d5": {
@@ -9603,6 +9369,140 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bb5db979",
    "_first_seen": "2026-12-21T14:43:35+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb69c248": {
+   "title": "Ultrahuman Ring Pro im Test: Smart Ring mit zwei Wochen Akkulaufzeit",
+   "url": "https://www.heise.de/bestenlisten/testbericht/ultrahuman-ring-pro-im-test-smart-ring-mit-zwei-wochen-akkulaufzeit/r9hb1yg?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p>Schlafanalyse auf Oura-Niveau, kein Pflicht-Abo und nachts kaum störendes Licht: Der Ultrahuman Ring Pro überzeugt, hat aber auch Schwächen.</p>",
+   "date_published": "2026-12-21T15:25:22+00:00",
+   "authors": [
+    {
+     "name": "heise online"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb69c248",
+   "_first_seen": "2026-12-21T15:30:29+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb69c246": {
+   "title": "Zweifel an OpenAIs Bonität: Kreditgeber fordern schnellere Rückzahlung",
+   "url": "https://www.heise.de/news/OpenAI-unter-Druck-Kreditgeber-fordern-schnellere-Rueckzahlung-11568398.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/OpenAI-unter-Druck-Kreditgeber-fordern-schnellere-Rueckzahlung-11568398.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/4/9/4/OpenAI-Logo-Sam_Altman-69a006855711a0af.jpeg\" alt=\"Eine Hand hält ein Smartphone mit dem OpenAI-Logo neben einem unscharfen Porträt von Sam Altman.\"></a></p><p>Ausgerechnet beim Ausbau seiner KI-Infrastruktur drohen OpenAI strengere Kreditbedingungen. Zuletzt blieb das Umsatzwachstum hinter den Erwartungen zurück.</p>",
+   "date_published": "2026-12-21T15:25:22+00:00",
+   "authors": [
+    {
+     "name": "Tomislav  Bezmalinović"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb69c246",
+   "_first_seen": "2026-12-21T15:30:29+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb69f411": {
+   "title": "Anzeige: Apple Airpods Pro 3 jetzt wieder unter 200 Euro bei Amazon",
+   "url": "https://www.golem.de/news/anzeige-apple-airpods-pro-3-jetzt-wieder-unter-200-euro-bei-amazon-2612-216624.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216624-615246-615244_rc.jpg\" width=\"416\" height=\"234\" alt=\"216624-615246-615244_rc.jpg\">Die Airpods Pro 3 filtern mehr Lärm als die Vorgänger, messen beim Sport den Puls und sind bei Amazon günstiger als bei Apple. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216624&amp;page=1&amp;ts=1797866221\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-21T15:23:52+00:00",
+   "authors": [
+    {
+     "name": "Boris Connemann"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb69f411",
+   "_first_seen": "2026-12-21T15:30:29+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb6aa097": {
+   "title": "Hackers target Libyan state-owned telecom provider, disrupting government services",
+   "url": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
+   "content_html": "Tripoli-based Libya Telecom and Technology (LTT) and government responders said they were working to contain an attack on the company, determine its origin and fully restore affected services.",
+   "date_published": "2026-12-21T15:18:52+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/tripoli_libya_ahmed_almakhzanji_unsplash_475972fee4.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb6aa097",
+   "_first_seen": "2026-12-21T15:30:29+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb6afbdd": {
+   "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+   "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/posts/2026/12/17/specops-please-logon.jpg\" alt=\"specops-please-logon.jpg\"></p>Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and prevent their continued use. [...]",
+   "date_published": "2026-12-21T15:16:15+00:00",
+   "authors": [
+    {
+     "name": "Sponsored by Specops Software"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb6afbdd",
+   "_first_seen": "2026-12-21T15:30:29+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb6b5cd4": {
+   "title": "Keine Interessanten Perspektiven: \"Interviews mit Technik-CEOs sind nutzlos\"",
+   "url": "https://www.golem.de/news/keine-interessanten-perspektiven-interviews-mit-technik-ceos-sind-nutzlos-2612-216622.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216622-615242-615240_rc.jpg\" width=\"416\" height=\"234\" alt=\"216622-615242-615240_rc.jpg\">Ein Youtuber kritisiert ausweichende Antworten von Technik-CEOs und bezeichnet Tim Cook als Endgegner darin, Fragen nicht zu beantworten. (<a href=\"https://www.golem.de/specials/youtube/\">Youtube</a>, <a href=\"https://www.golem.de/specials/interview/\">Interview</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216622&amp;page=1&amp;ts=1797865741\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-21T15:13:29+00:00",
+   "authors": [
+    {
+     "name": "Mike Faust"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb6b5cd4",
+   "_first_seen": "2026-12-21T15:30:29+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb546b6b": {
+   "title": "Jolla kündigt Google-freies Sailfish-OS-Tablet mit optionalem E-Ink-Cover an",
+   "url": "https://www.heise.de/news/Jolla-kuendigt-Google-freies-Sailfish-OS-Tablet-mit-optionalem-E-Ink-Cover-an-11568388.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Jolla-kuendigt-Google-freies-Sailfish-OS-Tablet-mit-optionalem-E-Ink-Cover-an-11568388.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/4/8/9/jolla-smartpad-a17fd640b5dbf23e.jpeg\" alt=\"Das Jolla Smartpad mit Sailfish OS in zwei Ansichten\"></a></p><p>Das finnische Unternehmen Jolla hat ein Google-freies Tablet auf Basis von Sailfish OS angekündigt. Optional kommt das Smartpad mit rückseitigem E-Ink-Display.</p>",
+   "date_published": "2026-12-21T15:06:02+00:00",
+   "authors": [
+    {
+     "name": "Andreas Floemer"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb546b6b",
+   "_first_seen": "2026-12-21T15:30:29+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb55c461": {
+   "title": "OpenAI unter Druck: Kreditgeber fordern schnellere Rückzahlung",
+   "url": "https://www.heise.de/news/OpenAI-unter-Druck-Kreditgeber-fordern-schnellere-Rueckzahlung-11568398.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/OpenAI-unter-Druck-Kreditgeber-fordern-schnellere-Rueckzahlung-11568398.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/4/9/4/OpenAI-Logo-Sam_Altman-69a006855711a0af.jpeg\" alt=\"Eine Hand hält ein Smartphone mit dem OpenAI-Logo neben einem unscharfen Porträt von Sam Altman.\"></a></p><p>Ausgerechnet beim Ausbau seiner KI-Infrastruktur drohen OpenAI strengere Kreditbedingungen. Zuletzt blieb das Umsatzwachstum hinter den Erwartungen zurück.</p>",
+   "date_published": "2026-12-21T14:56:48+00:00",
+   "authors": [
+    {
+     "name": "Tomislav  Bezmalinović"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb55c461",
+   "_first_seen": "2026-12-21T15:30:29+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb55c460": {
+   "title": "CarPlay Ultra: Immer noch nicht angekommen",
+   "url": "https://www.heise.de/news/CarPlay-Ultra-Immer-noch-nicht-angekommen-11568194.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/CarPlay-Ultra-Immer-noch-nicht-angekommen-11568194.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/3/8/8/aufmacher-1797855932052-ed437cddd6ad9c2b.png\" alt=\"CarPlay Ultra in einem Austin Martin\"></a></p><p>Eigentlich hatte Apple bereits 2025 angekündigt, dass diverse weitere Automarken das verbesserte CarPlay nutzen wollen. Doch auch 2026 wurde das nichts.</p>",
+   "date_published": "2026-12-21T14:56:48+00:00",
+   "authors": [
+    {
+     "name": "Ben Schwan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb55c460",
+   "_first_seen": "2026-12-21T15:30:29+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb5677cc": {
+   "title": "Lübeck-Travemünde: Statt auf Einbrecher trifft Polizei auf Staubsaugerroboter",
+   "url": "https://www.spiegel.de/netzwelt/web/luebeck-travemuende-statt-auf-einbrecher-trifft-polizei-auf-staubsaugerroboter-a-eed7a496-3ba8-4315-a31e-bb3740ab7ca3#ref=rss",
+   "content_html": "Schleicht gerade ein Einbrecher durch die Nachbarwohnung? Dieser Verdacht führte in Lübeck-Travemünde dazu, dass die Polizei ein Haus umstellte. Letztlich half eine Kamera, die Situation aufzuklären.",
+   "date_published": "2026-12-21T14:52:03+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/a5eb2650-b067-40e6-a8af-99b9098985ec_w520_r2.08_fpx66.52_fpy49.98.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb5677cc",
+   "_first_seen": "2026-12-21T15:30:29+00:00"
   }
  }
 }
