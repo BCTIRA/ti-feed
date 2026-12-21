@@ -1,66 +1,12 @@
 {
- "updated": "2026-12-21T04:22:28+00:00",
+ "updated": "2026-12-21T05:51:11+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-19T05:45:34+00:00",
-  "newest": "2026-12-21T04:03:49+00:00",
-  "new_items": 1
+  "oldest": "2026-12-19T07:21:30+00:00",
+  "newest": "2026-12-21T05:29:53+00:00",
+  "new_items": 6
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e76464b60b0": {
-   "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/15/microsoft365.jpg\" alt=\"microsoft365.jpg\"></p>A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
-   "date_published": "2026-12-16T05:15:55+00:00",
-   "authors": [
-    {
-     "name": "Bill Toulas"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76464b60b0",
-   "_first_seen": "2026-12-16T05:18:49+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76464b6123": {
-   "title": "„Avengers: Doomsday“: Das allerletzte Aufgebot",
-   "url": "https://www.heise.de/meinung/Avengers-Doomsday-Das-allerletzte-Aufgebot-11562297.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/meinung/Avengers-Doomsday-Das-allerletzte-Aufgebot-11562297.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/4/0/7/20261216-022237-e4416699c8d58bbd.png\" alt=\"Doctor Doom steht im Nebel\"></a></p><p>Marvel bringt Avengers, X-Men und die Fantastic Four zurück ins Kino. Leider fehlte dafür eine gute Idee: „Avengers: Doomsday“ ist seelenloser Slop.</p>",
-   "date_published": "2026-12-16T05:15:54+00:00",
-   "authors": [
-    {
-     "name": "Volker Briegleb"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76464b6123",
-   "_first_seen": "2026-12-16T05:18:49+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764634d11a": {
-   "title": "Security vendor Trend Micro’s Japanese operation succumbs to NemesIIS attack",
-   "url": "https://www.theregister.com/security/2026/12/16/security-vendor-trend-micros-japanese-operation-succumbs-to-nemesiis-attack/5316920",
-   "content_html": "What’s the best metaphor here? A plumber with a leaky tap? Shoemaker’s children running around barefoot? Or perhaps a Reg reader with flaky Wi-Fi at home? We’re asking because security vendor Trend Micro has fallen victim to an attacker who exploited the so-called NemesIIS bug, the critical-rated flaw in Microsoft’s IIS and .NET Framework. On Tuesday, the Tokyo-headquartered company revealed unknown attackers exploited the flaw on one server and gained access to a partner portal. The attacker stole partner company names, usernames, email addresses, and passwords. The security company quickly changed all partners’ passwords and says it has found no unauthorized logins. Other Trend Micro customers may have something to worry about, too, as machine translation of the company’s announcement states “some customers” are also impacted. The document also includes a request for customers to consider changing any passwords they re-use, and to be careful of suspicious emails that might be impersonation attempts. While it’s obviously embarrassing for a security company to get hacked, this incident is also an example of how hard it is to defend infrastructure these days because Trend Micro says it identified “over 50,000 assets” that are susceptible to NemesIIS attacks and “immediately implemented defensive measures.” The post says Trend Micro also “detected and contained attack attempts at an early stage.” The company might take a little comfort in the fact that it is far from alone in having been nipped by NemesIIS. On Wednesday, rival security outfit Huntress said it’s spotted 2,945 organizations fall victim to attacks. Organizations including NASA and the US Department of Energy have also been the target of successful exploitation attempts. The outlook is grim for the unpatched because researchers have detected a worm named NemesIIS Autohunt that automates the process of finding exposed systems and then infecting them. ®",
-   "date_published": "2026-12-16T05:01:27+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=253100&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764634d11a",
-   "_first_seen": "2026-12-16T05:18:49+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646361edb": {
-   "title": "Urheberrechtsabgabe: GMX streicht Österreichern die Gratis-Cloud",
-   "url": "https://www.heise.de/news/Urheberrechtsabgabe-GMX-streicht-Oesterreichern-die-Gratis-Cloud-11562303.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Urheberrechtsabgabe-GMX-streicht-Oesterreichern-die-Gratis-Cloud-11562303.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/4/1/0/Harddrive-668efd306f34c143.jpeg\" alt=\"magentische Scheiben, darüver darüber ein Schreib-Lese-Kopf\"></a></p><p>4 Gigabyte Online-Speicher gibt es bei gebührenfreien GMX-Konten gratis dazu. In Österreich ist bald Schluss damit. Grund ist eine neue Urheberrechtsabgabe.</p>",
-   "date_published": "2026-12-16T04:46:28+00:00",
-   "authors": [
-    {
-     "name": "Daniel AJ Sokolov"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646361edb",
-   "_first_seen": "2026-12-16T05:18:49+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e76464f2b7f": {
    "title": "Deutschlands Energieverbrauch fällt auf Rekordtief",
    "url": "https://www.heise.de/news/Deutschlands-Energieverbrauch-faellt-auf-Rekordtief-11562351.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -85,32 +31,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76464f2b7d",
-   "_first_seen": "2026-12-16T05:58:26+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76464a4cda": {
-   "title": "Mittwoch: Millionenstrafe für Meta Platforms, Mac mini aus texanischer Fertigung",
-   "url": "https://www.heise.de/news/Mittwoch-Millionenstrafe-fuer-Meta-Platforms-Mac-mini-aus-texanischer-Fertigung-11562313.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Mittwoch-Millionenstrafe-fuer-Meta-Platforms-Mac-mini-aus-texanischer-Fertigung-11562313.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/4/1/5/mittwoch-7a3463915cba32ae.jpeg\" alt=\"\"></a></p><p>Teure Abfuhr für Werbeprüfer + Verkauf US-produzierter Apple-PCs + Beschränkung des LinkedIn-Datenexports + Updates abgekündigter Microsoft-Apps + Bit-Rauschen</p>",
-   "date_published": "2026-12-16T05:26:09+00:00",
-   "authors": [
-    {
-     "name": "Frank Schräer"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76464a4cda",
-   "_first_seen": "2026-12-16T05:58:26+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76464a4cd9": {
-   "title": "Bit-Rauschen, der Prozessor-Podcast: Quantensensoren messen supergenau",
-   "url": "https://www.heise.de/meinung/Bit-Rauschen-der-Prozessor-Podcast-Quantensensoren-messen-supergenau-11524963.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/meinung/Bit-Rauschen-der-Prozessor-Podcast-Quantensensoren-messen-supergenau-11524963.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/1/5/1/5/Podcast_Bitrauschen_16_9-9bdff0d53ac3c8a7.jpeg\" alt=\"Logo von Bit-Rauschen - der Prozessor-Podcast von c’t\"></a></p><p>Eine deutsche Start-up-Firma baut Quanten-Messtechnik für die Chipfertigung. In Folge 2025/25 des Podcasts Bit-Rauschen geht es auch um andere Super-Sensoren.</p>",
-   "date_published": "2026-12-16T05:26:09+00:00",
-   "authors": [
-    {
-     "name": "Christof Windeck"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76464a4cd9",
    "_first_seen": "2026-12-16T05:58:26+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e7646418d47": {
@@ -9961,6 +9881,84 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bb192dfa",
    "_first_seen": "2026-12-21T04:22:28+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb122d92": {
+   "title": "KI-Expertin: Social Media ist wie eine Fliegenfalle",
+   "url": "https://www.heise.de/news/KI-Expertin-Social-Media-ist-wie-eine-Fliegenfalle-11567308.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/KI-Expertin-Social-Media-ist-wie-eine-Fliegenfalle-11567308.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/9/3/8/shutterstock_2111971355-96bdad74b112cebf.jpeg\" alt=\"Ein Mädchen in einem dunklen Raum an einem Handy, darauf das Logo von Instagram\"></a></p><p>Alke Martens ist Informatikerin, Professorin und Hochschullehrerin des Jahres. Zu Social-Media-Altersgrenzen hat sie eine klare Meinung.</p>",
+   "date_published": "2026-12-21T05:29:53+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb122d92",
+   "_first_seen": "2026-12-21T05:51:11+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb122d91": {
+   "title": "Montag: Zahlungsdienst Wero auf Wachstumskurs, ChatGPT Voice mit Videomodus",
+   "url": "https://www.heise.de/news/Montag-Zahlungsdienst-Wero-auf-Wachstumskurs-ChatGPT-Voice-mit-Videomodus-11567440.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Montag-Zahlungsdienst-Wero-auf-Wachstumskurs-ChatGPT-Voice-mit-Videomodus-11567440.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/0/0/4/monday-ee47bba2ecb90ea4.jpeg\" alt=\"Person in Cafe hält Handy an Bezahl-Terminal; Montag: Wero-Boom, ChatGPT-Livevideo, Shelly-Cybervorfall, Informatiker-Zukunft &amp; Ring-Trilogie-Jubiläum\"></a></p><p>Wero-Nutzerzahl über Prognose + ChatGPT mit Echtzeit-Video + IT-Vorfall bei Shelly Cloud + Informatikstudium ohne Jobgarantie + 25 Jahre Herr-der-Ringe-Kinofilm</p>",
+   "date_published": "2026-12-21T05:29:53+00:00",
+   "authors": [
+    {
+     "name": "Frank Schräer"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb122d91",
+   "_first_seen": "2026-12-21T05:51:11+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb12fb23": {
+   "title": "„Avengers: Doomsday“: Infinity Vision und die fehlende Szene",
+   "url": "https://www.heise.de/news/Avengers-Doomsday-Infinity-Vision-und-die-fehlende-Szene-11553233.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Avengers-Doomsday-Infinity-Vision-und-die-fehlende-Szene-11553233.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/8/3/0/master_Ave-bcee00f3f4102616.jpeg\" alt=\"Ein Mann und ein grobschlächtiges Wesen schütteln sich die Hände, umgeben von mehreren Personen.\"></a></p><p>Der Marvel-Blockbuster „Avengers: Doomsday“ hat noch eine kurze Szene nach dem Abspann – doch manche Kinogänger sehen diese nicht. Disney hatte da eine Idee …</p>",
+   "date_published": "2026-12-21T05:20:38+00:00",
+   "authors": [
+    {
+     "name": "Volker Briegleb"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb12fb23",
+   "_first_seen": "2026-12-21T05:51:11+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb13f3ca": {
+   "title": "Heimkino-Jahresrückblick: Die schlimmsten Filme 2026",
+   "url": "https://www.heise.de/meinung/Heimkino-Jahresrueckblick-Die-schlimmsten-Filme-2026-11567078.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/meinung/Heimkino-Jahresrueckblick-Die-schlimmsten-Filme-2026-11567078.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/8/2/3/Flops_2026-e1a5a78814a26aff.jpeg\" alt=\"Die schlechtesten Filme 2026\"></a></p><p>Schlechte Filme gibts genug, aber welche Titel haben dieses Jahr am meisten versprochen und am wenigsten gehalten? Wir sortieren aus.</p>",
+   "date_published": "2026-12-21T05:10:10+00:00",
+   "authors": [
+    {
+     "name": "Hartmut Gieselmann"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb13f3ca",
+   "_first_seen": "2026-12-21T05:51:11+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb1d90b1": {
+   "title": "Nuclei – Template-Based Vulnerability Scanner from ProjectDiscovery",
+   "url": "https://www.darknet.org.uk/2026/12/nuclei-template-vulnerability-scanner-projectdiscovery/",
+   "content_html": "<p><img src=\"https://www.darknet.org.uk/wp-content/uploads/2026/12/nuclei-template-vulnerability-scanner.webp\" alt=\"nuclei-template-vulnerability-scanner.webp\"></p>Install Nuclei 3.11.1, write a template, run a first scan and read the output, and see why your own code templates are skipped until signed and -code is on.",
+   "date_published": "2026-12-21T04:50:51+00:00",
+   "authors": [
+    {
+     "name": "Darknet"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb1d90b1",
+   "_first_seen": "2026-12-21T05:51:11+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb1fc2f8": {
+   "title": "GPT-Live-1.2: Vollduplex-KI kann neben zuhören und sprechen nun auch sehen",
+   "url": "https://www.heise.de/news/GPT-Live-1-2-Vollduplex-KI-kann-neben-zuhoeren-und-sprechen-nun-auch-sehen-11567424.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/GPT-Live-1-2-Vollduplex-KI-kann-neben-zuhoeren-und-sprechen-nun-auch-sehen-11567424.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/9/9/6/shutterstock_2305366297-a5184273e9a2a1d2.jpeg\" alt=\"ChatGPT-App auf einem Smartphone\"></a></p><p>ChatGPT bekommt neben virtuellen Ohren und Mund jetzt auch Augen. Das KI-Modell kann auf Smartphone-Kamera und -Bildschirm reagieren, aber nur mit Bezahl-Abo.</p>",
+   "date_published": "2026-12-21T04:22:48+00:00",
+   "authors": [
+    {
+     "name": "Frank Schräer"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb1fc2f8",
+   "_first_seen": "2026-12-21T05:51:11+00:00"
   }
  }
 }
