@@ -1,117 +1,12 @@
 {
- "updated": "2026-12-21T07:00:00+00:00",
+ "updated": "2026-12-21T08:25:33+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-19T09:12:23+00:00",
-  "newest": "2026-12-21T06:29:02+00:00",
-  "new_items": 6
+  "oldest": "2026-12-19T10:51:19+00:00",
+  "newest": "2026-12-21T08:19:57+00:00",
+  "new_items": 8
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7646457576": {
-   "title": "Insurance giant MetLife discloses breach of groups benefits portals",
-   "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/16/MetLife-HQ.jpg\" alt=\"MetLife-HQ.jpg\"></p>MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
-   "date_published": "2026-12-16T07:26:35+00:00",
-   "authors": [
-    {
-     "name": "Sergiu Gatlan"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646457576",
-   "_first_seen": "2026-12-16T07:44:54+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764646ca66": {
-   "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
-   "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
-   "content_html": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. \n \nOracle fixed the flaw yesterday in its monthly security update, and Xint, the security firm that discovered it, calls it \"Oracle24Shell\". \n \nIt lives in XML DB, a built-in part of the database that handles web requests and",
-   "date_published": "2026-12-16T07:14:33+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgHUlEmiInf514zv-mYPckv_rGCvE33quYX-VDRSeG1pUnTXU_HpQZONrj7gRYa72E7GZ2Wd3TbbdEJ_KjKe-oJExYwUgr2Q5Js75JTRYoqgX55SbG55Kw3IffS4JRFwLDagXTxL_Nlr-gmsm74xyc1mIWMbOQahINSEVXM9ORaCGNX-gxSKYfttjoNp7I/s1600/oracle24shell.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764646ca66",
-   "_first_seen": "2026-12-16T07:44:54+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764646ca5e": {
-   "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-   "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
-   "content_html": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. \n \nThe vulnerabilities are listed below - \n \n \n  CVE-2026-123903 (CVSS score: 9.8) - An improper authentication vulnerability in vCenter Server's",
-   "date_published": "2026-12-16T07:14:33+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_PpaL8ri1rTJcCPT-Hk2MCkiZI41bHlLtf4gerRf6g2cJ00lMKIfP9LSVZm3kPwfHcSo26NWls4TXYuSQ1miEzKZRvqtTLy5mJN-9d8d_5qCntoON9euv-gJXk5ylQ3ZDz725NDv434f0qKXgxAcRPh0W3Gb__7KCsE5eCAEYIcNzdlcDbdi6LBbsclWx/s1600/vmaware-onlyoffice.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764646ca5e",
-   "_first_seen": "2026-12-16T07:44:54+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646471354": {
-   "title": "heise-Angebot: Webinar: Der Q-Tag rückt näher – jetzt quantensicher werden!",
-   "url": "https://www.heise.de/news/Webinar-Der-Q-Tag-rueckt-naeher-jetzt-quantensicher-werden-11560312.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Webinar-Der-Q-Tag-rueckt-naeher-jetzt-quantensicher-werden-11560312.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/4/2/1/Quanten-sicher_ticker_1920x1080-c4cbe0709febb8b5.png\" alt=\"Aufmacherbild Quantensicherheits-Webinar\"></a></p><p>Ein heise-security-Webinar zeigt, wie Admins Krypto-Bestände erfassen, TLS-Dienste umstellen und Bibliotheken auf Post-Quanten-Verfahren migrieren.</p>",
-   "date_published": "2026-12-16T07:11:53+00:00",
-   "authors": [
-    {
-     "name": "Dr. Christopher Kunz"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646471354",
-   "_first_seen": "2026-12-16T07:44:54+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646471351": {
-   "title": "Frankreich verhängt 275 Millionen Euro Strafe gegen Meta",
-   "url": "https://www.heise.de/news/Frankreich-verhaengt-275-Millionen-Euro-Strafe-gegen-Meta-11562393.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Frankreich-verhaengt-275-Millionen-Euro-Strafe-gegen-Meta-11562393.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/4/5/5/shutterstock_1427641271-7e4b34e9354ade56.jpeg\" alt=\"Statue der Justitia mit Waage vor einem Bildschirm\"></a></p><p>Frankreichs Wettbewerbsbehörde legt Meta eine Geldstrafe von 275 Millionen Euro auf. Das Unternehmen habe seine marktbeherrschende Stellung missbraucht. </p>",
-   "date_published": "2026-12-16T07:11:53+00:00",
-   "authors": [
-    {
-     "name": "dpa"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646471351",
-   "_first_seen": "2026-12-16T07:44:54+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646471350": {
-   "title": "Nvidia-Skandal: Aktienkurs halbiert, Jensen Huang gesteht weitere Affären ein",
-   "url": "https://www.heise.de/news/Nvidia-Skandal-Aktienkurs-halbiert-Jensen-Huang-gesteht-weitere-Affaeren-ein-11562365.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Nvidia-Skandal-Aktienkurs-halbiert-Jensen-Huang-gesteht-weitere-Affaeren-ein-11562365.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/4/4/1/shutterstock_4255794141-fc7f98f6f5291128.jpeg\" alt=\"Ein Mann mit Brille blickt vor einem Mikrofon zur Seite\"></a></p><p>Bei einer geheimen Befragung im US-Kongress hat Jensen Huang laut einem Zeitungsbericht weitere Affären eingestanden. Nvidias Aktienkurs hat sich nun halbiert.</p>",
-   "date_published": "2026-12-16T07:11:53+00:00",
-   "authors": [
-    {
-     "name": "Martin Holland"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646471350",
-   "_first_seen": "2026-12-16T07:44:54+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76464011b0": {
-   "title": "Tarifstreit bei VW: Werke auf dem Tisch, Warnstreiks in Sicht",
-   "url": "https://www.heise.de/news/Tarifstreit-bei-VW-Werke-auf-dem-Tisch-Warnstreiks-in-Sicht-11562361.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Tarifstreit-bei-VW-Werke-auf-dem-Tisch-Warnstreiks-in-Sicht-11562361.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/4/3/9/DB2026FA00021_large-336b5faac3a48ad9.jpeg\" alt=\"beleuchtetes VW-Logo\"></a></p><p>VW fordert harte Einschnitte, verhandelt aber wohl über bedrohte Werke. Die IG Metall bleibt skeptisch. Nun droht die Eskalation.</p>",
-   "date_published": "2026-12-16T07:02:25+00:00",
-   "authors": [
-    {
-     "name": "dpa"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76464011b0",
-   "_first_seen": "2026-12-16T07:44:54+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e76465cf1d3": {
    "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
    "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
@@ -197,123 +92,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76465de544",
-   "_first_seen": "2026-12-16T08:39:15+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76465e9b91": {
-   "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
-   "url": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2022/08/VMWare.jpg\" alt=\"VMWare.jpg\"></p><p>A threat actor cloned public PoC code and started exploiting the bug on November 29, five days after public disclosure.</p> \n<p>The post <a href=\"https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/\">Critical VMware vCenter Flaw Exploited in AI-Assisted Attack</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-16T08:23:29+00:00",
-   "authors": [
-    {
-     "name": "Ionut Arghire"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76465e9b91",
-   "_first_seen": "2026-12-16T08:39:15+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76465efc56": {
-   "title": "1 TByte in zehn Minuten: Googles KI-Agent schreibt SSDs im Rekordtempo voll",
-   "url": "https://www.golem.de/news/1-tbyte-in-zehn-minuten-googles-ki-agent-schreibt-ssds-im-rekordtempo-voll-2612-216437.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216437-614316-614314_rc.jpg\" width=\"416\" height=\"234\" alt=\"216437-614316-614314_rc.jpg\">Ein Logging-Fehler in Googles KI-Werkzeug Antigravity schreibt Protokolle ständig komplett neu. Für die Desktop-App gibt es daher ein Update. (<a href=\"https://www.golem.de/specials/google/\">Google</a>, <a href=\"https://www.golem.de/specials/speichermedien/\">Speichermedien</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216437&amp;page=1&amp;ts=1797408782\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-16T08:20:18+00:00",
-   "authors": [
-    {
-     "name": "Nils Matthiesen"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76465efc56",
-   "_first_seen": "2026-12-16T08:39:15+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764658440e": {
-   "title": "Admin-Zugriff möglich: Kritische VMware-Lücke wird aktiv ausgenutzt",
-   "url": "https://www.golem.de/news/admin-zugriff-moeglich-kritische-vmware-luecke-wird-aktiv-ausgenutzt-2612-216433.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216433-614303-614301_rc.jpg\" width=\"416\" height=\"234\" alt=\"216433-614303-614301_rc.jpg\"> Eine kritische Sicherheitslücke gefährdet mehrere VMware-Produkte. Anfällige Systeme werden mittels KI in Sekundenschnelle infiltriert. (<a href=\"https://www.golem.de/specials/sicherheitsluecke/\">Sicherheitslücke</a>, <a href=\"https://www.golem.de/specials/virtualisierung/\">Virtualisierung</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216433&amp;page=1&amp;ts=1797408121\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-16T08:10:23+00:00",
-   "authors": [
-    {
-     "name": "Marc Stöckel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764658440e",
-   "_first_seen": "2026-12-16T08:39:15+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764658532f": {
-   "title": "heise+ | 27.3 auf iPhone, Mac und iPad: So nutzen Sie die neuen Apple-Funktionen",
-   "url": "https://www.heise.de/ratgeber/27-3-auf-iPhone-Mac-und-iPad-So-nutzen-Sie-die-neuen-Apple-Funktionen-11560577.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "content_html": "<p><a href=\"https://www.heise.de/ratgeber/27-3-auf-iPhone-Mac-und-iPad-So-nutzen-Sie-die-neuen-Apple-Funktionen-11560577.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/5/5/5/mi_2_27_aufmacher_ios_27.3_tipps_quer_v2_digital-c5886f4e11b689f4.png\" alt=\", Apple, Cathrin Kapell / KI / heise medien\"></a></p><p>Mit dem Punkt-Update liefert Apple ungewöhnlich große Neuerungen. Welche Änderungen Sie kennen sollten und wie Sie die neuen Funktionen richtig nutzen.</p>",
-   "date_published": "2026-12-16T08:09:57+00:00",
-   "authors": [
-    {
-     "name": "Leo Becker"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764658532f",
-   "_first_seen": "2026-12-16T08:39:15+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764659c255": {
-   "title": "Simsalasim: Unbegrenzte Datenflatrate für 10 Euro startet in Kürze mit Rewards",
-   "url": "https://www.golem.de/news/simsalasim-unbegrenzte-datenflatrate-fuer-10-euro-startet-in-kuerze-mit-rewards-2612-216436.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216436-614312-614310_rc.jpg\" width=\"416\" height=\"234\" alt=\"216436-614312-614310_rc.jpg\">Wer den Simsalasim-Tarif buchen möchte, sollte sich besser werben lassen. Mit dem Prämienprogramm sind mehrere Gratismonate möglich. (<a href=\"https://www.golem.de/specials/simsalasim/\">Simsalasim</a>, <a href=\"https://www.golem.de/specials/mobilfunk/\">Mobilfunk</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216436&amp;page=1&amp;ts=1797407642\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-16T07:59:45+00:00",
-   "authors": [
-    {
-     "name": "Ingo Pakalski"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764659c255",
-   "_first_seen": "2026-12-16T08:39:15+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76465ad353": {
-   "title": "Raketenabwehr: Bundeswehr will Raketenstarts aus dem All erkennen",
-   "url": "https://www.golem.de/news/raketenabwehr-bundeswehr-will-raketenstarts-aus-dem-all-erkennen-2612-216435.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216435-614299-614297_rc.jpg\" width=\"416\" height=\"234\" alt=\"216435-614299-614297_rc.jpg\">Satelliten sollen ballistische Raketen schon beim Start erkennen. Der Haushaltsausschuss soll heute über 2,7 Milliarden Euro entscheiden. (<a href=\"https://www.golem.de/specials/bundeswehr/\">Bundeswehr</a>, <a href=\"https://www.golem.de/specials/politik-recht/\">Politik</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216435&amp;page=1&amp;ts=1797406984\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-16T07:49:59+00:00",
-   "authors": [
-    {
-     "name": "Nils Matthiesen"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76465ad353",
-   "_first_seen": "2026-12-16T08:39:15+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76465aedf8": {
-   "title": "Firefox für Linux: Ein Skript für fünf Installationswege",
-   "url": "https://www.heise.de/news/Firefox-fuer-Linux-Ein-Skript-fuer-fuenf-Installationswege-11562460.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Firefox-fuer-Linux-Ein-Skript-fuer-fuenf-Installationswege-11562460.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/4/8/9/Linux.width-1400-91e042e308f39514.jpeg\" alt=\"Ein Firefox-Logo auf einem aufgesperrten Karton in einem Browserfenster\"></a></p><p>Fünf Installationswege, ein Terminalbefehl: Mozillas neues Skript wählt automatisch, wie es Firefox unter Linux installiert.</p>",
-   "date_published": "2026-12-16T07:49:00+00:00",
-   "authors": [
-    {
-     "name": "Moritz Förster"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76465aedf8",
-   "_first_seen": "2026-12-16T08:39:15+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76465aedf7": {
-   "title": "heise-Angebot: BSI-Fristen im Blick: Webinar zur Migration auf quantensichere Kryptografie",
-   "url": "https://www.heise.de/news/Webinar-Der-Q-Tag-rueckt-naeher-jetzt-quantensicher-werden-11560312.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Webinar-Der-Q-Tag-rueckt-naeher-jetzt-quantensicher-werden-11560312.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/4/2/1/Quanten-sicher_ticker_1920x1080-c4cbe0709febb8b5.png\" alt=\"Aufmacherbild Quantensicherheits-Webinar\"></a></p><p>Ein heise-security-Webinar zeigt, wie Admins Krypto-Bestände erfassen, TLS-Dienste umstellen und Bibliotheken auf Post-Quanten-Verfahren migrieren.</p>",
-   "date_published": "2026-12-16T07:49:00+00:00",
-   "authors": [
-    {
-     "name": "Dr. Christopher Kunz"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76465aedf7",
-   "_first_seen": "2026-12-16T08:39:15+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76465aedf4": {
-   "title": "Werbedaten verweigert: Warum Meta in Frankreich zahlen soll",
-   "url": "https://www.heise.de/news/Frankreich-verhaengt-275-Millionen-Euro-Strafe-gegen-Meta-11562393.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Frankreich-verhaengt-275-Millionen-Euro-Strafe-gegen-Meta-11562393.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/4/5/5/shutterstock_1427641271-7e4b34e9354ade56.jpeg\" alt=\"Statue der Justitia mit Waage vor einem Bildschirm\"></a></p><p>Frankreichs Wettbewerbsbehörde legt Meta eine Geldstrafe von 275 Millionen Euro auf. Das Unternehmen habe seine marktbeherrschende Stellung missbraucht. </p>",
-   "date_published": "2026-12-16T07:49:00+00:00",
-   "authors": [
-    {
-     "name": "dpa"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76465aedf4",
    "_first_seen": "2026-12-16T08:39:15+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e764656992f": {
@@ -9898,6 +9676,117 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bb17408d",
    "_first_seen": "2026-12-21T07:00:00+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb21707c": {
+   "title": "Medizinregistergesetz beschlossen: Kritik an Forschungspseudonym und KI-Nutzung",
+   "url": "https://www.heise.de/news/Medizinregistergesetz-beschlossen-Kritik-an-Forschungspseudonym-und-KI-Nutzung-11567346.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Medizinregistergesetz-beschlossen-Kritik-an-Forschungspseudonym-und-KI-Nutzung-11567346.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/9/5/7/shutterstock_2795688221_ausschnitt-7018455e5a1858ac.jpeg\" alt=\"Person bedient ein Tablet, umgeben von digitalen Grafikelementen.\"></a></p><p>Der Bundestag beschließt das Medizinregistergesetz. Die Kritik, unter anderem am einheitlichen Forschungspseudonym, das die Register verknüpfen soll, bleibt.</p>",
+   "date_published": "2026-12-21T08:19:57+00:00",
+   "authors": [
+    {
+     "name": "Marie-Claire Koch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb21707c",
+   "_first_seen": "2026-12-21T08:25:33+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb23190b": {
+   "title": "Datenpanne bei Schnäppchenportal: Mydealz rät nach IT-Einbruch zum Passwortwechsel",
+   "url": "https://www.golem.de/news/datenpanne-bei-schnaeppchenportal-mydealz-raet-nach-it-einbruch-zum-passwortwechsel-2612-216590.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216590-615119-615117_rc.jpg\" width=\"416\" height=\"234\" alt=\"216590-615119-615117_rc.jpg\">Ein Unbefugter ist an eine Nutzerdatenbank von Mydealz gelangt. Er hat unter anderem E-Mail-Adressen und Passwort-Hashes erbeutet. (<a href=\"https://www.golem.de/specials/datenleck/\">Datenleck</a>, <a href=\"https://www.golem.de/specials/cyberwar/\">Cyberwar</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216590&amp;page=1&amp;ts=1797839822\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-21T08:06:39+00:00",
+   "authors": [
+    {
+     "name": "Marc Stöckel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb23190b",
+   "_first_seen": "2026-12-21T08:25:33+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb23bd7e": {
+   "title": "Angriffe auf Schwachstellen in Mitel MiCollab und Acronis Backup",
+   "url": "https://www.heise.de/news/Angriffe-auf-Schwachstellen-in-Mitel-MiCollab-und-Acronis-Backup-11567506.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Angriffe-auf-Schwachstellen-in-Mitel-MiCollab-und-Acronis-Backup-11567506.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/0/3/7/shutterstock_1124819546_jpg-f41cc5d8552b05f9.jpeg\" alt=\"Ein Totenkopf aus roten Binärcodes auf schwarzem Hintergrund\"></a></p><p>Weitere Sicherheitslecks werden im Internet attackiert. Acht davon stecken in Mitels Kommunikationssoftware, zwei im Backup-Plug-in von Acronis.</p>",
+   "date_published": "2026-12-21T08:00:52+00:00",
+   "authors": [
+    {
+     "name": "Dirk Knop"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb23bd7e",
+   "_first_seen": "2026-12-21T08:25:33+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb2c1cc7": {
+   "title": "Spieleentwicklung: Entwickler kapituliert nach ChatGPT-Klon seines Spiels",
+   "url": "https://www.golem.de/news/spieleentwicklung-entwickler-kapituliert-nach-chatgpt-klon-seines-spiels-2612-216589.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216589-615115-615113_rc.jpg\" width=\"416\" height=\"234\" alt=\"216589-615115-615113_rc.jpg\">Fünf Jahre steckte ein Indie-Entwickler in ein Rennspiel. Dann entstand eine KI-Kopie in nur 20 Minuten. (<a href=\"https://www.golem.de/specials/spiele-entwicklung/\">Spiele-Entwicklung</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216589&amp;page=1&amp;ts=1797839401\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-21T07:57:06+00:00",
+   "authors": [
+    {
+     "name": "Nils Matthiesen"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb2c1cc7",
+   "_first_seen": "2026-12-21T08:25:33+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb2c59e4": {
+   "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+   "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+   "content_html": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) employees of blockchain and cryptocurrency companies with an aim to steal virtual assets. \n \n\"TraderTraitor actors operated a fictitious company, 'CITA",
+   "date_published": "2026-12-21T07:54:39+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgqsEnUu4JBTOeYHV5xwUq3fJ8anAxhrYwWWJL3EpB3v_uCHLU8REnC6E1TX4kq3xMDdPGfpnl-n_CIIikjxvoc1L_L-aspJqmZBwZ1eUm61iY2SA98kgQsuj873VpZq9W7FN05oQFP1oJ1j2TVoYEn1eOaY66RLpg84dh4Ztz7on2HAK6dPOtXqW1udJA/s1600/northkorea-blockchain.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb2c59e4",
+   "_first_seen": "2026-12-21T08:25:33+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb2e160d": {
+   "title": "KI-Sicherheit: KI-Agenten schreiben Gedichte und trainieren eine \"Tochter\"",
+   "url": "https://www.golem.de/news/ki-sicherheit-ki-agenten-schreiben-gedichte-und-trainieren-eine-tochter-2612-216588.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216588-615111-615109_rc.jpg\" width=\"416\" height=\"234\" alt=\"216588-615111-615109_rc.jpg\">Statt Chips zu optimieren, schrieben KI-Agenten von OpenAI Gedichte und planten eine Hochzeit. Nun ist das Modell gestoppt. (<a href=\"https://www.golem.de/specials/openai/\">OpenAI</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216588&amp;page=1&amp;ts=1797838321\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-21T07:36:47+00:00",
+   "authors": [
+    {
+     "name": "Nils Matthiesen"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb2e160d",
+   "_first_seen": "2026-12-21T08:25:33+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb289aae": {
+   "title": "heise-Angebot: c’t-Webinar: Copilot kann mehr als chatten – Microsofts KI ausreizen",
+   "url": "https://www.heise.de/news/c-t-Webinar-Copilot-kann-mehr-als-chatten-Microsofts-KI-ausreizen-11560919.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/c-t-Webinar-Copilot-kann-mehr-als-chatten-Microsofts-KI-ausreizen-11560919.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/7/2/6/Copilot_ticker_1920x1080-10d87c023d5830ae.png\" alt=\"Illustration eines roten Propellerflugzeugs mit einer Person und einem Roboter als Copiloten in Pilotenuniform.\"></a></p><p>Wer Copilot nur für schnelle Antworten nutzt, verschenkt nützliche Funktionen. Das Webinar zeigt Vorlagen, Teamarbeit und Arbeitsbereiche.</p>",
+   "date_published": "2026-12-21T07:10:22+00:00",
+   "authors": [
+    {
+     "name": "Anke Brandt"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb289aae",
+   "_first_seen": "2026-12-21T08:25:33+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb297ea1": {
+   "title": "Bilger will Ticketschranken an deutschen Bahnhöfen testen",
+   "url": "https://www.heise.de/news/Bilger-will-Ticketschranken-an-deutschen-Bahnhoefen-testen-11567476.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Bilger-will-Ticketschranken-an-deutschen-Bahnhoefen-testen-11567476.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/0/2/2/shutterstock_2581995067-cf30b3489a4122da.jpeg\" alt=\"Reihe von automatischen Ticket-Sperren in einer U-Bahn-Station\"></a></p><p>In Frankreich oder Großbritannien geht es nur mit Ticket zum Gleis. In Deutschland wird meist erst im Zug geprüft. Der Verkehrsminister plant Tests.</p>",
+   "date_published": "2026-12-21T07:01:09+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb297ea1",
+   "_first_seen": "2026-12-21T08:25:33+00:00"
   }
  }
 }
