@@ -1,166 +1,12 @@
 {
- "updated": "2026-12-21T11:59:46+00:00",
+ "updated": "2026-12-21T12:54:47+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-20T10:43:29+00:00",
-  "newest": "2026-12-21T11:49:48+00:00",
-  "new_items": 12
+  "oldest": "2026-12-20T13:31:39+00:00",
+  "newest": "2026-12-21T12:52:20+00:00",
+  "new_items": 14
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7646721a77": {
-   "title": "G20-Gipfel: USA und China wollen bei Halbleitern kooperieren",
-   "url": "https://www.golem.de/news/g20-gipfel-usa-und-china-wollen-bei-halbleitern-kooperieren-2612-216455.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216455-614404-614402_rc.jpg\" width=\"416\" height=\"234\" alt=\"216455-614404-614402_rc.jpg\">Zuletzt verschärften die USA Beschränkungen bei Chips und Halbleiterfertigung. Trump und Xi sollen nun eine engere Zusammenarbeit vereinbart haben. (<a href=\"https://www.golem.de/specials/china/\">China</a>, <a href=\"https://www.golem.de/specials/nvidia/\">Nvidia</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216455&amp;page=1&amp;ts=1797424982\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-16T12:51:53+00:00",
-   "authors": [
-    {
-     "name": "Johannes Hiltscher"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646721a77",
-   "_first_seen": "2026-12-16T12:55:35+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764673d680": {
-   "title": "UK government clears BT's TalkTalk takeover despite competition alarm bells",
-   "url": "https://www.theregister.com/networks/2026/12/16/uk-government-clears-bts-talktalk-takeover-despite-competition-alarm-bells/5316996",
-   "content_html": "The UK government has cleared BT's rescue takeover of TalkTalk despite competition concerns, arguing that further scrutiny could threaten vital broadband and phone services. Lisa Nandy, Secretary of State for the Department for Digital, Culture, Media and Sport (DCMS), said the risk of disruption to emergency services, hospitals, defense sites, and vulnerable customers outweighed any worries about competition identified by the Competition and Markets Authority (CMA). She declined to refer the deal for an in-depth Phase 2 investigation. \"TalkTalk networks are a lifeline for over 2.5 million UK customers, among them emergency services, vulnerable people and critical national infrastructure,\" Nandy said. \"In these exceptional circumstances, the risks to lives and the economy are too serious to ignore. My decision to clear the merger puts public safety first.\" TalkTalk, which provides broadband internet, phone, and pay television services, went into administration on October 5, and BT Group acquired its consumer and wholesale businesses the same day. At the time, BT claimed it had stepped in after a prolonged sale process failed to find a buyer for the business. But the whole issue is complicated by the fact that Openreach, BT Group's wholesale arm, was also TalkTalk's largest creditor. Nandy issued a Public Interest Intervention Notice under section 42 of the Enterprise Act 2002, allowing her to consider the wider public interest alongside competition concerns, pending a report from the CMA. That report [PDF] states that on the available evidence, it was inevitable that TalkTalk would have been unable to meet its financial obligations in the near future, and it would have exited the market. However, the CMA also says there was a realistic alternative to compulsory liquidation, that being the sale of the TalkTalk businesses to other buyers. An alternative bid combination (one bidder for TalkTalk Consumer, and another for the PXC wholesale biz) was still being negotiated as of early October, and the CMA concludes that, without the BT bid, Openreach would have had a strong incentive to back the alternative rather than see TalkTalk liquidated, because it was the company's largest creditor. The CMA found a realistic prospect that competition would be substantially reduced in retail fixed broadband, wholesale broadband access, and wholesale leased lines. It raised concerns about the impact on alternative network operators that compete with Openreach too. It expects BT to use Openreach's network to supply PXC's retail customers, potentially depriving altnets of an important route to market. The report clarifies that PXC's existing contracts with several altnets were excluded from the acquisition, rather than transferred to the acquired business. Megabuyte senior analyst Tom Oughton was critical of the decision, saying that TalkTalk was clearly in trouble, but the alternative noted by the CMA was a viable option. \"The CMA investigation found that there were two credible buyers (one for each division), and the key blocker was Openreach, who was unwilling to budge on waiving payments due. Whilst this is understandable, it feels as though Openreach railroaded the process to allow BT (its parent) to acquire TalkTalk,\" Oughton said. \"It is noteworthy that today's government release doesn't even address the negative impact on wholesale competition,\" he added. The CMA puts the combined business's retail fixed-broadband market share at 30-40 percent. In wholesale leased lines, it lists BT Wholesale at 20-30 percent and PXC at 30-40 percent. \"It is hard to see how this is anything but a negative outcome for the UK telecoms market. There is also the irony that whilst BT has been allowed to keep TalkTalk, its major competitor VMO2 has been barred by the CMA from acquiring Netomnia.\" BT Group naturally welcomed the news. Chief executive Allison Kirkby said in a statement: \"With the approval process concluded, BT can now get on with properly looking after TalkTalk's many customers, stabilising and securing the wider business, and integrating it into BT. There is nothing TalkTalk customers need to do, as their services will continue as normal.\" ®",
-   "date_published": "2026-12-16T12:39:43+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5316007&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764673d680",
-   "_first_seen": "2026-12-16T12:55:35+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764673d67d": {
-   "title": "Cybercrooks go shopping for customer data at The Range, Homebase, and Wilko",
-   "url": "https://www.theregister.com/security/2026/12/16/cybercrooks-go-shopping-for-customer-data-at-the-range-homebase-and-wilko/5316969",
-   "content_html": "CDS Superstores, which operates The Range, Homebase, and Wilko, has disclosed a cyberattack exposing customers' account and order information. The Range customers' names, email addresses, and telephone numbers were affected. Order details, including order numbers and delivery and billing addresses, may also have been accessed. Those who paid for their orders using a card may also have had limited payment information accessed, including cardholder names, expiry dates, card types, and masked card numbers. Full card numbers, CVVs, and bank account details were unaffected, CDS said. The Range's stored passwords were encrypted, but the company recommends changing them \"as a precaution.\" Homebase and Wilko customers' account and payment information were unaffected, but names, email addresses, delivery addresses, telephone numbers, and order numbers may have been accessed. \"The Range account passwords were encrypted, meaning they were not stored as readable text. Although this provides a level of protection, there remains a risk that someone could obtain or work out a password and attempt to access accounts where it has been used,\" CDS said. CDS warned that criminals could use the exposed information to impersonate its brands, banks, or other trusted organizations. Customers should avoid suspicious links and never share passwords or one-time security codes. Anyone who reused their The Range password elsewhere should change it on those accounts too, the company said. CDS said customers can continue shopping on its websites and existing orders have not been disrupted. The company said it reported the attack to the data protection authorities and is working with external cyber experts to bolster its security systems. CDS's cyberattack is the latest in a string of similar incidents reported by UK retailers and other high-profile organizations in recent weeks. ®",
-   "date_published": "2026-12-16T12:39:43+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=259272&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764673d67d",
-   "_first_seen": "2026-12-16T12:55:35+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76467c8313": {
-   "title": "Trend Micro Hacked via NemesIIS Vulnerability",
-   "url": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2025/08/Trend-Micro.jpeg\" alt=\"Trend-Micro.jpeg\"></p><p>Attackers exploited NemesIIS on one of Trend Micro’s IIS servers to steal partner portal usernames, passwords and contact details.</p> \n<p>The post <a href=\"https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/\">Trend Micro Hacked via NemesIIS Vulnerability</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-16T12:34:53+00:00",
-   "authors": [
-    {
-     "name": "Eduard Kovacs"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76467c8313",
-   "_first_seen": "2026-12-16T12:55:35+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76467cba11": {
-   "title": "heise+ | Jourist ScanFellow: Mobile Aufsichtkamera für schnelle Dokumentenscans im Test",
-   "url": "https://www.heise.de/tests/Jourist-ScanFellow-Mobile-Aufsichtkamera-fuer-schnelle-Dokumentenscans-im-Test-11503428.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "content_html": "<p><a href=\"https://www.heise.de/tests/Jourist-ScanFellow-Mobile-Aufsichtkamera-fuer-schnelle-Dokumentenscans-im-Test-11503428.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/1/9/0/5/9/3/rop.Aufsichts-2037924785-wod_mibu_frei_digi-ade6e64a38545d0c.jpeg\" alt=\"\"></a></p><p>Die günstige Dokumentenkamera ScanFellow DS130 von Jourist ist samt Ablage einklappbar und braucht nur Strom von iPad oder Notebook. Wir haben sie getestet.</p>",
-   "date_published": "2026-12-16T12:33:16+00:00",
-   "authors": [
-    {
-     "name": "Rudolf Opitz"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76467cba11",
-   "_first_seen": "2026-12-16T12:55:35+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76467cba10": {
-   "title": "Android Canary: Google testet App-Badges mit Zählfunktion",
-   "url": "https://www.heise.de/news/Android-Canary-2612-Notification-Badges-fuer-Apps-und-Barrierefreiheitsoptionen-11563116.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Android-Canary-2612-Notification-Badges-fuer-Apps-und-Barrierefreiheitsoptionen-11563116.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/8/3/0/android-canary-2612-12176b1f0ed6f581.png\" alt=\"Ein Smartphone zeigt Einstellungen für Benachrichtigungskennzeichen.\"></a></p><p>Googles Canary-Channel für Android erhält ein Update: App-Icons zeigen die Anzahl von Benachrichtigungen an, zudem gibt es neue Barrierefreiheitsoptionen.</p>",
-   "date_published": "2026-12-16T12:33:16+00:00",
-   "authors": [
-    {
-     "name": "Andreas Floemer"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76467cba10",
-   "_first_seen": "2026-12-16T12:55:35+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76467d0a3d": {
-   "title": "(g+) Karriere in der Softwareentwicklung: Wie man noch Seniorentwickler wird, wenn KI die Juniorarbeit übernimmt",
-   "url": "https://www.golem.de/news/karriere-in-der-softwareentwicklung-wie-man-noch-seniorentwickler-wird-wenn-ki-die-juniorarbeit-uebernimmt-2612-216417.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216417-614231-614229_rc.jpg\" width=\"416\" height=\"234\" alt=\"216417-614231-614229_rc.jpg\"> 70 Prozent weniger Einstiegsstellen in der Softwareentwicklung: Wir rechnen vor, was es kostet, Juniors auszubilden und Seniors später einzukaufen. Eine Analyse von Benedikt Matthes (<a href=\"https://www.golem.de/specials/ki/\">KI</a>, <a href=\"https://www.golem.de/specials/server/\">Server</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216417&amp;page=1&amp;ts=1797424202\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-16T12:31:08+00:00",
-   "authors": [
-    {
-     "name": "Benedikt Matthes"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76467d0a3d",
-   "_first_seen": "2026-12-16T12:55:35+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76467d0a36": {
-   "title": "Anzeige: Reiserouter von GL.iNet mit Wi-Fi 7 zum Tiefpreis bei Amazon",
-   "url": "https://www.golem.de/news/anzeige-reiserouter-von-gl-inet-mit-wi-fi-7-zum-tiefpreis-bei-amazon-2612-216453.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216453-614381-614379_rc.jpg\" width=\"416\" height=\"234\" alt=\"216453-614381-614379_rc.jpg\">Der Reiserouter GL.iNet Beryl 7 mit Wi-Fi 7, OpenWRT und VPN für sichere Verbindungen unterwegs ist bei Amazon stark reduziert. (<a href=\"https://www.golem.de/specials/router/\">Router</a>, <a href=\"https://www.golem.de/specials/netzwerk/\">Netzwerk</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216453&amp;page=1&amp;ts=1797423722\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-16T12:31:08+00:00",
-   "authors": [
-    {
-     "name": "Antje Lüth"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76467d0a36",
-   "_first_seen": "2026-12-16T12:55:35+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76467d7b5b": {
-   "title": "Rebuild the planet",
-   "url": "https://thehackernews.com/2026/12/rebuild-planet.html",
-   "content_html": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it. \n \nI hope I’m not making that mistake again right now. \n \nEvery single person and company I’ve talked to with frontier access is staring at a wall. We are too. We’re finding more terrible vulnerabilities than we know how to upstream, and they’re coming in",
-   "date_published": "2026-12-16T12:28:00+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBQR7I2o2E1FIcR4RO8tnXM4H4DaileZUTMK-d7vzV1XNj1BMddHv2oTSd2IPMTI8KIffU_8_DQH0p0Lv84cGgW3NyeZy2qNf2fWBepWgMPAvX5bQZYLKBbsQKjJG8KqHC_bLdLxSWI5zlJo-eA44MI_e9JLpxoB6snWfOoZve6NKDHV2ZCjA4Bs1KnNo/s1600/planet.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76467d7b5b",
-   "_first_seen": "2026-12-16T12:55:35+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76467886c3": {
-   "title": "Hacking the Law",
-   "url": "https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html",
-   "content_html": "<p>In 2021 I first <a href=\"https://www.schneier.com/academic/archives/2021/04/the-coming-ai-hackers.html\">wrote about</a> AIs finding loopholes—vulnerabilities and exploits—in the tax code, and in law in general.</p> \n<p>Someone <a href=\"https://lexifina.com/blog/searching-the-tax-code-for-loopholes\">just</a> <a href=\"https://lexifina.com/blog/formalizing-the-us-tax-code\">compiled</a> a LEAN proof to find loopholes in the US tax code, and then in the <a href=\"https://lexifina.com/blog/detecting-novel-tax-loopholes-using-formal-methods\">tax law</a> of 202 countries.</p> \n<p>This is all early days for this sort of thing, but really interesting. Don’t think of it as AIs automatically finding tax loopholes and filing returns. Think of them as highlighting candidate loopholes, which get verified by human hackers—attorneys and accountants—before use. I’m sure this kind of thing is happening in the basements of large investment banks right now.</p> \n<p>Separately, <a href=\"https://archive.codenewsletter.ai/2130939600399106551\">someone else</a> formalized the Indian constitution in LEAN.</p>",
-   "date_published": "2026-12-16T12:06:27+00:00",
-   "authors": [
-    {
-     "name": "Bruce Schneier"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76467886c3",
-   "_first_seen": "2026-12-16T12:55:35+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646791542": {
-   "title": "Android Canary 2612: Notification-Badges für Apps und Barrierefreiheitsoptionen",
-   "url": "https://www.heise.de/news/Android-Canary-2612-Notification-Badges-fuer-Apps-und-Barrierefreiheitsoptionen-11563116.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Android-Canary-2612-Notification-Badges-fuer-Apps-und-Barrierefreiheitsoptionen-11563116.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/8/3/0/android-canary-2612-12176b1f0ed6f581.png\" alt=\"Ein Smartphone zeigt Einstellungen für Benachrichtigungskennzeichen.\"></a></p><p>Googles Canary-Channel für Android erhält ein Update: App-Icons zeigen die Anzahl von Benachrichtigungen an, zudem gibt es neue Barrierefreiheitsoptionen.</p>",
-   "date_published": "2026-12-16T12:02:30+00:00",
-   "authors": [
-    {
-     "name": "Andreas Floemer"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646791542",
-   "_first_seen": "2026-12-16T12:55:35+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e76468aa37d": {
    "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
    "url": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
@@ -9491,6 +9337,204 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bb4b1bc1",
    "_first_seen": "2026-12-21T11:59:46+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb464e6d": {
+   "title": "Khazna: Emiratisches Unternehmen will KI-Rechenzentrum bei Berlin bauen",
+   "url": "https://www.golem.de/news/khazna-emiratisches-unternehmen-will-ki-rechenzentrum-bei-berlin-bauen-2612-216611.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216611-615191-615189_rc.jpg\" width=\"416\" height=\"234\" alt=\"216611-615191-615189_rc.jpg\">Bis zu fünf Milliarden Euro könnten investiert werden. Der Bau des KI-Rechenzentrums soll auf Bundesebene verhandelt werden. (<a href=\"https://www.golem.de/specials/ki/\">KI</a>, <a href=\"https://www.golem.de/specials/rechenzentrum/\">Rechenzentrum</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216611&amp;page=1&amp;ts=1797857162\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-21T12:52:20+00:00",
+   "authors": [
+    {
+     "name": "Johannes Hiltscher"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb464e6d",
+   "_first_seen": "2026-12-21T12:54:47+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb464e5d": {
+   "title": "Anzeige: Ultrawide-Gaming-Monitor mit 34 Zoll und 240 Hz unter 250 Euro bei Amazon",
+   "url": "https://www.golem.de/news/anzeige-ultrawide-gaming-monitor-mit-34-zoll-und-240-hz-unter-250-euro-bei-amazon-2612-216612.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216612-615200-615198_rc.jpg\" width=\"416\" height=\"234\" alt=\"216612-615200-615198_rc.jpg\">Der Amzfast AMZG34C8Pro schafft 240 Hertz auf 34 Zoll Breitbild und rutscht im Angebot preislich auf das Niveau eines guten 27-Zöllers. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>, <a href=\"https://www.golem.de/specials/tv-und-monitore/\">TV &amp; Monitore</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216612&amp;page=1&amp;ts=1797857042\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-21T12:52:20+00:00",
+   "authors": [
+    {
+     "name": "Boris Connemann"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb464e5d",
+   "_first_seen": "2026-12-21T12:54:47+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb47990e": {
+   "title": "heise+ | Seestar S30 Plus: Günstiges und kompaktes Smart-Teleskop im Test",
+   "url": "https://www.heise.de/tests/Seestar-S30-Plus-Guenstiges-und-kompaktes-Smart-Teleskop-im-Test-11542260.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/tests/Seestar-S30-Plus-Guenstiges-und-kompaktes-Smart-Teleskop-im-Test-11542260.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/0/2/6/3/IMG_3447_mibu_frei_digi-ab0917f751480488.jpeg\" alt=\"Ein smartes Teleskop auf einem kleinen Stativ auf hellem Hintergrund\"></a></p><p>Das Seestar S30 Plus findet und fotografiert Himmelsobjekte selbstständig. Im Test gelang das mit Nebeln und dem Mond. Das kleine Teleskop hat aber Grenzen.</p>",
+   "date_published": "2026-12-21T12:41:42+00:00",
+   "authors": [
+    {
+     "name": "Mario Keller"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb47990e",
+   "_first_seen": "2026-12-21T12:54:47+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb47a159": {
+   "title": "(g+) Agentische App-Builder: Wenn die Fachabteilung ihre Software selbst entwickelt",
+   "url": "https://www.golem.de/news/agentische-app-builder-wenn-die-fachabteilung-ihre-software-selbst-entwickelt-2612-216577.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216577-615027-615025_rc.jpg\" width=\"416\" height=\"234\" alt=\"216577-615027-615025_rc.jpg\">Mit Replit können Fachabteilungen eigene Apps entwickeln. Unser Test zeigt, wann es weiterhin die IT braucht. Ein Praxistest von Fabian Deitelhoff (<a href=\"https://www.golem.de/specials/ki/\">KI</a>, <a href=\"https://www.golem.de/specials/api/\">API</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216577&amp;page=1&amp;ts=1797856202\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-21T12:41:27+00:00",
+   "authors": [
+    {
+     "name": "Fabian Deitelhoff"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb47a159",
+   "_first_seen": "2026-12-21T12:54:47+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb404ba2": {
+   "title": "Eurostar passengers taken for a ride in pre-Christmas data breach",
+   "url": "https://www.theregister.com/cyber-crime/2026/12/21/eurostar-passengers-taken-for-a-ride-in-pre-christmas-data-breach/5317895",
+   "content_html": "Eurostar has become the latest big-name business to suffer a pre-Christmas data breach, warning passengers that hackers may have got their hands on personal information and details of their upcoming journeys. The high-speed rail operator, which runs services connecting the UK, France, Belgium, the Netherlands, and Germany, confirmed on Sunday that it detected unauthorized activity on December 17 involving a third-party software application. According to a customer notification published by FrenchBreaches, which first reported the incident, potentially compromised data includes passenger names, email addresses, telephone numbers, dates of birth, booking references, travel dates, routes, and even seat numbers. Requests for travel assistance may also have been exposed. Eurostar told Reuters that no customer payment information, passport details, or passwords were compromised, and that it had moved to contain the incident and launched an investigation with its cybersecurity team. The company says it has notified all affected customers, although it has yet to disclose how many passengers are caught up in the breach or identify the supplier at the center of it. The Register has asked Eurostar for more details. While payment information may have escaped unscathed, the booking data could prove particularly useful to scammers looking to capitalize on the Christmas travel rush. Fraudulent emails purporting to notify passengers of cancellations or last-minute changes to their journeys are likely to be considerably more convincing if they contain genuine booking references and departure dates. Eurostar is advising customers to be suspicious of unexpected communications relating to their journeys, particularly those requesting payment or personal information. Eurostar isn't the only European rail operator dealing with the fallout from a cyberattack in the run-up to Christmas. Spain's state-owned rail operator Renfe disclosed a breach on Friday, confirming that hackers stole customers' email addresses, phone numbers, hashed passwords, and loyalty card numbers after breaking into its corporate systems. There's nothing to suggest the incidents are connected. It's been a particularly miserable December for the cybersecurity teams of businesses catering to Britain's holidaymakers. Airlines Ryanair, Jet2, and Wizz Air have all disclosed data breaches in recent weeks, as have budget hotel chains Premier Inn and Travelodge. Those staying at home for Christmas haven't fared much better. UK supermarket giant Sainsbury's warned British customers last week that their personal information may have been compromised through its Christmas Food to Order website, following a breach affecting Tesco's rapid delivery service. Meanwhile, a break-in at local e-commerce software outfit Yotpo has exposed customer information belonging to a number of its clients, including Liverpool FC and Wimbledon. With four days still to go until Christmas, there's seemingly no shortage of personal data for cybercrooks to unwrap. ®",
+   "date_published": "2026-12-21T12:35:56+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5317911&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb404ba2",
+   "_first_seen": "2026-12-21T12:54:47+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb40ee45": {
+   "title": "Kundendaten abgeflossen: Ikea warnt vor Datenpanne bei Dienstleister",
+   "url": "https://www.golem.de/news/kundendaten-abgeflossen-ikea-warnt-vor-datenpanne-bei-dienstleister-2612-216610.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216610-615195-615193_rc.jpg\" width=\"416\" height=\"234\" alt=\"216610-615195-615193_rc.jpg\">Ein Angreifer ist bei dem Dienstleister Yotpo an Daten der Ikea-Kundschaft gelangt. Auch der Refurbished-Händler Asgoodasnew ist betroffen. (<a href=\"https://www.golem.de/specials/datenleck/\">Datenleck</a>, <a href=\"https://www.golem.de/specials/cyberwar/\">Cyberwar</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216610&amp;page=1&amp;ts=1797855842\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-21T12:30:59+00:00",
+   "authors": [
+    {
+     "name": "Marc Stöckel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb40ee45",
+   "_first_seen": "2026-12-21T12:54:47+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb41fac2": {
+   "title": "Datenlecks bei IKEA, mydealz, Yodeck, Eurostar und Native Instruments",
+   "url": "https://www.heise.de/news/Datenlecks-bei-IKEA-mydealz-Yodeck-Eurostar-und-Native-Instruments-11567912.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Datenlecks-bei-IKEA-mydealz-Yodeck-Eurostar-und-Native-Instruments-11567912.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/2/4/4/2025-05-16-0101-Dataleak-732961df155da181.jpeg\" alt=\"Binärcode aus Nullen und Einsen, unterbrochen von dem roten Schriftzug DATALEAK\"></a></p><p>Cyberkriminelle haben Daten von IKEA, mydealz, Yodeck, Eurostar und Native Instruments abgezogen. Teils gelang das durch Einbrüche bei Dienstleistern.</p>",
+   "date_published": "2026-12-21T12:22:54+00:00",
+   "authors": [
+    {
+     "name": "Dirk Knop"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb41fac2",
+   "_first_seen": "2026-12-21T12:54:47+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb4253fb": {
+   "title": "Microsoft: Nadella warnt vor KI-Fortschritt als Dauersteuer auf Cyberabwehr",
+   "url": "https://www.golem.de/news/microsoft-nadella-warnt-vor-ki-fortschritt-als-dauersteuer-auf-cyberabwehr-2612-216606.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216606-615179-615177_rc.jpg\" width=\"416\" height=\"234\" alt=\"216606-615179-615177_rc.jpg\">Jeder KI-Fortschritt verteuere die Cyberabwehr, warnt Satya Nadella. Er will daher eine Abwehr-KI zum Preis der reinen Rechenleistung. (<a href=\"https://www.golem.de/specials/security/\">Security</a>, <a href=\"https://www.golem.de/specials/microsoft/\">Microsoft</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216606&amp;page=1&amp;ts=1797855001\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-21T12:20:18+00:00",
+   "authors": [
+    {
+     "name": "Nils Matthiesen"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb4253fb",
+   "_first_seen": "2026-12-21T12:54:47+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb43a2ff": {
+   "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+   "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+   "content_html": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. \n \nThe threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones, according to ESET. The platform is said to have transitioned from a web-only version to offering an operating",
+   "date_published": "2026-12-21T12:10:49+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjttB2me-L8ssX4qm89vPFXEQ9C_CK6NprcqulORTdcWNpyQH6KrpEE1GaiHjL6r8o8wMrbv07EiCTSkSRPHyDOAQhh45xOmbqQhIVuAw-daQZjN0Adih_Wm6CLfe9-ys8gb7rMvI_PaUiXzsG34AD0_SpX81f9SoVEbxeRefUBb6uohxyk9R2jmcWRMYss/s1600/android-ios.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb43a2ff",
+   "_first_seen": "2026-12-21T12:54:47+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb43a2ee": {
+   "title": "Your Post-Quantum Migration Needs Five Deadlines",
+   "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+   "content_html": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. \n \nBoth moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the math behind ML-KEM and ML-DSA. It does not break either standard, and NIST says it remains confident in both. Even so, the NSA on Dec. 2 and",
+   "date_published": "2026-12-21T12:10:49+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDVqOATyH-VBjRpry9igk1SST5siF-ts5ULVGMmZF62WkkY5kjUFORpqOp8Yr-dKR1iEbIFG6_DMtMeiFhB5rsLtisHphuIBCdrURuwqJ-6kxfwQvH85eBt46P2QuXtr870w-tXjPcXE52wRMO1tp51Xn-rcYqW8TOrlaA59fZcBfwfTlbWwTz4LfPbpc/s1600/post-token.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb43a2ee",
+   "_first_seen": "2026-12-21T12:54:47+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb4c48fb": {
+   "title": "Meta Spies on Muse Conversations",
+   "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+   "content_html": "<p>Of course Meta is spying on your conversations with its AI models—how could they resist? Now they’ve made it official, with something called “<a href=\"https://muse.ai/blog/muse-interests-connector\">interests</a>“:</p> \n<blockquote><p>We are introducing Interests, an optional new connector that enables Muse to share your interests with Meta’s other apps, including Instagram and Facebook. This will help personalize your experience and show you better content, including more relevant ads and shopping recommendations.</p></blockquote> \n<p>Basically, they will use your Muse conversations to target ads.</p> \n<p>Their announcement talks a lot about putting users in control, but we know how that goes. The controls will be hard to find, and the defaults will change. Right now this feature is default off for existing users, but default on for new users.</p> \n<p><a href=\"https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/\">More</a>:</p> \n<blockquote><p>Meta says that Interests summaries will not include highly personal information, such as your religious beliefs and sexual orientation, and will instead focus on listing your tastes, hobbies and preferences. In addition, you’ll have full visibility of your summary and will be able to edit it as you see fit. To do so, you’ll have to go into Muse’s Settings and open the Interests connector. From there, you’ll be able to ask the agent to remove interests you don’t want to share with Meta’s other apps.</p></blockquote>",
+   "date_published": "2026-12-21T12:06:09+00:00",
+   "authors": [
+    {
+     "name": "Bruce Schneier"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb4c48fb",
+   "_first_seen": "2026-12-21T12:54:47+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb4ca0bd": {
+   "title": "Softwareauswahl für die Webentwicklung: Von Bauchgefühlen und anderen Metriken",
+   "url": "https://www.heise.de/blog/Softwareauswahl-fuer-die-Webentwicklung-Von-Bauchgefuehlen-und-anderen-Metriken-11559530.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/blog/Softwareauswahl-fuer-die-Webentwicklung-Von-Bauchgefuehlen-und-anderen-Metriken-11559530.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/0/2/2/shutterstock_2738999115-5c4760a011d8f973.jpeg\" alt=\"Abstrakte Darstellung eines Datenstroms mit binären Zahlen, der zu Programmcode verarbeitet wird.\"></a></p><p>Am Beispiel eines neuen Frameworks berichtet die Webentwicklung von heise online über ihren Auswahlprozess für Software.</p>",
+   "date_published": "2026-12-21T12:03:47+00:00",
+   "authors": [
+    {
+     "name": "Rainald Menge-Sonnentag"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb4ca0bd",
+   "_first_seen": "2026-12-21T12:54:47+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb4ca0b5": {
+   "title": "Made-in-Europe-Quoten für E-Autos weiter umstritten",
+   "url": "https://www.heise.de/news/Verbrenner-Aus-und-Made-in-Europe-bleiben-2027-auf-der-Agenda-11568020.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Verbrenner-Aus-und-Made-in-Europe-bleiben-2027-auf-der-Agenda-11568020.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/2/9/8/Elektroauto_Renault_4_E-Tech_150-e5e715340bf41823.png\" alt=\"Elektroauto Renault 4 E-Tech 150\"></a></p><p>Die EU-Staaten verhandeln über die Zukunft des Verbrenners und Fördergelder für Elektroautos. Kurz vor Weihnachten bleibt eine Einigung weiter aus.</p>",
+   "date_published": "2026-12-21T12:03:47+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb4ca0b5",
+   "_first_seen": "2026-12-21T12:54:47+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb4d3590": {
+   "title": "Jolla Smartpad: Linux-Tablet mit On-Board-KI und E-Ink-Zusatzdisplay",
+   "url": "https://www.golem.de/news/jolla-smartpad-linux-tablet-mit-on-board-ki-und-e-ink-zusatzdisplay-2612-216607.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216607-615183-615181_rc.jpg\" width=\"416\" height=\"234\" alt=\"216607-615183-615181_rc.jpg\">Jollas Smartpad ist ein 8,4-Zoll-Tablet mit Linux-basiertem Sailfish OS. Über ein E-Ink-Cover mit Touchdisplay lässt sich auch lesen. (<a href=\"https://www.golem.de/specials/jolla/\">Jolla</a>, <a href=\"https://www.golem.de/specials/linux/\">Linux</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216607&amp;page=1&amp;ts=1797854042\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-21T11:59:50+00:00",
+   "authors": [
+    {
+     "name": "Tobias Költzsch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb4d3590",
+   "_first_seen": "2026-12-21T12:54:47+00:00"
   }
  }
 }
