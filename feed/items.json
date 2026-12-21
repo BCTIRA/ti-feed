@@ -1,64 +1,12 @@
 {
- "updated": "2026-12-21T17:55:50+00:00",
+ "updated": "2026-12-21T18:31:44+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-21T10:32:39+00:00",
-  "newest": "2026-12-21T17:55:34+00:00",
-  "new_items": 6
+  "oldest": "2026-12-21T10:38:56+00:00",
+  "newest": "2026-12-21T18:23:11+00:00",
+  "new_items": 4
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7646a058b8": {
-   "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-   "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/10/28/Oracle-headpic.jpg\" alt=\"Oracle-headpic.jpg\"></p>A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
-   "date_published": "2026-12-16T18:20:47+00:00",
-   "authors": [
-    {
-     "name": "Bill Toulas"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646a058b8",
-   "_first_seen": "2026-12-16T18:28:54+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646a0d2df": {
-   "title": "FAQ: Grundlegende Fragen und Antworten zum digitalen Führerschein",
-   "url": "https://www.heise.de/ratgeber/FAQ-Grundlegende-Fragen-und-Antworten-zum-digitalen-Fuehrerschein-11528137.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/ratgeber/FAQ-Grundlegende-Fragen-und-Antworten-zum-digitalen-Fuehrerschein-11528137.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/3/1/2/0/digi_fuehrerschein2-87a4836af43a7182.jpeg\" alt=\"Ausschnitt eines deutschen Führerscheins mit dem Namen Christian Conrad Wölbert\"></a></p><p>Außer dem Fahrzeugschein kann man nun auch den Führerschein in der i-Kfz-App speichern. Wir beantworten die wichtigsten Fragen aus Nutzersicht.</p>",
-   "date_published": "2026-12-16T18:17:16+00:00",
-   "authors": [
-    {
-     "name": "Christian Wölbert"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646a0d2df",
-   "_first_seen": "2026-12-16T18:28:54+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646a0d2de": {
-   "title": "Angst vor KI-Katastrophen: Vier US-Bundesstaaten verklagen KI-Konzerne",
-   "url": "https://www.heise.de/news/Neue-US-Klage-Vier-Bundesstaaten-fordern-besseren-Schutz-vor-KI-Katastrophen-11563627.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Neue-US-Klage-Vier-Bundesstaaten-fordern-besseren-Schutz-vor-KI-Katastrophen-11563627.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/0/9/4/USA-Kapitol-Technologie-2d28459de064ea7d.jpeg\" alt=\"Das US-Kapitol mit einer amerikanischen Flagge vor einem blauen Hintergrund mit elektronischen Schaltkreisen.\"></a></p><p>Vier US-Bundesstaaten wollen per Klage einen Entwicklungsstopp riskanter KI erwirken. Sie führen die Warnungen der KI-Chefs gegen deren Unternehmen ins Feld.</p>",
-   "date_published": "2026-12-16T18:17:16+00:00",
-   "authors": [
-    {
-     "name": "Tomislav  Bezmalinović"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646a0d2de",
-   "_first_seen": "2026-12-16T18:28:54+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646a2efd4": {
-   "title": "Anzeige: Dyson-Sauger nur noch heute reduziert, Alternative kostet befristet 133 Euro",
-   "url": "https://www.golem.de/news/anzeige-dyson-sauger-nur-noch-heute-reduziert-alternative-kostet-befristet-133-euro-2612-216472.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216472-614486-614484_rc.jpg\" width=\"416\" height=\"234\" alt=\"216472-614486-614484_rc.jpg\">Ein beliebter Akustaubsauger mit 650-Watt-Motor kostet bei Amazon 132,99 Euro. Auch der Dyson Cyclone V10 ist reduziert - der aber nur heute. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216472&amp;page=1&amp;ts=1797443641\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-16T18:02:19+00:00",
-   "authors": [
-    {
-     "name": "Benjamin Gründken"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646a2efd4",
-   "_first_seen": "2026-12-16T18:28:54+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7646b9e6e5": {
    "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
    "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
@@ -9514,6 +9462,58 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bb7a7b6b",
    "_first_seen": "2026-12-21T17:55:50+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb70e7d6": {
+   "title": "Urteil: Keine Ende-zu-Ende-Pflicht bei Rechnungen",
+   "url": "https://www.heise.de/news/Urteil-Keine-Ende-zu-Ende-Pflicht-bei-Rechnungen-11568622.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Urteil-Keine-Ende-zu-Ende-Pflicht-bei-Rechnungen-11568622.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/6/1/0/shutterstock_1865015590-513af902d9aa4609.jpeg\" alt=\"Die Figur der Justizia mit verbundenen Augen und einer Waage.\"></a></p><p>Nach einem gehackten Postfach scheitert ein VW-Käufer vor Gericht mit einer Schadenersatzforderung. Anders als in einem ähnlichen Fall greift die DSGVO nicht.</p>",
+   "date_published": "2026-12-21T18:23:11+00:00",
+   "authors": [
+    {
+     "name": "Stefan Krempl"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb70e7d6",
+   "_first_seen": "2026-12-21T18:31:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb70e7cc": {
+   "title": "EU und Großbritannien wenden Zölle auf E-Autos vorerst ab",
+   "url": "https://www.heise.de/news/EU-und-Grossbritannien-wenden-Zoelle-auf-E-Autos-vorerst-ab-11568714.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/EU-und-Grossbritannien-wenden-Zoelle-auf-E-Autos-vorerst-ab-11568714.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/6/5/6/shutterstock_2324819355-b0c712600808645e.jpeg\" alt=\"Eine britische Flagge steckt in einer Europakarte\"></a></p><p>Großbritannien ist für europäische Elektroautos der größte Exportmarkt. Ab Januar drohten zehn Prozent Zoll. Kurz vor Jahresende kommt eine Erleichterung.</p>",
+   "date_published": "2026-12-21T18:23:11+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb70e7cc",
+   "_first_seen": "2026-12-21T18:31:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb72173b": {
+   "title": "Krankenhausdaten bei BinDoc: Neue Details zum Streit mit der Datenschutzaufsicht",
+   "url": "https://www.heise.de/news/Krankenhausdaten-bei-BinDoc-Neue-Details-zum-Streit-mit-der-Datenschutzaufsicht-11567944.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Krankenhausdaten-bei-BinDoc-Neue-Details-zum-Streit-mit-der-Datenschutzaufsicht-11567944.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/2/6/0/shutterstock_2296696029_ausschnitt-b9df3ab33f268051.jpeg\" alt=\"Person an einer Tastatur, drumherum befinden sich Symbole rund um das Thema Gesundheit.\"></a></p><p>Tübingens OB Boris Palmer schaltete sich im Streit um BinDoc beim Landesdatenschutz ein. Kritiker vermuten politischen Druck.</p>",
+   "date_published": "2026-12-21T18:13:56+00:00",
+   "authors": [
+    {
+     "name": "Marie-Claire Koch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb72173b",
+   "_first_seen": "2026-12-21T18:31:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb721731": {
+   "title": "EZB-Bankenaufsicht rät wegen Cyberangriffen zu einem Bargeldvorrat",
+   "url": "https://www.heise.de/news/EZB-Bankenaufsicht-raet-wegen-Cyberangriffen-zu-einem-Bargeldvorrat-11568676.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/EZB-Bankenaufsicht-raet-wegen-Cyberangriffen-zu-einem-Bargeldvorrat-11568676.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/6/3/7/shutterstock_784244164-f18e854b0b052517.jpeg\" alt=\"Eine Hand bedient das Tastenfeld an einem Geldausgabeautomaten.\"></a></p><p>Die EZB-Bankenaufseherin Anneli Tuominen empfiehlt Verbrauchern, wegen einer rasanten Zunahme von Cyberangriffen Bargeld für den Notfall vorzuhalten.</p>",
+   "date_published": "2026-12-21T18:13:56+00:00",
+   "authors": [
+    {
+     "name": "Carolin Riethmüller"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb721731",
+   "_first_seen": "2026-12-21T18:31:44+00:00"
   }
  }
 }
