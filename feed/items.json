@@ -1,108 +1,12 @@
 {
- "updated": "2026-12-21T17:11:46+00:00",
+ "updated": "2026-12-21T17:55:50+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-21T10:07:57+00:00",
-  "newest": "2026-12-21T17:08:29+00:00",
-  "new_items": 5
+  "oldest": "2026-12-21T10:32:39+00:00",
+  "newest": "2026-12-21T17:55:34+00:00",
+  "new_items": 6
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7646ac7bc2": {
-   "title": "Anzeige: Mit Power Automate Arbeitsabläufe in Microsoft 365 automatisieren",
-   "url": "https://www.golem.de/news/anzeige-mit-power-automate-arbeitsablaeufe-in-microsoft-365-automatisieren-2612-216372.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216372-614028-614026_rc.jpg\" width=\"416\" height=\"234\" alt=\"216372-614028-614026_rc.jpg\">Mit Microsoft Power Automate lassen sich wiederkehrende Aufgaben ohne Programmierung automatisieren. Ein zweitägiger Workshop vermittelt den Aufbau eigener Workflows. (<a href=\"https://www.golem.de/specials/golemakademie/\">Golem Karrierewelt</a>, <a href=\"https://www.golem.de/specials/serverapps/\">Server-Applikationen</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216372&amp;page=1&amp;ts=1797443101\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-16T17:51:27+00:00",
-   "authors": [
-    {
-     "name": "Golem Karrierewelt"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646ac7bc2",
-   "_first_seen": "2026-12-16T17:58:34+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646ad58b4": {
-   "title": "Neue US-Klage: Vier Bundesstaaten fordern besseren Schutz vor KI-Katastrophen",
-   "url": "https://www.heise.de/news/Neue-US-Klage-Vier-Bundesstaaten-fordern-besseren-Schutz-vor-KI-Katastrophen-11563627.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Neue-US-Klage-Vier-Bundesstaaten-fordern-besseren-Schutz-vor-KI-Katastrophen-11563627.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/0/9/4/USA-Kapitol-Technologie-2d28459de064ea7d.jpeg\" alt=\"Das US-Kapitol mit einer amerikanischen Flagge vor einem blauen Hintergrund mit elektronischen Schaltkreisen.\"></a></p><p>Vier US-Bundesstaaten wollen per Klage einen Entwicklungsstopp riskanter KI erwirken. Sie führen die Warnungen der KI-Chefs gegen deren Unternehmen ins Feld.</p>",
-   "date_published": "2026-12-16T17:45:25+00:00",
-   "authors": [
-    {
-     "name": "Tomislav  Bezmalinović"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646ad58b4",
-   "_first_seen": "2026-12-16T17:58:34+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646ae70c6": {
-   "title": "City of Omaha and surrounding county government offices closed after cyberattack",
-   "url": "https://therecord.media/omaha-and-county-offices-closed-cyberattack",
-   "content_html": "On Tuesday night, officials with Douglas County and the city of Omaha — the county seat — said its Health Department, General Assistance and Veterans Service offices will be closed on Wednesday due to the cyberattack.",
-   "date_published": "2026-12-16T17:38:06+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/omaha_0898fa037e.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646ae70c6",
-   "_first_seen": "2026-12-16T17:58:34+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646aface5": {
-   "title": "Democrats want AI datacenters to pay for their power habit",
-   "url": "https://www.theregister.com/on-prem/2026/12/16/democrats-want-ai-datacenters-to-pay-for-their-power-habit/5317077",
-   "content_html": "Democrats in Congress have proposed taxing the electricity that large datacenters use, aiming to raise more than $440 billion over a decade to help workers and families shoulder the costs of AI's expansion. Senators Elizabeth Warren and Lisa Blunt Rochester and Representative Brad Schneider introduced the Tax AI Data Centers Act [PDF] on December 15. The bill would tax electricity used by qualifying datacenters at 10 cents per kilowatt-hour for facilities with peak power demand of 20 MW to 500 MW, doubling to 20 cents per kilowatt-hour for those exceeding 500 MW. On his official website, Representative Schneider says large-scale server farm development, with its vast electricity use, is driving up household utility bills and is dominated by Big Tech companies that expect to win big from the AI boom. By taxing the energy used by these facilities, the federal government could generate revenue to address some of the key downsides of AI, such as layoffs, rising electricity bills, and growing economic inequality. \"It's important the US remains a global leader in this era of innovation. However, progress cannot come without guardrails and expectations the AI industry carries their weight,\" Schneider says. \"From higher utility bills to a strain on local resources, my constituents are concerned about the emergence of AI and the adverse effects of massive AI datacenters on their communities.\" The definition covers datacenters used wholly or partly for AI development, training, deployment, or operation. Mixed-use facilities could therefore qualify, although the proposed tax rates start at a peak demand of 20 MW. There are exceptions for datacenters exclusively owned or operated by higher education institutions, federally funded research and development centers, or federal, state, or local governments, as well as tribal governments and wholly owned tribal entities. The proposed rates would be adjusted annually for inflation from 2028. The bill would also require utility companies to report total and peak electricity consumption by large data campuses to the Treasury Department, ensuring compliance with the tax. The Democratic Party made major gains in the US midterms last month, with many candidates tapping into the growing anti-datacenter sentiment across America. Democratic control of both chambers from January gives supporters more scope to advance the proposal, but wouldn't guarantee its passage or protect it from a presidential veto. Unless enacted before the current Congress ends, the bill would also need to be reintroduced. Separately, Trump threatened a \"tremendous tax\" on American tech firms building datacenters overseas, arguing that the infrastructure should stay at home to preserve the country's AI lead over China. Senator Warren said the new legislation is needed to address the economic imbalance that AI is likely to cause. \"We cannot allow AI to rig our economy even further, minting new tech billionaires while working families get left in the dirt,\" she said. \"Our Tax AI Data Centers Act will make sure that the winnings from AI benefit everyone, not just the wealthy few, by generating nearly half a trillion dollars that we can invest directly into American families.\" ®",
-   "date_published": "2026-12-16T17:30:11+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=4094165&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646aface5",
-   "_first_seen": "2026-12-16T17:58:34+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646a8d9d8": {
-   "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-   "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-   "content_html": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. \n \nThe agency said it sends commands to the malware itself, over connections it has rerouted to its own servers, and the malware draws the warning on the",
-   "date_published": "2026-12-16T17:22:31+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMNIKsQhDTBTXvkjeRrwjB1ck4STFE_OFaTrIaBLU7aCP6LmUbb7F663JFcrjZQ4k8kQtqgHadsKnZHjrWo2GLeqrsRrgqanuXoFFTFSwsVEwNT7CHGoHeg6lGQbm_kxalhdK3XKZlGFtaI0S8VYPr4H_CD9el8QjfzqRZSP3fTqtMLUMNBYzQjkl_MIU/s1600/germany-malware.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646a8d9d8",
-   "_first_seen": "2026-12-16T17:58:34+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646a8d9c0": {
-   "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-   "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-   "content_html": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. \n \nThe access issue has been mitigated, and the maintainers do not believe users need to take any action. \n \nThe project's own checks have turned up no tampered artifacts",
-   "date_published": "2026-12-16T17:22:31+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSHqJ0jdjxMRu4XuG_ZuD3aYntaHlWX1Hr1r7T2bGzP1FY4_ajG9ErsDPdKarGoz3wKTVsniEiPxJ3_CzerwtSF4lfDJrwHiTHKW_p5Pplu4O0SXn2PtBlMTXG8ThJ9QuhYXhZ3jRkPrdCm3NE2jR35EK8GSy7ka3LvGCKd2p-H2kYFhZSr994rc0k2Wg/s1600/julia.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646a8d9c0",
-   "_first_seen": "2026-12-16T17:58:34+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7646a058b8": {
    "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
    "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
@@ -9530,6 +9434,86 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bb603e2a",
    "_first_seen": "2026-12-21T17:11:46+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb7c9f2b": {
+   "title": "E-Zigaretten-Verband wird Trusted Flagger für Vape-Markt",
+   "url": "https://www.heise.de/news/E-Zigaretten-Verband-wird-Trusted-Flagger-fuer-Vape-Markt-11568688.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/E-Zigaretten-Verband-wird-Trusted-Flagger-fuer-Vape-Markt-11568688.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/6/4/3/shutterstock_2557538339-b6e75a2d07c1eeda.jpeg\" alt=\"Ein Gesicht ist nah zu sehen, während eine E-Zigarette konsumiert wird und Rauch aufsteigt.\"></a></p><p>Der Verband des eZigarettenhandels erhält als fünfte Organisation in Deutschland den Status eines Trusted Flaggers unter dem Digital Services Act.</p>",
+   "date_published": "2026-12-21T17:55:34+00:00",
+   "authors": [
+    {
+     "name": "Falk Steiner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb7c9f2b",
+   "_first_seen": "2026-12-21T17:55:50+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb7c9f26": {
+   "title": "GPT-Ada: OpenAI macht Spitzen-KI zum exklusiven Geschäft",
+   "url": "https://www.heise.de/news/OpenAI-will-mit-exklusiver-Spitzen-KI-Geld-verdienen-11568640.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/OpenAI-will-mit-exklusiver-Spitzen-KI-Geld-verdienen-11568640.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/6/1/9/shutterstock_2395623655-3575ec4734eea0f9.jpeg\" alt=\"OpenAI-Logo auf einem grünen Schild an einer Gebäudefassade.\"></a></p><p>Wer künftig Zugang zu den leistungsfähigsten KI-Modellen bekommt, könnte auch eine Frage des Geldes sein. OpenAI will am Erfolg seiner Kunden mitverdienen.</p>",
+   "date_published": "2026-12-21T17:55:34+00:00",
+   "authors": [
+    {
+     "name": "Tomislav  Bezmalinović"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb7c9f26",
+   "_first_seen": "2026-12-21T17:55:50+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb7cb7ce": {
+   "title": "Anzeige: IT-Notfälle planen und den Geschäftsbetrieb aufrechterhalten",
+   "url": "https://www.golem.de/news/anzeige-it-notfaelle-planen-und-den-geschaeftsbetrieb-aufrechterhalten-2612-216422.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216422-614248-614246_rc.jpg\" width=\"416\" height=\"234\" alt=\"216422-614248-614246_rc.jpg\">Eine wirksame IT-Notfallplanung erfordert klare Prioritäten und erprobte Abläufe. Ein dreitägiger Workshop vermittelt den Aufbau eines Business Continuity Managements. (<a href=\"https://www.golem.de/specials/golemakademie/\">Golem Karrierewelt</a>, <a href=\"https://www.golem.de/specials/sicherheitsluecke/\">Sicherheitslücke</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216422&amp;page=1&amp;ts=1797875102\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-21T17:54:52+00:00",
+   "authors": [
+    {
+     "name": "Golem Karrierewelt"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb7cb7ce",
+   "_first_seen": "2026-12-21T17:55:50+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb7ec420": {
+   "title": "In sometimes-you-just-want-a-toaster-to-make-toast news, Microsoft adds calculator actions to Windows Search",
+   "url": "https://www.theregister.com/os-platforms/2026/12/21/in-sometimes-you-just-want-a-toaster-to-make-toast-news-microsoft-adds-calculator-actions-to-windows-search/5317968",
+   "content_html": "Microsoft has added more features to Windows Search, including actions for performing calculations and connecting to a VPN. Windows Search has been on a bit of a roll of late. Frequently the punchline to Windows jokes, the component has benefited from performance improvements and a general decluttering of its results. However, Microsoft being Microsoft, what should be a tool with a clear and simple purpose (finding files) is gradually expanding its scope. We'd call it \"Notepadization\"– where a venerable component designed for one thing ends up being a jack of all trades and master of none. Notepad has suffered from feature creep over the years – gaining formatting options and extra functions that arguably detracted from the core purpose of a text editor. Windows Search appears to be heading for the same fate. Windows Insiders in the Experimental Channel got some new actions last week (as part of a gradual rollout). Users can now perform calculations from Windows Search, perform unit conversions, connect to a VPN, adjust the taskbar position, or open Terminal or Command Prompt as an administrator. We're not quite sure who some of these functions are aimed at. After all, Windows already has a perfectly good tool for calculations called… Calculator. Problems with text parsing also remain present – in the experimental version we tried, \"put the taskbar on top\" showed an action to reposition the taskbar to the top of the screen, while \"reposition the taskbar to the top\" left the system confused and, instead, recommended a search of the web. All of this highlights an issue with Microsoft's Windows development. We'd much rather the company focus on making Windows Search as good as it can be at finding things. The tech giant, however, seems intent on shoehorning unnecessary functionality into the service. Last year, Microsoft toyed with the idea of replacing Windows Search with Copilot. At the time, we described the opt-in functionality as \"just another gateway into the Copilot app.\" We also hoped that the functionality would never be forced onto users by default. Sadly, although the word \"Copilot\" is missing, Microsoft's AI assistant's hand is still evident in the latest previews as the scope of Windows Search expands. There is, of course, no guarantee that what shows up in the Windows Insider Experimental Channel will ever make it to production. However, in this instance, the direction of travel is clear. ®",
+   "date_published": "2026-12-21T17:41:09+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=1680907&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb7ec420",
+   "_first_seen": "2026-12-21T17:55:50+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb78dbe7": {
+   "title": "FISA Section 702: US-Senat verlängert umstrittenes NSA-Überwachungsgesetz",
+   "url": "https://www.heise.de/news/FISA-Section-702-US-Senat-verlaengert-umstrittenes-NSA-Ueberwachungsgesetz-11568668.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/FISA-Section-702-US-Senat-verlaengert-umstrittenes-NSA-Ueberwachungsgesetz-11568668.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/6/3/3/shutterstock_667954882-adfd2380da304117.jpeg\" alt=\"Collage aus Flaggen der USA und der Europäischen Union mit digitaler Binärcode-Struktur\"></a></p><p>Der US-Senat hat die umstrittene Überwachungsklausel Section 702 bis Juni 2027 verlängert und erzwingt die Veröffentlichung eines geheimen Gerichtsbeschlusses.</p>",
+   "date_published": "2026-12-21T17:27:21+00:00",
+   "authors": [
+    {
+     "name": "Stefan Krempl"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb78dbe7",
+   "_first_seen": "2026-12-21T17:55:50+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb7a7b6b": {
+   "title": "OpenAI will mit exklusiver Spitzen-KI Geld verdienen",
+   "url": "https://www.heise.de/news/OpenAI-will-mit-exklusiver-Spitzen-KI-Geld-verdienen-11568640.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/OpenAI-will-mit-exklusiver-Spitzen-KI-Geld-verdienen-11568640.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/6/1/9/shutterstock_2395623655-3575ec4734eea0f9.jpeg\" alt=\"OpenAI-Logo auf einem grünen Schild an einer Gebäudefassade.\"></a></p><p>Wer künftig Zugang zu den leistungsfähigsten KI-Modellen bekommt, könnte auch eine Frage des Geldes sein. OpenAI will am Erfolg seiner Kunden mitverdienen.</p>",
+   "date_published": "2026-12-21T17:16:55+00:00",
+   "authors": [
+    {
+     "name": "Tomislav  Bezmalinović"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb7a7b6b",
+   "_first_seen": "2026-12-21T17:55:50+00:00"
   }
  }
 }
