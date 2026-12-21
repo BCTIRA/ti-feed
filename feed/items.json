@@ -1,79 +1,12 @@
 {
- "updated": "2026-12-21T21:11:30+00:00",
+ "updated": "2026-12-21T22:03:18+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-21T11:41:17+00:00",
-  "newest": "2026-12-21T21:06:27+00:00",
-  "new_items": 3
+  "oldest": "2026-12-21T11:43:19+00:00",
+  "newest": "2026-12-21T21:38:53+00:00",
+  "new_items": 1
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7646cacf57": {
-   "title": "Warner plans AI focus as Senate Intel Committee chair",
-   "url": "https://therecord.media/warner-senate-intelligence-ai",
-   "content_html": "The incoming chair of the Senate Intelligence Committee is eyeing a broad agenda for next year centered on artificial intelligence, rejuvenating a beleaguered spy community and refocusing U.S. national security posture towards adversaries like Iran and Russia.",
-   "date_published": "2026-12-16T21:17:14+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/G_Npbefu_Wo_AAN_48_C_214f0dd26d.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646cacf57",
-   "_first_seen": "2026-12-16T21:28:52+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646cb605c": {
-   "title": "ESET identifies new wiper malware targeting Israeli critical infrastructure",
-   "url": "https://cyberscoop.com/eset-randreaper-uefi-wiper-malware-israeli-firm-iran-aligned/",
-   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/wiper-malware.jpeg\" alt=\"wiper-malware.jpeg\"></p><p>Researchers at ESET say a cyberattack in March against an Israeli construction and manufacturing firm used a new form of destructive “wiper” malware deployed on multiple computers and is designed to permanently disable them.</p> \n \n \n \n<p>The attack targeted the firmware that manages the computers’ UEFI booting process. Attacks on firmware like UEFI can bypass many cybersecurity protections that exist at the operating system level. In this case, the malware, dubbed RandReaper, was meant to render the machines “inoperable” while displaying insulting messages in Hebrew.</p> \n \n \n \n<p>According to ESET malware researcher Martin Smolár, the victim company was “neither a major defense contractor nor a critical supplier in Israel’s defense industrial base, but it appears to provide indirect support for Israeli military operations.”</p> \n \n \n \n<p>This connection, while not particularly strong, was likely the reason behind the hack, with Smolár saying “secondary suppliers with ties to Israel’s defense sector were probably considered legitimate targets by Iran-aligned threat actors” in the wake of the U.S.-Iran war.</p> \n \n \n \n<p>ESET’s report does not attribute the event to a known state agency or hacking group, but said the malicious code used shares technical overlaps with previous Iranian campaigns involving destructive or “wiper” malware.</p> \n \n \n \n<p>“We do not typically see Iran-aligned groups targeting pre-OS boot stages, but the form and function of the wiper do align with the malware development capabilities of Iran-aligned groups (i.e., serviceable but not without flaws),” Smolár <a href=\"https://www.eset.com/blog/en/research/randreaper-uefi-wiper-targets-israeli-company/\">wrote</a>.</p> \n \n \n \n<p>The malware was written in the Rust programming language and is designed to overwrite the physical hard disk with zeros – effectively erasing existing data – and code to display a message to the user after booting up: “Unfortunately, We have destroyed your system. You cannot do anything unless reinstalling your system!” Another message said “We Trust You” in broken Hebrew alongside an ASCII-art image of a pig.</p> \n \n \n \n<p>But the ESET report said other details behind the attack remain unclear, including how the group gained initial access to the Israeli company to deploy the malware or how the attackers “achieved actual execution” of the malware, since it was not signed and should have been caught and denied by the UEFI Secure Boot feature that ships by default on most devices carrying Windows 10 or 11.</p> \n \n \n \n<p>“We haven’t observed in our telemetry any signs of potential exploitation that would allow attackers to bypass the UEFI Secure Boot feature on the compromised systems,” wrote Smolár.</p> \n \n \n \n<p>In March, there was a <a href=\"https://censys.com/blog/iranian-wiper-attack-global-medtech-firm-stryker/\">similar attack using wiper malware</a> carried out by Iranian-linked group Handala against U.S. <a href=\"https://cyberscoop.com/stryker-cyberattack-iranian-hackers-handala/\">medical technology company Stryker</a>. At the time, the group cited Stryker’s acquisition of Israeli medical tech company OrthoSpace as a motivation for the attack. </p> \n \n \n \n<p>While the timing is similar, it is not clear if the malware used in each attack is related. </p> \n \n \n \n<p><br></p> \n<p>The post <a href=\"https://cyberscoop.com/eset-randreaper-uefi-wiper-malware-israeli-firm-iran-aligned/\">ESET identifies new wiper malware targeting Israeli critical infrastructure</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
-   "date_published": "2026-12-16T21:12:08+00:00",
-   "authors": [
-    {
-     "name": "djohnson"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646cb605c",
-   "_first_seen": "2026-12-16T21:28:52+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646cf10d0": {
-   "title": "Kindern KI aufgezwungen: Google zahlt 1 Milliarde US-Dollar Strafe",
-   "url": "https://www.heise.de/news/Kindern-KI-aufgezwungen-Google-zahlt-1-Milliarde-US-Dollar-Strafe-11563762.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Kindern-KI-aufgezwungen-Google-zahlt-1-Milliarde-US-Dollar-Strafe-11563762.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/1/6/0/shutterstock_778799230-28a3acd689c02d96.jpeg\" alt=\"2 Kinder am Smartphone\"></a></p><p>Google hat Kindern ungefragt KI zugeschoben, bei der Suchmaschine und dem Chatbot Gemini. Das setzt die bislang höchste US-Strafe nach Kinderdatenschutz.</p>",
-   "date_published": "2026-12-16T21:51:19+00:00",
-   "authors": [
-    {
-     "name": "Daniel AJ Sokolov"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646cf10d0",
-   "_first_seen": "2026-12-16T22:09:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646cf10c8": {
-   "title": "Deutschlands Innenminister möchten IT-Sicherheitsforscher nicht mehr einsperren",
-   "url": "https://www.heise.de/news/Hackerparagraph-Innenminister-wollen-Straffreiheit-fuer-IT-Sicherheitsforscher-11563738.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Hackerparagraph-Innenminister-wollen-Straffreiheit-fuer-IT-Sicherheitsforscher-11563738.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/1/4/8/Grenze-19bbacccd224bbc4.jpeg\" alt=\"\"></a></p><p>Sogar die Innenministerkonferenz drängt, das Computerstrafrecht zu reformieren. Eine Klausel soll ethische Hacker vor Strafverfolgung schützen.</p>",
-   "date_published": "2026-12-16T21:51:19+00:00",
-   "authors": [
-    {
-     "name": "Stefan Krempl"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646cf10c8",
-   "_first_seen": "2026-12-16T22:09:44+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646c81739": {
-   "title": "Hostelworld data breach exposes guest bookings, contact details",
-   "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/16/hostelworld.jpg\" alt=\"hostelworld.jpg\"></p>Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
-   "date_published": "2026-12-16T21:42:03+00:00",
-   "authors": [
-    {
-     "name": "Bill Toulas"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646c81739",
-   "_first_seen": "2026-12-16T22:09:44+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7646c156c6": {
    "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
    "url": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
@@ -9520,6 +9453,21 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bb81ef5d",
    "_first_seen": "2026-12-21T21:11:30+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb9b90ff": {
+   "title": "US unseals indictment of two alleged members of ShinyHunters cybercrime group",
+   "url": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed",
+   "content_html": "Two men who already face prosecution in France for cybercrimes have been named in an unsealed U.S. indictment that details their participation in the ShinyHunters gang and the BreachForums forum.",
+   "date_published": "2026-12-21T21:38:53+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/doj_logo_green_code_f20ed46844.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb9b90ff",
+   "_first_seen": "2026-12-21T22:03:18+00:00"
   }
  }
 }
