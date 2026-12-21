@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-21T20:28:22+00:00",
+ "updated": "2026-12-21T21:11:30+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-21T11:30:19+00:00",
-  "newest": "2026-12-21T20:27:26+00:00",
-  "new_items": 4
+  "oldest": "2026-12-21T11:41:17+00:00",
+  "newest": "2026-12-21T21:06:27+00:00",
+  "new_items": 3
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e7646cacf57": {
@@ -33,82 +33,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7646cb605c",
-   "_first_seen": "2026-12-16T21:28:52+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646b51628": {
-   "title": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
-   "url": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
-   "content_html": "Cybersecurity researchers said they've found hacking groups that have been able to deploy ransomware within a minute of their initial intrusion by exploiting the NemesIIS bug.",
-   "date_published": "2026-12-16T20:57:49+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/lock_ransomware_1a1309f188.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646b51628",
-   "_first_seen": "2026-12-16T21:28:52+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646b51623": {
-   "title": "Australia grapples with dozens of cyberattacks as PM blames AI",
-   "url": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai",
-   "content_html": "A national cabinet meeting that will be convened next week will involve discussions about artificial intelligence and the recent cyber incidents, the prime minister said.",
-   "date_published": "2026-12-16T20:57:49+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/planet_volumes_6_Qz_FT_Wra_AZI_unsplash_8af60cdb43.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646b51623",
-   "_first_seen": "2026-12-16T21:28:52+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646b5ca69": {
-   "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
-   "content_html": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.",
-   "date_published": "2026-12-16T20:51:42+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt2f94060046982517/6b22e9a0c7db1848c9d44fdd/Windshield_Wipers-Stefania_Pelfini_la_Waziya-GettyImages-2256518085.jpg?width=1600&amp;quality=80&amp;disable=upscale"
-    }
-   ],
-   "authors": [
-    {
-     "name": "Alexander Culafi"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646b5ca69",
-   "_first_seen": "2026-12-16T21:28:52+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646b614e3": {
-   "title": "Resy dining reservation service taken offline after security incident",
-   "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/posts/2026/12/16/Resy-app-outage.jpg\" alt=\"Resy-app-outage.jpg\"></p>Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
-   "date_published": "2026-12-16T20:49:11+00:00",
-   "authors": [
-    {
-     "name": "Mayank Parmar"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646b614e3",
-   "_first_seen": "2026-12-16T21:28:52+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646b614d9": {
-   "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2023/03/13/Fortinet.jpg\" alt=\"Fortinet.jpg\"></p>Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
-   "date_published": "2026-12-16T20:49:11+00:00",
-   "authors": [
-    {
-     "name": "Lawrence Abrams"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646b614d9",
    "_first_seen": "2026-12-16T21:28:52+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e7646cf10d0": {
@@ -9555,6 +9479,47 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bb88b78a",
    "_first_seen": "2026-12-21T20:28:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb86fa64": {
+   "title": "OpenAI pauses EIM1 model after AI agents go off-task, plan wedding",
+   "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/21/poet.jpg\" alt=\"poet.jpg\"></p>OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
+   "date_published": "2026-12-21T21:06:27+00:00",
+   "authors": [
+    {
+     "name": "Bill Toulas"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb86fa64",
+   "_first_seen": "2026-12-21T21:11:30+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb872c29": {
+   "title": "OpenAI dangles experimental models in front of ROI-thirsty enterprises",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/21/openai-dangles-experimental-models-in-front-of-roi-thirsty-enterprises/5318017",
+   "content_html": "OpenAI on Monday unveiled Voyager, a program that gives select partners early access to some of the American model dev's most advanced experimental models and capabilities. The first of these models promises big gains in chip design and GPU optimization. “Through Voyager, we’ll work closely with select companies and research organizations to introduce new capabilities iteratively, assess their performance and risks in specific applications, and refine safeguards as we learn,” OpenAI explained in a blog post. In other words, Sam Altman and crew are inviting their closest friends to beta test experimental models and use their feedback to develop more capable models. The first of OpenAI's Voyager models is called GPT-Ada, named for the 19th-century mathematician Ada Lovelace. According to OpenAI, the model is already showing promise across a variety of applications, including chip design, circuit board layout, GPU kernel optimization, video generation, robotics, and agentic use cases. \"Our latest results with GPT-Ada suggest we’ve reached an inflection point in AI’s ability to design increasingly complex chips from scratch,\" the blog post reads. OpenAI has previously disclosed how it's using generative AI to help design and optimize its in-house Jalapeño accelerators and rack systems, which we looked at back in August. To test GPT-Ada, OpenAI tasked the model with designing from scratch a high-performance 64-bit RISC-V processor core capable of executing the standard RV64GC instruction set and outperforming an out-of-order reference core within a fixed chip-area budget. Each candidate's behavior was checked against Spike, a RISC-V reference simulator, while its estimated performance was compared against the out-of-order reference core. \"We left the microarchitecture up to the model, which then wrote the register-transfer level (RTL) code to implement it,\" OpenAI explained. “At maximum reasoning effort, 90% of designs from our model met all three criteria, outperforming the reference core on every held-out workload.” Specifically, OpenAI says GPT-Ada achieved an average throughput 5x higher than the reference design while its publicly available GPT-6.3 and 6.2 Astra models averaged 2.1x and 1.6x higher throughput. OpenAI also tested the model in SemiAnalysis' GDPx bench, which tasked the model with identifying design flaws and tuning performance within fixed power profiles or die area. Here, OpenAI says GPT-Ada scored 37.1 in Persistent mode, compared to 15.6 for Anthropic's Claude Fable 5.2 running in Max reasoning mode. As usual, take OpenAI's claims here with a huge grain of salt. Alongside chip design, OpenAI also touted generational performance uplifts for existing GPU platforms by using the model to develop optimized kernels for training and inference. In one test using Moonshot AI's Kimi K3.1-Pro on an Nvidia GB300 NVL72 rack with 72 GPUs and AMD servers equipped with eight Instinct MI355X GPUs apiece, OpenAI says GPT-Ada's custom kernels delivered substantial efficiency gains. On a per-dollar basis, OpenAI says its AMD kernels enabled the chips to outperform the best public GB300 NVL72 implementation of Kimi K3.1-Pro. Meanwhile, on the GB300 NVL72 racks, OpenAI says that GPT-Ada's custom kernels were able to squeeze a full generation of performance out of the chips, delivering performance equivalent to a brand-new Vera Rubin NVL72, again on a per-dollar basis. OpenAI detailed similar gains across robotics, circuit layout, and agentic coding tasks for the model. As exciting as all that might sound, only a select few will be granted access to the model. “We’re starting OpenAI Voyager with a small group of these companies and research organizations ... In some cases, partners will use our models directly. In others, our researchers will run experiments on their behalf using models still in development at OpenAI.” And while OpenAI says “GPT-Ada has gone through our full suite of safety, security, and alignment testing, including with third parties, and comes with built-in safeguards like all of our broadly available models,” by limiting access to select partners, the company can presumably head off security issues before those capabilities are made available to the public OpenAI is now taking applications from organizations that'd like to take its Voyager models for a spin: express your interest at this link. ®",
+   "date_published": "2026-12-21T21:04:44+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=249462&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb872c29",
+   "_first_seen": "2026-12-21T21:11:30+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb81ef5d": {
+   "title": "Section 702 spying powers re-upped temporarily, with some changes and an uncertain future",
+   "url": "https://cyberscoop.com/fisa-section-702-temporary-six-month-reauthorization-june-2027/",
+   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2309407796-1.jpg\" alt=\"GettyImages-2309407796-1.jpg\"></p><p>Congress sent legislation to President Donald Trump Sunday that would re-up a set of divisive spying powers for six months, while closing off a dedicated court’s ability to allow surveillance beyond June and again demanding declassification of one of the court’s secret opinions on the surveillance program.</p> \n \n \n \n<p>Section 702 of the Foreign Intelligence Surveillance Act had expired this summer, but the surveillance it permits was set to continue through March due to certifications of the Foreign Intelligence Surveillance Court. Now, the law will be reauthorized through June of next year if Trump signs <a href=\"https://thehill.com/homenews/senate/6292052-senate-passes-fisa-702-renewal/\">the bill</a> into law as expected.</p> \n \n \n \n<p>Under Section 702, the U.S. government can eavesdrop on the bulk communications of foreign targets without a warrant, and national security officials have touted it as a highly effective tool that has prevented cyberattacks, terrorist incidents and more. But those targets sometimes are in communication with Americans, and under the program, U.S. spy agencies are permitted to query 702-acquired information using Americans’ personal data, such as name or address, giving rise to privacy concerns.</p> \n \n \n \n<p>The short-term extension adds a few changes, first among them being that lawmakers closed off the ability of the FISA court’s certifications to keep surveillance extended beyond the legislation’s expiration date. The law also requires the government to release, within 45 days, a secret court opinion from March. Critics who have seen the opinion  say it permits more surveillance of Americans than publicly known.</p> \n \n \n \n<p>A third change, unrelated to the spying itself, would require disclosure of who has received taxpayer dollars from the <a href=\"https://www.courthousenews.com/democrats-press-blanche-on-whether-doj-judgment-fund-will-pay-weaponization-victims/\">Judgement Fund</a>, with Democrats critical of its potential to go to Trump allies.</p> \n \n \n \n<p>The effectiveness of the additional provisions won varying degrees of praise, with some <a href=\"https://mccollum.house.gov/media/statements-record/rep-mccollum-statement-short-term-foreign-intelligence-surveillance-act\">touting them as significant</a> and others giving them a lukewarm reception.</p> \n \n \n \n<p>By both <a href=\"https://cyberscoop.com/wyden-schiff-fisa-section-702-declassification/\">the law</a> and a <a href=\"https://www.wyden.senate.gov/news/press-releases/wyden-secures-commitment-to-release-classified-surveillance-opinion-before-fisa-702-debate/\">prior agreement</a> earlier this year, the court opinion should already have been declassified, said Jake Laperruque, deputy director of the Center for Democracy and Technology’s security and surveillance project. On one hand, it’s an important opinion for the public to see. But it “doesn’t feel like a fair concession” in the legislation, he said.</p> \n \n \n \n<p>“There is a little bit of a bitter aftertaste that is something we’re ‘winning’ or getting from this, when really it was rulebreaking and improper conduct by the administration and by the [Director of National Intelligence] that has stopped us from having it already,” he said.</p> \n \n \n \n<p>The other change is more significant, Laperruque said. The court certification allowing surveillance to continue runs through March of next year.</p> \n \n \n \n<p>“Something we’d raised some alarm bells about is ‘Hey, don’t don’t do a short-term extension because then they’ll get to the end of it, they’ll get a new [court] certification at the end that goes for another year, so your three-month extension turns into a 15-month extension or something like that,’” he said. “So they did a good job of making sure basically that June is the actual deadline, as opposed to a repeat of what we saw this year.”</p> \n \n \n \n<p>Glenn Gerstell, former general counsel at the National Security Agency, said the FISA court’s opinion “should have been declassified anyway,” and the ability of the court to certify absent legislation is also “not that big a deal. It’s Congress’s responsibility to keep the statute in place.”</p> \n \n \n \n<p>The “on-again, off-again nature of the authorizations over the years is extremely disruptive” to the intel community, and because they have to convene meetings, alert providers, it’s “a lot of wheels spinning at taxpayer expense,” he said. But “the extension is better than the alternative” because it allows the Justice Department to go forward on a “legally clear basis.”</p> \n \n \n \n<h4>What’s next</h4> \n \n \n \n<p>Sen. Mike Lee, R-Utah, had earlier threatened to use legislative maneuvers to prevent an extension, but instead simply voted “no.” He said he did so after getting what <a href=\"https://x.com/SenMikeLee?lang=en\">he considered</a> “sincere desire to reform FISA” from FBI Director Kash Patel and Director of National Intelligence Jay Clayton.</p> \n \n \n \n<p>“The Administration looks forward to working with Senator Lee to ensure that the next FISA 702 reauthorization, expected early next year, includes additional reforms addressing the government’s authority to access the contents of American citizens’ communications without additional judicial involvement following a U.S. person query,” the White House said in <a href=\"https://x.com/RapidResponse47/status/2134504682995196304\">a statement</a>. “The Administration remains committed to ensuring every American’s constitutional rights are protected and keeping every American safe from foreign terrorist threats.”</p> \n \n \n \n<p>The extension through June also means, though, that Democrats will get a chance to more fully put their stamp on any overhaul to Section 702, with their party set to control both the House and Senate next year.</p> \n \n \n \n<p>Incoming House Speaker Hakeem Jeffries, D-N.Y., along with the respective incoming leaders of the House Judiciary and Intelligence panels, Jamie Raskin of Maryland and Jim Himes of Connecticut, <a href=\"https://democraticleader.house.gov/media/press-releases/speaker-designate-jeffries-incoming-chairs-raskin-and-himes-statement-fisa\">said last week</a> that the temporary extension gives them “the opportunity to write a bill early in the new Congress that will protect the privacy and civil liberties of the American people without compromising our national security.”</p> \n<p>The post <a href=\"https://cyberscoop.com/fisa-section-702-temporary-six-month-reauthorization-june-2027/\">Section 702 spying powers re-upped temporarily, with some changes and an uncertain future</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
+   "date_published": "2026-12-21T20:39:40+00:00",
+   "authors": [
+    {
+     "name": "Greg Otto"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb81ef5d",
+   "_first_seen": "2026-12-21T21:11:30+00:00"
   }
  }
 }
