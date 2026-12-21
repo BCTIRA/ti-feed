@@ -1,91 +1,12 @@
 {
- "updated": "2026-12-21T19:34:43+00:00",
+ "updated": "2026-12-21T20:28:22+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-21T11:21:14+00:00",
-  "newest": "2026-12-21T19:22:36+00:00",
-  "new_items": 8
+  "oldest": "2026-12-21T11:30:19+00:00",
+  "newest": "2026-12-21T20:27:26+00:00",
+  "new_items": 4
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7646bd6fcc": {
-   "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-   "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-   "content_html": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. \n \nThe flaw is tracked as CVE-2026-145930 and sits in kTLS, the part of the kernel that handles TLS encryption for programs. Its vulnerable code dates back to",
-   "date_published": "2026-12-16T19:46:14+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjg1boKryzGTFBrxFtWmWJQUXURxTAfUUp4HljN7haAxZTPjCSe3zfw838VMBiHH41ctENCEzGtUoU_K7BmA8pzQsVDKq4ofinxwRM_A6rdWtMSHko99kF-rOEkOhbOUPy7_uhaqe8X85CdcXZ5C5wlfZv5i1OqlwNO8hnw4333Wczo2caFQM178kErdCs/s1600/dirty-linux.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646bd6fcc",
-   "_first_seen": "2026-12-16T19:57:39+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646bd6fb4": {
-   "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-   "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-   "content_html": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. \n \nTracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server, which runs when remote-access VPN is turned on. \n \nThe company said it learned of the attacks in",
-   "date_published": "2026-12-16T19:46:14+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPJc81fzYeD-ugzaWDxjhbMFiuJ2wLTcL_GD7HnYWsJa_X1diFzdxM_tTQce6m9jZPBm51zZkPd7Qe4Nc0mjTaLaCZli3KiKacpwHkGIYyDeBShnReqcq_rkbanqxhBMq8Ik7uoQ2JosX9AgDAxmLLiUcIol3tR9PXtCtZRkN8KfQ8sApOQOaphqIBgek/s1600/cisco-score.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646bd6fb4",
-   "_first_seen": "2026-12-16T19:57:39+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646bed1d0": {
-   "title": "Savvy Entertainment: Saudi-Arabien bringt EA und Savvy Games unter ein Dach",
-   "url": "https://www.heise.de/news/Savvy-Entertainment-Saudi-Arabien-bringt-EA-und-Savvy-Games-unter-ein-Dach-11563716.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Savvy-Entertainment-Saudi-Arabien-bringt-EA-und-Savvy-Games-unter-ein-Dach-11563716.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/1/3/7/shutterstock_1687008259-7689125ed49b8bc5.jpeg\" alt=\"Firmenschild der Electronic Arts mit der Adresse 207-209 Redwood Shores Parkway\"></a></p><p>Der saudische Staatsfonds PIF will EA (Electronic Arts) und Savvy Games unter dem Namen Savvy Entertainment bündeln. Chef wird EA-CEO Andrew Wilson.</p>",
-   "date_published": "2026-12-16T19:34:46+00:00",
-   "authors": [
-    {
-     "name": "Daniel Herbig"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646bed1d0",
-   "_first_seen": "2026-12-16T19:57:39+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646b1a710": {
-   "title": "Hackerparagraph: Innenminister wollen Straffreiheit für IT-Sicherheitsforscher",
-   "url": "https://www.heise.de/news/Hackerparagraph-Innenminister-wollen-Straffreiheit-fuer-IT-Sicherheitsforscher-11563738.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Hackerparagraph-Innenminister-wollen-Straffreiheit-fuer-IT-Sicherheitsforscher-11563738.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/1/4/8/Grenze-19bbacccd224bbc4.jpeg\" alt=\"\"></a></p><p>Sogar die Innenministerkonferenz drängt, das Computerstrafrecht zu reformieren. Eine Klausel soll ethische Hacker vor Strafverfolgung schützen.</p>",
-   "date_published": "2026-12-16T20:18:17+00:00",
-   "authors": [
-    {
-     "name": "Stefan Krempl"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646b1a710",
-   "_first_seen": "2026-12-16T20:32:34+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646b3e2c5": {
-   "title": "Google debuts Titanium, a restricted-access AI model for cyber defense",
-   "url": "https://cyberscoop.com/google-debuts-gemini-titanium-ai-cyber-defense-fairwind-beacon/",
-   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/Screenshot-2026-12-16-at-2.16.07-PM.png\" alt=\"Screenshot-2026-12-16-at-2.16.07-PM.png\"></p><p>Google introduced Gemini Titanium on Wednesday, the latest frontier AI model particularly tuned for cyber defense, along with a restricted-access tier that will place the technology with vetted government agencies, critical infrastructure operators and security firms.</p> \n \n \n \n<p>The release comes as AI has upended the cybersecurity industry in 2026, with models allowing for hundreds of thousands of bugs to be discovered at an increasingly rapid pace. Additionally, attacks have been using open-source, AI-powered hacking frameworks to cause chaos in both the public and private sector.<br><br>Raluca Ada Popa, distinguished research scientist at Google DeepMind, <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/\">wrote in a blog post</a> this surge should reshape “how organizations must defend critical systems.”</p> \n \n \n \n<p>“As attackers begin using agents to automate cyberattacks, standard defense is no longer enough,” Popa wrote. “Titanium is built to go beyond what general-purpose models can safely offer, delivering end-to-end frontier performance across the most challenging security-testing workflows.”</p> \n \n \n \n<p>According to the post, Titanium is trained for seven tasks: vulnerability discovery, exploitation, penetration testing, patching, reverse-engineering malware, security operations and red-teaming AI systems. The company reported state-of-the-art results on benchmarks largely of its own choosing: 92.2% on SEC-bench Pro for vulnerability discovery, 63.5% in achieving code execution in Chrome’s JavaScript engine and 99.2% on SRE-Bench for reverse engineering.</p> \n \n \n \n<p>The company’s partners had early access to Titanium, using it to find an array of security issues. In Chromium, the model uncovered 140 previously unknown vulnerabilities and five times as many verified flaws as competing models in its class, and produced better patches than other leading models in more than 97% of cases, Google said. Additionally, Google gave the model to five researchers and research groups for 48 hours, who reported more than 100 zero-day vulnerabilities in critical systems across the internet.</p> \n \n \n \n<p>In a test by cloud security firm Wiz, Titanium chained together vulnerabilities that ultimately led to unauthenticated cloud access in 15 minutes, where previous agents had produced no critical findings. Mandiant used it on a computer network to complete every known privilege escalation path in under two hours, matching senior red-team benchmarks.</p> \n \n \n \n<p>To manage access to Titanium, Google also announced Fairwind Beacon, a new tier of its Fairwind program that will grant access to critical infrastructure operators, allied governments and authorized red-team and research providers.</p> \n \n \n \n<p>“I have good news and I have bad news. The good news is that Titanium is the best model we’ve tried with Chainguard Harness on every dimension from cost to speed to depth of results,” said Dan Lorenc, CEO of Chainguard, a software supply chain security company that was included in the early testing. “The bad news is that we all now have a lot of bugs to fix in everything we’ve scanned, even in the things the world has spent the last few months hammering with the best models.”</p> \n \n \n \n<p>The launch came the <a href=\"https://cyberscoop.com/four-states-sue-openai-anthropic-google-deepseek-ai-hacking-safeguards/\">same day as four states filed a lawsuit</a> against frontier AI companies, including Google, accusing them of recklessly developing their technology without safeguards to prevent it from hacking real victims online.</p> \n \n \n \n<p>Titanium is priced at $6 per million input tokens and $30 per million output tokens.</p> \n<p>The post <a href=\"https://cyberscoop.com/google-debuts-gemini-titanium-ai-cyber-defense-fairwind-beacon/\">Google debuts Titanium, a restricted-access AI model for cyber defense</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
-   "date_published": "2026-12-16T19:59:38+00:00",
-   "authors": [
-    {
-     "name": "Greg Otto"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646b3e2c5",
-   "_first_seen": "2026-12-16T20:32:34+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7646cacf57": {
    "title": "Warner plans AI focus as Senate Intel Committee chair",
    "url": "https://therecord.media/warner-senate-intelligence-ai",
@@ -9575,6 +9496,65 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bb77bf23",
    "_first_seen": "2026-12-21T19:34:43+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb834e26": {
+   "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
+   "url": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
+   "content_html": "The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims.",
+   "date_published": "2026-12-21T20:27:26+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blteb9b20cf443283ad/6b29855c7f74f904b97ed25c/pigbutchring-celiaosk-Getty-1419425635.jpg?width=1600&amp;quality=80&amp;disable=upscale"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Alexander Culafi"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb834e26",
+   "_first_seen": "2026-12-21T20:28:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb83aa56": {
+   "title": "Datenlecks: Millionenschwere Einigung von AT&T mit FCC und US-Bundesstaaten",
+   "url": "https://www.heise.de/news/Datenlecks-Millionenschwere-Einigung-von-AT-T-mit-FCC-und-US-Bundesstaaten-11568824.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Datenlecks-Millionenschwere-Einigung-von-AT-T-mit-FCC-und-US-Bundesstaaten-11568824.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/7/1/1/14327132983_7876decbb7_o-b083a431c0944e3a-0b87ef1a6ac14f0c.jpeg\" alt=\"\"></a></p><p>Der US-Konzern AT&amp;T erzielt separate Einigungen mit der FCC und mehreren US-Bundesstaaten und investiert in Maßnahmen zur Verbesserung der Cybersicherheit.</p>",
+   "date_published": "2026-12-21T20:24:18+00:00",
+   "authors": [
+    {
+     "name": "Andreas Knobloch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb83aa56",
+   "_first_seen": "2026-12-21T20:28:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb8db161": {
+   "title": "The AI-powered attack wave is real, but it’s built on old mistakes",
+   "url": "https://cyberscoop.com/ai-powered-cyberattacks-artex-cyberstrike-ai-xalgorix-security-hygiene/",
+   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2189322049.jpg\" alt=\"GettyImages-2189322049.jpg\"></p><p>Businesses and governments are facing an automated nightmare.</p> \n \n \n \n<p>Malicious hackers are paring a rich open-source ecosystem of large language models with free agentic offensive frameworks to identify vulnerabilities and carry out complex hacking tasks against their targets in minutes or hours.</p> \n \n \n \n<p>Now, cybersecurity experts say defenders are overwhelmed, and incident response firms are turning some customers away. The combination has allowed bad actors to exploit years of old, outdated or insecure IT built up by organizations in the public and private sector.</p> \n \n \n \n<p>ARTEX, which has dominated headlines about AI-driven attacks, is by far the most popular AI offensive framework in use today. It also shows up most often in incident response.</p> \n \n \n \n<p>But it’s far from the only open-source AI offensive framework in use. Similar options, such as CyberStrike AI, PentAGI, Hex Strike and others, are circulating online. Some, like <a href=\"https://cyberscoop.com/tag/artex\">ARTEX</a>, are designed for amateurs, allowing direct “point and shoot” operations, in which a human identifies a target or objective, and the framework and model do much of the rest. Others are seemingly designed for more experienced hackers to pilot.</p> \n \n \n \n<p><a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/\">New research from Microsoft</a>, shared first with CyberScoop, shed more light on tools like CyberStrike AI, an emerging framework that is showing up in more intrusions and offers more sophisticated functions for experienced hackers. Allie Mellen, principal director of security research and threat intelligence at Microsoft, said defenders can’t focus on just one framework like Artex, even though it likely accounts for most <a href=\"https://cyberscoop.com/tag/artificial-intelligence-ai\">AI</a>-driven attacks today.</p> \n \n \n \n<p>“I do think it’s very important to be thinking about this as a class of agentic offensive frameworks to be looking at and inspecting and understanding,” said Mellen. “Because while ARTEX is the main focus right now, there are going to be other frameworks that are going to come up and supersede it.”</p> \n \n \n \n<p>Mellen said ARTEX tends to be focused on finding and exploiting security holes in web applications and performing complimentary tasks, like general reconnaissance and credential-based attacks. CyberStrike AI, by contrast, lets more experienced attackers target the whole attack chain, including cloud assets and containerized orchestration tools like Kubernetes.</p> \n \n \n \n<p>Whereas ARTEX is a generalist, often requiring “very minimal human interaction” beyond setting broad targets or objectives, CyberStrike AI is designed for hackers who prefer to be hands-on during intrusions.</p> \n \n \n \n<p>With CyberStrike, “there’s many approval steps throughout the process,” allowing hackers to inject human judgement into operations. The tool also includes allowlists, audit logs, multiple configurations and other features for advanced operators.</p> \n \n \n \n<p>In 2025, a spate of open-source AI-penetration testing frameworks appeared on software repositories like <a href=\"https://cyberscoop.com/tag/github\">GitHub</a> for anyone to download. Some creators later moved their tools to closed source once their potential for malicious use became apparent.</p> \n \n \n \n<p>Newer versions of these frameworks are more restricted, but older copies remain available.  They can be paired with open-source large language models like GLM and Qwen, which are less likely to refuse offensive security requests. The result is the current AI-enabled hacking crisis that businesses and policymakers are grappling with as the year ends.</p> \n \n \n \n<p>In one incident targeting an unnamed internet service provider in November, Mellen said the threat actor switched from CyberStrike AI to another modified and rebranded version of ARTEX, called Hounded, in the middle of the attack.</p> \n \n \n \n<p>Another campaign, detailed in <a href=\"https://www.acronis.com/en/tru/posts/cinnabar-starling-an-ai-augmented-intrusion-campaign-targeting-us-policy-organizations/\">new research released Monday by Acronis</a>, used at least two different AI frameworks, CyberStrike AI and Xalgorix, to target semiconductor industry groups, policy institutes in Taiwan and international law firms earlier this year. Acronis researchers found an exposed server hosting two separate AI penetration-testing platforms, two model configurations and two sets of credentials. From June to October, the group assigned the tools hundreds of tasks, often refining its tooling and process after each engagement.</p> \n \n \n \n<p>According to Arcronis researcher Subhajeet Singha, CyberStrike AI served as “the primary orchestration layer for directing AI-driven penetration testing campaigns at scale” for the operator. In this case, however, the hacker used their own expertise to customize the tool.</p> \n \n \n \n<p>“The operator did not use [CyberStrike AI] out of the box,” Singha wrote. “They built over 30 custom shell scripts and Python utilities on top of it, turning the platform into a managed campaign engine.”</p> \n \n \n \n<p>Meanwhile, Xalgorix was likely used to help test and verify the malware and exploits.</p> \n \n \n \n<p>“Unlike CSAI’s batch queue approach, Xalgorix runs a 22-phase autonomous methodology with a built-in verifier that re-tests findings before reporting,” Singha wrote.</p> \n \n \n \n<p>Acronis had low to moderate confidence that the hackers were associated with the Chinese-backed group Cinnabar Starling.</p> \n \n \n \n<p>While AI-driven attacks are currently wreaking havoc, cybersecurity experts argue these tools are not discovering new methods of breaking into systems. Most often, they exploit known or existing vulnerabilities at speeds far greater than humans can.</p> \n \n \n \n<p>That means that the same basic cybersecurity hygiene experts have recommended for years can also thwart many AI-driven hacks. <a href=\"https://www.sentinelone.com/blog/artex-inside-the-enterprise-less-than-the-hype-a-preview-of-whats-coming/?utm_content=blog&amp;utm_medium=direct#cq=i1\">SentinelOne recently tested ARTEX</a> against seven “enterprise-style” IT networks using its own cybersecurity agent, which was set to detect, not block, successful attacks.</p> \n \n \n \n<p>The framework “made no meaningful progress” out of the box when trying to penetrate victim networks. It reached only about 20% of its goals and required significant customization to be effective. It was also expensive and inefficient, using a significant amount of tokens while setting off numerous alerts.</p> \n \n \n \n<p>“The warnings about ARTEX at the perimeter are grounded in real breaches, and nothing in our testing contradicts them,” wrote SentinelOne researchers Gabriel Bernadett-Shapiro, Jim Walter, Rishav De and Omer Akgul. “Inside an instrumented network, though, ARTEX was a loud, costly, and skill-dependent attacker that held its models back. An adversary who adopts it does not become more dangerous once past the front door.”</p> \n \n \n \n<p></p> \n<p>The post <a href=\"https://cyberscoop.com/ai-powered-cyberattacks-artex-cyberstrike-ai-xalgorix-security-hygiene/\">The AI-powered attack wave is real, but it’s built on old mistakes</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
+   "date_published": "2026-12-21T20:06:17+00:00",
+   "authors": [
+    {
+     "name": "Greg Otto"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb8db161",
+   "_first_seen": "2026-12-21T20:28:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb88b78a": {
+   "title": "KI-Shopping: Stripe testet Provisionen für KI-Agenten",
+   "url": "https://www.heise.de/news/KI-Shopping-Stripe-testet-Provisionen-fuer-KI-Agenten-11568718.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/KI-Shopping-Stripe-testet-Provisionen-fuer-KI-Agenten-11568718.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/6/5/8/online-shopping-681c817b6d84bf2d.jpeg\" alt=\"Ein Smartphone mit einem Online-Shop auf dem Display wird in Händen gehalten.\"></a></p><p>Zahlungsdienstleister Stripe erprobt Provisionen für KI-Agenten, die Kunden zum Kauf animieren – ein Modell, auf das auch Meta schielt.</p>",
+   "date_published": "2026-12-21T19:38:12+00:00",
+   "authors": [
+    {
+     "name": "Carolin Riethmüller"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb88b78a",
+   "_first_seen": "2026-12-21T20:28:22+00:00"
   }
  }
 }
