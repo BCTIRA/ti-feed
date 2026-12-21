@@ -1,216 +1,12 @@
 {
- "updated": "2026-12-21T08:25:33+00:00",
+ "updated": "2026-12-21T09:29:53+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-19T10:51:19+00:00",
-  "newest": "2026-12-21T08:19:57+00:00",
+  "oldest": "2026-12-19T12:21:23+00:00",
+  "newest": "2026-12-21T09:25:53+00:00",
   "new_items": 8
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e76465cf1d3": {
-   "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-   "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/16/VMware.jpg\" alt=\"VMware.jpg\"></p>Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
-   "date_published": "2026-12-16T08:36:45+00:00",
-   "authors": [
-    {
-     "name": "Sergiu Gatlan"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76465cf1d3",
-   "_first_seen": "2026-12-16T08:39:15+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76465d5c52": {
-   "title": "Security through obscurity is over: All software must now be open source",
-   "url": "https://www.theregister.com/security/2026/12/16/security-through-obscurity-is-over-all-software-must-now-be-open-source/5316906",
-   "content_html": "People don't like change, which means organisations – made up of people – don't like change squared. We'll keep plugging along at something long past its use-by date, because that's the way it's always been done, until it fails catastrophically. This looks to be where we find ourselves in 2026, after Mythos found more software flaws than anyone can handle and Artex made it easy to target them. We've tried to scale our defenses but it hasn't worked. Doing better and trying harder only take you so far. Beyond that point comes a top-down rethink of security. Start with the soft underbelly: closed-source software. Relying on vendors to stay ahead of every possible combination of exploits has turned out to be asking for trouble. By the time the vendor gets a patch out, it's already being exploited. Since the vendor is the only one with the source, they're the only one who can patch it. I know this may sound like crazy talk, but what if we abandon closed-source software altogether? That won't mean Microsoft or Oracle suddenly going bust; every large enterprise will still need someone to call, and, in the worst circumstances, someone to sue. They'll pay for that at the same rates they do today, but what they buy will change from a sealed box full of potential security threats to a partnership in stability and security, built on a foundation of openness. Call me a Pollyanna, but I reckon those closed-source vendors don't have long before they find themselves forced into opening their source code – not by their customers, but by those customers' cyber-insurers. Given the enormous payouts insurers face, they'll be looking for every way they can minimize their exposure. Open source gives them some cover. Open source is no panacea, nor does it guarantee software security. What it does is allow many more eyeballs to scrutinize software. Until this year that was of limited value, all those eyeballs being fully occupied on their own projects. With the takeoff of coding agents, there are a lot more eyeballs to spare. Open source gets a benefit from this that closed source can't match. The vendor could run its own agents over its closed-source, but with open source the customer – and the customer's downstream customer and upstream vendors – can do so as well. Everyone gets a look in and a chance to form their own opinion on the safety of any deployment. Everyone also gets the chance to recommend specific changes to improve safety. This is an 'all hands on deck' approach, as a counterpoint to the winner-takes-all of closed-source. Closed-source vendors could cut another kind of deal with cyber-insurers: they could agree to assume all liability for any security risks associated with their software. That's the price of remaining closed, and even the largest of those firms would be hard-pressed to pay it. This radical openness will reach deep into the enterprise. Banks will disclose the code for their core applications to prove to depositors and regulators that they're safe as houses. Ditto all other finance-sector firms. Businesses will learn that it isn't their “special sauce” making them uniquely valuable to their customers. Instead, it's their willingness to share. Most enterprises are light-years away from allowing access to code they consider to a key business asset. They'll deny, protest and bargain, before finally accepting a new commercial paradigm for software; that anything less than radical transparency opens the door to massive commercial liability. They will fight change, until they find themselves with no way forward. That can't be very far away. Until openness improves, the security beatings will continue. ®",
-   "date_published": "2026-12-16T08:33:32+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5316917&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76465d5c52",
-   "_first_seen": "2026-12-16T08:39:15+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76465d8402": {
-   "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
-   "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
-   "content_html": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable. \n \nAccording to ESET, the target of the attack was an Israeli construction and device manufacturing company with connections to the defense industry. The",
-   "date_published": "2026-12-16T08:32:17+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgE0P81S3HEtGtQqXVCMAICBPziIqUsSHpwqa1wq1KrtPu4VXdc10Iy0DYVFkPJ0uqun-Bo4XW8obvjEbE46uxcoi17mCJt-gI-GTQS-J37nQgdzTxOTLcOnEHgWHjyJxgm4sqEod3ZYrF7lf4uOrFY4ZwKHwB_v-Kl_pIA4vi0qdczrtMkgN21Wbgel8nA/s1600/randreaper.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76465d8402",
-   "_first_seen": "2026-12-16T08:39:15+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76465da9fc": {
-   "title": "IT-Sicherheit in Kommunen: Spielerisch gegen den Ernstfall",
-   "url": "https://www.golem.de/news/it-sicherheit-in-kommunen-spielerisch-gegen-den-ernstfall-2612-216391.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216391-614116-614114_rc.jpg\" width=\"416\" height=\"234\" alt=\"216391-614116-614114_rc.jpg\">Virtuell auf den Watzmann steigen und dabei Cyberangriffe abwehren: Zwei Projekte zeigen, wie Kommunen sicherer werden. Denn noch nie mussten Kommunen so viele Cyberangriffe abwehren wie heutzutage. Ein Bericht von Gerd Mischler (<a href=\"https://www.golem.de/specials/security/\">Security</a>, <a href=\"https://www.golem.de/specials/phishing/\">Phishing</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216391&amp;page=1&amp;ts=1797409802\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-16T08:31:09+00:00",
-   "authors": [
-    {
-     "name": "Gerd Mischler"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76465da9fc",
-   "_first_seen": "2026-12-16T08:39:15+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76465da9ee": {
-   "title": "Nvidia: Jensen Huang hat weitere Affären ins Ausland eingeräumt",
-   "url": "https://www.golem.de/news/nvidia-jensen-huang-hat-weitere-affaeren-ins-ausland-eingeraeumt-2612-216438.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216438-614320-614318_rc.jpg\" width=\"416\" height=\"234\" alt=\"216438-614320-614318_rc.jpg\">Der Nvidia-Chef hat weitere Seitensprünge zugegeben - und könnte sich mit seinen Aussagen in Widersprüche verstrickt haben. (<a href=\"https://www.golem.de/specials/jensenhuang/\">Jensen Huang</a>, <a href=\"https://www.golem.de/specials/nvidia/\">Nvidia</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216438&amp;page=1&amp;ts=1797409262\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-16T08:31:09+00:00",
-   "authors": [
-    {
-     "name": "Tobias Költzsch"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76465da9ee",
-   "_first_seen": "2026-12-16T08:39:15+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76465de544": {
-   "title": "Angriffe auf Lücken in OnlyOffice, NetScaler und vCenter",
-   "url": "https://www.heise.de/news/Angriffe-auf-Luecken-in-OnlyOffice-NetScaler-und-vCenter-11562407.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Angriffe-auf-Luecken-in-OnlyOffice-NetScaler-und-vCenter-11562407.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/4/6/2/2025-05-16-0101-Exploit-609a788880017130.jpeg\" alt=\"Das Wort EXPLOIT inmitten von Binärcode auf einem Bildschirm\"></a></p><p>Aktuell laufen Attacken auf Sicherheitslücken in OnlyOffice, NetScaler und VMware vCenter. Admins sollten rasch handeln.</p>",
-   "date_published": "2026-12-16T08:29:14+00:00",
-   "authors": [
-    {
-     "name": "Dirk Knop"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76465de544",
-   "_first_seen": "2026-12-16T08:39:15+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764656992f": {
-   "title": "Bcachefs jetzt komplett in Rust",
-   "url": "https://www.heise.de/news/Bcachefs-jetzt-komplett-in-Rust-11562536.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Bcachefs-jetzt-komplett-in-Rust-11562536.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/5/2/7/titel3_rust_js_digital__1__effekt_vignette-08e08ed510813a74.png\" alt=\"Das silbrig glänzende Rust-Programmiersprachenlogo auf grauem Hintergrund.\"></a></p><p>Bcachefs ist jetzt komplett in Rust geschrieben. Nach dem Umbau teilen sich Kernel-Modul und FUSE-Variante mehr Code.</p>",
-   "date_published": "2026-12-16T09:26:34+00:00",
-   "authors": [
-    {
-     "name": "Moritz Förster"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764656992f",
-   "_first_seen": "2026-12-16T09:32:40+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764656992e": {
-   "title": "Alles verändert, nur nicht das Entscheidende: Ein Rückblick auf 2026",
-   "url": "https://www.heise.de/blog/Alles-veraendert-nur-nicht-das-Entscheidende-Ein-Rueckblick-auf-2026-11561265.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/blog/Alles-veraendert-nur-nicht-das-Entscheidende-Ein-Rueckblick-auf-2026-11561265.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/8/8/4/shutterstock_2691098877-e7f80529c523d68a.jpeg\" alt=\"2026 in blauen Zahlen. Die Null ist ein Herz.\"></a></p><p>Seit Monaten habe ich keine Zeile Code mehr von Hand geschrieben. Das, worauf es in der Softwareentwicklung ankommt, hat sich trotzdem nicht verändert.</p>",
-   "date_published": "2026-12-16T09:26:34+00:00",
-   "authors": [
-    {
-     "name": "Golo Roden"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764656992e",
-   "_first_seen": "2026-12-16T09:32:40+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646569929": {
-   "title": "CES: Antwort aufs iPhone Duo: Motorola teasert breites Foldable für die CES 2027 an",
-   "url": "https://www.heise.de/news/Razr-Flex-27-Motorolas-Antwort-aufs-iPhone-Duo-kommt-zur-CES-11562564.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Razr-Flex-27-Motorolas-Antwort-aufs-iPhone-Duo-kommt-zur-CES-11562564.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/5/4/1/motorola-razr-flex-27_hero-26632271744435a6.png\" alt=\"Eine Hand hält ein Smartphone vor schwarzem Hintergrund.\"></a></p><p>Motorola bereitet die Vorstellung seines eigenen breiten Foldables zur CES 2027 vor. Das Razr Flex 27 erinnert ans iPhone Duo und das Galaxy Z Fold 8.</p>",
-   "date_published": "2026-12-16T09:26:34+00:00",
-   "authors": [
-    {
-     "name": "Andreas Floemer"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646569929",
-   "_first_seen": "2026-12-16T09:32:40+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646576e05": {
-   "title": "KI-gestützte Cyberangriffe: GPT-6 Cyber macht unterschätzte Sicherheitslücken deutlich gefährlicher",
-   "url": "https://www.golem.de/news/ki-gestuetzte-cyberangriffe-gpt-6-cyber-macht-unterschaetzte-sicherheitsluecken-deutlich-gefaehrlicher-2612-216440.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216440-614328-614326_rc.jpg\" width=\"416\" height=\"234\" alt=\"216440-614328-614326_rc.jpg\">Das KI-Modell wertet den aktuellen Zustand des angegriffenen Programms aus und verändert dynamisch seine Vorgehensweise. (<a href=\"https://www.golem.de/specials/ki/\">KI</a>, <a href=\"https://www.golem.de/specials/sicherheitsluecke/\">Sicherheitslücke</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216440&amp;page=1&amp;ts=1797412742\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-16T09:20:25+00:00",
-   "authors": [
-    {
-     "name": "Mike Faust"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646576e05",
-   "_first_seen": "2026-12-16T09:32:40+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76465009fb": {
-   "title": "heise-Angebot: iX-Workshop: Hochverfügbares Proxmox VE-Cluster mit Ceph Storage",
-   "url": "https://www.heise.de/news/iX-Workshop-Hochverfuegbares-Proxmox-VE-Cluster-mit-Ceph-Storage-11549471.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/iX-Workshop-Hochverfuegbares-Proxmox-VE-Cluster-mit-Ceph-Storage-11549471.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/9/1/4/hands-on_fuer_admins_proxmox_ve_cluster_mit_ceph_storage_ticker-1920x1080px-24e4a32c0b09deff.png\" alt=\"Workshop Azure AD als zentralen Verzeichnisdienst inrichten\"></a></p><p>Lernen Sie, wie Sie ein hochverfügbares Proxmox VE-Cluster mit Ceph-Speicher einrichten und verwalten.</p>",
-   "date_published": "2026-12-16T09:15:43+00:00",
-   "authors": [
-    {
-     "name": "Ilona Krause"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76465009fb",
-   "_first_seen": "2026-12-16T09:32:40+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76465009f7": {
-   "title": "„NemesIIS“: Wurm verbreitet sich auf anfälligen IIS-Servern",
-   "url": "https://www.heise.de/news/NemesIIS-Wurm-befaellt-anfaellige-IIS-Server-11562528.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/NemesIIS-Wurm-befaellt-anfaellige-IIS-Server-11562528.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/5/2/3/shutterstock_2602293623-21846d4f46c972bc.jpeg\" alt=\"Ein Finger tippt auf das Warnsymbol eines berührungsempfindlichen Bildschirms\"></a></p><p>Die IT-Sicherheitsforscher von Eset haben einen Wurm entdeckt, der die „NemesIIS“ genannte Sicherheitslücke in IIS-Servern ausnutzt.</p>",
-   "date_published": "2026-12-16T09:15:43+00:00",
-   "authors": [
-    {
-     "name": "Dirk Knop"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76465009f7",
-   "_first_seen": "2026-12-16T09:32:40+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764651f6df": {
-   "title": "CES: Razr Flex 27: Motorolas Antwort aufs iPhone Duo kommt zur CES",
-   "url": "https://www.heise.de/news/Razr-Flex-27-Motorolas-Antwort-aufs-iPhone-Duo-kommt-zur-CES-11562564.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Razr-Flex-27-Motorolas-Antwort-aufs-iPhone-Duo-kommt-zur-CES-11562564.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/5/4/1/motorola-razr-flex-27_hero-26632271744435a6.png\" alt=\"Eine Hand hält ein Smartphone vor schwarzem Hintergrund.\"></a></p><p>Motorola bereitet die Vorstellung seines eigenen breiten Foldables zur CES 2027 vor. Das Razr Flex 27 erinnert ans iPhone Duo und das Galaxy Z Fold 8.</p>",
-   "date_published": "2026-12-16T09:00:44+00:00",
-   "authors": [
-    {
-     "name": "Andreas Floemer"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764651f6df",
-   "_first_seen": "2026-12-16T09:32:40+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764653486b": {
-   "title": "Spieleentwicklung: KI-Vision von Epic führt zu Kurssturz bei Take-Two",
-   "url": "https://www.golem.de/news/spieleentwicklung-ki-vision-von-epic-fuehrt-zu-kurssturz-bei-take-two-2612-216439.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216439-614324-614322_rc.jpg\" width=\"416\" height=\"234\" alt=\"216439-614324-614322_rc.jpg\">Die Führungsspitze von Epic Games hält die Entwicklung eines Spiels wie GTA 6 mithilfe von KI in wenigen Monaten für möglich. (<a href=\"https://www.golem.de/specials/gta-6/\">GTA 6</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216439&amp;page=1&amp;ts=1797410881\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-16T08:50:16+00:00",
-   "authors": [
-    {
-     "name": "Peter Steinlechner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764653486b",
-   "_first_seen": "2026-12-16T09:32:40+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76465355fe": {
-   "title": "UBTech will humanoiden Walker-S3-Roboter in der Rettung einsetzen",
-   "url": "https://www.heise.de/news/UBTech-will-humanoiden-Walker-S3-Roboter-in-der-Rettung-einsetzen-11562512.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/UBTech-will-humanoiden-Walker-S3-Roboter-in-der-Rettung-einsetzen-11562512.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/5/1/5/Walker_S3_Rettung-6f3ff2a965ad9fd3.jpeg\" alt=\"Humanoider Roboter walker S3 kriecht durch eine enge Höhle.\"></a></p><p>UBTech plant, seinen humanoiden Walker S3 auch bei Rettungsmissionen einzusetzen, wie ein Demo-Video zeigt.</p>",
-   "date_published": "2026-12-16T08:49:49+00:00",
-   "authors": [
-    {
-     "name": "Oliver Bünte"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76465355fe",
-   "_first_seen": "2026-12-16T09:32:40+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e76466f2d84": {
    "title": "Downing Street's 'first' Russian cyberattack claim needs some explaining",
    "url": "https://www.theregister.com/security/2026/12/16/downing-streets-first-russian-cyberattack-claim-needs-some-explaining/5316656",
@@ -9787,6 +9583,112 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bb297ea1",
    "_first_seen": "2026-12-21T08:25:33+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb391ec9": {
+   "title": "Downdetector-Ranking: Microsoft führt die Ausfall-Bilanz 2026 an",
+   "url": "https://www.golem.de/news/downdetector-ranking-microsoft-fuehrt-die-ausfall-bilanz-2026-an-2612-216591.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216591-615101-615099_rc.jpg\" width=\"416\" height=\"234\" alt=\"216591-615101-615099_rc.jpg\">Fast vier Millionen Störungsmeldungen an einem einzigen Tag: Microsoft verzeichnete 2026 den größten Ausfall im Downdetector-Ranking. (<a href=\"https://www.golem.de/specials/microsoft/\">Microsoft</a>, <a href=\"https://www.golem.de/specials/outlook/\">Outlook</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216591&amp;page=1&amp;ts=1797844981\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-21T09:25:53+00:00",
+   "authors": [
+    {
+     "name": "Michael Linden"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb391ec9",
+   "_first_seen": "2026-12-21T09:29:53+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb3aa766": {
+   "title": "heise-Angebot: iX-Workshop: Microsoft Purview – Daten klassifizieren und schützen",
+   "url": "https://www.heise.de/news/iX-Workshop-Microsoft-Purview-Daten-klassifizieren-und-schuetzen-11550269.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/iX-Workshop-Microsoft-Purview-Daten-klassifizieren-und-schuetzen-11550269.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/3/1/7/Daten-in-M365-mit-MS-Purview-klassifizieren-und-schuetzen_ticker_1920x1080-83413e799ad9f6db.png\" alt=\"Ein Fließband mit blauen Paketen, das eine Schleuse durchläuft und sich dann in drei Fließbänder mit grünen, gelben und roten Paketen aufteilt\"></a></p><p>Lernen Sie, sensible Daten in Microsoft 365 zu klassifizieren, zu schützen und Datenabflüsse zu verhindern. \n</p>",
+   "date_published": "2026-12-21T09:12:49+00:00",
+   "authors": [
+    {
+     "name": "Ilona Krause"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb3aa766",
+   "_first_seen": "2026-12-21T09:29:53+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb24b626": {
+   "title": "Exportkontrollen für KI-Chips: USA setzen drei japanische KI-Firmen auf schwarze Liste",
+   "url": "https://www.golem.de/news/exportkontrollen-fuer-ki-chips-usa-setzen-drei-japanische-ki-firmen-auf-schwarze-liste-2612-216593.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216593-615124-615122_rc.jpg\" width=\"416\" height=\"234\" alt=\"216593-615124-615122_rc.jpg\">Für Lieferungen ist nun eine US-Genehmigung nötig. Der Nvidia-Partner Ubitus will die Einstufung anfechten. (<a href=\"https://www.golem.de/specials/ki/\">KI</a>, <a href=\"https://www.golem.de/specials/grafikhardware/\">Grafikkarten</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216593&amp;page=1&amp;ts=1797842941\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-21T08:57:10+00:00",
+   "authors": [
+    {
+     "name": "Tobias Költzsch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb24b626",
+   "_first_seen": "2026-12-21T09:29:53+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb255bc7": {
+   "title": "Max-Planck-Institut: Roboterbein reagiert in 0,1 bis 0,2 Millisekunden",
+   "url": "https://www.heise.de/news/Max-Planck-Institut-Roboterbein-reagiert-in-0-1-bis-0-2-Millisekunden-11567570.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Max-Planck-Institut-Roboterbein-reagiert-in-0-1-bis-0-2-Millisekunden-11567570.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/0/6/9/Roboterbein-c55edc583ef7bf84.jpeg\" alt=\"Roboterbein landet auf einem Stapel &quot;Pringles&quot;-Kartoffelchips.\"></a></p><p>Ein Roboterbein soll möglichst schnell und selbstständig auf äußere Einflüsse reagieren können. Das funktioniert durch elektromechanische Reflexe.</p>",
+   "date_published": "2026-12-21T08:52:07+00:00",
+   "authors": [
+    {
+     "name": "Oliver Bünte"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb255bc7",
+   "_first_seen": "2026-12-21T09:29:53+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb255bbe": {
+   "title": "Medizinregistergesetz: Freibrief für fette Konzernprofite auf Kosten der Bürger?",
+   "url": "https://www.heise.de/news/Medizinregistergesetz-beschlossen-Kritik-an-Forschungspseudonym-und-KI-Nutzung-11567346.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Medizinregistergesetz-beschlossen-Kritik-an-Forschungspseudonym-und-KI-Nutzung-11567346.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/9/5/7/shutterstock_2795688221_ausschnitt-7018455e5a1858ac.jpeg\" alt=\"Person bedient ein Tablet, umgeben von digitalen Grafikelementen.\"></a></p><p>Der Bundestag beschließt das Medizinregistergesetz. Die Kritik, unter anderem am einheitlichen Forschungspseudonym, das die Register verknüpfen soll, bleibt.</p>",
+   "date_published": "2026-12-21T08:52:07+00:00",
+   "authors": [
+    {
+     "name": "Marie-Claire Koch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb255bbe",
+   "_first_seen": "2026-12-21T09:29:53+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb26dbb5": {
+   "title": "Tech support chap built The Great Wall of Floppy Disks to hide his boss",
+   "url": "https://www.theregister.com/storage/2026/12/21/tech-support-chap-built-the-great-wall-of-floppy-disks-to-hide-his-boss/5317193",
+   "content_html": "If you're still working this week, The Register has a simple question for you: Who, Me? That's the name of the column we run each Monday to share your stories of workplace mistakes, japes, and escapes. This week we'll meet a couple of readers who sent short and sweet stories, starting with a fellow we will Regomize as \"Frank\" who told us that in his first tech support job he shared an office with his boss. \"One day, my boss needed a 3.5-inch floppy and the cupboard was bare, so he ordered some,\" Frank told The Register. \"However, he didn't realize they sold them by the box.\" An order for hundreds of disks therefore saw thousands of disks arrive in the office. \"When they arrived, my boss was on holiday. So, being bored one day, I built a wall between my desk and his.\" A standard floppy disk is 90 mm × 94 mm × 3.3 mm. Frank used them to build a wall that was 180 cm tall and 240 cm long. \"Obviously I had to pull it down and store the boxes properly,\" he wrote. \"It was four years before we had to order floppies again.\" We'll Regomize our second contributor today as \"Moe.\" He sent a tale from his time using the venerable TRS 80 with 5.25 inch floppy disks – the ones that really were floppy, unlike their 3.5 inch cousins. In the far-off era when the TRS-80 walked the Earth and doing almost anything involved entering commands in BASIC, users dreaded making a typo or other minor error that would produce the response \"Syntax error.\" Moe was a little tired of that too and discovered that using a hex editor and footling around on whichever disk stored the OS offered the chance to edit error messages. His preferred alternative was \"Religious error\" and making that change meant that any error produced divine intervention of a sort. Moe copied his change onto a \"dozens\" of disks and shared them around. \"After a few friends were fairly confused and put out, I had to round the disks and hand edit each one back to normal,\" he wrote. Many thanks to all who shared a story with this column in 2026, read them, or added a comment to one of your fellow readers' tales. If you're feeling seasonally generous, feel free to share a story of workplace errors, omissions, or contrition, by clicking here to send email to Who, Me? – which will return on January 4, after a week off. ®",
+   "date_published": "2026-12-21T08:40:33+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=228005&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb26dbb5",
+   "_first_seen": "2026-12-21T09:29:53+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb26e536": {
+   "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
+   "url": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/07/AI-artificial-intelligence-alliance.webp\" alt=\"AI-artificial-intelligence-alliance.webp\"></p><p>Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China.</p> \n<p>The post <a href=\"https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/\">Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-21T08:40:17+00:00",
+   "authors": [
+    {
+     "name": "Associated Press"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb26e536",
+   "_first_seen": "2026-12-21T09:29:53+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bb201e74": {
+   "title": "Konami Data Breach May Affect 2.2 Million Records",
+   "url": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/12/Konami.jpeg\" alt=\"Konami.jpeg\"></p><p>Hackers compromised the Konami Style online service and potentially leaked account data, including personal information.</p> \n<p>The post <a href=\"https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/\">Konami Data Breach May Affect 2.2 Million Records</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-21T08:30:48+00:00",
+   "authors": [
+    {
+     "name": "Ionut Arghire"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bb201e74",
+   "_first_seen": "2026-12-21T09:29:53+00:00"
   }
  }
 }
