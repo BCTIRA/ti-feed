@@ -1,40 +1,12 @@
 {
- "updated": "2026-12-22T10:16:06+00:00",
+ "updated": "2026-12-22T11:00:15+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-21T15:45:51+00:00",
-  "newest": "2026-12-22T10:14:44+00:00",
-  "new_items": 13
+  "oldest": "2026-12-21T16:07:10+00:00",
+  "newest": "2026-12-22T10:57:34+00:00",
+  "new_items": 5
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e76451a1d55": {
-   "title": "Gemini Titanium: Googles neue Security-KI soll Astra und Fable schlagen",
-   "url": "https://www.golem.de/news/gemini-titanium-googles-neue-security-ki-soll-astra-und-fable-schlagen-2612-216492.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216492-614593-614591_rc.jpg\" width=\"416\" height=\"234\" alt=\"216492-614593-614591_rc.jpg\">Titanium ist Googles Gemini-4-Variante für Sicherheitsforscher. In einem 48-Stunden-Test wurden mehr als 100 Zero-Day-Exploits gefunden. (<a href=\"https://www.golem.de/specials/ki/\">KI</a>, <a href=\"https://www.golem.de/specials/google/\">Google</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216492&amp;page=1&amp;ts=1797502741\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-17T10:22:26+00:00",
-   "authors": [
-    {
-     "name": "Tobias Költzsch"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76451a1d55",
-   "_first_seen": "2026-12-17T10:23:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76451a47d2": {
-   "title": "Windows kept orphaned notification icons hanging around to shame badly behaved apps",
-   "url": "https://www.theregister.com/offbeat/2026/12/17/windows-kept-orphaned-notification-icons-hanging-around-to-shame-badly-behaved-apps/5317074",
-   "content_html": "Microsoft's Raymond Chen explained why notification icons hung around in the Windows notification area until the mouse pointer moved over them. Part of the reason was to shame developers into fixing buggy code. The notification area turned up with Windows 95. It's the area to the far right of the Windows taskbar, next to the clock, and shows a variety of icons. Some come from Windows; others come from third-party applications. Some are orphans, left over when an application doesn't tidy up after itself when it closes. According to Chen, this lingering of icons was the result of an engineering trade-off in Windows 95: \"a bias toward not wasting code and memory to mitigate the effects of people doing things that should have been caught during acceptance testing.\" In those days, Windows didn't have a thread pool (Chen wrote that one wouldn't arrive until Windows 2000), so the Windows Explorer team would have had to come up with their own miniature thread pool. Then Explorer could have monitored the process that created the notification icon and removed it when the process exited. \"I mean they could have,\" writes Chen in his Old New Thing blog, \"but that would be a lot of code to write and debug just to make a buggy program look less buggy.\" The thinking ended up going the opposite way, as Chen explains: \"If somebody has a bug, we should make the bug as obvious as possible so that it will quickly be identified during acceptance testing and fixed before the program ships to customers. \"So yeah, if you forget to remove your notification icon when you exit, your buggy notification icon lingers on the screen, taunting you and mocking you for your mistake. That'll convince you to fix it.\" Chen goes on to add: \"This principle has held up fairly well over the years. The common cases where dead notification icons linger is when the process crashed and therefore didn't have a chance to clean them up.\" At this point, a cynic might gesture vaguely toward OneDrive or Outlook notifications that seem to hang around in the notification area in tribute to long-crashed applications, but doing so would seem churlish. Of course, things have moved on since Windows 95 and, according to Chen, the Explorer team is in a quandary. \"If we clean up orphaned notification icons automatically, that will make things look nicer to the end user, but it will also mask bugs, and the ecosystem will decay. \"Conversely, if we leave orphaned notification icons alone, then developers will realize their mistake and fix the problem, but the cost is that things will look ugly on the screen.\" Today, Explorer will deal with orphaned notification icons, a job that should really be done by the application itself. Chen's concern is that this might lead applications to abandon their icons, confident that Explorer will clean up after them. \"This emergency fallback mechanism,\" he writes, \"rather than being a failure mitigation feature, becomes a failure prevention feature and a de facto contractual detail of the underlying notification icon design.\" ®",
-   "date_published": "2026-12-17T10:21:11+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=247653&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76451a47d2",
-   "_first_seen": "2026-12-17T10:23:30+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e76451c1aae": {
    "title": "heise+ | MS-Office-Dateien in LibreOffice: Font-Probleme beheben",
    "url": "https://www.heise.de/ratgeber/MS-Office-Dateien-in-LibreOffice-Font-Probleme-beheben-11466298.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
@@ -72,99 +44,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76451c93b0",
-   "_first_seen": "2026-12-17T11:07:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76451d8b1b": {
-   "title": "Interview: Über die Herausforderungen autonomer Roboter im Krankenhausbetrieb",
-   "url": "https://www.heise.de/hintergrund/Interview-Ueber-die-Herausforderungen-autonomer-Roboter-im-Krankenhausbetrieb-11547995.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Interview-Ueber-die-Herausforderungen-autonomer-Roboter-im-Krankenhausbetrieb-11547995.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/1/6/7/overlay-mixer-20261217-111617-e8983120679b9c9e.png\" alt=\"Roboter auf dem Weg zur Ladestation oder von der Ladestation weg.\"></a></p><p>In ersten Kliniken fahren Roboter verschiedener Hersteller. Elvios Gründer erklären, wie sie Aufzüge, Türen und Abläufe verbinden und wo die Grenzen liegen.</p>",
-   "date_published": "2026-12-17T10:55:43+00:00",
-   "authors": [
-    {
-     "name": "Marie-Claire Koch"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76451d8b1b",
-   "_first_seen": "2026-12-17T11:07:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76451d8b19": {
-   "title": "AWS: FinOps-Agent analysiert Kosten organisationsweit",
-   "url": "https://www.heise.de/news/AWS-FinOps-Agent-analysiert-Kosten-organisationsweit-11564146.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/AWS-FinOps-Agent-analysiert-Kosten-organisationsweit-11564146.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/3/5/3/cloud_finanz1__1_-79fe17dc2e4bdd33.jpeg\" alt=\"Euro-Banknoten in Wolkenformen am Himmel.\"></a></p><p>AWS erweitert die Preview seines FinOps-Agenten. Er wertet nun Kosten über alle Konten einer Organisation aus und beantwortet Fragen im Chat.</p>",
-   "date_published": "2026-12-17T10:55:43+00:00",
-   "authors": [
-    {
-     "name": "Moritz Förster"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76451d8b19",
-   "_first_seen": "2026-12-17T11:07:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76451d8b18": {
-   "title": "Android 17 QPR3: Beta 6 mit Bugfixes für Pixel-Geräte",
-   "url": "https://www.heise.de/news/Android-17-QPR3-Beta-6-fuer-Pixel-6a-und-neuer-veroeffentlicht-11564138.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Android-17-QPR3-Beta-6-fuer-Pixel-6a-und-neuer-veroeffentlicht-11564138.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/3/4/9/android-logo-auf-smartphone-22d3391e7662e907.jpeg\" alt=\"Android-Logo auf Smartphone vor verschwommenem Hintergrund\"></a></p><p>Google hat die sechste Beta von Android 17 QPR3 veröffentlicht. Das Update enthält vornehmlich Bugfixes.</p>",
-   "date_published": "2026-12-17T10:55:43+00:00",
-   "authors": [
-    {
-     "name": "Andreas Floemer"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76451d8b18",
-   "_first_seen": "2026-12-17T11:07:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76451e6e74": {
-   "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
-   "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2024/07/Cisco-switches-network.jpeg\" alt=\"Cisco-switches-network.jpeg\"></p><p>CVE-2026-131524 allows remote attackers to execute code with root privileges on ASA and FTD firewall appliances.</p> \n<p>The post <a href=\"https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/\">Code Execution Flaw in Cisco Firewalls Exploited in Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-17T10:49:05+00:00",
-   "authors": [
-    {
-     "name": "Ionut Arghire"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76451e6e74",
-   "_first_seen": "2026-12-17T11:07:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76451e79e6": {
-   "title": "Switzerland warns of surge in cyberattacks on its critical infrastructure",
-   "url": "https://therecord.media/swiss-ncsc-warns-of-ai-driving-attacks-on-critical-infrastructure",
-   "content_html": "Critical infrastructure operators in Switzerland reported more cyberattacks in the first two weeks of December than in all of November, the government said Wednesday, blaming the surge at least in part to hackers using AI agents.",
-   "date_published": "2026-12-17T10:48:41+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/png",
-     "url": "http://cms.therecord.media/uploads/Screenshot_2026_12_17_at_10_40_21_d1e1293c80.png"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76451e79e6",
-   "_first_seen": "2026-12-17T11:07:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76451f60e6": {
-   "title": "Anmeldeprobleme: Microsoft meldet erneute Störungen in Office 365 und Teams",
-   "url": "https://www.golem.de/news/anmeldeprobleme-microsoft-meldet-erneute-stoerungen-in-office-365-und-teams-2612-216494.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216494-614597-614595_rc.jpg\" width=\"416\" height=\"234\" alt=\"216494-614597-614595_rc.jpg\">Offenbar können sich Personen teils nicht mehr in Onedrive und Teams anmelden. Das soll nur europäische Kunden betreffen. (<a href=\"https://www.golem.de/specials/office-365/\">Microsoft 365</a>, <a href=\"https://www.golem.de/specials/microsoft/\">Microsoft</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216494&amp;page=1&amp;ts=1797503642\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-17T10:42:08+00:00",
-   "authors": [
-    {
-     "name": "Oliver Nickel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76451f60e6",
-   "_first_seen": "2026-12-17T11:07:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76451f60e2": {
-   "title": "Anzeige: Saugroboter mit Wischfunktion zum Sparpreis bei Back Market",
-   "url": "https://www.golem.de/news/anzeige-saugroboter-mit-wischfunktion-zum-sparpreis-bei-back-market-2612-216491.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216491-614583-614581_rc.jpg\" width=\"416\" height=\"234\" alt=\"216491-614583-614581_rc.jpg\">Saugroboter mit Wischfunktion, LiDAR-Navigation und Multifunktionsdock gibt es professionell erneuert günstig bei Back Market. (<a href=\"https://www.golem.de/specials/saugroboter/\">Saugroboter</a>, <a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216491&amp;page=1&amp;ts=1797503522\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-17T10:42:08+00:00",
-   "authors": [
-    {
-     "name": "Antje Lüth"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76451f60e2",
    "_first_seen": "2026-12-17T11:07:30+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e764516b574": {
@@ -9231,6 +9110,73 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bbd888d6",
    "_first_seen": "2026-12-22T10:16:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbd5a711": {
+   "title": "Stiftung Warentest zum iOS-Kinderschutz: „Löcher nicht zeitnah geschlossen“",
+   "url": "https://www.heise.de/hintergrund/Stiftung-Warentest-zum-iOS-Kinderschutz-Loecher-nicht-zeitnah-geschlossen-11569114.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Stiftung-Warentest-zum-iOS-Kinderschutz-Loecher-nicht-zeitnah-geschlossen-11569114.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/8/5/6/shutterstock_1559301647-6ec2e0397845ed2f.jpeg\" alt=\"Kind mit iPhone\"></a></p><p>Dr. Markus Bieletzki ist wissenschaftlicher Leiter Technik bei der Stiftung Warentest. Im Interview spricht er über Apples Kinderschutz auf iPhone und iPad.</p>",
+   "date_published": "2026-12-22T10:57:34+00:00",
+   "authors": [
+    {
+     "name": "Ben Schwan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbd5a711",
+   "_first_seen": "2026-12-22T11:00:15+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbd6cc51": {
+   "title": "KI Unternehmensplanung: SAP will in Milliardenübernahme Pigment kaufen",
+   "url": "https://www.golem.de/news/ki-unternehmensplanung-sap-will-in-milliardenuebernahme-pigment-kaufen-2612-216647.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216647-615371-615369_rc.jpg\" width=\"416\" height=\"234\" alt=\"216647-615371-615369_rc.jpg\">Mit der Übernahme von Pigment holt sich SAP eine KI-native Plattform ins Haus, die per Agenten und MCP-Server besser Daten außerhalb der SAP-Welt zusammenführt. (<a href=\"https://www.golem.de/specials/sap/\">SAP</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216647&amp;page=1&amp;ts=1797936421\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-22T10:49:41+00:00",
+   "authors": [
+    {
+     "name": "Achim Sawall"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbd6cc51",
+   "_first_seen": "2026-12-22T11:00:15+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbd02a1c": {
+   "title": "Authentifizierung: Lücke in Nextcloud Server erlaubt Umgehung der 2FA",
+   "url": "https://www.golem.de/news/authentifizierung-luecke-in-nextcloud-server-erlaubt-umgehung-der-2fa-2612-216646.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216646-615366-615364_rc.jpg\" width=\"416\" height=\"234\" alt=\"216646-615366-615364_rc.jpg\">Mit nur einem NUL-Byte lässt sich die Zwei-Faktor-Authentifizierung von Nextcloud Server aushebeln. Instanzen sollten dringend abgesichert werden. (<a href=\"https://www.golem.de/specials/sicherheitsluecke/\">Sicherheitslücke</a>, <a href=\"https://www.golem.de/specials/server/\">Server</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216646&amp;page=1&amp;ts=1797935702\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-22T10:40:31+00:00",
+   "authors": [
+    {
+     "name": "Marc Stöckel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbd02a1c",
+   "_first_seen": "2026-12-22T11:00:15+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbd0f8a6": {
+   "title": "Open source is a big advantage for vuln detection, PostgreSQL core team member says",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/22/open-source-is-a-big-advantage-for-vuln-detection-postgresql-core-team-member-says/5317930",
+   "content_html": "Open source software will have a long-term advantage over its proprietary equivalent in finding and responding to security vulnerabilities with AI, according to a core contributor to PostgreSQL, the open source database system. Recent months have seen waves of vulnerability disclosures, with one IBM estimate suggesting they are up 578 percent in 2026 across major software vendors. However, Dave Page, CTO at open source vendor pgEdge and PostgreSQL Core Team member told The Register that open source projects like PostgreSQL have an inherent advantage over proprietary systems when it comes to finding and acting on security vulnerabilities ahead of nefarious actors. \"Oracle database, Microsoft SQL Server, or IBM — and whatever they are investing in Db2 — [are] likely still doing the same thing and they will benefit from AI technologies. PostgreSQL is really going to benefit from the fact it is open source, because it comes back to that 20-something-year-old argument of 'more eyes on the code'.\" Page argues that the advent of AI bug and vulnerability hunting amplifies this advantage open source software has over its closed-source equivalent, because a more or less limitless number of developers have access to open source code. \"That really does matter now because all these security reports and web reports that people are making on open source projects, they're probably not reporting on closed-source software like Oracle because they don't have the source code to point their LLMs at. We're going to end up with a situation where open source projects become much, much more secure than their closed-source counterparts,\" he said. \"That's not just because of the assumption that there were more eyes on the code would make that so, but because of the reality of a thousand random people on the internet that are genuinely finding things,\" Page adds. In April, Oracle said it had applied AI across its cloud and software environments to support security testing, vulnerability detection, and code analysis for a long time. \"These capabilities run on Oracle Cloud Infrastructure (OCI), leveraging OCI AI services, infrastructure, and development platforms to operate continuously at scale,\" it said. At the time, it announced an expansion of the way security fixes are delivered to customers with a monthly Critical Security Patch Update (CSPU), starting in May. Research published by IBM in October found that publicly disclosed Common Vulnerabilities and Exposures (CVEs) across Microsoft, Oracle, Google Chrome and Apache increased from approximately 1,493 disclosures during January-September 2025 to more than 10,124 during the same period in 2026. The acceleration became most apparent in Q2 2026. Vulnerability disclosure volumes remained relatively stable through the first quarter before increasing sharply beginning in April and continuing through the summer months. Page has been working on the PostgreSQL project for nearly 30 years. He helps lead technical development at pgEdge, which has built services, including a distributed system using an active-active, multi-master architecture around the open-source database. Earlier this month, pgEdge launched ColdFront to move older PostgreSQL data to Apache Iceberg on low-cost object storage. The system offers vector search across cold data and can read Iceberg tables other engines created, while its own cold data stays open to Spark, Trino, DuckDB, Snowflake and Databricks. ®",
+   "date_published": "2026-12-22T10:34:54+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=240906&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbd0f8a6",
+   "_first_seen": "2026-12-22T11:00:15+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbd31d3d": {
+   "title": "GPS-Spoofing: Ukraine lässt russische Drohnen glauben, sie seien in Peru",
+   "url": "https://www.golem.de/news/gps-spoofing-ukraine-laesst-russische-drohnen-glauben-sie-seien-in-peru-2612-216644.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216644-615354-615352_rc.jpg\" width=\"416\" height=\"234\" alt=\"216644-615354-615352_rc.jpg\">Das Störsystem Lima soll Tausende Drohnen abgelenkt haben. Unabhängig belegt ist das nicht, in Kyjiw spinnen aber die Navis. (<a href=\"https://www.golem.de/specials/drohne/\">Drohne</a>, <a href=\"https://www.golem.de/specials/gps/\">GPS</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216644&amp;page=1&amp;ts=1797934322\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-22T10:19:21+00:00",
+   "authors": [
+    {
+     "name": "Nils Matthiesen"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbd31d3d",
+   "_first_seen": "2026-12-22T11:00:15+00:00"
   }
  }
 }
