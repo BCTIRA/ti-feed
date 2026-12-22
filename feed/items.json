@@ -1,60 +1,12 @@
 {
- "updated": "2026-12-22T00:43:20+00:00",
+ "updated": "2026-12-22T03:39:27+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-21T12:10:49+00:00",
-  "newest": "2026-12-22T00:33:45+00:00",
-  "new_items": 1
+  "oldest": "2026-12-21T12:30:59+00:00",
+  "newest": "2026-12-22T03:14:42+00:00",
+  "new_items": 3
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7646d1626f": {
-   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-   "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2024/01/18/doj-header.jpg\" alt=\"doj-header.jpg\"></p>The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
-   "date_published": "2026-12-17T01:36:05+00:00",
-   "authors": [
-    {
-     "name": "Lawrence Abrams"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646d1626f",
-   "_first_seen": "2026-12-17T01:44:12+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646d23f67": {
-   "title": "HPE displaces VMware at Japanese managed cloud provider iNet",
-   "url": "https://www.theregister.com/virtualization/2026/12/17/hpe-displaces-vmware-at-japanese-managed-cloud-provider-inet/5317171",
-   "content_html": "Japanese managed cloud provider iNet has replaced its VMware infrastructure with HPE’s Morpheus virtualization platform. iNet runs a service called “Next Generation EASY Cloud” that it launched in 2016 and based on VMware’s software-defined datacenter products. Late last year, the company announced a plan to replace that service with “EASY Cloud 3.0” that it said would run a commercial version of the open source KVM hypervisor. “By installing KVM-based virtualization software on hardware configured by iNet, we provide a stable cloud infrastructure service from both a system and cost perspective,” the company’s announcement stated. In a Japanese-language case study published this week, iNet is quoted as saying it “selected a VMware-independent technology stack to realize a sustainable cloud service infrastructure” and aims to “break away from the VMware technology stack.” In various corporate filings lodged in the last couple of years, iNet has advised that one reason for its margins being lower than usual was the rising cost of virtualization software. The Japanese company is not alone in feeling VMware price pressure. AT&amp;T claimed VMware quoted it a price that represented a 1,050 percent increase. The European Cloud Competition Observatory claims to have seen quotes that represent price hikes of 800 to 1,500 percent. Retail giant Tesco says its bills rose by 175 percent. Broadcom, VMware’s new owner, argues that it cut the list price of its main product, Cloud Foundation (VCF). But Broadcom now seldom sells products other than VCF, and because it is a full suite of products that enables the creation and operation of a private cloud, it is often more expensive than the smaller collection of products many VMware users already operate. Broadcom argues those customers will be better off adopting VCF as the suite quickly pays for itself with more efficient and secure operations. That argument appears not to have worked at iNet, which on Wednesday announced it’s using HPE’s Morpheus virtualization suite to power EASY Cloud 3.0. HPE’s announcement points out that iNet has 4,300 customers and datacenters that house over 2,000 racks full of kit. It is unclear if they’re all going to run Morpheus instead of VMware, but this is still a solid win for HPE. Under Broadcom’s ownership, VMware has focused on its largest clients and parted ways with channel partners and cloud operators who are not prepared to go all-in on VCF. iNet probably fits into the large client category but has clearly decided it’s no longer keen on running a VMware-powered cloud because the cutoff date for operation of its VMware-powered cloud is March 2027. That’s when VMware will end its relationship with most of its current cloud provider partners. HPE didn’t say which version of its Morpheus product iNet has adopted, but did reveal that EASY Cloud 3.0 offers built-in multitenancy, which is only available in Morpheus Enterprise. iNet joins the likes of football club Tottenham Hotspur, insurance giant Allstate, T-Mobile, and Western Union in having decided to move from VMware. The virtualization giant points to blue-chip clients like the London Stock Exchange, Toyota, and Standard Chartered to demonstrate that VCF offers plenty of value and that customers are willing to pay for it. ®",
-   "date_published": "2026-12-17T01:26:13+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=261466&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646d23f67",
-   "_first_seen": "2026-12-17T01:44:12+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646d4bc7c": {
-   "title": "Srsly Risky Biz: Brace for impact",
-   "url": "https://risky.biz/SRB195/",
-   "content_html": "<p>Tom Uren and Amberleigh Jack talk about how, from a cyber security perspective, 2026 has been bad and 2027 will be worse. Cyber-capable AI models coupled with agentic hacking frameworks are resulting in a deluge of breaches. It is inevitable that some percentage of these breaches will snowball into serious disasters. Governments should prepare.</p> \n \n<p>They also discuss a report that a small number of European countries are carrying out disruptive cyber operations targeting the Russian military’s efforts in Ukraine. Great work, we say!</p> \n \n<p>This episode is also available on <a href=\"https://youtu.be/nvKxppPFq4o\">YouTube</a></p> \n \n                 \n                 \n                <h3>Show notes</h3> \n                \t",
-   "date_published": "2026-12-17T02:30:23+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "audio/mpeg",
-     "url": "https://dts.podtrac.com/redirect.mp3/media3.risky.biz/SRB195.mp3"
-    }
-   ],
-   "authors": [
-    {
-     "name": "Risky Business Media"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646d4bc7c",
-   "_first_seen": "2026-12-17T02:35:32+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7646e3efd6": {
    "title": "200-Millionen-Dollar-Diebstahl von Nvidia-Chips in Südkalifornien gestoppt",
    "url": "https://www.heise.de/news/200-Millionen-Dollar-Diebstahl-von-Nvidia-Chips-in-Suedkalifornien-gestoppt-11563806.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -9479,6 +9431,66 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bbab0e12",
    "_first_seen": "2026-12-22T00:43:20+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bba64918": {
+   "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+   "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+   "content_html": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. \n \nThe vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database. \n \nThe iPhone maker said the issue was addressed by restricting",
+   "date_published": "2026-12-22T03:14:42+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivro-GN6bBa8IC_4mRriJpWJGjAzvD_H59VAju2-eOJtjpRiTU9OBS4EdhxbCr0ZFdG4Vp5HdqQDOC9mTZKtjQ45ZPb44E0sgGld-YHkK_xwgY-4OFa-j8E6XQeu5_LybAbNBbeZUOtoEmSO_PtTG35vtGThqpsxUJqakvdN9Ck5VC8UXukWO7f1sun2Oa/s1600/apple-iphone.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bba64918",
+   "_first_seen": "2026-12-22T03:39:27+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bba64914": {
+   "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+   "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+   "content_html": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. \n \nThe campaign is being tracked by the tech giant under the moniker Storm-3429. \n \n\"The activity involved unauthorized access and use of application credentials used to access",
+   "date_published": "2026-12-22T03:14:42+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0MEfBnWNIrrsV-37K-tak5zNSqgFcjuZDkrhgMDNXdJOuPWqxh3RlvP9KiJPPzam5OK-jobUdFuISO8OUhQfRqG1oZavkslNFBU34AZrAhOWb2_ooyhRmas9GXGUCqR-QHrESris9iFI7FPEDv3659mwgKtz9IuShC1eoldxh7vL32Yrgno4HUWm45Dgc/s1600/ivanti-hacks.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bba64914",
+   "_first_seen": "2026-12-22T03:39:27+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bba64901": {
+   "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+   "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+   "content_html": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \n \n\"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual activity,\" Click said in an alert. \n \n\"We are treating this matter as a high priority and are working",
+   "date_published": "2026-12-22T03:14:42+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVToHsiF5fqHzUwWqm9qkXI7-5BjpvM8g0Bk1DUHMULhE2s3aXz2ndr0aGc71BuJRKn1mgWqOyasT0le3wG47iOdgDwccCC9Iiq8KX6eklJIRr83IGY2Fe76Ms0d_Y8nTYnq5kOIZPvj5K0qdlzJW8iNKiD4Fzn6h8HeBHPYmaTo5UnuDwHsFhyphenhyphenr0dQD-I/s1600/click-down.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bba64901",
+   "_first_seen": "2026-12-22T03:39:27+00:00"
   }
  }
 }
