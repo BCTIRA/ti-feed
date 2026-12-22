@@ -1,144 +1,12 @@
 {
- "updated": "2026-12-22T15:16:10+00:00",
+ "updated": "2026-12-22T16:03:47+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-22T07:13:03+00:00",
-  "newest": "2026-12-22T15:14:01+00:00",
+  "oldest": "2026-12-22T08:43:19+00:00",
+  "newest": "2026-12-22T16:02:35+00:00",
   "new_items": 13
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e76454b522a": {
-   "title": "Neun Fritzboxen erhalten FritzOS 8.55",
-   "url": "https://www.heise.de/news/Neun-Fritzboxen-erhalten-FritzOS-8-55-11564926.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Neun-Fritzboxen-erhalten-FritzOS-8-55-11564926.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/7/4/6/AVM_Lifestyle_2023_0657_FRITZBox_4050-af9373fe246c9ef3-52648b97d422826d.jpeg\" alt=\"Ein Fritz!Box-Router steht auf einem weißen Tisch.\"></a></p><p>Fritz schließt eine kritische Sicherheitslücke per FritzOS-Update. Neun Modelle erhalten es in einem Schwung, darunter die Fritzbox 5690 Pro und 7590 (AX).</p>",
-   "date_published": "2026-12-17T15:46:35+00:00",
-   "authors": [
-    {
-     "name": "Mark Mantel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76454b522a",
-   "_first_seen": "2026-12-17T15:55:12+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76454b5217": {
-   "title": "Vollausbaurecht kommt: Was die TKG-Änderung für Mieter und Netzbetreiber bringt",
-   "url": "https://www.heise.de/news/Glasfaserausbau-Ein-Gesetz-das-helfen-koennte-11564829.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Glasfaserausbau-Ein-Gesetz-das-helfen-koennte-11564829.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/6/9/6/shutterstock_1039172032_overlay_kommentar-7a51c709b9bc1786.jpeg\" alt=\"Hände arbeiten an Glasfaserkabeln in einer Spleißkassette\"></a></p><p>Der Bundestag hat die TKG-Novelle beschlossen, der Glasfaserausbau könnte nun schneller werden. Richtig so – doch die Gretchenfrage folgt erst noch.</p>",
-   "date_published": "2026-12-17T15:46:35+00:00",
-   "authors": [
-    {
-     "name": "Falk Steiner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76454b5217",
-   "_first_seen": "2026-12-17T15:55:12+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76454b5215": {
-   "title": "Monatliches PHP-Update: Kritische Sicherheitslücken in untypischen Setups",
-   "url": "https://www.heise.de/news/PHP-Updates-stopfen-kritische-Luecken-fuer-untypische-Installationen-11564326.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/PHP-Updates-stopfen-kritische-Luecken-fuer-untypische-Installationen-11564326.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/4/4/3/shutterstock_1024804060-82eb26f154c33ca7.jpeg\" alt=\"Hand bedient Touchscreen eines Tablets.\"></a></p><p>Die PHP-Entwickler schließen kritische Schwachstellen, die Nicht-Standard-Konfigurationen betreffen. Sie drängen zum raschen Upgrade.</p>",
-   "date_published": "2026-12-17T15:46:35+00:00",
-   "authors": [
-    {
-     "name": "Dirk Knop"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76454b5215",
-   "_first_seen": "2026-12-17T15:55:12+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76454bc28c": {
-   "title": "US Justice Department caught up in AI-powered NemesIIS hacking spree",
-   "url": "https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290",
-   "content_html": "The US Department of Justice is investigating a cyberattack on an emergency notification system after researchers reported that hackers using AI tools had breached it. The intrusion is the latest in a string of attacks targeting US government agencies via NemesIIS (CVE-2026-142748), the the critical vulnerability affecting classic ASP.NET applications running on Microsoft's Internet Information Services (IIS) web server that has been giving sysadmins headaches since its disclosure last week. Researchers at Israeli cybersecurity outfit Gambit Security, whose findings Forbes first reported, discovered the intrusion after the hackers inadvertently left their own attack logs exposed online. The logs were found on a server running Artex, an offensive security framework that harnesses multiple AI models. According to Gambit, the attackers used AI to analyze weaknesses in the DOJ's systems and scout for other potential targets. According to the researchers, the attackers' logs showed files being copied from the emergency communications system on December 10, including from databases believed to contain government employees' phone numbers and text communications. A source familiar with the incident told Forbes there was evidence that data belonging to federal law enforcement personnel had been stolen. The DOJ subsequently confirmed the incident in a statement to Politico on Wednesday. \"The incident that occurred impacted a legacy system that was being decommissioned. It has been taken offline. The matter is under investigation, and there are no significant service disruptions to report at this time,\" the department said. The DOJ has yet to confirm what, if any, data was stolen or whether it has found evidence that the attackers used AI, but a department spokesperson told The Register: \"The incident that occurred impacted a legacy system that was being decommissioned. It has been taken offline. The matter is under investigation, and there are no significant service disruptions to report at this time.\" Microsoft told Forbes it had seen attackers using publicly available agentic AI tools such as Artex to hunt for unpatched systems en masse. \"The techniques are not new, but agentic offensive tools accelerate discovery, exploitation and post-compromise activity,\" a Microsoft spokesperson said. NemesIIS has made for a particularly miserable December for Uncle Sam. British cyber intelligence firm Infrawatch said last week that Chinese-speaking hackers had exploited the bug to compromise websites belonging to at least seven federal agencies, while dozens of state and municipal government organizations and several federal courts were also targeted. Whether the crooks behind the DoJ intrusion are actually the same bunch remains unclear. Microsoft issued a fix for NemesIIS last week, but attackers were already exploiting the flaw on a large scale within hours of its public disclosure. Ransomware operators have also joined in. Researchers at Palo Alto Networks' Unit 42 observed attackers exploiting the vulnerability to deploy Sorry ransomware, with file encryption beginning within seconds. The US Cybersecurity and Infrastructure Security Agency (CISA) gave federal civilian executive branch agencies until last Saturday to patch the bug. As the DOJ incident illustrates, however, getting the patch installed is only part of the cleanup for organizations that have already been compromised. ®",
-   "date_published": "2026-12-17T15:43:45+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5317293&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76454bc28c",
-   "_first_seen": "2026-12-17T15:55:12+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76454bf2a5": {
-   "title": "Anzeige: Flipper Zero zum Tiefstpreis bei Amazon",
-   "url": "https://www.golem.de/news/anzeige-flipper-zero-zum-tiefstpreis-bei-amazon-2612-216509.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216509-614680-614678_rc.jpg\" width=\"416\" height=\"234\" alt=\"216509-614680-614678_rc.jpg\">Was normalerweise mehrere spezialisierte Geräte erfordert, erledigt der Flipper Zero im Taschenformat. Bei Amazon kostet er rund 152 Euro. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>, <a href=\"https://www.golem.de/specials/amazon/\">Amazon</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216509&amp;page=1&amp;ts=1797522001\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-17T15:42:29+00:00",
-   "authors": [
-    {
-     "name": "Erik Körner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76454bf2a5",
-   "_first_seen": "2026-12-17T15:55:12+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764535061a": {
-   "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
-   "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/17/e1f09b73-60a2-4475-851c-572b6aab6dab.jpg\" alt=\"e1f09b73-60a2-4475-851c-572b6aab6dab.jpg\"></p>The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
-   "date_published": "2026-12-17T15:35:10+00:00",
-   "authors": [
-    {
-     "name": "Bill Toulas"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764535061a",
-   "_first_seen": "2026-12-17T15:55:12+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76453639c2": {
-   "title": "Wie ein kleiner Backensensor unhörbares Gemurmel versteht",
-   "url": "https://www.heise.de/news/Wie-ein-kleiner-Backensensor-unhoerbares-Gemurmel-versteht-11564804.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Wie-ein-kleiner-Backensensor-unhoerbares-Gemurmel-versteht-11564804.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/6/8/3/Backengadget1-462ac28aa277d463.jpeg\" alt=\"Ein zahnärztliches Modell mit einer integrierten Elektronikkomponente am oberen Kiefer.\"></a></p><p>Ein Gadget in der Backentasche ermöglicht Privatgespräche mit der KI, die keiner mithört. Forscher der ETH Zürich wollen ihre Erfindung alltagstauglich machen.</p>",
-   "date_published": "2026-12-17T15:27:26+00:00",
-   "authors": [
-    {
-     "name": "Arne Grävemeyer"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76453639c2",
-   "_first_seen": "2026-12-17T15:55:12+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76453639bb": {
-   "title": "Frankreich bringt neues Social-Media-Verbot auf den Weg",
-   "url": "https://www.heise.de/news/Frankreich-bringt-neues-Social-Media-Verbot-auf-den-Weg-11564889.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Frankreich-bringt-neues-Social-Media-Verbot-auf-den-Weg-11564889.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/7/2/6/shutterstock_1926882518-e91100050b1cbe07.jpeg\" alt=\"Sechs nebeneinander auf einer Bank sitzende Kinder schauen auf ihre Smartphones.\"></a></p><p>Um Kinder vor süchtig machenden Netzwerken zu schützen, nimmt Frankreich erneut Anlauf auf ein Verbot. Ein erstes Gesetz war gestoppt worden.</p>",
-   "date_published": "2026-12-17T15:27:26+00:00",
-   "authors": [
-    {
-     "name": "dpa"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76453639bb",
-   "_first_seen": "2026-12-17T15:55:12+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645378b72": {
-   "title": "Finland sounds alarm over Russian spies targeting Signal users",
-   "url": "https://cyberscoop.com/finland-supo-warns-russian-intelligence-signal-account-hijacking/",
-   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-1089910084.jpg\" alt=\"GettyImages-1089910084.jpg\"></p><p>Russian special services have attempted to hijack the Signal accounts of Finnish users across government,  industry and even social media influencers, the Finnish Security and Intelligence Service (SUPO) warned Thursday.</p> \n \n \n \n<p>“Intelligence-gathering in instant messaging applications has increased in 2026, targeting employees of the Finnish government, societal influencers, and private companies of interest to foreign intelligence services,” <a href=\"https://supo.fi/en/-/state-intelligence-gathering-in-messaging-applications-has-increased\">the agency said</a>. “SUPO is aware of several phishing campaigns during which Russian intelligence services have attempted to gain access to the accounts of Finnish users on instant messaging platforms. The attackers have targeted especially persons working in foreign and security policy in central government and the management of defence companies in the private sector.”</p> \n \n \n \n<p>The alert gives additional weight to other reports and alerts over <a href=\"https://cyberscoop.com/cisa-alert-draws-attention-to-spywares-targeting-of-messaging-apps/\">2025</a> and <a href=\"https://cyberscoop.com/fbi-cisa-issue-psa-on-russian-intelligence-campaign-to-target-messaging-apps/\">2026</a> that hackers are trying to get at users of messaging apps including Signal, viewed as a commercial leader of end-to-end encrypted communications.</p> \n \n \n \n<p>In particular, Russia targeting of messaging apps has been the subject of multiple warnings, with a <a href=\"https://www.ic3.gov/PSA/2026/PSA260626\">June update</a> from the Cybersecurity and Infrastructure Security Agency and the FBI cautioning that Russian intelligence services “continue to masquerade as automated CMA [commercial messaging apps] support accounts in updated phishing messages.”</p> \n \n \n \n<p>The Finnish alert details the methods by which the Russian spies are attempting intrusions into Signal accounts and fuel additional phishing attempts.</p> \n \n \n \n<p>“By hijacking a user account, an attacker could gain access to the messages of the original account holder and to the groups which the account holder has joined,” it wrote. “Even if the account holder does not share confidential information over messages, an attacker could still obtain other people’s contact information through the hijacked account and identify the networks of the account holder or get access to information and the operating methods of the account holder’s organisation.”</p> \n \n \n \n<p>It continued: “A hijacked account can also be used to send credible phishing messages to other persons who the account holder has contacted before.”</p> \n \n \n \n<p>The first method involves someone posing as Signal support to tell a user their account has been compromised, then tells the victim to send the 64-character recovery key through a chat. With access to the account, the attacker prevents the account holder from logging in to their own account.</p> \n \n \n \n<p>In the second, the attacker poses as someone the target knows and sends them a link to a QR code to scan in an attempt to add the attacker’s device as a trusted device.</p> \n \n \n \n<p>“What both hijacking methods have in common is the attempt at convincing the user that the attacker’s message is real and reliable,” SUPO said. “If you are suspicious of the intentions of the person who contacted you, make sure the message content is real through a different channel.”</p> \n<p>The post <a href=\"https://cyberscoop.com/finland-supo-warns-russian-intelligence-signal-account-hijacking/\">Finland sounds alarm over Russian spies targeting Signal users</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
-   "date_published": "2026-12-17T15:18:36+00:00",
-   "authors": [
-    {
-     "name": "Tim Starks"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645378b72",
-   "_first_seen": "2026-12-17T15:55:12+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764537a71e": {
-   "title": "Digitaler Bilderrahmen als Geschenk für Oma und Opa: E-Ink gegen LCD im Test",
-   "url": "https://www.heise.de/bestenlisten/ratgeber/digitaler-bilderrahmen-als-geschenk-fuer-oma-und-opa-e-ink-gegen-lcd-im-test/c57hf56?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p>Ein digitaler Bilderrahmen bringt Familienfotos zu Oma und Opa. Wir zeigen, ob E-Ink ohne Kabel oder ein leuchtendes LCD das bessere Geschenk ist.</p>",
-   "date_published": "2026-12-17T15:17:55+00:00",
-   "authors": [
-    {
-     "name": "heise online"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764537a71e",
-   "_first_seen": "2026-12-17T15:55:12+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e76454ce7cd": {
    "title": "Russland: EU verhängt neues Sanktionspaket, nimmt Krypto-Plattformen ins Visier",
    "url": "https://www.heise.de/news/Russland-EU-verhaengt-neues-Sanktionspaket-nimmt-Krypto-Plattformen-ins-Visier-11564955.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -8893,6 +8761,186 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bbf7d0a7",
    "_first_seen": "2026-12-22T15:16:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba03429c": {
+   "title": "USPS confirms cyberattack after ‘The Cabal’ claims data theft",
+   "url": "https://databreaches.net/2026/12/22/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+   "content_html": "Lawrence Abrams reports: The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. In a statement to BleepingComputer, USPS said the incident had been contained, and its systems remain operational during the...",
+   "date_published": "2026-12-22T16:02:35+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba03429c",
+   "_first_seen": "2026-12-22T16:03:47+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba0356a6": {
+   "title": "Memory-centric design helps AI data centers work smarter, not harder",
+   "url": "https://www.theregister.com/storage/2026/12/22/partner-content-memory-centric-design-helps-ai-data-centers-work-smarter-not-harder/5317244",
+   "content_html": "For more than a decade, AI infrastructure design has walked a familiar path: start with the GPU. That mindset made sense when model training was the dominant workload and computing bandwidth was the primary constraint. The highly competitive AI arms race favored companies with the fastest processors and largest GPU clusters for optimizing progressively sophisticated models. That center of gravity is shifting. AI model training may have laid the foundation for the underlying intelligence that now drives inference across generative, agentic and multimodal workloads. But along the way, the data center industry has begun awakening to the fact that compute is no longer the principal bottleneck. In a growing number of cases, GPUs are spending valuable clock cycles waiting for data. As this new reality dawns, AI infrastructure designers are coming to the understanding that the choice of memory and storage architecture is as important as processor selection in determining AI outcomes. That’s because system performance depends not only on which GPU is installed, but on how effectively data can be delivered to it. In an environment where inference now consumes substantially more compute resources than training, memory is taking its place alongside the processor as a co-equal AI enabler. Expanding the GPU-first tent Historically, compute has been the long pole of AI infrastructure design planning. Data center architects first selected GPUs, then surrounded them with networking, storage and power systems. That sensibility appointed compute as the primary driver of performance. However, as AI models grow larger and inference workloads become more complex, the amount of data that must be stored, retrieved and reused expands significantly. In this scenario, even the most powerful GPU engines sputter when starved of data. The industry refers to this chokepoint as the \"memory wall.\" GPUs may process information at extraordinary speeds, but their productivity depends on a steady stream of data arriving exactly when needed. When that pipeline slows, throughput declines. Compute resources fall idle. Data centers consume power without generating proportional business value. In an inference-intensive application, simply adding GPUs addresses the wrong problem. More compute can even compromise data center efficiency by increasing power consumption and cooling requirements while leaving underlying data bottlenecks unresolved. Data center designers take note: GPU-first thinking is no longer the prime mover for the next generation of AI infrastructure. Start with the workload A more effective design philosophy begins with a different question. Instead of asking, \"Which GPU should we buy?\" architects should first ask, \"What behavior will this workload exhibit?\" Modern AI systems rely heavily on data retrieval and real-time context generation. A single user prompt often triggers scores of underlying operations. Agentic AI systems may execute multiple queries, consult dozens of knowledge sources and chain together numerous reasoning steps – all before generating a single response. The challenge becomes even more pronounced as multimodal AI enters production. Images, video, audio and physical sensor data increase the volume of information that must be stored and accessed. Inference engines that used to process language tokens are now managing ever-larger data sets while also maintaining real-time responsiveness. These workloads reveal an important truth in that AI performance depends as much on data movement as it does on raw computation. Viewed through that lens, storage and memory are no longer supporting infrastructure. They are architectural building blocks that directly influence productivity across an entire AI system. The benefits of a memory-centric AI architecture The importance of memory reflects a broader shift underway across hyperscale infrastructure. For years, AI investments were dominated by model training. Today, inference workloads are enabling AI agents, copilots, recommendation engines and autonomous systems that require constant access to data. This shift changes the economics of AI infrastructure design. Training environments reward peak compute performance. Inference environments demand efficient access to information. Data must remain available, persistent and accessible at all times. As a result, memory and storage play a larger role in determining overall system effectiveness. The AI ecosystem is responding with new ways to extend memory capacity. Here again, conventional wisdom is adapting to the new realities imposed by AI inference. This includes DRAM, which has been the bedrock of mainstream computing for a half-century. And it extends to DRAM’s finely tuned variant – high-bandwidth memory (HBM) – which plays a similar role within AI systems. Despite its widespread use, HBM is struggling to overcome a series of well-documented capacity, power, scalability and cost constraints. These physical – and fiscal – limitations are undermining the ability of HBM to keep up with the accelerating data demands that AI inference imposes on next-generation data centers. The popular remedy – adding more GPU-attached memory – is losing its efficacy. The industry is now exploring new ways to supplement HBM, for example, by incorporating high-performance, low-latency NAND flash memory closer to the compute layer. This multi-tiered, task-oriented approach to memory allocation supports a viewpoint shared by Sandisk and others across the industry that AI infrastructure development is moving from a compute-centric architecture toward a memory-centric model. The evolution is not about devaluing GPUs. It’s about recognizing that memory now plays an elevated role in determining system performance. Storage determines system efficiency Processor optimization depends on timely access to models, datasets, key-value caches and intermediate results. At a time when idle GPU cycles represent wasted power and squandered capital, a more efficient approach to data management opens a new path. By moving the right data, at the right time, into the appropriate memory and storage tiers, operators can help reduce bottlenecks and improve throughput. High-performance flash augments HBM as an extension of the memory hierarchy, allowing frequently accessed data to remain close to compute resources without consuming expensive HBM capacity. The result is a data center that works smarter not harder. This has profound economic implications for helping to reduce energy use and cooling requirements and to increase work-per-watt performance. Designing for a memory-centric future The next phase of AI design requires a broader perspective where data center infrastructure is aligned with workload behavior and storage is a first-order architectural decision. It also incentivizes operators to optimize for data temperature. The distinction between hot, warm and cold data is becoming increasingly important. Understanding which data requires immediate access and which can reside in lower-cost tiers creates opportunities for both performance and efficiency gains. As inference, agentic AI and multimodal workloads continue to expand, the challenge is delivering contextually relevant data exactly when and where the processor demands it. Those that recognize this shift will build AI infrastructure that optimizes performance, productivity and economic returns. In the age of inference, memory doesn’t just support data center architecture – it shapes it. Supplied by Sandisk",
+   "date_published": "2026-12-22T16:02:02+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5317248&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba0356a6",
+   "_first_seen": "2026-12-22T16:03:47+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba0c44f2": {
+   "title": "Gericht in Rio: Disney+ muss Nutzer für Wegfall von HDR entschädigen",
+   "url": "https://www.heise.de/news/Gericht-in-Rio-Disney-muss-Nutzer-fuer-Wegfall-von-HDR-entschaedigen-11569755.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Gericht-in-Rio-Disney-muss-Nutzer-fuer-Wegfall-von-HDR-entschaedigen-11569755.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/1/8/4/shutterstock_1272496885-da76ec8e49680146.jpeg\" alt=\"Disney+-Logo auf Fernseher, auf den eine Fernsteuerung gerichtet ist\"></a></p><p>Das 6. Wirtschaftsgericht von Rio de Janeiro verpflichtet Disney nach einer Patentrechtsverletzung zur Entschädigung der Disney+-Abonnenten für fehlendes HDR.</p>",
+   "date_published": "2026-12-22T15:55:23+00:00",
+   "authors": [
+    {
+     "name": "Nico Jurran"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba0c44f2",
+   "_first_seen": "2026-12-22T16:03:47+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba0c63a7": {
+   "title": "Mit Link: So sieht Nintendos Zelda-Kinofilm aus",
+   "url": "https://www.golem.de/news/mit-link-so-sieht-nintendos-zelda-kinofilm-aus-2612-216670.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216670-615479-615474_rc.jpg\" width=\"416\" height=\"234\" alt=\"216670-615479-615474_rc.jpg\">Gut zwei Minuten voller Fantasy: Nintendo hat den ersten Trailer zur Realverfilmung von The Legend of Zelda veröffentlicht. (<a href=\"https://www.golem.de/specials/zelda/\">Zelda</a>, <a href=\"https://www.golem.de/specials/nintendo/\">Nintendo</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216670&amp;page=1&amp;ts=1797954242\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-22T15:54:29+00:00",
+   "authors": [
+    {
+     "name": "Peter Steinlechner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba0c63a7",
+   "_first_seen": "2026-12-22T16:03:47+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba0c65e5": {
+   "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+   "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+   "content_html": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.  \n \nAccording to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release pipeline. \n \nThe",
+   "date_published": "2026-12-22T15:54:25+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxNEFx_R0C6NrZVnE5WfG7yJeik4EietbMimnVF5W5cJpOsq_d8KizsxGVZeXy4U-8mKro52aEfVOE5RFtls_qh9vRQ6GO9CZswY44VOhyQup8Som50k3DnQT9ugaF1H5tCt9p_ZwjCGeVMAX0AQUlaFvmmT5Zp2Y5yf8TlXFux4Pr27qjhdfIQHQgENj5/s1600/python-code.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba0c65e5",
+   "_first_seen": "2026-12-22T16:03:47+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba0c6dc1": {
+   "title": "Ivanti takes ITSM cloud offline after automated attack using AI tools",
+   "url": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/",
+   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2025/04/WAWPWY.jpg\" alt=\"WAWPWY.jpg\"></p><p>Security software company Ivanti suspended all of its IT Service Management (ITSM) cloud environments after an automated attack powered by ARTEX was used to abuse the platform’s legitimate functions.</p> \n \n \n \n<p>The company took the systems offline to contain the incident and has set no date for restoring service.</p> \n \n \n \n<p><a href=\"https://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US\">In an alert</a>, the company says the first suspicious activity appeared Dec. 17 inside its Washington (WAZ) data center region. By Dec. 20, suspicious logins had surfaced in additional environments, with initial traffic traced to Hong Kong, China and Singapore.</p> \n \n \n \n<p>“We are working to restore functionality as quickly as possible. We do not yet have an estimated time for restoration, and we do not want to give you a date we cannot stand behind,” the company wrote in the alert. “The teams are and have been working continuously to resolve the security incident, and we will continue to share information as it is available.”</p> \n \n \n \n<p><a href=\"https://x.com/MsftSecIntel/status/2135135786915807389\">Microsoft says</a> it has tracked the campaign since Dec. 19 and assigned it the designation Storm-3429. The company’s threat intelligence unit says the intruders targeted application integrations that Ivanti creates in customer’s Microsoft Entra ID tenants. With credentials taken from those integrations, the actor used Microsoft Graph for reconnaissance, mailbox searches and persistent access.</p> \n \n \n \n<p>Ivanti traced the exposure to a database holding credentials shared with the ITSM platform. It’s observed harvested credentials being used in a limited number of customer environments, and that a small group may have had data affected.<br><br>Ivanti products are a <a href=\"https://cyberscoop.com/ivanti-exploited-vulnerabilities-network-edge-devices-kev-list/\">frequent target for attackers</a> of various motivations in the network edge space. CISA has flagged 36 Ivanti defects on its <a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog?f%5B0%5D=vendor_project%3A817&amp;page=0\">known exploited vulnerabilities catalog</a> since late 2021. At least 6 defects across Ivanti products have been exploited since late January.<br><br>Attacks driven by agentic offensive frameworks like ARTEX are leaving defenders overwhelmed, and incident response firms are turning some customers away. <a href=\"https://cyberscoop.com/ai-powered-cyberattacks-artex-cyberstrike-ai-xalgorix-security-hygiene/\">The frameworks have allowed bad actors</a> to exploit years of old, outdated or insecure IT built up by organizations in the public and private sector.</p> \n<p>The post <a href=\"https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/\">Ivanti takes ITSM cloud offline after automated attack using AI tools</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
+   "date_published": "2026-12-22T15:54:12+00:00",
+   "authors": [
+    {
+     "name": "Greg Otto"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba0c6dc1",
+   "_first_seen": "2026-12-22T16:03:47+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba0db1f2": {
+   "title": "USPS says it contained cyberattack after finding suspicious activity on servers",
+   "url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
+   "content_html": "After discovering the hackers in USPS systems, they “took appropriate steps to investigate, contain, and remediate the activity.”",
+   "date_published": "2026-12-22T15:44:54+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/usps_4c9968eebc.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba0db1f2",
+   "_first_seen": "2026-12-22T16:03:47+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba0dbb82": {
+   "title": "Anzeige: Dect Fritz!Fon C6 Black zum 90-Tage-Tiefpreis unter 70 Euro bei Amazon",
+   "url": "https://www.golem.de/news/anzeige-dect-fritz-fon-c6-black-zum-90-tage-tiefpreis-unter-70-euro-bei-amazon-2612-216667.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216667-615456-615454_rc.jpg\" width=\"416\" height=\"234\" alt=\"216667-615456-615454_rc.jpg\">Das Fritz!Fon C6 Black telefoniert in HD, steuert Smart Home und Fritzbox und ist bei Amazon so günstig wie seit drei Monaten nicht. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>, <a href=\"https://www.golem.de/specials/dect/\">DECT</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216667&amp;page=1&amp;ts=1797954001\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-22T15:44:37+00:00",
+   "authors": [
+    {
+     "name": "Boris Connemann"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba0dbb82",
+   "_first_seen": "2026-12-22T16:03:47+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba0dec9f": {
+   "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+   "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2024/04/25/usps.jpg\" alt=\"usps.jpg\"></p>The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
+   "date_published": "2026-12-22T15:43:16+00:00",
+   "authors": [
+    {
+     "name": "Lawrence Abrams"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba0dec9f",
+   "_first_seen": "2026-12-22T16:03:47+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba0f5741": {
+   "title": "UK: HMRC Data Breach Exposes 8.5 Million Taxpayers as Cover-Up Allegations Spark Outrage",
+   "url": "https://databreaches.net/2026/12/22/uk-hmrc-data-breach-exposes-8-5-million-taxpayers-as-cover-up-allegations-spark-outrage/",
+   "content_html": "Ayesha Irum MS reports: Britain’s tax authority, HM Revenue and Customs (HMRC), is facing scrutiny after a 2023 cyberattack exposed personal information linked to 8.5 million taxpayers through an unpatched server vulnerability. The UK’s Information Commissioner’s Office (ICO) reprimanded the agency over its security failures, while questions have emerged about why affected individuals were never...",
+   "date_published": "2026-12-22T15:34:33+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba0f5741",
+   "_first_seen": "2026-12-22T16:03:47+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba0f5740": {
+   "title": "Yazio data breach exposes personal data of 26.5 million users",
+   "url": "https://databreaches.net/2026/12/22/yazio-data-breach-exposes-personal-data-of-26-5-million-users/",
+   "content_html": "Bill Toulas reports: Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. The platform first disclosed the incident on December 2, explaining that the compromise occurred on November 15 and was discovered three days later. Yazio GmbH is a German...",
+   "date_published": "2026-12-22T15:34:33+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba0f5740",
+   "_first_seen": "2026-12-22T16:03:47+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba0f573f": {
+   "title": "AU: Queensland Health confirms data breach affecting nearly 29,000 individuals",
+   "url": "https://databreaches.net/2026/12/22/au-queensland-health-confirms-data-breach-affecting-nearly-29000-individuals/",
+   "content_html": "Mark Bowen reports: Queensland Health is working with a third-party technology provider following a cyberattack that compromised information relating to thousands of individuals and businesses. The Australian state government department confirmed on December 22 that an unauthorised user had accessed MAPLE, a technology platform used to support its licensing and regulatory compliance functions. The platform...",
+   "date_published": "2026-12-22T15:34:33+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba0f573f",
+   "_first_seen": "2026-12-22T16:03:47+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba0f6e6b": {
+   "title": "US-Gesetz: ASML will trotz Match Act mehr DUV-Belichter bauen",
+   "url": "https://www.golem.de/news/us-gesetz-asml-will-trotz-match-act-mehr-duv-belichter-bauen-2612-216669.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216669-615472-615470_rc.jpg\" width=\"416\" height=\"234\" alt=\"216669-615472-615470_rc.jpg\">Die Verabschiedung des Match Acts stößt in Europa und Japan auf Kritik. ASML bleibt trotz möglicher Auswirkungen auf das China-Geschäft optimistisch. (<a href=\"https://www.golem.de/specials/halbleiterfertigung/\">Halbleiterfertigung</a>, <a href=\"https://www.golem.de/specials/politik-recht/\">Politik</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216669&amp;page=1&amp;ts=1797953401\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-22T15:33:54+00:00",
+   "authors": [
+    {
+     "name": "Johannes Hiltscher"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba0f6e6b",
+   "_first_seen": "2026-12-22T16:03:47+00:00"
   }
  }
 }
