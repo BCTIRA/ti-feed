@@ -1,66 +1,12 @@
 {
- "updated": "2026-12-22T16:03:47+00:00",
+ "updated": "2026-12-22T16:53:02+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-22T08:43:19+00:00",
-  "newest": "2026-12-22T16:02:35+00:00",
-  "new_items": 13
+  "oldest": "2026-12-22T09:43:39+00:00",
+  "newest": "2026-12-22T16:45:55+00:00",
+  "new_items": 10
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e76454ce7cd": {
-   "title": "Russland: EU verhängt neues Sanktionspaket, nimmt Krypto-Plattformen ins Visier",
-   "url": "https://www.heise.de/news/Russland-EU-verhaengt-neues-Sanktionspaket-nimmt-Krypto-Plattformen-ins-Visier-11564955.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Russland-EU-verhaengt-neues-Sanktionspaket-nimmt-Krypto-Plattformen-ins-Visier-11564955.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/7/6/1/shutterstock_1696906258-fb1ea126f1d6d0b6.jpeg\" alt=\"Eine Schranke mit Stoppschild vor einer Flagge\"></a></p><p>Die EU verschärft mit dem 22. Sanktionspaket den Druck auf Russland und verhängt erstmals ein Transaktionsverbot gegen Krypto-Plattformen in Kirgisistan.</p>",
-   "date_published": "2026-12-17T16:28:44+00:00",
-   "authors": [
-    {
-     "name": "Stefan Krempl"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76454ce7cd",
-   "_first_seen": "2026-12-17T16:30:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76454d9380": {
-   "title": "Illegales Sport-Streaming: Google hält 8.8.8.8 in Belgien aktiv und legt gegen DNS-Sperren Berufung ein",
-   "url": "https://www.golem.de/news/illegales-sport-streaming-google-haelt-8-8-8-8-in-belgien-aktiv-und-legt-gegen-dns-sperren-berufung-ein-2612-216519.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216519-614727-614725_rc.jpg\" width=\"416\" height=\"234\" alt=\"216519-614727-614725_rc.jpg\">Cloudflare verschiebt seine komplette DNS-Sperre nach Gesprächen mit Dazn auf Anfang Januar. (<a href=\"https://www.golem.de/specials/streaming/\">Streaming</a>, <a href=\"https://www.golem.de/specials/google/\">Google</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216519&amp;page=1&amp;ts=1797524282\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-17T16:24:20+00:00",
-   "authors": [
-    {
-     "name": "Mike Faust"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76454d9380",
-   "_first_seen": "2026-12-17T16:30:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76454f2688": {
-   "title": "Anzeige: Lego-Sets aus dem Star-Wars-Universum zum Amazon-Bestpreis",
-   "url": "https://www.golem.de/news/anzeige-lego-sets-aus-dem-star-wars-universum-zum-amazon-bestpreis-2612-216516.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216516-614708-614706_rc.jpg\" width=\"416\" height=\"234\" alt=\"216516-614708-614706_rc.jpg\">Wer sich als Lego-Fan weniger für Star Wars als für Star Trek interessiert, findet bei Amazon gerade auch ein zeitlich befristetes Angebot. (<a href=\"https://www.golem.de/specials/lego/\">Lego</a>, <a href=\"https://www.golem.de/specials/amazon/\">Amazon</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216516&amp;page=1&amp;ts=1797523861\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-17T16:14:03+00:00",
-   "authors": [
-    {
-     "name": "Ingo Pakalski"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76454f2688",
-   "_first_seen": "2026-12-17T16:30:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764548bcdf": {
-   "title": "From data to intelligence: How HPE AI Factory with NVIDIA turns AI ambition into business advantage",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/17/sponsored-from-data-to-intelligence-how-hpe-ai-factory-with-nvidia-turns-ai-ambition-into-business-advantage/5316786",
-   "content_html": "For every 33 AI proofs of concept launched, only four reach widescale deployment, and 88 percent do not. Every executive team hopes AI will shape its competitive advantage, yet they worry about meeting governance, security and ROI expectations. Investment is multiplying, but value stays trapped in isolated projects. The obstacle is rarely the model but the environment around it: fragmented data, infrastructure that cannot scale, slow governance, restrictive security requirements and scarce talent. As HPE's Head of Product, AI Factory Solutions, Bharath Ramesh, says, “deploying large-scale AI is a different beast from deploying large-scale traditional IT.” The answer is the HPE AI factory with NVIDIA portfolio that brings together infrastructure, accelerated computing, networking, storage, software and services together in one validated platform to build, deploy and manage AI securely and at scale. Agentic AI changes the economics Agents make token consumption, not compute alone, the main cost driver. NVIDIA’s Steve Stein, Senior Product Manager, recently shared that a chatbot exchange consumes roughly 500 tokens, while an agent can consume 43,000 to 47,000 tokens per task. One agent running 1,000 tasks a day could cost more than $1 million a year at common frontier-model API pricing, and some organizations have exhausted annual token budgets within weeks. Open models on owned infrastructure bring the variable cost of each additional token close to zero. Five pain points that stall AI, and how an AI factory helps resolve them Complexity and fragmentation. Disconnected tools and siloed data confine AI to departments. One operating model from data to inference reduces sprawl and speeds production.  Scarce expertise. AI demands skills in infrastructure, data engineering, MLOps, cybersecurity and model governance. Validated architectures, an intelligent control plane and HPE Services free IT talent to innovate rather than integrate.  Cost and utilization. Secure multi-tenancy, GPU partitioning and optimized workload placement let teams share one GPU estate, raising utilization.  Security and IP protection. Proprietary models and data are among an organization’s most valuable assets. Built-in security, zero-trust access and optional air-gapped deployments keep them under its control.  Governance, compliance and sovereignty. Regulated industries need flexible configurations that help them stay within the rules, from HIPAA and GDPR to DORA and the EU AI Act. Healthcare providers, financial institutions and public agencies must show where their data lives, who controls their models and how every output can be traced and audited, with governance, security and compliance built in from day one.  “Customers need an AI environment intentionally matched to their workloads, data, operating requirements and goals,” says Thierry Pienaar, HPE Fellow, Vice President &amp; CTO for HPC and AI Sales. Manufacturing, healthcare and life sciences, financial services and the public sector are all being transformed, each deriving value from its own workflows and business context. Manufacturing: turning plant-floor data into uptime and quality More than 77 percent of manufacturers have implemented some form of AI, yet 44 percent cite difficulty integrating it with existing systems as a barrier. Those that operationalize AI at scale will be best placed to improve productivity and resilience, but integrating IT and OT (operational technology) remains a daunting challenge. The use cases are practical: predictive maintenance, computer-vision quality inspection, production and supply chain planning, and digital twins of plants and processes. What holds them back is rarely the algorithm. Plant-floor data lives in operational systems never designed to talk to IT, workloads must perform reliably across many sites, and pilots built on fragmented tooling stall at a single line. The lesson is to treat AI as a shared, governed platform rather than a series of local experiments. An AI factory gives IT and OT a common foundation instead of another silo, scaling from a handful of GPUs to tens of thousands as successes spread, with secure multi-tenancy so that sites can share infrastructure without losing control. The payoff is what the plant floor cares about: fewer unplanned stoppages, more consistent quality and a repeatable way to move from one successful pilot to the next. Healthcare and life sciences: trusted insight without compromising trust Only 22 percent of healthcare organizations have deployed domain-specific AI tools, a sevenfold increase on 2024 that still leaves most short of production. Solutions must integrate with clinical and research workflows to deliver real-time, interpretable, trusted insights. Clinical and research teams are applying AI to medical imaging, ambient documentation that returns time to clinicians, faster radiology throughput, genomics and drug discovery. The barriers are as structural as they are technical: healthcare is a prime target for ransomware, legacy data centers cannot support GPU-intensive workloads, and data is siloed across EHR, PACS, LIS and claims systems, all while thin margins demand clear financial and clinical ROI. The organizations making progress keep sensitive data under their own control while still enabling collaboration, whether by sharing infrastructure securely across hospitals and research groups or by using federated learning so institutions can learn together without moving raw patient data. Trust, traceability and privacy have to be designed in, not bolted on. Financial services: AI on your terms According to a 2025 survey, 77 percent of banks have launched or soft-launched generative AI applications, up from 61 percent in 2023. Firms need infrastructure that delivers real-time results with impeccable security, control, compliance and resilience. Banks and insurers are using AI for credit analysis, risk assessment, claims processing and straight-through processing, as well as faster decisions and better customer experiences. The sticking point is where the work happens. Confidential data largely stays on-premise for reasons of control, jurisdiction and residency, and agentic AI is pushing compute, power and cooling beyond what traditional data centers were built for. Ramesh advises keeping regulated data “within your network under tight control”, a stance that satisfies regulators and auditors and removes the risk of data leakage or a third-party model being deprecated underneath you. With DORA, Dodd-Frank and the EU AI Act in play, the leaders will be institutions that own their models and pipelines as they would any other critical system. Public sector: sovereignty as a strategic advantage Only 26 percent of government organizations have integrated AI across their organization, even though 64 percent recognize it could deliver significant cost savings. Sovereignty, Ramesh stresses, is “way more than just putting everything on-premise and making it air-gapped”; it means control across facilities, infrastructure, platform and data. Agencies are applying AI to real-time cyber threat detection, flood and wildfire prediction, faster permitting, research, emergency response and citizen services. The constraint is rarely ambition. Data and models must stay within jurisdictional boundaries, compliance spans standards such as GDPR, HIPAA, FIPS, NIST and PCI, and authority-to-operate processes can take years. Sovereign AI is therefore less a technical choice than an operating principle: governance across the whole AI lifecycle, compliance built in, and secure environments that can serve a single agency or an entire nation. Done well, it can shorten the path to authority to operate from years toward months. Why HPE AI Factory with NVIDIA The HPE AI Factory with NVIDIA Portfolio is helping several customers successfully scale AI: HPE Private Cloud AI (turnkey AI factory) has been implemented with many customers including HPE. Universit",
-   "date_published": "2026-12-17T16:03:50+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5316788&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764548bcdf",
-   "_first_seen": "2026-12-17T16:30:30+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7645473905": {
    "title": "(g+) Anthropic: In China floriert der Schwarzmarkt für Claude-Zugänge",
    "url": "https://www.golem.de/news/anthropic-in-china-floriert-der-schwarzmarkt-fuer-claude-zugaenge-2612-216515.html",
@@ -111,60 +57,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764540f0ac",
-   "_first_seen": "2026-12-17T17:15:27+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764542518b": {
-   "title": "PHP fixes two critical RCE flaws in Apache mod_php",
-   "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/11/19/php-logo-cyber.jpg\" alt=\"php-logo-cyber.jpg\"></p>The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
-   "date_published": "2026-12-17T16:44:54+00:00",
-   "authors": [
-    {
-     "name": "Lawrence Abrams"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764542518b",
-   "_first_seen": "2026-12-17T17:15:27+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645425356": {
-   "title": "Halbleiterfertigung: TSMC baut Fab in Texas, Intel baut Packaging aus",
-   "url": "https://www.golem.de/news/halbleiterfertigung-tsmc-baut-fab-in-texas-intel-baut-packaging-aus-2612-216520.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216520-614731-614729_rc.jpg\" width=\"416\" height=\"234\" alt=\"216520-614731-614729_rc.jpg\">In Texas investiert TSMC für 2-nm-Fertigung mehr als anfangs in Arizona. Intel bekommt angepasste Maschinen für EMIB. (<a href=\"https://www.golem.de/specials/halbleiterfertigung/\">Halbleiterfertigung</a>, <a href=\"https://www.golem.de/specials/intel/\">Intel</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216520&amp;page=1&amp;ts=1797525241\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-17T16:44:51+00:00",
-   "authors": [
-    {
-     "name": "Johannes Hiltscher"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645425356",
-   "_first_seen": "2026-12-17T17:15:27+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76454336e4": {
-   "title": "heise+ | Demoszene: Von der Raubkopie zum Kulturerbe",
-   "url": "https://www.heise.de/hintergrund/Demoszene-Von-der-Raubkopie-zum-Kulturerbe-11467620.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Demoszene-Von-der-Raubkopie-zum-Kulturerbe-11467620.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/1/7/2/3/9/6/des.DieDemosz-2037013001-uwei_ONLINE-f3e1c71d1346d05c.jpeg\" alt=\"Ein Computer mit Monitor, Tastatur, Disketten, Kassette und Joystick auf einem Schreibtisch.\"></a></p><p>Die Demoszene macht seit C64 und Amiga aus fast nichts etwas Magisches – und beweist bis heute, dass enge Hardwaregrenzen die Kreativität beflügeln.</p>",
-   "date_published": "2026-12-17T16:39:22+00:00",
-   "authors": [
-    {
-     "name": "Paul Kautz"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76454336e4",
-   "_first_seen": "2026-12-17T17:15:27+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764543f2e1": {
-   "title": "OVHcloud workers turn up the heat over sweltering datacenters",
-   "url": "https://www.theregister.com/off-prem/2026/12/17/ovhcloud-workers-turn-up-the-heat-over-sweltering-datacenters/5317365",
-   "content_html": "Workers at OVHcloud's Gravelines datacenter campus near Calais, France, are striking over pay, staffing levels, and working conditions, including extreme summer heat. The action began on December 10 after repeated warnings to management, according to the Confédération Générale du Travail (CGT) union. Workers at the company's Strasbourg and Roubaix sites joined the action on December 14, according to the CGT. The union states that technicians at the site are asking for better resources to carry out their work, greater recognition of their roles, and an increase in pay. Specifically, it seems that their grievances are about insufficient staffing levels to carry out tasks, and the conditions inside OVH datacenters during the heatwave experienced across Europe this summer. \"The dispute actually originated a few years back,\" said the CGT trade union representative Nicolas Verdier. \"Now we are asking for more workforce, for better working conditions and salary, and we have not been heard. So the guys in Gravelines in the north just chose to put themselves on strike last Thursday,\" he told The Register. This is the first strike in the 27-year history of the company, he added. Verdier said that heat and humidity had been major issues for technicians, with workplace temperatures reaching 45°C during the summer heatwave. \"As you may know, working condition in datacenters is very hot, including in heat waves in the summer. They are working nights, are working weekend shifts and endure very hectic conditions with heat and also the moisture in the atmosphere, because as you know, datacenters of OVHcloud are cooled by water,\" he explained. The strikers' demands include sufficient staffing levels to meet needs; a gross pay rise of €200 per month; dedicated break rooms inside datacenters; more generous travel expenses; and a €1,000 gross heatwave bonus for working in conditions like those seen in summer. It's understood that OVH management has been notified of these requirements in writing. We asked OVH for its side of the story, but a spokesperson told us that it did not have any official statement at this time, and would not comment on whether the industrial action was affecting any of the company's cloud services. According to CGT, the company has been trying to avoid any downtime by calling in non-striking staff who are on leave, or working night shifts, and drafting in staff from other OVH sites, such as Croix or Roubaix elsewhere in France. \"What they have done is they have they have circled around all sites, and they ask for people that volunteer to work in the Gravelines datacenter to counter the strike and minimize the effect of the strike,\" Verdier said. He added that reduced staffing was delaying the installation of new servers needed to meet customer demand. \"Normally, it's around, €200,000 or €300,000 worth of stock waiting, and now we are averaging €750,000. So it has tripled in eight days, and it is very much the same for the other facilities of the company. Meaning the stock is increasing, the alarms and the errors are increasing, and obviously the clients begin to complain as well,\" Verdier told us. Perhaps any Reg readers who are OVH cloud users can let us know if they have noticed any degradation in service quality over the past week. OVHcloud operates 46 datacenters and serves 1.7 million customers. It reported revenue of €1.145 billion for its 2026 financial year. A few months ago, OVH was warning of hikes in its server rental charges because of the increased cost of memory and storage. The changes were scheduled to take effect from September, with some customer bills expected to jump by 87 percent. ®",
-   "date_published": "2026-12-17T16:34:41+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=246835&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764543f2e1",
    "_first_seen": "2026-12-17T17:15:27+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e7645582613": {
@@ -8941,6 +8833,140 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71ba0f6e6b",
    "_first_seen": "2026-12-22T16:03:47+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba0537a8": {
+   "title": "Digitale Brieftasche: BSI gibt grünes Licht für d-you – allerdings mit Auflagen",
+   "url": "https://www.heise.de/news/Digitale-Brieftasche-BSI-gibt-gruenes-Licht-fuer-d-you-allerdings-mit-Auflagen-11569793.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Digitale-Brieftasche-BSI-gibt-gruenes-Licht-fuer-d-you-allerdings-mit-Auflagen-11569793.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/2/0/3/260907-d-you-logo-Ministerpraesentation_16_zu_9-fd5d4b9fceabb0e6.jpeg\" alt=\"\"></a></p><p>Deutschlands IT-Sicherheitsbehörde hat keine Einwände gegen den Start von d-you am 2. Januar. Das gilt aber unter Bedingungen und nicht für alle Szenarien.</p>",
+   "date_published": "2026-12-22T16:45:55+00:00",
+   "authors": [
+    {
+     "name": "Christian Wölbert"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba0537a8",
+   "_first_seen": "2026-12-22T16:53:02+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba058608": {
+   "title": "Vorhersageplattformen: USA beschließt Gesetz gegen Wetten auf Kriege und Todesfälle",
+   "url": "https://www.golem.de/news/vorhersageplattformen-usa-beschliesst-gesetz-gegen-wetten-auf-kriege-und-todesfaelle-2612-216672.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216672-615487-615485_rc.jpg\" width=\"416\" height=\"234\" alt=\"216672-615487-615485_rc.jpg\">Die internationale Plattform von Polymarket ist nicht in den USA registriert und deshalb nicht von dem Gesetz betroffen. (<a href=\"https://www.golem.de/specials/onlinehandel/\">Onlinehandel</a>, <a href=\"https://www.golem.de/specials/politik-recht/\">Politik</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216672&amp;page=1&amp;ts=1797957422\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-22T16:43:55+00:00",
+   "authors": [
+    {
+     "name": "Mike Faust"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba058608",
+   "_first_seen": "2026-12-22T16:53:02+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba0596d3": {
+   "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
+   "url": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
+   "content_html": "<p>Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information.</p> \n<p>The post <a href=\"https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/\">Hackers Accessed Data of 26.5 Million Yazio Users</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-22T16:43:28+00:00",
+   "authors": [
+    {
+     "name": "Ionut Arghire"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba0596d3",
+   "_first_seen": "2026-12-22T16:53:02+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba0675da": {
+   "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/22/crates.jpg\" alt=\"crates.jpg\"></p>Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
+   "date_published": "2026-12-22T16:37:05+00:00",
+   "authors": [
+    {
+     "name": "Bill Toulas"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba0675da",
+   "_first_seen": "2026-12-22T16:53:02+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba06a6f8": {
+   "title": "heise+ | Lean: Wie der Beweisassistent KI-Mathematik verifiziert",
+   "url": "https://www.heise.de/hintergrund/Lean-Wie-der-Beweisassistent-KI-Mathematik-verifiziert-11502089.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Lean-Wie-der-Beweisassistent-KI-Mathematik-verifiziert-11502089.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/1/8/9/9/1/6/wid.Mathemati-2037880695-jnac_ONLINE_1_-1b91db2d4228c6cb.jpeg\" alt=\"\"></a></p><p>KI-Unternehmen formalisieren ihre Mathebeweise meist mit Lean. Um zu sehen, wie es funktioniert, haben wir ein paar einfache Beweise durchgekaut.</p>",
+   "date_published": "2026-12-22T16:35:42+00:00",
+   "authors": [
+    {
+     "name": "Wilhelm Drehling"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba06a6f8",
+   "_first_seen": "2026-12-22T16:53:02+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba071925": {
+   "title": "UK PM tells ministers to move faster on cyber defense as AI risk accelerates",
+   "url": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
+   "content_html": "Prime Minister Andy Burnham told the new Cabinet Committee on Artificial Intelligence that the government must work faster to respond to developments in cyberthreats from AI.",
+   "date_published": "2026-12-22T16:32:39+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/burnham_20261216_flickr_0e234332b0.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba071925",
+   "_first_seen": "2026-12-22T16:53:02+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba00386c": {
+   "title": "FSD Supervised: Tesla führt Assisted Driving in Deutschland ein",
+   "url": "https://www.golem.de/news/fsd-supervised-tesla-fuehrt-assisted-driving-in-deutschland-ein-2612-216673.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216673-615491-615489_rc.jpg\" width=\"416\" height=\"234\" alt=\"216673-615491-615489_rc.jpg\">Das jüngst umbenannte FSD Supervised kommt nach Deutschland: Tesla Assisted Driving ist die Zulassung erteilt worden. (<a href=\"https://www.golem.de/specials/tesla/\">Tesla</a>, <a href=\"https://www.golem.de/specials/elektroauto/\">Elektroauto</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216673&amp;page=1&amp;ts=1797956102\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-22T16:24:25+00:00",
+   "authors": [
+    {
+     "name": "Tobias Költzsch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba00386c",
+   "_first_seen": "2026-12-22T16:53:02+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba015301": {
+   "title": "Vorratsdatenspeicherung: Datenschützer kritisieren Bundestagsbeschluss scharf",
+   "url": "https://www.heise.de/news/Vorratsdatenspeicherung-Datenschuetzer-kritisieren-Bundestagsbeschluss-scharf-11569667.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Vorratsdatenspeicherung-Datenschuetzer-kritisieren-Bundestagsbeschluss-scharf-11569667.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/1/3/9/shutterstock_1444553939-48c4773511aec7be.jpeg\" alt=\"Blau beleuchtete Serverracks in einem Rechenzentrum aus der Froschperspektive, davor schweben schemenhaft weiße Ziffern als Symbol für Datenströme.\"></a></p><p>Die Datenschutzkonferenz kritisiert den Bundestagsbeschluss zur Vorratsdatenspeicherung von IP-Adressen als unverhältnismäßig und unzureichend begründet.</p>",
+   "date_published": "2026-12-22T16:16:10+00:00",
+   "authors": [
+    {
+     "name": "Marie-Claire Koch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba015301",
+   "_first_seen": "2026-12-22T16:53:02+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba019d92": {
+   "title": "Nurflügler im Selbstbau: 290 Gramm leichter Langstreckenflieger fliegt 20 km weit",
+   "url": "https://www.golem.de/news/nurfluegler-im-selbstbau-290-gramm-leichter-langstreckenflieger-fliegt-20-km-weit-2612-216671.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216671-615483-615481_rc.jpg\" width=\"416\" height=\"234\" alt=\"216671-615483-615481_rc.jpg\">Mit Schaumstoff und leichter Elektronik hat ein Youtuber einen sehr leichten Nurflügler gebaut - der autonom ziemlich weit kommt. (<a href=\"https://www.golem.de/specials/diy-do-it-yourself/\">DIY - Do it yourself</a>, <a href=\"https://www.golem.de/specials/drohne/\">Drohne</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216671&amp;page=1&amp;ts=1797955562\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-22T16:14:04+00:00",
+   "authors": [
+    {
+     "name": "Tobias Költzsch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba019d92",
+   "_first_seen": "2026-12-22T16:53:02+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba01c937": {
+   "title": "Microsoft summons the ghost of Windows XP to close out 2026",
+   "url": "https://www.theregister.com/os-platforms/2026/12/22/microsoft-summons-the-ghost-of-windows-xp-to-close-out-2026/5318157",
+   "content_html": "Microsoft closed out 2026 with a year-end message to Windows Insiders that paired a nostalgic Windows XP wallpaper with a reference to Microsoft's \"commitment to Windows quality\" that might get critics going, especially in light of the OS's ongoing update bugs. The throwback free wallpaper pack comes in the form of what the company calls \"Windows Insider Horizon Theme,\" but it bears a distinct resemblance to the \"Bliss\" desktop background, which became the default for Windows XP. Charles \"Chuck\" O'Rear, who passed away earlier this month at the age of 84, took the image. It showed a saturated blue sky with white clouds over rolling green hills near California's Napa Valley in 1996. Thirty years after the original photo, a Windows 11-ized version is available, with the green hills replaced by a green-hued bloom on a blue sky background. It's nice enough, and Windows boss Pavan Davuluri offered it as a thank you to Windows Insiders for their efforts over the past year. Davuluri wrote in March about a \"commitment to Windows quality,\" and Windows customers would be forgiven for hoping for something a bit more than a big bitmap from the company to make up for the succession of emergency out-of-band updates the tech giant issued in 2026. Then again, a Windows XP throwback is a good deal cheaper than rehiring a team dedicated to testing the tech giant's output. Microsoft has not had the best of years as far as its \"commitment to Windows quality\" is concerned. Davuluri pointed to a moveable taskbar (a feature in earlier versions of Windows but removed in Windows 11 because Microsoft Knew Better), improved performance, and reliability. A cynic might point Davuluri to the company's own Release Health Dashboard and issues serious enough to require an emergency out-of-band update. Problems have ranged from the venerable Windows Task Manager reporting the wrong CPU speed to mandatory updates failing to install. In what might strike fear into the hearts of users impacted by Microsoft's approach to coding and validation these days, Davuluri wrote: \"In 2027, we'll continue to stay focused on quality and fundamentals, on making Windows the most secure platform, and on building a well-crafted experience that's great for everyone.\" These are sentiments we applaud, and we're sure that whatever remains of team Microsoft will too. The workforce has, after all, suffered from job cuts (\"weighing heavily\" on the CEO) despite the company reporting eye-popping revenues. In October 2026, it announced a voluntary exit offer that is open to approximately 60,000 employees. Davuluri's gratitude and some nice desktop wallpaper are intended to close out 2026 and pay tribute to the Windows Insiders who continue to provide the unpaid testing service on which Microsoft has come to depend. That \"commitment to quality\" will need to come through in 2027, since the company's customers are unlikely to be fobbed off with nostalgia-infused wallpaper while another out-of-band update needs to be installed. ®",
+   "date_published": "2026-12-22T16:12:54+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5318164&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba01c937",
+   "_first_seen": "2026-12-22T16:53:02+00:00"
   }
  }
 }
