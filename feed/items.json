@@ -1,282 +1,12 @@
 {
- "updated": "2026-12-22T14:26:38+00:00",
+ "updated": "2026-12-22T15:16:10+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-22T03:14:42+00:00",
-  "newest": "2026-12-22T14:23:23+00:00",
-  "new_items": 12
+  "oldest": "2026-12-22T07:13:03+00:00",
+  "newest": "2026-12-22T15:14:01+00:00",
+  "new_items": 13
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7645309cf2": {
-   "title": "House votes to extend powerful surveillance law, but faces obstacles in Senate",
-   "url": "https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate",
-   "content_html": "The six-month reauthorization of Section 702 of the Foreign Intelligence Surveillance Act (FISA) cleared the chamber in a 333-88 vote, teeing up a major test for the Democrat-controlled Congress next year.",
-   "date_published": "2026-12-17T15:11:34+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/igor_6m_Fc_QO_Oi5_QY_unsplash_2e5a8de525.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645309cf2",
-   "_first_seen": "2026-12-17T15:12:16+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764530a331": {
-   "title": "Anzeige: Vertikale Maus mit kabelloser Verbindung für 18,69 Euro bei Amazon",
-   "url": "https://www.golem.de/news/anzeige-vertikale-maus-mit-kabelloser-verbindung-fuer-18-69-euro-bei-amazon-2612-216514.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216514-614694-614692_rc.jpg\" width=\"416\" height=\"234\" alt=\"216514-614694-614692_rc.jpg\">Eine vertikale Maus mit kabelloser Verbindung, sechs Tasten und bis zu 4.800 DPI für PC, Mac und Tablet gibt es zum Aktionspreis bei Amazon. (<a href=\"https://www.golem.de/specials/maus/\">Maus</a>, <a href=\"https://www.golem.de/specials/ergonomie/\">Ergonomie</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216514&amp;page=1&amp;ts=1797519901\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-17T15:11:23+00:00",
-   "authors": [
-    {
-     "name": "Antje Lüth"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764530a331",
-   "_first_seen": "2026-12-17T15:12:16+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764531323a": {
-   "title": "Glasfaserausbau: Ein Gesetz, das helfen könnte",
-   "url": "https://www.heise.de/news/Glasfaserausbau-Ein-Gesetz-das-helfen-koennte-11564829.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Glasfaserausbau-Ein-Gesetz-das-helfen-koennte-11564829.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/6/9/6/shutterstock_1039172032_overlay_kommentar-7a51c709b9bc1786.jpeg\" alt=\"Hände arbeiten an Glasfaserkabeln in einer Spleißkassette\"></a></p><p>Der Bundestag hat die TKG-Novelle beschlossen, der Glasfaserausbau könnte nun schneller werden. Richtig so – doch die Gretchenfrage folgt erst noch.</p>",
-   "date_published": "2026-12-17T15:07:39+00:00",
-   "authors": [
-    {
-     "name": "Falk Steiner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764531323a",
-   "_first_seen": "2026-12-17T15:12:16+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645318566": {
-   "title": "NemesIIS exploitation: From reconnaissance to ransomware",
-   "url": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/posts/2026/12/16/header-image.jpg\" alt=\"header-image.jpg\"></p>NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]",
-   "date_published": "2026-12-17T15:05:25+00:00",
-   "authors": [
-    {
-     "name": "Sponsored by ThreatLocker"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645318566",
-   "_first_seen": "2026-12-17T15:12:16+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645322c27": {
-   "title": "Statt Nvidia: Auch SpaceX soll an eigenem KI-Chip arbeiten",
-   "url": "https://www.golem.de/news/statt-nvidia-auch-spacex-soll-an-eigenem-ki-chip-arbeiten-2612-216511.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216511-614690-614688_rc.jpg\" width=\"416\" height=\"234\" alt=\"216511-614690-614688_rc.jpg\">SpaceX ist bislang treuer Nvidia-Kunde, soll aber auch abtrünnig werden. Elon Musk widerspricht, Andeutungen zu eigener Hardware gab es aber bereits. (<a href=\"https://www.golem.de/specials/spacex/\">SpaceX</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216511&amp;page=1&amp;ts=1797519542\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-17T15:01:11+00:00",
-   "authors": [
-    {
-     "name": "Johannes Hiltscher"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645322c27",
-   "_first_seen": "2026-12-17T15:12:16+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645322c1c": {
-   "title": "Anzeige: Neuer Echo Dot Max mit Smart-Home-Hub zum Amazon-Tiefpreis unter 55 Euro",
-   "url": "https://www.golem.de/news/anzeige-neuer-echo-dot-max-mit-smart-home-hub-zum-amazon-tiefpreis-unter-55-euro-2612-216512.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216512-614699-614697_rc.jpg\" width=\"416\" height=\"234\" alt=\"216512-614699-614697_rc.jpg\">Der Echo Dot Max kombiniert Hoch- und Tieftöner mit einem Hub für Zigbee, Thread und Matter und kostet weniger als zum Black Friday. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216512&amp;page=1&amp;ts=1797519302\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-17T15:01:11+00:00",
-   "authors": [
-    {
-     "name": "Boris Connemann"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645322c1c",
-   "_first_seen": "2026-12-17T15:12:16+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764532b279": {
-   "title": "Verwaltungstool iMazing öffnet sich für Android-Geräte",
-   "url": "https://www.heise.de/news/Verwaltungstool-iMazing-oeffnet-sich-fuer-Android-Geraete-11564750.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Verwaltungstool-iMazing-oeffnet-sich-fuer-Android-Geraete-11564750.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/6/5/5/imazing-android-b223828b602e6101.jpeg\" alt=\"Ein Laptop zeigt die Software iMazing mit verschiedenen verbundenen Mobilgeräten.\"></a></p><p>Das bislang für Apple-Produkte bekannte Verwaltungstool iMazing versteht sich jetzt auch mit Android-Geräten.</p>",
-   "date_published": "2026-12-17T14:57:32+00:00",
-   "authors": [
-    {
-     "name": "Andreas Floemer"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764532b279",
-   "_first_seen": "2026-12-17T15:12:16+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764532b274": {
-   "title": "„Fühlt sich wie ein totes Produkt an“: Apples Vision Pro wird knapp",
-   "url": "https://www.heise.de/news/Apple-Vision-Pro-ist-in-den-USA-kaum-noch-erhaeltlich-11564600.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Apple-Vision-Pro-ist-in-den-USA-kaum-noch-erhaeltlich-11564600.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/5/8/0/Apple-Vision-Pro_mit-Schutzhuelle-und-Batterie-860x484-29622c3a6f077678.jpeg\" alt=\"Eine Apple Vision Pro liegt auf einem hellen Tisch.\"></a></p><p>Apple beliefert seine US-Läden anscheinend kaum noch mit der Vision Pro. Auch ein eigenes Spiel und eine KI-App sollen dem Rotstift zum Opfer gefallen sein.</p>",
-   "date_published": "2026-12-17T14:57:32+00:00",
-   "authors": [
-    {
-     "name": "Josef Erl"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764532b274",
-   "_first_seen": "2026-12-17T15:12:16+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764532b271": {
-   "title": "PHP: Kritische Sicherheitslücken in untypischen Setups",
-   "url": "https://www.heise.de/news/PHP-Updates-stopfen-kritische-Luecken-fuer-untypische-Installationen-11564326.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/PHP-Updates-stopfen-kritische-Luecken-fuer-untypische-Installationen-11564326.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/4/4/3/shutterstock_1024804060-82eb26f154c33ca7.jpeg\" alt=\"Hand bedient Touchscreen eines Tablets.\"></a></p><p>Die PHP-Entwickler schließen kritische Schwachstellen, die Nicht-Standard-Konfigurationen betreffen. Sie drängen zum raschen Upgrade.</p>",
-   "date_published": "2026-12-17T14:57:32+00:00",
-   "authors": [
-    {
-     "name": "Dirk Knop"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764532b271",
-   "_first_seen": "2026-12-17T15:12:16+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645330929": {
-   "title": "Happy New Year! Exchange Online to start blocking SMTP Basic Auth in January",
-   "url": "https://www.theregister.com/saas/2026/12/17/happy-new-year-exchange-online-to-start-blocking-smtp-basic-auth-in-january/5317272",
-   "content_html": "Microsoft is warning Exchange Online administrators that it will begin disabling Basic Authentication for SMTP AUTH toward the end of January 2027, potentially disrupting email sent by applications and devices that still rely on it. Basic Authentication relies on usernames and passwords rather than modern token-based authentication. It does not itself encrypt those credentials, although Exchange Online's SMTP client submission connections use TLS to protect them in transit. Microsoft has worked for years to get rid of it – its efforts date back to 2019 – and the Windows behemoth has nudged customers ever since with shifting timelines for the deprecation. SMTP AUTH was exempted from the earlier Basic Authentication retirement, but the writing was clearly on the wall. At the beginning of 2026, Microsoft revised the SMTP AUTH timeline. From the end of December 2026, SMTP AUTH Basic Authentication would be disabled by default for existing tenants (although it could still be enabled if needed), and in the second half of 2027, Microsoft would announce the final removal date. The latest announcement puts the start of enforcement toward the end of January 2027, rather than December 2026. It also says ordinary service settings will not exempt mailboxes. Administrators must use Microsoft's diagnostic tool to request temporary exceptions. As such, there is very limited time left to exempt any mailboxes from the crackdown. Microsoft has provided a self-service tool through which administrators can exempt up to 50 mailboxes to continue using basic authentication until March 31, 2027. Microsoft recommends moving applications and devices to OAuth-based authentication wherever possible. Going down the scream test route – where an administrator might wait for users to start complaining about blocked mail flows – is definitely not a good idea. The company stated: \"This rollout is a planned service change that we have given customers ample warning of. \"Customers who suddenly have their mail flow blocked (including business-critical messages), will not be able to raise an urgent escalation as this is a planned change to the service and blocked messages will be by design.\" The deadlines have shifted, but the direction hasn't: Microsoft wants password-based SMTP authentication gone. Temporary exemptions buy administrators time, not a permanent escape route. Microsoft has provided an SMTP AUTH Clients Submission report in the Exchange Admin Center (EAC) to spot accounts still using Basic Authentication for SMTP AUTH client submission. Checking it out sooner rather than later would be a good idea to avoid any nasty surprises when enforcement reaches their tenant. ®",
-   "date_published": "2026-12-17T14:55:06+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5317300&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645330929",
-   "_first_seen": "2026-12-17T15:12:16+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645330927": {
-   "title": "Google agrees $1B payout after switching Gemini on for kids",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/17/google-agrees-1b-payout-after-switching-gemini-on-for-kids/5317278",
-   "content_html": "Google has agreed to pay a record $1 billion to settle FTC allegations that it enabled Gemini for children under 13 without adequately notifying parents or obtaining their consent. The proposed settlement, which requires court approval, would impose the largest penalty secured for violations of the Children's Online Privacy Protection Rule (COPPA). Core to the FTC's complaint is that, against the advice of employees, Google \"deceptively and unfairly\" rolled out Gemini to under-13 accounts as a standalone chatbot and via its Search product, without adequately notifying parents or schools, or giving them the opportunity to consent. Google offers a general Gemini version for adults, and a separate one for those aged 13-17. The teen version includes additional safeguards. However, despite internal pressures encouraging the company to delay a Gemini rollout to under-13s until it developed a bespoke version for that age group, Google enabled the teen version for younger users in May 2025 without additional safeguards, according to the FTC. The FTC's complaint [PDF] alleged that Google knew that the 13-17 version would allow pre-teens to access search results related to vaping and sexual encounters, but \"made a conscious decision to cut parents out of the decision-making by turning Gemini on by default.\" Parents are able to disable the standalone Gemini chatbot for children's accounts, although guardians cannot disable Gemini's integration into AI Search, which also allows users to interact with the AI model in a similar way to the chatbot. The FTC argued that Google approved the decision as part of its attempts to corner the child AI user market, which rival AI labs and major chatbot vendors had, at the time, failed to do. It added that Google updated the notice it serves to parents when creating a child's account, a COPPA requirement, in April 2025 but failed to mention its plans to make Gemini's teen version available to under-13s a month later. \"Instead, Google included a few oblique references to Gemini and 'generative AI' among the list of services children would have access to, which were buried behind 'show more' buttons that users had to click on to see,\" the FTC said. \"The only notice Google provided to parents who had already created accounts for their children was an email that never explicitly indicated the service would be turned on by default.\" The FTC also alleged violations of the FTC Act, accusing Google of misleading parents about their control over Gemini and failing to disclose that the service had not been tailored to younger children. On top of the settlement fee, the proposed order would require Google to make material changes to its offerings, namely making an AI-free version of Search available to parents and educators that cannot be charged at a higher rate than other Gemini-powered versions. In a blog post published on December 16, Google said K–12 school administrators worldwide and parents using Family Link would gain controls \"in the coming months\" to select a version of Search without AI Overviews, AI Mode, or Lens. The FTC settlement would also require the Chocolate Factory to delete children's personal information collected through Gemini unless parents are notified and consent to its retention, or deletion is managed by schools, and develop a program to ensure its conversational AI products are COPPA-compliant going forward. Google would also be prohibited from misrepresenting the extent to which these AI services have been developed for children, and the scope of its parental controls. The Register asked Google for comment on the decision, but a spokesperson only directed us to the company's blog post, which presents the changes as a response to feedback from educators, parents, and policymakers. The blog opens with: \"We've heard clearly from educators, parents, and policymakers that schools and families want more control over AI products for students. Today, based on their feedback, and following an agreement with the FTC, we're giving schools and families more control.\" It goes on to say: \"We continue to believe that responsibly designed, student-appropriate AI features in Search can have a positive impact on students' learning. They can walk students through a problem, generate custom flashcards and study guides, help them visualize a concept, and do much more. \"So we're continuing our work to offer schools enhanced learning features in Search, built with learning guardrails in place that help students think critically, rather than getting shortcuts to the answer. As a first step, we are piloting Guided Learning in Search, which walks students through problems step-by-step for a range of homework topics in AI Overviews and AI Mode. \"But the choice to enable these features will belong to schools, with controls to choose the right Search experience for student groups they've defined, such as grade level.\" Google's settlement fee eclipses the previous record for COPPA violations, a $400 million settlement agreed by TikTok in August for collecting children's personal information without the required consent. TikTok was also fined €1.91 billion ($2 billion) today by the European Commission under the Digital Services Act for its implementation of addictive platform features. ®",
-   "date_published": "2026-12-17T14:55:06+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=248218&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645330927",
-   "_first_seen": "2026-12-17T15:12:16+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764533b6db": {
-   "title": "Redis Development Systems Hacked, Customer Data Exposed",
-   "url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/12/Redis.jpeg\" alt=\"Redis.jpeg\"></p><p>A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories.</p> \n<p>The post <a href=\"https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/\">Redis Development Systems Hacked, Customer Data Exposed</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-17T14:50:19+00:00",
-   "authors": [
-    {
-     "name": "Ionut Arghire"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764533b6db",
-   "_first_seen": "2026-12-17T15:12:16+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764533cb26": {
-   "title": "Gary McKinnon – The Plea Deal the UFO Hacker Refused",
-   "url": "https://www.darknet.org.uk/2026/12/gary-mckinnon-plea-deal-ufo-stickler/",
-   "content_html": "<p><img src=\"https://www.darknet.org.uk/wp-content/uploads/2026/12/gary-mckinnon-plea-deal-ufo-stickler.webp\" alt=\"gary-mckinnon-plea-deal-ufo-stickler.webp\"></p>Gary McKinnon was offered a predicted 37 to 46 months on a plea, refused it, and fought extradition through the British courts. A summary of the Stickler Files episode on the plea deal, the rulings, and why by the end of 2012 there had been no trial in either country.",
-   "date_published": "2026-12-17T14:49:46+00:00",
-   "authors": [
-    {
-     "name": "Darknet"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764533cb26",
-   "_first_seen": "2026-12-17T15:12:16+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76453c21c2": {
-   "title": "Apple Vision Pro ist in den USA kaum noch erhältlich",
-   "url": "https://www.heise.de/news/Apple-Vision-Pro-ist-in-den-USA-kaum-noch-erhaeltlich-11564600.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Apple-Vision-Pro-ist-in-den-USA-kaum-noch-erhaeltlich-11564600.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/5/8/0/Apple-Vision-Pro_mit-Schutzhuelle-und-Batterie-860x484-29622c3a6f077678.jpeg\" alt=\"Eine Apple Vision Pro liegt auf einem hellen Tisch.\"></a></p><p>Apple beliefert seine US-Läden anscheinend kaum noch mit der Vision Pro. Auch ein eigenes Spiel und eine KI-App sollen dem Rotstift zum Opfer gefallen sein.</p>",
-   "date_published": "2026-12-17T14:47:20+00:00",
-   "authors": [
-    {
-     "name": "Josef Erl"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76453c21c2",
-   "_first_seen": "2026-12-17T15:12:16+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76453cbecd": {
-   "title": "Universitätsabschluss erhalten: Entwickler lässt KI-Agenten 22 Online-Hochschulkurse bestehen",
-   "url": "https://www.golem.de/news/universitaetsabschluss-erhalten-entwickler-laesst-ki-agenten-22-online-hochschulkurse-bestehen-2612-216510.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216510-614686-614684_rc.jpg\" width=\"416\" height=\"234\" alt=\"216510-614686-614684_rc.jpg\">Der Agent baute mit Absicht Fehler ein und simulierte mit Pausen menschliches Verhalten. Auch in mündlichen Prüfungen gelang die Täuschung. (<a href=\"https://www.golem.de/specials/ki/\">KI</a>, <a href=\"https://www.golem.de/specials/wissenschaft/\">Wissenschaft</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216510&amp;page=1&amp;ts=1797518461\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-17T14:42:54+00:00",
-   "authors": [
-    {
-     "name": "Mike Faust"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76453cbecd",
-   "_first_seen": "2026-12-17T15:12:16+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76453ce654": {
-   "title": "Google agrees to $1 billion fine for requiring AI search for children",
-   "url": "https://therecord.media/google-ai-overview-ftc",
-   "content_html": "Google will pay $1 billion and will no longer require schools to use a version of its search engine featuring artificial intelligence as part of a settlement with the Federal Trade Commission.",
-   "date_published": "2026-12-17T14:41:43+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/Google_b542600df9.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76453ce654",
-   "_first_seen": "2026-12-17T15:12:16+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76453ce652": {
-   "title": "Suspected Chinese hackers use Telegram to target organization in Belarus",
-   "url": "https://therecord.media/belarus-silver-fox-china-malware",
-   "content_html": "Researchers say it appears that the China-linked, financially motivated group known as Silver Fox has expanded its footprint beyond Asia.",
-   "date_published": "2026-12-17T14:41:43+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/belarus_minsk_evgeniy_bezkorovayniy_unsplash_472c4397f5.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76453ce652",
-   "_first_seen": "2026-12-17T15:12:16+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76453d98f5": {
-   "title": "PHP-Updates stopfen kritische Lücken – für untypische Installationen",
-   "url": "https://www.heise.de/news/PHP-Updates-stopfen-kritische-Luecken-fuer-untypische-Installationen-11564326.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/PHP-Updates-stopfen-kritische-Luecken-fuer-untypische-Installationen-11564326.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/4/4/3/shutterstock_1024804060-82eb26f154c33ca7.jpeg\" alt=\"Hand bedient Touchscreen eines Tablets.\"></a></p><p>Die PHP-Entwickler schließen kritische Schwachstellen, die Nicht-Standard-Konfigurationen betreffen. Sie drängen zum raschen Upgrade.</p>",
-   "date_published": "2026-12-17T14:36:47+00:00",
-   "authors": [
-    {
-     "name": "Dirk Knop"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76453d98f5",
-   "_first_seen": "2026-12-17T15:12:16+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76453d98f3": {
-   "title": "Gesundheitswesen: Datenschutzreform des Bundes wirft Fragen auf",
-   "url": "https://www.heise.de/news/Datenschutzreformen-BMDS-hofft-auf-heilsamen-Schub-fuer-die-Wirtschaft-11561658.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Datenschutzreformen-BMDS-hofft-auf-heilsamen-Schub-fuer-die-Wirtschaft-11561658.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/0/8/1/1-robert-heinrich-ndhs-2026-57dfd6d10dd39ea2.jpeg\" alt=\"Robert Heinrich vom BMDS\"></a></p><p>Die Bundesregierung will die Datenschutzaufsicht über die Wirtschaft beim Bund bündeln. Für öffentliche Krankenhäuser soll weiter die Länderaufsicht gelten.</p>",
-   "date_published": "2026-12-17T14:36:47+00:00",
-   "authors": [
-    {
-     "name": "Marie-Claire Koch"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76453d98f3",
-   "_first_seen": "2026-12-17T15:12:16+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76453dd14e": {
-   "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/17/SAP.jpg\" alt=\"SAP.jpg\"></p>Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
-   "date_published": "2026-12-17T14:35:19+00:00",
-   "authors": [
-    {
-     "name": "Sergiu Gatlan"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76453dd14e",
-   "_first_seen": "2026-12-17T15:12:16+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e76454b522a": {
    "title": "Neun Fritzboxen erhalten FritzOS 8.55",
    "url": "https://www.heise.de/news/Neun-Fritzboxen-erhalten-FritzOS-8-55-11564926.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -407,86 +137,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764537a71e",
-   "_first_seen": "2026-12-17T15:55:12+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764537f1db": {
-   "title": "PHP Patches Five Critical Flaws, Including Two Decades-Old Apache Command Execution Bugs",
-   "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
-   "content_html": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today. \n \nWhere a server's setup allows it, each of the two lets an attacker without an account crash a worker process, and command execution has been",
-   "date_published": "2026-12-17T15:15:58+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg5l_5Vv8qF9riO02vLglsnjEcHOhW3FFZIWlcN7lgRQ24eVzK1cZtc7EnBed3rAU0YXZp3zHkhvU-yI2oqUXjvd78fueLkiq1eHPx7VjKVDeh8DpJb1tkhE7w0swnxfPFYfgKj5QTG8Q899xZiPd7l3jja5T5D-sHLx4jfQ6avq0VXIMFk-FIAxVNJQGGx/s1600/php-rce.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764537f1db",
-   "_first_seen": "2026-12-17T15:55:12+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764537f1c9": {
-   "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-   "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-   "content_html": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction. \n \nAt the heart of the attack lie AI agent skills,",
-   "date_published": "2026-12-17T15:15:58+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg756FCPOe04NWkn2HeBE-gXHkflhFGY7IyugfkgoAlxp68-LUQQrjiE1NDrMpcLzyvswW2drO8kNpCGrijuXEpIghqe0iPu6uztoep9EghsXRqTcPr6U9mR7B6VSC-eQD2CkS_TPO-8gpUCOY8TlIM7nUoikXpFc94V9fpVXEclrSJ10eHSquP6IDnM0FP/s1600/skill.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764537f1c9",
-   "_first_seen": "2026-12-17T15:55:12+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764537f1b5": {
-   "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
-   "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
-   "content_html": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. \n \nIts author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also cannot crack a real key faster than existing attacks, which are themselves far out of reach. \n \nEthereum's developers are",
-   "date_published": "2026-12-17T15:15:58+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRrxBEA9hTvYxOucT0dWqiUmJnPm3a-q_xhekcBU6BsK0AKmOcvFpbGHKS3b0obregRpSI6H3hvC3o40223PYbOr2vWhHG1DqSfiMoCJh-o8QS829PWYuR924PAtlkvqeC4ulfsQlXqZ30mkZVZ7D7x1t1Aox3InVVN7IpE48DqGNXgrwUzX51qZS2hjA/s1600/crypto.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764537f1b5",
-   "_first_seen": "2026-12-17T15:55:12+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764537f1ab": {
-   "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
-   "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
-   "content_html": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. \n \nResearchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru, and say Tencent fixed the underlying flaws in October. \n \nCandiru is an Israeli company that sells",
-   "date_published": "2026-12-17T15:15:58+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNMW-beVII0kTPHxj2akIKs61ym1efpm7LdG3nnn-2EXtRdM76IAvuwpzR0LQQU1k4dsPzLdZJ_nv4Vu-I6VeEbBibl5ZjFYzdzjYLY90Y8BryPPZJP3erA5NMLKR04VC4ePcPBfFqMtuPno5sY5ld4kh8GRzKFhvgeszob-odDUTf7AMx58xbXjluTVU/s1600/wechat-exploit.png"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764537f1ab",
    "_first_seen": "2026-12-17T15:55:12+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e76454ce7cd": {
@@ -9070,6 +8720,179 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bbffc002",
    "_first_seen": "2026-12-22T14:26:38+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba0a3da4": {
+   "title": "Aus Abfall: Wasserstoff aus Biomüll als Energiequelle",
+   "url": "https://www.golem.de/news/aus-abfall-wasserstoff-aus-biomuell-als-energiequelle-2612-216666.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216666-615448-615446_rc.jpg\" width=\"416\" height=\"234\" alt=\"216666-615448-615446_rc.jpg\">Bis zu 20 Prozent des deutschen Energiebedarfs könnten aus einer wenig beachteten Quelle gewonnen werden. Das System dazu wird gerade entwickelt. (<a href=\"https://www.golem.de/specials/wasserstoff/\">Wasserstoff</a>, <a href=\"https://www.golem.de/specials/energiewende/\">Energiewende</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216666&amp;page=1&amp;ts=1797952021\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-22T15:14:01+00:00",
+   "authors": [
+    {
+     "name": "Mario Petzold"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba0a3da4",
+   "_first_seen": "2026-12-22T15:16:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba0b57ac": {
+   "title": "Farbiger 3D-Drucker Creality Sparkx i7 im Test: gut für Einsteiger",
+   "url": "https://www.heise.de/bestenlisten/testsieger/farbiger-3d-drucker-creality-sparkx-i7-im-test-gut-fuer-einsteiger/nl1hb4c?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p>Der Creality Sparkx i7 ist einer der günstigsten 3D-Drucker mit Vierfach-Materialwechselsystem und Standard-Bauraumgröße – und macht verdammt viel richtig.</p>",
+   "date_published": "2026-12-22T15:06:19+00:00",
+   "authors": [
+    {
+     "name": "heise online"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba0b57ac",
+   "_first_seen": "2026-12-22T15:16:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba0bf7b8": {
+   "title": "Why and how The Register created new hardware benchmarks to test CPUs, laptops, and workstations for the AI age",
+   "url": "https://www.theregister.com/systems/2026/12/22/why-and-how-the-register-created-new-hardware-benchmarks-to-test-cpus-laptops-and-workstations-for-the-ai-age/5318029",
+   "content_html": "Reviews have been a mainstay of tech publications forever, but we've only done them sporadically. We're aiming to change that in 2027, and you can expect to see a whole lot more hardware come across the Systems desk at El Reg. To test that hardware, we needed benchmarks. A lot of existing test suites offer little insight into performance beyond \"bigger number better.\" The classic example is Cinebench. Sure, it can tell you which chip is faster, but unless you're running Cinema 4D, it's not that useful. In a bid to make our benchmarks more reflective of real-world uses in real-world enterprises, we've put together a suite of tests we're calling Rambler Bench. We expect that it will offer better insights not only into how hardware performs, but why it performs the way it does. You've already seen some of our work in action. Earlier this year, we published our first reviews based on our in-house CPU benchmark suite. Meanwhile, we've been hard at work developing better ways of measuring AI workstation performance, as well as a battery benchmark to see how the latest generation of notebooks hold up to manufacturer claims when you step away from the outlet. Last we checked, folks aren't spending thousands on a notebook just to stream offline video for 24 hours straight. So, as the year's end approaches, we thought it would be a good time to share some of the work we've been doing, why we're doing it the way we are, and what to expect in 2027. Rambler Bench CPU We'll kick things off with our CPU benchmark. When we published our first CPU benchmark earlier this year, we could have just licensed SPEC CPU, GeekBench, or downloaded a copy of the Phoronix Test Suite and called it a day. All are excellent tools for profiling CPU performance across a wide range of scenarios, but they're not the most intuitive. We could run either benchmark to completion and at the end we'd have a mountain of data, plenty of charts, and little if any idea what any of it meant. Instead, we focused on a small collection of production and synthetic benchmarks that reflect what workloads actually look like, or would help us understand why they run the way they do. Here’s the list:  7Zip — File system compression / decompression Compression and decompression are two of the most common and still intensive file operations today. This benchmark tests the CPU’s compression and decompression performance, measured in millions of instructions per second (MIPS) for single threaded, all-core, and multi-threaded scenarios. CPUs with higher clock speeds tend to do well in the single-threaded benchmark, while higher core-count CPUs can eke out an advantage in overall throughput.  Blender — 3D modeling and rendering Blender is one of the most popular and widely used 3D modeling and rendering software suites today, which in our opinion makes it a far better benchmark than something like Cinebench. 3D rendering is commonly offloaded to GPUs, but due to VRAM limitations large, complex scenes are usually rendered on CPUs. In this test, we measure the CPU's rendering performance in samples per minute (SPM) across the three scenes: Classroom, Monster, and Junkshop using Blender’s cycles renderer.  Handbrake — a popular video transcoding app built at top  Handbrake is an open source cross-platform video transcoding suite built atop FFMPEG. Hardware encoders and decoders, like Intel’s Quick Sync or Nvidia’s NVENC, usually offer better performance, while software-based encoders usually deliver better quality at the expense of speed. We test this by transcoding a 10 minute long 4K 60 FPS H.264 video file to a 1080P H.265 clip using the medium x265 preset and a constant quality of 18. Faster chips, particularly, with support for wide vector units tend to do well here.  LLVM — code compilation As modern workloads go, code compilation is still one of the most time-consuming. For complex software, it can take several minutes or even hours to compile them. To test CPU performance in this task, we compile LLVM from source using Clang, the LLD linker, and Ninja on Windows. Since code compilation is an integer-heavy workload, it doesn’t benefit as heavily from single instruction, multiple data (SIMD) instructions like AVX or SSE, and instead scales with core count and clocks.  ODT2PDF — LibreOffice ODT to PDF conversion test To see how these chips fare in more mundane tasks, we use LibreOffice to convert 50 image-heavy ODT files into PDFs sequentially one after another. This is an exceptionally lightly threaded workload that tends to favor higher clock speeds.  GROMACS — molecular dynamics benchmark (Linux only) GROMACS is a high performance computing (HPC) workload commonly used by scientists and researchers to simulate proteins, lipids, and nucleic acids. In this test we measure the efficiency of the CPU using the GROMACS Alcohol Dehydrogenase benchmark, which simulates a 134,000 atom system for 50,000 time steps and returns a result in nanoseconds per day. While this workload can be run effectively on modern GPUs, it still provides a baseline for CPU performance in molecular dynamics simulations.  OpenFOAM 13 — Computational fluid ynamics (Linux only) OpenFOAM is a popular open source computational fluid dynamics (CFD) suite commonly employed in automotive and aerospace simulations. In our case, we run the motorbike demo, which as the name suggests, measures the time required to simulate the flow of air over a motorcycle. This process is both core-heavy and, like a lot of HPC workloads, favors fast memory.  STREAM — Memory bandwidth  It can be difficult to pin down whether a system performs better because its cores are faster or because its memory is actually able to keep them fed. For this reason, we run STREAM. If you're not familiar, the benchmark was developed in the 1990s by John McCalpin, to measure, you guessed it, memory bandwidth. So, If a chip performs better in OpenFOAM but worse on STREAM than another, that tells it's probably the cores doing the heavy lifting rather than the memory controller or vice versa.  Primesieve — Vector stress test There are few better burn-in tests than a prime sieve. The idea is simple: count the primes up to a certain threshold, the first one done wins. For CPU benchmarking it’s particularly useful for quantifying any uplift from wider SIMD vector extensions like AVX-512 support on AMD’s Zen 5 processors.  Llama.cpp — CPU-based LLM inference When it comes to local AI, GPUs offer better performance, but often lack the VRAM necessary to run larger models, which makes CPU-based inference an attractive use case. We test this using OpenAI’s gpt-oss 20B and Google’s Gemma-3 4B models at 4-bit precision on the CPU using Llama.cpp. Inference is an interesting test case as it can easily load up a CPU’s cores while processing a prompt, and saturate the available memory bandwidth when generating a response. Faster cores process prompts in less time, while those with speedier memory controllers or more channels can churn out tokens faster.  Whisper.cpp — CPU-based AI transcription Where Llama.cpp allows large language models efficiently on CPU hardware, Whisper.cpp does the same for voice-to-text models. To test it, we task OpenAI’s Whisper Medium.en with transcribing a 10-minute audio clip with performance represented as a speed up over real time.  Frequency validation — Clock speed verification For CPU reviews, we run a series of integer and SIMD-heavy stress tests to see under which conditions the chip hits its max clock and all core clocks. For the moment this test is limited to Linux which allows us to better control background tasks.  Power profiling — power consumption under different load scenarios The same benchmarks we run to validate clock speeds also provide us insights into reported CPU power consumption in S-TUI when under single- and all-core workloads. Technically, it would be more accurate to measure power at the EPS 12 volt cable, but we currently lack the equipment",
+   "date_published": "2026-12-22T15:01:58+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5318065&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba0bf7b8",
+   "_first_seen": "2026-12-22T15:16:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba0bf7b3": {
+   "title": "Italy probes Google and Microsoft over moving subscription goalposts",
+   "url": "https://www.theregister.com/saas/2026/12/22/italy-probes-google-and-microsoft-over-moving-subscription-goalposts/5318161",
+   "content_html": "Italy's competition watchdog has opened investigations into Google and Microsoft over allegations that the tech giants moved the goalposts on paying subscribers by imposing new usage restrictions on their digital services. The Italian Competition Authority (AGCM) announced this week that it was investigating both companies over potential breaches of consumer protection laws, with Google's Gemini AI services and Microsoft's Xbox Game Pass subscriptions in the regulator's crosshairs. In Google's case, the watchdog suspects the advertising giant hasn't been sufficiently forthcoming about how much AI punters actually get for their money. The AGCM is concerned that information about usage limits is neither complete nor clear enough for customers to properly compare subscription tiers. Also under scrutiny is Google's decision to change how it calculates those limits, basing allowances on the computing resources required to process users' requests rather than the number of prompts they submit. The regulator suspects Google made the changes to the detriment of paying customers without giving them sufficient notice, the opportunity to cancel their contracts, or the option to continue using the service under the terms they originally signed up for. Google announced the changes at its annual I/O developer conference in May, saying the complexity of users' prompts, the features they use, and the length of their conversations would determine how quickly they burn through their allowances. Usage limits refresh every five hours until users hit a weekly cap. Those hoping to establish precisely how much AI they can squeeze out of their subscriptions may not find much comfort in Google's support documentation, which warns that limits \"may change without notice, including due to capacity constraints.\" Over in Microsoft's corner, the AGCM is investigating whether Redmond's decision to put a timer on Xbox Cloud Gaming runs afoul of consumer protection laws. Microsoft announced in September that it would do away with unlimited cloud gaming from November, introducing monthly streaming allowances of 15 hours for Game Pass Ultimate subscribers, 10 hours for Premium customers, and just five hours for those on the Essential tier. Gamers who exhaust their allowances can cough up for additional hours. Microsoft blamed the rising cost of providing cloud gaming services for the changes, estimating that four percent of Game Pass subscribers would be affected. \"We understand that for some players the practical result is a higher cost,\" the company said at the time. The Italian watchdog reckons the restrictions could substantially curtail subscribers' ability to play games online. The two investigations mark the first time the AGCM has invoked Article 135-vicies semel of Italy's Consumer Code, which governs changes to digital services and the protections afforded to customers when providers alter what they originally agreed to supply. The regulator has yet to establish whether either company has broken the law. The Register has asked Google and Microsoft for comment. ®",
+   "date_published": "2026-12-22T15:01:58+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5318169&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba0bf7b3",
+   "_first_seen": "2026-12-22T15:16:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbf4b1ca": {
+   "title": "heise meets … „Angreifer warten nicht, bis die Hausaufgaben gemacht sind“",
+   "url": "https://www.heise.de/news/heise-meets-Angreifer-warten-nicht-bis-die-Hausaufgaben-gemacht-sind-11569647.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/heise-meets-Angreifer-warten-nicht-bis-die-Hausaufgaben-gemacht-sind-11569647.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/1/2/9/heise_meets_Keyvisual_1024x576_mitLogo-e379749fa616ddf0.jpeg\" alt=\"Ein Mikrofon und ein Laptop neben digitaler Grafik\"></a></p><p>Marco Di Filippo von Whitelisthackers hält absoluten Schutz für eine Illusion. Unternehmen sollten resilienter werden und sich früh extern testen lassen.</p>",
+   "date_published": "2026-12-22T14:56:44+00:00",
+   "authors": [
+    {
+     "name": "Markus Schraudolph"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbf4b1ca",
+   "_first_seen": "2026-12-22T15:16:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbf50be0": {
+   "title": "Sicherheitsvorfall beim Bewertungsdienst: Caseking-Kundendaten bei Dienstleister Yotpo entwendet",
+   "url": "https://www.golem.de/news/sicherheitsvorfall-beim-bewertungsdienst-caseking-kundendaten-bei-dienstleister-yotpo-entwendet-2612-216662.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216662-615452-615450_rc.jpg\" width=\"416\" height=\"234\" alt=\"216662-615452-615450_rc.jpg\">Caseking hat die Zusammenarbeit mit Yotpo nach eigenen Angaben beendet und die Löschung der dort verbliebenen Kundendaten veranlasst. (<a href=\"https://www.golem.de/specials/datenleck/\">Datenleck</a>, <a href=\"https://www.golem.de/specials/sicherheitsluecke/\">Sicherheitslücke</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216662&amp;page=1&amp;ts=1797950941\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-22T14:54:06+00:00",
+   "authors": [
+    {
+     "name": "Mike Faust"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbf50be0",
+   "_first_seen": "2026-12-22T15:16:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbf6078b": {
+   "title": "Bundesnetzagentur rügt Twitch wegen DSA-Verstößen",
+   "url": "https://www.heise.de/news/Bundesnetzagentur-ruegt-Twitch-wegen-DSA-Verstoessen-11569685.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Bundesnetzagentur-ruegt-Twitch-wegen-DSA-Verstoessen-11569685.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/1/4/8/shutterstock_1718907406-eb562df69c947a0c.jpeg\" alt=\"Eine Hand hält ein Smartphone mit dem Twitch-Logo vor violettem Hintergrund\"></a></p><p>Der deutsche Digital Services Coordinator (DSC) hat in einem Verfahren gegen die Streamingplattform Verstöße festgestellt und fordert Nachbesserungen.</p>",
+   "date_published": "2026-12-22T14:46:42+00:00",
+   "authors": [
+    {
+     "name": "Stefan Krempl"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbf6078b",
+   "_first_seen": "2026-12-22T15:16:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbf60787": {
+   "title": "Autonomes Fahren: Audi und VW-Tochter Cariad testen auf Autobahnen bis Tempo 130",
+   "url": "https://www.heise.de/news/Audi-und-Cariad-duerfen-autonome-Systeme-auf-Autobahnen-testen-11569423.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Audi-und-Cariad-duerfen-autonome-Systeme-auf-Autobahnen-testen-11569423.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/0/1/5/Cariad_Cockpit-b729e2db93c07b5e.png\" alt=\"Cariad Cockpit\"></a></p><p>Fahrassistenten helfen bereits heute in vielen Autos. Was Audi und Cariad auf Autobahnen testen dürfen – und wo der Fahrer gefragt bleibt.</p>",
+   "date_published": "2026-12-22T14:46:42+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbf60787",
+   "_first_seen": "2026-12-22T15:16:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbf60784": {
+   "title": "Nvidia ausgebremst: Intel plant KI-Chip-Offensive in China",
+   "url": "https://www.heise.de/news/USA-beschraenken-Nvidia-Exporte-nach-China-Intel-nutzt-die-Chance-mit-GPU-D270-11569526.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/USA-beschraenken-Nvidia-Exporte-nach-China-Intel-nutzt-die-Chance-mit-GPU-D270-11569526.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/0/6/7/newsroom-intel-gpu-d270-16-9-c296410f24d8bc24.jpeg\" alt=\"Foto des KI-Beschleunigers Intel GPU D270\"></a></p><p>Intel will Hunderttausende KI-Beschleuniger vom Typ Crescent Island mit LPDDR5X-RAM an chinesische Firmen liefern. Doch schärfere Exportregeln drohen.</p>",
+   "date_published": "2026-12-22T14:46:42+00:00",
+   "authors": [
+    {
+     "name": "Christof Windeck"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbf60784",
+   "_first_seen": "2026-12-22T15:16:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbf7595c": {
+   "title": "USA beschränken Nvidia-Exporte nach China, Intel nutzt die Chance mit GPU D270",
+   "url": "https://www.heise.de/news/USA-beschraenken-Nvidia-Exporte-nach-China-Intel-nutzt-die-Chance-mit-GPU-D270-11569526.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/USA-beschraenken-Nvidia-Exporte-nach-China-Intel-nutzt-die-Chance-mit-GPU-D270-11569526.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/0/6/7/newsroom-intel-gpu-d270-16-9-c296410f24d8bc24.jpeg\" alt=\"Foto des KI-Beschleunigers Intel GPU D270\"></a></p><p>Intel will Hunderttausende KI-Beschleuniger vom Typ Crescent Island mit LPDDR5X-RAM an chinesische Firmen liefern. Doch schärfere Exportregeln drohen.</p>",
+   "date_published": "2026-12-22T14:36:55+00:00",
+   "authors": [
+    {
+     "name": "Christof Windeck"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbf7595c",
+   "_first_seen": "2026-12-22T15:16:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbf7a3cd": {
+   "title": "Playstation: Sony will die Controller-Latenz mit KI austricksen",
+   "url": "https://www.golem.de/news/playstation-sony-will-die-controller-latenz-mit-ki-austricksen-2612-216663.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216663-615444-615442_rc.jpg\" width=\"416\" height=\"234\" alt=\"216663-615444-615442_rc.jpg\">Noch bevor eine Taste vollständig gedrückt ist, soll ein Controller von Sony den entsprechenden Befehl auslösen. (<a href=\"https://www.golem.de/specials/playstation/\">Playstation</a>, <a href=\"https://www.golem.de/specials/sony/\">Sony</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216663&amp;page=1&amp;ts=1797949741\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-22T14:34:54+00:00",
+   "authors": [
+    {
+     "name": "Peter Steinlechner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbf7a3cd",
+   "_first_seen": "2026-12-22T15:16:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbf7a3c5": {
+   "title": "Anzeige: Nothing Ear (3a) für unter 80 Euro bei Amazon",
+   "url": "https://www.golem.de/news/anzeige-nothing-ear-3a-fuer-unter-80-euro-bei-amazon-2612-216664.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216664-615438-615436_rc.jpg\" width=\"416\" height=\"234\" alt=\"216664-615438-615436_rc.jpg\">Amazon verkauft die Nothing Ear (3a) in zwei Farben für jeweils 20 Euro unter der unverbindlichen Preisempfehlung. (<a href=\"https://www.golem.de/specials/kopfhoerer/\">Kopfhörer</a>, <a href=\"https://www.golem.de/specials/amazon/\">Amazon</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216664&amp;page=1&amp;ts=1797949502\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-22T14:34:54+00:00",
+   "authors": [
+    {
+     "name": "Erik Körner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbf7a3c5",
+   "_first_seen": "2026-12-22T15:16:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbf7d0a7": {
+   "title": "Game Over: Continue?",
+   "url": "https://www.securityweek.com/game-over-continue/",
+   "content_html": "<p>Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever.</p> \n<p>The post <a href=\"https://www.securityweek.com/game-over-continue/\">Game Over: Continue?</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-22T14:33:35+00:00",
+   "authors": [
+    {
+     "name": "Tod Beardsley"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbf7d0a7",
+   "_first_seen": "2026-12-22T15:16:10+00:00"
   }
  }
 }
