@@ -1,241 +1,12 @@
 {
- "updated": "2026-12-22T12:28:00+00:00",
+ "updated": "2026-12-22T13:33:34+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-21T18:13:56+00:00",
-  "newest": "2026-12-22T12:18:59+00:00",
-  "new_items": 7
+  "oldest": "2026-12-21T21:06:27+00:00",
+  "newest": "2026-12-22T13:32:41+00:00",
+  "new_items": 18
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e764520cb57": {
-   "title": "Googles neue Dialog-KI kann gleichzeitig zuhören, sprechen und zuschauen",
-   "url": "https://www.heise.de/news/Googles-neue-Dialog-KI-kann-gleichzeitig-zuhoeren-sprechen-und-zuschauen-11564588.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Googles-neue-Dialog-KI-kann-gleichzeitig-zuhoeren-sprechen-und-zuschauen-11564588.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/5/7/4/Gemini-Live-Duplex-1-fce3f01b316dba09.png\" alt=\"Ein Mann zeichnet eine Person unter einem Apfelbaum auf ein Whiteboard, während eine Frau die Zeichnung der KI zeigt und mit ihr spricht.\"></a></p><p>Google zieht bei Vollduplex-Sprachmodellen mit OpenAI gleich und erweitert das Konzept um eine visuelle Komponente.</p>",
-   "date_published": "2026-12-17T13:19:42+00:00",
-   "authors": [
-    {
-     "name": "Tomislav  Bezmalinović"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764520cb57",
-   "_first_seen": "2026-12-17T13:30:14+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645219785": {
-   "title": "KI: Ex-Mitarbeiter werfen OpenAI und Anthropic Abstriche bei der Sicherheit vor",
-   "url": "https://www.golem.de/news/ki-ex-mitarbeiter-werfen-openai-und-anthropic-abstriche-bei-der-sicherheit-vor-2612-216507.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216507-614672-614670_rc.jpg\" width=\"416\" height=\"234\" alt=\"216507-614672-614670_rc.jpg\">Unter Wettbewerbsdruck sollen es große KI-Unternehmen nicht sonderlich genau mit der Sicherheit genommen haben. (<a href=\"https://www.golem.de/specials/ki/\">KI</a>, <a href=\"https://www.golem.de/specials/security/\">Security</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216507&amp;page=1&amp;ts=1797513122\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-17T13:14:12+00:00",
-   "authors": [
-    {
-     "name": "Tobias Költzsch"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645219785",
-   "_first_seen": "2026-12-17T13:30:14+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645221fcf": {
-   "title": "Germany commandeers Android malware to warn victims of device infections",
-   "url": "https://therecord.media/germany-android-malware-infection",
-   "content_html": "Germany’s cybersecurity agency has commandeered the command-and-control infrastructure for a strain of malware that comes pre-installed on cheap Android tablets to send a pop-up warning owners that their devices are infected.",
-   "date_published": "2026-12-17T13:10:35+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/BSI_HQ_59467aac8b.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645221fcf",
-   "_first_seen": "2026-12-17T13:30:14+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645225b75": {
-   "title": "heise-Angebot: iX-Workshop: GenAI für Security – Auditierbare GRC-Assistenten und SOC-Reporting",
-   "url": "https://www.heise.de/news/iX-Workshop-GenAI-fuer-Security-Auditierbare-GRC-Assistenten-und-SOC-Reporting-11548672.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/iX-Workshop-GenAI-fuer-Security-Auditierbare-GRC-Assistenten-und-SOC-Reporting-11548672.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/5/0/8/Generative-KI-in-der-Security-Praxis_ticker_1920x1080-abc63ebefdbec4f6.png\" alt=\"Generative KI in der Security-Praxis – Governance-konforme Use Cases für GRC und SOC\"></a></p><p>Im Workshop entwickeln Sie einen GRC-Assistenten und ein SOC-Reporting – praxisnah, auditierbar und compliance-konform.</p>",
-   "date_published": "2026-12-17T13:09:00+00:00",
-   "authors": [
-    {
-     "name": "Ilona Krause"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645225b75",
-   "_first_seen": "2026-12-17T13:30:14+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645230cdf": {
-   "title": "Anzeige: Kindle E-Reader mit 16 GB zum Tiefpreis unter 125 Euro bei Amazon",
-   "url": "https://www.golem.de/news/anzeige-kindle-e-reader-mit-16-gb-zum-tiefpreis-unter-125-euro-bei-amazon-2612-216506.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216506-614662-614660_rc.jpg\" width=\"416\" height=\"234\" alt=\"216506-614662-614660_rc.jpg\">Der neue Kindle ist dünner, leichter und schneller als sein Vorgänger, bringt einen wechselbaren Akku mit und ist auf Tiefpreis-Niveau. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216506&amp;page=1&amp;ts=1797512041\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-17T13:04:12+00:00",
-   "authors": [
-    {
-     "name": "Boris Connemann"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645230cdf",
-   "_first_seen": "2026-12-17T13:30:14+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645231199": {
-   "title": "MySQL database dump left online for anyone to download",
-   "url": "https://www.theregister.com/security/2026/12/17/mysql-database-dump-left-online-for-anyone-to-download/5317143",
-   "content_html": "Welcome back to PWNED, where we take a closer look at others' mistakes so we can hopefully learn from them. Today, we're talking about a backup file placement that wasn't very smart. Our story of stupidity comes courtesy of Maxence Lassus, founder of AI customer response company Asterias. When Lassus was working for a client on a migration, he noticed something was wrong. \"A growing business hired me to migrate their monolithic web app to a containerized Docker setup,\" Lassus said. \"While doing a preliminary scan of their production virtual private server, I noticed their reverse proxy was serving static assets directly from a shared /var/www/ directory without any directory access restrictions.\" If you're not familiar with Linux web servers, /var/www is a common location for storing website files. If an administrator has misconfigured their reverse proxy to point at /var/www instead of a dedicated subfolder inside it, without access restrictions, anyone can get to them by typing https://www.thisdomain.com/filename. So Lassus pointed his web browser at https://www.clientsdomain.com/backup.sql to see what would happen, and a 4.2 GB file started downloading. Files with the .sql extension contain SQL statements and are commonly used to store database dumps, such as backups of MySQL databases. It's relatively easy to import such a dump into a compatible MySQL server and read the data it contains. And here the file was on the open web for anyone to download. The web server, which was Nginx, was configured to use a default MIME type for files with unrecognized extensions (including .sql), apparently prompting the browser to download the file rather than display its contents, as it would with a JPEG image. \"It turned out that six months earlier, a junior developer wanted to create a manual backup before performing a risky database schema migration. Rather than saving the MySQL dump to a protected directory outside the web root or piping it directly to an encrypted S3 bucket, they ran mysqldump &gt; backup.sql directly inside the public HTML directory,\" Lassus said. And this backup.sql file had user emails and phone numbers in cleartext, plaintext API credentials for internal services, and bcrypt password hashes. This was definitely enough info to cause a lot of trouble. Worse still, Lassus was able to tell that it had been accessed. \"When I checked their access logs, the URL had already been hit multiple times over several months by automated Chinese and Russian botnets scanning common file names like backup.sql, dump.sql, and db.tar.gz,\" he told us. \"The company had suffered a catastrophic data breach without ever realizing it, simply because someone dumped a database file directly into the public web root.\" To resolve the problem, Lassus took the server offline, wiped all files out of public directories, and rotated every secret that the company had. \"It is a classic lesson: sophisticated threat actors don't need zero-day exploits when teams literally leave raw database dumps on their public homepage,\" Lassus said. ®",
-   "date_published": "2026-12-17T13:04:03+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5317152&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645231199",
-   "_first_seen": "2026-12-17T13:30:14+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645231193": {
-   "title": "Hackers net Liverpool FC fans' personal data in Yotpo break-in",
-   "url": "https://www.theregister.com/security/2026/12/17/hackers-net-liverpool-fc-fans-personal-data-in-yotpo-break-in/5317253",
-   "content_html": "Liverpool FC fans have something other than their team's performance to worry about this Christmas after cybercrooks helped themselves to personal data held by one of the club's suppliers. In a data breach notification published this week, the club confirmed that an unauthorized third party accessed and downloaded data held by Yotpo, an e-commerce platform Liverpool and thousands of other businesses use for customer reviews and related services. The data potentially exposed includes supporters' names, email addresses, telephone numbers, postal addresses, and, in some cases, details of previous orders and products purchased. \"Importantly, Yotpo did not have access to Liverpool FC supporters' or customers' passwords, payment card details or bank details,\" the club said. \"We can therefore reassure you that none of this information was exposed as part of this incident.\" It's not just football fans who have been caught up in the breach. The All England Lawn Tennis Club (AELTC), which runs Wimbledon, told The Register that Yotpo informed it of an intrusion on December 12 and that it has since stopped sharing customer data with the company. \"We use Yotpo to support product review communications following purchases from The Wimbledon Shop and share certain customer information with it for this purpose,\" an AELTC spokesperson said. \"Yotpo's investigation is ongoing and we are working with them to further understand the incident.\" The AELTC said its own systems were unaffected and that it had written to customers who had previously made purchases from its online shop. The club also confirmed to The Register that it had reported the incident to the UK's Information Commissioner's Office (ICO), but did not say how many customers were affected. The Yotpo breach has also affected retailers in Australia, Finland, Ireland, the UK, and the US, with American bookseller Barnes &amp; Noble warning customers earlier this week that names, email addresses, and some telephone numbers had been exposed. Yotpo, which says it serves some 35,000 merchants worldwide, first alerted customers on December 10 after receiving claims that a third party had accessed its data, which its investigation subsequently confirmed. Two days later, the company sent affected merchants reports detailing which of their stores were impacted, along with lists of affected shoppers. The company has enlisted incident response outfit Code Blue to investigate the intrusion and says external cybersecurity specialists confirmed on Monday that the unauthorized access had been contained. However, it appears the perpetrators have been doing some outreach of their own. \"Some merchants have told us they received messages from this third party,\" Yotpo CEO and co-founder Tomer Tagrin said, advising customers not to respond to the messages or open any attachments. Yotpo hasn't said what the messages contain or whether the company or any of its customers have received ransom demands. It's also advising all customers to rotate their Yotpo API keys as a precaution, though it hasn't said whether any credentials were compromised. The Register contacted Yotpo and Liverpool FC for more information, but did not receive a response. Football and tennis fans aren't the only shoppers being warned to watch out for scammers in the run-up to Christmas. As The Register reported on Wednesday, The Range, Homebase, and Wilko have also been notifying customers of a data breach. Liverpool, meanwhile, is far from the first European football club to find itself dealing with the fallout from a cyberattack. Dutch side Ajax suffered a security breach earlier this year that allowed hackers to transfer match tickets and lift stadium bans, while Italian club Bologna FC was targeted by the RansomHub ransomware gang in 2024.®",
-   "date_published": "2026-12-17T13:04:03+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5317262&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645231193",
-   "_first_seen": "2026-12-17T13:30:14+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645231190": {
-   "title": "UK plans £150 BBC fee – even for households that don't watch",
-   "url": "https://www.theregister.com/offbeat/2026/12/17/uk-plans-150-bbc-fee-even-for-households-that-dont-watch/5317241",
-   "content_html": "The UK government plans to replace the TV license with a £150 annual media license from 2028, payable by all households whether or not they watch BBC. The Department for Digital, Culture, Media and Sport (DCMS) has published a white paper on its review of the BBC Royal Charter, the constitutional basis for the corporation's operations. The current Charter expires at the end of 2027, and its replacement will take effect at the start of 2028. According to the DCMS, the white paper sets out \"a bold, ambitious program of reforms to future-proof the BBC that will see it going further than ever before as an engine of the nations and regions.\" The reforms also aim to place the BBC on a sustainable financial footing and deliver a real difference to the role the broadcaster plays in the lives of Brits, it claims. Broadening the funding base would allow the standard annual charge to fall from £180 to £150, the government says. The new fee would then rise with inflation. The paper says: \"Currently 94 percent of UK adults regularly engage with BBC services, while only 80 percent of households shoulder the funding burden; this is not fair. The national media license will rebalance the scales, sharing the cost more equitably across households in recognition of how most of us actually use and benefit from what the BBC does.\" A proposed £100 basic tier would have its eligibility and scope determined through consultation. Options include an introductory offer for under-25s and provision for households unable to access the BBC's full services. The government also proposes BBC-funded hardship support. Existing concessions, including free licenses for eligible over-75s receiving Pension Credit, would remain. In return for this funding fix, the government promises it will strengthen the BBC's financial transparency and accountability, with greater openness around how public money is spent and a continued focus on delivering value for money. Earlier reports suggested the government might extend the TV license so that one would be required to access streamed content as well as broadcast programs. The proposal would also bring households that currently need no TV license into the payment system, including those watching only non-BBC on-demand services. For them, the advertised saving would instead be a new bill. The Institute of Economic Affairs said it amounts to a new tax burden on UK citizens. \"The government is presenting its BBC funding reforms as a saving for households, but for millions who have chosen not to pay for the BBC, this amounts to a new annual tax of up to £150,\" said chief economist Dr Valentin Boboc. \"The BBC should not be insulated from the competitive pressures that every other broadcaster faces. Its long-term future should depend on its ability to attract audiences and develop alternative sources of revenue, including subscriptions and advertising,\" he added. \"The government had an opportunity to modernize BBC funding. Instead, it has chosen to expand compulsory funding at the expense of consumer choice.\" The BBC nevertheless retains a substantial audience. Data from survey firm Barb Audiences indicates that BBC shows made up 7 of the 10 most-watched programs of 2026, and that the corporation has a larger viewership than all the subscription services combined. The proposed Charter would commit the BBC to shift commissioning out of London and into the regions, and expand its local news services. The local news expansion has raised concerns among commercial publishers about competition from the BBC. \"We welcome the decision to write support for independent local news into the BBC's Public Purposes, backed by a stronger duty to work with local publishers and a guarantee for the Local Democracy Reporting Service,\" said Theo Bamber, chief executive of the News Media Association. \"But partnership is no substitute for fair competition, and the new Public Purpose must not give the BBC carte blanche to crowd out commercial publishers. Universality must not mean expansion into markets that commercial publishers serve well, so the government is right that Ofcom should look harder at local news and at the BBC's cumulative impact.\" Lisa Nandy, Secretary of State for Digital, Culture, Media and Sport, focused on the positives in the proposed changes, including a lower standard fee for existing license payers. \"Our reforms will place the BBC on a sustainable financial footing for the first time in a generation and we will use this Charter to end the situation where the BBC's very existence is up for debate every decade, putting the BBC on a permanent footing for the first time in history,\" she wrote in the white paper foreword. \"But in exchange, we are seeking a new deal with the BBC. It will get a grip on high and inflated salaries, be truly accountable to the public it serves and deliver for all of our nations and regions.\" The proposed Charter would have no fixed expiry date, although Parliament could still alter or dissolve it through legislation. ®",
-   "date_published": "2026-12-17T13:04:03+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=261547&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645231190",
-   "_first_seen": "2026-12-17T13:30:14+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764523d572": {
-   "title": "Lizenz-Deal: Anker darf Qi-Ladegeräte wieder in Deutschland verkaufen",
-   "url": "https://www.heise.de/news/Lizenz-Deal-Anker-darf-Qi-Ladegeraete-wieder-in-Deutschland-verkaufen-11564534.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Lizenz-Deal-Anker-darf-Qi-Ladegeraete-wieder-in-Deutschland-verkaufen-11564534.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/5/4/7/shutterstock_2054059034-a6928d1f67fde7d1.jpeg\" alt=\"Eine kabellose Ladestation mit Kabel auf einem Tisch neben einer Notebook-Tastatur\"></a></p><p>Anker musste den Verkauf einiger Geräte für kabelloses Laden unter anderem in Deutschland wegen einer Patentklage einstellen. Nun sind die meisten zurück.</p>",
-   "date_published": "2026-12-17T12:59:00+00:00",
-   "authors": [
-    {
-     "name": "Andreas Floemer"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764523d572",
-   "_first_seen": "2026-12-17T13:30:14+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764523d570": {
-   "title": "BibTeX trifft Git: JabRef 6.0 räumt im Literaturverzeichnis auf",
-   "url": "https://www.heise.de/news/BibTeX-trifft-Git-JabRef-6-0-raeumt-im-Literaturverzeichnis-auf-11564484.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/BibTeX-trifft-Git-JabRef-6-0-raeumt-im-Literaturverzeichnis-auf-11564484.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/5/2/2/shutterstock_621157613-5ac32492bb90571a.jpeg\" alt=\"Ein Stapel verschiedener Bücher vor verschwommenem Hintergrund.\"></a></p><p>Die freie Literaturverwaltung JabRef 6.0 führt BibTeX-Änderungen per Git feldweise zusammen und tauscht in LibreOffice Zitate direkt mit Zotero aus.</p>",
-   "date_published": "2026-12-17T12:59:00+00:00",
-   "authors": [
-    {
-     "name": "Moritz Förster"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764523d570",
-   "_first_seen": "2026-12-17T13:30:14+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764523d56b": {
-   "title": "DSA-Rekordstrafe: TikTok muss Algorithmus und Design ändern",
-   "url": "https://www.heise.de/news/Suchtfaktor-Videofeed-EU-verhaengt-Milliardenstrafe-gegen-TikTok-11564348.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Suchtfaktor-Videofeed-EU-verhaengt-Milliardenstrafe-gegen-TikTok-11564348.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/4/5/4/P-066743_00-04_01-ORIGINAL-957716-00615e80b132b74a.jpeg\" alt=\"TikTok-CEO Shou Zi Chew und Kommissions-Vize Henna Virkkunen im Gespräch\"></a></p><p>Von TikTok geht für Teenies eine hohe Suchtgefahr aus, gegen die der Anbieter nicht genug unternimmt, meint die EU-Kommission – und verhängt eine Rekordstrafe.</p>",
-   "date_published": "2026-12-17T12:59:00+00:00",
-   "authors": [
-    {
-     "name": "Volker Briegleb"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764523d56b",
-   "_first_seen": "2026-12-17T13:30:14+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764523d569": {
-   "title": "ESA beschließt eigenes Transportsystem für Astronauten",
-   "url": "https://www.heise.de/news/Historischer-Tag-Europa-will-eigenstaendig-ins-All-fliegen-11564472.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Historischer-Tag-Europa-will-eigenstaendig-ins-All-fliegen-11564472.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/5/1/6/71493-ea382a6b3d0f298d.jpeg\" alt=\"Eine Rakete hebt ab und stößt Flammen und Rauch aus.\"></a></p><p>Um in der Raumfahrt wirklich unabhängig zu werden, will Europa alleine Astronauten ins All bringen. Erste Schritte sind gemacht, doch vieles ist noch ungewiss.</p>",
-   "date_published": "2026-12-17T12:59:00+00:00",
-   "authors": [
-    {
-     "name": "dpa"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764523d569",
-   "_first_seen": "2026-12-17T13:30:14+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76452c94ef": {
-   "title": "Ghostbroker: Android-Malware verschafft sich mit Linux-Exploits Root-Zugriff",
-   "url": "https://www.golem.de/news/ghostbroker-android-malware-verschafft-sich-mit-linux-exploits-root-zugriff-2612-216504.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216504-614657-614655_rc.jpg\" width=\"416\" height=\"234\" alt=\"216504-614657-614655_rc.jpg\">Eine neue Android-Malware nimmt mit 133 Exploit-Profilen Smartphones verschiedener Hersteller ins Visier. Eine iOS-Variante gibt es ebenfalls. (<a href=\"https://www.golem.de/specials/malware/\">Malware</a>, <a href=\"https://www.golem.de/specials/smartphone/\">Smartphone</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216504&amp;page=1&amp;ts=1797511681\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-17T12:53:34+00:00",
-   "authors": [
-    {
-     "name": "Marc Stöckel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76452c94ef",
-   "_first_seen": "2026-12-17T13:30:14+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76452e978a": {
-   "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
-   "url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/12/US-Justice-Department.jpeg\" alt=\"US-Justice-Department.jpeg\"></p><p>Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases.</p> \n<p>The post <a href=\"https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/\">US Justice Department Reportedly Hacked via NemesIIS Vulnerability</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-17T12:39:07+00:00",
-   "authors": [
-    {
-     "name": "Eduard Kovacs"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76452e978a",
-   "_first_seen": "2026-12-17T13:30:14+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76452ebfc4": {
-   "title": "heise+ | Vom Report zum Datenprodukt: Die Zahlen sind da, die Einordnung fehlt",
-   "url": "https://www.heise.de/hintergrund/Vom-Report-zum-Datenprodukt-Die-Zahlen-sind-da-die-Einordnung-fehlt-11560168.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Vom-Report-zum-Datenprodukt-Die-Zahlen-sind-da-die-Einordnung-fehlt-11560168.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/3/4/7/aufmacher-report-zum-datenprodukt-e2ebe6a8e15d2522.jpeg\" alt=\"\"></a></p><p>Daten allein lösen keine Entscheidungen. Erst wenn Reports als verantwortete Datenprodukte mit klarer Governance laufen, entsteht Mehrwert.</p>",
-   "date_published": "2026-12-17T12:37:58+00:00",
-   "authors": [
-    {
-     "name": "Benjamin  Hinz"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76452ebfc4",
-   "_first_seen": "2026-12-17T13:30:14+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76452f0e7e": {
-   "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/11/12/Windows-11-blue.jpg\" alt=\"Windows-11-blue.jpg\"></p>Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
-   "date_published": "2026-12-17T12:35:53+00:00",
-   "authors": [
-    {
-     "name": "Sergiu Gatlan"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76452f0e7e",
-   "_first_seen": "2026-12-17T13:30:14+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76452f6d9b": {
-   "title": "(g+) Container-Sicherheit im Praxistest: Wie Fortigate den Datenverkehr zwischen Containern absichert",
-   "url": "https://www.golem.de/news/container-sicherheit-im-praxistest-wie-fortigate-den-datenverkehr-zwischen-containern-absichert-2612-216452.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216452-614414-614412_rc.jpg\" width=\"416\" height=\"234\" alt=\"216452-614414-614412_rc.jpg\">Wir testen, wie Fortigate den Verkehr zwischen Containern auf Schadsoftware prüft und wo sich der Einsatz lohnt. Ein Ratgebertext von Konstantin Agouros (<a href=\"https://www.golem.de/specials/security/\">Security</a>, <a href=\"https://www.golem.de/specials/virtualisierung/\">Virtualisierung</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216452&amp;page=1&amp;ts=1797510605\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-17T12:33:19+00:00",
-   "authors": [
-    {
-     "name": "Konstantin Agouros"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76452f6d9b",
-   "_first_seen": "2026-12-17T13:30:14+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e76453fa706": {
    "title": "Italian luxury fashion houses investigating suspected ransomware attacks",
    "url": "https://therecord.media/italy-fashion-ransomware-cyberattacks",
@@ -452,32 +223,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76452624ba",
-   "_first_seen": "2026-12-17T14:24:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764526d9a1": {
-   "title": "Anzeige: Internetradio mit WLAN, DAB+, Bluetooth zum Tiefpreis bei Amazon",
-   "url": "https://www.golem.de/news/anzeige-internetradio-mit-wlan-dab-bluetooth-zum-tiefpreis-bei-amazon-2612-216508.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216508-614667-614665_rc.jpg\" width=\"416\" height=\"234\" alt=\"216508-614667-614665_rc.jpg\">Ein Internetradio mit WLAN, DAB+ und Bluetooth, das Spotify Connect unterstützt und per App gesteuert wird, ist bei Amazon reduziert. (<a href=\"https://www.golem.de/specials/internetradio/\">Internetradio</a>, <a href=\"https://www.golem.de/specials/wlan/\">WLAN</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216508&amp;page=1&amp;ts=1797514322\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-17T13:33:04+00:00",
-   "authors": [
-    {
-     "name": "Antje Lüth"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764526d9a1",
-   "_first_seen": "2026-12-17T14:24:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764526d99b": {
-   "title": "Adobe: Photoshop und Lightroom - generative KI lässt sich abschalten",
-   "url": "https://www.golem.de/news/adobe-photoshop-und-lightroom-generative-ki-laesst-sich-abschalten-2612-216497.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216497-614610-614608_rc.jpg\" width=\"416\" height=\"234\" alt=\"216497-614610-614608_rc.jpg\">Adobe hat einen zentralen Schalter eingeführt, der alle generativen KI-Werkzeuge in Photoshop und Lightroom deaktiviert. (<a href=\"https://www.golem.de/specials/photoshop/\">Photoshop</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216497&amp;page=1&amp;ts=1797513842\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-17T13:33:04+00:00",
-   "authors": [
-    {
-     "name": "Michael Linden"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764526d99b",
    "_first_seen": "2026-12-17T14:24:31+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e7645309cf2": {
@@ -9130,6 +8875,255 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bbedb308",
    "_first_seen": "2026-12-22T12:28:00+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbf82166": {
+   "title": "Großbritannien: Mehr Cyberangriffe denn je, aber weniger Ransomware",
+   "url": "https://www.golem.de/news/grossbritannien-mehr-cyberangriffe-denn-je-aber-weniger-ransomware-2612-216656.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216656-615416-615414_rc.jpg\" width=\"416\" height=\"234\" alt=\"216656-615416-615414_rc.jpg\">1.371 Angriffe auf persönliche Daten wurden in Großbritannien binnen drei Monaten gemeldet. Auch deutsche Behörden verzeichnen Höchstwerte. (<a href=\"https://www.golem.de/specials/datenleck/\">Datenleck</a>, <a href=\"https://www.golem.de/specials/datenschutz/\">Datenschutz</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216656&amp;page=1&amp;ts=1797945782\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-22T13:32:41+00:00",
+   "authors": [
+    {
+     "name": "Nils Matthiesen"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbf82166",
+   "_first_seen": "2026-12-22T13:33:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbf9bc85": {
+   "title": "AI Auditors Are Training Up to Find Proof of Governance In Action",
+   "url": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
+   "content_html": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace; it's being followed and enforced.",
+   "date_published": "2026-12-22T13:20:54+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt0708e08cf8273efe/6a6b94fd5c63704e75106890/trust-puzzle-yusnizam-getty-1409309926.jpg?width=1600&amp;quality=80&amp;disable=upscale"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Arielle Waldman"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbf9bc85",
+   "_first_seen": "2026-12-22T13:33:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbfa173a": {
+   "title": "Max-Planck-Forscher stellen Hydrid-Supraleiter reproduzierbar her",
+   "url": "https://www.heise.de/news/Max-Planck-Forscher-stellen-Hydrid-Supraleiter-reproduzierbar-her-11569458.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Max-Planck-Forscher-stellen-Hydrid-Supraleiter-reproduzierbar-her-11569458.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/0/3/3/shutterstock_2365261565-154d7a713cdb9e09.jpeg\" alt=\"Schwebender Magnet als Demonstration des Phänomens Supraleitung\"></a></p><p>Max-Planck-Forscher stellen reproduzierbar ein Hydrid her, das knapp unter 0 Grad Celsius supraleitend wird – allerdings nur unter enormem Druck.</p>",
+   "date_published": "2026-12-22T13:18:07+00:00",
+   "authors": [
+    {
+     "name": "Werner Pluta"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbfa173a",
+   "_first_seen": "2026-12-22T13:33:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbfa1734": {
+   "title": "OOP-Konferenz 2027: Jenseits des Hypes – worauf es wirklich ankommt!",
+   "url": "https://www.heise.de/news/OOP-Konferenz-2027-Jenseits-des-Hypes-worauf-es-wirklich-ankommt-11569048.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/OOP-Konferenz-2027-Jenseits-des-Hypes-worauf-es-wirklich-ankommt-11569048.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/8/2/3/science-congress-center-muenchen-0565ae2bd590c322.jpeg\" alt=\"SCCM\"></a></p><p>Die Konferenz OOP 2027 beschäftigt sich mit moderner Softwarearchitektur und zeigt auf, wo KI tatsächlich Mehrwert bietet.</p>",
+   "date_published": "2026-12-22T13:18:07+00:00",
+   "authors": [
+    {
+     "name": "Jutta Eckstein"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbfa1734",
+   "_first_seen": "2026-12-22T13:33:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbfadaed": {
+   "title": "Sternenexplosion: Nova in der Milchstraße nach 9 Jahren erneut beobachtet",
+   "url": "https://www.golem.de/news/sternenexplosion-nova-in-der-milchstrasse-nach-9-jahren-erneut-beobachtet-2612-216648.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216648-615412-615407_rc.jpg\" width=\"416\" height=\"234\" alt=\"216648-615412-615407_rc.jpg\">Zum wiederholten Male ist ein Stern eruptiert. Anders als bei einer Supernova wird der Stern dabei nicht zerstört. (<a href=\"https://www.golem.de/specials/astronomie/\">Astronomie</a>, <a href=\"https://www.golem.de/specials/kernfusion/\">Kernfusion</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216648&amp;page=1&amp;ts=1797944822\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-22T13:12:17+00:00",
+   "authors": [
+    {
+     "name": "Mario Petzold"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbfadaed",
+   "_first_seen": "2026-12-22T13:33:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbfb749d": {
+   "title": "heise-Angebot: iX-Workshop: Lokales Active Directory gegen Angriffe absichern",
+   "url": "https://www.heise.de/news/iX-Workshop-Lokales-Active-Directory-gegen-Angriffe-absichern-11550287.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/iX-Workshop-Lokales-Active-Directory-gegen-Angriffe-absichern-11550287.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/3/2/6/Angriffsziel-lokales-Active-Directory-Ticker-Header-16-9-84fdc358b588a56f.jpeg\" alt=\"iX-Workshop: Angriffe erkennen und lokales Active Directory absichern\"></a></p><p>Lernen Sie, wie Angreifer Active Directory kompromittieren und wie Sie Ihre AD-Umgebung effektiv vor Ransomware und anderen Cyberangriffen schützen.</p>",
+   "date_published": "2026-12-22T13:07:40+00:00",
+   "authors": [
+    {
+     "name": "Ilona Krause"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbfb749d",
+   "_first_seen": "2026-12-22T13:33:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbe593c3": {
+   "title": "Debatte: Sollten Sicherheitsupdates für alle zur Pflicht werden?",
+   "url": "https://www.golem.de/news/debatte-sollten-sicherheitsupdates-fuer-alle-zur-pflicht-werden-2612-216655.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216655-615403-615401_rc.jpg\" width=\"416\" height=\"234\" alt=\"216655-615403-615401_rc.jpg\">Veraltete Software kann nicht nur die eigenen Geräte gefährden. Trotzdem gibt es für Privatpersonen aktuell keine Pflicht, Sicherheitsupdates zu installieren. Ist es Zeit, das zu ändern? Eine Analyse von Michael Linden (<a href=\"https://www.golem.de/specials/updates-und-patches/\">Updates &amp; Patches</a>, <a href=\"https://www.golem.de/specials/verbraucherschutz/\">Verbraucherschutz</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216655&amp;page=1&amp;ts=1797943802\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-22T12:51:38+00:00",
+   "authors": [
+    {
+     "name": "Michael Linden"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbe593c3",
+   "_first_seen": "2026-12-22T13:33:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbe593c0": {
+   "title": "Anzeige: 4K-Monitor von LG mit 27 Zoll und USB-Hub günstig wie nie bei Amazon",
+   "url": "https://www.golem.de/news/anzeige-4k-monitor-von-lg-mit-27-zoll-und-usb-hub-guenstig-wie-nie-bei-amazon-2612-216657.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216657-615420-615418_rc.jpg\" width=\"416\" height=\"234\" alt=\"216657-615420-615418_rc.jpg\">Der LG 27UP85ZK-W ist der ideale Monitor für das Homeoffice. Kurz vor Weihnachten verkauft Amazon ihn zum neuen Tiefstpreis. (<a href=\"https://www.golem.de/specials/tv-und-monitore/\">TV &amp; Monitore</a>, <a href=\"https://www.golem.de/specials/display/\">Display</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216657&amp;page=1&amp;ts=1797943501\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-22T12:51:38+00:00",
+   "authors": [
+    {
+     "name": "Erik Körner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbe593c0",
+   "_first_seen": "2026-12-22T13:33:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbe5fe24": {
+   "title": "Apple plant wohl neue KI-Funktionen bei Music und App Store – samt Datensammlung",
+   "url": "https://www.heise.de/news/Apple-plant-wohl-neue-KI-Funktionen-bei-Music-und-App-Store-samt-Datensammlung-11568762.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Apple-plant-wohl-neue-KI-Funktionen-bei-Music-und-App-Store-samt-Datensammlung-11568762.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/6/8/0/aufmacher-1797876606914-2421a8df9d899e61.png\" alt=\"Das (neue) Logo von Apple Music\"></a></p><p>Apple will offenbar künftig Chatbot-artige Suchen in zwei wichtigen Apps ermöglichen. Wie verträgt sich das mit dem Thema Datenschutz?</p>",
+   "date_published": "2026-12-22T12:48:22+00:00",
+   "authors": [
+    {
+     "name": "Ben Schwan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbe5fe24",
+   "_first_seen": "2026-12-22T13:33:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbe6e986": {
+   "title": "(g+) Open Source im Mobilfunk: Das eigene 5G-Netz auf einem Linux-Rechner",
+   "url": "https://www.golem.de/news/open-source-im-mobilfunk-das-eigene-5g-netz-auf-einem-linux-rechner-2612-216605.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216605-615175-615173_rc.jpg\" width=\"416\" height=\"234\" alt=\"216605-615175-615173_rc.jpg\">Ocudu und GNU Radio arbeiten enger zusammen. Wie weit kommt man beim Mobilfunk heute mit Open Source? Ein Ratgebertext von Antonino Zambito (<a href=\"https://www.golem.de/specials/mobilfunk/\">Mobilfunk</a>, <a href=\"https://www.golem.de/specials/linux/\">Linux</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216605&amp;page=1&amp;ts=1797942602\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-22T12:41:11+00:00",
+   "authors": [
+    {
+     "name": "Antonino Zambito"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbe6e986",
+   "_first_seen": "2026-12-22T13:33:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbe71906": {
+   "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
+   "url": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/12/Nestle.jpeg\" alt=\"Nestle.jpeg\"></p><p>A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names.</p> \n<p>The post <a href=\"https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/\">1 Million Email Addresses Exposed in Nestle Data Breach</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-22T12:39:43+00:00",
+   "authors": [
+    {
+     "name": "Ionut Arghire"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbe71906",
+   "_first_seen": "2026-12-22T13:33:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbe75c11": {
+   "title": "heise+ | High-End-Duell: Vivo X500 Pro Max und Xiaomi 18 Pro Max im Vergleichstest",
+   "url": "https://www.heise.de/tests/High-End-Duell-Vivo-X500-Pro-Max-und-Xiaomi-18-Pro-Max-im-Vergleichstest-11534023.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/tests/High-End-Duell-Vivo-X500-Pro-Max-und-Xiaomi-18-Pro-Max-im-Vergleichstest-11534023.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/6/1/0/0/VergleichXiaomiVsVivo-ONLINE-wod-936f63e8f82160ab.jpeg\" alt=\"Zwei Smartphones liegen auf einer Holzoberfläche nebeneinander\"></a></p><p>Die zwei Luxus-Smartphones aus China kommen mit feinster Technik, die teils aus Deutschland stammt – nämlich von Leica und Zeiss.</p>",
+   "date_published": "2026-12-22T12:37:43+00:00",
+   "authors": [
+    {
+     "name": "Steffen Herget"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbe75c11",
+   "_first_seen": "2026-12-22T13:33:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbe7c519": {
+   "title": "UK tax collector gambled on delaying 6-year-old patch – and lost 8.5M customer records",
+   "url": "https://www.theregister.com/public-sector/2026/12/22/uk-tax-collector-gambled-on-delaying-6-year-old-patch-and-lost-85m-customer-records/5317960",
+   "content_html": "Britain's tax collector knowingly left a nearly six-year-old security vulnerability unpatched because it was planning to move out of a legacy datacenter – a move that didn't happen quickly enough to stop hackers making off with millions of people's personal data. The Information Commission (ICO) has reprimanded HM Revenue and Customs (HMRC) over the 2023 intrusion, which saw an attacker steal customer contact data relating to 8,500,001 people. The vulnerability in question, CVE-2017-10271, affects Oracle's WebLogic Server and carries a CVSS severity score of 7.5. A patch had been available since October 19, 2017, though it wasn't until a third party alerted HMRC to the presence of the flaw in March 2023 that the tax collector became aware of it. Even then, HMRC decided not to patch it, telling the ICO that \"the risk was first assessed in March 2023 and deemed acceptable given the proximity of imminent migration.\" By \"imminent,\" HMRC meant December 2023, when it expected to have completed its exit from the datacenter housing the vulnerable server. The tax collector said patching its aging infrastructure \"required a high degree of planning\" and risked disrupting critical customer-facing applications. As is often the case with government IT projects, things didn't quite go to plan. HMRC told the regulator the migration was taking longer than expected \"due to the complexity of the environment.\" The attacker broke in on September 1, 2023, more than five months after the tax collector learned of the vulnerability. That's quite some leeway given HMRC's own patch management policy, dated January 2023, stipulated that high-risk vulnerabilities be fixed within 30 days of a patch becoming available. The government's Cyber Essentials scheme allows just 14 days. Once inside HMRC's systems, the attacker found another opportunity to take advantage of the department's patching shortcomings. An attempt to move laterally through its network involved exploiting CVE-2020-2555, another Oracle vulnerability, this time with a critical severity score of 9.8 and a fix that had been available since January 2020. While those efforts were unsuccessful, HMRC admitted it hadn't spotted that vulnerability either. The department confirmed it had neither scanned the affected systems for vulnerabilities nor subjected them to penetration testing ahead of the intrusion. HMRC was none the wiser as the attacker siphoned off personal data on multiple occasions in October 2023. The tax collector only began investigating after the National Cyber Security Centre (NCSC) alerted it to a possible intrusion on January 19 the following year, nearly three months after the attacker's last recorded activity. HMRC finally patched the two vulnerabilities on February 9, 2024, though it took until December 13 to finish the job. The stolen data, taken from HMRC's call center records, included names, addresses, and the dates and times customers had contacted the tax collector. In one individual's case, the attacker also made off with their date of birth, sex, telephone numbers, and National Insurance number. None of the 8.5 million-plus people affected were individually notified of the breach. HMRC argued that given the age of the data and the nature of the attack, there was little to be gained from contacting customers. The ICO agreed that the incident did not warrant notification under the UK GDPR. The regulator found that HMRC had been in breach of data protection law for more than six years, dating back to the introduction of the GDPR in May 2018. It opted against imposing a fine, however, citing the low sensitivity of most of the stolen data, the lack of evidence of harm, and HMRC's ongoing struggles with technical debt. In its response to the reprimand, HMRC said no personal or business tax accounts were accessed, and it had found no evidence of fraud or financial losses linked to the intrusion. As for HMRC's efforts to rid itself of its legacy infrastructure, those are still ongoing. The department says it \"currently anticipate[s] closing all remaining legacy data centres by the end of 2028.\" Here's hoping that deadline sticks. . ®",
+   "date_published": "2026-12-22T12:34:49+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=4094072&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbe7c519",
+   "_first_seen": "2026-12-22T13:33:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbe7c513": {
+   "title": "Apple wraps up another iPhone zero-day just in time for Christmas",
+   "url": "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126",
+   "content_html": "Apple has squeezed in another round of security updates before Christmas, plugging an iPhone zero-day that may have been used in highly targeted attacks. Cupertino on Monday released iOS and iPadOS 27.3.1 to address three security vulnerabilities, including an arbitrary code execution bug in the operating systems' MobileBackup component. The bug, assigned CVE-2026-145459, has to do with how Apple's software handles SQLite databases as part of the backup process. An attacker could take advantage of this behavior using a specially crafted database. Apple's fix places tighter restrictions on where in the filesystem those databases can be processed. The iPhone maker warned that the vulnerability may have been exploited in an \"extremely sophisticated attack against specific targeted individuals\" running versions of iOS prior to 27.3. Apple credited Maddie Stone of OpenAI and Bill Marczak of the University of Toronto's Citizen Lab with discovering the flaw. The latter organization has been instrumental in uncovering the use of commercial spyware against journalists, human rights defenders, and other members of civil society, though Apple hasn't said whether spyware was involved in this instance. The company also hasn't disclosed who was targeted, who was behind the attacks, or how long the vulnerability may have been exploited. Among the other bugs squashed in Monday's update is CVE-2026-145443, a WebKit vulnerability that undermines Apple's Private Relay privacy feature by letting websites determine a user's IP address even when the service is enabled. The flaw, identified by security researchers Talal Haj Bakry and Tommy Mysk, had previously been patched in August, only to rear its head again with last week's release of iOS 27.3. Apple also fixed a certificate validation vulnerability in BoringSSL, tracked as CVE-2026-114015, that could allow an attacker with a privileged position on the network to intercept traffic. Researchers associated with both OpenAI and Anthropic were among those credited with reporting the issue. Conspicuously absent from Apple's latest security advisory is any mention of hotd0g, the iOS sandbox escape that a frustrated security researcher made public earlier this month after claiming Cupertino had spent nearly five months sitting on their vulnerability report. The researcher, who goes by lostfnm, forfeited their eligibility for an Apple bug bounty by publishing details of the exploit, which could allow malicious apps to access and modify files belonging to other applications. The bug hunter claimed to have notified Apple on July 24 and said that an estimated fix scheduled for the fall had subsequently disappeared. Monday's advisory offers no indication that the vulnerability has since been addressed, but iPhone owners have at least three more reasons to spend a few minutes installing software updates over the holidays. ®",
+   "date_published": "2026-12-22T12:34:49+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5318137&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbe7c513",
+   "_first_seen": "2026-12-22T13:33:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbe7c50f": {
+   "title": "SpaceX launches Starship and catches a Super Heavy Booster",
+   "url": "https://www.theregister.com/science/2026/12/22/spacex-launches-starship-and-catches-a-super-heavy-booster/5318101",
+   "content_html": "SpaceX has caught its first V3 Super Heavy Booster, and it might repeat the crowd-pleasing catch of a Starship later today. The launch from Starbase Pad 2 occurred at 2114 UTC on Monday, December 21, a day late because a propellant leak from ground support equipment forced a scrub minutes before launch. One goal of the previous mission, Flight 15, was to catch the Super Heavy Booster, but according to SpaceX, low fuel mass meant the booster was dumped in the Gulf after a brief hover. The second stage, Starship, was, however, caught successfully by the launch tower. Elon Musk's rocketeers had no such problems this time. All 33 Raptor engines worked as expected during the ascent, although one failed to relight during the booster's return to the launch tower. The failure did not present an issue, and the booster was captured by the launch tower's \"chopsticks\" – a first since Flight Test 8. Unlike Flight Test 8, where the second stage Starship failed, the Starship of Flight Test 16 then headed to orbit to deploy 24 Starlink V3 satellites. According to SpaceX, each satellite will add 1 terabit of capacity to the constellation. As with Flight Test 15, some satellites will be equipped with cameras to let the vehicle's operators check Starship's heat shield ahead of reentry. SpaceX modified three satellites, and the data, according to SpaceX, \"is one of several data sources to help inform Starship's readiness to return to the launch site.\" Starship made a successful reentry on Flight Test 15 and was captured by the launch tower. SpaceX has tweaked the heat shield for Flight Test 16 and expanded the coverage area with a curved tile design. Work still remains before the heat shield can be declared fully reusable. However, reusability is the name of the game, particularly if SpaceX is to achieve the hundreds or thousands of Starship launches promised by its boss. Starship is currently orbiting the Earth. SpaceX already demonstrated that a successful reentry and catch of the vehicle were possible on the previous flight; a repeat on Flight Test 16 and subsequent missions runs a happy risk of making such a technological feat start to become commonplace. ®",
+   "date_published": "2026-12-22T12:34:49+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5318105&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbe7c50f",
+   "_first_seen": "2026-12-22T13:33:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbe00950": {
+   "title": "AI agents used in hacking campaign targeting US, European defense industries",
+   "url": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies",
+   "content_html": "In a report published Monday, cybersecurity firm Hunt.io said it had discovered evidence of an operation in which AI agents were used to identify potential victims, exploit security vulnerabilities, assess the success of attacks and determine their next steps, often without human intervention.",
+   "date_published": "2026-12-22T12:32:41+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/missile_airplane_military_5aa889b7df.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbe00950",
+   "_first_seen": "2026-12-22T13:33:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbe07640": {
+   "title": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
+   "url": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2024/05/healthcare-medical-data-breach-.jpeg\" alt=\"healthcare-medical-data-breach-.jpeg\"></p><p>AdvancedMD took its cloud platform offline after detecting unauthorized activity, leaving medical practices without key tools.</p> \n<p>The post <a href=\"https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/\">Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-22T12:29:32+00:00",
+   "authors": [
+    {
+     "name": "Eduard Kovacs"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbe07640",
+   "_first_seen": "2026-12-22T13:33:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbe07db7": {
+   "title": "Archetyp dark web marketplace admin gets nine years in prison",
+   "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/11/30/Prison-man.jpg\" alt=\"Prison-man.jpg\"></p>The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
+   "date_published": "2026-12-22T12:29:19+00:00",
+   "authors": [
+    {
+     "name": "Sergiu Gatlan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbe07db7",
+   "_first_seen": "2026-12-22T13:33:34+00:00"
   }
  }
 }
