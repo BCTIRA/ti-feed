@@ -1,27 +1,12 @@
 {
- "updated": "2026-12-22T04:41:11+00:00",
+ "updated": "2026-12-22T05:33:05+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-21T12:35:56+00:00",
-  "newest": "2026-12-22T04:18:24+00:00",
-  "new_items": 1
+  "oldest": "2026-12-21T12:52:20+00:00",
+  "newest": "2026-12-22T05:30:34+00:00",
+  "new_items": 3
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7646e09a2f": {
-   "title": "Alexa Tablet 12 Pro: So gut – und so schlecht – ist Amazons iPad-Konkurrent",
-   "url": "https://www.spiegel.de/netzwelt/gadgets/alexa-tablet-12-pro-so-gut-und-so-schlecht-ist-amazons-ipad-konkurrent-a-7788c5a8-e4cc-4bdc-ae7f-064fbb545055#ref=rss",
-   "content_html": "Amazon greift Apples iPad Pro an. Das Alexa Tablet 12 Pro ist in vieler Hinsicht ein direkter Gegenentwurf, aber viel günstiger. In der Testversion, die unserem Autor vorliegt, sogar mit mattiertem Display.",
-   "date_published": "2026-12-17T04:53:43+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://cdn.prod.www.spiegel.de/images/660133d9-f5d8-4d9a-9e1b-73ad086fa045_w520_r2.08_fpx60.74_fpy48.98.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646e09a2f",
-   "_first_seen": "2026-12-17T05:20:57+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7646f90ee0": {
    "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
@@ -99,32 +84,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7646e476bd",
-   "_first_seen": "2026-12-17T06:08:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646e579f9": {
-   "title": "Donnerstag: Milliardenstrafe für Google, Straffreiheit für Sicherheitsforscher",
-   "url": "https://www.heise.de/news/Donnerstag-Milliardenstrafe-fuer-Google-Straffreiheit-fuer-Sicherheitsforscher-11563816.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Donnerstag-Milliardenstrafe-fuer-Google-Straffreiheit-fuer-Sicherheitsforscher-11563816.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/1/8/7/thursday-3620f78a0a394c26.jpeg\" alt=\"Kleinkind mit Laptop blickt in Kamera\"></a></p><p>Teurer KI-Zwang für Kinder + Forderung nach Computerstrafrechtsreform + Millionen-Diebstahl von Nvidia-Chips + EA und Scopely als Teil von Savvy + #heiseshow</p>",
-   "date_published": "2026-12-17T05:26:16+00:00",
-   "authors": [
-    {
-     "name": "Frank Schräer"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646e579f9",
-   "_first_seen": "2026-12-17T06:08:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646e579f7": {
-   "title": "#heiseshow: Digitaler Führerschein, Bücherzerstörung und KI, Jahresrückblick",
-   "url": "https://www.heise.de/news/heiseshow-Digitaler-Fuehrerschein-Buecherzerstoerung-und-KI-Jahresrueckblick-11563633.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/heiseshow-Digitaler-Fuehrerschein-Buecherzerstoerung-und-KI-Jahresrueckblick-11563633.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/0/9/7/hs_thumb_26kw51-0006719baa699cb2.jpeg\" alt=\"Drei Männer stehen vor Textgrafiken und einer Darstellung eines digitalen Führerscheins.\"></a></p><p>In der #heiseshow: Was taugt der digitale Führerschein, warum zerstört Meta Bücher für KI und was waren unsere persönlichen Highlights 2026?</p>",
-   "date_published": "2026-12-17T05:26:16+00:00",
-   "authors": [
-    {
-     "name": "Malte Kirchner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646e579f7",
    "_first_seen": "2026-12-17T06:08:23+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e7646fc9f5b": {
@@ -9476,6 +9435,45 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bbb966d5",
    "_first_seen": "2026-12-22T04:41:11+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbb33b88": {
+   "title": "Dienstag: OpenAI beschränkt Zugang zu Spitzen-KI, AT&T zahlt viele Millionen",
+   "url": "https://www.heise.de/news/Dienstag-OpenAI-beschraenkt-Zugang-zu-Spitzen-KI-AT-T-zahlt-viele-Millionen-11568874.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Dienstag-OpenAI-beschraenkt-Zugang-zu-Spitzen-KI-AT-T-zahlt-viele-Millionen-11568874.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/7/3/6/Wochentage-source-sans-b8e8b01d14402b2a.png\" alt=\"OpenAI-Logo an Glasfassade eines Bürogebäudes vor blauem Himmel mit Wolken., dazu Text: DIENSTAG OpenAI, AT&amp;T-Sicherheitspannen, Bargeldvorrat, Überwachung &amp; EUDI-Wallet d-you\"></a></p><p>Zugang zu KI-Modellen + Millionen für Sicherheit + Bargeldvorrat wegen Cyberattacken + Überwachungsklausel verlängert + Zweifel an kryptografischen Verfahren</p>",
+   "date_published": "2026-12-22T05:30:34+00:00",
+   "authors": [
+    {
+     "name": "Andreas Knobloch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbb33b88",
+   "_first_seen": "2026-12-22T05:33:05+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbbd2978": {
+   "title": "Heimkino-Jahresrückblick: Unsere liebsten Filme 2026",
+   "url": "https://www.heise.de/meinung/Heimkino-Jahresrueckblick-Unsere-liebsten-Filme-2026-11567370.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/meinung/Heimkino-Jahresrueckblick-Unsere-liebsten-Filme-2026-11567370.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/9/6/9/Beste_Filme_2026-e4cd82feca34ac96.jpeg\" alt=\"Beste Heimkinofilme 2026\"></a></p><p>Wenn einzelne Blockbuster alle Aufmerksamkeit auf sich ziehen, gehen sehenswerte Filme unter. Unsere Favoriten zeigen, was 2026 abseits davon zu entdecken war.</p>",
+   "date_published": "2026-12-22T05:09:59+00:00",
+   "authors": [
+    {
+     "name": "Hartmut Gieselmann"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbbd2978",
+   "_first_seen": "2026-12-22T05:33:05+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbbe25d6": {
+   "title": "Shinyhunters soll Mord an Sicherheitsforscher beauftragt haben",
+   "url": "https://www.heise.de/news/Shinyhunters-soll-Mord-an-Sicherheitsforscher-beauftragt-haben-11568896.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Shinyhunters-soll-Mord-an-Sicherheitsforscher-beauftragt-haben-11568896.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/7/4/7/shutterstock_2000088929-813a98173774339e.jpeg\" alt=\"Zeichen auf Würfeln buchstabieren CYBER-CRIME. Ein Finger bewegt gerdae die letzten beiden Würfel, um den Text zu CYBER-SECURITY zu ändern.\"></a></p><p>Ein niederländischer IT-Verbrecher soll aus dem Gefängnis heraus zwei Morde in Auftrag gegeben haben. Ein Ziel war ein ehemaliger Googler.</p>",
+   "date_published": "2026-12-22T04:58:48+00:00",
+   "authors": [
+    {
+     "name": "Daniel AJ Sokolov"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbbe25d6",
+   "_first_seen": "2026-12-22T05:33:05+00:00"
   }
  }
 }
