@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-22T20:31:34+00:00",
+ "updated": "2026-12-22T21:25:16+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-22T12:18:59+00:00",
-  "newest": "2026-12-22T20:28:59+00:00",
-  "new_items": 5
+  "oldest": "2026-12-22T12:29:19+00:00",
+  "newest": "2026-12-22T20:33:09+00:00",
+  "new_items": 1
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764565b87e": {
@@ -65,72 +65,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764565b84e",
-   "_first_seen": "2026-12-17T21:27:36+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645665369": {
-   "title": "To adapt an AI model to a small device, keep its training notes concise",
-   "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
-   "content_html": "<p dir=\"ltr\">Imagine trying to run artificial intelligence models directly on a device with very limited computing power, like a smartphone or health wearable. It needs to respond in real-time, so instead of training it in the cloud, you have to do that on-device, where it takes up many gigabytes (GBs). The likely result is an out-of-memory error.</p><p dir=\"ltr\">To make training more efficient, engineers have often used a technique called “parameter-efficient fine-tuning” (PEFT). It tweaks only a fraction of a model’s parameters — the values that capture patterns learned when taking in data — under the assumption that fewer updates mean less memory usage. But that’s not exactly the case, according to new research from a team at MIT’s Computer Science and Artificial Intelligence Laboratory (CSAIL) and Harvard University.</p><p dir=\"ltr\">The issue, the argue, is that the models write out all their mental notes during training. As a large language model (LLM) is learning from different data, it uses something called “intermediate activation storage” to essentially describe its extensive calculations in a hidden place. During these moments, memory usage peaks sharply, so CSAIL engineers developed the “Low-memory Activation Rank Subspace” (LARS) method, which pools those details into something more concise, instead of stashing every calculation. The approach uses only 77 percent of an LLMs’ memory footprint on GPUs, and about 53 percent on CPUs, compared to top PEFT techniques.</p><p dir=\"ltr\">“Imagine you’re attending a lecture,” says Irene Tenison, MIT electrical engineering and computer science (EECS) PhD student and CSAIL researcher. “And instead of summarizing what you’ve learned by transcribing it all, you recap it in a couple of sentences. That’s basically what LARS is doing to help us run AI on tiny devices. After all, models are fine-tuning their parameters more efficiently, but the hardware they rely on has memory limits, which we don’t upgrade as often.”</p><p dir=\"ltr\">Tenison adds that LARS could be helpful when you want an on-device LLM to analyze long contexts. For example, if you’re wearing a fitness watch, you may want it to analyze your heart rate over the span of a few minutes. On a tiny device, this is challenging because of memory limits, but CSAIL’s approach could make that kind of intelligence possible directly on your hardware.</p><p dir=\"ltr\">LARS might also be useful in tracking different units in a factory in real-time, one day. That way, AI models can oversee workflows without relying on the cloud to process all their data. Likewise, this more-efficient training approach could potentially help a robot process its surroundings locally.</p><p dir=\"ltr\"><strong>Memory (and energy) saved</strong></p><p dir=\"ltr\">To better understand how much memory LARS saves, Tenison and her colleagues tried their method on Raspberry Pi 5, a small edge computing device with an 8 GB limit. They used LARS and top PEFT approach, “<a href=\"https://arxiv.org/abs/2106.09685\">LoRA</a>,” to adjust an LLM’s parameters (also called fine-tuning), where their approach saved 9 percent more memory at a 128,000 context length. Notably, savings increased with context length.</p><p dir=\"ltr\">When the team asked LLMs to answer more-detailed questions on chips with more memory available, the researchers noticed a subtle trade-off. LARS saved significantly more GBs than all baselines, but was slightly less accurate than LoRA. Fittingly, MIT CSAIL’s approach saved the most GBs and performed the most competitively on long-context prompts, where it had to summarize detailed information. Across all questions, LARS saved about 10 GB more than its leading baseline on high-performance NVIDIA GPUs, and on less-powerful AMD CPUs, it saved twice as much memory.</p><p dir=\"ltr\">But LARS’ memory efficiency also has a downstream effect on energy consumption, as Tenison and her coauthors later found out. They tasked an LLM with short, intermediate, and long prompts on a CPU and observed that their method used roughly 88 percent the amount of power and energy of comparable baselines. “The data we’ve collected so far shows LARS may be a more sustainable LLM fine-tuning approach,” says Tenison.  </p><p dir=\"ltr\"><strong>Shrinking the memory footprint even further</strong></p><p dir=\"ltr\">To maximize memory savings, MIT CSAIL’s method can be combined with approaches that address other parts of the training process, or the ways it completes prompts.</p><p dir=\"ltr\">For instance, tools that optimize attention mechanisms — basically, which parts of a prompt a model focuses on, or how the prompts are processed within the kernels — or freeze certain layers processing the data, or partly or fully quantize a model, are compatible with LARS. This is because other tools don’t address models’ intermediate, hidden calculations.</p><p dir=\"ltr\">“These approaches are actually complementary,” says Tenison. “We think that if you use them in tandem, you’ll save even more energy.”</p><p dir=\"ltr\">The project was introduced in a <a href=\"https://arxiv.org/abs/2604.22783\">paper</a> that was presented at the Asia-Pacific Chapter of the Association for Computational Linguistics in November. Tenison authored it with several MIT CSAIL colleagues: Stella Ahn ’25, SM ’26; visiting researcher and Harvard student Miriam Kim; Broad Institute of MIT and Harvard researcher Ebtisam Alshehri; and senior author Lalana Kagal, who is a principal research scientist at CSAIL.</p>",
-   "date_published": "2026-12-17T21:21:44+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-csail-LARS2.jpg?itok=LHTQrmIf"
-    }
-   ],
-   "authors": [
-    {
-     "name": "Alex Shipps | MIT CSAIL"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645665369",
-   "_first_seen": "2026-12-17T21:27:36+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645671a1a": {
-   "title": "Google zeigt anonymen Nutzern nur noch 30 Treffer",
-   "url": "https://www.heise.de/news/Google-zeigt-anonymen-Nutzern-nur-noch-30-Treffer-11565280.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Google-zeigt-anonymen-Nutzern-nur-noch-30-Treffer-11565280.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/9/2/6/Google_Anmelden-03d9367e6f1ae097.png\" alt=\"Screenshot mit Text: &quot;Zum Fortfahren anmelden - Melde dich an, um zu bestätigen, dass du ein Mensch bist, und um weitere Ergebnisse zu sehen.&quot; Darunter eine Schaltfläche &quot;Anmelden&quot;\"></a></p><p>Google schränkt die Ausgabe von Suchergebnissen auf Computern ein. Ohne Login ist nach 30 Treffern Schluss.</p>",
-   "date_published": "2026-12-17T21:14:38+00:00",
-   "authors": [
-    {
-     "name": "Daniel AJ Sokolov"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645671a1a",
-   "_first_seen": "2026-12-17T21:27:36+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645616019": {
-   "title": "Nach Ionos-Angriff: Betroffene Ärzte fürchten Identitätsmissbrauch",
-   "url": "https://www.heise.de/news/Nach-Ionos-Angriff-Betroffene-Aerzte-fuerchten-Identitaetsmissbrauch-11559846.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Nach-Ionos-Angriff-Betroffene-Aerzte-fuerchten-Identitaetsmissbrauch-11559846.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/1/8/2/Bildschirmfoto_2026-12-17_um_21.24.23_ausschnitt-e534e43817de4f8f.png\" alt=\"eLogbuch zur ärztlichen Weiterbildung der Bundesärztekammer\"></a></p><p>Nach dem Cyberangriff auf Ionos könnten Daten aus dem eLogbuch der Bundesärztekammer betroffen sein. Ärztinnen und Ärzte fürchten Identitätsmissbrauch.</p>",
-   "date_published": "2026-12-17T20:54:11+00:00",
-   "authors": [
-    {
-     "name": "Marie-Claire Koch"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645616019",
-   "_first_seen": "2026-12-17T21:27:36+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645616b95": {
-   "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-   "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-   "content_html": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. \n \nOne privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. \n \nThe project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart",
-   "date_published": "2026-12-17T20:53:44+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi25QxuaHQLVzWkPDwq2QjzHclp3M81zXrTNo72C3OTjoXe5CcTK9O5T8SboVKnrdkhLfhO-lIKaHAi-NIwAR0BmfEHP73ABs5n9HD94_3IkTrZav5N_4n1qdX22k43Ayr6oEbQ-27Dg5N7ldAfP_m9SFYEgIeO1f9quceom3QKwd_7V68MkW_IlMtyM-s/s1600/nodejs-rce.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645616b95",
    "_first_seen": "2026-12-17T21:27:36+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e76457a4129": {
@@ -9023,6 +8957,21 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71ba2fb128",
    "_first_seen": "2026-12-22T20:31:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba22738b": {
+   "title": "Congressional Christmas crackdown on Chinese chip sales may as well have been an empty box",
+   "url": "https://www.theregister.com/public-sector/2026/12/22/congressional-christmas-crackdown-on-chinese-chip-sales-may-as-well-have-been-an-empty-box/5318211",
+   "content_html": "Uncle Sam's elves packed up a last-minute Christmas present for Beijing aimed at cutting off access to America's most sophisticated chip tech. However, it's a gift that won't do much, if anything, to change the Middle Kingdom's access to powerful AI chips – more tough talk than action. The bill, passed by the US House and Senate in the past few days, now heads to President Donald Trump's desk for approval. The package may as well be a mostly empty box. Several of the headline measures restricting China's access to AI accelerators and semiconductor manufacturing equipment largely mirror existing export controls imposed by the Bureau of Industry and Security. The bill essentially codifies these rules into law. With regard to advanced semiconductors, the bill does nothing to undo the Trump administration's efforts to water down the rules by carving out exceptions for specific chips like Nvidia's H200, which remains eligible for export to China with Uncle Sam's approval. Nvidia claims it's no longer shipping the part to China, though US Treasury Secretary Scott Bessent said last week he expected Uncle Sam to eventually allow even more powerful chips to be sold there. Raising that ceiling may prove a little harder under the bill, which would give Congress greater oversight of the process. From Beijing's perspective, access to American AI accelerators remains largely unchanged. Perhaps this is why the bill passed with zero opposition in the House Monday. Having said that, the package wasn't entirely empty. Congress managed to slip in a few ounces of coal and a greeting card full of vague threats. For example, bill would tighten export controls on some older lithography equipment. Most leading-edge semiconductor manufacturing now relies on extreme ultraviolet lithography, a technology that has never been sold in China. China's domestic chip production has relied on sweating older deep ultraviolet (DUV) lithography kit for all it’s worth. In response to this, the US used its influence to pressure DUV equipment makers, most of which are based outside the US, to restrict sales to China. While the US can't dictate other nations' export rules directly, it can restrict the sale of certain foreign-made equipment produced using American technology or software. Despite these efforts, some older DUV equipment continued to flow into China. With this bill, Congress is now looking to restrict the sale and service of a broader range of DUV equipment, though it still carves out exceptions for \"dry\" DUV gear, an older implementation that doesn't involve immersing the wafer in a fluid. In addition to stiffer controls on chipmaking kit, the package includes several measures aimed at curbing chip smuggling and other forms of illegal diversion. Nvidia has already announced plans to expand its chip verification efforts following revelations of CEO Jensen Huang's affair with a suspected Chinese intelligence asset who was an executive at Megaspeed, a Singapore-based firm US prosecutors claim facilitated the diversion of Nvidia GPUs to China. The bill also includes stiffer penalties for violating export controls and provisions for working with the great American model houses to crack down on Chinese outfits using US models' outputs without permission to train rival systems, a practice known as illicit distillation. However, before any of these measures take effect, they'll need to pass muster with Trump. ®",
+   "date_published": "2026-12-22T20:33:09+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5318216&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba22738b",
+   "_first_seen": "2026-12-22T21:25:16+00:00"
   }
  }
 }
