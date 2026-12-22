@@ -1,230 +1,12 @@
 {
- "updated": "2026-12-22T13:33:34+00:00",
+ "updated": "2026-12-22T14:26:38+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-21T21:06:27+00:00",
-  "newest": "2026-12-22T13:32:41+00:00",
-  "new_items": 18
+  "oldest": "2026-12-22T03:14:42+00:00",
+  "newest": "2026-12-22T14:23:23+00:00",
+  "new_items": 12
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e76453fa706": {
-   "title": "Italian luxury fashion houses investigating suspected ransomware attacks",
-   "url": "https://therecord.media/italy-fashion-ransomware-cyberattacks",
-   "content_html": "Italian luxury fashion houses Brunello Cucinelli and Loro Piana said they are investigating suspected cyberattacks after a ransomware group claimed to have stolen data from four major brands and demanded a combined $1.55 million ransom.",
-   "date_published": "2026-12-17T14:22:49+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/Brunello_Cucinelli_91b181505a.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76453fa706",
-   "_first_seen": "2026-12-17T14:24:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645386e62": {
-   "title": "Urtümlichste Galaxie bringt Modelle der ersten Sterne ins Wanken",
-   "url": "https://www.heise.de/news/Urtuemlichste-Galaxie-bringt-Modelle-der-ersten-Sterne-ins-Wanken-11564452.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Urtuemlichste-Galaxie-bringt-Modelle-der-ersten-Sterne-ins-Wanken-11564452.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/5/0/6/original-6f5e387650ffc002.jpeg\" alt=\"Kosmische Aufnahme einer blauen Sternansammlung neben einem hell leuchtenden Bereich.\"></a></p><p>In der Galaxie UMP-DLA-1 können 1,1 Milliarden Jahre nach dem Urknall auf herkömmlichem Weg keine Sterne entstehen – für die Astronomie ein Glückstreffer.</p>",
-   "date_published": "2026-12-17T14:17:26+00:00",
-   "authors": [
-    {
-     "name": "Martin Holland"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645386e62",
-   "_first_seen": "2026-12-17T14:24:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764538d829": {
-   "title": "KR: Wonju disability center hit by ransomware",
-   "url": "https://databreaches.net/2026/12/17/kr-wonju-disability-center-hit-by-ransomware/",
-   "content_html": "Jeong Dong-jin reports: The Wonju Comprehensive Welfare Center for People with Disabilities has begun restoring its computer systems and assessing the damage after its server was infected with ransomware. Although no actual leak of personal information has been confirmed so far, the center has openly informed users of the situation as a precaution. According to...",
-   "date_published": "2026-12-17T14:14:30+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764538d829",
-   "_first_seen": "2026-12-17T14:24:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764538d828": {
-   "title": "Alberta government hit by cyberattack, personal data accessed: minister",
-   "url": "https://databreaches.net/2026/12/17/alberta-government-hit-by-cyberattack-personal-data-accessed-minister/",
-   "content_html": "Jennifer Keiller reports: The Alberta government is investigating after a cyberattack hit its information technology systems, Technology and Innovation Minister Nate Glubish posted on X Wednesday. “We are working to assess the full scope and impact of this incident and are aware that, unfortunately, some personal information of Albertans was accessed,” the minister wrote. The...",
-   "date_published": "2026-12-17T14:14:30+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764538d828",
-   "_first_seen": "2026-12-17T14:24:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764538d826": {
-   "title": "OH: City of Moraine investigating claimed cyberattack",
-   "url": "https://databreaches.net/2026/12/17/oh-city-of-moraine-investigating-claimed-cyberattack/",
-   "content_html": "Dayton 24/7 reports in Ohio: The City of Moraine says it is investigating a cybersecurity incident and has not yet determined whether sensitive or personal information was accessed. In a statement released Dec. 16, the city said it disconnected affected systems, hired outside cybersecurity specialists and notified the appropriate regulatory authorities after identifying the activity....",
-   "date_published": "2026-12-17T14:14:30+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764538d826",
-   "_first_seen": "2026-12-17T14:24:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764538d825": {
-   "title": "UK: Alconbury and Brampton Surgeries statement after data breach",
-   "url": "https://databreaches.net/2026/12/17/uk-alconbury-and-brampton-surgeries-statement-after-data-breach/",
-   "content_html": "An incorrect attachment to a message on an app has the same impact as when a wrong attachment was sent out in a mass email. Oliver Murphy reports: A doctor’s surgery in Cambridgeshire has responded after thousands of patients’ details were exposed in a “data breach”. Alconbury and Brampton Surgeries confirmed it had been made...",
-   "date_published": "2026-12-17T14:14:30+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764538d825",
-   "_first_seen": "2026-12-17T14:24:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645391d17": {
-   "title": "Vergünstigte Tarife: Hamburg schafft kostenloses Parken für E-Autos ab",
-   "url": "https://www.golem.de/news/verguenstigte-tarife-hamburg-schafft-kostenloses-parken-fuer-e-autos-ab-2612-216495.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216495-614606-614604_rc.jpg\" width=\"416\" height=\"234\" alt=\"216495-614606-614604_rc.jpg\">Nach rund zehn Jahren endet in Hamburg das kostenlose Parken mit E-Kennzeichen. Ab dem 1. Januar 2027 gilt ein reduzierter Stundentarif. (<a href=\"https://www.golem.de/specials/elektroauto/\">Elektroauto</a>, <a href=\"https://www.golem.de/specials/politik-recht/\">Politik</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216495&amp;page=1&amp;ts=1797516542\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-17T14:12:40+00:00",
-   "authors": [
-    {
-     "name": "Michael Linden"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645391d17",
-   "_first_seen": "2026-12-17T14:24:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764539c2ad": {
-   "title": "heise+ | 3D-Druck von 200 bis 2500 Euro: Möglichkeiten, Grenzen und Vollfarbdruck",
-   "url": "https://www.heise.de/tests/3D-Druck-von-200-bis-2500-Euro-Moeglichkeiten-Grenzen-und-Vollfarbdruck-11551911.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "content_html": "<p><a href=\"https://www.heise.de/tests/3D-Druck-von-200-bis-2500-Euro-Moeglichkeiten-Grenzen-und-Vollfarbdruck-11551911.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/1/5/1/3d-drucker_Aufmacher_ONLINE-69cc0a0a98d1dc7e.jpeg\" alt=\"\"></a></p><p>Die Entwicklungssprünge beim 3D-Druck sind gigantisch. Wir zeigen die Bandbreite der 3D-Drucker – und warum schon ein 200-Euro-Gerät für sehr viel ausreicht.</p>",
-   "date_published": "2026-12-17T14:08:17+00:00",
-   "authors": [
-    {
-     "name": "Daniel Schraeder"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764539c2ad",
-   "_first_seen": "2026-12-17T14:24:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76453b2188": {
-   "title": "Datenschutzreformen: BMDS hofft auf „heilsamen Schub“ für die Wirtschaft",
-   "url": "https://www.heise.de/news/Datenschutzreformen-BMDS-hofft-auf-heilsamen-Schub-fuer-die-Wirtschaft-11561658.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Datenschutzreformen-BMDS-hofft-auf-heilsamen-Schub-fuer-die-Wirtschaft-11561658.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/0/8/1/1-robert-heinrich-ndhs-2026-57dfd6d10dd39ea2.jpeg\" alt=\"Robert Heinrich vom BMDS\"></a></p><p>Die Bundesregierung will die Datenschutzaufsicht über die Wirtschaft beim Bund bündeln. Für öffentliche Krankenhäuser soll weiter die Länderaufsicht gelten.</p>",
-   "date_published": "2026-12-17T13:58:59+00:00",
-   "authors": [
-    {
-     "name": "Marie-Claire Koch"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76453b2188",
-   "_first_seen": "2026-12-17T14:24:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764524802a": {
-   "title": "Bundestag beschließt TKG-Novelle: Vorrang für Funkmasten, Bahn und Glasfaser",
-   "url": "https://www.heise.de/news/Bundestag-beschliesst-TKG-Novelle-Vorrang-fuer-Funkmasten-Bahn-und-Glasfaser-11564584.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Bundestag-beschliesst-TKG-Novelle-Vorrang-fuer-Funkmasten-Bahn-und-Glasfaser-11564584.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/5/7/2/shutterstock_2393083399-27ec51378f09bb05.jpeg\" alt=\"Ein kleiner Bagger und eine große Rolle Glasfaserkabel auf einer Baustelle\"></a></p><p>Das Parlament schärft den TKG-Entwurf nach: Es pocht auf die Kupfer-Glas-Migration, vorrangigen Strom für Funkmasten, Bahn-Pflichten und ein Ausbau-Dashboard.</p>",
-   "date_published": "2026-12-17T13:49:37+00:00",
-   "authors": [
-    {
-     "name": "Stefan Krempl"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764524802a",
-   "_first_seen": "2026-12-17T14:24:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645248027": {
-   "title": "Google stellt Dialog-KI mit Vollduplex-Fähigkeit vor",
-   "url": "https://www.heise.de/news/Googles-neue-Dialog-KI-kann-gleichzeitig-zuhoeren-sprechen-und-zuschauen-11564588.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Googles-neue-Dialog-KI-kann-gleichzeitig-zuhoeren-sprechen-und-zuschauen-11564588.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/5/7/4/Gemini-Live-Duplex-1-fce3f01b316dba09.png\" alt=\"Ein Mann zeichnet eine Person unter einem Apfelbaum auf ein Whiteboard, während eine Frau die Zeichnung der KI zeigt und mit ihr spricht.\"></a></p><p>Google zieht bei Vollduplex-Sprachmodellen mit OpenAI gleich und erweitert das Konzept um eine visuelle Komponente.</p>",
-   "date_published": "2026-12-17T13:49:37+00:00",
-   "authors": [
-    {
-     "name": "Tomislav  Bezmalinović"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645248027",
-   "_first_seen": "2026-12-17T14:24:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764525a4e4": {
-   "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
-   "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
-   "content_html": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \n \n\"It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQuery and Bootstrap,\" Reflectiz security researcher Or Sahar said. \"The loader opens a WebRTC data channel on UDP port 40000 and runs code it receives with eval.",
-   "date_published": "2026-12-17T13:41:42+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBx2riH7NtiWVyKpZ6lKD-szk9ArDQyTRrCSPzJP2CpwGj0XXrjDioUzXrLiQr2cY4jLuZ7R8ZREAIn3HMg1BWz9ggCLvGoZO6I5qecA8hSkUTDQ1ldYTM82ZKhXgWFymF21AWRfYA4gzxY1Lqg8N0r5Hi1jxXDqbZOMYXRqBhgVKjUDPtR73j5Z5P7J0W/s1600/payment.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764525a4e4",
-   "_first_seen": "2026-12-17T14:24:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764525a4aa": {
-   "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
-   "url": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
-   "content_html": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and presents numerous areas of opportunities.  \n \nOn December 9, CISA added six vulnerabilities to its Known Exploited Vulnerabilities Catalog based on evidence of",
-   "date_published": "2026-12-17T13:41:42+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7yFWn_yGRKP4YyixH1olBlo1EqYeZ8CyGuXOl2yrNJXnGPCMXqtgYxqiaWPQv2M4KHsu2tqe13RQrIJ2lll_P7sJ9kVp3zsGpkVVTPWGJjyY5v5BQRLnZ-3DAoZ6jeAwM_MOGVEe3OZ9db74H24dXrfZ4cg69vJH-ioS_Wtb5Jc9QKmtkb333Ou4irbsp/s1600/sans-predict.png"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764525a4aa",
-   "_first_seen": "2026-12-17T14:24:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764525a46f": {
-   "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
-   "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
-   "content_html": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. \n \nThe FTC said the settlement is the largest amount ever obtained for a violation of the Children's Online Privacy Protection Rule. The agency said Google violated privacy laws for children by enabling",
-   "date_published": "2026-12-17T13:41:42+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4K3d0jfDY4rGSmQA-33hXCVNXx_HbK3rmfDZO9Z8J_3SCwdfElDKorSdKCiaP3TF2vLxuxTVTqSrstYihxYhUD3LHnD-eyfzWphqopc6cOTTbqM2EjtI6GkH1Q-OskyNt4CpLAGNUurf0xR8-f3KOQFogLHnWpvV9qEniuDdqrm0b7KLAjr3XVjaMoC6g/s1600/google-gemini.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764525a46f",
-   "_first_seen": "2026-12-17T14:24:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76452624ba": {
-   "title": "TikTok fined $2 bilion in Europe over addictive design",
-   "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/17/TikTok.jpg\" alt=\"TikTok.jpg\"></p>The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]",
-   "date_published": "2026-12-17T13:38:04+00:00",
-   "authors": [
-    {
-     "name": "Sergiu Gatlan"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76452624ba",
-   "_first_seen": "2026-12-17T14:24:31+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7645309cf2": {
    "title": "House votes to extend powerful surveillance law, but faces obstacles in Senate",
    "url": "https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate",
@@ -9124,6 +8906,170 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bbe07db7",
    "_first_seen": "2026-12-22T13:33:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbf1391d": {
+   "title": "Suspected cyberattack disrupts major Russian pharmacy chains",
+   "url": "https://therecord.media/russia-pharmacies-cyberattack-outage",
+   "content_html": "Four major Russian pharmacy chains have suspended operations following a suspected cyberattack, leaving customers in Moscow and St. Petersburg unable to purchase medications at affected stores or place orders online.",
+   "date_published": "2026-12-22T14:23:23+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/Pharmacy_8f1f9b0058.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbf1391d",
+   "_first_seen": "2026-12-22T14:26:38+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbf217a8": {
+   "title": "ATX-Netzteil mit eingebautem Akku überbrückt Stromausfälle",
+   "url": "https://www.heise.de/news/ATX-Netzteil-mit-eingebautem-Akku-ueberbrueckt-Stromausfaelle-11569615.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/ATX-Netzteil-mit-eingebautem-Akku-ueberbrueckt-Stromausfaelle-11569615.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/1/1/3/FSP-PSU-BBU-EnerXCube-16-9-85167e6be2438e08.jpeg\" alt=\"Foto schwarzes ATX-Netzteil mit eingebauter USV-Funktion\"></a></p><p>Der Hersteller FSP zeigt auf der CES ATX-Netzteile mit integrierten LiFePO-Akkus für eine USV-Funktion; fliegende DC-Netzteile mit Akkus gibt es bereits.</p>",
+   "date_published": "2026-12-22T14:16:54+00:00",
+   "authors": [
+    {
+     "name": "Christof Windeck"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbf217a8",
+   "_first_seen": "2026-12-22T14:26:38+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbf2179c": {
+   "title": "Programmiersprache C++: const-Integer sind besondere Konstanten",
+   "url": "https://www.heise.de/blog/Programmiersprache-C-const-Integer-sind-besondere-Konstanten-11402410.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/blog/Programmiersprache-C-const-Integer-sind-besondere-Konstanten-11402410.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/1/3/9/1/8/7/Heise-Blog-Werkstatt-Vektor-c19a9e4246b47842.png\" alt=\"Gezeichneter Schraubenschlüssel mit Zahnrädern\"></a></p><p>Ganzzahlen in C++ sind besondere Konstanten – ob const oder constexpr, und warum das Compiler-Verhalten beeinflusst.</p>",
+   "date_published": "2026-12-22T14:16:54+00:00",
+   "authors": [
+    {
+     "name": "Andreas Fertig"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbf2179c",
+   "_first_seen": "2026-12-22T14:26:38+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbf313c4": {
+   "title": "Deutsche Bahn: Diese Apps helfen bei der Planung der Weihnachtsreise",
+   "url": "https://www.spiegel.de/netzwelt/apps/deutsche-bahn-diese-apps-helfen-bei-der-planung-der-weihnachtsreise-a-586316bf-e05d-4142-81bb-45e54a8ae6be#ref=rss",
+   "content_html": "Wer zu den Feiertagen ausnahmsweise in die Bahn steigt, kann digitale Unterstützung gebrauchen. Wir zeigen, wie Sie mit offiziellen und inoffiziellen Apps besser ankommen.",
+   "date_published": "2026-12-22T14:09:56+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/d56ed4ca-771a-42ee-a22f-65ba1d0b786c_w520_r2.08_fpx54.35_fpy55.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbf313c4",
+   "_first_seen": "2026-12-22T14:26:38+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbf39130": {
+   "title": "heise+ | Fotobuch-Highlights: Die besten Bildbände des Jahres 2026",
+   "url": "https://www.heise.de/ratgeber/Fotobuch-Highlights-Die-besten-Bildbaende-des-Jahres-2026-11564188.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/ratgeber/Fotobuch-Highlights-Die-besten-Bildbaende-des-Jahres-2026-11564188.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/3/7/4/1_1-4599a84142bdec30.png\" alt=\"\"></a></p><p>Von Streetfotografie über Naturbildbände bis zum Reiseführer: Wir stellen die Bücher des Jahres vor, die unsere Redaktion besonders begeistert haben.</p>",
+   "date_published": "2026-12-22T14:06:30+00:00",
+   "authors": [
+    {
+     "name": "Hendrik Vatheuer"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbf39130",
+   "_first_seen": "2026-12-22T14:26:38+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbfd00c5": {
+   "title": "Rockstar Games: Fast 90 Prozent haben GTA 6 noch nicht durchgespielt",
+   "url": "https://www.golem.de/news/rockstar-games-fast-90-prozent-haben-gta-6-noch-nicht-durchgespielt-2612-216658.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216658-615426-615424_rc.jpg\" width=\"416\" height=\"234\" alt=\"216658-615426-615424_rc.jpg\">Besonders viel Zeit lassen sich offenbar viele Spieler im dritten Kapitel der Kampagne von GTA 6. (<a href=\"https://www.golem.de/specials/gta-6/\">GTA 6</a>, <a href=\"https://www.golem.de/specials/red-dead-redemption/\">Red Dead Redemption</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216658&amp;page=1&amp;ts=1797947462\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-22T13:56:07+00:00",
+   "authors": [
+    {
+     "name": "Peter Steinlechner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbfd00c5",
+   "_first_seen": "2026-12-22T14:26:38+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbfd59c8": {
+   "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
+   "url": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/06/OpenAI.jpeg\" alt=\"OpenAI.jpeg\"></p><p>GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches.</p> \n<p>The post <a href=\"https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/\">OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-22T13:53:30+00:00",
+   "authors": [
+    {
+     "name": "Eduard Kovacs"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbfd59c8",
+   "_first_seen": "2026-12-22T14:26:38+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbfe61b9": {
+   "title": "Zahlen, bitte! Verhältnis Mensch – Computer: 4,5 mm Zeichenhöhe, 500 mm Abstand",
+   "url": "https://www.heise.de/hintergrund/Zahlen-bitte-Verhaeltnis-Mensch-Computer-4-5-mm-Zeichenhoehe-500-mm-Abstand-11569277.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Zahlen-bitte-Verhaeltnis-Mensch-Computer-4-5-mm-Zeichenhoehe-500-mm-Abstand-11569277.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/9/4/1/Overlay_Zahlenbitte_1_146_-c1d5bb6e3311c0da.png\" alt=\"Zahlen, bitte! Logo: Mehrere Reihen dunkelblaue Zahlen die leicht nach rechts oben geneigt sind. In einem dünnen weißen Rahmen ist Hellblau &quot;4,5/500&quot; zu seehen.\"></a></p><p>Im Dezember 1996 erreichte der Arbeitsschutz endlich auch die Bildschirmarbeit. Die neue Bundesverordnung löste anfangs allerdings Streit aus.</p>",
+   "date_published": "2026-12-22T13:45:46+00:00",
+   "authors": [
+    {
+     "name": "Detlef Borchers"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbfe61b9",
+   "_first_seen": "2026-12-22T14:26:38+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbfe61b8": {
+   "title": "Neues Material wird bei knapp unter 0 Grad Celsius supraleitend",
+   "url": "https://www.heise.de/news/Max-Planck-Forscher-stellen-Hydrid-Supraleiter-reproduzierbar-her-11569458.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Max-Planck-Forscher-stellen-Hydrid-Supraleiter-reproduzierbar-her-11569458.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/0/3/3/shutterstock_2365261565-154d7a713cdb9e09.jpeg\" alt=\"Schwebender Magnet als Demonstration des Phänomens Supraleitung\"></a></p><p>Max-Planck-Forscher stellen reproduzierbar ein Hydrid her, das knapp unter 0 Grad Celsius supraleitend wird – allerdings nur unter enormem Druck.</p>",
+   "date_published": "2026-12-22T13:45:46+00:00",
+   "authors": [
+    {
+     "name": "Werner Pluta"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbfe61b8",
+   "_first_seen": "2026-12-22T14:26:38+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbfebb8b": {
+   "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
+   "url": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/12/Australia.jpeg\" alt=\"Australia.jpeg\"></p><p>The wave of cyberattacks most notably wrought havoc at Australia’s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries.</p> \n<p>The post <a href=\"https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/\">Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-22T13:43:08+00:00",
+   "authors": [
+    {
+     "name": "Associated Press"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbfebb8b",
+   "_first_seen": "2026-12-22T14:26:38+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbffc005": {
+   "title": "AI layoffs could deprive the UK of enough tax to pay all the bills",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/22/ai-layoffs-could-deprive-the-uk-of-enough-tax-to-pay-all-the-bills/5317982",
+   "content_html": "AI could cripple Britain's public finances as laid-off workers deprive the government of enough tax to pay for everything, according to think tank the Institute for Public Policy Research (IPPR). In a report out today, the IPPR claims that employees being replaced by AI could see the UK income tax base fall by 8.5 percent of GDP by 2036-37. It estimates this would lead to the government collecting £110 billion ($145 billion) less in tax at today's prices, unless steps are taken to future-proof the tax system. The think tank's experts warn that Britain's tax system is heavily reliant on taxing workers' earnings. If businesses start to use AI on a large scale to produce more output with fewer staff, a greater share of the country’s economic output would end up in company profits rather than workers' pay packets. According to figures from Statista, £110 billion is larger than the entire UK defense budget for 2026/27, but not as large as the country's debt repayments, which stand at £135 billion. The IPPR cautions that it remains uncertain exactly how AI will impact the economy, and what this will mean for tax, but states that the UK government should be preparing now for potential disruption. This is especially so as a report earlier this year suggested that large-scale AI layoffs could trigger riots and civil unrest. The IPPR cites estimates from the International Monetary Fund (IMF) that 60 per cent of roles in advanced economies are exposed to AI disruption, and the UK’s services-driven economy is more exposed than most, though impact to the labor market here has so far been limited. This is likely due to organizations struggling to integrate AI into their workflows, the report says, and once these issues are solved, automation may accelerate. If this is not matched by job creation elsewhere, the overall share of wages in the economy could shrink. The IPPR lays out three scenarios for how things might play out, showing what the consequences for the country might be, depending on how AI’s economic gains end up getting distributed. In an optimistic vision, the labor income stays constant but GDP grows by 10 percent due to productivity increases and increased tax on higher consumption and work income. The other scenarios are less rosy, depending on whether you take the viewpoint of a business or a worker. In a \"business bonanza\" scenario, company profits rise by 11 percent of GDP and capital gains by 3 percent of GDP by 2036-37, but labor income falls by 10 percentage points. The end result is a 5 percent increase in GDP. But in the worst-case scenario there is the same fall in employee pay, but UK profits increase by much less. This is because the scenario assumes that the AI tools used are largely developed and owned by overseas corporations, and so much of the gains flow abroad. There is still a 5 percent increase in GDP, but the profits on them largely going overseas instead. This is driven by imbalanced taxation, according to the IPPR. While capital gains and profits are up significantly under the two latter scenarios, this is not enough to offset the fall in income tax and national insurance, which generate more of the government’s revenue in the UK. It therefore suggests that the best policy approach is to steer the UK towards a future where AI augments work and the profits stay in the country through domestic ownership. The \"augmenting work\" part was backed by research from Gartner earlier this year, which found that the organizations actually seeing results from AI deployments are not the ones laying off staff, but those investing in new skills, new roles, and operating models built around humans guiding and scaling autonomous systems. But if this doesn't happen, reforms will be needed that simplify taxation and choose the right tax base to protect revenues as the economy changes, the report says. The government should use the tax system to encourage productive investment, while shaping how firms adopt AI to benefit workers and the wider economy. New taxes such as a token tax on the use of AI models may be necessary, or a robot tax to discourage the replacement of workers in situations where AI systems could complement them instead. \"Our tax system was designed for an economy in which wages and taxes on them were the dominant income in the economy. If AI fundamentally changes how income is generated, we need to fundamentally rethink how we tax it,\" says IPPR associate director Carsten Jung. \"The government cannot afford to wait until a £110 billion hole has opened up in the public finances before acting. We need a tax system fit for the AI age.\" ®",
+   "date_published": "2026-12-22T13:35:33+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5239850&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbffc005",
+   "_first_seen": "2026-12-22T14:26:38+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbffc002": {
+   "title": "ISS has cooling loop issues, 'nauts reconfigure jumper cables to shift thermal load",
+   "url": "https://www.theregister.com/science/2026/12/22/iss-has-cooling-loop-issues-nauts-reconfigure-jumper-cables-to-shift-thermal-load/5318141",
+   "content_html": "The International Space Station (ISS) has a cooling problem. One of its two external cooling loops has an issue, which could mean astronauts will have to venture out on an emergency spacewalk. The ISS recently celebrated a potential two-year life extension – the NASA authorization bill that cleared the US Senate on December 18 contains language that could keep the ISS in orbit until 2032 – in time-honored fashion: with an equipment failure. While the ISS remains stable and the crew is in no immediate danger, the loss of one of the two external cooling loops means the team had to power down some non-essential equipment, primarily in the Harmony, Columbus, and Kibo modules. Critical systems, such as life support and freezers to preserve research samples, remain running. According to NASA, the crew also reconfigured jumper cables to shift additional cooling loads to the operating loop. The two cooling loops are known as Loop A and Loop B. On Monday, a pump on Loop B unexpectedly shut down, and controllers couldn't restart it. Several spares are onboard the ISS if engineers and controllers can't coax the pump back to life. The problem is that the pump is located on the exterior of the ISS, on the P1 truss, necessitating a spacewalk to replace it. According to a space industry source, the pump was installed decades ago and is no longer manufactured. Hence the importance of the spares, should they be required. The P1 truss was installed on the 2002 STS-113 Space Shuttle mission at the end of 2002. Problems with the cooling loops and pumps are not a new phenomenon for the ISS. In 2010, two astronauts performed a series of impromptu spacewalks to replace a failed ammonia pump that had knocked out half of the station's cooling system. More problems occurred in 2013. Temperature regulation is critical for the ISS. Ammonia-filled pipes on the exterior handle temperatures ranging from 250°F (121°C) in sunlight down to -250°F (-157°C). The interior is water-cooled, and a heat exchanger dumps the heat collected inside the ISS to the ammonia loops. The ISS cannot operate indefinitely on only one cooling loop, and controllers will be keen to restore both redundancy and reactivate the powered-down equipment. NASA said it was \"assessing upcoming operations and options for addressing the affected hardware.\" This might include a spacewalk to fit the spare or a software update to bring the pump back online. ®",
+   "date_published": "2026-12-22T13:35:33+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5313436&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbffc002",
+   "_first_seen": "2026-12-22T14:26:38+00:00"
   }
  }
 }
