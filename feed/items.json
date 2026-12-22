@@ -1,113 +1,12 @@
 {
- "updated": "2026-12-22T09:24:48+00:00",
+ "updated": "2026-12-22T10:16:06+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-21T14:56:48+00:00",
-  "newest": "2026-12-22T09:22:05+00:00",
-  "new_items": 8
+  "oldest": "2026-12-21T15:45:51+00:00",
+  "newest": "2026-12-22T10:14:44+00:00",
+  "new_items": 13
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e764500275c": {
-   "title": "Kids' card details caught up in HyperJar payment processor breach",
-   "url": "https://www.theregister.com/security/2026/12/17/kids-card-details-caught-up-in-hyperjar-payment-processor-breach/5317049",
-   "content_html": "HyperJar has warned customers that a breach at its third-party card processor exposed personal information and card details belonging to adults and children. The prepaid card provider, which offers cards for under-16s linked to a parent's account, notified all customers on December 14 but has not disclosed how many were affected. HyperJar says its own systems were not breached. Parents whose children's data was accessed have been notified. HyperJar told The Register the exposed information included names, home and email addresses, telephone numbers, and \"some card details.\" The company says it has found no evidence that CVVs or PINs were accessed. Affected customers who contacted us with copies of the email notification they received from the company confirmed that the card details include the card number and expiry date. The email also confirmed that the same personal data points were exposed for both parents and children. \"Importantly, your child's date of birth was not accessed, so their data cannot be identified as belonging to a child,\" the email stated. The unidentified payment processor informed HyperJar of the breach on December 12, at which point the prepaid card provider temporarily halted card payments and transfers before notifying customers on December 14. In its statement, HyperJar said account transfers and chip-and-PIN payments are now re-enabled, as is in-store Apple Pay and Google Pay functionality. Online purchases will return, but HyperJar did not specify when. The company also said that it has no evidence to suggest that accounts were accessed or fraudulent transactions were authorized on customers' cards. \"Money in HyperJar accounts is held with a regulated e-money company and is unaffected,\" it said. \"Any unauthorized payments made on a customer card are refunded in full. \"We appreciate that this has impacted some customers' ability to use their cards and move money and we apologise for the concern and inconvenience this has caused. \"HyperJar customers have been emailed with information about what has happened and advice on spotting phishing and other scams.\" It warned customers to be wary of suspicious communications requesting more details from account holders, including children, and advised parents to educate their kids on the risks of phishing. HyperJar declined to identify the breached payment processor that exposed the data, but it's not the first organization in the past week to be affected by similar incidents. Three airlines disclosed data breaches on December 11, owing to a break-in at payment provider APEXX. Ryanair was the worst affected, with around 500,000 customers' data exposed, followed by Jet2 with 75,000. The breach nicked Virgin Atlantic too, although only around 100 fliers had their information compromised. This week, Spanish electronic payment platform Redsys also disclosed a cyberattack, which it first spotted on November 30. Responsible for handling around 21.55 billion transactions per year, Redsys is Spain's primary payment processor. Local media reported that the attack affected roughly 500,000 payment cards – 397,000 domestic and 103,000 international. In its December 14 disclosure, Redsys said it had detected no fraudulent activity resulting from the incident. Separately, El Confidencial reported that fraudulent payment attempts worth €200 million to €300 million had been detected and blocked. ®",
-   "date_published": "2026-12-17T09:36:51+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5317056&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764500275c",
-   "_first_seen": "2026-12-17T09:37:45+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764500669d": {
-   "title": "heise+ | Projekt Pi: Minimaler Coding-Agent zum Ausbauen im Test",
-   "url": "https://www.heise.de/tests/Projekt-Pi-Minimaler-Coding-Agent-zum-Ausbauen-im-Test-11545440.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "content_html": "<p><a href=\"https://www.heise.de/tests/Projekt-Pi-Minimaler-Coding-Agent-zum-Ausbauen-im-Test-11545440.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/1/8/8/1/pi_agent_toolkit_aufmacher_digital-897e9c3ca580017e.png\" alt=\",\"></a></p><p>Das freie Projekt Pi liefert einen einfachen, leicht zu erweiternden Agenten und darüber hinaus Komponenten, um eigene Agenten zu bauen. Wir haben es getestet.</p>",
-   "date_published": "2026-12-17T09:35:00+00:00",
-   "authors": [
-    {
-     "name": "Gerhard Völkl"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764500669d",
-   "_first_seen": "2026-12-17T09:37:45+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764500dcef": {
-   "title": "Google-Suche: Ab Seite vier herrscht Kontozwang",
-   "url": "https://www.golem.de/news/google-suche-ab-seite-vier-herrscht-kontozwang-2612-216484.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216484-614551-614549_rc.jpg\" width=\"416\" height=\"234\" alt=\"216484-614551-614549_rc.jpg\">Auf Smartphones und Tablets können wir weiterhin bei Google ohne Anmeldung mehr Suchtreffer abrufen. Am PC scheitert die Browser-Emulation. (<a href=\"https://www.golem.de/specials/google/\">Google</a>, <a href=\"https://www.golem.de/specials/suchmaschine/\">Suchmaschine</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216484&amp;page=1&amp;ts=1797499382\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-17T09:31:30+00:00",
-   "authors": [
-    {
-     "name": "Ingo Pakalski"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764500dcef",
-   "_first_seen": "2026-12-17T09:37:45+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764501488e": {
-   "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-   "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-   "content_html": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. \n \nThe security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC. \n \n\"These releases are part of PHP's regular four-week release cycle and will address security vulnerabilities affecting all supported PHP versions,\" the",
-   "date_published": "2026-12-17T09:28:22+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtsmXQ1QiSg8PN0mOHGkeKOT99NaZbVMYOOfHAkplGW89ERGBMYPwsc1GHVJR_tLjGemengEu5GT07M6YQ1sP1kC6aKrXclkZMzZgoYc41tZwMq769VLSkp8-R25NxjdiLIq7dXpb-6Y6q7RlWTTImnPP_F8Qdn_jBT_cf1N3-98Ufq7A9ZsX21bRbEgbz/s1600/php-score.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764501488e",
-   "_first_seen": "2026-12-17T09:37:45+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645014870": {
-   "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-   "content_html": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. \n \nThe appliances filter an organization's email. The company has released a patch and said it has \"identified exploitation activity affecting a limited number of ESG appliances.\" \n \nThe flaw, tracked",
-   "date_published": "2026-12-17T09:28:22+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEje9dG3vBGZAxqVueqx_a6oZ76LViPwb8Qg7CsqpG8TGLTKqAXSeaV3AV9FOPnkFErBW_bnZhyqidHQfrxl11XaWCmBO1a_f1B0CyQ0CVi_tcOvkKMvN-J4Hvh5TuBYl2G28jJ_2ud4LDWuhYFMwcTEchWah0tID9kPrLNVAuWEBvBI5RgNDQutrqtfq4E/s1600/Barracuda.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645014870",
-   "_first_seen": "2026-12-17T09:37:45+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645014862": {
-   "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-   "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-   "content_html": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory institutions that work with them. \n \nThe activity, observed by Proofpoint between November 2025 and September 2026, revolves",
-   "date_published": "2026-12-17T09:28:22+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNiDawotjbO0dNrkROOZvTtxqw6Lk0-QNgbfcZGJfxs5g5POipArnn3OLsqi2X08xywg9PmNv7rg4sg_9xfUKvS0Jcy99aqswJagGLHN7ecQHXDMSQ0kp30pfwwgxKLMu1dReB7o1icgvg0GWt95QFfncq7qDf1RcYCspLzX9S4zkjiBS8_oJZkaWqe-cX/s1600/phishing-hook.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645014862",
-   "_first_seen": "2026-12-17T09:37:45+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e76451a1d55": {
    "title": "Gemini Titanium: Googles neue Security-KI soll Astra und Fable schlagen",
    "url": "https://www.golem.de/news/gemini-titanium-googles-neue-security-ki-soll-astra-und-fable-schlagen-2612-216492.html",
@@ -134,153 +33,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76451a47d2",
-   "_first_seen": "2026-12-17T10:23:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76451b5f07": {
-   "title": "1047 Games: Splitgate-Entwickler verabschiedet sich vom Live-Service-Modell",
-   "url": "https://www.golem.de/news/1047-games-splitgate-entwickler-verabschiedet-sich-vom-live-service-modell-2612-216488.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216488-614579-614577_rc.jpg\" width=\"416\" height=\"234\" alt=\"216488-614579-614577_rc.jpg\">Nach einer beinahe existenzbedrohenden Krise setzt das Entwicklerstudio 1047 Games künftig auf Peer-to-Peer statt Live Service. (<a href=\"https://www.golem.de/specials/games/\">Spiele</a>, <a href=\"https://www.golem.de/specials/p2p/\">P2P</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216488&amp;page=1&amp;ts=1797502262\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-17T10:12:53+00:00",
-   "authors": [
-    {
-     "name": "Peter Steinlechner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76451b5f07",
-   "_first_seen": "2026-12-17T10:23:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76451bc416": {
-   "title": "Scammers deploy new Android and iOS malware to target victims’ crypto savings",
-   "url": "https://therecord.media/scam-malware-android-ios-ghostbroker-darkswordbroker",
-   "content_html": "Researchers at ESET identified previously undocumented malware that crypto-thieving cybercriminals offered to victims through a bogus investment platform known as AuroraEx.",
-   "date_published": "2026-12-17T10:10:04+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/crypto_mobile_brian_j_tromp_unsplash_a06a23e7ce.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76451bc416",
-   "_first_seen": "2026-12-17T10:23:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764504389f": {
-   "title": "New GhostBroker Android malware uses 133 exploits to root devices",
-   "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/02/android.jpg\" alt=\"android.jpg\"></p>A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]",
-   "date_published": "2026-12-17T10:06:38+00:00",
-   "authors": [
-    {
-     "name": "Bill Toulas"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764504389f",
-   "_first_seen": "2026-12-17T10:23:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645046d9e": {
-   "title": "Android 17 QPR3: Beta 6 für Pixel 6a und neuer veröffentlicht",
-   "url": "https://www.heise.de/news/Android-17-QPR3-Beta-6-fuer-Pixel-6a-und-neuer-veroeffentlicht-11564138.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Android-17-QPR3-Beta-6-fuer-Pixel-6a-und-neuer-veroeffentlicht-11564138.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/3/4/9/android-logo-auf-smartphone-22d3391e7662e907.jpeg\" alt=\"Android-Logo auf Smartphone vor verschwommenem Hintergrund\"></a></p><p>Google hat die sechste Beta von Android 17 QPR3 veröffentlicht. Das Update enthält vornehmlich Bugfixes.</p>",
-   "date_published": "2026-12-17T10:04:58+00:00",
-   "authors": [
-    {
-     "name": "Andreas Floemer"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645046d9e",
-   "_first_seen": "2026-12-17T10:23:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645046d98": {
-   "title": "Volkswagen will China-Elektronikarchitektur CEA für Europa anpassen",
-   "url": "https://www.heise.de/news/Elektronik-Architektur-wird-EU-tauglich-VW-ermoeglicht-Import-aus-China-11563922.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Elektronik-Architektur-wird-EU-tauglich-VW-ermoeglicht-Import-aus-China-11563922.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/2/4/0/VW_ID._Unyx-02dc1eb491741f1d.jpeg\" alt=\"VW ID. Unyx\"></a></p><p>VW will seine mit XPeng entwickelte Elektronik CEA für Europa anpassen. Importe aus China wären damit möglich. Modelle wurden aber noch nicht genannt.</p>",
-   "date_published": "2026-12-17T10:04:58+00:00",
-   "authors": [
-    {
-     "name": "Florian Pillau"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645046d98",
-   "_first_seen": "2026-12-17T10:23:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764504b382": {
-   "title": "Anzeige: Fire TV Cube mit Cloud-Gaming wieder unter 120 Euro bei Amazon",
-   "url": "https://www.golem.de/news/anzeige-fire-tv-cube-mit-cloud-gaming-wieder-unter-120-euro-bei-amazon-2612-216487.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216487-614570-614568_rc.jpg\" width=\"416\" height=\"234\" alt=\"216487-614570-614568_rc.jpg\">Der Fire TV Cube hört dank eingebauter Mikrofone ohne Fernbedienung aufs Wort, streamt 4K mit Dolby Vision und ist wieder reduziert. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>, <a href=\"https://www.golem.de/specials/streaming/\">Streaming</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216487&amp;page=1&amp;ts=1797501361\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-17T10:03:00+00:00",
-   "authors": [
-    {
-     "name": "Boris Connemann"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764504b382",
-   "_first_seen": "2026-12-17T10:23:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764504b37d": {
-   "title": "Blizzard: WoW Forever wird einfacher und gnadenloser",
-   "url": "https://www.golem.de/news/blizzard-wow-forever-wird-einfacher-und-gnadenloser-2612-216486.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216486-614575-614573_rc.jpg\" width=\"416\" height=\"234\" alt=\"216486-614575-614573_rc.jpg\">Blizzard entschärft zu schwierige und zu teure Schlachtzüge in WoW Forever. Ab Februar 2027 gibt es auf Wunsch dafür nur noch ein Leben. (<a href=\"https://www.golem.de/specials/wow/\">World of Warcraft</a>, <a href=\"https://www.golem.de/specials/mmorpg/\">MMORPG</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216486&amp;page=1&amp;ts=1797501122\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-17T10:03:00+00:00",
-   "authors": [
-    {
-     "name": "Peter Steinlechner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764504b37d",
-   "_first_seen": "2026-12-17T10:23:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764505e1d1": {
-   "title": "US-Senat stimmt für Importverbot chinesischer Autos bis 2042",
-   "url": "https://www.heise.de/news/US-Senat-stimmt-fuer-Importverbot-chinesischer-Autos-bis-2042-11564072.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/US-Senat-stimmt-fuer-Importverbot-chinesischer-Autos-bis-2042-11564072.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/3/1/5/050-d0f8c8a91ff192ac.jpeg\" alt=\"Ford F-150\"></a></p><p>Die USA wollen ihre Autoindustrie vor Chinas Konkurrenz schützen. Das geplante Verbot könnte auch Autohersteller mit China-Beteiligung treffen.</p>",
-   "date_published": "2026-12-17T09:54:22+00:00",
-   "authors": [
-    {
-     "name": "Martin Franz"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764505e1d1",
-   "_first_seen": "2026-12-17T10:23:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764505e1ce": {
-   "title": "Programmiersprache C++: Implizite Typumwandlung bei consteval-Funktionen",
-   "url": "https://www.heise.de/blog/Programmiersprache-C-Implizite-Typumwandlung-bei-consteval-Funktionen-11402400.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/blog/Programmiersprache-C-Implizite-Typumwandlung-bei-consteval-Funktionen-11402400.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/1/3/9/1/8/2/Heise-Blog-Werkstatt-Vektor-c19a9e4246b47842.png\" alt=\"Gezeichneter Schraubenschlüssel mit Zahnrädern\"></a></p><p>Wer sich fragt, ob eine constexpr-Funktion zu einer consteval-Funktion werden kann, findet in C++23 einen Weg.</p>",
-   "date_published": "2026-12-17T09:54:22+00:00",
-   "authors": [
-    {
-     "name": "Andreas Fertig"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764505e1ce",
-   "_first_seen": "2026-12-17T10:23:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76450648cf": {
-   "title": "Archetyp Market: Neun Jahre Haft für Betreiber des weltgrößten Drogenmarktplatzes",
-   "url": "https://www.spiegel.de/netzwelt/web/archetyp-market-neun-jahre-haft-fuer-betreiber-des-weltgroessten-drogenmarktplatzes-a-6963ebbd-08c5-4677-9019-72fe61e5bd1b#ref=rss",
-   "content_html": "Im Darknet konnten Dealer tonnenweise mit illegalen Drogen handeln, nun soll der Betreiber der einst größten Plattform in Haft. Mit dem Urteil soll auch eine neunstellige Summe an die Staatskasse fließen.",
-   "date_published": "2026-12-17T09:51:12+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://cdn.prod.www.spiegel.de/images/86404da6-5953-4da6-8472-5943493aa46a_w520_r2.08_fpx29.95_fpy49.99.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76450648cf",
-   "_first_seen": "2026-12-17T10:23:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645077bf7": {
-   "title": "Schattenbibliothek: Anna's Archive stellt nach Verlust des Serverzugriffs den Betrieb ein",
-   "url": "https://www.golem.de/news/schattenbibliothek-anna-s-archive-stellt-nach-verlust-des-serverzugriffs-den-betrieb-ein-2612-216485.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216485-614566-614558_rc.jpg\" width=\"416\" height=\"234\" alt=\"216485-614566-614558_rc.jpg\">Die Betreiber haben zum Abschied den Quellcode veröffentlicht. Wer hinter dem Verlust des Serverzugriffs steckt, ist aber unklar. (<a href=\"https://www.golem.de/specials/urheberrecht/\">Urheberrecht</a>, <a href=\"https://www.golem.de/specials/server/\">Server</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216485&amp;page=1&amp;ts=1797500221\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-17T09:41:54+00:00",
-   "authors": [
-    {
-     "name": "Mike Faust"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645077bf7",
    "_first_seen": "2026-12-17T10:23:30+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e76451c1aae": {
@@ -9299,6 +9051,186 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bbc720b5",
    "_first_seen": "2026-12-22T09:24:48+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbd3acd8": {
+   "title": "Mac, Windows, Android: Arc-Browser wird heute deaktiviert",
+   "url": "https://www.heise.de/news/Mac-Windows-Android-Arc-Browser-wird-heute-deaktiviert-11568904.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Mac-Windows-Android-Arc-Browser-wird-heute-deaktiviert-11568904.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/7/5/1/warnungarc-56f1b2886fb78441.png\" alt=\"Arc-Warnmitteilung vom Dienstag\"></a></p><p>Am heutigen Dienstag ist endgültig Schluss mit dem einst beliebten Browser der Browser Company of New York. Die Accounts werden abgedreht.</p>",
+   "date_published": "2026-12-22T10:14:44+00:00",
+   "authors": [
+    {
+     "name": "Ben Schwan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbd3acd8",
+   "_first_seen": "2026-12-22T10:16:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbd3c243": {
+   "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/03/apple.jpg\" alt=\"apple.jpg\"></p>Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
+   "date_published": "2026-12-22T10:13:59+00:00",
+   "authors": [
+    {
+     "name": "Sergiu Gatlan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbd3c243",
+   "_first_seen": "2026-12-22T10:16:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbd3dd74": {
+   "title": "ShinyHunters: Hacker soll aus der Haft Mord an IT-Sicherheitsexperten geplant haben",
+   "url": "https://www.spiegel.de/netzwelt/web/shinyhunters-hacker-soll-aus-der-haft-mord-an-it-sicherheitsexperten-geplant-haben-a-29f0859d-95d2-40dd-b724-e1d79282cbbd#ref=rss",
+   "content_html": "Obwohl er als Mitglied einer berüchtigten Hackergruppe in den Niederlanden im Gefängnis sitzt, soll ein 24-Jähriger versucht haben, zwei mögliche Zeugen ermorden zu lassen. Ermittler sind alarmiert.",
+   "date_published": "2026-12-22T10:13:14+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/6e845d33-f842-4183-9ead-213c3acdd4d6_w520_r2.08_fpx63.33_fpy44.98.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbd3dd74",
+   "_first_seen": "2026-12-22T10:16:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbdd0a6f": {
+   "title": "LLMs im Browser – Teil 2: Fehler vermeiden und Performance optimieren",
+   "url": "https://www.heise.de/hintergrund/LLMs-im-Browser-Teil-2-Fehler-vermeiden-und-Performance-optimieren-11567850.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/LLMs-im-Browser-Teil-2-Fehler-vermeiden-und-Performance-optimieren-11567850.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/2/1/3/LLM-Browser-11dba7d34582612e.png\" alt=\"Maschinelles Gehirn im Browser\"></a></p><p>Wer LLMs im Browser betreibt, muss Modellformat, Quantisierung, Caching und Speicherbudget im Griff haben – sonst drohen Wartezeiten und Abbrüche.</p>",
+   "date_published": "2026-12-22T10:04:11+00:00",
+   "authors": [
+    {
+     "name": "Sebastian Springer"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbdd0a6f",
+   "_first_seen": "2026-12-22T10:16:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbdd8e1b": {
+   "title": "Kernel-Release: Linux 7.4 bringt HDMI 2.1 für AMD-GPUs, Zen6- und M4-Support",
+   "url": "https://www.golem.de/news/kernel-release-linux-7-4-bringt-hdmi-2-1-fuer-amd-gpus-zen6-und-m4-support-2612-216635.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216635-615350-615348_rc.jpg\" width=\"416\" height=\"234\" alt=\"216635-615350-615348_rc.jpg\">Der neue Linux-Kernel bringt umfassende Neuerungen und Unterstützung für AMD- und Apple-CPUs. Die nächste LTS-Version wird er aber wohl nicht. (<a href=\"https://www.golem.de/specials/linux/\">Linux</a>, <a href=\"https://www.golem.de/specials/apple/\">Apple</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216635&amp;page=1&amp;ts=1797933362\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-22T10:00:04+00:00",
+   "authors": [
+    {
+     "name": "Johannes Hiltscher"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbdd8e1b",
+   "_first_seen": "2026-12-22T10:16:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbde6032": {
+   "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
+   "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2024/02/Ivanti-Risks-Exploits.jpg\" alt=\"Ivanti-Risks-Exploits.jpg\"></p><p>The attacker has used credentials harvested during the attack to target customer environments and succeeded in at least one instance.</p> \n<p>The post <a href=\"https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/\">Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-22T09:53:22+00:00",
+   "authors": [
+    {
+     "name": "Ionut Arghire"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbde6032",
+   "_first_seen": "2026-12-22T10:16:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbdea71c": {
+   "title": "Technische Probleme: Kühlkreislauf auf der ISS ausgefallen",
+   "url": "https://www.golem.de/news/technische-probleme-kuehlkreislauf-auf-der-iss-ausgefallen-2612-216643.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216643-615346-615344_rc.jpg\" width=\"416\" height=\"234\" alt=\"216643-615346-615344_rc.jpg\">Seit Montag ist eines der Kühlsysteme der Internationalen Raumstation nicht mehr in Betrieb. Für die Besatzung soll keine Gefahr bestehen. (<a href=\"https://www.golem.de/specials/iss/\">ISS</a>, <a href=\"https://www.golem.de/specials/nasa/\">Nasa</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216643&amp;page=1&amp;ts=1797932461\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-22T09:51:00+00:00",
+   "authors": [
+    {
+     "name": "Mario Petzold"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbdea71c",
+   "_first_seen": "2026-12-22T10:16:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbded539": {
+   "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+   "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+   "content_html": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. \n \nThe flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface for managing OpenWrt routers. \n \nThe default firewall blocks access to the web server from the internet, so with standard",
+   "date_published": "2026-12-22T09:49:32+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQZyn-hu0frkBBpl6flDjh0MDOykIeAa2U78HtYsy2HfGh6Ciw8UHhOChwPIQmktVhji8T4MUo3ZkxQYtzlzxE6nztLlVFeB-5Q0Vls3SIc-L1vcLh3iBolL676Z8YjoFDIiUTdrRMzvOfuZ4xBD3CWcBkD8LVaLKmhUKzveaYrie9y_b_3_e-kwLN3wo/s1600/openwrt-hack.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbded539",
+   "_first_seen": "2026-12-22T10:16:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbdf8f94": {
+   "title": "heise+ | Motorradhelm Arai RX-7V Evo im Test: Leiser, luftiger, aerodynamischer",
+   "url": "https://www.heise.de/tests/Motorradhelm-Arai-RX-7V-Evo-im-Test-Leiser-luftiger-aerodynamischer-11544833.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/tests/Motorradhelm-Arai-RX-7V-Evo-im-Test-Leiser-luftiger-aerodynamischer-11544833.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/1/5/7/6/Helm-31f7174494514011.jpeg\" alt=\"Motorradhelm Arai RX-7V Evo\"></a></p><p>Der neue Arai RX-7V Evo musste sich eine Saison lang auf tausenden Kilometern bewähren. Schwächen leistete sich teure Helm nicht.</p>",
+   "date_published": "2026-12-22T09:43:39+00:00",
+   "authors": [
+    {
+     "name": "Ingo Gach"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbdf8f94",
+   "_first_seen": "2026-12-22T10:16:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbdf8f91": {
+   "title": "heise+ | Zirkulationspumpe smart steuern mit ESP32-S3",
+   "url": "https://www.heise.de/ratgeber/Zirkulationspumpe-smart-steuern-mit-ESP32-S3-11534864.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/ratgeber/Zirkulationspumpe-smart-steuern-mit-ESP32-S3-11534864.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/6/5/2/7/Aufmacher-neu-breit_Kopie-e32c7b4f597e0c9c.jpeg\" alt=\",\"></a></p><p>Mit Temperaturfühlern und einem ESP32-S3-Controller lernt diese Zirkulationspumpe den Tagesrhythmus, nach etwa zwei Wochen steht ein brauchbares Wochenprofil.</p>",
+   "date_published": "2026-12-22T09:43:39+00:00",
+   "authors": [
+    {
+     "name": "Dirk Eichel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbdf8f91",
+   "_first_seen": "2026-12-22T10:16:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbdf8f8f": {
+   "title": "iOS 27.3.1, macOS 27.3.1 & weitere Updates verfügbar: Apple warnt vor Exploit",
+   "url": "https://www.heise.de/news/Apple-gibt-iOS-27-3-1-und-weitere-Updates-raus-Patch-fuer-ausgenutzte-Luecke-11568892.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Apple-gibt-iOS-27-3-1-und-weitere-Updates-raus-Patch-fuer-ausgenutzte-Luecke-11568892.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/7/4/5/shutterstock_2592693077-764a4623f137b082.jpeg\" alt=\"Mac mit Schloss (Symbolbild)\"></a></p><p>Apple hat in der Nacht zum Dienstag alle Betriebssysteme aktualisiert – inklusive älteren Versionen. Es gibt mindestens einen Bericht zu Angriffen.</p>",
+   "date_published": "2026-12-22T09:43:39+00:00",
+   "authors": [
+    {
+     "name": "Ben Schwan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbdf8f8f",
+   "_first_seen": "2026-12-22T10:16:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbdfc997": {
+   "title": "Anzeige: Fotodrucker für Smartphones mit 50 Blatt jetzt unter 94 Euro bei Amazon",
+   "url": "https://www.golem.de/news/anzeige-fotodrucker-fuer-smartphones-mit-50-blatt-jetzt-unter-94-euro-bei-amazon-2612-216641.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216641-615337-615335_rc.jpg\" width=\"416\" height=\"234\" alt=\"216641-615337-615335_rc.jpg\">Der Liene Pearl K100 druckt Smartphone-Fotos ohne Tinte als Sticker im Scheckkartenformat und ist pünktlich zur Silvesterparty reduziert. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>, <a href=\"https://www.golem.de/specials/smartphone/\">Smartphone</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216641&amp;page=1&amp;ts=1797932042\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-22T09:41:49+00:00",
+   "authors": [
+    {
+     "name": "Boris Connemann"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbdfc997",
+   "_first_seen": "2026-12-22T10:16:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbd888d6": {
+   "title": "Zero coal in prod: Nine nines SLA uptime for Santa",
+   "url": "https://www.theregister.com/databases/2026/12/22/zero-coal-in-prod-nine-nines-sla-uptime-for-santa/5317636",
+   "content_html": "Strip away the festive magic, and Christmas is really just a massive data problem. Someone has to control the ingestion of billions of messy wish lists, keep the naughty-or-nice ledger consistent, and run split-second predictions from a super-fast sleigh. The Register asked a few top database experts how they would build the North Pole's system. Yesterday we heard from Hannes Mühleisen, co-creator of DuckDB, Co-Founder and CEO at DuckLabs, and former professor of data engineering at Holland’s Radboud University. Today we have the spirited calculations of Luigi Nardi, associate professor at Lund University and founder and CEO of DBtune, a leading company driving advancements in AI. ________________________________________________________________________ Santa has a big job. This is the ultimate SLA: one night, every child, no second chances. You want to try to make it as smooth as possible. You might have around 2 billion children, but that is not really the scary part. It is the seasonality. All year, Santa receives signals saying whether children are behaving well or not, and the workshop builds toys to a forecast, because it can't wait for the final list. Then in December the analytics peak: scores are settled, the list is checked twice, and every present is assigned. The final bit is Christmas Eve, when Santa jumps on the sleigh, flies south from the North Pole to the date line, then chases midnight west across 30-plus time zones. The database settings that are perfect in March are wrong in December and dangerous on Christmas Eve. Nobody can retune a database that fast by hand, so it has to tune itself. With maybe a kilobyte per kid and two billion rows, that is a two or three-terabyte database, which Santa could fit in one node, a single PostgreSQL instance. The letters are handwritten, so a junior elf first digitizes them. Each wish is then pulled out of the letter and turned into an embedding, a vector that captures what the child means rather than the exact words. The pgvector PostgreSQL extension then finds the closest toy in the workshop's catalogue. So 'a blue dinosaur that roars' matches a real toy even if the letter says 'dinasor' (sic). But Santa also needs to find each chimney and the right spot to deliver each present. This is where PostgreSQL extension PostGIS will help. If you add all the embeddings, you're looking at six to seven additional terabytes. That's still in the ten-terabyte ballpark, so it could run on one node. But Santa can't have any downtime whatsoever, so he'd run replicas that take over instantly. I'd also partition the tables by time zone, because that's how the work moves on Christmas Eve. If he ever outgrows one machine, those partitions become shards to make it a distributed PostgreSQL system with multiple nodes. This needs to run on an open-source database because Santa cannot get locked in. I took the liberty of mocking up such a system, using a stack with a Python/FastAPI backend, React frontend, and PostgreSQL with PostGIS and pgvector extensions. The architecture is containerized with Docker Compose and tuned automatically by DBtune. In my design, there are multiple users: Santa, then the elves: junior elves in the mail room to transcribe the letters, and senior elves for the hard cases. Naughty or nice isn't a yes/no flag; it's a rolling score, and most children are clearly one or the other. The ones right on the line go to a senior elf, so nobody gets coal just because an algorithm said so. Then there is the sleigh crew, who load the sleigh. The scaled database is a proof-of-concept running on my laptop to simulate 100,000 kids, of whom 82,000 are nice. PostGIS stores every chimney, and the map is drawn on OpenStreetMap. The system also runs the workshop: it forecasts demand for every toy so the elves know what to build months before the list is final. The elves are good at many things, but they are not DBAs, so Santa needs an autonomous PostgreSQL system like DBtune. The database also governs loading the sleigh, which needs to be done on a last-on, first-off basis. So the children in Honolulu will be the last to get presents, but they will be first on the sleigh. Otherwise, Santa would spend all his time digging among the presents to find the right ones, the whole mission would go off-track, and millions of children would end up devastated.   Don't miss the next in this series, a Christmas ops schema devised by Andy Pavlo, VP of research at ClickHouse Labs and Professor of Databaseology at Carnegie Mellon University. ®",
+   "date_published": "2026-12-22T09:35:46+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=250810&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbd888d6",
+   "_first_seen": "2026-12-22T10:16:06+00:00"
   }
  }
 }
