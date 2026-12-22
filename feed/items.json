@@ -1,73 +1,12 @@
 {
- "updated": "2026-12-22T18:17:41+00:00",
+ "updated": "2026-12-22T19:39:39+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-22T11:09:52+00:00",
-  "newest": "2026-12-22T18:13:13+00:00",
-  "new_items": 12
+  "oldest": "2026-12-22T11:51:16+00:00",
+  "newest": "2026-12-22T19:12:51+00:00",
+  "new_items": 7
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e76455c63b2": {
-   "title": "»Ein Hinweis auf die Bildschirmzeit, den man mit einem Klick wegwischen kann, dürfte kaum ausreichen«",
-   "url": "https://www.spiegel.de/netzwelt/apps/ein-hinweis-auf-die-bildschirmzeit-den-man-mit-einem-klick-wegwischen-kann-duerfte-kaum-ausreichen-a-048ad6ed-d3f3-44de-98d4-b5f9aa26f0d4#ref=rss",
-   "content_html": "Wegen Sucht erregender Designs hat die EU-Kommission eine Rekordstrafe gegen TikTok verhängt. Was ist an der App gefährlich? Und was können Eltern und Kinder jetzt tun? Der Überblick.",
-   "date_published": "2026-12-17T18:17:53+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://cdn.prod.www.spiegel.de/images/83ed0c44-83d3-4481-9ac4-ad57e5b243ff_w520_r2.08_fpx68.64_fpy55.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76455c63b2",
-   "_first_seen": "2026-12-17T18:28:13+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645550d31": {
-   "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-   "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-   "content_html": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. \n \nWhat's interesting this week is how little some of these attacks depend on new technology. Old bugs are still paying off.",
-   "date_published": "2026-12-17T19:14:22+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7Z6SCqJVoA-f_DEmWLBSgke6Yy0TZB1LtUZKK6sbZCZwkqbt64WWYWZtmt6T3aO6GQ50lATBv_VvNoQv65F0atZ-bea439drBQOPC8kQXst-19TE213F5QtDvffI6U3ZcfL-5mas0wAGoRtzHnYXPN3dEAaFhypIr-aeVsGL_SoUwF34oSy7_5kvOv-HO/s1600/recap-2026.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645550d31",
-   "_first_seen": "2026-12-17T19:16:14+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764555a0aa": {
-   "title": "Top 5: Die beste Partybox im Test – JBL, Teufel & Co. holen den Club nach Hause",
-   "url": "https://www.heise.de/bestenlisten/testsieger/top-5-die-beste-partybox-im-test-jbl-teufel-und-co-holen-den-club-nach-hause/rbt19wd?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p>Welche ist die beste Partybox? Im Test treten fünf Akku-Boxen von JBL, Teufel, Sony und Marshall an. Eine bringt Clubsound in Garten und Keller.</p>",
-   "date_published": "2026-12-17T19:09:55+00:00",
-   "authors": [
-    {
-     "name": "heise online"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764555a0aa",
-   "_first_seen": "2026-12-17T19:16:14+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645508d54": {
-   "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
-   "url": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
-   "content_html": "<p>The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws.</p> \n<p>The post <a href=\"https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/\">PHP Security Updates Resolve Critical Code Execution Vulnerabilities</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-17T18:46:56+00:00",
-   "authors": [
-    {
-     "name": "Ionut Arghire"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645508d54",
-   "_first_seen": "2026-12-17T19:16:14+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e764568a4c7": {
    "title": "Ihr Kind hängt am Smartphone wie ein Zombie? Jetzt muss TikTok eine Miliardenstrafe dafür zahlen",
    "url": "https://www.spiegel.de/netzwelt/apps/ein-hinweis-auf-die-bildschirmzeit-den-man-mit-einem-klick-wegwischen-kann-duerfte-kaum-ausreichen-a-048ad6ed-d3f3-44de-98d4-b5f9aa26f0d4#ref=rss",
@@ -109,47 +48,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7645696ad6",
-   "_first_seen": "2026-12-17T19:57:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76456a6236": {
-   "title": "US power grid operator warns of rolling blackouts next summer due to datacenter electricity demand",
-   "url": "https://www.theregister.com/on-prem/2026/12/17/us-power-grid-operator-warns-of-rolling-blackouts-next-summer-due-to-datacenter-electricity-demand/5317437",
-   "content_html": "The US’ largest power grid operator wants the authority to throttle electricity demand from new datacenters - and is warning of possible rolling blackouts as early as summer 2027 amid growing pressure on the grid. PJM Interconnection, which serves all or parts of 13 US states from New Jersey to Illinois, as well as Washington, D.C., operates a grid encompassing the world's largest datacenter market in Northern Virginia, just west of the capital. Datacenter demand has helped drive up wholesale power costs across PJM, which rose 75.5 percent year over year in the first quarter of 2026. Growing demand has also helped put PJM at what its senior vice president of operations, Mike Bryson, described as a “reliability crossroads” in a December 16 company blog post. “Since 2023, PJM has been warning that the supply-and-demand balance that keeps power flowing is getting increasingly tight, threatening the reliability that our customers expect,” Bryson reflected. “What we once warned was a growing risk has become an operational reality.” Bryson said that it’s not only power generation that is being taxed across the Interconnection, but also transmission. PJM is aware of and working on both problems, but Bryson believes it will take years for generation and transmission infrastructure to catch up with demand. “Electricity demand is growing rapidly, driven by new data centers and other large energy users … [and] these facilities consume power at virtually constant levels 24 hours a day, seven days a week, year-round,” Bryson explained, adding that the region simply isn’t building transmission or generation capabilities fast enough to keep up. “We expect these conditions to persist until more generation and transmission are in service,” the PJM SVP said, and here comes the big warning: “Until new generation and transmission infrastructure catch up with electricity demand, the region must prepare for the possibility of temporary, controlled customer outages.” Those controlled outages could become a risk as soon as summer 2027 “in the most constrained areas of our footprint,” Bryson said, singling out parts of Maryland, Washington, D.C., and Northern Virginia. The way out PJM manages the power grid in the region it claims as its territory, but it doesn’t own generation facilities or build its own transmission lines. It, instead, balances power on the grid, runs wholesale energy markets, and plans the future of the power grid. Unfortunately, PJM doesn’t have standing authority to simply tell new large commercial customers to cut their power consumption before residential customers face outages. The Department of Energy has issued emergency orders authorizing PJM to direct certain large-load customers, including datacenters, to switch to backup generators. Bryson wants broader standing authority to require new large electricity users to cut consumption or switch to backup power before residential outages become imminent. “PJM needs a solution that allows us, with certainty, to either curtail new large electricity users or direct them to switch to their backup power source,” Bryson said. “Such a tool should be usable before we reach the precipice of widespread controlled service disruptions affecting residential customers, which is how the emergency order for use of backup generation currently works.” Bryson said PJM is working with state policymakers and other regulators to determine what steps can be taken to avoid rolling residential outages in coming years before the supply catches up with the demand. “The electric industry has overcome major reliability challenges before by confronting them directly, planning carefully and acting decisively,” Bryson said. “The challenges before us are significant, but they are not insurmountable.” When asked whether the states PJM operates in had the political appetite to support granting the Interconnection that authority, a spokesperson told The Register that the states do want a \"regional solution,\" something PJM is trying to obtain now. That has to go through the Federal Energy Regulatory Commission (FERC) in the form of an Interim Resource Adequacy Service (IRAS) proposal. PJM has already submitted one IRAS to FERC to get its curtailment right, but it was rejected, the Interconnection spokesperson told us. PJM plans to refile in 2027. \"The states still have the ability to tell data centers to leave the system before residential customers through their state utility tariffs,\" PJM spokesperson Jeffrey Shields explained in an email. \"Both [PJM curtailment power and tariffs] should work in conjunction with one another.\" In other words, there's a furious fight going on in datacenter land to keep bit barns from leaving other grid users in the dark; luckily, it seems there are multiple avenues to avoid rolling blackouts. Whether there's time to get them in place before summer is another matter altogether. ®",
-   "date_published": "2026-12-17T19:35:47+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5275246&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76456a6236",
-   "_first_seen": "2026-12-17T19:57:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76456bcdda": {
-   "title": "Schwachstellensuche mit KI: Airbus zählt 65 besonders kritische Sicherheitslücken",
-   "url": "https://www.golem.de/news/schwachstellensuche-mit-ki-airbus-zaehlt-65-besonders-kritische-sicherheitsluecken-2612-216524.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216524-614751-614749_rc.jpg\" width=\"416\" height=\"234\" alt=\"216524-614751-614749_rc.jpg\">Airbus muss einen deutlichen Anstieg kritischer Fälle in seiner Software verarbeiten und sich auf noch kürzere Reaktionszeiten einstellen. (<a href=\"https://www.golem.de/specials/security/\">Security</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216524&amp;page=1&amp;ts=1797535081\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-17T19:24:24+00:00",
-   "authors": [
-    {
-     "name": "Michael Linden"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76456bcdda",
-   "_first_seen": "2026-12-17T19:57:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76456bd2fd": {
-   "title": "Redis suffers security breach exposing customer database backups",
-   "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/16/redis.jpg\" alt=\"redis.jpg\"></p>Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
-   "date_published": "2026-12-17T19:24:16+00:00",
-   "authors": [
-    {
-     "name": "Bill Toulas"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76456bd2fd",
    "_first_seen": "2026-12-17T19:57:23+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e76456cd9c9": {
@@ -9006,6 +8904,113 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71ba1ea1c3",
    "_first_seen": "2026-12-22T18:17:41+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba2ad684": {
+   "title": "D-you: BSI sorgt sich um Sicherheit der digitalen Brieftasche",
+   "url": "https://www.golem.de/news/d-you-bsi-sorgt-sich-um-sicherheit-der-digitalen-brieftasche-2612-216680.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216680-615523-615521_rc.jpg\" width=\"416\" height=\"234\" alt=\"216680-615523-615521_rc.jpg\">Die deutsche digitale Brieftasche soll am 2. Januar starten. Das Bundesamt für Sicherheit in der Informationstechnik sieht aber noch Optimierungsbedarf. (<a href=\"https://www.golem.de/specials/datenschutz/\">Datenschutz</a>, <a href=\"https://www.golem.de/specials/politik-recht/\">Politik</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216680&amp;page=1&amp;ts=1797966242\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-22T19:12:51+00:00",
+   "authors": [
+    {
+     "name": "Michael Linden"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba2ad684",
+   "_first_seen": "2026-12-22T19:39:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba2bfe63": {
+   "title": "Top 5: Das beste selbstreinigende Katzenklo im Test – mit Geruchsminderung & App",
+   "url": "https://www.heise.de/bestenlisten/testsieger/top-5-das-beste-selbstreinigende-katzenklo-im-test-mit-geruchsminderung-und-app/bbcjzsc?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p>Selbstreinigende Katzenklos bieten im Idealfall sowohl den Vierbeinern als auch dem Haustierbesitzer deutlich mehr Komfort als herkömmliche Katzenklos.</p>",
+   "date_published": "2026-12-22T19:02:48+00:00",
+   "authors": [
+    {
+     "name": "heise online"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba2bfe63",
+   "_first_seen": "2026-12-22T19:39:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba149058": {
+   "title": "German police investigate teen behind AI-built Prime Market drug platform",
+   "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/22/robot.jpg\" alt=\"robot.jpg\"></p>German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
+   "date_published": "2026-12-22T18:57:33+00:00",
+   "authors": [
+    {
+     "name": "Bill Toulas"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba149058",
+   "_first_seen": "2026-12-22T19:39:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba152d28": {
+   "title": "SpaceX: Starship Booster landet nur dank reduzierter Nutzlast",
+   "url": "https://www.golem.de/news/spacex-starship-booster-landet-nur-dank-reduzierter-nutzlast-2612-216659.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216659-615461-615459_rc.jpg\" width=\"416\" height=\"234\" alt=\"216659-615461-615459_rc.jpg\">Das Starship bleibt noch weiter hinter den Leistungsangaben zurück. Seine Zukunft sieht schlechter aus, als es den Anschein macht. Eine Analyse von Frank Wunderlich-Pfeiffer (<a href=\"https://www.golem.de/specials/starship/\">Starship</a>, <a href=\"https://www.golem.de/specials/rechenzentrum/\">Rechenzentrum</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216659&amp;page=1&amp;ts=1797964981\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-22T18:52:00+00:00",
+   "authors": [
+    {
+     "name": "Frank Wunderlich-Pfeiffer"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba152d28",
+   "_first_seen": "2026-12-22T19:39:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba17a09a": {
+   "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+   "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+   "content_html": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. \n \nThe attacker got in late last week and moved through internal systems for 32 hours before being cut off. \n \nThe attacker also read or",
+   "date_published": "2026-12-22T18:30:37+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYsnUafazldnm0KvACdYa1j1dkDtOmE7EguDRizQUmBKF4P2r0DjapJt5TB7rGNJuAjN-doRBrBfqETVXq-xqOHAX6A1oXjhYut83Veoa3IND-VVjbKM3SF7QJ2uFZVKwL-YjwgsQ6M1mnG11ydemCZUgDh0dPdv1TQRsaDpPEdsrD6yEhFAZStN5a-UM/s1600/www.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba17a09a",
+   "_first_seen": "2026-12-22T19:39:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba17a089": {
+   "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+   "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+   "content_html": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. \n \nThe discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026, disguised as an Adobe Sign request lure",
+   "date_published": "2026-12-22T18:30:37+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghmN49fukzWREvUnvYyMl2mIPJu_3KO8z61cKYbhelW8_l4NX3aoeg-Q60WKj0I_BDVbY0NBewfi3HY7LfT6EVNp2tKn1tsONBPzEdg_LgY6SH03jWns_m_6NwZ89O-zFd9EMzWUHKVpDw4Y2VQa3kCKo5RnTjjWSvwkY6wsorN2IyYI7CC6eyUCXFlLlM/s1600/ms365-deamon.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba17a089",
+   "_first_seen": "2026-12-22T19:39:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba10a9d7": {
+   "title": "FTC sues Roblox, alleging it failed to protect children from predators",
+   "url": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children",
+   "content_html": "At the heart of the complaint are the chat features central to Roblox’s gameplay, which allow users to interact with other players.",
+   "date_published": "2026-12-22T18:21:42+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/oberon_copeland_veryinformed_com_T_Wc_T7g_G59js_unsplash_924e6c630a.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba10a9d7",
+   "_first_seen": "2026-12-22T19:39:39+00:00"
   }
  }
 }
