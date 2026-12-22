@@ -1,91 +1,12 @@
 {
- "updated": "2026-12-22T05:33:05+00:00",
+ "updated": "2026-12-22T06:24:21+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-21T12:52:20+00:00",
-  "newest": "2026-12-22T05:30:34+00:00",
+  "oldest": "2026-12-21T12:59:49+00:00",
+  "newest": "2026-12-22T06:22:58+00:00",
   "new_items": 3
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7646f90ee0": {
-   "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
-   "content_html": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. \n \nThe vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to bypass authentication and execute any requests as an administrator. \n \nPatches for the vulnerability",
-   "date_published": "2026-12-17T06:07:51+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3fOj-YnV9sy8CJ8T8i8MyN-KRti0-PFMUxq2s9QA3_VKmsRHOabRgrn2ikkOE63E_5zSH-yBLukKVMbZDZ3khgjSbVBLBjZ12G1bSUGZ9wk_q0de6I_Z3NluLpiCZ7V_cozchu14TQ6gtfJSgrEnAGg08m4FHskAVihbVsLWMWzSO8I8-nkjwGt23wGu-/s1600/fortinet.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646f90ee0",
-   "_first_seen": "2026-12-17T06:08:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646f932fc": {
-   "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
-   "content_html": "A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.",
-   "date_published": "2026-12-17T06:06:33+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blta11624e3095180d4/6b22e95b4cf21522b00a6cf9/Saudi_money-Mohamed_Alhamami-Getty.jpg?width=1600&amp;quality=80&amp;disable=upscale"
-    }
-   ],
-   "authors": [
-    {
-     "name": "Nate Nelson"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646f932fc",
-   "_first_seen": "2026-12-17T06:08:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646f95d9a": {
-   "title": "Beschwerde im Sampling-Streit um Kraftwerk-Beat unzulässig",
-   "url": "https://www.heise.de/news/Beschwerde-im-Sampling-Streit-um-Kraftwerk-Beat-unzulaessig-11563834.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Beschwerde-im-Sampling-Streit-um-Kraftwerk-Beat-unzulaessig-11563834.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/1/9/6/shutterstock_1865015590-513af902d9aa4609.jpeg\" alt=\"Statue der Justitia mit Waage und verbundenen Augen.\"></a></p><p>Seit fast 30 Jahren wandert der Streit um ein Kraftwerk-Sample durch die Instanzen. Das Bundesverfassungsgericht setzt wohl den Schlusspunkt.</p>",
-   "date_published": "2026-12-17T06:05:01+00:00",
-   "authors": [
-    {
-     "name": "dpa"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646f95d9a",
-   "_first_seen": "2026-12-17T06:08:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646fb6181": {
-   "title": "Teslas Cybercab-Robotaxi verirrt sich in Fußgängerpromenade",
-   "url": "https://www.heise.de/news/Teslas-Cybercab-Robotaxi-verirrt-sich-in-Fussgaengerpromenade-11563824.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Teslas-Cybercab-Robotaxi-verirrt-sich-in-Fussgaengerpromenade-11563824.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/1/9/1/Cybercab_66-42aed2f38f23d926.jpeg\" alt=\"Tesla unterwegs auf einer Straße. Fußgänger laufen herum.\"></a></p><p>Kurz nach dem Debüt der fahrerlosen Cybercabs in Miami gibt es einen Zwischenfall: Den Wagen zieht es an den Strand.</p>",
-   "date_published": "2026-12-17T05:46:10+00:00",
-   "authors": [
-    {
-     "name": "dpa"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646fb6181",
-   "_first_seen": "2026-12-17T06:08:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646e476bd": {
-   "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
-   "url": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2025/11/funding-investment-market-1.jpeg\" alt=\"funding-investment-market-1.jpeg\"></p><p>The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure.</p> \n<p>The post <a href=\"https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/\">Irregular Bags $200 Million at $1.5 Billion Valuation</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-17T05:36:19+00:00",
-   "authors": [
-    {
-     "name": "SecurityWeek News"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646e476bd",
-   "_first_seen": "2026-12-17T06:08:23+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7646fc9f5b": {
    "title": "Gefechtsführungssystem Delta: Kriegssoftware der Ukraine weckt Interesse der Bundeswehr",
    "url": "https://www.golem.de/news/gefechtsfuehrungssystem-delta-kriegssoftware-der-ukraine-weckt-interesse-der-bundeswehr-2612-216474.html",
@@ -136,32 +57,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7646ff2487",
-   "_first_seen": "2026-12-17T07:01:27+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646ffd0f9": {
-   "title": "Anzeige: Mit KI Software nachbauen - ohne Programmierkenntnisse",
-   "url": "https://www.golem.de/news/anzeige-mit-ki-software-nachbauen-ohne-programmierkenntnisse-2612-216407.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216407-614185-614183_rc.jpg\" width=\"416\" height=\"234\" alt=\"216407-614185-614183_rc.jpg\">Reverse Engineering mit KI ermöglicht es, einzelne Softwarefunktionen ohne Programmierkenntnisse nachzubauen. Ein Online-Workshop zeigt die praktische Umsetzung. (<a href=\"https://www.golem.de/specials/golemakademie/\">Golem Karrierewelt</a>, <a href=\"https://www.golem.de/specials/programmiersprache/\">Programmiersprachen</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216407&amp;page=1&amp;ts=1797488102\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-17T06:19:19+00:00",
-   "authors": [
-    {
-     "name": "Golem Karrierewelt"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646ffd0f9",
-   "_first_seen": "2026-12-17T07:01:27+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646f84134": {
-   "title": "Viele würden ihren Job gern aus dem Ausland erledigen",
-   "url": "https://www.heise.de/news/Viele-wuerden-ihren-Job-gern-aus-dem-Ausland-erledigen-11563830.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Viele-wuerden-ihren-Job-gern-aus-dem-Ausland-erledigen-11563830.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/1/9/4/Homeoffice-dd6a43b58d77dc76.jpeg\" alt=\"Mensch am Laptop mit Kaffeetasse in der Hand.\"></a></p><p>Viele Arbeitnehmer wünschen sich, Arbeit und Urlaub miteinander zu verbinden – besonders im Winter. Doch viele Arbeitgeber gestatten das nicht.</p>",
-   "date_published": "2026-12-17T06:15:16+00:00",
-   "authors": [
-    {
-     "name": "dpa"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646f84134",
    "_first_seen": "2026-12-17T07:01:27+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e7646f5e4b1": {
@@ -9474,6 +9369,45 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bbbe25d6",
    "_first_seen": "2026-12-22T05:33:05+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbb63a2a": {
+   "title": "Anzeige: KI-Governance im Unternehmen aufbauen und Risiken bewerten",
+   "url": "https://www.golem.de/news/anzeige-ki-governance-im-unternehmen-aufbauen-und-risiken-bewerten-2612-216424.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216424-614261-614259_rc.jpg\" width=\"416\" height=\"234\" alt=\"216424-614261-614259_rc.jpg\">KI-Governance schafft klare Zuständigkeiten für den Einsatz künstlicher Intelligenz. Ein Workshop zeigt, wie Unternehmen Risiken bewerten und Freigabeprozesse gestalten. (<a href=\"https://www.golem.de/specials/golemakademie/\">Golem Karrierewelt</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216424&amp;page=1&amp;ts=1797920104\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-22T06:22:58+00:00",
+   "authors": [
+    {
+     "name": "Golem Karrierewelt"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbb63a2a",
+   "_first_seen": "2026-12-22T06:24:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbb63a27": {
+   "title": "GPT-Ada: OpenAI gibt Super-KI nur für Partner frei",
+   "url": "https://www.golem.de/news/gpt-ada-openai-gibt-super-ki-nur-fuer-partner-frei-2612-216628.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216628-615267-615265_rc.jpg\" width=\"416\" height=\"234\" alt=\"216628-615267-615265_rc.jpg\">OpenAI öffnet Voyager zunächst nur für Partner. GPT-Ada verspricht viel, doch unabhängige Belege für den Nutzen fehlen noch. (<a href=\"https://www.golem.de/specials/openai/\">OpenAI</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216628&amp;page=1&amp;ts=1797920101\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-22T06:22:58+00:00",
+   "authors": [
+    {
+     "name": "Andreas Donath"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbb63a27",
+   "_first_seen": "2026-12-22T06:24:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbb05c56": {
+   "title": "Starship: Fangversuch bei 16. Testflug gelungen",
+   "url": "https://www.heise.de/news/Starship-Fangversuch-bei-16-Testflug-gelungen-11568956.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Starship-Fangversuch-bei-16-Testflug-gelungen-11568956.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/7/7/7/Starship-6a8bb23ad8dc3788.jpeg\" alt=\"Starship kurz nach dem Start. Sicht von der Raketenspitze nach unten.\"></a></p><p>Elon Musk ist seinem Ziel, den Mars zu erschließen, näher gekommen. Der 16. Testflug begann mit einem Teilerfolg.</p>",
+   "date_published": "2026-12-22T06:00:40+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbb05c56",
+   "_first_seen": "2026-12-22T06:24:21+00:00"
   }
  }
 }
