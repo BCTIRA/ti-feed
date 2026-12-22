@@ -1,92 +1,12 @@
 {
- "updated": "2026-12-22T17:33:58+00:00",
+ "updated": "2026-12-22T18:17:41+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-22T10:13:59+00:00",
-  "newest": "2026-12-22T17:31:05+00:00",
-  "new_items": 9
+  "oldest": "2026-12-22T11:09:52+00:00",
+  "newest": "2026-12-22T18:13:13+00:00",
+  "new_items": 12
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7645582613": {
-   "title": "Nordkorea stiehlt Kryptogeld für 8 Milliarden Dollar – Rekordjahr für Diebe",
-   "url": "https://www.heise.de/news/Nordkorea-stiehlt-Kryptogeld-fuer-8-Milliarden-Dollar-Rekordjahr-fuer-Diebe-11565090.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Nordkorea-stiehlt-Kryptogeld-fuer-8-Milliarden-Dollar-Rekordjahr-fuer-Diebe-11565090.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/8/2/9/shutterstock_1976944238-4b864a8a84319105.jpeg\" alt=\"Eine goldene Bitcoin-Münze bricht in mehrere Teile auseinander.\"></a></p><p>Für Cyberkriminelle, die es auf Kryptogeld abgesehen haben, war 2026 das mit Abstand erfolgreichste Jahr. Der Großteil geht auf das Konto eines Staates.</p>",
-   "date_published": "2026-12-17T17:50:42+00:00",
-   "authors": [
-    {
-     "name": "Martin Holland"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645582613",
-   "_first_seen": "2026-12-17T17:51:08+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645582612": {
-   "title": "Mobilfunk: Bundesnetzagentur will 5G-Auktion nicht wiederholen",
-   "url": "https://www.heise.de/news/5G-Auktion-Bundesnetzagentur-legt-Entwurf-fuer-rechtskonforme-Vergabe-vor-11565078.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/5G-Auktion-Bundesnetzagentur-legt-Entwurf-fuer-rechtskonforme-Vergabe-vor-11565078.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/8/2/3/533769632_0719b8dd11-30adf719212b7e37.jpeg\" alt=\"Mann mit Sonnebrille und Helm erklimmt einen Funkturm\"></a></p><p>Wegen Mauscheleien waren die Vergaberegeln der 5G-Auktion von 2019 rechtswidrig. Nun legt die Bundesnetzagentur einen Entwurf vor, wie sie das heilen will.</p>",
-   "date_published": "2026-12-17T17:50:42+00:00",
-   "authors": [
-    {
-     "name": "Volker Briegleb"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645582612",
-   "_first_seen": "2026-12-17T17:51:08+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764558fd64": {
-   "title": "Snowpod: 3D-Drucker für Edelstahl bei Kickstarter",
-   "url": "https://www.golem.de/news/snowpod-3d-drucker-fuer-edelstahl-bei-kickstarter-2612-216490.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216490-614588-614586_rc.jpg\" width=\"416\" height=\"234\" alt=\"216490-614588-614586_rc.jpg\">Der Snowpod soll Metallpulver schichtweise zu belastbaren Bauteilen verschmelzen. Noch wird das Gerät über Kickstarter finanziert. (<a href=\"https://www.golem.de/specials/3d-drucker/\">3D-Drucker</a>, <a href=\"https://www.golem.de/specials/wirtschaft/\">Wirtschaft</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216490&amp;page=1&amp;ts=1797529321\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-17T17:45:06+00:00",
-   "authors": [
-    {
-     "name": "Michael Linden"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764558fd64",
-   "_first_seen": "2026-12-17T17:51:08+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76455a3f87": {
-   "title": "Oracle squashes critical database bug that's been lurking since 2002",
-   "url": "https://www.theregister.com/security/2026/12/17/oracle-squashes-critical-database-bug-thats-been-lurking-since-2002/5317373",
-   "content_html": "Oracle has patched a critical flaw dating back to the Windows XP era that could let attackers remotely execute code without a database username or password. Security researchers at Xint this week disclosed details of the vulnerability, tracked as CVE-2026-127507 and dubbed Oracle24Shell on account of its 24 years in the codebase. The bug carries a CVSS severity score of 9.8 out of 10. The researchers traced the flaw back to Oracle Database 9.2.0.1, released in 2002, and found it still present in Oracle Database Free 23.26.3. The bug resides in Oracle XML DB (XDB), a component of the database software that handles XML data and supports web-based access. An error in the way the software processes authentication requests allows an attacker to corrupt memory before their credentials are even checked. Xint demonstrated command execution as the oracle operating-system account against a default installation of Oracle Database Free 23.26.3 on x86-64 Linux. The researchers said the exploit required network access to the database listener and knowledge of the XDB service name, but no valid credentials. The researchers reckon the bug escaped scrutiny for so long because it sat in a relatively neglected part of the software, with much of the security research into Oracle Database over the past two decades focused on its core functions. Xint, which specializes in AI-powered vulnerability discovery, warned that advances in the technology could leave other long-overlooked bits of enterprise software ripe for exploitation. \"As the cyber offense and defense capabilities of AI – particularly open-weight models – continue to advance, attacks targeting vulnerabilities in overlooked auxiliary features are expected to increase over the next three to six months,\" the researchers said. Oracle addressed the vulnerability in its December Critical Security Patch Update, released on Tuesday, which included 305 new security patches across its product portfolio. Big Red lists the affected supported database releases as versions 19.3 through 19.32, 21.3 through 21.24, and 23.4.0 through 23.26.3. Given the vintage of the vulnerable code, organizations still running long-retired versions of Oracle Database have cause for concern too. Xint identifies fixes in 19.33 and 23.26.4, with a December security patch available for 21.x. Oracle doesn't routinely test unsupported releases for the bugs addressed in its patch updates and advises customers still running these versions to upgrade. NHS England has assessed future exploitation as likely and advised affected organizations to apply patches within 72 hours, citing NCSC vulnerability management guidance. Those unable to patch immediately are advised to limit network access to affected services, although Oracle cautions that doing so could interfere with the operation of some applications. The Register has contacted Oracle for comment. ®",
-   "date_published": "2026-12-17T17:36:28+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=228993&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76455a3f87",
-   "_first_seen": "2026-12-17T17:51:08+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76455a7171": {
-   "title": "Kompakter Elektro-SUV: Cupra Raval Delta - kleiner Elektro-SUV könnte 2027 kommen",
-   "url": "https://www.golem.de/news/kompakter-elektro-suv-cupra-raval-delta-kleiner-elektro-suv-koennte-2027-kommen-2612-216522.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216522-614735-614733_rc.jpg\" width=\"416\" height=\"234\" alt=\"216522-614735-614733_rc.jpg\">Cupra arbeitet offenbar an einem kompakten Elektro-SUV auf Basis des Raval. Ein Marktstart Ende 2027 ist möglich. (<a href=\"https://www.golem.de/specials/cupra/\">Cupra</a>, <a href=\"https://www.golem.de/specials/elektroauto/\">Elektroauto</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216522&amp;page=1&amp;ts=1797528302\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-17T17:35:07+00:00",
-   "authors": [
-    {
-     "name": "Andreas Donath"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76455a7171",
-   "_first_seen": "2026-12-17T17:51:08+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76455a878e": {
-   "title": "Germany sends Android device alerts to Keenadu malware victims",
-   "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/17/alert.jpg\" alt=\"alert.jpg\"></p>Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
-   "date_published": "2026-12-17T17:34:32+00:00",
-   "authors": [
-    {
-     "name": "Bill Toulas"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76455a878e",
-   "_first_seen": "2026-12-17T17:51:08+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e76455c63b2": {
    "title": "»Ein Hinweis auf die Bildschirmzeit, den man mit einem Klick wegwischen kann, dürfte kaum ausreichen«",
    "url": "https://www.spiegel.de/netzwelt/apps/ein-hinweis-auf-die-bildschirmzeit-den-man-mit-einem-klick-wegwischen-kann-duerfte-kaum-ausreichen-a-048ad6ed-d3f3-44de-98d4-b5f9aa26f0d4#ref=rss",
@@ -100,60 +20,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76455c63b2",
-   "_first_seen": "2026-12-17T18:28:13+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76455d4ec6": {
-   "title": "Kapazitätsmarkt soll drohende Stromlücken ab 2032 abfedern",
-   "url": "https://www.heise.de/news/Dunkelflauten-und-Netzengpaesse-Deutschland-droht-Versorgungsrisiko-11565146.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Dunkelflauten-und-Netzengpaesse-Deutschland-droht-Versorgungsrisiko-11565146.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/8/5/7/shutterstock_1932536813-252a9c53e1bd5743.jpeg\" alt=\"Strommasten vor einem hellen Himmel\"></a></p><p>Die Bundesnetzagentur sieht bis 2037 steigende Risiken bei Dunkelflauten und Netzengpässen. Die Regierung setzt auf Ausschreibungen und einen Kapazitätsmarkt.</p>",
-   "date_published": "2026-12-17T18:11:03+00:00",
-   "authors": [
-    {
-     "name": "Stefan Krempl"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76455d4ec6",
-   "_first_seen": "2026-12-17T18:28:13+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76455d4ebf": {
-   "title": "Enormer Anstieg: Kryptogeld im Wert von 10 Milliarden US-Dollar gestohlen",
-   "url": "https://www.heise.de/news/Nordkorea-stiehlt-Kryptogeld-fuer-8-Milliarden-Dollar-Rekordjahr-fuer-Diebe-11565090.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Nordkorea-stiehlt-Kryptogeld-fuer-8-Milliarden-Dollar-Rekordjahr-fuer-Diebe-11565090.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/8/2/9/shutterstock_1976944238-4b864a8a84319105.jpeg\" alt=\"Eine goldene Bitcoin-Münze bricht in mehrere Teile auseinander.\"></a></p><p>Für Cyberkriminelle, die es auf Kryptogeld abgesehen haben, war 2026 das mit Abstand erfolgreichste Jahr. Der Großteil geht auf das Konto eines Staates.</p>",
-   "date_published": "2026-12-17T18:11:03+00:00",
-   "authors": [
-    {
-     "name": "Martin Holland"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76455d4ebf",
-   "_first_seen": "2026-12-17T18:28:13+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76455f75dd": {
-   "title": "Anzeige: Cyber Resilience Act in der Produktentwicklung umsetzen",
-   "url": "https://www.golem.de/news/anzeige-cyber-resilience-act-in-der-produktentwicklung-umsetzen-2612-216408.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216408-614189-614187_rc.jpg\" width=\"416\" height=\"234\" alt=\"216408-614189-614187_rc.jpg\">Der Cyber Resilience Act stellt Hersteller vor technische Herausforderungen. Ein zweitägiger Workshop zeigt, wie sich Sicherheitsanforderungen in die Produktentwicklung integrieren lassen. (<a href=\"https://www.golem.de/specials/golemakademie/\">Golem Karrierewelt</a>, <a href=\"https://www.golem.de/specials/serverapps/\">Server-Applikationen</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216408&amp;page=1&amp;ts=1797529502\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-17T17:55:44+00:00",
-   "authors": [
-    {
-     "name": "Golem Karrierewelt"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76455f75dd",
-   "_first_seen": "2026-12-17T18:28:13+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76455fb40a": {
-   "title": "Canada’s Alberta province says citizen data stolen during cyberattack",
-   "url": "https://therecord.media/canada-alberta-cyberattack-data",
-   "content_html": "More than five million residents of Canada’s Alberta province were warned on Wednesday evening of a cyberattack on the local government that exposed personal information.",
-   "date_published": "2026-12-17T17:53:55+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/Calgary_313c0f4980.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76455fb40a",
    "_first_seen": "2026-12-17T18:28:13+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e7645550d31": {
@@ -8982,6 +8848,164 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71ba1bf391",
    "_first_seen": "2026-12-22T17:33:58+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba11aaa5": {
+   "title": "Fruchtfliegen: 30 Aminosäuren lenken Enzymkomplex zu Entwicklungsgenen",
+   "url": "https://www.heise.de/news/Fruchtfliegen-30-Aminosaeuren-lenken-Enzymkomplex-zu-Entwicklungsgenen-11567396.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Fruchtfliegen-30-Aminosaeuren-lenken-Enzymkomplex-zu-Entwicklungsgenen-11567396.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/9/8/2/drosophila__2_-2a8931521c45808d.png\" alt=\"Die Aufnahmen zeigen erwachsene männliche Fruchtfliegen (Drosophila melanogaster). Links ist eine normal entwickelte Fliege (Wildtyp) zu sehen. Fehlt der Asx-PHD-Finger (Mitte) oder das Partnerprotein Sba (rechts), entwickeln sich die Tiere zwar weitgehend normal, zeigen aber leichte Fehlbildungen und Pigmentierungsänderungen an einzelnen Hinterleibssegmenten (Pfeilspitzen, Stern und Pfeil).\"></a></p><p>Ein kurzer Abschnitt im Protein Asx verbindet PR-DUB mit dem DNA-bindenden Protein Pho. Forschende zeigen, warum das für die Genregulation wichtig ist.</p>",
+   "date_published": "2026-12-22T18:13:13+00:00",
+   "authors": [
+    {
+     "name": "Marie-Claire Koch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba11aaa5",
+   "_first_seen": "2026-12-22T18:17:41+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba11aaa2": {
+   "title": "„Zelda“-Film: Nintendo zeigt ersten Trailer mit Link, Zelda und Ganondorf",
+   "url": "https://www.heise.de/news/Erster-Trailer-zum-Zelda-Film-So-sehen-Link-Zelda-und-Ganondorf-aus-11569981.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Erster-Trailer-zum-Zelda-Film-So-sehen-Link-Zelda-und-Ganondorf-aus-11569981.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/2/9/7/zelda1-99fa4f17c2f95af9.jpeg\" alt=\"Prinzessin Zelda (Bo Bragason) mit Pfeil und Bogen\"></a></p><p>Blutmond, Master-Schwert, Zora: Die ersten Filmszenen stecken voller Anspielungen auf die Spiele. Im Kino läuft der Film ab 29. April 2027.</p>",
+   "date_published": "2026-12-22T18:13:13+00:00",
+   "authors": [
+    {
+     "name": "Dr. Volker Zota"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba11aaa2",
+   "_first_seen": "2026-12-22T18:17:41+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba11b78c": {
+   "title": "KI-Chips: Intel sichert sich Milliarden-Zusagen für Crescent Island in China",
+   "url": "https://www.golem.de/news/ki-chips-intel-sichert-sich-milliarden-zusagen-fuer-crescent-island-in-china-2612-216679.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216679-615519-615517_rc.jpg\" width=\"416\" height=\"234\" alt=\"216679-615519-615517_rc.jpg\">Große Cloud-Anbieter in China sollen den Kauf von über 2 Millionen Crescent-Island-Chips von Intel zugesagt haben. Doch der US-Kongress könnte das Geschäft noch verhindern. (<a href=\"https://www.golem.de/specials/intel/\">Intel</a>, <a href=\"https://www.golem.de/specials/cuda/\">Cuda</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216679&amp;page=1&amp;ts=1797962641\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-22T18:12:48+00:00",
+   "authors": [
+    {
+     "name": "Achim Sawall"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba11b78c",
+   "_first_seen": "2026-12-22T18:17:41+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba11b77b": {
+   "title": "Krise: EZB rät wegen Cyberangriffen auf Banken zu Bargeldvorrat",
+   "url": "https://www.golem.de/news/krise-ezb-raet-wegen-cyberangriffen-auf-banken-zu-bargeldvorrat-2612-216677.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216677-615507-615505_rc.jpg\" width=\"416\" height=\"234\" alt=\"216677-615507-615505_rc.jpg\">Banken werden häufiger Ziel von Cyberangriffen. EZB-Aufseherin Anneli Tuominen empfiehlt deshalb, genug Bargeld vorrätig zu haben. (<a href=\"https://www.golem.de/specials/online-banking/\">Onlinebanking</a>, <a href=\"https://www.golem.de/specials/finanzsoftware/\">Finanzsoftware</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216677&amp;page=1&amp;ts=1797962581\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-22T18:12:48+00:00",
+   "authors": [
+    {
+     "name": "Michael Linden"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba11b77b",
+   "_first_seen": "2026-12-22T18:17:41+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba12d619": {
+   "title": "Erster Trailer zum „Zelda“-Film: So sehen Link, Zelda und Ganondorf aus",
+   "url": "https://www.heise.de/news/Erster-Trailer-zum-Zelda-Film-So-sehen-Link-Zelda-und-Ganondorf-aus-11569981.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Erster-Trailer-zum-Zelda-Film-So-sehen-Link-Zelda-und-Ganondorf-aus-11569981.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/2/9/7/zelda1-99fa4f17c2f95af9.jpeg\" alt=\"Prinzessin Zelda (Bo Bragason) mit Pfeil und Bogen\"></a></p><p>Blutmond, Master-Schwert, Zora: Die ersten Filmszenen stecken voller Anspielungen auf die Spiele. Im Kino läuft der Film ab 29. April 2027.</p>",
+   "date_published": "2026-12-22T18:03:58+00:00",
+   "authors": [
+    {
+     "name": "Dr. Volker Zota"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba12d619",
+   "_first_seen": "2026-12-22T18:17:41+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba1c08e5": {
+   "title": "Linux auf Apple Silicon: Aurora-Beta für Macs mit M1 bis M6 und A18 Pro",
+   "url": "https://www.heise.de/news/Linux-auf-Apple-Silicon-Aurora-Beta-fuer-Macs-mit-M1-bis-M6-und-A18-Pro-11569909.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Linux-auf-Apple-Silicon-Aurora-Beta-fuer-Macs-mit-M1-bis-M6-und-A18-Pro-11569909.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/2/6/1/CleanShot_2026-12-22_at_17.55.42-1b563440096d8070.jpeg\" alt=\"Ein Laptop zeigt eine Webseite mit dem Text Linux und Windows on Apple Silicon.\"></a></p><p>Das auf Asahi aufbauende Projekt Aurora installiert Linux neben macOS auf Apple-Silicon-Macs. Vieles ist aber noch ungetestet.</p>",
+   "date_published": "2026-12-22T17:54:27+00:00",
+   "authors": [
+    {
+     "name": "Malte Kirchner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba1c08e5",
+   "_first_seen": "2026-12-22T18:17:41+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba1c2843": {
+   "title": "USPS confirms cyberattack after extortion group claims theft of customer, employee data",
+   "url": "https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/",
+   "content_html": "<p>The U.S. Postal Service said it investigated and contained a cyberattack after a data theft extortion group calling itself “The Cabal” claimed to have stolen customer, employee and financial data from the agency.</p> \n \n \n \n<p>In a statement to CyberScoop, the Postal Service said it initiated its “established cybersecurity incident response procedures” upon identifying suspicious activity and “took appropriate steps to investigate, contain, and remediate the activity.”</p> \n \n \n \n<p>“The incident has been contained, and remediation measures have been implemented,” the agency told CyberScoop, adding that investigators have found “no indication of a widespread attack against the Postal Service enterprise” and that systems “remain available and operational” through the holiday season.</p> \n \n \n \n<p>The agency did not respond to CyberScoop’s questions about when the intrusion occurred, or whether the group’s claims were accurate. The Cabal listed USPS on its extortion site earlier this week, offering an archive of commercial mailer records, verified addresses, USPS staff directories and postage payments, in standard spreadsheet-style formats.</p> \n \n \n \n<p>The group says it holds the full databases and is demanding payment to release the sample. </p> \n \n \n \n<figure><img height=\"771\" width=\"1352\" alt=\"A screenshot of The Cabal's dark web blog, listing a tranche of data from the U.S. Postal Service.\" src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/Screenshot-2026-12-22-at-11.35.22-AM.png\"></figure> \n \n \n \n<p>The Cabal is a relatively new data extortion new group that has claimed responsibility for recent breaches at <a href=\"https://help.doordash.com/en-us/consumers/article/november-2026-security-incident\">DoorDash</a> and <a href=\"https://www.nestle.com/ask-nestle/our-company/answers/cyber-security-incident\">Nestlé</a>. According to the breach notification service Have I Been Pwned, the data allegedly stolen in those incidents included about <a href=\"https://haveibeenpwned.com/Breach/DoorDash2026\">274 million</a> and <a href=\"https://haveibeenpwned.com/Breach/Nestle\">1 million</a> unique email addresses, respectively.</p> \n \n \n \n<p>The disclosure makes the Postal Service the latest federal agency to report a breach, following the departments of <a href=\"https://www.nbcnews.com/politics/national-security/state-department-payment-tool-shuts-hack-sources-say-rcna613305\">State</a>, <a href=\"https://cyberscoop.com/fincen-investigates-cybersecurity-incident-systems-offline/\">Treasury</a>, <a href=\"https://defensescoop.com/2026/12/04/cyber-experts-call-for-accountability-following-cloud-one-breach/\">Defense</a>, and <a href=\"https://www.nbcnews.com/politics/national-security/agriculture-department-breached-hackers-sources-say-rcna610497\">Agriculture</a>, along with <a href=\"https://cyberscoop.com/kash-patel-fbi-ncic-database-hack/\">the FBI</a>, <a href=\"https://cyberscoop.com/cia-odni-osint-data-breach/\">the CIA</a> and the <a href=\"https://cyberscoop.com/bae-systems-cybersecurity-incident-us-bankruptcy-courts/\">U.S. Courts’ bankruptcy systems</a>.</p> \n \n \n \n<p>The broader wave has been linked to widely exploited vulnerabilities and <a href=\"https://cyberscoop.com/ai-powered-cyberattacks-artex-cyberstrike-ai-xalgorix-security-hygiene/\">agentic offensive frameworks</a> that give attackers highly automated tools to leverage those vulnerabilities.</p> \n<p>The post <a href=\"https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/\">USPS confirms cyberattack after extortion group claims theft of customer, employee data</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
+   "date_published": "2026-12-22T17:53:23+00:00",
+   "authors": [
+    {
+     "name": "Greg Otto"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba1c2843",
+   "_first_seen": "2026-12-22T18:17:41+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba1c4798": {
+   "title": "UK Labour Party confirms member data ‘accessed’ in cyber incident",
+   "url": "https://therecord.media/uk-labor-party-data-breach",
+   "content_html": "In an email to members seen by Recorded Future News, the party said some personal data belonging to Labour Party members and to supporters was compromised.",
+   "date_published": "2026-12-22T17:52:26+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/uk_labour_party_logo_98e248cfa5.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba1c4798",
+   "_first_seen": "2026-12-22T18:17:41+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba1c5e94": {
+   "title": "Anzeige: NIS 2 in bestehende Sicherheitskonzepte integrieren",
+   "url": "https://www.golem.de/news/anzeige-nis-2-in-bestehende-sicherheitskonzepte-integrieren-2612-216425.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216425-614265-614263_rc.jpg\" width=\"416\" height=\"234\" alt=\"216425-614265-614263_rc.jpg\">Die Umsetzung von NIS 2 erfordert einen Abgleich mit bestehenden Sicherheitskonzepten. Ein Workshop zeigt, wie Unternehmen ihr Risikomanagement entsprechend anpassen. (<a href=\"https://www.golem.de/specials/golemakademie/\">Golem Karrierewelt</a>, <a href=\"https://www.golem.de/specials/unternehmenssoftware/\">Unternehmenssoftware</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216425&amp;page=1&amp;ts=1797961502\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-22T17:51:42+00:00",
+   "authors": [
+    {
+     "name": "Golem Karrierewelt"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba1c5e94",
+   "_first_seen": "2026-12-22T18:17:41+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba1c5e92": {
+   "title": "5G-Ausbau: Telekom modernisiert in 2027 offenbar Tausende Standorte mit Huawei",
+   "url": "https://www.golem.de/news/5g-ausbau-telekom-modernisiert-in-2027-offenbar-tausende-standorte-mit-huawei-2612-216678.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216678-615515-615513_rc.jpg\" width=\"416\" height=\"234\" alt=\"216678-615515-615513_rc.jpg\">Milliardeninvestition trotz drohendem Bann: Im Großprojekt Nemo rüstet die Telekom 2027 Tausende Mobilfunkstandorte auf, überwiegend mit Technik von Huawei. (<a href=\"https://www.golem.de/specials/telekom/\">Telekom</a>, <a href=\"https://www.golem.de/specials/huawei/\">Huawei</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216678&amp;page=1&amp;ts=1797961262\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-22T17:51:42+00:00",
+   "authors": [
+    {
+     "name": "Achim Sawall"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba1c5e92",
+   "_first_seen": "2026-12-22T18:17:41+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba1ea1c5": {
+   "title": "Facebook-Fanpage: Vergleich statt Rechtsklarheit",
+   "url": "https://www.heise.de/news/Facebook-Fanpage-Vergleich-statt-Rechtsklarheit-11569969.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Facebook-Fanpage-Vergleich-statt-Rechtsklarheit-11569969.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/2/9/1/shutterstock_558937273-ca92dd98a886f9bf.jpeg\" alt=\"Eine Lupe vergrößert den Schriftzug Facebook auf einem Bildschirm.\"></a></p><p>Der jahrelange Streit zwischen Bundesdatenschutzbeauftragtem und Bundesregierung um eine Facebook-Fanpage endet mit einem Vergleich.</p>",
+   "date_published": "2026-12-22T17:34:36+00:00",
+   "authors": [
+    {
+     "name": "Falk Steiner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba1ea1c5",
+   "_first_seen": "2026-12-22T18:17:41+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba1ea1c3": {
+   "title": "Megakamera des ELT empfängt erstes Licht",
+   "url": "https://www.heise.de/news/Max-Planck-Institut-testet-Kamera-fuer-Riesenteleskop-11569883.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Max-Planck-Institut-testet-Kamera-fuer-Riesenteleskop-11569883.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/2/4/8/000_ausschnitt-583742e587393aab.jpeg\" alt=\"Das Instrument Micado im MPE in Garching\"></a></p><p>Die 20-Tonnen-Kamera des Extremely Large Telescope hat ihre erste Aufnahme geliefert. Das Bild zeigt allerdings keine Sterne. \n</p>",
+   "date_published": "2026-12-22T17:34:36+00:00",
+   "authors": [
+    {
+     "name": "Werner Pluta"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba1ea1c3",
+   "_first_seen": "2026-12-22T18:17:41+00:00"
   }
  }
 }
