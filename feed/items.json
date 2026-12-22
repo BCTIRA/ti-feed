@@ -1,194 +1,12 @@
 {
- "updated": "2026-12-22T11:00:15+00:00",
+ "updated": "2026-12-22T11:46:38+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-21T16:07:10+00:00",
-  "newest": "2026-12-22T10:57:34+00:00",
-  "new_items": 5
+  "oldest": "2026-12-21T17:08:29+00:00",
+  "newest": "2026-12-22T11:40:54+00:00",
+  "new_items": 11
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e76451c1aae": {
-   "title": "heise+ | MS-Office-Dateien in LibreOffice: Font-Probleme beheben",
-   "url": "https://www.heise.de/ratgeber/MS-Office-Dateien-in-LibreOffice-Font-Probleme-beheben-11466298.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "content_html": "<p><a href=\"https://www.heise.de/ratgeber/MS-Office-Dateien-in-LibreOffice-Font-Probleme-beheben-11466298.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/1/7/1/7/1/8/swi.MS_Office-2036981025-uwei_ONLINE-a939ca0c8b58a7c2.jpeg\" alt=\"Zwei Hände halten Löffel mit Buchstaben über einem Suppenteller\"></a></p><p>Kaputte Layouts in MS-Office-Dokumenten, die in LibreOffice geladen werden, haben oft mit fehlenden Schriften zu tun. So greifen Sie kontrollierend ein.</p>",
-   "date_published": "2026-12-17T11:05:58+00:00",
-   "authors": [
-    {
-     "name": "Stefan Wischner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76451c1aae",
-   "_first_seen": "2026-12-17T11:07:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76451c93b3": {
-   "title": "IRL-Livestreams: Wenn die Bloßstellung von Passanten zum Geschäftsmodell wird",
-   "url": "https://www.golem.de/news/irl-livestreams-wenn-die-blossstellung-von-passanten-zum-geschaeftsmodell-wird-2612-216443.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216443-614343-614341_rc.jpg\" width=\"416\" height=\"234\" alt=\"216443-614343-614341_rc.jpg\">Auf der Twitchcon signalisieren Umhängebänder, wer nicht gefilmt werden will. Doch was hilft gegen ungewollte Aufnahmen auf der Straße? Ein Bericht von Lars Lubienetzki (<a href=\"https://www.golem.de/specials/datenschutz/\">Datenschutz</a>, <a href=\"https://www.golem.de/specials/socialnetwork/\">Soziales Netz</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216443&amp;page=1&amp;ts=1797505202\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-17T11:02:37+00:00",
-   "authors": [
-    {
-     "name": "Lars Lubienetzki"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76451c93b3",
-   "_first_seen": "2026-12-17T11:07:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76451c93b0": {
-   "title": "Dirty Wrap: Acht Jahre alte Root-Lücke im TLS-Modul des Linux-Kernels entdeckt",
-   "url": "https://www.golem.de/news/dirty-wrap-acht-jahre-alte-root-luecke-im-tls-modul-des-linux-kernels-entdeckt-2612-216493.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216493-614601-614599_rc.jpg\" width=\"416\" height=\"234\" alt=\"216493-614601-614599_rc.jpg\"> Seit 2018 klafft im Linux-Kernel eine Root-Lücke, die sich in Sekundenschnelle ausnutzen lässt. Auch Container-Ausbrüche sind damit möglich. (<a href=\"https://www.golem.de/specials/sicherheitsluecke/\">Sicherheitslücke</a>, <a href=\"https://www.golem.de/specials/ubuntu/\">Ubuntu</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216493&amp;page=1&amp;ts=1797504782\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-17T11:02:37+00:00",
-   "authors": [
-    {
-     "name": "Marc Stöckel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76451c93b0",
-   "_first_seen": "2026-12-17T11:07:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764516b574": {
-   "title": "Anzeige: Wärmebildkamera für iOS und Android-Handys rund 50 Euro günstiger",
-   "url": "https://www.golem.de/news/anzeige-waermebildkamera-fuer-ios-und-android-handys-rund-50-euro-guenstiger-2612-216500.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216500-614628-614626_rc.jpg\" width=\"416\" height=\"234\" alt=\"216500-614628-614626_rc.jpg\">Mit Topdons Wärmebildkamera fürs Handy werden Wärmebrücken am Haus direkt gefunden. Bei Amazon ist sie für unter 260 Euro im Angebot. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>, <a href=\"https://www.golem.de/specials/amazon/\">Amazon</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216500&amp;page=1&amp;ts=1797507301\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-17T11:42:58+00:00",
-   "authors": [
-    {
-     "name": "Erik Körner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764516b574",
-   "_first_seen": "2026-12-17T11:44:25+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764517c952": {
-   "title": "TeamViewer: Lücken ermöglichen Rechteausweitung und Schreiben von Dateien",
-   "url": "https://www.heise.de/news/TeamViewer-Luecken-ermoeglichen-Rechteausweitung-und-Schreiben-von-Dateien-11564156.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/TeamViewer-Luecken-ermoeglichen-Rechteausweitung-und-Schreiben-von-Dateien-11564156.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/3/5/8/shutterstock_1460605943-e4e4fade762fe34f.jpeg\" alt=\"Das TeamViewer-Logo, betrachtet durch eine Lupe.\"></a></p><p>TeamViewer verteilt Updates, die hochriskante Schwachstellen in der Fernwartungssoftware schließen. Die Lücken erlauben etwa Rechteausweitung.</p>",
-   "date_published": "2026-12-17T11:35:17+00:00",
-   "authors": [
-    {
-     "name": "Dirk Knop"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764517c952",
-   "_first_seen": "2026-12-17T11:44:25+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764510444d": {
-   "title": "Social Media: EU verlangt Umbau von Tiktok und verhängt 1,9 Milliarden Euro Strafe",
-   "url": "https://www.golem.de/news/social-media-eu-verlangt-umbau-von-tiktok-und-verhaengt-1-9-milliarden-euro-strafe-2612-216498.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216498-614620-614618_rc.jpg\" width=\"416\" height=\"234\" alt=\"216498-614620-614618_rc.jpg\">Endlos scrollen bis tief in die Nacht: Die EU-Kommission hält Tiktok vor allem für Kinder für gesundheitsgefährdend und verlangt Änderungen. (<a href=\"https://www.golem.de/specials/tiktok/\">Tiktok</a>, <a href=\"https://www.golem.de/specials/socialnetwork/\">Soziales Netz</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216498&amp;page=1&amp;ts=1797506761\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-17T11:31:59+00:00",
-   "authors": [
-    {
-     "name": "Peter Steinlechner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764510444d",
-   "_first_seen": "2026-12-17T11:44:25+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764510f3b5": {
-   "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/10/Microsoft-IIS.jpg\" alt=\"Microsoft-IIS.jpg\"></p>Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
-   "date_published": "2026-12-17T11:27:24+00:00",
-   "authors": [
-    {
-     "name": "Sergiu Gatlan"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764510f3b5",
-   "_first_seen": "2026-12-17T11:44:25+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645112813": {
-   "title": "Gemini Titanium: Googles neue Cyber-KI findet 140 unbekannte Chromium-Lücken",
-   "url": "https://www.heise.de/news/Gemini-Titanium-Googles-neue-Cyber-KI-findet-140-unbekannte-Chromium-Luecken-11564194.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Gemini-Titanium-Googles-neue-Cyber-KI-findet-140-unbekannte-Chromium-Luecken-11564194.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/3/7/7/Gemini-Titanium-52ba23f03e7d74d2.png\" alt=\"Weißer Schriftzug „Gemini Titanium“ mit Gemini-Logo vor einem stilisierten blauen Schutzschild.\"></a></p><p>Titanium wurde laut Google als erstes Gemini-Modell gezielt auf das Reverse Engineering von Schadsoftware und Sicherheitstests von KI-Systemen trainiert.</p>",
-   "date_published": "2026-12-17T11:26:00+00:00",
-   "authors": [
-    {
-     "name": "Tomislav  Bezmalinović"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645112813",
-   "_first_seen": "2026-12-17T11:44:25+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764511280e": {
-   "title": "AWS-Kosten: Einfach fragen statt Konten abklappern",
-   "url": "https://www.heise.de/news/AWS-FinOps-Agent-analysiert-Kosten-organisationsweit-11564146.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/AWS-FinOps-Agent-analysiert-Kosten-organisationsweit-11564146.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/3/5/3/cloud_finanz1__1_-79fe17dc2e4bdd33.jpeg\" alt=\"Euro-Banknoten in Wolkenformen am Himmel.\"></a></p><p>AWS erweitert die Preview seines FinOps-Agenten. Er wertet nun Kosten über alle Konten einer Organisation aus und beantwortet Fragen im Chat.</p>",
-   "date_published": "2026-12-17T11:26:00+00:00",
-   "authors": [
-    {
-     "name": "Moritz Förster"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764511280e",
-   "_first_seen": "2026-12-17T11:44:25+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764511d641": {
-   "title": "Forschung: Mechanischer Computer erkennt Muster über Vibrationen",
-   "url": "https://www.golem.de/news/forschung-mechanischer-computer-erkennt-muster-ueber-vibrationen-2612-216489.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216489-614508-614506_rc.jpg\" width=\"416\" height=\"234\" alt=\"216489-614508-614506_rc.jpg\">Ein Gitter aus Magneten speichert Muster mechanisch und erkennt sie über Vibrationen. Forscher sehen darin einen Schritt zu mechanischer Intelligenz. (<a href=\"https://www.golem.de/specials/metamaterial/\">Metamaterial</a>, <a href=\"https://www.golem.de/specials/wissenschaft/\">Wissenschaft</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216489&amp;page=1&amp;ts=1797506222\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-17T11:21:15+00:00",
-   "authors": [
-    {
-     "name": "Michael Linden"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764511d641",
-   "_first_seen": "2026-12-17T11:44:25+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764512a9f0": {
-   "title": "KI findet in einer Stunde Shakespeares unbekannte Schulden in Gerichtsakten",
-   "url": "https://www.heise.de/news/KI-findet-in-einer-Stunde-Shakespeares-unbekannte-Schulden-in-Gerichtsakten-11564084.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/KI-findet-in-einer-Stunde-Shakespeares-unbekannte-Schulden-in-Gerichtsakten-11564084.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/3/2/1/Shakespeare-3e537a301c9a7ea0.png\" alt=\"Handschriftlicher Text auf Papier mit einer roten Markierung\"></a></p><p>Ein weiterer Fall zeigt, dass KI-Modelle in kürzester Zeit Forschungsarbeit erledigen können, für die Menschen bislang Monate oder gar Jahre gebraucht haben.</p>",
-   "date_published": "2026-12-17T11:15:34+00:00",
-   "authors": [
-    {
-     "name": "Martin Holland"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764512a9f0",
-   "_first_seen": "2026-12-17T11:44:25+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764512a9ed": {
-   "title": "Neue PC-Spiele im Januar 2027: „Tropico 7“",
-   "url": "https://www.heise.de/news/Neue-PC-Spiele-im-Januar-2027-Tropico-7-11563320.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Neue-PC-Spiele-im-Januar-2027-Tropico-7-11563320.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/9/3/3/Tropico_7_Aufmacher-e773ad01f80230e7.jpeg\" alt=\"Artwork des Aufbauspiels Tropico 7\"></a></p><p>Im Januar gehen unter anderem „Warhammer 40,000: Dark Heresy“, „Stranger Than Heaven“ und „Tropico 7“ an den Start.</p>",
-   "date_published": "2026-12-17T11:15:34+00:00",
-   "authors": [
-    {
-     "name": "Sebastian Minnich"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764512a9ed",
-   "_first_seen": "2026-12-17T11:44:25+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764512a9ec": {
-   "title": "heise-Angebot: NIS-2 in der Praxis – Pflichten, Haftung und Risikomanagement für KMU",
-   "url": "https://www.heise.de/news/NIS-2-in-der-Praxis-Pflichten-Haftung-und-Risikomanagement-fuer-KMU-11548279.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/NIS-2-in-der-Praxis-Pflichten-Haftung-und-Risikomanagement-fuer-KMU-11548279.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/3/1/0/nis2-classroom-banner-ticker-1920x1080px-58ce96ca0e286ea8.png\" alt=\"\"></a></p><p>Ab dem 19. Januar lernen IT-Verantwortliche und Entscheider in vier Sessions, was NIS-2 verlangt – von Pflichten und Haftung bis zum „Stand der Technik“.</p>",
-   "date_published": "2026-12-17T11:15:34+00:00",
-   "authors": [
-    {
-     "name": "Christoph Böttcher"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764512a9ec",
-   "_first_seen": "2026-12-17T11:44:25+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645139425": {
-   "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
-   "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/12/Abbott.jpeg\" alt=\"Abbott.jpeg\"></p><p>Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences.</p> \n<p>The post <a href=\"https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/\">Abbott Data Breach Reportedly Impacts 14.5 Million People</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-17T11:09:36+00:00",
-   "authors": [
-    {
-     "name": "Eduard Kovacs"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645139425",
-   "_first_seen": "2026-12-17T11:44:25+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e764529fd2d": {
    "title": "Apple erlaubt App-Wechsel mit Datenübernahme unter iOS 27.2",
    "url": "https://www.heise.de/news/Apple-erlaubt-App-Wechsel-mit-Datenuebernahme-unter-iOS-27-2-11564456.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -278,19 +96,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764514e7a1",
-   "_first_seen": "2026-12-17T12:20:58+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764516655d": {
-   "title": "Windows Server 2028 Preview ausprobiert",
-   "url": "https://www.heise.de/tests/Windows-Server-2028-Preview-ausprobiert-11562602.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/tests/Windows-Server-2028-Preview-ausprobiert-11562602.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/5/6/1/shutterstock_716644870-f4656bcb83398937.jpeg\" alt=\"Ein Microsoft-Logo leuchtet an der Glasfront eines Gebäudes, in dem Menschen sitzen.\"></a></p><p>Die Preview von Windows Server 2028 enthält gehärtete Voreinstellungen. Im Test zeigt sich, wo das Upgrade hakt und welche Altlasten Admins ablösen müssen.</p>",
-   "date_published": "2026-12-17T11:45:11+00:00",
-   "authors": [
-    {
-     "name": "Thomas Joos"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764516655d",
    "_first_seen": "2026-12-17T12:20:58+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e764520cb57": {
@@ -9177,6 +8982,151 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bbd31d3d",
    "_first_seen": "2026-12-22T11:00:15+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbef3230": {
+   "title": "LPDIMM: Longsys kündigt LPDDR auf steckbarem Modul an",
+   "url": "https://www.golem.de/news/lpdimm-longsys-kuendigt-lpddr-auf-steckbarem-modul-an-2612-216652.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216652-615379-615377_rc.jpg\" width=\"416\" height=\"234\" alt=\"216652-615379-615377_rc.jpg\">LPDDR5 ist sparsamer und schneller als DDR5-RAM, wird aber bislang meist verlötet. LPDIMM soll eine kostengünstige Alternative zu LPCAMM werden. (<a href=\"https://www.golem.de/specials/ram/\">RAM</a>, <a href=\"https://www.golem.de/specials/notebook/\">Notebook</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216652&amp;page=1&amp;ts=1797939062\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-22T11:40:54+00:00",
+   "authors": [
+    {
+     "name": "Johannes Hiltscher"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbef3230",
+   "_first_seen": "2026-12-22T11:46:38+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbefe18f": {
+   "title": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
+   "url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
+   "content_html": "Corporate IT helpdesks and hubs are feeling the pain after Ivanti pulled its entire cloud-hosted IT Service Management (ITSM) platform offline in the wake of an AI-powered attack that handed hackers the credentials to customers' IT environments. The enterprise software slinger said in a security advisory that it first spotted suspicious activity in one of its cloud environments on December 17. By December 20, it was observing suspicious logins across additional environments, initially originating from Hong Kong, mainland China, and Singapore, prompting it to suspend all ITSM cloud services. \"This has been an automated attack originating from AI tooling, including at least ARTEX, that has abused legitimate functionality,\" Ivanti said. \"At this time, we do not believe that there is a Zero-day vulnerability being used in these attacks.\" Ivanti said the attackers accessed a database containing credentials customers had entrusted to its ITSM platform and that it has since received reports that those credentials were used for nefarious purposes in a limited number of customers' environments. The vendor said it is aware of a \"handful\" of customers whose data may have been compromised and had contacted those affected, though it stopped short of providing a precise figure. Microsoft said it has been tracking a campaign targeting Ivanti-related service principals and application integrations in customers' Entra ID tenants since December 19. The Windows maker has assigned the attackers the moniker Storm-3429. The miscreants have used compromised application credentials to access Microsoft Graph, conduct reconnaissance, search mailboxes, and establish persistent access to customers' environments. \"We assess that the threat actor used an agentic offensive framework (AOF) to automate the activity,\" Microsoft's threat intelligence team said. \"This highlights how attackers can combine compromised application credentials with AI-enabled tooling to accelerate reconnaissance and access to organizational resources without requiring interactive user sign-ins.\" Depending on the permissions customers granted their Ivanti integrations, the stolen credentials could give attackers access to connected mailboxes as well as directory and device data held in Microsoft's Entra ID and Intune. Ivanti wants customers to change any credentials and secrets that may have been exposed without waiting for ITSM to come back online. The vendor recommends starting with those used to access email and collaboration tools and identity management systems. Microsoft says customers should also check for rogue credentials added to applications and look for unusual service principal sign-ins. For customers wondering when they'll be able to get back to dealing with their IT tickets, Ivanti has little in the way of good news. The vendor has yet to provide an estimated time for service restoration and says the nature of the ARTEX attack ruled out switching customers over to its disaster recovery infrastructure. Customers hoping to get their hands on a backup or an export of outstanding support tickets to keep their service desks ticking over in the meantime are similarly out of luck. \"All Ivanti resources are prioritizing containment and recovery actions,\" the vendor said. While Ivanti says its ITSM cloud infrastructure and codebase are separate from those underpinning its other products, its efforts to contain the attack are causing disruption elsewhere in its portfolio. Geographic IP restrictions imposed by the vendor mean Ivanti Neurons agents in Singapore, Beijing, Hong Kong, and Shanghai may also find themselves locked out. Ivanti has also advised customers running on-premises versions of its ITSM software to disable anonymous user functionality as a precaution. As of Tuesday morning, Ivanti's cloud status page continues to list the incident as unresolved. ®",
+   "date_published": "2026-12-22T11:35:56+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5308391&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbefe18f",
+   "_first_seen": "2026-12-22T11:46:38+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbea469b": {
+   "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/10/14/Ivanti.jpg\" alt=\"Ivanti.jpg\"></p>Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
+   "date_published": "2026-12-22T11:19:58+00:00",
+   "authors": [
+    {
+     "name": "Sergiu Gatlan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbea469b",
+   "_first_seen": "2026-12-22T11:46:38+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbeab9f7": {
+   "title": "Govee: Schwachstellen erlaubten Übernahme von 14,8 Millionen Nutzerkonten",
+   "url": "https://www.heise.de/news/Govee-Schwachstellen-erlaubten-Uebernahme-von-14-8-Millionen-Nutzerkonten-11569273.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Govee-Schwachstellen-erlaubten-Uebernahme-von-14-8-Millionen-Nutzerkonten-11569273.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/9/3/9/shutterstock_2023392170-650a83bb05a26b92.jpeg\" alt=\"Warnsymbol mit Ausrufezeichen in einer futuristischen Cyber-Landschaft\"></a></p><p>Die Smart-Home-Geräte von Govee erfreuen sich großer Beliebtheit. Wegen eines hartkodierten Schlüssels waren alle Nutzerkonten gefährdet.</p>",
+   "date_published": "2026-12-22T11:16:55+00:00",
+   "authors": [
+    {
+     "name": "Dirk Knop"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbeab9f7",
+   "_first_seen": "2026-12-22T11:46:38+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbeab9eb": {
+   "title": "heise-Angebot: IT-Psychologie im Change-Management – wie Technologie Verhalten prägt",
+   "url": "https://www.heise.de/news/IT-Psychologie-im-Change-Management-wie-Technologie-Verhalten-praegt-11548309.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/IT-Psychologie-im-Change-Management-wie-Technologie-Verhalten-praegt-11548309.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/3/2/5/it-psychologie_classroom-banner-ticker-1920x1080px-62fd1a5ec97b7fe2.png\" alt=\"\"></a></p><p>KI-Einführung, Security und Technostress bringen klassisches Change-Management an Grenzen. Ab dem 11.02.27 lernen Teilnehmende im Classroom, damit umzugehen.</p>",
+   "date_published": "2026-12-22T11:16:55+00:00",
+   "authors": [
+    {
+     "name": "Christoph Böttcher"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbeab9eb",
+   "_first_seen": "2026-12-22T11:46:38+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbebc91d": {
+   "title": "Indiegames: Auch im Schatten von GTA 6 entstehen Millionenhits",
+   "url": "https://www.golem.de/news/indiegames-auch-im-schatten-von-gta-6-entstehen-millionenhits-2612-216037.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216037-612429-612427_rc.jpg\" width=\"416\" height=\"234\" alt=\"216037-612429-612427_rc.jpg\">Während GTA 6 die Schlagzeilen beherrscht, feiern kleine Entwickler große Erfolge. Sechs Indiegames, die sich zu entdecken lohnen. Von Rainer Sigl (<a href=\"https://www.golem.de/specials/indiegames/\">Indiegames</a>, <a href=\"https://www.golem.de/specials/steam/\">Steam</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216037&amp;page=1&amp;ts=1797937201\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-22T11:09:52+00:00",
+   "authors": [
+    {
+     "name": "Rainer Sigl"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbebc91d",
+   "_first_seen": "2026-12-22T11:46:38+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbd427c1": {
+   "title": "heise+ | Was KI-Agentenschwärme gefährlich macht",
+   "url": "https://www.heise.de/hintergrund/Was-KI-Agentenschwaerme-gefaehrlich-macht-11537930.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Was-KI-Agentenschwaerme-gefaehrlich-macht-11537930.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/8/0/8/1/jo.Agentensc-2039067133-mbr_ONLINE-460519798754de28.jpeg\" alt=\"\"></a></p><p>KI-Agenten tun im Schwarm Dinge, auf die alleine keiner käme – auch gefährliche. IT-Systeme sollten daher für Schwarmüberfälle gewappnet sein.</p>",
+   "date_published": "2026-12-22T11:07:26+00:00",
+   "authors": [
+    {
+     "name": "Jo Bager"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbd427c1",
+   "_first_seen": "2026-12-22T11:46:38+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbd427be": {
+   "title": "Aufhebung der Zwangsverwaltung von Afrinic vorerst ausgesetzt",
+   "url": "https://www.heise.de/news/Aufhebung-der-Zwangsverwaltung-von-Afrinic-vorerst-ausgesetzt-11569303.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Aufhebung-der-Zwangsverwaltung-von-Afrinic-vorerst-ausgesetzt-11569303.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/9/5/4/IP-Adressen-62e1883712af5f1d.jpeg\" alt=\"Ein leuchtendes Hexagon mit den Buchstaben IP vor einem abstrakten Netzwerk\"></a></p><p>Afrinic muss weiter um eine Rückkehr zum normalen Betrieb kämpfen: Nach Aufhebung der Zwangsverwaltung legte Cloud Innovation sofort Berufung ein.</p>",
+   "date_published": "2026-12-22T11:07:26+00:00",
+   "authors": [
+    {
+     "name": "Monika Ermert"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbd427be",
+   "_first_seen": "2026-12-22T11:46:38+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbd427bc": {
+   "title": "Stiftung Warentest: Eltern sollten nicht allein auf iOS-Kinderschutz vertrauen",
+   "url": "https://www.heise.de/hintergrund/Stiftung-Warentest-zum-iOS-Kinderschutz-Loecher-nicht-zeitnah-geschlossen-11569114.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Stiftung-Warentest-zum-iOS-Kinderschutz-Loecher-nicht-zeitnah-geschlossen-11569114.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/8/5/6/shutterstock_1559301647-6ec2e0397845ed2f.jpeg\" alt=\"Kind mit iPhone\"></a></p><p>Dr. Markus Bieletzki ist wissenschaftlicher Leiter Technik bei der Stiftung Warentest. Im Interview spricht er über Apples Kinderschutz auf iPhone und iPad.</p>",
+   "date_published": "2026-12-22T11:07:26+00:00",
+   "authors": [
+    {
+     "name": "Ben Schwan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbd427bc",
+   "_first_seen": "2026-12-22T11:46:38+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbd50bb1": {
+   "title": "Beijing is recruiting the engineers behind American AI",
+   "url": "https://cyberscoop.com/china-recruiting-american-ai-engineers-miracleplus-sanctions-opinion-op-ed/",
+   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2275602292-1.jpg\" alt=\"GettyImages-2275602292-1.jpg\"></p><p>On Oct. 19, the U.S. State Department <a href=\"https://www.state.gov/releases/office-of-the-spokesman/2026/10/imposing-sanctions-to-protect-americans-from-intellectual-property-theft-fact-sheet/\">sanctioned</a> five China-based entities tied to Linwei Ding, the former Google engineer convicted of stealing AI trade secrets. Among them was MiraclePlus, a Beijing incubator often called China’s Y Combinator, which backed the startup Mr. Ding founded. The department found it gave significant support to the theft. The action used the <a href=\"https://www.govinfo.gov/app/details/COMPS-17364\">Protecting American Intellectual Property Act,</a> a 2023 law first used to reach past the insider to the organizations behind him.</p> \n \n \n \n<p>By going after the backers, the U.S. government treated the theft as the work of a system that has been running for years. State-directed talent programs that recruit researchers and engineers with foreign expertise sit at the center of the scheme. They have moved well beyond <a href=\"https://fedscoop.com/nasa-nanotechnologist-imprisoned-china/\">China’s Thousand Talents</a> program to its successors like Qiming and more than 200 provincial and local action plans. Together with the recruiters, intermediaries and intelligence services around them, they continue to extract corporate intellectual property through hiring, investment and espionage. Most companies still treat each case as one bad employee, but Beijing is targeting the engineers who build American AI.</p> \n \n \n \n<p>This year, I published <a href=\"https://www.dtex.ai/chinas-insider-advantage/\">China’s Insider Advantage</a>, a four-part research series on how China acquires foreign technology through trusted insiders. In the six theft cases covered in the final report, the earliest signals appeared years before the loss, and only two surfaced through the victim’s own controls.</p> \n \n \n \n<p>Enforcement continues to move up the chain toward the investors, incubators and partners that receive stolen technology, as the MiraclePlus sanctions showed. For American companies, an insider case no longer stops at the employee, so due diligence on partners and backers will count for more.</p> \n \n \n \n<p>All of China’s progress converges on the most advanced frontier AI, and the engineers who build it. Model weights, the numbers inside an AI model that determine how it responds to inputs, are already a target for insiders, along with training data and the designs of the systems that run them. The U.S. government and China treat both as strategic assets to be controlled. In April, the White House found that entities principally based in China were running industrial-scale campaigns to copy American models through <a href=\"https://cyberscoop.com/bipartisan-bill-combat-ai-distillation-attacks-nist/\">distillation</a>, which means firing enormous numbers of questions at a rival’s AI and using the answers to train a cheaper copy. Shortly after, on Oct. 16, Beijing <a href=\"https://english.mofcom.gov.cn/News/SpokesmansRemarks/art/2026/art_74bf283f105a4b19a11f7430df3671ae.html\">proposed</a> adding 23 AI technologies, including large models and AI agents, to its export control list, which limits what can leave the country.</p> \n \n \n \n<p>As official channels close on both sides, the people who build and operate these systems become more valuable. Mr. Ding was one of those people.</p> \n \n \n \n<p>Engineers on the inside provide what distillation cannot, including unreleased research, training methods and knowledge of how a company detects copying. AI tools also make an insider’s job easier by stitching together documents that look harmless on their own into something an adversary can use. An insider can also direct a company’s AI agents, software that carries out tasks across company systems on its own, to search and summarize material that once required heavy manual work to collect.</p> \n \n \n \n<p>Hiring is only one way in. Beijing also relies on traditional spying and hacking, and the people closest to AI are exposed to all three. Recently, Nvidia’s Jensen Huang briefly <a href=\"https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition\">stepped down</a> after reports that U.S. intelligence believed a woman close to him had been recruited by China’s Ministry of State Security. Nvidia’s board has not announced any findings.</p> \n \n \n \n<p>China’s talent programs have also become harder to see. Beijing has shifted from named national programs to provincial plans, universities, industrial clusters and commercial channels, and federal screening lists have not kept pace. In October, the House Select Committee on the Chinese Communist Party <a href=\"https://chinaselectcommittee.house.gov/media/press-releases/moolenaar-calls-for-pentagon-to-update-its-list-of-pla-linked-institutions-and-talent-recruitment-programs\">asked</a> the Pentagon to add 58 universities, 62 defense labs, 22 talent programs and other institutions to its list of institutions linked to China’s military. Wuhan’s Optics Valley now pays overseas researchers a monthly stipend while they negotiate with local employers, before formally joining. Fake recruiters, consulting firms and expert networks fill the gaps, and AI makes these personas harder to distinguish from legitimate firms. In June, the FBI <a href=\"https://www.justice.gov/usao-dc/pr/doj-fbi-disable-13-websites-backed-suspected-chinese-agents-sought-sensitive-us\">seized</a> 13 domains tied to fake consulting firms targeting current and former U.S. government employees and clearance holders. Job seekers with access to priority sectors, from AI to biotechnology, are less likely to question an offer that fits their experience.</p> \n \n \n \n<p>Research security pressure is also spreading from universities into companies. Pentagon audits of 30 universities produced more than 80 termination-related actions in October. Companies in priority sectors draw on the same talent, and China’s military-civil fusion strategy, a national policy that pushes civilian research and companies to feed military capability, means commercial work can be sensitive without a defense label. Companies should expect harder questions from regulators and partners about foreign collaborations.</p> \n \n \n \n<p>What should leaders do? Start by judging exposure by what the organization holds, not by who has been flagged. This includes finding where priority-sector work overlaps with broad access, including contractors and former staff, and treating model weights and the AI agents that can reach sensitive material as part of the insider risk program. Human resources, legal, export control and security each hold early signals, and someone needs the authority to bring them together.</p> \n \n \n \n<p>These steps should remain proportionate. Most collaboration with Chinese institutions is lawful and valuable, and treating foreign affiliation as evidence has produced collapsed prosecutions and damaged trust with legitimate researchers. But proportionality does not mean waiting. Espionage remains difficult to prove, so a conviction is the wrong benchmark for acting, and by the time data leaves the building, the earliest warning signs may be years old. The goal is to act earlier on what organizations can already see, starting with the teams building the AI, while protecting the people and partnerships that do not warrant concern.</p> \n \n \n \n<p></p> \n<p>The post <a href=\"https://cyberscoop.com/china-recruiting-american-ai-engineers-miracleplus-sanctions-opinion-op-ed/\">Beijing is recruiting the engineers behind American AI</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
+   "date_published": "2026-12-22T11:01:40+00:00",
+   "authors": [
+    {
+     "name": "Greg Otto"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbd50bb1",
+   "_first_seen": "2026-12-22T11:46:38+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbd5356d": {
+   "title": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense",
+   "url": "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2025/08/AI-assistant-chatbot-artificial-intelligence.jpg\" alt=\"AI-assistant-chatbot-artificial-intelligence.jpg\"></p><p>Nadella echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks. </p> \n<p>The post <a href=\"https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/\">Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-22T11:00:41+00:00",
+   "authors": [
+    {
+     "name": "Associated Press"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbd5356d",
+   "_first_seen": "2026-12-22T11:46:38+00:00"
   }
  }
 }
