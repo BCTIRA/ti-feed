@@ -1,81 +1,12 @@
 {
- "updated": "2026-12-22T19:39:39+00:00",
+ "updated": "2026-12-22T20:31:34+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-22T11:51:16+00:00",
-  "newest": "2026-12-22T19:12:51+00:00",
-  "new_items": 7
+  "oldest": "2026-12-22T12:18:59+00:00",
+  "newest": "2026-12-22T20:28:59+00:00",
+  "new_items": 5
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e764568a4c7": {
-   "title": "Ihr Kind hängt am Smartphone wie ein Zombie? Jetzt muss TikTok eine Miliardenstrafe dafür zahlen",
-   "url": "https://www.spiegel.de/netzwelt/apps/ein-hinweis-auf-die-bildschirmzeit-den-man-mit-einem-klick-wegwischen-kann-duerfte-kaum-ausreichen-a-048ad6ed-d3f3-44de-98d4-b5f9aa26f0d4#ref=rss",
-   "content_html": "Rekordstrafe: TikTok muss fast zwei Milliarden Euro zahlen. Denn die EU findet: Das Design der App macht Jugendliche abhängig und schadet der Gesundheit. Was dran ist an den Vorwürfen. Und was Eltern jetzt tun sollten.",
-   "date_published": "2026-12-17T19:50:48+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://cdn.prod.www.spiegel.de/images/83ed0c44-83d3-4481-9ac4-ad57e5b243ff_w520_r2.08_fpx68.64_fpy55.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764568a4c7",
-   "_first_seen": "2026-12-17T19:57:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764569358c": {
-   "title": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
-   "url": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
-   "content_html": "The logs showed that the tool had been deployed against a small number of phone numbers in Israel, Finland, China and Yemen, though the researchers believe the server was used for development and testing rather than government surveillance.",
-   "date_published": "2026-12-17T19:45:57+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/wechat_a28d674e71.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764569358c",
-   "_first_seen": "2026-12-17T19:57:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645696ad6": {
-   "title": "Iranian espionage campaign targeting academics, former officials tracks alongside war",
-   "url": "https://cyberscoop.com/iranian-hackers-fake-cbs-news-atlantic-council-randapp-dotnetagent/",
-   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2296361235-1.jpg\" alt=\"GettyImages-2296361235-1.jpg\"></p><p>Likely Iranian government-linked hackers set up lookalike CBS News and Atlantic Council webpages to get espionage targets among former government officials and academics to register as guests or sign up for meetings, a cybersecurity firm said in a report published Thursday.</p> \n \n \n \n<p>The hackers would use the pages to lure prospective victims to install a backdoor, DotNetAgent, <a href=\"https://www.iru.com/blog/randapp-iranian-espionage-campaign#analysis\">the firm Iru</a> discovered earlier this month. The campaign’s delivery dates stretch back to July.</p> \n \n \n \n<p>“We assess with high confidence that the campaign was built to reach think-tank fellows, former officials, and outside experts whom news outlets ask for comment,” wrote Cristian Molina, a security researcher at Iru. “The CBS News domain later hosted a fake guest-invitation form, and both lures centered on invitations to guests.”</p> \n \n \n \n<p>Iru dubbed the campaign RandApp, named after the macOS download those lookalike sites serve. CBS News, the Atlantic Council and the RAND Corp. have no affiliation with the campaign, according to the firm.</p> \n \n \n \n<p>The U.S.-Israel war against Iran put cyber officials and researchers on <a href=\"https://cyberscoop.com/stryker-cyberattack-iranian-hackers-handala/\">high alert</a> for cyberattacks out of Iran, given its status as one of America’s chief cyber adversaries even prior to any bombings. But U.S. government officials have mostly gone silent on the Iranian hacking threat since this summer, when President Donald Trump <a href=\"https://cyberscoop.com/trump-blames-minnesota-water-cyberattacks-iran/\">lashed out</a> against the idea that Iran was behind a series of attacks on the domestic water sector.</p> \n \n \n \n<p>Iru said it concluded with moderate confidence that the cyberespionage campaign had an Iranian government nexus. Registration for the campaign’s domains began on Feb. 17, shortly before the U.S.-Israel attacks on Iran started, and continued through late July.</p> \n \n \n \n<p>“The campaign’s infrastructure tracks the war calendar,” Molina wrote. After the initial registrations, more activity came on May 20, “while a U.S. naval blockade of Iranian ports and a ceasefire were both in force, and VirusTotal first saw a RandApp build on July 5, three days before the ceasefire collapsed. News desks and think tanks seek out Iran experts during a war, so a fake guest form or meeting link would arrive among genuine requests.”</p> \n \n \n \n<p>Iru advised: “Security teams at think tanks, policy organizations and media outlets that work on Iran policy should treat a meeting or guest-booking page that asks visitors to paste a command into Terminal or the Windows Run box as malicious.”</p> \n<p>The post <a href=\"https://cyberscoop.com/iranian-hackers-fake-cbs-news-atlantic-council-randapp-dotnetagent/\">Iranian espionage campaign targeting academics, former officials tracks alongside war</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
-   "date_published": "2026-12-17T19:44:06+00:00",
-   "authors": [
-    {
-     "name": "Tim Starks"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645696ad6",
-   "_first_seen": "2026-12-17T19:57:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76456cd9c9": {
-   "title": "Booking.com warns of third-party breach exposing ID verification data",
-   "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/04/13/Booking.jpg\" alt=\"Booking.jpg\"></p>Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
-   "date_published": "2026-12-17T20:23:04+00:00",
-   "authors": [
-    {
-     "name": "Lawrence Abrams"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76456cd9c9",
-   "_first_seen": "2026-12-17T20:30:10+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76456e28f7": {
-   "title": "Ransomware im Gesundheitswesen: Mehr Verschlüsselung, längere Ausfälle",
-   "url": "https://www.heise.de/news/Ransomware-im-Gesundheitswesen-Mehr-Verschluesselung-laengere-Ausfaelle-11565168.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Ransomware-im-Gesundheitswesen-Mehr-Verschluesselung-laengere-Ausfaelle-11565168.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/8/6/8/shutterstock_2839481119-c4ec6fde56f92761.jpeg\" alt=\"Businessman tippend am Laptop, darüber ein Sicherheitsschloss und Sicherheitssymbole.\"></a></p><p>Gesundheitseinrichtungen brauchen nach Ransomware-Angriffen fast vier Wochen für die Erholung. Das liegt vor allem an Personalmangel.</p>",
-   "date_published": "2026-12-17T20:11:52+00:00",
-   "authors": [
-    {
-     "name": "Marie-Claire Koch"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76456e28f7",
-   "_first_seen": "2026-12-17T20:30:10+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e764565b87e": {
    "title": "OpenAI's GPT-6.3 Astra guesses iPhone PINs from videos of thumb movements",
    "url": "https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387",
@@ -9011,6 +8942,87 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71ba10a9d7",
    "_first_seen": "2026-12-22T19:39:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba22e185": {
+   "title": "MIT community members elected to the National Academy of Inventors for 2026",
+   "url": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222",
+   "content_html": "<p>The <a href=\"https://academyofinventors.org/\">National Academy of Inventors</a> (NAI) has named <a href=\"https://academyofinventors.org/nai-elects-2026-class-of-fellows/\">15 MIT affiliates as members of the 2026 Class of NAI Fellows</a>. They include Juejun Hu, an MIT professor in the Department of Materials Science and Engineering (DMSE), and Dina Katabi, an MIT professor in the Department of Electrical Engineering and Computer Science (EECS), as well as 13 additional MIT alumni. NAI fellowship is the highest professional distinction awarded solely to inventors. </p><p><a href=\"https://dmse.mit.edu/people/faculty/juejun-hu/\" title=\"https://dmse.mit.edu/people/faculty/juejun-hu/\">Juejun Hu</a> PhD ’09 is the John F. Elliot Professor in the Department of Materials Science and Engineering. His Photonic Materials Group develops new materials and devices that use the interaction of light and matter for applications in sensing, spectroscopy, and photonics, a technology that uses light to process and transmit information. Hu and his collaborators have developed a photonic chip that can <a href=\"https://news.mit.edu/2024/scientists-develop-affordable-sensor-for-lead-contamination-0514\" title=\"https://news.mit.edu/2024/scientists-develop-affordable-sensor-for-lead-contamination-0514\">detect and measure lead in water</a>. The technology can identify lead concentrations as low as one part per billion using just a drop of water, producing results almost instantly. His group has also developed a chip-based optical device that can <a href=\"https://news.mit.edu/2026/tiny-infrared-chip-could-improve-gas-and-heat-detection-0713\" title=\"https://news.mit.edu/2026/tiny-infrared-chip-could-improve-gas-and-heat-detection-0713\">dynamically control incoming infrared light</a>, potentially enabling smaller, more versatile infrared cameras. Hu also co-leads WISDOM, a research group focused on developing advanced 3D-sensing technologies for applications ranging from automotive engineering to health care.</p><p>Hu earned a bachelor’s degree in materials science and engineering from Tsinghua University in 2004 and a PhD in the same field from MIT in 2009. He joined MIT's faculty in 2014 after serving on the faculty at the University of Delaware. His honors include the Vittorio Gottardi Prize and the Robert L. Coble Award from the American Ceramic Society. He is a fellow of the American Ceramic Society, Optica, and SPIE.</p><p><a href=\"https://www.eecs.mit.edu/people/dina-katabi/\">Dina Katabi</a> SM ’99, PhD ’03 is the Thuan (1990) and Nicole Pham Professor in the Department of Electrical Engineering and Computer Science at MIT. Her research spans digital health, wireless sensing, mobile computing, machine learning, and computer vision. Katabi’s contributions include efficient communication protocols for the internet, advanced contactless biosensors, and novel artificial intelligence models that interpret physiological signals. She is director of the MIT Center for Wireless Networks and Mobile Computing and is also a member of the Computer Science and Artificial Intelligence Laboratory (CSAIL), where she leads the Networks at MIT Research Group. </p><p>Katabi is a MacArthur Fellow; a member of the American Academy of Arts and Sciences, National Academy of Sciences, National Academy of Engineering, and National Academy of Medicine; and a recipient of the ACM Computing Prize. She received her bachelor’s degree from the University of Damascus and her MS and PhD in computer science from MIT.</p><p>The 13 additional MIT alumni who were elected to the NAI for 2026 include:</p><ul><li>Gregg Beckham SM ’04, PhD ’08 (Chemical Engineering)</li><li>Keren Bergman SM ’91, PhD ’94 (Electrical Engineering and Computer Science)</li><li>Elaine Chen ’91, SM ’93 (Mechanical Engineering)</li><li>Deborah D.L. Chung SM ’75, PhD ’77 (Materials Science and Engineering)</li><li>JP Errico ’90 (Aeronautics and Astronautics)</li><li>Richard Flagan SM ’71, PhD ’73 (Mechanical Engineering)</li><li>William Higgins ’79 (Electrical Engineering)</li><li>Christopher Monroe ’87 (Physics)</li><li>Ramakrishna Mukkamala SM ’95, PhD ’00 (Electrical Engineering and Computer Science)</li><li>YongKeun Park SM ’07, PhD ’10 (Mechanical Engineering, Health Science and Technology)</li><li>Mikhail Shapiro PhD ’08 (Applied Biological Engineering)</li><li>Wei-Chuan Shih PhD ’07 (Mechanical Engineering)</li><li>Judith Su ’02, SM ’04 (Mechanical Engineering)</li></ul><p>Representing 16 countries, this year’s class of 258 distinguished NAI Fellows reflects a wide range of invention across disciplines and sectors. It includes 181 inventors from 115 U.S. universities; 37 from 29 U.S. government agencies and nonprofit research institutions; and 17 from 17 U.S. companies. The class also includes 23 international fellows. Together, the newly elected fellows hold more than 8,600 U.S. patents. </p><p>The 2026 NAI Fellows will be formally inducted during the National Academy of Inventors’ 16th Annual Conference in Arlington, Texas, in June 2027. There, they will receive their medals from a senior official of the U.S. Patent and Trademark Office.</p>",
+   "date_published": "2026-12-22T20:28:59+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/hu-katabi-nai-2026.png?itok=-i-N7WdB"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Jason Sparapani | Jane Halpern | Department of Materials Science and Engineering | Department of Electrical Engineering and Computer Science"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba22e185",
+   "_first_seen": "2026-12-22T20:31:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba23726e": {
+   "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+   "url": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+   "content_html": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.",
+   "date_published": "2026-12-22T20:23:30+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt307b0f1522225c8b/6b2acf7ce781fd7089127289/hand_swiping_at_smartphone-Ivan-balvan-GettyImages-1282649171.jpg?width=1600&amp;quality=80&amp;disable=upscale"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Alexander Culafi"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba23726e",
+   "_first_seen": "2026-12-22T20:31:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba2d754a": {
+   "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
+   "url": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
+   "content_html": "The California-based company filed breach notifications in four states telling victims that it suffered a cyberattack on its e-commerce system on November 27. Most of the payment cards appeared to have already expired, according to notifications.",
+   "date_published": "2026-12-22T20:04:21+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/guitars_1295e766f5.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba2d754a",
+   "_first_seen": "2026-12-22T20:31:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba2ec016": {
+   "title": "AI agents are accelerating cyberattacks against states. Can they keep up?",
+   "url": "https://statescoop.com/ai-agents-are-accelerating-cyberattacks-against-states-can-they-keep-up/",
+   "content_html": "<p><img src=\"https://statescoop.com/wp-content/uploads/sites/6/2026/12/GettyImages-1426274321.jpg\" alt=\"GettyImages-1426274321.jpg\"></p><p>The post <a href=\"https://statescoop.com/ai-agents-are-accelerating-cyberattacks-against-states-can-they-keep-up/\">AI agents are accelerating cyberattacks against states. Can they keep up?</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
+   "date_published": "2026-12-22T19:51:43+00:00",
+   "authors": [
+    {
+     "name": "Greg Otto"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba2ec016",
+   "_first_seen": "2026-12-22T20:31:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba2fb128": {
+   "title": "Österreich reguliert KI – mit vielen Behörden",
+   "url": "https://www.heise.de/news/Oesterreich-reguliert-KI-mit-vielen-Behoerden-11569030.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Oesterreich-reguliert-KI-mit-vielen-Behoerden-11569030.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/8/1/4/shutterstock_638342005-2ee2ddbb0b9e8294.jpeg\" alt=\"Ein humanoider Roboter tippt sich mit dem Zeigfinger an die Schläfe\"></a></p><p>Bürger sollen KI Vertrauen schenken, Österreich möchte wettbewerbsfähig sein. Die „effiziente Behördenstruktur” zur KI-Regulierung überrascht.</p>",
+   "date_published": "2026-12-22T19:42:25+00:00",
+   "authors": [
+    {
+     "name": "Daniel AJ Sokolov"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba2fb128",
+   "_first_seen": "2026-12-22T20:31:34+00:00"
   }
  }
 }
