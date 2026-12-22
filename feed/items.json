@@ -1,25 +1,12 @@
 {
- "updated": "2026-12-22T07:39:56+00:00",
+ "updated": "2026-12-22T08:33:07+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-21T13:22:21+00:00",
-  "newest": "2026-12-22T07:31:19+00:00",
+  "oldest": "2026-12-21T14:02:15+00:00",
+  "newest": "2026-12-22T08:32:40+00:00",
   "new_items": 9
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7646f5e4b1": {
-   "title": "Googlebook im Test: Google verbockt die \"Zukunft des Laptops\"",
-   "url": "https://www.golem.de/news/googlebook-im-test-google-verbockt-den-start-der-zukunft-des-laptops-2612-216457.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216457-614457-614455_rc.jpg\" width=\"416\" height=\"234\" alt=\"216457-614457-614455_rc.jpg\">Die neuen Googlebooks vereinen Android-Apps, Chrome OS und das Smartphone zu einer \"neuen Kategorie von Laptops\". Das Ergebnis ist ernüchternd. Ein Test von Tobias Költzsch (<a href=\"https://www.golem.de/specials/googlebook/\">Googlebook</a>, <a href=\"https://www.golem.de/specials/google/\">Google</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216457&amp;page=1&amp;ts=1797493442\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-17T07:50:42+00:00",
-   "authors": [
-    {
-     "name": "Tobias Költzsch"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646f5e4b1",
-   "_first_seen": "2026-12-17T08:00:15+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e76450de5be": {
    "title": "Gmail: Google streicht Gmailify und POP-Abruf, „Senden als“ bleibt",
    "url": "https://www.heise.de/news/Gmail-Google-streicht-Gmailify-und-POP-Abruf-Senden-als-bleibt-11563928.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -109,91 +96,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7645085e92",
-   "_first_seen": "2026-12-17T08:54:40+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764509bb94": {
-   "title": "heise+ | Meta Muse ausprobiert: Niedlicher KI-Agent mit verstecktem Vibe-Coding",
-   "url": "https://www.heise.de/tests/Meta-Muse-ausprobiert-Niedlicher-KI-Agent-mit-verstecktem-Vibe-Coding-11561431.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "content_html": "<p><a href=\"https://www.heise.de/tests/Meta-Muse-ausprobiert-Niedlicher-KI-Agent-mit-verstecktem-Vibe-Coding-11561431.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/9/6/7/muse-artikel-titelbild-final-1920x1080-01d5d878ae5f35dc.png\" alt=\"\"></a></p><p>Mit Muse will Meta KI-Assistenten alltagstauglich machen. Wir erklären, welche Daten Sie dafür preisgeben sollen und wie das Vibe-Coding-Feature funktioniert.</p>",
-   "date_published": "2026-12-17T08:24:06+00:00",
-   "authors": [
-    {
-     "name": "Daniel Ziegener"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764509bb94",
-   "_first_seen": "2026-12-17T08:54:40+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764509bb90": {
-   "title": "„Squadron 42“: „Star Citizen“-Ableger erscheint am 30. Juni 2027",
-   "url": "https://www.heise.de/news/Squadron-42-Star-Citizen-Ableger-erscheint-am-30-Juni-2027-11563848.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Squadron-42-Star-Citizen-Ableger-erscheint-am-30-Juni-2027-11563848.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/2/0/3/ss_a36a5639521d8c9b3c41707ea4bf25a782117d39.1920x1080-637fc535118da941.jpeg\" alt=\"Ein Raumschiff fliegt im All durch einen blauen Nebel mit Blitzen.\"></a></p><p>„Squadron 42“ soll am 30. Juni 2027 erscheinen. Ursprünglich war der „Star Citizen“-Ableger für 2016 geplant – nun scheint es wirklich ernst zu werden.</p>",
-   "date_published": "2026-12-17T08:24:06+00:00",
-   "authors": [
-    {
-     "name": "Daniel Herbig"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764509bb90",
-   "_first_seen": "2026-12-17T08:54:40+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76450a36d1": {
-   "title": "Gemini für Kinder: Google zahlt 1 Milliarde US-Dollar Rekordstrafe",
-   "url": "https://www.golem.de/news/gemini-fuer-kinder-google-zahlt-1-milliarde-us-dollar-rekordstrafe-2612-216479.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216479-614538-614536_rc.jpg\" width=\"416\" height=\"234\" alt=\"216479-614538-614536_rc.jpg\">Google soll Gemini für Kinder unter 13 Jahren ungefragt freigeschaltet haben. Die FTC setzt eine Rekordstrafe durch. (<a href=\"https://www.golem.de/specials/google/\">Google</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216479&amp;page=1&amp;ts=1797495241\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-17T08:20:15+00:00",
-   "authors": [
-    {
-     "name": "Nils Matthiesen"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76450a36d1",
-   "_first_seen": "2026-12-17T08:54:40+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76450b964a": {
-   "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-   "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-   "content_html": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. \n \nFiles copied from the system's databases are believed to include employees' phone numbers and text communications. The department has taken the system offline and says it was already being retired. \n \n\"The incident that",
-   "date_published": "2026-12-17T08:09:48+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEnnE3VvH4Yt7-WCjIAVqwZ6T3Icwt2YtA_UTmLp-SSQZGBy2e8bpgphQNjvAvkKD2ILV1dlk2TEpthB24ONd1ubFVThhb_Gke2PV5EYHt0QN0_NjoNVf7YRw-cq75JaNuCA-l5qi2vlZ2CZOTCvCfu12Xf1SM0lDkh0z8LhhZz2RizHi9tqPZ-aPHDcU/s1600/usdept.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76450b964a",
-   "_first_seen": "2026-12-17T08:54:40+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646f46193": {
-   "title": "heise+ | Element statt Teams: Wie schlägt sich die Alternative der Matrix-Macher?",
-   "url": "https://www.heise.de/tests/Element-statt-Teams-Wie-schlaegt-sich-die-Alternative-der-Matrix-Macher-11458839.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "content_html": "<p><a href=\"https://www.heise.de/tests/Element-statt-Teams-Wie-schlaegt-sich-die-Alternative-der-Matrix-Macher-11458839.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/1/6/7/9/4/5/gref.Videokonf-2036812517-jnac_ONLINE-fd1bffe4670bc6dc.jpeg\" alt=\"Eine Frau mit Kopfhörern und Brille sitzt an einem Bildschirm mit Videoanruf\"></a></p><p>Das Kommunikationstool Element basiert auf dem offenen Matrix-Standard. Zielgruppe sind Privatnutzer wie Großkunden; manches ist zunächst gewöhnungsbedürftig.</p>",
-   "date_published": "2026-12-17T08:03:44+00:00",
-   "authors": [
-    {
-     "name": "Greta Friedrich"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646f46193",
-   "_first_seen": "2026-12-17T08:54:40+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646f4c4ee": {
-   "title": "Microsoft 365: Outlook Classic darf bis 2035 bleiben",
-   "url": "https://www.golem.de/news/microsoft-365-outlook-classic-darf-bis-2035-bleiben-2612-216478.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216478-614534-614532_rc.jpg\" width=\"416\" height=\"234\" alt=\"216478-614534-614532_rc.jpg\">Microsoft unterstützt das klassische Outlook nun bis mindestens 2035. Den Zwangsumstieg im März 2027 streicht der Konzern. (<a href=\"https://www.golem.de/specials/outlook/\">Outlook</a>, <a href=\"https://www.golem.de/specials/microsoft/\">Microsoft</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216478&amp;page=1&amp;ts=1797494101\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-17T08:00:25+00:00",
-   "authors": [
-    {
-     "name": "Nils Matthiesen"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646f4c4ee",
    "_first_seen": "2026-12-17T08:54:40+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e764500275c": {
@@ -9388,6 +9290,130 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bbb5541b",
    "_first_seen": "2026-12-22T07:39:56+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbc0753a": {
+   "title": "Claude Opus 5.6 schlägt Fable 5.2 in Benchmarks zum halben Tokenpreis",
+   "url": "https://www.heise.de/news/Claude-Opus-5-6-schlaegt-Fable-5-2-in-Benchmarks-zum-halben-Tokenpreis-11569014.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Claude-Opus-5-6-schlaegt-Fable-5-2-in-Benchmarks-zum-halben-Tokenpreis-11569014.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/8/0/6/Claude-Opus-5-6-Claude-Sonnet-5-6-8affc10247b91b1b.jpeg\" alt=\"Die Schriftzüge „Claude Opus 5.6“ und „Claude Sonnet 5.6“ vor einem dunkelgrünen und einem blauen Hintergrund mit Naturmotiven.\"></a></p><p>Laut Anthropic liefern Opus 5.6 und Sonnet 5.6 mehr Leistung zu unveränderten API-Preisen. Unabhängige Tests bestätigen Fortschritte.</p>",
+   "date_published": "2026-12-22T08:32:40+00:00",
+   "authors": [
+    {
+     "name": "Tomislav  Bezmalinović"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbc0753a",
+   "_first_seen": "2026-12-22T08:33:07+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbc09af0": {
+   "title": "Limitierungen für Entwickler: Anthropic zieht die Leiter hinter sich hoch",
+   "url": "https://www.golem.de/news/limitierungen-fuer-entwickler-anthropic-zieht-die-leiter-hinter-sich-hoch-2612-216621.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216621-615263-615261_rc.jpg\" width=\"416\" height=\"234\" alt=\"216621-615263-615261_rc.jpg\">Anthropic erlaubt in Zukunft keine Forschung zu bestimmten LLM-Themen mehr. Das kann am Ende zu einem Angriff auf die Freiheit werden. Ein IMHO von Tim Elsner (<a href=\"https://www.golem.de/specials/digitalesouveraenitaet/\">Souveränität</a>, <a href=\"https://www.golem.de/specials/urheberrecht/\">Urheberrecht</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216621&amp;page=1&amp;ts=1797928202\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-22T08:31:31+00:00",
+   "authors": [
+    {
+     "name": "Tim Elsner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbc09af0",
+   "_first_seen": "2026-12-22T08:33:07+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbc1b779": {
+   "title": "Badminton-Roboter muss sich Ex-Weltmeister nur knapp geschlagen geben",
+   "url": "https://www.heise.de/news/Badminton-Roboter-muss-sich-Ex-Weltmeister-nur-knapp-geschlagen-geben-11568996.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Badminton-Roboter-muss-sich-Ex-Weltmeister-nur-knapp-geschlagen-geben-11568996.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/7/9/7/Shi_Yuqi-5c11069cc6e64774.jpeg\" alt=\"Der Ex-Badminton-Weltmeister Shin Yuqi in einem Badminton-Spiel.\"></a></p><p>Noch ist der Mensch im Badminton einem Roboter überlegen. Doch der Yulong No. 1 hat einen Schaukampf nur knapp verloren.</p>",
+   "date_published": "2026-12-22T08:22:46+00:00",
+   "authors": [
+    {
+     "name": "Oliver Bünte"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbc1b779",
+   "_first_seen": "2026-12-22T08:33:07+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbc1b776": {
+   "title": "Samba: Passworthashes durch kritische Lücke abgreifbar",
+   "url": "https://www.heise.de/news/Samba-Passworthashes-durch-kritische-Luecke-abgreifbar-11569004.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Samba-Passworthashes-durch-kritische-Luecke-abgreifbar-11569004.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/8/0/1/2026-12-11-Samba-Logo-Sicheheit-Problem-0548e363b4dfeb0f.png\" alt=\"Der Text SAMBA in einem stilisierten, grauen Blockschriften-Design vor einem grünen Matrix-Code-Hintergrund\"></a></p><p>Samba-Updates schließen unter anderem eine kritische Lücke in dem Netzwerkserver, durch die Passworthashes entfleuchen können.</p>",
+   "date_published": "2026-12-22T08:22:46+00:00",
+   "authors": [
+    {
+     "name": "Dirk Knop"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbc1b776",
+   "_first_seen": "2026-12-22T08:33:07+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbcc3e51": {
+   "title": "Ivanti stoppt IT-Service-Management-Cloud nach Cybervorfall",
+   "url": "https://www.heise.de/news/Ivanti-stoppt-IT-Service-Management-Cloud-nach-Cybervorfall-11568976.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Ivanti-stoppt-IT-Service-Management-Cloud-nach-Cybervorfall-11568976.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/7/8/7/shutterstock_2839481119-c4ec6fde56f92761.jpeg\" alt=\"Hände tippen auf einer Laptop-Tastatur, darüber ein digitales Schloss-Symbol\"></a></p><p>Um die Folgen eines Cyberangriffs einzudämmen, hat Ivanti die IT-Service-Management-Cloud offline genommen. Admins müssen ran.</p>",
+   "date_published": "2026-12-22T08:02:48+00:00",
+   "authors": [
+    {
+     "name": "Dirk Knop"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbcc3e51",
+   "_first_seen": "2026-12-22T08:33:07+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbcc7147": {
+   "title": "Anzeige: Mit der E-Rechnung Effizienz gewinnen",
+   "url": "https://www.golem.de/news/anzeige-mit-der-e-rechnung-effizienz-gewinnen-2612-216616.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216616-615218-615216_rc.jpg\" width=\"416\" height=\"234\" alt=\"216616-615218-615216_rc.jpg\">E-Rechnung? Klingt erst einmal nach Pflicht und kompliziert. Tatsächlich punktet sie mit Effizienz, wenn man etwa mit DATEV Unternehmen online E-Rechnungen verarbeitet und in die eigenen Prozesse integriert. Ihre Steuerkanzlei unterstützt Sie dabei. (<a href=\"https://www.golem.de/specials/datev/\">Datev</a>, <a href=\"https://www.golem.de/specials/software/\">Software</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216616&amp;page=1&amp;ts=1797926402\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-22T08:01:11+00:00",
+   "authors": [
+    {
+     "name": "DATEV"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbcc7147",
+   "_first_seen": "2026-12-22T08:33:07+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbcd683c": {
+   "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+   "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+   "content_html": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. \n \nThe indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 23, of Bolbec, France, and Rafael Lenoir (aka Hollow, Clown Piece, and Trihash), 27, of Valdalliere, France, with two",
+   "date_published": "2026-12-22T07:52:07+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAy5DeQqGUOpGrIfrjJwrxb4OpjmB_Pmg6owL2svsmgjt6Noh7_n2p0memcwgV4WU5P61mxDdw8nrNF2e5xRhO07hnOIMkL13PYHt9kDd5dXRs1lP8bVpWZmwFImc35BobT7KAlQIS5EjlJtVkFibL0wD_qAh7M34Au04XG77MsRxO7m-CyE1K5cmqxlmo/s1600/shine.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbcd683c",
+   "_first_seen": "2026-12-22T08:33:07+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbce9325": {
+   "title": "Apple warnt: Aktiv ausgenutzte iOS-Lücke gefährdet iPhones",
+   "url": "https://www.golem.de/news/apple-warnt-aktiv-ausgenutzte-ios-luecke-gefaehrdet-iphones-2612-216633.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216633-615311-615309_rc.jpg\" width=\"416\" height=\"234\" alt=\"216633-615311-615309_rc.jpg\"> Eine gefährliche Sicherheitslücke in iOS wird bereits aktiv ausgenutzt. Apple verteilt schützende Updates, aber nicht nur für das iPhone. (<a href=\"https://www.golem.de/specials/sicherheitsluecke/\">Sicherheitslücke</a>, <a href=\"https://www.golem.de/specials/apple/\">Apple</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216633&amp;page=1&amp;ts=1797925021\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-22T07:41:00+00:00",
+   "authors": [
+    {
+     "name": "Marc Stöckel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbce9325",
+   "_first_seen": "2026-12-22T08:33:07+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbce9316": {
+   "title": "Interne Schätzungen: Anthropic rechnet bis Sommer mit selbstverbessernder KI",
+   "url": "https://www.golem.de/news/interne-schaetzungen-anthropic-rechnet-bis-sommer-mit-selbstverbessernder-ki-2612-216634.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216634-615307-615305_rc.jpg\" width=\"416\" height=\"234\" alt=\"216634-615307-615305_rc.jpg\">KI könnte sich laut einem Bericht ab Sommer 2027 ohne Menschen verbessern. Der Anthropic-Chef will das Tempo daher begrenzen. (<a href=\"https://www.golem.de/specials/anthropic/\">Anthropic</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216634&amp;page=1&amp;ts=1797924781\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-22T07:41:00+00:00",
+   "authors": [
+    {
+     "name": "Nils Matthiesen"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbce9316",
+   "_first_seen": "2026-12-22T08:33:07+00:00"
   }
  }
 }
