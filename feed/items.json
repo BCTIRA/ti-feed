@@ -1,25 +1,12 @@
 {
- "updated": "2026-12-22T03:39:27+00:00",
+ "updated": "2026-12-22T04:41:11+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-21T12:30:59+00:00",
-  "newest": "2026-12-22T03:14:42+00:00",
-  "new_items": 3
+  "oldest": "2026-12-21T12:35:56+00:00",
+  "newest": "2026-12-22T04:18:24+00:00",
+  "new_items": 1
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7646e3efd6": {
-   "title": "200-Millionen-Dollar-Diebstahl von Nvidia-Chips in Südkalifornien gestoppt",
-   "url": "https://www.heise.de/news/200-Millionen-Dollar-Diebstahl-von-Nvidia-Chips-in-Suedkalifornien-gestoppt-11563806.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/200-Millionen-Dollar-Diebstahl-von-Nvidia-Chips-in-Suedkalifornien-gestoppt-11563806.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/1/8/2/Uber-Freight-Lastwagen-LKW-6516ea61a86655f1.jpeg\" alt=\"Luftaufnahme eines LKW auf einer Autobahn\"></a></p><p>Zwei gestohlene Sattelzüge voller Nvidia-Chips wurden vor der illegalen Ausfuhr sichergestellt. Chip-Exportverbote sorgen für einen kriminellen Wachstumsmarkt.</p>",
-   "date_published": "2026-12-17T04:15:05+00:00",
-   "authors": [
-    {
-     "name": "Frank Schräer"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646e3efd6",
-   "_first_seen": "2026-12-17T04:16:20+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7646e09a2f": {
    "title": "Alexa Tablet 12 Pro: So gut – und so schlecht – ist Amazons iPad-Konkurrent",
    "url": "https://www.spiegel.de/netzwelt/gadgets/alexa-tablet-12-pro-so-gut-und-so-schlecht-ist-amazons-ipad-konkurrent-a-7788c5a8-e4cc-4bdc-ae7f-064fbb545055#ref=rss",
@@ -33,21 +20,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7646e09a2f",
-   "_first_seen": "2026-12-17T05:20:57+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7646e26b0f": {
-   "title": "Redis recovering after attackers creamed creds, boosted backups",
-   "url": "https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186",
-   "content_html": "Database developer and host Redis has revealed attackers made off with backup data belonging to 26 users, after first stealing credentials and doing nasty things inside some of its GitHub repositories. The company’s incident report, penned by CISO Riaz Lakhani, recounts how on December 13 an attacker “gained access to a service we use to manage software test results.” “Later that day, the attacker used a compromised access key to read stored credentials,” he added. On December 14, the miscreant used GitHub Actions to run unauthorized code on Redis build and test systems and used compromised GitHub tokens to add malicious workflows to public and internal Redis repositories. Nine of those repos were public and Redis says they “include projects that provide Redis Search, RedisJSON, and Redis Time Series features in Redis 8 and Redis Stack.” “The workflows were designed to expose credentials through job logs or files committed to temporary branches.” They also “exposed credentials in job output and, in some repositories, wrote them to files,” Redis revealed. The attacker also “read files in storage we use to distribute Redis Software.” Redis found “no writes or deletions.” Along the way, Redis found the raiders “retrieved 8.4 MB of backup data from a small set of 26 entry-level Redis databases purchased through third-party services in Redis-managed storage.” Security vendor Aikido summarized the attack as follows: “In the public repos, the workflows had access to every CI/CD secret available to them, including AWS and EC2 keys, GitHub App private keys, a crates.io publish token for the jsonpath_rs crate, and AI API keys.” Redis has now replaced the Open Source Redis signing key and created separate signing keys for APT. It’s also revoked the compromised GitHub tokens and has begun rotating the Redis APT repository signing key. “We are improving our security posture further by generating signatures in AWS Key Management Service (AWS KMS), which keeps the private signing keys out of GitHub Actions,” Lakhani wrote. The good-ish news is that Redis hasn’t spotted any tampering with its Redis packages or container images, but it’s still reviewing releases. Aikido advises users to “keep automatic upgrades of Redis software suspended and stay pinned to versions released before 14 December.” The incident has created extra work for users who install or update Redis from packages.redis.io. The company says they’ll need to remove the old key and configure the replacement before future installs or updates. The company hasn’t offered any info about the attackers and whether they are humans or agents, or how they made their initial intrusion. ®",
-   "date_published": "2026-12-17T04:32:51+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=1624827&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7646e26b0f",
    "_first_seen": "2026-12-17T05:20:57+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e7646f90ee0": {
@@ -9491,6 +9463,19 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bba64901",
    "_first_seen": "2026-12-22T03:39:27+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bbb966d5": {
+   "title": "US-Parlament einstimmig: Exportverbot für KI-Chips wird verschärft",
+   "url": "https://www.heise.de/news/US-Parlament-einstimmig-Exportverbot-fuer-KI-Chips-wird-verschaerft-11568900.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/US-Parlament-einstimmig-Exportverbot-fuer-KI-Chips-wird-verschaerft-11568900.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/7/4/9/Capitol-Senate-f193e8a54c9ecb88.jpeg\" alt=\"US Capitol\"></a></p><p>In ungewöhnlicher Eile und Einigkeit verschärft das US-Parlament Exportverbote für KI-Chips. In beiden Kammern gab es nicht einmal eine Gegenstimme.</p>",
+   "date_published": "2026-12-22T04:18:24+00:00",
+   "authors": [
+    {
+     "name": "Daniel AJ Sokolov"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bbb966d5",
+   "_first_seen": "2026-12-22T04:41:11+00:00"
   }
  }
 }
