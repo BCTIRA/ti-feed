@@ -1,140 +1,12 @@
 {
- "updated": "2026-12-23T11:03:26+00:00",
+ "updated": "2026-12-23T11:45:35+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-22T16:24:25+00:00",
-  "newest": "2026-12-23T10:57:18+00:00",
-  "new_items": 11
+  "oldest": "2026-12-22T16:43:55+00:00",
+  "newest": "2026-12-23T11:06:42+00:00",
+  "new_items": 5
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7645c89c21": {
-   "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-   "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-   "content_html": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. \n \nTwo of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip IP-based access rules in some 10.2.x configurations. \n \nThe fixes are in versions 9.2.17 and 10.2.2, released on",
-   "date_published": "2026-12-18T11:21:06+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhftNx9aqTa_S2zEbQtAj6kpYvqkEalb-koI4bxXEaU-rjnBwdu06tpTUH1L50wa3enzGf-Rq6toVbTtslEKBfQ5sYRTHfkRVZXUWyXTibt1pxEGssdJgqlrmAc_vhP099obNlcvPHWhFYFvSFcAwLB8Q4-IgtJcPCjbIERRKaaeL17XhyphenhyphenE8REd3Enn3w0/s1600/apache-traffic.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645c89c21",
-   "_first_seen": "2026-12-18T11:32:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645c8a03a": {
-   "title": "Astronomie: Stern fast ohne Eisen, aber mit schweren Elementen wirft Fragen auf",
-   "url": "https://www.heise.de/news/Astronomie-Stern-fast-ohne-Eisen-aber-mit-schweren-Elementen-wirft-Fragen-auf-11564947.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Astronomie-Stern-fast-ohne-Eisen-aber-mit-schweren-Elementen-wirft-Fragen-auf-11564947.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/7/5/7/eso2616c-8b1761d14798863f.jpeg\" alt=\"Grafik eines Sterns mit drei Messwerten im Vergleich zur Sonne\"></a></p><p>So etwas wie der Stern DESI 1917 wurde noch nie beobachtet. Sein Eisengehalt weist auf ein extremes Alter hin, andere Elemente widersprechen dem.</p>",
-   "date_published": "2026-12-18T11:21:00+00:00",
-   "authors": [
-    {
-     "name": "Martin Holland"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645c8a03a",
-   "_first_seen": "2026-12-18T11:32:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645c8a02c": {
-   "title": "Model-Schau: Viel Auswahl unter offenen Modellen",
-   "url": "https://www.heise.de/hintergrund/Model-Schau-Neue-Modelle-Architekturen-und-Ideen-11565444.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Model-Schau-Neue-Modelle-Architekturen-und-Ideen-11565444.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/0/0/8/llm-ed4e3d53ffefeab5.png\" alt=\"Chatbot und Menschen\"></a></p><p>Auch kurz vor Weihnachten steht die LLM-Welt ganz und gar nicht still. Neben neuen Modellen gibt es neue Architekturen und Ideen, auch aus Deutschland.</p>",
-   "date_published": "2026-12-18T11:21:00+00:00",
-   "authors": [
-    {
-     "name": "Dr. Christian Winkler"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645c8a02c",
-   "_first_seen": "2026-12-18T11:32:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645c938ef": {
-   "title": "Vorratsdatenspeicherung: Bundestag beschließt Speicherpflicht für IP-Adressen",
-   "url": "https://www.spiegel.de/netzwelt/netzpolitik/vorratsdatenspeicherung-bundestag-beschliesst-speicherpflicht-fuer-ip-adressen-a-dcc0ca2f-de52-42e6-b00a-1db828a60daf#ref=rss",
-   "content_html": "Der Bundestag hat eine anlasslose Speicherung von Kommunikationsdaten für drei Monate beschlossen. Der Bundesdatenschutzbeauftragte kritisiert das als unverhältnismäßig.",
-   "date_published": "2026-12-18T11:16:30+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://cdn.prod.www.spiegel.de/images/5a36dbb6-aa65-424e-a18b-cbed25a29ba0_w520_r2.08_fpx66.67_fpy50.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645c938ef",
-   "_first_seen": "2026-12-18T11:32:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645c9fe4b": {
-   "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
-   "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/05/Drupal.jpg\" alt=\"Drupal.jpg\"></p><p>CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited.</p> \n<p>The post <a href=\"https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/\">Second Anthropic-Found Drupal Flaw Comes Under Attack</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-18T11:11:03+00:00",
-   "authors": [
-    {
-     "name": "Eduard Kovacs"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645c9fe4b",
-   "_first_seen": "2026-12-18T11:32:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645ca0174": {
-   "title": "Enterprises eye PostgreSQL escape route from Oracle",
-   "url": "https://www.theregister.com/databases/2026/12/18/enterprises-eye-postgresql-escape-route-from-oracle/5317213",
-   "content_html": "PostgreSQL is strategically important to the database plans of 94 percent of IT leaders surveyed at large organizations using or evaluating PostgreSQL or Oracle, according to research commissioned by support vendor Spinnaker Support. The open source RDBMS has come a long way in the last five years, from one of the databases developers might pick as part of an application stack in the cloud, to an increasingly mainstream choice backed by services and contributions from Microsoft, AWS, Google, Snowflake, Databricks, and many others. But moving existing enterprise applications is another matter. Many bespoke systems were built around proprietary databases such as Oracle Database, IBM's Db2, and Microsoft's SQL Server. Replacing the database can mean adapting the application as well. Independent research firm Censuswide surveyed 300 IT leaders at companies with 1,000 or more employees primarily across North America, EMEA, and APAC that use or evaluate PostgreSQL or Oracle. More than half of IT leaders surveyed (55 percent) said PostgreSQL was very important to their database roadmap over the next two to three years. On adoption plans, 30 percent were actively planning to introduce PostgreSQL, while 17 percent were evaluating it with no firm plans. Of the IT leaders who are using or evaluating PostgreSQL, 72 percent expect it to support mission or business-critical workloads and 39 percent run PostgreSQL in production for business-critical systems today. Oracle users were considering PostgreSQL for their bespoke enterprise applications to avoid vendor lock-in, said Martin Biggs, vice president and general manager, PostgreSQL Business at Spinnaker Support. However, the transition to a PostgreSQL service was complicated by the history of the workloads, he said. \"Often a lot of those are on-prem today for a lot of the large enterprises, or they've moved on to EC2 in a lift-and-shift move. Those organizations have control of their compute. \"Putting that into a different mode on open source, isn't a natural move, because that doesn't easily go to something like an [Amazon managed database service] Aurora or a managed Google environment. You still have to interact with the application in the right way. In order to do that, you end up in a lot of conversations with companies who provide a complete, fully enterprise-ready, licensed environment, but obviously that comes with its costs as well. \"You have to do exactly as you're told with the fee structure, which you're not in control of. You get a lot of great technology with that as well, but lots of enterprises want to have control of their IT, especially this year, since there is more of a focus on where data sits, where operations sit and sovereignty.\" Some respondents already trust PostgreSQL with critical workloads. In financial services, for example, 53 percent of organizations using or evaluating PostgreSQL already run it in business-critical systems. But the research shows that as PostgreSQL moves into more important systems, respondents face multiple challenges: 23 percent said lack of internal expertise was their greatest challenge; 19 percent say performance or high availability has not yet been proven for their workloads; 14 percent point to compatibility with Oracle applications as a barrier. PostgreSQL is clearly on these enterprises' roadmaps. Turning that interest into migrations of established applications, however, will require more than confidence in the database itself. ®",
-   "date_published": "2026-12-18T11:10:58+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=252273&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645ca0174",
-   "_first_seen": "2026-12-18T11:32:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645ca04fb": {
-   "title": "heise-Angebot: c’t-Webinar – Wärmepumpentechnik für Einsteiger",
-   "url": "https://www.heise.de/news/c-t-Webinar-Waermepumpentechnik-fuer-Einsteiger-11559291.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/c-t-Webinar-Waermepumpentechnik-fuer-Einsteiger-11559291.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/8/9/0/2/Waermepumpe-Ticker-Header-16-9-8e1f0ee726952f11.png\" alt=\"Wärmepumpe mit Außeneinheit und Steuergerät, ein rosa Sparschwein darauf, blauer Hintergrund, daneben ein Logo: c't Webinar\"></a></p><p>Auch im Altbau kann eine Wärmepumpe effizient arbeiten. Das Webinar erklärt, welche Gebäudeeigenschaften entscheiden und wie Sie die passende Anlage finden.</p>",
-   "date_published": "2026-12-18T11:10:51+00:00",
-   "authors": [
-    {
-     "name": "Anke Brandt"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645ca04fb",
-   "_first_seen": "2026-12-18T11:32:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645ca04f6": {
-   "title": "heise+ | Plattenspieler richtig einstellen: Kleine Justage, große Wirkung",
-   "url": "https://www.heise.de/ratgeber/Plattenspieler-richtig-einstellen-Kleine-Justage-grosse-Wirkung-11284412.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "content_html": "<p><a href=\"https://www.heise.de/ratgeber/Plattenspieler-richtig-einstellen-Kleine-Justage-grosse-Wirkung-11284412.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/0/7/7/5/6/2/Aufmacher_Plattenspieler_2-243a50445ac0e2d8.jpeg\" alt=\"Plattenspieler\"></a></p><p>Wir zeigen, wie Sie Ihren Plattenspieler mithilfe günstiger Utensilien und einer Testschallplatte optimieren und was teure Sonderpressungen klanglich bringen.</p>",
-   "date_published": "2026-12-18T11:10:51+00:00",
-   "authors": [
-    {
-     "name": "Hartmut Gieselmann"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645ca04f6",
-   "_first_seen": "2026-12-18T11:32:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645ca5e00": {
-   "title": "Probleme mit dem EX60: Startschwierigkeiten bei Volvos wichtigstem neuen E-Auto",
-   "url": "https://www.golem.de/news/probleme-mit-dem-ex60-startschwierigkeiten-bei-volvos-wichtigstem-neuen-e-auto-2612-216535.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216535-614821-614819_rc.jpg\" width=\"416\" height=\"234\" alt=\"216535-614821-614819_rc.jpg\">Volvo gerät in finanzielle Schwierigkeiten, weil der Start seines Hoffnungsträgers EX60 misslingt. Doch Produktions- und Softwareprobleme gibt es schon länger bei neuen Modellen. Eine Analyse von Dirk Kunde (<a href=\"https://www.golem.de/specials/volvo/\">Volvo</a>, <a href=\"https://www.golem.de/specials/elektroauto/\">Elektroauto</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216535&amp;page=1&amp;ts=1797591781\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-18T11:08:25+00:00",
-   "authors": [
-    {
-     "name": "Dirk Kunde"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645ca5e00",
-   "_first_seen": "2026-12-18T11:32:46+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7645c1f4d8": {
    "title": "Anthropics neuer Forschungsansatz: KI liefert Ideen, Wissenschaftler prüfen sie",
    "url": "https://www.heise.de/news/Anthropics-neuer-Forschungsansatz-KI-liefert-Ideen-Wissenschaftler-pruefen-sie-11566009.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -224,47 +96,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7645ccb84f",
-   "_first_seen": "2026-12-18T12:13:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645cdcd7b": {
-   "title": "„Dirty Wrap“: Linux-Lücke verschafft Root-Rechte",
-   "url": "https://www.heise.de/news/Dirty-Wrap-Linux-Luecke-verschafft-Root-Rechte-11565544.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Dirty-Wrap-Linux-Luecke-verschafft-Root-Rechte-11565544.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/0/5/8/2026-05-15-Tux-by_Larry_Ewing-GIMP-Linux_Problem-Aufmacher-cd3b314077a30a54.png\" alt=\"Linux-Maskottchen Tux vor grünem Code\"></a></p><p>Lokale Nutzer können sich unter Linux aufgrund einer Schwachstelle Root-Rechte verschaffen. Der Entdecker nennt sie „Dirty Wrap“.</p>",
-   "date_published": "2026-12-18T11:41:24+00:00",
-   "authors": [
-    {
-     "name": "Dirk Knop"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645cdcd7b",
-   "_first_seen": "2026-12-18T12:13:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645ce1642": {
-   "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/18/Barracuda.jpg\" alt=\"Barracuda.jpg\"></p>Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
-   "date_published": "2026-12-18T11:39:30+00:00",
-   "authors": [
-    {
-     "name": "Sergiu Gatlan"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645ce1642",
-   "_first_seen": "2026-12-18T12:13:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645cee17f": {
-   "title": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
-   "url": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
-   "content_html": "At least 22 brands operating in Britain have warned customers of cyber incidents in the past 10 days, with hackers potentially obtaining personal data from home addresses to medical prescriptions, often through breaches at shared technology suppliers.",
-   "date_published": "2026-12-18T11:33:39+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/png",
-     "url": "http://cms.therecord.media/uploads/Screenshot_2026_12_18_at_11_22_20_9111280f93.png"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645cee17f",
    "_first_seen": "2026-12-18T12:13:30+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e7645da0a7e": {
@@ -8513,6 +8344,71 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71ba7c5efb",
    "_first_seen": "2026-12-23T11:03:26+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba772b55": {
+   "title": "Bite Size Town angespielt: OpenAI lässt die KI bauen und uns zubeißen",
+   "url": "https://www.golem.de/news/bite-size-town-angespielt-openai-laesst-die-ki-bauen-und-uns-zubeissen-2612-216690.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216690-615598-615596_rc.jpg\" width=\"416\" height=\"234\" alt=\"216690-615598-615596_rc.jpg\">In zwei Wochen hat OpenAI mit GPT-Ada und Epic Games ein 3D-Spiel entwickelt. Wir haben uns durch die erstaunlich schöne Spielwelt gefressen. Ein Hands-on von Peter Steinlechner (<a href=\"https://www.golem.de/specials/spiele-entwicklung/\">Spiele-Entwicklung</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216690&amp;page=1&amp;ts=1798023722\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-23T11:06:42+00:00",
+   "authors": [
+    {
+     "name": "Peter Steinlechner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba772b55",
+   "_first_seen": "2026-12-23T11:45:35+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba776cf6": {
+   "title": "heise-Angebot: iX-Workshop: Netzwerkarchitekturen in Proxmox aufbauen, verwalten und schützen",
+   "url": "https://www.heise.de/news/iX-Workshop-Netzwerkarchitekturen-in-Proxmox-aufbauen-verwalten-und-schuetzen-11550325.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/iX-Workshop-Netzwerkarchitekturen-in-Proxmox-aufbauen-verwalten-und-schuetzen-11550325.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/3/4/5/Netzwerk-Architekturen-mit-Proxmox-VE_ticker_1920x1080-a9526c497fa31c68.png\" alt=\"Stilisiertes Straßennetz mit Fahrzeugen und angedeuteten Gebäuden im Hintergrund, links oben ein gelber Kreis mit weißer Schrift &quot;iX-Workshop&quot;\"></a></p><p>Lernen Sie, Proxmox-VE-Netzwerke professionell zu planen, abzusichern und zu optimieren – inklusive Multi-Tenant-Architekturen und Performance-Tuning. </p>",
+   "date_published": "2026-12-23T11:04:46+00:00",
+   "authors": [
+    {
+     "name": "Ilona Krause"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba776cf6",
+   "_first_seen": "2026-12-23T11:45:35+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba776cf5": {
+   "title": "Fragen und Antworten zur elektronischen Patientenakte",
+   "url": "https://www.heise.de/hintergrund/Fragen-und-Antworten-zur-elektronischen-Patientenakte-10216222.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Fragen-und-Antworten-zur-elektronischen-Patientenakte-10216222.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/4/7/6/6/6/1/1/shutterstock_2572879953-042c530489f41e62.jpeg\" alt=\"Elektronische Patientenakte auf dem Smartphone und auf dem Desktop.\"></a></p><p>Inzwischen haben fast alle gesetzlich Versicherten eine elektronische Patientenakte. Wir beantworten häufig gestellte Fragen. </p>",
+   "date_published": "2026-12-23T11:04:46+00:00",
+   "authors": [
+    {
+     "name": "Marie-Claire Koch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba776cf5",
+   "_first_seen": "2026-12-23T11:45:35+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba776cf4": {
+   "title": "Kartellamt: Tesla darf Teile des Maschinenbauers EMAG übernehmen",
+   "url": "https://www.heise.de/news/Kartellamt-Tesla-darf-Teile-des-Maschinenbauers-EMAG-uebernehmen-11570591.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Kartellamt-Tesla-darf-Teile-des-Maschinenbauers-EMAG-uebernehmen-11570591.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/5/8/1/Tesla_Optimus-cc9286582f369f31.jpeg\" alt=\"Tesla Optimus\"></a></p><p>Das Bundeskartellamt hat Teslas Erwerb von Vermögenswerten des Werkzeugmaschinenbauers EMAG freigegeben. Dessen Anlagen fertigen auch Roboterteile.</p>",
+   "date_published": "2026-12-23T11:04:46+00:00",
+   "authors": [
+    {
+     "name": "Florian Pillau"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba776cf4",
+   "_first_seen": "2026-12-23T11:45:35+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba776cf1": {
+   "title": "Verkor im Verzug: Renault muss weiter Akkus von LG aus Polen kaufen",
+   "url": "https://www.heise.de/news/Verkor-im-Verzug-Renault-erhaelt-nur-Testakkus-statt-vereinbarter-Grossserie-11570417.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Verkor-im-Verzug-Renault-erhaelt-nur-Testakkus-statt-vereinbarter-Grossserie-11570417.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/4/9/3/zwischenablage-20261223-111109-3b789a516e30daa0.png\" alt=\"Renault Scenic\"></a></p><p>Eines der Vorzeigeprojekte der europäischen Batteriestrategie, Verkor, ist im Verzug: Renault bekam lediglich Testakkus und muss vorerst weiter bei LG kaufen.</p>",
+   "date_published": "2026-12-23T11:04:46+00:00",
+   "authors": [
+    {
+     "name": "Florian Pillau"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba776cf1",
+   "_first_seen": "2026-12-23T11:45:35+00:00"
   }
  }
 }
