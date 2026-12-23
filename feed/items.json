@@ -1,172 +1,12 @@
 {
- "updated": "2026-12-23T10:18:10+00:00",
+ "updated": "2026-12-23T11:03:26+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-22T15:44:37+00:00",
-  "newest": "2026-12-23T10:05:30+00:00",
-  "new_items": 9
+  "oldest": "2026-12-22T16:24:25+00:00",
+  "newest": "2026-12-23T10:57:18+00:00",
+  "new_items": 11
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7645b4bfba": {
-   "title": "Superkondensatoren speichern mehr Energie mithilfe von Babassu-Nussschalen",
-   "url": "https://www.heise.de/news/Superkondensatoren-speichern-mehr-Energie-mithilfe-von-Babassu-Nussschalen-11565732.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Superkondensatoren-speichern-mehr-Energie-mithilfe-von-Babassu-Nussschalen-11565732.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/1/5/3/Babassu-Schalen-7000188435d9dd66.jpeg\" alt=\"Schalen von Babassu-Nüssen.\"></a></p><p>Die Steigerung der Energiedichte von Superkondensatoren ist eine Herausforderung. Ein Abfallprodukt von Babassu-Nüssen könnte das ändern.</p>",
-   "date_published": "2026-12-18T10:50:41+00:00",
-   "authors": [
-    {
-     "name": "Oliver Bünte"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645b4bfba",
-   "_first_seen": "2026-12-18T10:57:47+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645b4bfaf": {
-   "title": "Apps Lab: Neues Tool vereinfacht Nutzung von Linux-Apps auf Googlebooks",
-   "url": "https://www.heise.de/news/Apps-Lab-Neues-Tool-vereinfacht-Nutzung-von-Linux-Apps-auf-Googlebooks-11565801.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Apps-Lab-Neues-Tool-vereinfacht-Nutzung-von-Linux-Apps-auf-Googlebooks-11565801.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/1/8/8/goolgebook-introducing-apps-lab-run-linux-apps-alongside-android-apps-9c74d89162d658ee.jpeg\" alt=\"Ein Screenshot eines Bildbearbeitungsprogramms mit geöffnetem Kontextmenü und einer Androidfigur.\"></a></p><p>Mit Apps Lab erhalten Googlebooks besseren Support für Linux-Anwendungen. Diese sollen sich dann mehr wie native Anwendungen anfühlen, sagt Google.</p>",
-   "date_published": "2026-12-18T10:50:41+00:00",
-   "authors": [
-    {
-     "name": "Andreas Floemer"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645b4bfaf",
-   "_first_seen": "2026-12-18T10:57:47+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645b5182c": {
-   "title": "Vertrauliche Beweismittel und KI: Gericht untersagt Codex-Zugriff auf Airbnb-Akten",
-   "url": "https://www.golem.de/news/vertrauliche-beweismittel-und-ki-gericht-untersagt-codex-zugriff-auf-airbnb-akten-2612-216544.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216544-614867-614865_rc.jpg\" width=\"416\" height=\"234\" alt=\"216544-614867-614865_rc.jpg\">Auch wer einem KI-Agenten lediglich Zugriff auf einen lokalen Ordner gewährt, kann damit gegen Geheimhaltungsvorschriften verstoßen. (<a href=\"https://www.golem.de/specials/ki/\">KI</a>, <a href=\"https://www.golem.de/specials/datenschutz/\">Datenschutz</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216544&amp;page=1&amp;ts=1797590762\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-18T10:48:07+00:00",
-   "authors": [
-    {
-     "name": "Mike Faust"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645b5182c",
-   "_first_seen": "2026-12-18T10:57:47+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645b61346": {
-   "title": "Model-Schau: Neue Modelle, Architekturen und Ideen",
-   "url": "https://www.heise.de/hintergrund/Model-Schau-Neue-Modelle-Architekturen-und-Ideen-11565444.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Model-Schau-Neue-Modelle-Architekturen-und-Ideen-11565444.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/0/0/8/llm-ed4e3d53ffefeab5.png\" alt=\"Chatbot und Menschen\"></a></p><p>Auch kurz vor Weihnachten steht die LLM-Welt ganz und gar nicht still. Neben neuen Modellen gibt es neue Architekturen und Ideen, auch aus Deutschland.</p>",
-   "date_published": "2026-12-18T10:40:34+00:00",
-   "authors": [
-    {
-     "name": "Dr. Christian Winkler"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645b61346",
-   "_first_seen": "2026-12-18T10:57:47+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645b61342": {
-   "title": "Spritpreisdeckel kommt: Bundesrat stimmt zu",
-   "url": "https://www.heise.de/news/Spritpreisdeckel-passiert-Bundesrat-11565756.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Spritpreisdeckel-passiert-Bundesrat-11565756.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/1/6/5/Aral_Zapfpistole-bb14843ad84276ac.jpeg\" alt=\"Mehrere Zapfpistolen hängen an einer Zapfsäule bei Nacht\"></a></p><p>Die Bundesregierung macht den Ländern beim Spritpreisdeckel noch Zugeständnisse. Dadurch wird ein Vermittlungsverfahren verhindert.</p>",
-   "date_published": "2026-12-18T10:40:34+00:00",
-   "authors": [
-    {
-     "name": "dpa"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645b61342",
-   "_first_seen": "2026-12-18T10:57:47+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645b61340": {
-   "title": "Vollausbaurecht kommt: Was die TKG-Änderung für Mieter und Netzbetreiber bringt",
-   "url": "https://www.heise.de/meinung/Glasfaserausbau-Ein-Gesetz-das-helfen-koennte-11565853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/meinung/Glasfaserausbau-Ein-Gesetz-das-helfen-koennte-11565853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/6/9/6/shutterstock_1039172032_overlay_kommentar-7a51c709b9bc1786.jpeg\" alt=\"Hände arbeiten an Glasfaserkabeln in einer Spleißkassette\"></a></p><p>Der Bundestag hat die TKG-Novelle beschlossen, der Glasfaserausbau könnte nun schneller werden. Richtig so, meint Falk Steiner – doch die Gretchenfrage bleibt.</p>",
-   "date_published": "2026-12-18T10:40:34+00:00",
-   "authors": [
-    {
-     "name": "Falk Steiner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645b61340",
-   "_first_seen": "2026-12-18T10:57:47+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645b6629f": {
-   "title": "Hiroki Totoki: Sony hat es mit der Playstation 6 nicht eilig",
-   "url": "https://www.golem.de/news/hiroki-totoki-sony-hat-es-mit-der-playstation-6-nicht-eilig-2612-216543.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216543-614857-614855_rc.jpg\" width=\"416\" height=\"234\" alt=\"216543-614857-614855_rc.jpg\">Mehr als 100 Millionen verkaufte PS5 trotz Preiserhöhungen: Sony-Chef Hiroki Totoki sieht keinen Grund, den Generationswechsel zu forcieren. (<a href=\"https://www.golem.de/specials/playstation-6/\">Playstation 6</a>, <a href=\"https://www.golem.de/specials/sony/\">Sony</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216543&amp;page=1&amp;ts=1797589681\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-18T10:38:09+00:00",
-   "authors": [
-    {
-     "name": "Peter Steinlechner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645b6629f",
-   "_first_seen": "2026-12-18T10:57:47+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645b7677e": {
-   "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-   "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/18/Deloitte.jpg\" alt=\"Deloitte.jpg\"></p>Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
-   "date_published": "2026-12-18T10:30:21+00:00",
-   "authors": [
-    {
-     "name": "Sergiu Gatlan"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645b7677e",
-   "_first_seen": "2026-12-18T10:57:47+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645b009d8": {
-   "title": "Google: Wer mehr als drei Ergebnisseiten sehen will, braucht jetzt einen Account",
-   "url": "https://www.spiegel.de/netzwelt/web/google-wer-mehr-als-drei-ergebnisseiten-sehen-will-braucht-jetzt-einen-account-a-232f5b9b-56a5-45c1-a645-c565ead9efa5#ref=rss",
-   "content_html": "Viele Leute meinen, früher war das Internet besser. Google liefert ihnen nun einen weiteren Beleg: Ohne Log-in zeigt die Desktopvariante seiner Suchmaschine nur noch wenige Ergebnisse.",
-   "date_published": "2026-12-18T10:25:32+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/png",
-     "url": "https://cdn.prod.www.spiegel.de/images/b494bd67-86ad-4868-96da-6644f272a355_w520_r2.08_fpx46.67_fpy52.95.png"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645b009d8",
-   "_first_seen": "2026-12-18T10:57:47+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645b0b436": {
-   "title": "When changing a Windows network setting could set your laptop on fire",
-   "url": "https://www.theregister.com/offbeat/2026/12/18/when-changing-a-windows-network-setting-could-set-your-laptop-on-fire/5317284",
-   "content_html": "Windows was hot stuff in the late '90s. So hot, in fact, that under certain conditions, changing a network card's settings could make the laptop catch fire. Veteran engineer Raymond Chen recounted the tale of a developer whose debugging budget included ten potentially disposable laptops. The incident occurred in the late 1990s and required a specific laptop model and a specific PCMCIA card. Changing the card's settings while it was transmitting or receiving data could fry a chip on the laptop's motherboard. As Chen recalled a developer saying when questioned why ten laptops and PCMCIA cards were required: \"It bursts into flame.\" The developer explained: \"A non-socketed chip on the motherboard burns out, and there's smoke, and then the machine is dead, and I can't test the fix. So I need, um, like ten of them to ensure that I can code up the right fix.\" PCMCIA stood for Personal Computer Memory Card International Association – a bit of a mouthful, hence the simpler \"PC Card\" name. The removable cards added storage, networking, and other capabilities to laptops, before eventually giving way to ExpressCard and USB peripherals. Hence the need to resolve a real-world example of Halt and Catch Fire. We can imagine the pressure the poor developer was under. There were nine chances to investigate the problem. On the tenth go, it had to work. Oh, and the laptop itself was held together by more than a dozen screws, all of which had to be securely in place before it would switch on. Chen recalled: \"You could hear swearing from the developer's office when it was time to unscrew all of the screws in order to access the motherboard. \"And then more swearing when it was time to put the screws back in. \"And still more swearing when it turns out that some screws were overlooked.\" It's enough to bring a tear to the iFixit team's eye. \"Fortunately,\" wrote Chen, \"the developer came through and was able to come up with a fix and validate it before literally 'burning through' the last laptop. Disaster averted. Fire averted.\" To which we'd add \"opportunity missed.\" A Windows setting that would release magical smoke seems like an excellent way to ward off unwanted attention to one's hardware. Then again, considering the state of malware these days and the nefarious activities of miscreants, perhaps an option that would set fire to a computer isn't such a fun idea after all. Think of the refrigerators. ®",
-   "date_published": "2026-12-18T10:20:25+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5317296&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645b0b436",
-   "_first_seen": "2026-12-18T10:57:47+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645b0cae3": {
-   "title": "Spritpreisdeckel passiert Bundesrat",
-   "url": "https://www.heise.de/news/Spritpreisdeckel-passiert-Bundesrat-11565756.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Spritpreisdeckel-passiert-Bundesrat-11565756.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/1/6/5/Aral_Zapfpistole-bb14843ad84276ac.jpeg\" alt=\"Mehrere Zapfpistolen hängen an einer Zapfsäule bei Nacht\"></a></p><p>Die Bundesregierung macht den Ländern beim Spritpreisdeckel noch Zugeständnisse. Dadurch wird ein Vermittlungsverfahren verhindert.</p>",
-   "date_published": "2026-12-18T10:19:48+00:00",
-   "authors": [
-    {
-     "name": "dpa"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645b0cae3",
-   "_first_seen": "2026-12-18T10:57:47+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645b0da3a": {
-   "title": "Offshore-Windpark: Schwimmende Windräder könnten Mittelmeer erschließen",
-   "url": "https://www.golem.de/news/offshore-windpark-schwimmende-windraeder-koennten-mittelmeer-erschliessen-2612-216542.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216542-614853-614851_rc.jpg\" width=\"416\" height=\"234\" alt=\"216542-614853-614851_rc.jpg\">Anfang 2027 soll das Pilotprojekt mit schwimmenden Windrädern starten, finanziert auch von der EU. Das Potenzial wäre groß. (<a href=\"https://www.golem.de/specials/windkraft/\">Windkraft</a>, <a href=\"https://www.golem.de/specials/start-up/\">Start-up</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216542&amp;page=1&amp;ts=1797588841\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-18T10:19:19+00:00",
-   "authors": [
-    {
-     "name": "Mario Petzold"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645b0da3a",
-   "_first_seen": "2026-12-18T10:57:47+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7645c89c21": {
    "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
    "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
@@ -293,19 +133,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7645ca5e00",
-   "_first_seen": "2026-12-18T11:32:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645cb87f9": {
-   "title": "Neu in .NET 11.0 [2]: Die Installation von .NET 11.0",
-   "url": "https://www.heise.de/blog/Neu-in-NET-11-0-2-Die-Installation-von-NET-11-0-11565482.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/blog/Neu-in-NET-11-0-2-Die-Installation-von-NET-11-0-11565482.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/0/2/7/dotnet-sign-f6c3faf94630d972.jpeg\" alt=\"Verkehrsschild mit Aufschrift .NET\"></a></p><p>Dieser Teil der Blogserie zum neuen .NET 11.0 beschäftigt sich mit den Installationsoptionen für Ziel- und Entwicklungssysteme.</p>",
-   "date_published": "2026-12-18T10:59:57+00:00",
-   "authors": [
-    {
-     "name": "Dr. Holger Schwichtenberg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645cb87f9",
    "_first_seen": "2026-12-18T11:32:46+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e7645c1f4d8": {
@@ -8534,6 +8361,158 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71ba7ad503",
    "_first_seen": "2026-12-23T10:18:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba706317": {
+   "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+   "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+   "content_html": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had issued those credentials still accepted them. \n \nThe attacker got into the cloud database service last week through a",
+   "date_published": "2026-12-23T10:57:18+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9BYLKcoVpejTNfxdyqTT0AvgH-HdJC_5lS5ovRqLran5O-mUfHlcgdN47BL6fZ1wAGQKzg8ldHT2nmlQqpOQqlTxGGV4_PSlNa3At9Yhya2ZAQXUmF32snkseGbI02pJaA8z_3m7tVHbbkqnBy7QEUz3y6Nv8SX6omlPekafj8LdKeCuoV7fvOY-3Pps/s1600/scylladb.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba706317",
+   "_first_seen": "2026-12-23T11:03:26+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba70bcc3": {
+   "title": "iPad mini 8 im Teardown: Leichter zu reparieren?",
+   "url": "https://www.heise.de/news/iPad-mini-8-im-Teardown-Leichter-zu-reparieren-11568738.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/iPad-mini-8-im-Teardown-Leichter-zu-reparieren-11568738.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/6/6/8/aufmacher-1797875185564-f35ae9474701bf8f.png\" alt=\"Versiegelung beim iPad mini 8: Noch recht klebrig\"></a></p><p>iFixIt hat sich das Innenleben von Apples erstem OLED-Kompakttablet angesehen. Dabei gab es einige Überraschungen.</p>",
+   "date_published": "2026-12-23T10:54:20+00:00",
+   "authors": [
+    {
+     "name": "Ben Schwan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba70bcc3",
+   "_first_seen": "2026-12-23T11:03:26+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba70bcc0": {
+   "title": "Verkor im Verzug: Renault erhält nur Testakkus statt vereinbarter Großserie",
+   "url": "https://www.heise.de/news/Verkor-im-Verzug-Renault-erhaelt-nur-Testakkus-statt-vereinbarter-Grossserie-11570417.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Verkor-im-Verzug-Renault-erhaelt-nur-Testakkus-statt-vereinbarter-Grossserie-11570417.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/4/9/3/zwischenablage-20261223-111109-3b789a516e30daa0.png\" alt=\"Renault Scenic\"></a></p><p>Eines der Vorzeigeprojekte der europäischen Batteriestrategie, Verkor, ist im Verzug: Renault bekam lediglich Testakkus und muss vorerst weiter bei LG kaufen.</p>",
+   "date_published": "2026-12-23T10:54:20+00:00",
+   "authors": [
+    {
+     "name": "Florian Pillau"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba70bcc0",
+   "_first_seen": "2026-12-23T11:03:26+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba7177ad": {
+   "title": "Financial services giant Voya discloses data breach affecting advisors",
+   "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/23/VOYA-headpic.jpg\" alt=\"VOYA-headpic.jpg\"></p>American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
+   "date_published": "2026-12-23T10:48:07+00:00",
+   "authors": [
+    {
+     "name": "Sergiu Gatlan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba7177ad",
+   "_first_seen": "2026-12-23T11:03:26+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba71f9e2": {
+   "title": "Naughty-or-nice ACID compliance: How nobody on the Xmas list gets double-checked twice",
+   "url": "https://www.theregister.com/databases/2026/12/23/naughty-or-nice-acid-compliance-how-nobody-on-the-xmas-list-gets-double-checked-twice/5317666",
+   "content_html": "Strip away the festive magic, and Christmas is really just a massive data problem. The Register asked a few top database experts how they would build the North Pole's gifting system. First, we heard from Hannes Mühleisen, co-creator of DuckDB, Co-Founder and CEO at DuckLabs, and former professor of data engineering at Holland’s Radboud University. Then we had a multi-terabyte, no downtime system, with sleigh-loading on a \"last-on, first-off\" basis from Luigi Nardi, associate professor at Lund University and founder and CEO of DBtune. Today's solution comes from Andy Pavlo, VP of research at ClickHouse Labs and Professor of Databaseology at Carnegie Mellon University. __________________________________________________________________________ Santa's Christmas operation combines the world's largest customer relationship management (CRM) system, a global supply chain management system, and an extremely latency-sensitive package delivery service. The workload is unusual because it culminates in a single, mission-critical event every year, with zero tolerance for downtime. Thus, Santa's databases must be scalable and reliable to ensure that the world's two billion children receive their presents on Christmas morning. Santa runs his own on-premises datacenter at the North Pole, as he is reluctant to put children's personal information in the cloud. Fortunately, Santa has a surprisingly large hardware budget. The datacenter uses a closed-loop cooling system that takes advantage of the Arctic's cold environment without consuming the polar bears' water. The elves use the servers' heat for Mrs Claus' kitchen, where she bakes ginger squirrel cookies. The facility runs on solar power during the summer, with environmentally friendly batteries that store energy for the North Pole's six months of winter darkness. Their servers protect data using post-quantum cryptography and are magically air-gapped from the public Internet. Santa's data infrastructure consists of the following two systems. Part I. Santa's Transactional Database (The List) This database maintains information about children, including their contact information, geographic locations, behavioral histories, and wish lists. Since Santa is a benevolent, omniscient being, of course he uses a relational database. Rather than maintaining a simple naughty-or-nice designation, Santa's database tracks behavioral changes throughout the year, accounting for mitigating circumstances such as sibling provocation and genuine remorse. Assuming one behavioral assessment per child per day, the database ingests ~23,000 records per second. It supports real-time updates to accommodate children attempting last-minute redemption on Christmas Eve. This database also manages the world's largest toy supply chain. Children's wish lists are cross-referenced with product catalogs and supplier inventories. The elves analyze emerging toy trends, forecast manufacturing requirements, and identify potential shortages. ACID transactions ensure that two elves cannot accidentally allocate the last available toy to two different children. Lastly, when Santa makes his list and checks it twice, he uses a transactionally consistent snapshot to ensure that both checks produce identical results. The elves responsible for Santa's IT infrastructure had two non-negotiable requirements when selecting a DBMS for this database: it had to be PostgreSQL-based and open source. Although they had operated stock PostgreSQL for years, the elves decided to migrate to a PostgreSQL fork with a disaggregated architecture that separates compute from storage. The goal was to scale these resources independently to accommodate their highly seasonal workload. The elves considered several excellent alternatives, including Neon, Xata, and YugabyteDB. After extensive benchmarking and architectural evaluations, the elves selected PolarDB only because of the name. Part II. Santa's Real-Time Analytical Database (Christmas Eve) Whereas Santa's transactional database manages information about children and their presents throughout the year, his analytical database monitors the delivery of those presents on Christmas Eve. By traveling east to west and exploiting the Earth's rotation, Santa has ~33 hours to deliver presents to the world's two billion children. Assuming an average of two children per household, Santa must visit ~8,400 households per second, leaving him ~119 microseconds per household. Santa's sleigh continuously transmits telemetry back to the North Pole, where the analytical database ingests it and makes it available for real-time analysis. Assuming 100 telemetry events per household, the database must ingest ~840,000 records per second, accumulating 100 billion records over the entire delivery operation. Unlike Santa's steady transactional database workload, nearly the entire year's worth of delivery telemetry arrives between the night of Christmas Eve and Christmas morning. The elves use this telemetry to monitor Santa's progress in real time. They identify unsuccessful deliveries and dynamically adjust Santa's route in response to inclement weather or unexpected changes in children's locations (e.g., spending Christmas Eve at Grandma's house). Given the append-only nature of this workload and the need to run complex analytical queries, the elves chose a column-oriented DBMS rather than PostgreSQL. The elves were initially attracted to Snowflake because of its name but were disappointed to learn that it does not support on-premises deployments. They also considered several winter-themed systems, including FrostDB, ArcticDB, and Polars. The elves ultimately selected ClickHouse because of its high ingestion throughput and low-latency analytical query processing. Unlike their selection of PolarDB, the elves reluctantly based this decision on technical merits. Since the elves only need low-latency access to delivery telemetry on Christmas Eve, ClickHouse exports the telemetry into Apache Iceberg tables for long-term storage. This allows the elves to retain historical delivery data in an open table format and analyze previous Christmas operations without keeping billions of records in ClickHouse indefinitely. Once the elves verify that all presents are delivered and the telemetry is archived, they can scale down their analytical infrastructure until the following Christmas. The elves were particularly pleased that their data lake uses Iceberg for cold storage. ® _____________________________________________________________________________ Don't miss the next in this series, some musings on a relational setup from the northpole-1 cloud region by Alastair Turner, PostgreSQL and community evangelist with open source database consultancy Percona.",
+   "date_published": "2026-12-23T10:43:40+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=4094220&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba71f9e2",
+   "_first_seen": "2026-12-23T11:03:26+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba72a5a5": {
+   "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/23/servicenow.jpg\" alt=\"servicenow.jpg\"></p>ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+   "date_published": "2026-12-23T10:37:53+00:00",
+   "authors": [
+    {
+     "name": "Sergiu Gatlan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba72a5a5",
+   "_first_seen": "2026-12-23T11:03:26+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba73065b": {
+   "title": "Arbeit an Cyberabwehr: Hoster All-inkl.com warnt vor möglichen Ausfällen",
+   "url": "https://www.golem.de/news/arbeit-an-cyberabwehr-hoster-all-inkl-com-warnt-vor-moeglichen-ausfaellen-2612-216689.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216689-615569-615567_rc.jpg\" width=\"416\" height=\"234\" alt=\"216689-615569-615567_rc.jpg\">All-inkl.com implementiert aufgrund der angespannten Cyberbedrohungslage neue Schutzmaßnahmen. Die Kundschaft muss mit Einschränkungen rechnen. (<a href=\"https://www.golem.de/specials/cloud-dienste/\">Cloud-Dienste</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216689&amp;page=1&amp;ts=1798021921\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-23T10:34:48+00:00",
+   "authors": [
+    {
+     "name": "Marc Stöckel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba73065b",
+   "_first_seen": "2026-12-23T11:03:26+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba73378a": {
+   "title": "heise+ | Leuchtgalerie, Supercar und V12-Motor: Drei Lego-Alternativen im Praxistest",
+   "url": "https://www.heise.de/tests/Leuchtgalerie-Supercar-und-V12-Motor-Drei-Lego-Alternativen-im-Praxistest-11497115.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/tests/Leuchtgalerie-Supercar-und-V12-Motor-Drei-Lego-Alternativen-im-Praxistest-11497115.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/1/8/7/3/8/8/DSC_0111_c_ausschnitt-18718ed9fa1bf3ed.jpeg\" alt=\"Ein LEGO Gebäude mit Figuren auf dem Gehweg\"></a></p><p>Als echter Fan hat man um Plastikklötzchen traditionell einen großen Bogen gemacht, wenn nicht auf jeder Noppe LEGO stand. Ist das noch berechtigt?</p>",
+   "date_published": "2026-12-23T10:33:15+00:00",
+   "authors": [
+    {
+     "name": "Sven Hansen"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba73378a",
+   "_first_seen": "2026-12-23T11:03:26+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba733783": {
+   "title": "Apple im Jahresrückblick: Von Top-Hardware bis zum KI-Dilemma | Mac & i-Podcast",
+   "url": "https://www.heise.de/news/Apple-im-Jahresrueckblick-Von-Top-Hardware-bis-zum-KI-Dilemma-Mac-i-Podcast-11569895.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Apple-im-Jahresrueckblick-Von-Top-Hardware-bis-zum-KI-Dilemma-Mac-i-Podcast-11569895.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/2/5/4/Mac___i_Podcast-80f7a9b32c6ba20b.png\" alt=\"Apple im Jahresrückblick: Von Top-Hardware bis zum KI-Dilemma  Mac &amp; i-Podcast\"></a></p><p>Von Neo über Duo bis zum Touch-Mac: Spannende neue Hardware kollidiert mit einer hinterherhechelnden Siri AI. Wir blicken zurück auf das Apple-Jahr.</p>",
+   "date_published": "2026-12-23T10:33:15+00:00",
+   "authors": [
+    {
+     "name": "Leo Becker"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba733783",
+   "_first_seen": "2026-12-23T11:03:26+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba733781": {
+   "title": "Apple macht auch deutsches Supportforum dicht",
+   "url": "https://www.heise.de/news/Apple-macht-auch-deutsches-Supportforum-dicht-11568732.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Apple-macht-auch-deutsches-Supportforum-dicht-11568732.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/6/6/5/forumaus-4f1334816debe4ef.png\" alt=\"Nur noch Support statt Support Forum bei Apple\"></a></p><p>Bereits im November hatte Apple mit der Einstellung seiner „Support Community“ begonnen. Nun ist auch das deutsche Forum gelöscht worden.</p>",
+   "date_published": "2026-12-23T10:33:15+00:00",
+   "authors": [
+    {
+     "name": "Ben Schwan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba733781",
+   "_first_seen": "2026-12-23T11:03:26+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba7c5efb": {
+   "title": "heise+ | Linux-Distribution Mint 27 „Adrien“ im Test",
+   "url": "https://www.heise.de/tests/Linux-Distribution-Mint-27-Adrien-im-Test-11563174.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/tests/Linux-Distribution-Mint-27-Adrien-im-Test-11563174.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/8/6/0/2026-12-18-Linux-Mint-Desktop-auf-Notebookg-620e215384f5e8e4.jpeg\" alt=\"Notebook auf einem Tisch mit Linux Mint Desktop, wo das Hauptmenü geöffnet ist.\"></a></p><p>Linux Mint 27 bringt Cinnamon 6.8, neue Apps und einen neuen Installer. Am Desktop gibt es wenig zu meckern, an anderen Entscheidungen des Mint-Teams schon.</p>",
+   "date_published": "2026-12-23T10:23:30+00:00",
+   "authors": [
+    {
+     "name": "Christoph Langner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba7c5efb",
+   "_first_seen": "2026-12-23T11:03:26+00:00"
   }
  }
 }
