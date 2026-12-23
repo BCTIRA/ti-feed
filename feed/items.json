@@ -1,64 +1,12 @@
 {
- "updated": "2026-12-23T16:54:15+00:00",
+ "updated": "2026-12-23T17:36:48+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-23T08:32:10+00:00",
-  "newest": "2026-12-23T16:52:12+00:00",
-  "new_items": 3
+  "oldest": "2026-12-23T09:13:27+00:00",
+  "newest": "2026-12-23T17:24:22+00:00",
+  "new_items": 8
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7645fe5987": {
-   "title": "Norwegen will neue Altersgrenze für soziale Medien einführen",
-   "url": "https://www.heise.de/news/Norwegen-will-neue-Altersgrenze-fuer-soziale-Medien-einfuehren-11566688.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Norwegen-will-neue-Altersgrenze-fuer-soziale-Medien-einfuehren-11566688.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/6/2/8/shutterstock_1104689756-ed434c7026a1f079.jpeg\" alt=\"Fünf Personen stehen nebeneinander vor einer Wand und halten Symbole vor ihre Gesichter.\"></a></p><p>Die norwegische Regierung bringt einen Gesetzentwurf ins Parlament, der Kindern erst ab 16 Jahren Zugang zu sozialen Medien erlauben soll.</p>",
-   "date_published": "2026-12-18T17:20:29+00:00",
-   "authors": [
-    {
-     "name": "dpa"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645fe5987",
-   "_first_seen": "2026-12-18T17:26:43+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645fe5985": {
-   "title": "Hackerangriff trifft Polens Energiekonzern Orlen in mehreren Ländern",
-   "url": "https://www.heise.de/news/Cyberangriff-auf-Mineraloelkonzern-Orlen-stoert-Kartenzahlungen-11566595.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Cyberangriff-auf-Mineraloelkonzern-Orlen-stoert-Kartenzahlungen-11566595.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/5/8/1/shutterstock_2070351383-0ddd3070fe28b76d.jpeg\" alt=\"Zapfsäulen mit Schläuchen und Heck eines Autos\"></a></p><p>Eine Cyberattacke auf Polens größten Energiekonzern stört Kartenzahlungen, Tanklager und den Flughafen Warschau. Die Raffinerien laufen weiter.</p>",
-   "date_published": "2026-12-18T17:20:29+00:00",
-   "authors": [
-    {
-     "name": "Stefan Krempl"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645fe5985",
-   "_first_seen": "2026-12-18T17:26:43+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645fe597e": {
-   "title": "Quishing-Masche: Betrüger verschicken gefälschte apoBank-Schreiben",
-   "url": "https://www.heise.de/news/Einschreiben-Quishing-Ausgekluegelte-Betrugsmaschen-zielen-auf-apoBank-Kunden-11563567.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Einschreiben-Quishing-Ausgekluegelte-Betrugsmaschen-zielen-auf-apoBank-Kunden-11563567.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/0/6/4/shutterstock_2428724117-3fdda396a8cedfbf.jpeg\" alt=\"BRief an einem Angelhaken\"></a></p><p>Kriminelle verschicken erneut gefälschte Briefe im Namen der apoBank, sogar als Einschreiben und mit anderen Maschen. Aber auch andere Banken sind betroffen.</p>",
-   "date_published": "2026-12-18T17:20:29+00:00",
-   "authors": [
-    {
-     "name": "Marie-Claire Koch"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645fe597e",
-   "_first_seen": "2026-12-18T17:26:43+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645f8dfd5": {
-   "title": "Microsoft joins tech industry push for faster post-quantum encryption adoption",
-   "url": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/",
-   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/11/GettyImages-2304396070.jpg\" alt=\"GettyImages-2304396070.jpg\"></p><p>Microsoft announced Friday it is accelerating its timeline to shift critical products and services to post-quantum cryptography to the end of 2027, citing discoveries by frontier AI companies that artificial intelligence can find new attacks on the mathematics underlying today’s encryption.</p> \n \n \n \n<p>Mark Russinovich, Microsoft Azure’s chief technology officer, announced the accelerated timeline <a href=\"https://aka.ms/QSP/Update/Dec2026\">in a blog post</a>, citing “an AI-accelerated threat landscape” for the change.</p> \n \n \n \n<p>“Across the industry, we have been on the journey to adopt new standards of cryptography for</p> \n \n \n \n<p>several years, specifically the adoption of new post-quantum cryptography (PQC) algorithms</p> \n \n \n \n<p>designed to withstand attacks possible with future quantum computer capability,” he wrote. While quantum computing advancements was the initial driver, and PQC the solution, this new AI risk solidifies the need to move to PQC more quickly and implement hybrid cryptography.”</p> \n \n \n \n<p>Post-quantum cryptography refers to a class of algorithms built to withstand attacks that could be carried out by future quantum computers. To blunt that risk, Microsoft is coupling its migration with “hybrid cryptography,” or the practice of running classical and post-quantum algorithms together so a weakness in one does not leave systems unprotected. The company said the approach also lets systems adopt new algorithms as standards change.</p> \n \n \n \n<p>Microsoft on Friday joined the <a href=\"https://pqca.org/\">Post-Quantum Cryptography Alliance</a>, run primarily by the Linux Foundation, to establish an industry standard for changing algorithms through configuration updates rather than an application rewrite. It also joined Amazon, Anthropic, Apple, Cloudflare, Google, Meta, OpenAI and Oracle in a joint statement backing accelerated adoption of the standards.</p> \n \n \n \n<p>The announcement comes as the public has had to reckon with a series of cryptic announcements from <a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\">government</a> and <a href=\"https://x.com/Cloudflare/status/2128331729010115041/photo/1\">industry</a> urging faster implementation of newer, “post-quantum” forms of encryption. The National Institute of Standards and Technology, which evaluates and validates cryptographic standards, <a href=\"https://cyberscoop.com/nist-post-quantum-encryption-standards-deprecation-timeline/\">told CyberScoop earlier this month</a> it is planning to release a “more aggressive depreciation timeline” for older encryption assets that require migrating to new post-quantum standards.<br><br>The federal government <a href=\"https://cyberscoop.com/nsa-post-quantum-cryptography-advisory/\">recently sped up its own timelines</a> for switching to post-quantum encryption, from 2035 to 2030, while companies like Google and Cloudflare have set similar or shorter timeframes for migrating their tech.</p> \n \n \n \n<p>Russinovich described the move as “one of the most consequential security transitions our industry has faced” and called modernizing cryptography a responsibility shared by technology providers, governments and the organizations that depend on them. The company said it will detail its plan and roadmap in late January.</p> \n<p>The post <a href=\"https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/\">Microsoft joins tech industry push for faster post-quantum encryption adoption</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
-   "date_published": "2026-12-18T17:03:42+00:00",
-   "authors": [
-    {
-     "name": "Greg Otto"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645f8dfd5",
-   "_first_seen": "2026-12-18T17:26:43+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7645f2225d": {
    "title": "Anzeige: Mit Vibe Coding und ChatGPT eigene Anwendungen entwickeln",
    "url": "https://www.golem.de/news/anzeige-mit-vibe-coding-und-chatgpt-eigene-anwendungen-entwickeln-2612-216419.html",
@@ -70,36 +18,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7645f2225d",
-   "_first_seen": "2026-12-18T17:58:26+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645fc72b9": {
-   "title": "EFF asks Google to make AI Overviews optional for everyone, not just kids",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/18/eff-asks-google-to-make-ai-overviews-optional-for-everyone-not-just-kids/5317788",
-   "content_html": "The Electronic Frontier Foundation (EFF) wants everyone to be able to get a version of Google search without generative AI features, much like the one the tech giant has agreed to make available to schools and families under a proposed FTC settlement. In a Thursday blog post, the EFF’s open access director Rory Mir and staff technologist Lena Cohen focused mostly on AI Overviews, the dreaded, often frustrating Google-generated summaries that appear atop many search results pages. Forcing the rest of Google’s search users to deal with AI Overviews without a dedicated off switch amounts to “clumsy self-preferencing,” the pair argue. Now that the FTC has accused Google of acting deceptively and unfairly by adding Gemini chatbot features to search for children without giving parents or schools the ability to disable them, it’s time to consider whether the same applies to adult users, too. The EFF wants Google to let users disable AI Overviews without logging in or installing additional software. It also wants users to have granular control over AI features and developers to be able to automate those preferences on their behalf. “Before Google insults its own engineers by arguing any of these are not feasible, we’d like to point out that user-respecting alternatives like DuckDuckGo and Brave search already do this, and our extension shows that it is possible for Google right now,” the pair charged. The extension they refer to is Just the Links, which blocks AI search summaries on both Google and Bing. El Reg’s US editor Avram Piltch has also developed a similar Chrome add-on called Bye Bye, Google AI that blocks Google AI Overviews, sponsored links, and more. Whether Google will be willing to listen to the EFF’s suggestions on extending AI tool toggles to the general public is another matter entirely. We reached out to the company to ask, but didn’t hear back. “Our ask is for it to just take the win and make these changes available to everyone,” Mir told The Register in an email. “Reports suggest AI Overviews are hurting Google's own advertising revenue, so walking back these changes with a user setting could recover some losses while tempering the growing backlash to AI Overview.” In other words, Google could have a financial incentive to offer an off switch, provided it decides that’s worth admitting some people think AI Overviews suck. At the end of the day, Mir told us that the only truly effective way to deal with Google and other tech giants shoving AI tools down people’s throats whether they like them or not is to rein in the big players. “The best way to handle Google's influence over search is with effective antitrust enforcement,” Mir said. “In a more fair and competitive environment, Google's decisions would have less weight since users could more easily get the same results from a competitor—some of which have these AI controls already, or lack AI features entirely.” ®",
-   "date_published": "2026-12-18T17:33:35+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=258252&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645fc72b9",
-   "_first_seen": "2026-12-18T17:58:26+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645fc72b1": {
-   "title": "Anthropic offers scientists $100 million to find out whether its AI is talking nonsense",
-   "url": "https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779",
-   "content_html": "Anthropic is offering scientists up to $100 million to find out whether its AI has made hundreds of scientific discoveries or simply come up with some rather convincing nonsense. The AI biz this week unveiled Claude Conjectures, a collection of several hundred proposed biological discoveries that it wants researchers to investigate in the lab. Among the questions Claude has thrown up are whether sharks owe their famously keen sense of smell to a previously overlooked family of receptors, and whether hummingbirds get by without a type of immune cell found in other land vertebrates. The conjectures are the product of two months of work involving thousands of AI agents and Anthropic's molecular biologists. The agents combed through publicly available genetic and protein data, generating tens of thousands of potential discoveries. Anthropic had its bots scrutinize one another's findings before passing the more promising ideas to its human researchers. The company isn't claiming that everything that made the cut is either correct or original. \"Some will undoubtedly prove false; others may already be known to scientists,\" Anthropic acknowledged. Academics and researchers at nonprofit institutions can apply for an initial $120,000 grant, with up to $20,000 covering indirect costs. They'll also receive $100,000 worth of Claude credits – a handy way for Anthropic to get its wares into more research labs. There's a catch, though: applicants must already have access to Claude through one of the company's eligible paid plans. Anthropic says scientists will be free to conduct their experiments as they see fit and will retain ownership of their findings. It also wants researchers to make their results public within six months, even if they find that Claude was barking up the wrong tree. The company has started testing some of the conjectures in its own lab and claims to have found preliminary evidence supporting four of them. Biology is the latest scientific discipline in which Anthropic is hoping to demonstrate that its models can do more than regurgitate their training data. Last month, an Anthropic researcher claimed to have used Claude to prove the Riemann Hypothesis, a mathematical problem that has eluded researchers for more than 150 years. As The Register noted, the resulting proof ran to the equivalent of 250,000 pages and was anything but easy for humans to digest. Whether Claude's foray into biology yields anything quite so monumental is unanswered. At least there'll be some money for scientists to tell it when it's wrong.®",
-   "date_published": "2026-12-18T17:33:35+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5317783&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645fc72b1",
    "_first_seen": "2026-12-18T17:58:26+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e7645f5f5fe": {
@@ -8298,6 +8216,124 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71baaf9699",
    "_first_seen": "2026-12-23T16:54:15+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71baa5b046": {
+   "title": "MRSS: 6G kann auf alten Mobilfunkmastennetz laufen",
+   "url": "https://www.golem.de/news/mrss-6g-kann-auf-alten-mobilfunkmasten-laufen-2612-216710.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216710-615674-615672_rc.jpg\" width=\"416\" height=\"234\" alt=\"216710-615674-615672_rc.jpg\">Bis 2035 soll der weltweite Umsatz mit 6G-Zugangsnetzen auf fast 30 Milliarden US-Dollar steigen. Laut Dell'Oro Group bleiben die Netzbetreiber aber vorsichtig. (<a href=\"https://www.golem.de/specials/6g/\">6G</a>, <a href=\"https://www.golem.de/specials/mobilfunk/\">Mobilfunk</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216710&amp;page=1&amp;ts=1798046341\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-23T17:24:22+00:00",
+   "authors": [
+    {
+     "name": "Achim Sawall"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71baa5b046",
+   "_first_seen": "2026-12-23T17:36:48+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71baa66818": {
+   "title": "Ausprobiert: On-Ear-Retrofeeling mit Sonys MDR-3R",
+   "url": "https://www.heise.de/tests/Ausprobiert-On-Ear-Retrofeeling-mit-Sonys-MDR-3R-11541886.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/tests/Ausprobiert-On-Ear-Retrofeeling-mit-Sonys-MDR-3R-11541886.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/0/0/7/6/sonymdr3r-41cd7f51d17ca0b7.png\" alt=\"Sony MDR-3R\"></a></p><p>Sonys klassische Walkman-Hörer sind wieder da – mit USB-C. Sind die MDR-3R mehr als ein Trend-Meme? Und warum wirken die Teile aus heutiger Sicht so klein?</p>",
+   "date_published": "2026-12-23T17:19:00+00:00",
+   "authors": [
+    {
+     "name": "Ben Schwan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71baa66818",
+   "_first_seen": "2026-12-23T17:36:48+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71baa054b7": {
+   "title": "(g+) Anthropic-Gründer: Wie die Amodeis zu den mächtigsten Menschen der KI-Branche wurden",
+   "url": "https://www.golem.de/news/anthropic-gruender-wie-die-amodeis-zu-den-maechtigsten-menschen-der-ki-branche-wurden-2612-216702.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216702-615642-615640_rc.jpg\" width=\"416\" height=\"234\" alt=\"216702-615642-615640_rc.jpg\">Die Financial Times porträtiert ihre Persönlichkeiten des Jahres und lässt Weggefährten, Investoren und Kritiker zu Wort kommen. Von Richard Waters (<a href=\"https://www.golem.de/specials/anthropic/\">Anthropic</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216702&amp;page=1&amp;ts=1798045201\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-23T17:05:16+00:00",
+   "authors": [
+    {
+     "name": "Richard Waters"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71baa054b7",
+   "_first_seen": "2026-12-23T17:36:48+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71baa14682": {
+   "title": "Klage gescheitert: KI-Assistenten dürfen keine Behördenanträge stellen",
+   "url": "https://www.heise.de/news/Klage-gescheitert-KI-Assistenten-duerfen-keine-Behoerdenantraege-stellen-11571021.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Klage-gescheitert-KI-Assistenten-duerfen-keine-Behoerdenantraege-stellen-11571021.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/7/9/4/hp_ausschnitt-cdf074eccab64988.jpeg\" alt=\"Verwaltungsgericht Düsseldorf\"></a></p><p>Das Verwaltungsgericht Düsseldorf weist eine Datenschutzklage ab, da ein KI-Agent die Beschwerde selbst führte. Die reine Textgenerierung bleibt aber zulässig.</p>",
+   "date_published": "2026-12-23T16:58:55+00:00",
+   "authors": [
+    {
+     "name": "Stefan Krempl"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71baa14682",
+   "_first_seen": "2026-12-23T17:36:48+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71baa16eb1": {
+   "title": "Palo Alto Networks to buy offensive AI security startup Terra Security",
+   "url": "https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/",
+   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2292613886-1.jpg\" alt=\"GettyImages-2292613886-1.jpg\"></p><p><br>Palo Alto Networks said Wednesday that it intends to acquire Terra Security, an agentic offensive security platform, in order to add offensive testing tools to its defense platform.</p> \n \n \n \n<p>The companies did not disclose financial terms. Israeli tech outlet <a href=\"https://www.calcalistech.com/ctechnews/article/cn64e4wv6\">Calcalist reported</a> that Palo Alto will pay $550 million for the two-year-old startup.</p> \n \n \n \n<p>Terra’s product runs swarms of AI agents that probe web applications, APIs, AI systems, cloud services, identity systems and networks. The agents chain individual weaknesses into attack paths and report which ones are actually exploitable. The software can apply temporary “virtual patches” to block a proven attack and retest to confirm the exposure is closed.</p> \n \n \n \n<p>The approach reflects a change in how attacks unfold, with attackers using automated offensive frameworks, such as ARTEX, that can find and combine vulnerabilities in minutes, faster than most organizations can patch them.</p> \n \n \n \n<p>“Static, point-in-time testing can no longer protect the modern enterprise,” Nikesh Arora, CEO of Palo Alto Networks, said in a statement.</p> \n \n \n \n<p>Shahar Peled, Terra’s CEO and co-founder, said the only way to know what an attacker can achieve “is to attack like one, nonstop and at machine speed.”</p> \n \n \n \n<p>Once the deal closes, Terra is to be built into Palo Alto’s Cortex platform, which automates security operations. It is already offered through the company’s Unit 42 consulting service and can also be used on its own.</p> \n \n \n \n<p>Palo Alto has been extremely active on the acquisition front, shelling out large sums of money over the course of the last 12 months for companies to add to its portfolio. In November of 2025, it <a href=\"https://cyberscoop.com/palo-alto-networks-to-acquire-observability-firm-chronosphere-for-3-35-billion/\">acquired observability firm Chronosphere for $3.35 billion</a>. Last month, it announced the acquisition of Applied Compute <a href=\"https://delmorganco.com/palo-alto-networks-to-acquire-applied-compute-for-4-5bn/\">for $4.45 billion</a>.<br><br>The Terra Security deal is expected to close in Palo Alto Networks’ fiscal third quarter of 2027, subject to customary closing conditions.</p> \n<p>The post <a href=\"https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/\">Palo Alto Networks to buy offensive AI security startup Terra Security</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
+   "date_published": "2026-12-23T16:57:52+00:00",
+   "authors": [
+    {
+     "name": "Greg Otto"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71baa16eb1",
+   "_first_seen": "2026-12-23T17:36:48+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71baa1aef8": {
+   "title": "KNR Systems: Roboter Super Humanoid soll 600 Kilogramm heben",
+   "url": "https://www.golem.de/news/knr-systems-roboter-super-humanoid-soll-600-kilogramm-heben-2612-216698.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216698-615618-615616_rc.jpg\" width=\"416\" height=\"234\" alt=\"216698-615618-615616_rc.jpg\">KNR hat einen riesigen Industrieroboter vorgestellt. Er soll schwere Arbeiten an gefährlichen Orten übernehmen. (<a href=\"https://www.golem.de/specials/robots/\">Roboter</a>, <a href=\"https://www.golem.de/specials/industrieanlage/\">Industrieanlage</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216698&amp;page=1&amp;ts=1798044361\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-23T16:56:03+00:00",
+   "authors": [
+    {
+     "name": "Michael Linden"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71baa1aef8",
+   "_first_seen": "2026-12-23T17:36:48+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71baa1b733": {
+   "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+   "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+   "content_html": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \n \n\"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp accounts, sending fake invoices to customers and stealing further email, cloud and bank account",
+   "date_published": "2026-12-23T16:55:50+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEitUHAP-RV31klMw9DjbaH9o8qwzd8zfbJe6uiwAxebyeSGdstCfu4cfsuBoLiWqt-LtoHGlgeeeop_kT3W2Zk8iZoTbOXEijTKFAOixA6Hak6KXTTacaGXqHMcMGZCAuTqXk3R8p-jJZLUjVCzSOPYUPiK0CeQo7FbMqB2SYs1PJlngTKsTk2pEpGqICE/s1600/whatup.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71baa1b733",
+   "_first_seen": "2026-12-23T17:36:48+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71baa1b6f3": {
+   "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+   "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+   "content_html": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. \n \nMongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations that let new users register themselves, a setting the company calls the default. \n \nOps Manager is",
+   "date_published": "2026-12-23T16:55:50+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDAp3AjT6ltxu-JJd8fd0IeufuUEvDNng8oMM14ZygGock-WHHopgyFB_YQww1C_8wKDfr1XGsF6dqTWbplTSus_Cf2QzFegwAF7M5s6NddyuvSmig8M7jXZOuzJ9AslnqJRbkIzqoLD-RBAXCInUSh4250_A5PdU12LxgaRksieFkLUSDBsSSfS6snTU/s1600/mongodb.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71baa1b6f3",
+   "_first_seen": "2026-12-23T17:36:48+00:00"
   }
  }
 }
