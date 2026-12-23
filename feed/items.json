@@ -1,38 +1,12 @@
 {
- "updated": "2026-12-23T19:38:21+00:00",
+ "updated": "2026-12-23T20:27:43+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-23T09:53:32+00:00",
-  "newest": "2026-12-23T19:20:07+00:00",
-  "new_items": 4
+  "oldest": "2026-12-23T10:05:30+00:00",
+  "newest": "2026-12-23T20:20:48+00:00",
+  "new_items": 3
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7644017635": {
-   "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-   "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/18/energy.jpg\" alt=\"energy.jpg\"></p>Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
-   "date_published": "2026-12-18T20:13:34+00:00",
-   "authors": [
-    {
-     "name": "Bill Toulas"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7644017635",
-   "_first_seen": "2026-12-18T20:24:48+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76440291ee": {
-   "title": "Side-channel attack could leak 1Password vault data to any site",
-   "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/18/1password.jpg\" alt=\"1password.jpg\"></p>A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
-   "date_published": "2026-12-18T20:03:20+00:00",
-   "authors": [
-    {
-     "name": "Bill Toulas"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76440291ee",
-   "_first_seen": "2026-12-18T20:24:48+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e76441f496b": {
    "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
    "url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
@@ -8246,6 +8220,49 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71babcbf5e",
    "_first_seen": "2026-12-23T19:38:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71baca398c": {
+   "title": "Australian agencies pause online services over holidays to thwart hackers",
+   "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/23/AUS.jpg\" alt=\"AUS.jpg\"></p>Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
+   "date_published": "2026-12-23T20:20:48+00:00",
+   "authors": [
+    {
+     "name": "Bill Toulas"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71baca398c",
+   "_first_seen": "2026-12-23T20:27:43+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bacb7778": {
+   "title": "Nvidia appoints interim crisis team for the next time something goes Huang",
+   "url": "https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310",
+   "content_html": "Nvidia is infamous for having no designated successor to CEO Jensen Huang, a problem that bit the AI arms dealer when he briefly resigned. Now, the company's board is at least getting ready for the possibility it could be without him again. \"Recently, I worked with the board and we created a new idea called the interim chief operating team,\" Huang said as the next stop on his humiliation tour saw him appear on the No Priors podcast this week. Huang said that \"in the event I'm hit by a bus,\" this crisis team would be responsible for keeping \"the company executing on the quarters, executing on the business, executing on everything that it's executing on without missing a heartbeat.\" The formation of this team follows a roller coaster ride for Wall Street that began when revelations of Huang's extramarital affairs with employees and business partners, including a woman US authorities suspected of spying for Beijing, led to his resignation in November. The turmoil sent the company's share price into a nosedive, and while Huang was reinstated just 11 days after Nvidia announced his resignation, succession planning remains a concern among shareholders. The team would be designated in advance to maintain continuity if Huang were no longer able to carry out his duties. This crisis team, Huang noted, isn't a replacement for a succession plan. Speaking before the Senate Banking Committee earlier this month, Huang argued the company didn't need to name his successor in advance, essentially because Nvidia is just built different. Speaking on the No Priors podcast this week, he argued that designating an heir apparent wasn't the right model for Nvidia. \"Nobody today can determine years from now or even several years from now what would be the best CEO for the company for the next 10, 20 years,\" he said. Instead, Huang argued that Nvidia's board should be creating the conditions so that when the time comes, there is a large pool of internal and external candidates who could step in. \"Hopefully, when I finally go, I could tell the board a year in advance, and we can all work together to create the conditions … to find the next CEO,\" he said. But while Huang believes this is the right way to think about succession planning, he admits he's still working with the board to ensure Nvidia has a \"world-class succession planning system.\" ®",
+   "date_published": "2026-12-23T20:07:52+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5311670&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bacb7778",
+   "_first_seen": "2026-12-23T20:27:43+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bacba3a8": {
+   "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+   "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+   "content_html": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S.",
+   "date_published": "2026-12-23T20:06:11+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/Omaha_Neb_fce974a5cc.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bacba3a8",
+   "_first_seen": "2026-12-23T20:27:43+00:00"
   }
  }
 }
