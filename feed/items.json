@@ -1,72 +1,12 @@
 {
- "updated": "2026-12-23T05:33:42+00:00",
+ "updated": "2026-12-23T06:25:54+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-22T12:48:22+00:00",
-  "newest": "2026-12-23T05:21:36+00:00",
-  "new_items": 2
+  "oldest": "2026-12-22T13:12:17+00:00",
+  "newest": "2026-12-23T06:16:56+00:00",
+  "new_items": 4
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e76459195ea": {
-   "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-   "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-   "content_html": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. \n \nTracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code. \n \n\"",
-   "date_published": "2026-12-18T05:34:25+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcJ8ypOYeo6lACE6nPmlJg-Y4CI51o3FsCUnKNppUcoLOIEvBxjCNkPi6ccGybwRi0tT26lotpHr1QFbqm74wtsYc7UeFfBQFk-08PgGKGthPOk0pBKFnbT0T8AAcfKpG0KBisueErFcu5TwKjZQoZ1cN6y01YYFZGq5OJDlbGlxTSXU7tpNpR4N64-IpP/s1600/servicenow-ai.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76459195ea",
-   "_first_seen": "2026-12-18T06:05:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76459195d9": {
-   "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-   "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-   "content_html": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. \n \nThe vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass in the management API. \n \n\"The management console REST API of SonicWall SMA 1000 Series appliances",
-   "date_published": "2026-12-18T05:34:25+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcqHX1P09VevLqWKIONCkdJwc3Bf-TqlEAvOkLlFQdi4EFg1ql9nEZcKtoTwSrrMLO5rVRVE2Buu9GX7DzxIW9C7HHpIOyFn3PsUMwX_zKtzAR6KrSQ54M5ov1j-pr8iw0W_Q-q3Pb6Sd7sOCddc7q59se5NLFki-IN0Pn5k4QvgsopVyLFgSK3zPqt-x1/s1600/sonicwall-flaws.png"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76459195d9",
-   "_first_seen": "2026-12-18T06:05:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76459195d5": {
-   "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-   "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-   "content_html": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the system. \n \nThe vulnerabilities are listed below - \n \n \n  CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA device",
-   "date_published": "2026-12-18T05:34:25+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0m0O_3vZbG-BtOTGRibAnWhkTWs3OlIXkcY3n6rVhVzDGgHYxklvb-bq8fhZ8j2H60yL5nAibG4bKwu2HD1HVGJo6Foscb-O_Dl95wjUoJ6IneTJATQocVpehyphenhyphenuyibC5dC4AWRm3aLnpNQLK-j_n3XEeUXy3jnPma7Xp1DY4fYxyOt9SlOpaffkIB86on/s1600/vmware-flaws.png"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76459195d5",
-   "_first_seen": "2026-12-18T06:05:23+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7645a8b1f1": {
    "title": "Erstmals in der 27-jährigen Firmengeschichte: Streik bei OVHcloud in Frankreich",
    "url": "https://www.heise.de/news/Erstmals-in-der-27-jaehrigen-Firmengeschichte-Streik-bei-OVHcloud-in-Frankreich-11565416.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -187,58 +127,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7645ab9efc",
-   "_first_seen": "2026-12-18T06:59:32+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645949ed5": {
-   "title": "Anzeige: Ein eigenes KI-Labor für IT und Cybersecurity aufbauen",
-   "url": "https://www.golem.de/news/anzeige-ein-eigenes-ki-labor-fuer-it-und-cybersecurity-aufbauen-2612-216409.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216409-614193-614191_rc.jpg\" width=\"416\" height=\"234\" alt=\"216409-614193-614191_rc.jpg\">Ein lokales KI-Labor ermöglicht die Analyse von Logdateien und Skripten auf eigener Hardware. Ein Workshop zeigt den Aufbau mit Ollama und Open WebUI. (<a href=\"https://www.golem.de/specials/golemakademie/\">Golem Karrierewelt</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216409&amp;page=1&amp;ts=1797574502\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-18T06:22:06+00:00",
-   "authors": [
-    {
-     "name": "Golem Karrierewelt"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645949ed5",
-   "_first_seen": "2026-12-18T06:59:32+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645949ecc": {
-   "title": "Gemeinsamer Bundesausschuss: Teilkrankschreibung soll ab 2028 kommen",
-   "url": "https://www.golem.de/news/gemeinsamer-bundesausschuss-teilkrankschreibung-soll-ab-2028-kommen-2612-216525.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216525-614780-614764_rc.jpg\" width=\"416\" height=\"234\" alt=\"216525-614780-614764_rc.jpg\">Wer länger krank ist, soll ab Juli 2028 freiwillig 25, 50 oder 75 Prozent der bisherigen Arbeitszeit arbeiten können. (<a href=\"https://www.golem.de/specials/it-jobs/\">Arbeit</a>, <a href=\"https://www.golem.de/specials/politik-recht/\">Politik</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216525&amp;page=1&amp;ts=1797574441\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-18T06:22:06+00:00",
-   "authors": [
-    {
-     "name": "Andreas Donath"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645949ecc",
-   "_first_seen": "2026-12-18T06:59:32+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764595faaf": {
-   "title": "Das passiert mit allen Informationen, die man Muse, dots und ChatGPT gibt",
-   "url": "https://www.heise.de/news/Das-passiert-mit-allen-Informationen-die-man-Muse-dots-und-ChatGPT-gibt-11556128.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Das-passiert-mit-allen-Informationen-die-man-Muse-dots-und-ChatGPT-gibt-11556128.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/3/0/3/shutterstock_2735914303-b4de5a047707c603.jpeg\" alt=\"Hände tippen auf einer Tastatur, darüber leuchtet eine KI-Gehirngrafik mit Datenverbindungen.\"></a></p><p>Die Datenschutzrichtlinien von Muse, dots und ChatGPT haben es in sich. Was jeder über sie wissen sollte – wir haben es zusammengetragen.</p>",
-   "date_published": "2026-12-18T06:09:44+00:00",
-   "authors": [
-    {
-     "name": "Carolin Riethmüller"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764595faaf",
-   "_first_seen": "2026-12-18T06:59:32+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764595faa5": {
-   "title": "Erstmals in den USA: New York zwingt Amazon zu Regeln für Paketboten",
-   "url": "https://www.heise.de/news/Erstmals-in-den-USA-New-York-zwingt-Amazon-zu-Regeln-fuer-Paketboten-11565408.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Erstmals-in-den-USA-New-York-zwingt-Amazon-zu-Regeln-fuer-Paketboten-11565408.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/9/9/0/shutterstock_1742839835-bcf5d5e365d36f3b.jpeg\" alt=\"Ein Stapel Amazon-Pakete.\"></a></p><p>Amazon macht Subunternehmen strikte Vorgaben, übernimmt aber keine Verantwortung. Das soll ein neues Gesetz in New York City bald ändern.</p>",
-   "date_published": "2026-12-18T06:09:44+00:00",
-   "authors": [
-    {
-     "name": "Martin Holland"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764595faa5",
    "_first_seen": "2026-12-18T06:59:32+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e7645a23a4f": {
@@ -8728,6 +8616,58 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71ba5dd446",
    "_first_seen": "2026-12-23T05:33:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba57a8f8": {
+   "title": "Anzeige: Mit dem Elastic Stack Logdaten erfassen und auswerten",
+   "url": "https://www.golem.de/news/anzeige-mit-dem-elastic-stack-logdaten-erfassen-und-auswerten-2612-216426.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216426-614269-614267_rc.jpg\" width=\"416\" height=\"234\" alt=\"216426-614269-614267_rc.jpg\">Der Elastic Stack verbindet die Erfassung, Verarbeitung und Visualisierung von Daten. Ein dreitägiger Workshop vermittelt die Einrichtung und den Betrieb der Komponenten. (<a href=\"https://www.golem.de/specials/golemakademie/\">Golem Karrierewelt</a>, <a href=\"https://www.golem.de/specials/serverapps/\">Server-Applikationen</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216426&amp;page=1&amp;ts=1798006501\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-23T06:16:56+00:00",
+   "authors": [
+    {
+     "name": "Golem Karrierewelt"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba57a8f8",
+   "_first_seen": "2026-12-23T06:25:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba504027": {
+   "title": "ISS: Astronauten sollen an Weihnachten Kühlsystem reparieren",
+   "url": "https://www.heise.de/news/ISS-Astronauten-sollen-an-Weihnachten-Kuehlsystem-reparieren-11570177.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/ISS-Astronauten-sollen-an-Weihnachten-Kuehlsystem-reparieren-11570177.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/3/9/5/s116e05983-0f06383d3b80a0b1.jpeg\" alt=\"Astronaut außen an ISS.\"></a></p><p>So wirklich gemütlich ist Weihnachten an Bord der Internationalen Raumstation ohnehin schon nicht. Jetzt kommen auch noch Probleme mit einem Kühlkreislauf dazu.</p>",
+   "date_published": "2026-12-23T06:10:29+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba504027",
+   "_first_seen": "2026-12-23T06:25:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba504024": {
+   "title": "Studie: Große Unterschiede beim Glasfaserausbau in Baden-Württemberg",
+   "url": "https://www.heise.de/news/Glasfaserausbau-Der-Suedwesten-hinkt-hinterher-11570169.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Glasfaserausbau-Der-Suedwesten-hinkt-hinterher-11570169.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/3/9/1/shutterstock_2393083399-27ec51378f09bb05.jpeg\" alt=\"Baustelle eines Neubaugebiets in Barsinghausen bei Hannover, im Vordergrund ein kleiner Bagger und eine Rolle Glasfaserkabel.\"></a></p><p>Nur etwas mehr als jeder Dritte Haushalt in Baden-Württemberg kann Glasfaser bis ins Gebäude nutzen. Auch die Topografie des Südwestens bremst den Ausbau.</p>",
+   "date_published": "2026-12-23T06:10:29+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba504024",
+   "_first_seen": "2026-12-23T06:25:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba52e313": {
+   "title": "Glasfaserausbau: Der Südwesten hinkt hinterher",
+   "url": "https://www.heise.de/news/Glasfaserausbau-Der-Suedwesten-hinkt-hinterher-11570169.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Glasfaserausbau-Der-Suedwesten-hinkt-hinterher-11570169.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/3/9/1/shutterstock_2393083399-27ec51378f09bb05.jpeg\" alt=\"Baustelle eines Neubaugebiets in Barsinghausen bei Hannover, im Vordergrund ein kleiner Bagger und eine Rolle Glasfaserkabel.\"></a></p><p>Nur etwas mehr als jeder Dritte Haushalt in Baden-Württemberg kann Glasfaser bis ins Gebäude nutzen. Auch die Topografie des Südwestens bremst den Ausbau.</p>",
+   "date_published": "2026-12-23T05:40:26+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba52e313",
+   "_first_seen": "2026-12-23T06:25:54+00:00"
   }
  }
 }
