@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-23T08:37:47+00:00",
+ "updated": "2026-12-23T09:27:40+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-22T14:34:54+00:00",
-  "newest": "2026-12-23T08:34:19+00:00",
-  "new_items": 10
+  "oldest": "2026-12-22T15:01:58+00:00",
+  "newest": "2026-12-23T09:19:37+00:00",
+  "new_items": 8
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e7645bf3b6e": {
@@ -31,160 +31,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7645bf3b6b",
-   "_first_seen": "2026-12-18T09:28:58+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645b81136": {
-   "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
-   "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/11/Barracuda.webp\" alt=\"Barracuda.webp\"></p><p>Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files.</p> \n<p>The post <a href=\"https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/\">Barracuda Warns of Third Exploited ESG Vulnerability Since November</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-18T09:21:35+00:00",
-   "authors": [
-    {
-     "name": "Eduard Kovacs"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645b81136",
-   "_first_seen": "2026-12-18T09:28:58+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645b84f78": {
-   "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-   "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-   "content_html": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. \n \nThe first vulnerability is CVE-2026-133146 (CVSS score: 9.5), an incomplete list of disallowed inputs vulnerability in",
-   "date_published": "2026-12-18T09:19:40+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgadBeBfpJcI_A3-4oKb_nEPO5_l5w3Tn5rm4vo234lwCWjFbo0LD_YEpDFRA-LYgAWQkkW94HaTzZexeZ83uJEFnKyYjXUsX8C-IZAla1CSL6uS_Uv1HJ3DdRTdaPT-My7OHSpOGQ8ObZpt20NgmCARMyY_dsfIX-ruTK0C-BGCzHvBUWKYBtFL7LxFpBw/s1600/ping-drupal.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645b84f78",
-   "_first_seen": "2026-12-18T09:28:58+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645b8796f": {
-   "title": "Indie-Tipp für die Feiertage: Cozy-Farming-Sim mit Vampiren, Hexen und Werwölfen",
-   "url": "https://www.heise.de/tests/Indie-Tipp-fuer-die-Feiertage-Cozy-Farming-Sim-mit-Vampiren-Hexen-und-Werwoelfen-11564208.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/tests/Indie-Tipp-fuer-die-Feiertage-Cozy-Farming-Sim-mit-Vampiren-Hexen-und-Werwoelfen-11564208.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/3/8/4/yt-thumb_moonlight-peaks-36fe25fb4d48b0b3.png\" alt=\"Vampirfigur steht auf einer Brücke über einem kleinen See, daneben eine Trauerweide.\"></a></p><p>„Moonlight Peaks“ ist eine Farming-Sim nach dem Vorbild von „Stardew Valley“. c’t zockt hat das Cozy-Game angespielt.</p>",
-   "date_published": "2026-12-18T09:18:20+00:00",
-   "authors": [
-    {
-     "name": "Liane M. Dubowy"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645b8796f",
-   "_first_seen": "2026-12-18T09:28:58+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645b8796e": {
-   "title": "heise-Angebot: iX-Workshop: IT-Sicherheit: Systeme härten und Angriffe erkennen",
-   "url": "https://www.heise.de/news/iX-Workshop-IT-Sicherheit-Systeme-haerten-und-Angriffe-erkennen-11548676.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/iX-Workshop-IT-Sicherheit-Systeme-haerten-und-Angriffe-erkennen-11548676.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/5/1/0/Active-Defense-und-Hardening_ticker_1920x1080-179332987f932e20.png\" alt=\"Stilisierter Serverraum, davor ein stilisierter Ritter mit rot leuchtendem Schwert und blau leuchtendem Schutzschild. Oben links ein gelber Kreis mit weißer Schrift: iX-Workshops\"></a></p><p>Üben Sie in einer praxisnahen Laborumgebung, wie Sie Schwachstellen in Ihrer IT-Infrastruktur finden und Ihre Systeme gegen Angriffe effektiv absichern können.</p>",
-   "date_published": "2026-12-18T09:18:20+00:00",
-   "authors": [
-    {
-     "name": "Ilona Krause"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645b8796e",
-   "_first_seen": "2026-12-18T09:28:58+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645b89bd3": {
-   "title": "Russian hacker jailed for attacks on U.S. and European energy facilities",
-   "url": "https://therecord.media/russian-hacker-artem-revenskii-sentenced",
-   "content_html": "A Russian national was sentenced to 100 months in prison after pleading guilty to charges related to multiple cyberattacks he launched on U.S. and European energy infrastructure and hotels.",
-   "date_published": "2026-12-18T09:17:13+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/pexels_kevin_ku_577585_4e8f7d9fdf.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645b89bd3",
-   "_first_seen": "2026-12-18T09:28:58+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645b89bd0": {
-   "title": "Crypto thefts top record $10 billion in 2026, with North Korea behind most losses",
-   "url": "https://therecord.media/crypto-thefts-hit-record-ten-billion",
-   "content_html": "Hackers stole more than $10 billion in cryptocurrency in 2026, setting a record, with North Korean groups responsible for most of the losses, according to new research from blockchain analysis firm Chainalysis.",
-   "date_published": "2026-12-18T09:17:13+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/1027143190_e8b07f0d7d_o_418d2c924a.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645b89bd0",
-   "_first_seen": "2026-12-18T09:28:58+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645b967de": {
-   "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
-   "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2025/08/SonicWall.jpg\" alt=\"SonicWall.jpg\"></p><p>An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system.</p> \n<p>The post <a href=\"https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/\">SonicWall Fixes SMA 1000 Flaw After Suspected Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-18T09:10:49+00:00",
-   "authors": [
-    {
-     "name": "Ionut Arghire"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645b967de",
-   "_first_seen": "2026-12-18T09:28:58+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645baee7c": {
-   "title": "VMware: Angreifer können aus virtuellen Maschinen ausbrechen",
-   "url": "https://www.heise.de/news/VMware-Angreifer-koennen-aus-virtuellen-Maschinen-ausbrechen-11565586.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/VMware-Angreifer-koennen-aus-virtuellen-Maschinen-ausbrechen-11565586.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/0/7/9/shutterstock_2033447216-fc9dc3875fd6870b.jpeg\" alt=\"Ein orangenes Warnsymbol vor einem Hintergrund aus Programmcode.\"></a></p><p>Mehrere Sicherheitslücken gefährden unter anderem VMware Cloud Foundation und Workstation. Sicherheitspatches sind verfügbar.</p>",
-   "date_published": "2026-12-18T08:58:43+00:00",
-   "authors": [
-    {
-     "name": "Dennis Schirrmacher"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645baee7c",
-   "_first_seen": "2026-12-18T09:28:58+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645baee7b": {
-   "title": "Android 18 Beta 2 bringt App-Badges mit Zählfunktion und Bugfixes",
-   "url": "https://www.heise.de/news/Android-18-Beta-2-bringt-App-Badges-mit-Zaehlfunktion-und-Bugfixes-11565516.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Android-18-Beta-2-bringt-App-Badges-mit-Zaehlfunktion-und-Bugfixes-11565516.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/0/4/4/android-18-beta-2-c958ab93c56e04dc.png\" alt=\"Ein Smartphone zeigt die Systemupdate-Anzeige für Android 18 Beta 2 auf dem Display.\"></a></p><p>Google hat die zweite Beta von Android 18 veröffentlicht. Neben Bugfixes liefert das Update App-Badges mit Zählfunktion.</p>",
-   "date_published": "2026-12-18T08:58:43+00:00",
-   "authors": [
-    {
-     "name": "Andreas Floemer"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645baee7b",
-   "_first_seen": "2026-12-18T09:28:58+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645baee79": {
-   "title": "Mit den Öffentlichen durch Las Vegas: Transportvielfalt in der Glitzerstadt",
-   "url": "https://www.heise.de/hintergrund/OePNV-in-Las-Vegas-Zwischen-Gadgetbahnen-Tesla-Tunneln-KI-Autos-und-Bussen-11539915.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/OePNV-in-Las-Vegas-Zwischen-Gadgetbahnen-Tesla-Tunneln-KI-Autos-und-Bussen-11539915.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/9/0/7/8/stripnorth-68e13136d37f093f.png\" alt=\"Eine nachts fast leere Straße in Las Vegas mit beleuchteten Hotels und Palmen\"></a></p><p>680.000 Menschen leben in der Sin City. In ihrem Alltag haben sie zur Fortbewegung mit „Public Transit“ viele Möglichkeiten. Wir sind mitgefahren.</p>",
-   "date_published": "2026-12-18T08:58:43+00:00",
-   "authors": [
-    {
-     "name": "Ben Schwan"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645baee79",
-   "_first_seen": "2026-12-18T09:28:58+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645bb0d0b": {
-   "title": "OpenAI: OpenAIs neues Modell soll PINs aus Videos erraten können",
-   "url": "https://www.golem.de/news/openai-openais-neues-modell-soll-pins-aus-videos-erraten-koennen-2612-216533.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216533-614813-614811_rc.jpg\" width=\"416\" height=\"234\" alt=\"216533-614813-614811_rc.jpg\">In viralen Clips liest GPT-6.3 Astra Lippen und errät Passwörter. Tests zeigen, wie gut das tatsächlich funktioniert. (<a href=\"https://www.golem.de/specials/openai/\">OpenAI</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216533&amp;page=1&amp;ts=1797583922\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-18T08:57:45+00:00",
-   "authors": [
-    {
-     "name": "Nils Matthiesen"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645bb0d0b",
    "_first_seen": "2026-12-18T09:28:58+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e7645b231ba": {
@@ -8595,6 +8441,110 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71ba6ebb87",
    "_first_seen": "2026-12-23T08:37:47+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba7bee8a": {
+   "title": "Voya Financial Discloses Data Breach Impacting Thousands",
+   "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2024/07/bank-cyber-heist-theft.jpeg\" alt=\"bank-cyber-heist-theft.jpeg\"></p><p>Hackers accessed two Voya portals in October and stole financial advisors’ personal data, including Social Security numbers.</p> \n<p>The post <a href=\"https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/\">Voya Financial Discloses Data Breach Impacting Thousands</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-23T09:19:37+00:00",
+   "authors": [
+    {
+     "name": "Eduard Kovacs"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba7bee8a",
+   "_first_seen": "2026-12-23T09:27:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba64abd7": {
+   "title": "heise-Angebot: c’t-Sonderheft: Lokale KI statt Token aus der Cloud",
+   "url": "https://www.heise.de/news/c-t-Sonderheft-Lokale-KI-statt-Token-aus-der-Cloud-11569239.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/c-t-Sonderheft-Lokale-KI-statt-Token-aus-der-Cloud-11569239.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/9/2/1/Titel_mit_Hintergrund_hb.26.12_Lokale_KI-bde178680edb46df.jpeg\" alt=\"\"></a></p><p>KI muss nicht zwangsläufig bei Anthropic oder OpenAI laufen. Mit der richtigen Ausstattung erzeugt auch der eigene Rechner Token – ohne monatliche Kosten.</p>",
+   "date_published": "2026-12-23T09:13:27+00:00",
+   "authors": [
+    {
+     "name": "Ansgar Kossowski"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba64abd7",
+   "_first_seen": "2026-12-23T09:27:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba64abd6": {
+   "title": "openHAB 5.3 erweitert die Sprachsteuerung und schließt 27 Sicherheitslücken",
+   "url": "https://www.heise.de/news/openHAB-5-3-Sprachsteuerung-im-Browser-Ollama-Anbindung-und-neuer-Unterbau-11570197.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/openHAB-5-3-Sprachsteuerung-im-Browser-Ollama-Anbindung-und-neuer-Unterbau-11570197.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/4/0/5/openhab-chatbot-b92df0168581044f.png\" alt=\"Bot im Smart Home\"></a></p><p>Die quelloffene Smart-Home-Plattform openHAB erweitert in Version 5.3 die KI-Funktionen mit Sprachsteuerung im Browser und dem Anbinden lokaler LLMs.</p>",
+   "date_published": "2026-12-23T09:13:27+00:00",
+   "authors": [
+    {
+     "name": "Rainald Menge-Sonnentag"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba64abd6",
+   "_first_seen": "2026-12-23T09:27:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba671158": {
+   "title": "openHAB 5.3: Sprachsteuerung im Browser, Ollama-Anbindung und neuer Unterbau",
+   "url": "https://www.heise.de/news/openHAB-5-3-Sprachsteuerung-im-Browser-Ollama-Anbindung-und-neuer-Unterbau-11570197.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/openHAB-5-3-Sprachsteuerung-im-Browser-Ollama-Anbindung-und-neuer-Unterbau-11570197.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/4/0/5/openhab-chatbot-b92df0168581044f.png\" alt=\"Bot im Smart Home\"></a></p><p>Die quelloffene Smart-Home-Plattform openHAB erweitert in Version 5.3 die KI-Funktionen mit Sprachsteuerung im Browser und dem Anbinden lokaler LLMs.</p>",
+   "date_published": "2026-12-23T08:52:44+00:00",
+   "authors": [
+    {
+     "name": "Rainald Menge-Sonnentag"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba671158",
+   "_first_seen": "2026-12-23T09:27:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba6026ab": {
+   "title": "Humanoider Riesenroboter: 2,9 Meter groß und 2 Tonnen schwer, hebt bis zu 600 kg",
+   "url": "https://www.heise.de/news/Humanoider-Riesenroboter-2-9-Meter-gross-und-2-Tonnen-schwer-hebt-bis-zu-600-kg-11570253.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Humanoider-Riesenroboter-2-9-Meter-gross-und-2-Tonnen-schwer-hebt-bis-zu-600-kg-11570253.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/4/3/3/Super_Humanoid_ausschnitt_ausschnitt-23349ba1f159b4d1.jpeg\" alt=\"Frau schaut zu Riesenroboter auf.\"></a></p><p>Ein knapp drei Meter großer Arbeitsroboter soll im wahrsten Sinne des Wortes schwere Aufgaben übernehmen und Menschen entlasten.</p>",
+   "date_published": "2026-12-23T08:42:52+00:00",
+   "authors": [
+    {
+     "name": "Oliver Bünte"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba6026ab",
+   "_first_seen": "2026-12-23T09:27:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba6026aa": {
+   "title": "Datenlecks bei Kalorienzähler-App Yazio und Nestlé",
+   "url": "https://www.heise.de/news/Datenlecks-bei-Kalorienzaehler-App-Yazio-und-Nestle-11570235.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Datenlecks-bei-Kalorienzaehler-App-Yazio-und-Nestle-11570235.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/4/2/4/2025-05-16-0101-Dataleak-732961df155da181.jpeg\" alt=\"Blick auf binäre Ziffern und den roten Schriftzug DATALEAK\"></a></p><p>Bereits Mitte November kam es zum Datenabfluss bei der Diät-App Yazio. Auch beim Lebensmittelkonzern Nestlé kopierten Angreifer Daten.</p>",
+   "date_published": "2026-12-23T08:42:52+00:00",
+   "authors": [
+    {
+     "name": "Dirk Knop"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba6026aa",
+   "_first_seen": "2026-12-23T09:27:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba6026a9": {
+   "title": "Passkeys schlagen KI: Was Entwickler 2026 am liebsten gelesen haben",
+   "url": "https://www.heise.de/news/Top-10-Die-zehn-meistgelesenen-Developer-Artikel-im-Jahr-2026-11566165.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Top-10-Die-zehn-meistgelesenen-Developer-Artikel-im-Jahr-2026-11566165.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/3/6/5/Top10-Dev-Artikel-fcbe24ec6fec8209.jpeg\" alt=\"Symbolhafte Darstellung der zehn meistgelesenen Fachartikel für Softwareentwickler 2026 auf heise online\"></a></p><p>Passkeys, die Lisp-Alternative Rhombus und KI-Coding-Tools führen die Rangliste an. Ein Überblick über die bislang meistgelesenen Developer-Artikel 2026.</p>",
+   "date_published": "2026-12-23T08:42:52+00:00",
+   "authors": [
+    {
+     "name": "Matthias Parbel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba6026a9",
+   "_first_seen": "2026-12-23T09:27:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba6026a8": {
+   "title": "„Passwort“ Folge 73: NemesIIS, Dangerzone, Widerrufe und Wiedergeburten",
+   "url": "https://www.heise.de/news/Passwort-Folge-73-NemesIIS-Dangerzone-Widerrufe-und-Wiedergeburten-11484083.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Passwort-Folge-73-NemesIIS-Dangerzone-Widerrufe-und-Wiedergeburten-11484083.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/1/8/0/7/3/5/heise_Podcast_Security_16_9V2-46fdb742c4037431-6c7b35c551885e30.jpeg\" alt=\"Logo Passwort - der heise security Podcast\"></a></p><p>Was hat vier Themen, drei Lücken und ein Zertifikatsproblem? Die aktuelle Folge von „Passwort“ natürlich! Die Hosts begrüßen zur letzten Studiofolge 2026.</p>",
+   "date_published": "2026-12-23T08:42:52+00:00",
+   "authors": [
+    {
+     "name": "Dr. Christopher Kunz"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba6026a8",
+   "_first_seen": "2026-12-23T09:27:40+00:00"
   }
  }
 }
