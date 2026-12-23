@@ -1,79 +1,12 @@
 {
- "updated": "2026-12-23T14:27:53+00:00",
+ "updated": "2026-12-23T15:18:42+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-23T05:40:26+00:00",
-  "newest": "2026-12-23T14:24:50+00:00",
+  "oldest": "2026-12-23T07:11:15+00:00",
+  "newest": "2026-12-23T15:16:56+00:00",
   "new_items": 9
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7645d52f7f": {
-   "title": "Fake Job Interview Led to 1Password Data Breach",
-   "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/11/1password.jpeg\" alt=\"1password.jpeg\"></p><p>A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code.</p> \n<p>The post <a href=\"https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/\">Fake Job Interview Led to 1Password Data Breach</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-18T14:45:25+00:00",
-   "authors": [
-    {
-     "name": "Ionut Arghire"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645d52f7f",
-   "_first_seen": "2026-12-18T14:50:14+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645d6ab78": {
-   "title": "LLMs aus Europa: Die neuen Mistral-Modelle können mit der Konkurrenz mithalten",
-   "url": "https://www.heise.de/news/LLMs-aus-Europa-Die-neuen-Mistral-Modelle-koennen-mit-der-Konkurrenz-mithalten-11565950.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/LLMs-aus-Europa-Die-neuen-Mistral-Modelle-koennen-mit-der-Konkurrenz-mithalten-11565950.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/2/5/6/shutterstock_2430993715-8b876d2b29c6f5ed.jpeg\" alt=\"Mistral-Logo auf einem Smartphone-Bildschirm, im Hintergrund nochmal das Mistral-Logo auf weißem Hintergrund.\"></a></p><p>Mistral hat die Preview seiner neuen NemoChonk-Modelle veröffentlicht, die neben Texten auch Bilder verarbeiten.</p>",
-   "date_published": "2026-12-18T14:34:19+00:00",
-   "authors": [
-    {
-     "name": "Dr. Christian Winkler"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645d6ab78",
-   "_first_seen": "2026-12-18T14:50:14+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645d6ab76": {
-   "title": "Spielsperre durch gebrauchte CPU: So nicht passiert, aber trotzdem möglich",
-   "url": "https://www.heise.de/news/Spielsperre-durch-gebrauchte-CPU-So-nicht-passiert-aber-trotzdem-moeglich-11566193.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Spielsperre-durch-gebrauchte-CPU-So-nicht-passiert-aber-trotzdem-moeglich-11566193.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/3/7/9/DSC05828_3-0c4134c52df90fee.jpeg\" alt=\"Ein AMD Ryzen 7 5800X3D Prozessor liegt auf einem CPU-Kühler.\"></a></p><p>Ein gebrauchter Prozessor eines Cheaters sollte zu einer Spielsperre geführt haben. Dieser konkrete Fall hat sich als Scherz herausgestellt.</p>",
-   "date_published": "2026-12-18T14:34:19+00:00",
-   "authors": [
-    {
-     "name": "Mark Mantel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645d6ab76",
-   "_first_seen": "2026-12-18T14:50:14+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645d6ab74": {
-   "title": "IPFire zeigt, wo es im Netzwerk hakt",
-   "url": "https://www.heise.de/news/Firewall-Distribution-IPFire-bekommt-neues-Netzwerk-Monitoring-11566223.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Firewall-Distribution-IPFire-bekommt-neues-Netzwerk-Monitoring-11566223.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/3/9/4/ipfirelogo-03d0a93a2fd20fce.png\" alt=\"Schriftzug IPFire auf schwarzem Hintergrund\"></a></p><p>Wie stark ist der VPN-Tunnel ausgelastet, warum lahmt das WLAN? Mit Core Update 207 liefert IPFire neue Messwerte für die Fehlersuche.</p>",
-   "date_published": "2026-12-18T14:34:19+00:00",
-   "authors": [
-    {
-     "name": "Moritz Förster"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645d6ab74",
-   "_first_seen": "2026-12-18T14:50:14+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645d6b8ed": {
-   "title": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
-   "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-   "content_html": "1Password is retiring Linux computers from its internal device fleet after a developer's encounter with a bogus recruiter led to the theft of customer data and the password manager's private source code. The Canadian security biz, which disclosed the breach last month, published its root cause analysis and a technical breakdown of the intrusion on Thursday, revealing a series of security shortcomings that allowed the intruder to get as far as its production environment. The trouble began when a 1Password developer was approached on LinkedIn by a bogus recruiter purporting to be hiring for a backend engineering role at a major European fintech firm. On November 14, the developer ran a malicious coding exercise supplied by the recruiter on their personal computer. The company's investigation indicates that the attacker used an existing SSH connection to move from the compromised personal computer to the developer's corporate Linux machine, which lacked the full suite of mandatory security tools. Having pinched the developer's GitHub authentication token, the intruder began downloading private source code repositories on November 17. Two days later, they got their own code running in production. While 1Password required code changes to be reviewed before they could be merged, its release process allowed code to be tagged for deployment without going through those same checks. The attacker was also able to get their hands on repository-level secrets through workflows running on unreviewed branches. The malicious code was live for 24 minutes before 1Password rolled back the affected backend service. That was enough time for the intruder to make off with customer names, email addresses, account metadata, and tokens used in some account recovery and invitation emails. 1Password still hasn't put a figure on the number of customers affected, although it confirmed the stolen records came exclusively from its US environment. Its European and Canadian environments run on separate infrastructure. The company says its investigation found no evidence that encrypted password vaults were accessed or downloaded and that none of the stolen data, including the recovery tokens, is sufficient on its own to access customer accounts. Recovery and provisioning also require a separate confirmation code sent by email, 1Password says. It has increased those codes from six numeric digits to ten alphanumeric characters. Until its corporate Linux machines are retired, 1Password says they must run the full mandatory security tooling stack to access sensitive company resources. Inbound remote connections to corporate devices, previously prohibited by company policy, are now technically blocked. 1Password has also tightened its release controls and restricted access to publishing credentials. The use of bogus job interviews to compromise developers' machines is a well-worn tactic among North Korean hackers, notably those behind the Contagious Interview campaign, although 1Password has not publicly attributed the intrusion. The password manager says its own investigation is complete, but has enlisted CrowdStrike to independently verify its findings and the effectiveness of its remediation efforts. That work is ongoing. ®",
-   "date_published": "2026-12-18T14:33:54+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5265729&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645d6b8ed",
-   "_first_seen": "2026-12-18T14:50:14+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7645efd35e": {
    "title": "#TGIQF: Das vorweihnachtliche News-Quiz",
    "url": "https://www.heise.de/news/TGIQF-Das-vorweihnachtliche-News-Quiz-11566227.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -98,117 +31,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7645efd35d",
-   "_first_seen": "2026-12-18T15:29:45+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645e94c14": {
-   "title": "Innodigym Omni X1 Pro im Test: Dieses smarte Home Gym ersetzt das Fitness-Studio",
-   "url": "https://www.heise.de/bestenlisten/testbericht/innodigym-omni-x1-pro-im-test-dieses-smarte-home-gym-ersetzt-das-fitness-studio/s2ty9jy?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p>Elektromotoren statt Hantelscheiben, bis zu 120 kg Widerstand und vier Modi: Das Omni X1 Pro will das Studio ersetzen. Ob das gelingt, zeigt der Test.</p>",
-   "date_published": "2026-12-18T15:13:59+00:00",
-   "authors": [
-    {
-     "name": "heise online"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645e94c14",
-   "_first_seen": "2026-12-18T15:29:45+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645ea2621": {
-   "title": "Internetkontrolle: Russland könnte mobiles Surfen per VPN verteuern",
-   "url": "https://www.golem.de/news/internetkontrolle-russland-koennte-mobiles-surfen-per-vpn-verteuern-2612-216563.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216563-614942-614940_rc.jpg\" width=\"416\" height=\"234\" alt=\"216563-614942-614940_rc.jpg\">Für den internationalen mobilen Datenverkehr sind Aufpreise im Gespräch. Eine Branchenquelle nennt 50 GByte pro Monat als Grenze. (<a href=\"https://www.golem.de/specials/russland/\">Russland</a>, <a href=\"https://www.golem.de/specials/server/\">Server</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216563&amp;page=1&amp;ts=1797606301\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-18T15:07:54+00:00",
-   "authors": [
-    {
-     "name": "Mike Faust"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645ea2621",
-   "_first_seen": "2026-12-18T15:29:45+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645ea2951": {
-   "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
-   "url": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
-   "content_html": "If your team can't report time to ownership, you need to build that metric.",
-   "date_published": "2026-12-18T15:07:49+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltccae1f4c0bc1f07b/6b243519400993209595ae8a/key_-_vijaya_5712_-_Getty-154366584.jpg?width=1600&amp;quality=80&amp;disable=upscale"
-    }
-   ],
-   "authors": [
-    {
-     "name": "Mathieu Rigotto"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645ea2951",
-   "_first_seen": "2026-12-18T15:29:45+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645eaad35": {
-   "title": "Chatbots Are Your Frontline and Your Biggest Risk",
-   "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/posts/2026/12/17/anaconda-mobile-chatbot.jpg\" alt=\"anaconda-mobile-chatbot.jpg\"></p>AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot behavior. [...]",
-   "date_published": "2026-12-18T15:04:04+00:00",
-   "authors": [
-    {
-     "name": "Sponsored by Anaconda"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645eaad35",
-   "_first_seen": "2026-12-18T15:29:45+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645eab23a": {
-   "title": "E-Auto-Prämie: Autos aus China und Deutschland Kopf an Kopf",
-   "url": "https://www.heise.de/news/E-Auto-Praemie-Autos-aus-China-und-Deutschland-Kopf-an-Kopf-11566233.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/E-Auto-Praemie-Autos-aus-China-und-Deutschland-Kopf-an-Kopf-11566233.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/3/9/9/Model_3-c253790b67c10356.jpeg\" alt=\"Ein blauer Tesla Model 3 steht im Profil auf einem Gehweg.\"></a></p><p>Laut einer Auswertung von T&amp;E entfallen zurzeit etwas mehr bewilligte E-Auto-Förderfälle auf in China gebaute Fahrzeuge als auf solche aus deutschen Werken.</p>",
-   "date_published": "2026-12-18T15:03:55+00:00",
-   "authors": [
-    {
-     "name": "Florian Pillau"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645eab23a",
-   "_first_seen": "2026-12-18T15:29:45+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645eab230": {
-   "title": "LLMs aus Europa: Mistral ist mit beeindruckenden Modellen wieder da",
-   "url": "https://www.heise.de/news/LLMs-aus-Europa-Die-neuen-Mistral-Modelle-koennen-mit-der-Konkurrenz-mithalten-11565950.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/LLMs-aus-Europa-Die-neuen-Mistral-Modelle-koennen-mit-der-Konkurrenz-mithalten-11565950.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/2/5/6/shutterstock_2430993715-8b876d2b29c6f5ed.jpeg\" alt=\"Mistral-Logo auf einem Smartphone-Bildschirm, im Hintergrund nochmal das Mistral-Logo auf weißem Hintergrund.\"></a></p><p>Mistral hat die Preview seiner neuen NemoChonk-Modelle veröffentlicht, die neben Texten auch Bilder verarbeiten.</p>",
-   "date_published": "2026-12-18T15:03:55+00:00",
-   "authors": [
-    {
-     "name": "Dr. Christian Winkler"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645eab230",
-   "_first_seen": "2026-12-18T15:29:45+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645eab22c": {
-   "title": "Spielsperre durch gebrauchte CPU ist so nicht passiert",
-   "url": "https://www.heise.de/news/Spielsperre-durch-gebrauchte-CPU-So-nicht-passiert-aber-trotzdem-moeglich-11566193.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Spielsperre-durch-gebrauchte-CPU-So-nicht-passiert-aber-trotzdem-moeglich-11566193.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/3/7/9/DSC05828_3-0c4134c52df90fee.jpeg\" alt=\"Ein AMD Ryzen 7 5800X3D Prozessor liegt auf einem CPU-Kühler.\"></a></p><p>Ein gebrauchter Prozessor eines Cheaters sollte zu einer Spielsperre geführt haben. Dieser konkrete Fall hat sich als Scherz herausgestellt.</p>",
-   "date_published": "2026-12-18T15:03:55+00:00",
-   "authors": [
-    {
-     "name": "Mark Mantel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645eab22c",
-   "_first_seen": "2026-12-18T15:29:45+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645ebe7b4": {
-   "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
-   "url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
-   "content_html": "<p>Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes &amp; Noble cybersecurity incident, critical VMware Kubernetes flaw.</p> \n<p>The post <a href=\"https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/\">In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-18T14:54:56+00:00",
-   "authors": [
-    {
-     "name": "SecurityWeek News"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645ebe7b4",
    "_first_seen": "2026-12-18T15:29:45+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e7645e2e025": {
@@ -8365,6 +8187,134 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71ba84468d",
    "_first_seen": "2026-12-23T14:27:53+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba9767a7": {
+   "title": "SpaceX ticks full recovery off its Starship list",
+   "url": "https://www.theregister.com/offbeat/2026/12/23/spacex-ticks-full-recovery-off-its-starship-list/5318272",
+   "content_html": "SpaceX has demonstrated that it can completely recover its Starship launch system, setting up the potential for full reusability of the monster rocket in the near future. After successfully catching the Flight 16 Super Heavy Booster following the rocket's launch on Monday, December 21, SpaceX repeated the feat by, after wheeling away the recovered booster, catching the Starship second stage after approximately 22 hours in orbit. The achievement is the first time the company has managed to catch both parts of the launch system. On Flight 15, it caught the Starship second stage for the first time using the \"chopsticks\" on the launch tower, but was forced to send the Super Heavy Booster into the Gulf. It had demonstrated booster recovery in earlier tests, but the entire system was recovered on Flight 16 - an undoubted milestone for the company. For full reusability, the company will need to relaunch both parts of the system, but recovering both vehicles is still a feat of engineering prowess. According to the company's boss, Elon Musk, \"Both ship and booster are in good shape and will be reflown.\" Other orbital launch systems have been partially reusable at best. NASA's Space Shuttle, for example, was mostly reusable but discarded its external propellant tank and required considerable time between missions for refurbishment. Blue Origin's New Shepard is fully reusable, but only suborbital. There were a few relatively minor issues during the mission, in which 24 Starlink V3 satellites were deployed. One of the Raptor engines on the Super Heavy Booster appeared to fail during the return to the launch site, and it looked like heat shield tiles were lost during the launch. Neither prevented the successful recovery of the entire orbital launch system, but will give engineers something to think about before the next mission. Also requiring thought are a demonstration of propellant transfer between two vehicles, essential for NASA's Artemis plans, and a docking test for the Artemis III mission. Both are scheduled for 2027. NASA Administrator Jared Isaacman, doubtless heaving a sigh of relief at the milestone, gave SpaceX his congratulations and wrote, \"An extraordinary threshold crossed in space exploration. What a way to end the year.\" ®",
+   "date_published": "2026-12-23T15:16:56+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5318276&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba9767a7",
+   "_first_seen": "2026-12-23T15:18:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba97a3f7": {
+   "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/11/27/InfraTrust-headpic.jpg\" alt=\"InfraTrust-headpic.jpg\"></p>Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
+   "date_published": "2026-12-23T15:15:08+00:00",
+   "authors": [
+    {
+     "name": "Lawrence Abrams"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba97a3f7",
+   "_first_seen": "2026-12-23T15:18:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba9036a5": {
+   "title": "Für 33 € richtig gut: Mini-Bluetooth-Lautsprecher Tronsmart Mirtune H1 im Test",
+   "url": "https://www.heise.de/bestenlisten/testbericht/fuer-33-euro-richtig-gut-mini-bluetooth-lautsprecher-tronsmart-mirtune-h1-im-test/b19hkdb?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p>Tronsmart nimmt mit dem Mirtune H1 den JBL Clip 5 ins Visier und verlangt deutlich weniger. Unser Test zeigt, was der Mini-Bluetooth-Lautsprecher taugt.</p>",
+   "date_published": "2026-12-23T15:10:52+00:00",
+   "authors": [
+    {
+     "name": "heise online"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba9036a5",
+   "_first_seen": "2026-12-23T15:18:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba9036a1": {
+   "title": "Potenzieller Treibhauseffekt durch fluorierte Treibhausgase gesunken",
+   "url": "https://www.heise.de/news/Potenzieller-Treibhauseffekt-durch-fluorierte-Treibhausgase-gesunken-11570905.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Potenzieller-Treibhauseffekt-durch-fluorierte-Treibhausgase-gesunken-11570905.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/7/3/9/wp-a466644d7a0bcf5b.jpeg\" alt=\"Wärmepumpe vor einem Haus\"></a></p><p>Fluorierte Treibhausgase werden in unterschiedlichen Branchen eingesetzt. In Deutschland gibg der Einsatz 2025 zurück.</p>",
+   "date_published": "2026-12-23T15:10:52+00:00",
+   "authors": [
+    {
+     "name": "Werner Pluta"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba9036a1",
+   "_first_seen": "2026-12-23T15:18:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba90369d": {
+   "title": "Berlin, Hamburg, München: Robotaxi-Pläne nehmen Fahrt auf",
+   "url": "https://www.heise.de/hintergrund/Berlin-Hamburg-Muenchen-Robotaxi-Plaene-nehmen-Fahrt-auf-11570921.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Berlin-Hamburg-Muenchen-Robotaxi-Plaene-nehmen-Fahrt-auf-11570921.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/7/4/2/Lucid_Gravity_als_autonomes_Taxi_Lucid_Motors-2cc4788455d2b6b3.jpeg\" alt=\"Lucid_Gravity\"></a></p><p>In den USA und China gehören Robotaxis in vielen Städten zum Alltag. In Deutschland passierte lange nicht viel – doch jetzt gibt es Bewegung.</p>",
+   "date_published": "2026-12-23T15:10:52+00:00",
+   "authors": [
+    {
+     "name": "Andrej Sokolow"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba90369d",
+   "_first_seen": "2026-12-23T15:18:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba90f734": {
+   "title": "Kinderschutz: US-Verbraucherschutzbehörde verklagt Roblox und den Firmenchef",
+   "url": "https://www.golem.de/news/kinderschutz-us-verbraucherschutzbehoerde-verklagt-roblox-und-den-firmenchef-2612-216701.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216701-615634-615632_rc.jpg\" width=\"416\" height=\"234\" alt=\"216701-615634-615632_rc.jpg\">Die FTC wirft der Plattform irreführende Sicherheitsversprechen vor. Roblox weist die Vorwürfe zurück. (<a href=\"https://www.golem.de/specials/roblox/\">Roblox</a>, <a href=\"https://www.golem.de/specials/jugendschutz/\">Jugendschutz</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216701&amp;page=1&amp;ts=1798037942\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-23T15:05:33+00:00",
+   "authors": [
+    {
+     "name": "Tobias Költzsch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba90f734",
+   "_first_seen": "2026-12-23T15:18:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba92f0e1": {
+   "title": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
+   "url": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223",
+   "content_html": "<p>Samuel R. Madden ’99, MEng ’99, the inaugural College of Computing Distinguished Professor of Computing at MIT, has been named the new head of the MIT Department of Electrical Engineering and Computer Science (EECS), effective Jan. 16, 2027.</p><p>“Sam is an accomplished, thoughtful scholar and leader. His commitment to excellence and ability to bring academic and industry perspectives together make him exceptionally well suited as the next leader of EECS,” says Dan Huttenlocher, dean of the MIT Schwarzman College of Computing and the Panasonic Professor of Electrical Engineering and Computer Science. “I’m confident his experience and passion will help the department build on its strengths and shape its future.”</p><p>A faculty member in EECS, Madden has served as faculty head of computer science in the department since 2024. He is a principal investigator in the Computer Science and Artificial Intelligence Laboratory, where he co-directs the MIT Data Systems Group. A leading expert in database systems, he studies database analytics and query processing, ranging from clouds to sensors to modern high-performance server architectures. He and his team investigate issues related to systems and algorithms for data, focusing on applying new methodologies for processing data, including applying AI to optimize the performance and correctness of data systems and engineering software systems that are able to apply AI to data at scale. </p><p>Outside of his academic work, Madden is co-founder and chief scientist of Cambridge Mobile Telematics, which uses smartphone sensors and AI to analyze driving behavior and make roads safer.</p><p>In his role as the head of computer science in EECS for the past several years, he has been involved in a number of initiatives, including leading the departmental faculty searches in computer science, working to adapt the computer science curriculum for AI, and serving as a member of the departmental leadership group that oversees the day-to-day operations of the department.</p><p>Beyond his leadership in EECS, Madden serves on both the Computing Council and the Engineering Council and has helped shape Institute-wide initiatives. He was co-chair of the Ad Hoc Committee on AI Use in Teaching, Learning, and Research Training, which published its report in August. The committee’s work has helped inform MIT’s approach to AI in its academic offerings. Most recently, he was named faculty co-director of the Learning Exchange, part of the broader MIT AI Exchange. The Learning Exchange aims to deepen understanding of how AI affects learning and ensure that teaching practices reflect that knowledge. </p><p>“Sam has already shown deep and thoughtful commitment to the department in his role as faculty head for computer science. He makes careful and collaborative decisions, has a strong record of mentorship and support of graduate students and faculty, and is able to convene critical stakeholders across the department,” says Paula T. Hammond, dean of the School of Engineering and Institute Professor. “His leadership role in the recent AI and Education report has also shown his ability to think carefully about the role of technology in education and society more broadly, and the need for MIT to be a leader in these discussions.”</p><p>Madden succeeds Professor Asu Ozdaglar, who has led EECS from 2018 until January 2027. She will continue serving as deputy dean of the MIT Schwarzman College of Computing. </p><p>“I’m deeply grateful to Asu for her exceptional leadership of EECS. I’ve had the pleasure of working closely with her both as department head and as deputy dean of the college. Her dedication to the EECS community and to MIT more broadly, her thoughtful, people-centered approach to leadership, and the initiatives she has championed across the department and the college connecting computing across the Institute have had such a tremendous impact,” says Huttenlocher.</p><p>“Asu’s leadership has been transformative for the department. From overseeing the remarkable growth in EECS’s degree programs, leading its reorganization into three distinct but interconnected faculties, and connecting EECS with other academic departments, she helped shape the future of engineering and computing education at MIT,” adds Hammond.</p><p>Throughout his career, Madden has been recognized both for his research contributions and his commitment as an educator. A fellow of the Association for Computing Machinery (ACM), he has also received the Edgar F. Codd Innovations Award for his contributions to the data management field, as well as “Test of Time” Awards from ACM SIGMOD, ACM Sensys, ACM SIGMOBILE, and VLDB. He is also the recipient of an NSF CAREER Award, a Sloan Foundation Fellowship, and was named one of <em>MIT Technology Review</em>'s “Top 35 Under 35” in 2005. He was honored for his dedication as a teacher with the Burgess (1952) and Elizabeth Jamieson Prize for Excellence in Teaching in 2018.</p><p>Madden’s connection to EECS began as an undergraduate. He earned his bachelor’s and MEng degrees in computer science from MIT in 1999, then received his PhD from the University of California at Berkeley. There, he worked on TinyDB, a system for collecting data from sensor networks. Before joining the MIT faculty in 2004, Madden spent six months at Intel Research Berkeley.</p>",
+   "date_published": "2026-12-23T14:50:10+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/mit-eecs-Sam-Madden.jpg?itok=sY95ZHFc"
+    }
+   ],
+   "authors": [
+    {
+     "name": "School of Engineering | MIT Schwarzman College of Computing"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba92f0e1",
+   "_first_seen": "2026-12-23T15:18:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba938fc9": {
+   "title": "Batteriespeicher: Europa verdoppelt Speicherkapazität im Stromnetz",
+   "url": "https://www.golem.de/news/batteriespeicher-europa-verdoppelt-speicherkapazitaet-im-stromnetz-2612-216699.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216699-615630-615628_rc.jpg\" width=\"416\" height=\"234\" alt=\"216699-615630-615628_rc.jpg\">Zahlen aus aller Welt zeigen eine rasante Zunahme von Großspeichern im Stromnetz, darunter mehrere Projekte im Gigawattbereich. Europa ist mittendrin. (<a href=\"https://www.golem.de/specials/akku/\">Akku</a>, <a href=\"https://www.golem.de/specials/solarenergie/\">Solarenergie</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216699&amp;page=1&amp;ts=1798037041\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-23T14:45:03+00:00",
+   "authors": [
+    {
+     "name": "Mario Petzold"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba938fc9",
+   "_first_seen": "2026-12-23T15:18:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba93df2b": {
+   "title": "Hackers test bank accounts after cyberattack on French accounting software firm",
+   "url": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
+   "content_html": "Cegid, a Lyon-based maker of accounting and payroll software that says it has 750,000 customers in 130 countries, said it was “investigating a security problem\" affecting two of its services.",
+   "date_published": "2026-12-23T14:42:33+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/cegid_44f7111692.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba93df2b",
+   "_first_seen": "2026-12-23T15:18:42+00:00"
   }
  }
 }
