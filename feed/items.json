@@ -1,134 +1,12 @@
 {
- "updated": "2026-12-23T06:25:54+00:00",
+ "updated": "2026-12-23T07:40:31+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-22T13:12:17+00:00",
-  "newest": "2026-12-23T06:16:56+00:00",
-  "new_items": 4
+  "oldest": "2026-12-22T13:45:46+00:00",
+  "newest": "2026-12-23T07:33:07+00:00",
+  "new_items": 8
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7645a8b1f1": {
-   "title": "Erstmals in der 27-jährigen Firmengeschichte: Streik bei OVHcloud in Frankreich",
-   "url": "https://www.heise.de/news/Erstmals-in-der-27-jaehrigen-Firmengeschichte-Streik-bei-OVHcloud-in-Frankreich-11565416.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Erstmals-in-der-27-jaehrigen-Firmengeschichte-Streik-bei-OVHcloud-in-Frankreich-11565416.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/9/9/4/2019_DEC_FR_PARIS_IMAGE_0116_BD-91be822bfd29db96.jpeg\" alt=\"Das Logo des Unternehmens OVHcloud an einer schwarzen Wand\"></a></p><p>An drei Standorten von OVHcloud in Frankreich wird seit Tagen gestreikt. Die Streikenden fordern mehr Geld und bessere Arbeitsbedingungen.</p>",
-   "date_published": "2026-12-18T06:59:18+00:00",
-   "authors": [
-    {
-     "name": "Martin Holland"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645a8b1f1",
-   "_first_seen": "2026-12-18T06:59:32+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645a8f108": {
-   "title": "Three critical VMware vulns allow attackers to execute code on the host",
-   "url": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592",
-   "content_html": "VMware on Thursday revealed its key products contain critical vulnerabilities that can allow an attacker to execute code on the host. CVE-2026-149556 is a 9.3-rated SVGA out-of-bounds memory access vulnerability in the company’s flagship ESX hypervisor and Cloud Foundation suite, plus the Workstation and Fusion desktop hypervisors. It’s the worst of the lot because it’s a VM escape – the worst case scenario in which an attacker with access to a guest VM can execute code on a host. The culprit is a virtual SVGA device, and the flaw is only present in VMs that have 3D graphics enabled. If exploited, a malicious actor with local administrative privileges on a virtual machine could execute code on the host. VMware has updated its software to address the issues. If it’s not possible to install that new code – VMware acknowledges that the pre-holiday timing of its advisory is “not optimal” – users can disable 3D graphics in a VM. VMware warns that doing so “requires a guest operating system reboot for every virtual machine that has 3D graphics enabled.” CVE-2026-149557 only effects Workstation and Fusion. It’s also a 9.3-rated a heap-overflow vulnerability that can facilitate to executing code on the host. The vulnerability is in the Plan 9 Filesystem Protocol, which enables communication between guest and host and is disabled by default. CVE-2026-149558 also earned a 9.3 rating and only impacts Workstation and Fusion. It’s an easier one to handle as it is only present in the VMXNET3 virtual network adapter. No other vNIC has the problem. Also on Thursday, VMware addressed CVE-2026-126533, a 9.9-rated Kubernetes flaw present in its vSphere Supervisor, Data Services Manager, vSphere Kubernetes, Cloud Foundation, vSphere Foundation and VMware Telco Cloud Platform products. The flaw is present in Kubernetes' kube-controller-manager and k8s.io/client-go tools, which expose the garbage collector's privileged service account and grant cluster-wide access across every namespace of an affected cluster and of any Kubernetes clusters it manages. VMware’s products aren’t immune to that, so the Broadcom business unit has recommended mitigation strategies that we can’t see as Virtzilla’s knowledge base articles are only accessible to those with appropriate product licenses. The Kubernetes project advises upgrading to patched versions of kube-controller-manager and k8s.io/client-go v0.37.4. At a guess, VMware offers the same advice, with some details on how to do the upgrade for its products. ®",
-   "date_published": "2026-12-18T06:56:53+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5305212&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645a8f108",
-   "_first_seen": "2026-12-18T06:59:32+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645a8f105": {
-   "title": "Micron says memory prices will keep rising, DRAM supply will get worse, and it’s sold next year’s HBM already",
-   "url": "https://www.theregister.com/systems/2026/12/18/micron-says-memory-prices-will-keep-rising-dram-supply-will-get-worse-and-its-sold-next-years-hbm-already/5317583",
-   "content_html": "Memory-maker Micron has good news and bad news, depending on who you are. If you’re an investor, the news is mostly good – more on that later – because the company just posted $63.6 billion in revenue for Q1 FY27, a 366 percent leap from last year’s $13.6 billion. Gross margin was up 611 percent to a whopping $55.15 billion and net income came in at $47.2 billion, a 758 percent jump. If you’re a memory buyer, the news is not so nice. CEO Sanjay Mehrotra said the supply of DRAM will be even tighter in 2027 than it was in 2026. NAND will continue to be as hard to come by as it was this year. If you want to buy high-bandwidth memory from Micron next year and haven’t already done a deal, fuhgeddaboudit. The company has already found buyers for all the chips it will make at “significantly higher” prices than it charged last year. Micron signs Strategic Customer Agreements (SCAs) with its biggest buyers, and those agreements and other contracts account for 80 percent of its output. Mehrotra said the company’s latest SCAs “have even higher floors and ceilings,” meaning Micron will charge even higher prices for its products. That will continue into 2028, as the CEO said “about half” of Micron’s output in that year is already pre-sold to thanks to SCAs and other commitments. “This is really extremely strong demand, and yet the industry just remains totally undersupplied. Demand is much higher than supply.” Mehrotra sees no end in sight to memory price and supply pain. “We do not see when in the future supply catches up with demand,” he said on the company’s earnings call. “It is all supply constrained.” “Even when new clean rooms start coming online, it takes several quarters before you are getting full output. They ramp up gradually, and industry is severely short of clean room space, and that is what is leading to the shortage in the industry.” When new clean rooms do come online, they’re used to create the HBM needed for AI hardware, not the memory needed in servers, PCs, or smartphones. “HBM is growing fast across all customers, and HBM demand just continues to go up,” he said. Demand for smartphone memory is showing signs of recovery. Chief operating officer Manish Bhatia said Micron saw “declines here in the high teens across 2026, especially in the second half of the year.” He thinks that trend will continue in the first half of 2027, before returning to modest growth in 2027. Slow smartphone sales mean manufacturers won’t need to buy memory for a while, he said. The company predicted Q2 revenue will come in at $68 billion, plus or minus $1.5 billion. That’s a record but represents slower growth than company has recently experienced. Expenses for the next quarter will rise by $3 billion due to “higher incentive compensation and R&amp;D program activity.” The combination of slower growth, low smartphone demand and higher costs may be why Micron shares slid seven percent in after-hours trading. AI paying for itself Another piece of welcome news from the earnings call came when CFO Mark Murphy offered insight into how the company uses AI. “We do have broad deployment in the company,” he said. “We’re using it across all functions, and it’s extensive use driving tangible results.” “Given the complexity and the data volume that we have in the company, it’s well-suited to drive value,” Murphy said. “We expect to increase token costs going forward as we drive more and higher value use cases,” he added. “I think over the last 18 months, we’ve got a lot of visibility on that token cost. We knew it was coming, and it’s happening, and the good thing is we know it by employee. We have technologies to optimize our costs. We can manage it and control that cost and drive it to the highest value use cases.” Murphy said Micron’s use of AI means “We’re able to have people deal with more problems rather than have more people at problems.” “We’re very disciplined in our use of AI,” he added, “and the spend as we go forward will be very disciplined, and we believe it’s very high payback as we see in our experience.” If other businesses have the same experience, maybe the high memory prices Micron can charge won’t be too burdensome. ®",
-   "date_published": "2026-12-18T06:56:53+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=4093671&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645a8f105",
-   "_first_seen": "2026-12-18T06:59:32+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645a90bb0": {
-   "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-   "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
-   "content_html": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday. \n \nThe company found no evidence that encrypted vaults or the keys that protect them were accessed or downloaded. \n \nThe company disclosed the theft on",
-   "date_published": "2026-12-18T06:55:48+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRgiJ31s_mFRow_oefACK3zkL8DMPMtD9kkcgQnfRGXzIoE-B7Xls8CzWefpbnQdOkMjvJwfLBO7nJgqk_QgoJeZF_1cenZswlpuStQPq5YdDl2vi_FdWCZAbuO6CbKVATzbW3j5w_v3oahc1WSG0twk00J4jvgfyKkxxpdMhmMfskEJwIesiaaQq4fH4/s1600/1PASS.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645a90bb0",
-   "_first_seen": "2026-12-18T06:59:32+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645a90ba3": {
-   "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-   "content_html": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel &amp; WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. \n \nBoth are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an affected Linux hosting server could use them to gain more access. A fixed build, 1.9.3.1039, is",
-   "date_published": "2026-12-18T06:55:48+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimgBem7SHlGWmeiqhEBWr414io5nzOYpwmHbHd8UP9CiioFv0tKd_D07RUXMSaooicsCCrZ3LMv1EPKldGvW7-cMrEuKKcV8-pHTEVvah5hgbAq2OROt6eRxA6kKc_M2Bf2tF-JCFhM-Fe_2eD7B6gF-UdofVU8_ieeMHGCT224L_wAv2mwXOfs_MggVg/s1600/cp.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645a90ba3",
-   "_first_seen": "2026-12-18T06:59:32+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645a98360": {
-   "title": "US-Gesetz gegen China-Technik: Was auf Mercedes, BMW und VW zukommt",
-   "url": "https://www.golem.de/news/us-gesetz-gegen-china-technik-was-auf-mercedes-bmw-und-vw-zukommt-2612-216527.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216527-614774-614772_rc.jpg\" width=\"416\" height=\"234\" alt=\"216527-614774-614772_rc.jpg\">Der US-Kongress will chinesische Autotechnik ausbremsen. Das könnte auch deutsche Hersteller und Lieferketten treffen. (<a href=\"https://www.golem.de/specials/china/\">China</a>, <a href=\"https://www.golem.de/specials/datenschutz/\">Datenschutz</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216527&amp;page=1&amp;ts=1797576541\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-18T06:51:16+00:00",
-   "authors": [
-    {
-     "name": "Andreas Donath"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645a98360",
-   "_first_seen": "2026-12-18T06:59:32+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645aae123": {
-   "title": "heise+ | Eigene Abnehm-App mit KI-Agent bauen",
-   "url": "https://www.heise.de/ratgeber/Eigene-Abnehm-App-mit-KI-Agent-bauen-11532503.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "content_html": "<p><a href=\"https://www.heise.de/ratgeber/Eigene-Abnehm-App-mit-KI-Agent-bauen-11532503.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/5/3/3/0/DgiGuteVors_-2038862861-B-THORSTEN_HUEBNER_ONLINE-b9a4c6b931de511e.jpeg\" alt=\"Per Smartphone den inneren Schweinehund überwinden: Wir zeigen, wie Sie eine Abnehm-App vibecoden.\"></a></p><p>Die perfekte Abnehm-App gibt es nicht? Dann bauen Sie sie eben selbst – mit Claude Code, Android Studio und unserem Kilocoach-Projekt als Vorlage.</p>",
-   "date_published": "2026-12-18T06:38:22+00:00",
-   "authors": [
-    {
-     "name": "Denny Gille"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645aae123",
-   "_first_seen": "2026-12-18T06:59:32+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645ab9efc": {
-   "title": "Joint Venture mit EMP: Foxconn will E-Autos in Polen fertigen",
-   "url": "https://www.golem.de/news/joint-venture-mit-emp-foxconn-will-e-autos-in-polen-fertigen-2612-216526.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216526-614770-614768_rc.jpg\" width=\"416\" height=\"234\" alt=\"216526-614770-614768_rc.jpg\">Foxconn und Electromobility Poland wollen gemeinsam Elektroautos in Jaworzno fertigen. Dort sollen drei Mittelklassemodelle entstehen. (<a href=\"https://www.golem.de/specials/elektroauto/\">Elektroauto</a>, <a href=\"https://www.golem.de/specials/foxconn/\">Foxconn</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216526&amp;page=1&amp;ts=1797575282\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-18T06:31:25+00:00",
-   "authors": [
-    {
-     "name": "Andreas Donath"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645ab9efc",
-   "_first_seen": "2026-12-18T06:59:32+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7645a23a4f": {
    "title": "Angriffe auf Barracuda ESG, Drupal, PingAM und SonicWall",
    "url": "https://www.heise.de/news/Angriffe-auf-Barracuda-ESG-Drupal-PingAM-und-SonicWall-11565434.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -166,84 +44,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7645a34637",
-   "_first_seen": "2026-12-18T07:58:32+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645ac3221": {
-   "title": "„GTA 6“ ist der umsatzstärkste Spiele-Launch der US-Geschichte",
-   "url": "https://www.heise.de/news/GTA-6-ist-der-umsatzstaerkste-Spiele-Launch-der-US-Geschichte-11565440.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/GTA-6-ist-der-umsatzstaerkste-Spiele-Launch-der-US-Geschichte-11565440.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/0/0/6/Image-147d987894fe2cf8.jpeg\" alt=\"Menschen gehen durch einen mit Werbung für ein Videospiel gestalteten U-Bahntunnel\"></a></p><p>„GTA 6“ hat in den USA den umsatzstärksten Spiele-Launch aller Zeiten hingelegt. Der US-Spielemarkt erlebte dadurch einen Rekord-November.</p>",
-   "date_published": "2026-12-18T07:39:58+00:00",
-   "authors": [
-    {
-     "name": "Daniel Herbig"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645ac3221",
-   "_first_seen": "2026-12-18T07:58:32+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645ac3dd2": {
-   "title": "Nach Update-Panne: Microsoft rät zur Neuinstallation von Windows 11",
-   "url": "https://www.golem.de/news/nach-update-panne-microsoft-raet-zur-neuinstallation-von-windows-11-2612-216532.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216532-614808-614806_rc.jpg\" width=\"416\" height=\"234\" alt=\"216532-614808-614806_rc.jpg\">Das Dezember-Update für Windows 11 bricht häufig mit dem Fehlercode 0x800f081f ab. Microsoft verteilt nun einen Fix. Der hilft aber nicht immer. (<a href=\"https://www.golem.de/specials/windows-11/\">Windows 11</a>, <a href=\"https://www.golem.de/specials/microsoft/\">Microsoft</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216532&amp;page=1&amp;ts=1797579301\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-18T07:39:30+00:00",
-   "authors": [
-    {
-     "name": "Marc Stöckel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645ac3dd2",
-   "_first_seen": "2026-12-18T07:58:32+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645ad3b5d": {
-   "title": "Für Blackberry- und Palm-Fans: Clicks Communicator mit echter Tastatur kommt später und kostet mehr",
-   "url": "https://www.golem.de/news/fuer-blackberry-und-palm-fans-clicks-communicator-mit-echter-tastatur-kommt-spaeter-und-kostet-mehr-2612-216528.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216528-614796-614794_rc.jpg\" width=\"416\" height=\"234\" alt=\"216528-614796-614794_rc.jpg\">Wer das Smartphone mit Blackberry- und Palm-Genen jetzt bestellt, muss bis zum zweiten Quartal warten, bis es ausgeliefert wird. (<a href=\"https://www.golem.de/specials/smartphone/\">Smartphone</a>, <a href=\"https://www.golem.de/specials/android/\">Android</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216528&amp;page=1&amp;ts=1797578882\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-18T07:30:22+00:00",
-   "authors": [
-    {
-     "name": "Ingo Pakalski"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645ad3b5d",
-   "_first_seen": "2026-12-18T07:58:32+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645ad3b50": {
-   "title": "KI-Training: BGH lässt EuGH über Fotos in KI-Datensätzen entscheiden",
-   "url": "https://www.golem.de/news/ki-training-bgh-laesst-eugh-ueber-fotos-in-ki-datensaetzen-entscheiden-2612-216531.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216531-614804-614802_rc.jpg\" width=\"416\" height=\"234\" alt=\"216531-614804-614802_rc.jpg\">Ein Fotograf wehrt sich gegen die Nutzung seines Bildes für KI-Trainingsdaten. Der BGH gibt die Grundsatzfragen an den EuGH ab. (<a href=\"https://www.golem.de/specials/urheberrecht/\">Urheberrecht</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216531&amp;page=1&amp;ts=1797578401\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-18T07:30:22+00:00",
-   "authors": [
-    {
-     "name": "Nils Matthiesen"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645ad3b50",
-   "_first_seen": "2026-12-18T07:58:32+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645ae6116": {
-   "title": "heise-Angebot: Open-Weight-Modelle in der Praxis – KI-Anwendungen und Agents lokal betreiben",
-   "url": "https://www.heise.de/news/Open-Weight-Modelle-in-der-Praxis-KI-Anwendungen-und-Agents-lokal-betreiben-11552165.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Open-Weight-Modelle-in-der-Praxis-KI-Anwendungen-und-Agents-lokal-betreiben-11552165.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/2/8/4/openweightmodelle_classroom-banner-ticker-1920x1080px2-eb7bebeeb03f0406.png\" alt=\"\"></a></p><p>In vier Sessions entwickeln Teilnehmende ab dem 8. März einen praxistauglichen Wissensassistenten auf lokaler Hardware – ohne Cloud-Zwang.</p>",
-   "date_published": "2026-12-18T07:19:49+00:00",
-   "authors": [
-    {
-     "name": "Christoph Böttcher"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645ae6116",
-   "_first_seen": "2026-12-18T07:58:32+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645a87cf4": {
-   "title": "Klimaschutz: EU-Staaten vertagen Entscheidung zum Verbrenner-Aus",
-   "url": "https://www.golem.de/news/klimaschutz-eu-staaten-vertagen-entscheidung-zum-verbrenner-aus-2612-216529.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216529-614791-614789_rc.jpg\" width=\"416\" height=\"234\" alt=\"216529-614791-614789_rc.jpg\">Die EU-Staaten sind bei der Zulassung neuer Verbrenner nach 2035 weiter uneins. Offen ist etwa, wie flexibel die CO2-Vorgaben sein sollen. (<a href=\"https://www.golem.de/specials/verbrennerverbot/\">Verbrennerverbot</a>, <a href=\"https://www.golem.de/specials/greenit/\">GreenIT</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216529&amp;page=1&amp;ts=1797577201\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-18T07:01:21+00:00",
-   "authors": [
-    {
-     "name": "Przemyslaw Szymanski"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645a87cf4",
    "_first_seen": "2026-12-18T07:58:32+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e7645a671a9": {
@@ -8668,6 +8468,110 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71ba52e313",
    "_first_seen": "2026-12-23T06:25:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba6fced6": {
+   "title": "Warnung vor Angriffen auf Lücken in ServiceNow AI Platform und iOS",
+   "url": "https://www.heise.de/news/Warnung-vor-Angriffen-auf-Luecken-in-ServiceNow-AI-Platform-und-iOS-11570193.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Warnung-vor-Angriffen-auf-Luecken-in-ServiceNow-AI-Platform-und-iOS-11570193.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/4/0/3/shutterstock_2649976727-b846c89e081c9766.jpeg\" alt=\"Ein rotes Warndreieck vor einem verpixelten, digitalen Hintergrund.\"></a></p><p>Die US-IT-Sicherheitsbehörde CISA bestätigt Angriffe auf eine am Montag geschlossene iOS-Lücke und die ServiceNow AI Platform.</p>",
+   "date_published": "2026-12-23T07:33:07+00:00",
+   "authors": [
+    {
+     "name": "Dirk Knop"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba6fced6",
+   "_first_seen": "2026-12-23T07:40:31+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba6fcecf": {
+   "title": "Was die überarbeitete Suzuki SV-7S jetzt kann",
+   "url": "https://www.heise.de/news/Suzuki-SV-7S-Alter-Wein-in-neuen-Schlaeuchen-11564853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Suzuki-SV-7S-Alter-Wein-in-neuen-Schlaeuchen-11564853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/7/0/8/Suzuki_SV-7S-e15d8d032c525d42.jpeg\" alt=\"\"></a></p><p>Suzuki erinnert sich gern an bewährte Konzepte. Bei der SV650 war nicht viel neu zu entwickeln, der erprobten Suzuki genügte eine umfassende Modernisierung.</p>",
+   "date_published": "2026-12-23T07:33:07+00:00",
+   "authors": [
+    {
+     "name": "Ingo Gach"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba6fcecf",
+   "_first_seen": "2026-12-23T07:40:31+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba6a0ae6": {
+   "title": "heise-Angebot: iX-Workshop: ISO 27001 als Admin im Unternehmen praktisch umsetzen",
+   "url": "https://www.heise.de/news/iX-Workshop-ISO-27001-als-Admin-im-Unternehmen-praktisch-umsetzen-11550311.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/iX-Workshop-ISO-27001-als-Admin-im-Unternehmen-praktisch-umsetzen-11550311.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/3/3/8/ISO-27001-Admins-ticker_1920x1080-411567efc3c52b5a.png\" alt=\"iX-Workshop ISO 27001 für Admins – ISMS praktisch umsetzen\"></a></p><p>Administratoren und IT-Verantwortliche lernen ihre Rolle im ISMS kennen und trainieren, wie sie Maßnahmen der ISO 27001 technisch und organisatorisch umsetzen.</p>",
+   "date_published": "2026-12-23T07:11:15+00:00",
+   "authors": [
+    {
+     "name": "Ilona Krause"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba6a0ae6",
+   "_first_seen": "2026-12-23T07:40:31+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba6a0adb": {
+   "title": "Vodafone: eSIM-Transfer zwischen Android und iOS jetzt möglich",
+   "url": "https://www.heise.de/news/Vodafone-eSIM-Transfer-zwischen-Android-und-iOS-jetzt-moeglich-11567698.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Vodafone-eSIM-Transfer-zwischen-Android-und-iOS-jetzt-moeglich-11567698.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/1/3/3/shutterstock_2471840961-411b34503af162be.jpeg\" alt=\"Ein Smartphone mit der Anzeige &quot;eSIM Activated&quot; und einem Häkchen-Symbol auf dem Display.\"></a></p><p>Vodafone-Kunden können eine eSIM nun auch zwischen iOS- und Android-Geräten übertragen, ohne QR-Code oder Registrierungsunterlagen.</p>",
+   "date_published": "2026-12-23T07:11:15+00:00",
+   "authors": [
+    {
+     "name": "Malte Kirchner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba6a0adb",
+   "_first_seen": "2026-12-23T07:40:31+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba6b3f5a": {
+   "title": "Suzuki SV-7S: Alter Wein in neuen Schläuchen",
+   "url": "https://www.heise.de/news/Suzuki-SV-7S-Alter-Wein-in-neuen-Schlaeuchen-11564853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Suzuki-SV-7S-Alter-Wein-in-neuen-Schlaeuchen-11564853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/7/0/8/Suzuki_SV-7S-e15d8d032c525d42.jpeg\" alt=\"\"></a></p><p>Suzuki erinnert sich gern an bewährte Konzepte. Bei der SV650 war nicht viel neu zu entwickeln, der erprobten Suzuki genügte eine umfassende Modernisierung.</p>",
+   "date_published": "2026-12-23T07:00:18+00:00",
+   "authors": [
+    {
+     "name": "Ingo Gach"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba6b3f5a",
+   "_first_seen": "2026-12-23T07:40:31+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba6b7b9c": {
+   "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+   "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/05/Trellix.jpeg\" alt=\"Trellix.jpeg\"></p><p>The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived.</p> \n<p>The post <a href=\"https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/\">Critical Trellix Vulnerabilities Linked to Zero-Day Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-23T06:58:07+00:00",
+   "authors": [
+    {
+     "name": "Eduard Kovacs"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba6b7b9c",
+   "_first_seen": "2026-12-23T07:40:31+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba55005b": {
+   "title": "heise+ | Android ohne Google: So installieren Sie CalyxOS auf Fairphone, Pixel & Co.",
+   "url": "https://www.heise.de/ratgeber/Android-ohne-Google-So-installieren-Sie-CalyxOS-auf-Fairphone-Pixel-Co-11534303.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/ratgeber/Android-ohne-Google-So-installieren-Sie-CalyxOS-auf-Fairphone-Pixel-Co-11534303.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/6/2/4/2/spo.CalyxOS-2038948771-ONLINE-340d6a781f49a298.jpeg\" alt=\"Zwei Smartphones nebeneinander, Vorder- und Rückseite\"></a></p><p>Mit dem Custom-ROM CalyxOS schützen Sie Ihre Daten. Wir erklären die Installation, zeigen optimale Einstellungen und beschreiben die Grenzen.</p>",
+   "date_published": "2026-12-23T06:42:49+00:00",
+   "authors": [
+    {
+     "name": "Stefan Porteck"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba55005b",
+   "_first_seen": "2026-12-23T07:40:31+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba550056": {
+   "title": "Kühlkreislauf an ISS fällt aus: Reparatur über Weihnachten nötig",
+   "url": "https://www.heise.de/news/ISS-Astronauten-sollen-an-Weihnachten-Kuehlsystem-reparieren-11570177.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/ISS-Astronauten-sollen-an-Weihnachten-Kuehlsystem-reparieren-11570177.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/3/9/5/s116e05983-0f06383d3b80a0b1.jpeg\" alt=\"Astronaut außen an ISS.\"></a></p><p>So wirklich gemütlich ist Weihnachten an Bord der Internationalen Raumstation ohnehin schon nicht. Jetzt kommen auch noch Probleme mit einem Kühlkreislauf dazu.</p>",
+   "date_published": "2026-12-23T06:42:49+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba550056",
+   "_first_seen": "2026-12-23T07:40:31+00:00"
   }
  }
 }
