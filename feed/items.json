@@ -1,45 +1,12 @@
 {
- "updated": "2026-12-23T21:09:04+00:00",
+ "updated": "2026-12-23T22:03:41+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-23T10:33:15+00:00",
-  "newest": "2026-12-23T21:00:22+00:00",
-  "new_items": 4
+  "oldest": "2026-12-23T10:34:48+00:00",
+  "newest": "2026-12-23T21:37:30+00:00",
+  "new_items": 1
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e76441f496b": {
-   "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
-   "content_html": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
-   "date_published": "2026-12-18T21:53:41+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf4b910c61c5a9c1b/6b2594d80de2d71fd94755cc/Orlen-tupungato-Getty.jpg?width=1600&amp;quality=80&amp;disable=upscale"
-    }
-   ],
-   "authors": [
-    {
-     "name": "Nate Nelson"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76441f496b",
-   "_first_seen": "2026-12-18T21:57:50+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76441ac2ee": {
-   "title": "FreshBooks takes accounting platform offline after security threat",
-   "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/18/freshbooks-red-header.jpg\" alt=\"freshbooks-red-header.jpg\"></p>Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
-   "date_published": "2026-12-18T21:19:12+00:00",
-   "authors": [
-    {
-     "name": "Lawrence Abrams"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76441ac2ee",
-   "_first_seen": "2026-12-18T21:57:50+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e764411e3db": {
    "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
    "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
@@ -8329,6 +8296,21 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bac9874b",
    "_first_seen": "2026-12-23T21:09:04+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bac30b62": {
+   "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
+   "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
+   "content_html": "New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the lawsuit.",
+   "date_published": "2026-12-23T21:37:30+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/Moneygram_envoi_dargent_96e6bf4288.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bac30b62",
+   "_first_seen": "2026-12-23T22:03:41+00:00"
   }
  }
 }
