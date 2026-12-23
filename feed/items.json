@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-23T20:27:43+00:00",
+ "updated": "2026-12-23T21:09:04+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-23T10:05:30+00:00",
-  "newest": "2026-12-23T20:20:48+00:00",
-  "new_items": 3
+  "oldest": "2026-12-23T10:33:15+00:00",
+  "newest": "2026-12-23T21:00:22+00:00",
+  "new_items": 4
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e76441f496b": {
@@ -8263,6 +8263,72 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bacba3a8",
    "_first_seen": "2026-12-23T20:27:43+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bace9eab": {
+   "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+   "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/23/casio.jpg\" alt=\"casio.jpg\"></p>Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+   "date_published": "2026-12-23T21:00:22+00:00",
+   "authors": [
+    {
+     "name": "Bill Toulas"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bace9eab",
+   "_first_seen": "2026-12-23T21:09:04+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bacf220c": {
+   "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+   "content_html": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.",
+   "date_published": "2026-12-23T20:54:40+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf7e71129115b184d/6b2c2996f60ce60f38b66482/graduation-Rattankun-GettyImages-1127339203.jpg?width=1600&amp;quality=80&amp;disable=upscale"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Tara Seals"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bacf220c",
+   "_first_seen": "2026-12-23T21:09:04+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bacffb83": {
+   "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+   "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+   "content_html": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. \n \nIn total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026. Across all patches, the median time to fix was 6.6 days across all",
+   "date_published": "2026-12-23T20:44:54+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuZv_Vw8WsU21XLRTAXnt8GLdDb3j9ln9Qs5GCPPuLR2wQWbeRxhoyMh9rBhqYz65Md_gPVHucgVeeCgk-zmyV2f3aWXd6cd2XbALPIe5xa-CTbdMsBfVwjAebkU_x4l451Xwm03CeONGPzUY24OkNqdkDg2zpxyCLm-6e-v1h_NC9WdolKsmvAiDN3l-A/s1600/oss-scanner.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bacffb83",
+   "_first_seen": "2026-12-23T21:09:04+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bac9874b": {
+   "title": "Tödlicher Unfall: Klage gegen Tesla",
+   "url": "https://www.heise.de/news/Toedlicher-Unfall-Klage-gegen-Tesla-11571199.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Toedlicher-Unfall-Klage-gegen-Tesla-11571199.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/8/8/3/shutterstock_1837170067-1eee1e9bd63e2276.jpeg\" alt=\"\"></a></p><p>Eine Klage im Zusammenhang mit einem Unfall macht die Fahrassistenztechnologie des Autoherstellers Tesla für den Tod des Fahrers verantwortlich.</p>",
+   "date_published": "2026-12-23T20:28:10+00:00",
+   "authors": [
+    {
+     "name": "Andreas Knobloch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bac9874b",
+   "_first_seen": "2026-12-23T21:09:04+00:00"
   }
  }
 }
