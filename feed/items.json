@@ -1,123 +1,12 @@
 {
- "updated": "2026-12-23T13:32:10+00:00",
+ "updated": "2026-12-23T14:27:53+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-22T21:25:26+00:00",
-  "newest": "2026-12-23T13:21:31+00:00",
-  "new_items": 25
+  "oldest": "2026-12-23T05:40:26+00:00",
+  "newest": "2026-12-23T14:24:50+00:00",
+  "new_items": 9
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7645d3086d": {
-   "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
-   "url": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
-   "content_html": "The G7 Working Group on Cybersecurity says attacks on small and midsize enterprises (SMEs) put supply chains and the great economy at risk.",
-   "date_published": "2026-12-18T14:01:56+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt6c7a6b84a07d04bc/6b241ed0a26b6ca9368f4b2c/small-business-computer-SaiArLawKa2-shutterstock.jpg?width=1600&amp;quality=80&amp;disable=upscale"
-    }
-   ],
-   "authors": [
-    {
-     "name": "Robert Lemos"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645d3086d",
-   "_first_seen": "2026-12-18T14:04:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645d3890a": {
-   "title": "Lego-2-x-4-Steine: Kombinationsmöglichkeiten für elf Legosteine ausgerechnet",
-   "url": "https://www.golem.de/news/lego-2-x-4-steine-kombinationsmoeglichkeiten-fuer-elf-legosteine-ausgerechnet-2612-216558.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216558-614920-614918_rc.jpg\" width=\"416\" height=\"234\" alt=\"216558-614920-614918_rc.jpg\">Ein Mathematiker hat nach 20 Jahren die Zahl der möglichen Kombinationen gefunden. Hochleistungrechner und KI haben geholfen. (<a href=\"https://www.golem.de/specials/lego/\">Lego</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216558&amp;page=1&amp;ts=1797601862\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-18T13:58:14+00:00",
-   "authors": [
-    {
-     "name": "Mario Petzold"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645d3890a",
-   "_first_seen": "2026-12-18T14:04:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645d3cab0": {
-   "title": "Reverse Engineering ist verrückt | c't 3003",
-   "url": "https://www.heise.de/news/Reverse-Engineering-ist-verrueckt-c-t-3003-11565744.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Reverse-Engineering-ist-verrueckt-c-t-3003-11565744.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/1/5/9/3-4e0147f0adf39f02.jpeg\" alt=\"Ein Redakteur steht neben auf dem Kopf angeordneten App-Icons\"></a></p><p>„Minecraft“ in „Elden Ring“ oder PhotoCraft: KI-gestütztes Reverse Engineering macht es möglich. c't 3003 hat ausprobiert, wie einfach das wirklich ist.</p>",
-   "date_published": "2026-12-18T13:56:15+00:00",
-   "authors": [
-    {
-     "name": "Sahin Erengil"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645d3cab0",
-   "_first_seen": "2026-12-18T14:04:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645d3caaf": {
-   "title": "Windows-Update-Fehler „0x800f081f“: Reparatur oder Überinstallation empfohlen",
-   "url": "https://www.heise.de/news/Windows-Update-Fehler-0x800f081f-Reparatur-oder-Ueberinstallation-empfohlen-11566169.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Windows-Update-Fehler-0x800f081f-Reparatur-oder-Ueberinstallation-empfohlen-11566169.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/3/6/7/Windows-Updates-Nicht_erfolgreich-91957ba22818ba8e.jpeg\" alt=\"Bildschirmanzeige der Windows-Update-Einstellungen mit der Meldung Updates nicht erfolgreich.\"></a></p><p>Die Installation der Dezember-Updates für Windows kann mit Fehler „0x800f081f“ abbrechen. Reparatur oder Reinstallation sollen helfen.</p>",
-   "date_published": "2026-12-18T13:56:15+00:00",
-   "authors": [
-    {
-     "name": "Dirk Knop"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645d3caaf",
-   "_first_seen": "2026-12-18T14:04:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645dd01c0": {
-   "title": "Bluesky lässt Nutzer Beiträge nach dem Posten bearbeiten",
-   "url": "https://www.heise.de/news/Bluesky-laesst-Nutzer-Beitraege-nach-dem-Posten-bearbeiten-11566047.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Bluesky-laesst-Nutzer-Beitraege-nach-dem-Posten-bearbeiten-11566047.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/3/0/5/shutterstock_2511526941-eb55aa6bc7f9f165.jpeg\" alt=\"Ein Smartphone liegt auf einem Tisch, umgeben von einem Gamepad, Tastatur und Kopfhörern.\"></a></p><p>Auf Bluesky lassen sich Beiträge jetzt nachträglich bearbeiten: Für fünf Minuten kann man so etwa Fehler korrigieren. Die Community hat das lange gefordert.</p>",
-   "date_published": "2026-12-18T13:47:12+00:00",
-   "authors": [
-    {
-     "name": "Martin Holland"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645dd01c0",
-   "_first_seen": "2026-12-18T14:04:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645dd01bd": {
-   "title": "systemd lernt Rust und sichert Festplatten doppelt ab",
-   "url": "https://www.heise.de/news/systemd-263-Doppelt-haelt-besser-auch-beim-Entsperren-11566031.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/systemd-263-Doppelt-haelt-besser-auch-beim-Entsperren-11566031.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/2/9/7/linux_tools-83051e93197fd2e2.png\" alt=\"Pinguin hält einen großen Schraubenschlüssel vor rotem Hintergrund\"></a></p><p>Verschlüsselte Datenträger doppelt absichern und Terminalsitzungen später fortsetzen: systemd 263 bringt neue Funktionen für Linux-Nutzer und Administratoren.</p>",
-   "date_published": "2026-12-18T13:47:12+00:00",
-   "authors": [
-    {
-     "name": "Moritz Förster"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645dd01bd",
-   "_first_seen": "2026-12-18T14:04:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645de37c6": {
-   "title": "Steam: PC-Spieler verbringen nur 10 Prozent ihrer Spielzeit mit Neuerscheinungen",
-   "url": "https://www.golem.de/news/steam-pc-spieler-verbringen-nur-10-prozent-ihrer-spielzeit-mit-neuerscheinungen-2612-216557.html",
-   "content_html": "<img src=\"https://www.golem.de/2611/215055-607783-607781_rc.jpg\" width=\"0\" height=\"0\" alt=\"215055-607783-607781_rc.jpg\">Während die Zahl der Neuerscheinungen auf Steam massiv steigt, verbringen PC-Spieler immer mehr Zeit mit älteren Titeln. (<a href=\"https://www.golem.de/specials/games/\">Spiele</a>, <a href=\"https://www.golem.de/specials/steam/\">Steam</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216557&amp;page=1&amp;ts=1797600842\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-18T13:38:00+00:00",
-   "authors": [
-    {
-     "name": "Peter Steinlechner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645de37c6",
-   "_first_seen": "2026-12-18T14:04:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645defb81": {
-   "title": "Woolworths cyberattack: online shopping shut until 2027 after A$180 million sales hit",
-   "url": "https://databreaches.net/2026/12/18/woolworths-cyberattack-online-shopping-shut-until-2027-after-a180-million-sales-hit/",
-   "content_html": "mltzm reports: Woolworths customers in Australia and New Zealand will do their Christmas shopping in physical stores this year. The supermarket group has confirmed its online shopping services will not be restored until the new year, after two cyberattacks in December forced it to take websites and apps offline and disrupted the systems that pick,...",
-   "date_published": "2026-12-18T13:32:20+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645defb81",
-   "_first_seen": "2026-12-18T14:04:46+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7645d52f7f": {
    "title": "Fake Job Interview Led to 1Password Data Breach",
    "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
@@ -183,138 +72,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7645d6b8ed",
-   "_first_seen": "2026-12-18T14:50:14+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645d7b518": {
-   "title": "FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks",
-   "url": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
-   "content_html": "In an alert published on Thursday evening, the FBI said North Korean hacking group TraderTraitor has used CITA Lab to “lure targets into fraudulent employment interviews and ‘code review tests’ that surreptitiously installed malware on victims' computers” since July.",
-   "date_published": "2026-12-18T14:26:35+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/david_trinks_Vvh_9ooe_EZ_0_unsplash_b2cf67bd03.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645d7b518",
-   "_first_seen": "2026-12-18T14:50:14+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645d7f4c4": {
-   "title": "„Metall auf Metall“: Pelham gibt Sampling-Streit mit Kraftwerk nicht auf",
-   "url": "https://www.heise.de/news/Metall-auf-Metall-Pelham-gibt-Sampling-Streit-mit-Kraftwerk-nicht-auf-11566241.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Metall-auf-Metall-Pelham-gibt-Sampling-Streit-mit-Kraftwerk-nicht-auf-11566241.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/4/0/3/shutterstock_1860209500-0dd3f2ded955661f.jpeg\" alt=\"Ein Richterhammer vor einer Justizstatue\"></a></p><p>Der seit fast 30 Jahren währende Streit um eine Tonfolge aus „Metall auf Metall“ geht in die Verlängerung. An wen sich die Pelham-Seite nun wendet.</p>",
-   "date_published": "2026-12-18T14:24:50+00:00",
-   "authors": [
-    {
-     "name": "dpa"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645d7f4c4",
-   "_first_seen": "2026-12-18T14:50:14+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645d7f4b9": {
-   "title": "KI-Update Deep-Dive: Sprechende KI-Agenten verändern den Kundenservice",
-   "url": "https://www.heise.de/news/KI-Update-Deep-Dive-Sprechende-KI-Agenten-veraendern-den-Kundenservice-11555608.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/KI-Update-Deep-Dive-Sprechende-KI-Agenten-veraendern-den-Kundenservice-11555608.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/0/3/9/KIupdate_Titel_122023-40c6bd56627dea8a.jpeg\" alt=\"KI-Update-Logo\"></a></p><p>Natürlichere Gespräche, schnellere Antworten: Parloa und OpenAI wollen gemeinsam KI im Kundenservice verbessern.  </p>",
-   "date_published": "2026-12-18T14:24:50+00:00",
-   "authors": [
-    {
-     "name": "Isabel Grünewald"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645d7f4b9",
-   "_first_seen": "2026-12-18T14:50:14+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645d7f4b3": {
-   "title": "Firewall-Distribution IPFire bekommt neues Netzwerk-Monitoring",
-   "url": "https://www.heise.de/news/Firewall-Distribution-IPFire-bekommt-neues-Netzwerk-Monitoring-11566223.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Firewall-Distribution-IPFire-bekommt-neues-Netzwerk-Monitoring-11566223.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/3/9/4/ipfirelogo-03d0a93a2fd20fce.png\" alt=\"Schriftzug IPFire auf schwarzem Hintergrund\"></a></p><p>Wie stark ist der VPN-Tunnel ausgelastet, warum lahmt das WLAN? Mit Core Update 207 liefert IPFire neue Messwerte für die Fehlersuche.</p>",
-   "date_published": "2026-12-18T14:24:50+00:00",
-   "authors": [
-    {
-     "name": "Moritz Förster"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645d7f4b3",
-   "_first_seen": "2026-12-18T14:50:14+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645d7f4ae": {
-   "title": "Ist Reverse Engineering wirklich so einfach? | c't 3003",
-   "url": "https://www.heise.de/news/Reverse-Engineering-ist-verrueckt-c-t-3003-11565744.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Reverse-Engineering-ist-verrueckt-c-t-3003-11565744.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/1/5/9/3-4e0147f0adf39f02.jpeg\" alt=\"Ein Redakteur steht neben auf dem Kopf angeordneten App-Icons\"></a></p><p>„Minecraft“ in „Elden Ring“ oder PhotoCraft: KI-gestütztes Reverse Engineering macht es möglich. c't 3003 hat ausprobiert, wie einfach das wirklich ist.</p>",
-   "date_published": "2026-12-18T14:24:50+00:00",
-   "authors": [
-    {
-     "name": "Sahin Erengil"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645d7f4ae",
-   "_first_seen": "2026-12-18T14:50:14+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645d7f4ac": {
-   "title": "heise-Angebot: iX-Workshop: IT-Sicherheit – Systeme härten und Angriffe erkennen",
-   "url": "https://www.heise.de/news/iX-Workshop-IT-Sicherheit-Systeme-haerten-und-Angriffe-erkennen-11548676.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/iX-Workshop-IT-Sicherheit-Systeme-haerten-und-Angriffe-erkennen-11548676.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/5/1/0/Active-Defense-und-Hardening_ticker_1920x1080-179332987f932e20.png\" alt=\"Stilisierter Serverraum, davor ein stilisierter Ritter mit rot leuchtendem Schwert und blau leuchtendem Schutzschild. Oben links ein gelber Kreis mit weißer Schrift: iX-Workshops\"></a></p><p>Üben Sie in einer praxisnahen Laborumgebung, wie Sie Schwachstellen in Ihrer IT-Infrastruktur finden und Ihre Systeme gegen Angriffe effektiv absichern können.</p>",
-   "date_published": "2026-12-18T14:24:50+00:00",
-   "authors": [
-    {
-     "name": "Ilona Krause"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645d7f4ac",
-   "_first_seen": "2026-12-18T14:50:14+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645d1d855": {
-   "title": "US State Department takes some systems offline following ‘potential security incident,’ internal memo shows",
-   "url": "https://databreaches.net/2026/12/18/us-state-department-takes-some-systems-offline-following-potential-security-incident-internal-memo-shows/",
-   "content_html": "Raphael Satter and Humeyra Pamuk report: The US State Department has taken some of its systems offline following a “potential security incident,” according to an internal memo seen by Reuters on Thursday. The State Department’s Cyber ‌Incident Response Team was investigating, the memo said, adding that the affected systems would remain deactivated “while investigation and...",
-   "date_published": "2026-12-18T14:10:53+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645d1d855",
-   "_first_seen": "2026-12-18T14:50:14+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645d1d846": {
-   "title": "AT&T pays $59M to settle lawsuits over data breaches after hackers took 39M Social Security numbers and call logs",
-   "url": "https://databreaches.net/2026/12/18/att-pays-59m-to-settle-lawsuits-over-data-breaches-after-hackers-took-39m-social-security-numbers-and-call-logs/",
-   "content_html": "Reuters and David Shepardson report: AT&amp;T on Thursday agreed to a $59 million settlement with 43 state attorneys general to resolve allegations the telecom firm failed to protect its customers’ personal information from two major data breaches. The states — led by Illinois, Maryland, New York and Texas — said the breaches exposed tens of...",
-   "date_published": "2026-12-18T14:10:53+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645d1d846",
-   "_first_seen": "2026-12-18T14:50:14+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645d24470": {
-   "title": "Anzeige: Ankers extradünne und beliebte MagSafe Powerbank für 40 Euro bei Amazon",
-   "url": "https://www.golem.de/news/anzeige-ankers-extraduenne-und-beliebte-magsafe-powerbank-fuer-40-euro-bei-amazon-2612-216560.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216560-614924-614922_rc.jpg\" width=\"416\" height=\"234\" alt=\"216560-614924-614922_rc.jpg\">Die Anker Nano-MagSafe-Powerbank ist besonders dünn und leicht. Sie lädt den Smartphone-Akku zügig auf und ist gerade im Preis reduziert. (<a href=\"https://www.golem.de/specials/anker/\">Anker</a>, <a href=\"https://www.golem.de/specials/amazon/\">Amazon</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216560&amp;page=1&amp;ts=1797602402\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-18T14:07:46+00:00",
-   "authors": [
-    {
-     "name": "Ingo Pakalski"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645d24470",
-   "_first_seen": "2026-12-18T14:50:14+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645d2904c": {
-   "title": "heise+ | Nvidia RTX Spark im Gaming-Test: Ob 6144 CUDA-Cores RTX-5070-Performance bringen",
-   "url": "https://www.heise.de/tests/Nvidia-RTX-Spark-im-Gaming-Test-Ob-6144-CUDA-Cores-RTX-5070-Performance-bringen-11544995.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "content_html": "<p><a href=\"https://www.heise.de/tests/Nvidia-RTX-Spark-im-Gaming-Test-Ob-6144-CUDA-Cores-RTX-5070-Performance-bringen-11544995.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/1/6/5/8/mue.ErstesNot-2037124295-MS-wod_goebserl_frei-c7144bd20294db20_Kopie-1ed82e9a29aff037.png\" alt=\"\"></a></p><p>Nvidias RTX Spark bringt eine wahre Flut an CUDA-Cores mit. Doch reichen die, um nicht nur bei der Rechenleistung mit Gaming-Karten gleichzuziehen?</p>",
-   "date_published": "2026-12-18T14:05:34+00:00",
-   "authors": [
-    {
-     "name": "Carsten Spille"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645d2904c",
    "_first_seen": "2026-12-18T14:50:14+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e7645efd35e": {
@@ -8484,6 +8241,130 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71ba83e8d7",
    "_first_seen": "2026-12-23T13:32:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba9e1ca7": {
+   "title": "Sporttechnik: Garmin plant offenbar neue Sensoren für Kraftsportler",
+   "url": "https://www.golem.de/news/sporttechnik-garmin-plant-offenbar-neue-sensoren-fuer-kraftsportler-2612-216697.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216697-615626-615624_rc.jpg\" width=\"416\" height=\"234\" alt=\"216697-615626-615624_rc.jpg\">Garmin soll an Sensoren für Langhanteln und Sprinttraining arbeiten. Die Messung der Sauerstoffsättigung in den Muskeln könnte hinzukommen. (<a href=\"https://www.golem.de/specials/garmin/\">Garmin</a>, <a href=\"https://www.golem.de/specials/uwb/\">UWB</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216697&amp;page=1&amp;ts=1798035781\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-23T14:24:50+00:00",
+   "authors": [
+    {
+     "name": "Peter Steinlechner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba9e1ca7",
+   "_first_seen": "2026-12-23T14:27:53+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba9f942d": {
+   "title": "KI-Update Deep-Dive: Macht KI uns besser oder dümmer?– Beides!",
+   "url": "https://www.heise.de/news/KI-Update-Deep-Dive-Macht-KI-uns-besser-oder-duemmer-Beides-11555850.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/KI-Update-Deep-Dive-Macht-KI-uns-besser-oder-duemmer-Beides-11555850.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/1/6/1/KIupdate_Titel_122023-40c6bd56627dea8a.jpeg\" alt=\"KI-Update-Logo\"></a></p><p>KI hilft unseren Redaktionen, noch gründlicher zu arbeiten. Gleichzeitig kritisiert heise-Chefredakteur Volker Zota, dass KI-Anbieter die Inhalte abgreifen.</p>",
+   "date_published": "2026-12-23T14:13:04+00:00",
+   "authors": [
+    {
+     "name": "Isabel Grünewald"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba9f942d",
+   "_first_seen": "2026-12-23T14:27:53+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba9f9421": {
+   "title": "heise+ | Familienfotos: Tipps für stimmungsvolle Winter- und Weihnachtsbilder",
+   "url": "https://www.heise.de/ratgeber/Familienfotos-Tipps-fuer-stimmungsvolle-Winter-und-Weihnachtsbilder-11567870.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/ratgeber/Familienfotos-Tipps-fuer-stimmungsvolle-Winter-und-Weihnachtsbilder-11567870.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/2/2/3/Am-Weihnachtsbaum-kl-2dbd167cb60cf6b3.jpeg\" alt=\"\"></a></p><p>Ob mit Kamera oder Smartphone: Mit einfachen Kniffen und der richtigen Deko lassen sich stimmungsvolle Winter- und Weihnachtsfotos mit Kindern gestalten.</p>",
+   "date_published": "2026-12-23T14:13:04+00:00",
+   "authors": [
+    {
+     "name": "Christine Bruns"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba9f9421",
+   "_first_seen": "2026-12-23T14:27:53+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba9f9417": {
+   "title": "Developer-Häppchen: Flink 2.4, TypeScript 7.1, Git 2.98 und mehr",
+   "url": "https://www.heise.de/news/Developer-Haeppchen-TypeScript-Code-besser-bearbeiten-mit-neuer-API-11570477.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Developer-Haeppchen-TypeScript-Code-besser-bearbeiten-mit-neuer-API-11570477.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/5/2/4/shutterstock_1308890458-62e2324ee1b8ebf8.jpeg\" alt=\"Verschiedene mexikanische Speisen und Zutaten auf einem Tisch\"></a></p><p>Kleine, aber interessante Meldungshäppchen vom News-Buffet zu Apache Flink, TypeScript, Eclipse Theia, Groovy und Git.</p>",
+   "date_published": "2026-12-23T14:13:04+00:00",
+   "authors": [
+    {
+     "name": "Matthias Parbel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba9f9417",
+   "_first_seen": "2026-12-23T14:27:53+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba98cc05": {
+   "title": "Identity Security 2027: Four Predictions and Recommendations",
+   "url": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
+   "content_html": "Agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and identity platform consolidation — my identity security predictions for the New Year.",
+   "date_published": "2026-12-23T14:03:56+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt062a1d97205571d8/6b2aee5fbe7fd4333875091f/fortune_cookie_easyBuy4You_Getty.jpg?width=1600&amp;quality=80&amp;disable=upscale"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Todd Thiemann"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba98cc05",
+   "_first_seen": "2026-12-23T14:27:53+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba993c62": {
+   "title": "Game marketplace itch.io discloses data breach affecting early users",
+   "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/23/itch-io.jpg\" alt=\"itch-io.jpg\"></p>Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
+   "date_published": "2026-12-23T14:00:45+00:00",
+   "authors": [
+    {
+     "name": "Sergiu Gatlan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba993c62",
+   "_first_seen": "2026-12-23T14:27:53+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba99db8d": {
+   "title": "AI Mode und AI Overviews: Googles KI-Suche drückt aufs Werbegeschäft",
+   "url": "https://www.golem.de/news/ai-mode-und-ai-overviews-googles-ki-suche-drueckt-aufs-werbegeschaeft-2612-216694.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216694-615606-615604_rc.jpg\" width=\"416\" height=\"234\" alt=\"216694-615606-615604_rc.jpg\">Immer mehr Suchanfragen enden ohne Klick. Das wird für Google zum Problem, denn weniger Klicks bedeuten oft weniger Werbegeld. (<a href=\"https://www.golem.de/specials/google/\">Google</a>, <a href=\"https://www.golem.de/specials/online-werbung/\">Onlinewerbung</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216694&amp;page=1&amp;ts=1798033921\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-23T13:55:36+00:00",
+   "authors": [
+    {
+     "name": "Michael Linden"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba99db8d",
+   "_first_seen": "2026-12-23T14:27:53+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba9a3f5f": {
+   "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
+   "url": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2023/11/AI_Risks.jpg\" alt=\"AI_Risks.jpg\"></p><p>The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions.</p> \n<p>The post <a href=\"https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/\">AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-23T13:52:14+00:00",
+   "authors": [
+    {
+     "name": "Ionut Arghire"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba9a3f5f",
+   "_first_seen": "2026-12-23T14:27:53+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba84468d": {
+   "title": "Ministerin Reiche: Gasspeicher leer? Bauen wir halt Atomkraftwerke",
+   "url": "https://www.golem.de/news/ministerin-reiche-gasspeicher-leer-bauen-wir-halt-atomkraftwerke-2612-216693.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216693-615602-615600_rc.jpg\" width=\"416\" height=\"234\" alt=\"216693-615602-615600_rc.jpg\">Gegen hohe Energiepreise helfen laut der Wirtschaftsministerin neue Atomkraftwerke und das Fracking von Gas im eigenen Land. Ein IMHO von Mario Petzold (<a href=\"https://www.golem.de/specials/atomkraft/\">Atomkraft</a>, <a href=\"https://www.golem.de/specials/politik-recht/\">Politik</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216693&amp;page=1&amp;ts=1798032602\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-23T13:35:18+00:00",
+   "authors": [
+    {
+     "name": "Mario Petzold"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba84468d",
+   "_first_seen": "2026-12-23T14:27:53+00:00"
   }
  }
 }
