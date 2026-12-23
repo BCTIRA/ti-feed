@@ -1,103 +1,12 @@
 {
- "updated": "2026-12-23T11:45:35+00:00",
+ "updated": "2026-12-23T12:26:38+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-22T16:43:55+00:00",
-  "newest": "2026-12-23T11:06:42+00:00",
-  "new_items": 5
+  "oldest": "2026-12-22T17:34:36+00:00",
+  "newest": "2026-12-23T12:13:55+00:00",
+  "new_items": 11
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7645c1f4d8": {
-   "title": "Anthropics neuer Forschungsansatz: KI liefert Ideen, Wissenschaftler prüfen sie",
-   "url": "https://www.heise.de/news/Anthropics-neuer-Forschungsansatz-KI-liefert-Ideen-Wissenschaftler-pruefen-sie-11566009.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Anthropics-neuer-Forschungsansatz-KI-liefert-Ideen-Wissenschaftler-pruefen-sie-11566009.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/2/8/6/shutterstock_1922200124-6c215659a0c27895.jpeg\" alt=\"Eine Forscher sitzt in einen Labor und schaut in ein Mikroskop.\"></a></p><p>Anthropic veröffentlicht einen großen Katalog KI-generierter Hypothesen aus der Biologie und fördert deren Überprüfung mit bis zu 100 Millionen US-Dollar.</p>",
-   "date_published": "2026-12-18T12:10:03+00:00",
-   "authors": [
-    {
-     "name": "Tomislav  Bezmalinović"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645c1f4d8",
-   "_first_seen": "2026-12-18T12:13:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645c26986": {
-   "title": "AI Used to Recover Shredded Documents",
-   "url": "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
-   "content_html": "<p>This technology isn’t new, but now it’s <a href=\"https://archive.codenewsletter.ai/2132926162313920640\">commonly available</a>:</p> \n<blockquote><p>6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds. i shredded four documents with a cross cut (secure) shredder. they were recovered perfectly in just 20 minutes. it had no prior context on the documents, or even how many!</p></blockquote> \n<p>The way I know this is done is that all the documents are put in a large clear-sided box and blown around, while a strobe-light camera takes photos. That eliminates the step of separating the pieces. I’m sure the model can deal with a few thousand photos as input as well.</p>",
-   "date_published": "2026-12-18T12:06:45+00:00",
-   "authors": [
-    {
-     "name": "Bruce Schneier"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645c26986",
-   "_first_seen": "2026-12-18T12:13:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645c345c3": {
-   "title": "Gasspeicher: Bundesnetzagentur rät zu sparsamer Gasnutzung",
-   "url": "https://www.golem.de/news/gasspeicher-bundesnetzagentur-raet-zu-sparsamer-gasnutzung-2612-216549.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216549-614880-614878_rc.jpg\" width=\"416\" height=\"234\" alt=\"216549-614880-614878_rc.jpg\">So leer wie jetzt waren die deutschen Gasspeicher im Dezember noch nie seit der Datenerfassung. Grund zur Sorge gibt es nicht, außer im Süden. (<a href=\"https://www.golem.de/specials/infrastruktur/\">Infrastruktur</a>, <a href=\"https://www.golem.de/specials/bundesnetzagentur/\">Bundesnetzagentur</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216549&amp;page=1&amp;ts=1797595082\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-18T12:00:28+00:00",
-   "authors": [
-    {
-     "name": "Mario Petzold"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645c345c3",
-   "_first_seen": "2026-12-18T12:13:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645cc816e": {
-   "title": "SpaceX will 1000 Starlink-Satelliten verglühen lassen: Warum das nötig ist",
-   "url": "https://www.heise.de/news/SpaceX-will-1000-Starlink-Satelliten-vergluehen-lassen-Warum-das-noetig-ist-11565946.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/SpaceX-will-1000-Starlink-Satelliten-vergluehen-lassen-Warum-das-noetig-ist-11565946.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/2/5/4/shutterstock_2786248627-16ead154176bacad.jpeg\" alt=\"SpaceX-Logo auf einem Smartphone\"></a></p><p>SpaceX holt rund 1000 Starlink-Satelliten kontrolliert aus dem Orbit. Sie sollen in der Erdatmosphäre verglühen – weil sie nicht mehr stets Bodenkontakt haben.</p>",
-   "date_published": "2026-12-18T11:51:05+00:00",
-   "authors": [
-    {
-     "name": "Marvin Fuhrmann"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645cc816e",
-   "_first_seen": "2026-12-18T12:13:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645cc86b8": {
-   "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
-   "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2025/07/CISA-KEV.jpg\" alt=\"CISA-KEV.jpg\"></p><p>An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access.</p> \n<p>The post <a href=\"https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/\">Critical Ping Identity Vulnerability Exploited in Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-18T11:50:56+00:00",
-   "authors": [
-    {
-     "name": "Ionut Arghire"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645cc86b8",
-   "_first_seen": "2026-12-18T12:13:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645ccb859": {
-   "title": "Anzeige: Tefal Dual Easy Fry Heißluftfritteuse mit zwei Kammern unter 100 Euro bei Amazon",
-   "url": "https://www.golem.de/news/anzeige-tefal-dual-easy-fry-heissluftfritteuse-mit-zwei-kammern-unter-100-euro-bei-amazon-2612-216551.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216551-614884-614882_rc.jpg\" width=\"416\" height=\"234\" alt=\"216551-614884-614882_rc.jpg\">Die Tefal Dual Easy Fry gart in zwei getrennten Schubladen Hauptgericht und Beilage gleichzeitig und ist bei Amazon gerade stark reduziert. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216551&amp;page=1&amp;ts=1797594420\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-18T11:49:28+00:00",
-   "authors": [
-    {
-     "name": "Boris Connemann"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645ccb859",
-   "_first_seen": "2026-12-18T12:13:30+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645ccb84f": {
-   "title": "Passwortmanager: 1Password durch Fake-Bewerbungsprozess gehackt",
-   "url": "https://www.golem.de/news/passwortmanager-1password-durch-fake-bewerbungsprozess-gehackt-2612-216548.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216548-614875-614873_rc.jpg\" width=\"416\" height=\"234\" alt=\"216548-614875-614873_rc.jpg\">Ein Angreifer ist kürzlich an Nutzerdaten des Passwortmanagers 1Password gelangt. Der Zugriff erfolgte über einen Privat-PC eines Mitarbeiters. (<a href=\"https://www.golem.de/specials/passwortmanager/\">Passwortmanager</a>, <a href=\"https://www.golem.de/specials/cyberwar/\">Cyberwar</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216548&amp;page=1&amp;ts=1797594122\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-18T11:49:28+00:00",
-   "authors": [
-    {
-     "name": "Marc Stöckel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645ccb84f",
-   "_first_seen": "2026-12-18T12:13:30+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7645da0a7e": {
    "title": "Golem-Community: Auch Führungskräfte brauchen jemanden zum Austausch",
    "url": "https://www.golem.de/news/golem-community-auch-fuehrungskraefte-brauchen-jemanden-zum-austausch-2612-216006.html",
@@ -329,32 +238,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7645c71118",
-   "_first_seen": "2026-12-18T13:12:57+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645c0a873": {
-   "title": "Vorratsdatenspeicherung: Bundestag beschließt Speicherpflicht für IP-Adressen",
-   "url": "https://www.heise.de/news/Vorratsdatenspeicherung-Bundestag-beschliesst-Speicherpflicht-fuer-IP-Adressen-11566043.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Vorratsdatenspeicherung-Bundestag-beschliesst-Speicherpflicht-fuer-IP-Adressen-11566043.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/3/0/3/shutterstock_606694724-19fec81775058aaa.jpeg\" alt=\"Glasfaserkabel stecken in einem Patchpanel\"></a></p><p>Seit zwei Jahrzehnten streiten Abgeordnete über die sogenannte Vorratsdatenspeicherung. Sie soll bald wieder gelten, allerdings in deutlich abgespeckter Form.</p>",
-   "date_published": "2026-12-18T12:19:33+00:00",
-   "authors": [
-    {
-     "name": "dpa"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645c0a873",
-   "_first_seen": "2026-12-18T13:12:57+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645c0a86b": {
-   "title": "Linux-Lücke „Dirty Wrap“ ermöglicht Rechteausweitung",
-   "url": "https://www.heise.de/news/Dirty-Wrap-Linux-Luecke-verschafft-Root-Rechte-11565544.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Dirty-Wrap-Linux-Luecke-verschafft-Root-Rechte-11565544.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/0/5/8/2026-05-15-Tux-by_Larry_Ewing-GIMP-Linux_Problem-Aufmacher-cd3b314077a30a54.png\" alt=\"Linux-Maskottchen Tux vor grünem Code\"></a></p><p>Lokale Nutzer können sich unter Linux aufgrund einer Schwachstelle Root-Rechte verschaffen. Der Entdecker nennt sie „Dirty Wrap“.</p>",
-   "date_published": "2026-12-18T12:19:33+00:00",
-   "authors": [
-    {
-     "name": "Dirk Knop"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645c0a86b",
    "_first_seen": "2026-12-18T13:12:57+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e7645d3086d": {
@@ -8409,6 +8292,163 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71ba776cf1",
    "_first_seen": "2026-12-23T11:45:35+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba8eaf10": {
+   "title": "Why Helpdesk Verification Has to Work Both Ways",
+   "url": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+   "content_html": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could they open Quick Assist and enter the code IT is about to send? \n \nAdd the time pressure most social engineering relies on, and it's the kind of request that can catch even a careful",
+   "date_published": "2026-12-23T12:13:55+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEilWZ4CEAbwqWIDP9-nDiH-Bf7uYMVEDbdOIpWHH1GfcC6VasTpMEPuhhynQDUnYhr143eBoAVOx1fLm1ihUieqkQn8uycULOcIyDWNIcTSubJmuF05iiDadtn-uK7Ys7-syOD-eNxMUqPEAx6d9iPK1skxl70X6Ly5cei09Af_Fh2wXWzJP-RZakpPZcs/s1600/spe.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba8eaf10",
+   "_first_seen": "2026-12-23T12:26:38+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba8eaef3": {
+   "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+   "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+   "content_html": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. \n \nThis includes the website of Khaleej Times (\"khaleejtimes[.]com\"), one of the Gulf's largest English-language newspapers and digital news outlets. \n \n\"Add the ten media brands reached by November's Optimizely supply-chain attack,",
+   "date_published": "2026-12-23T12:13:55+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtjMgB804LMD9LuSIROkCFxhZGRnpEpfcoT_hcxV4OxoHV3TS3-VT3tzOBpNFTLuXN3Ae9eSnoBsf9FZinijGidlQIr7SvsdO8gGtXW2dZy-Id5pLRfzvODnt-jiRjFMuusfPQUR4fG_ey_H2jdGA2U3ueYpZWqbEhy6J79QMXSsFzTpsvRpJ4c5HcsCpr/s1600/news-iphone.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba8eaef3",
+   "_first_seen": "2026-12-23T12:26:38+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba8f4550": {
+   "title": "Anthropic’s Offer to Fund Biology Research",
+   "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
+   "content_html": "<p><em>This essay was written with Barath Raghavan, and originally appeared in <a href=\"https://www.theguardian.com/commentisfree/2026/dec/22/anthropic-biology-research-ai\">The Guardian</a>.</em></p> \n<p>AI is coming for biology.</p> \n<p>Last week, Anthropic <a href=\"https://www.anthropic.com/conjectures\">announced</a> new possible breakthroughs in biology research, ones that might have been under our noses all along. By trawling through decades of research papers, genomic databases and other public sources, their AI models found hints of surprising new biological concepts, mechanisms and technologies to go with them.</p> \n<p>These are hypotheses: things that Claude is suggesting <em>might</em> be true. Unlike mathematics, where AIs can determine truth without consulting the real world, biology requires experimentation—and that requires human scientists. To bridge this gap, <a href=\"https://www.theguardian.com/technology/anthropic\">Anthropic</a> is offering up to $100m in grants, both cash and Claude credits, to academic researchers to check the hundreds of conjectures Claude generated.</p> \n<p>This might sound like a great deal for professors and their graduate students whose research has been brought to a virtual standstill by current federal grant chaos. It’s not.</p> \n<p>Anthropic’s offer turns what it means to be a scientist on its head, and undermines what scientific research is and how we benefit from it.</p> \n<p>The fundamental shift here is an inversion of roles. Instead of scientists trying to understand the world, and using technological tools—such as AI—to assist them, this approach makes the AI the principal investigator.</p> \n<p>At best, human researchers become tools operated by the AI model: outsourced lab hands hired to do the dirty work and check the computer’s guesses. More likely, the researchers are training their own replacement: an even-more-powerful centralized, privately held AI model.</p> \n<p>This is the poison pill hidden in these grants. Anthropic purports to be generous in its licensing of the results from its grant funding; universities keep any intellectual property resulting from this funding. But that’s not what matters here. Within six months, Anthropic <a href=\"https://www.anthropic.com/conjectures\">expects grant recipients</a> to publish not only successes, but also negative results to qualify for follow-on funding. While it’s useful for scientists to learn about each other’s failures, Anthropic is probably demanding it because they need both positive and negative signals to make Claude ever more powerful and profitable.</p> \n<p>This grant structure financially benefits Anthropic far more than the researchers. Because now that they have <a href=\"https://www.404media.co/times-person-of-the-year-dario-amodei-is-a-piracy-kingpin/\">gobbled every book</a> they can get their hands on and scraped every corner of the internet, the AI companies are after the one thing that they don’t have: tactile knowledge of the real world.</p> \n<p>At the same time, Anthropic keeps private the models, the tens of thousands of discarded leads, and the details of the filtering process behind the 270 conjectures. Only the downstream half of the scientific method is visible to the public.</p> \n<p>We keep hearing that AI labs need to hit the brakes: slow the rate of advancement of AI models, or even stop all AI work. That this is the stance of some at frontier AI labs, <a href=\"https://darioamodei.com/post/we-must-pace-the-frontier-part-2\">including Anthropic’s CEO</a>, gives away the game. It presents AI as an all-or-nothing bargain: either agree to our terms and give us the information and power to further disempower you, or stop us and nobody benefits.</p> \n<p>We think there’s a third option: to realize the benefits of AI-driven advances without centralizing ownership, control or power.</p> \n<p>As the people with actual wet labs and deep expertise in biological research, university and research lab leaders should use their leverage to negotiate a better bargain.</p> \n<p>Since public knowledge and data were used to produce the conjectures, any follow-on experiments must further public knowledge, with no private gatekeepers. This includes both biological results and any AI advances that stem from the work. Equivalent funding should go towards developing open AI models.</p> \n<p>There should be no requirement that researchers integrate Claude models into their workflows, and ways for them to avoid lock-in if they do.</p> \n<p>For centuries, science has advanced through exploration, data collection, experimentation, and debate—all in the public arena. A research idea not only has to withstand the scrutiny of one’s own collaborators and institution, but peer reviewers and the scientific community at large.</p> \n<p>Fellow scientists challenge ideas, propose alternatives and scrutinize experiments and data. Sometimes this results in long-running and fierce contests over fundamental concepts. In the end, knowledge, tools, techniques and data accumulate to the public. We all benefit directly from this; it’s the source of all the breakthroughs we have seen over the last century.</p> \n<p>It’s also the source of all the breakthroughs in AI, including these conjectures from Anthropic. Claude didn’t generate these conjectures out of thin air; they were built upon biological data and knowledge produced by humans: billions of dollars of public research funds, and decades of hard work of professors and students working for far less than what Anthropic pays its staff.</p> \n<p>Tools have been fundamental to the advancement of science. Galileo could only make the discoveries he did by building new tools for those discoveries. Key developments in the understanding of the genetic roots of cancer <a href=\"https://www.degruyterbrill.com/document/doi/10.4159/harvard.9780674332874/html\">depended</a> on new lab tools and technologies that scientists could freely share and build upon.</p> \n<p>AI is the latest such tool, one with enormous power and potential. But a tool can cut you if you hold it wrong—or if someone else grabs the handle.</p>",
+   "date_published": "2026-12-23T12:09:16+00:00",
+   "authors": [
+    {
+     "name": "Bruce Schneier"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba8f4550",
+   "_first_seen": "2026-12-23T12:26:38+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba8fd587": {
+   "title": "Software Testing: Driver, Navigator, Observer – 45 Minuten exploratives Testen",
+   "url": "https://www.heise.de/blog/Software-Testing-Driver-Navigator-Observer-45-Minuten-exploratives-Testen-11570371.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/blog/Software-Testing-Driver-Navigator-Observer-45-Minuten-exploratives-Testen-11570371.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/4/7/0/explorative-testsessions-entwickler-2560x1440-2e86421d63d203d2.jpeg\" alt=\"Eine Person vor dunklem Hintergrund neben dem Text Bestellt, aber nicht gebraucht\"></a></p><p>Wie Entwicklerteams explorative Test-Sessions selbst organisieren und strukturieren, erklärt Felix Tensing im Podcast mit Richard Seidl.</p>",
+   "date_published": "2026-12-23T12:04:52+00:00",
+   "authors": [
+    {
+     "name": "Richard Seidl"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba8fd587",
+   "_first_seen": "2026-12-23T12:26:38+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba8fd581": {
+   "title": "Forschungsteam entwickelt Salzbatterie ohne Nickel",
+   "url": "https://www.heise.de/news/Forschungsteam-entwickelt-Salzbatterie-ohne-Nickel-11570735.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Forschungsteam-entwickelt-Salzbatterie-ohne-Nickel-11570735.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/6/5/4/hp-a1775bcefbc24edb.jpeg\" alt=\"Demonstrator mit Natrium-Metallchlorid-Zellen auf Eisen-Zink-Basis\"></a></p><p>Ein deutsch-schweizerisches Team will die bewährten Salzbatterien verbessern, indem es einen kritischen Rohstoff ersetzt. \n</p>",
+   "date_published": "2026-12-23T12:04:52+00:00",
+   "authors": [
+    {
+     "name": "Werner Pluta"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba8fd581",
+   "_first_seen": "2026-12-23T12:26:38+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba889102": {
+   "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
+   "url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/12/Sompo.jpeg\" alt=\"Sompo.jpeg\"></p><p>Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications.</p> \n<p>The post <a href=\"https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/\">Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-23T11:59:24+00:00",
+   "authors": [
+    {
+     "name": "Ionut Arghire"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba889102",
+   "_first_seen": "2026-12-23T12:26:38+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba8914c3": {
+   "title": "iOS 26: Offenbar Ende der Sicherheitsupdates – Umzug auf iOS 27 nötig",
+   "url": "https://www.heise.de/news/iOS-26-Offenbar-Ende-der-Sicherheitsupdates-Umzug-auf-iOS-27-noetig-11570625.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/iOS-26-Offenbar-Ende-der-Sicherheitsupdates-Umzug-auf-iOS-27-noetig-11570625.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/5/9/9/shutterstock_1739408351-a4773045c78a8150.jpeg\" alt=\"Update bei einem iPhone\"></a></p><p>Apple pflegt den Vorgänger seines aktuellen iPhone-Betriebssystems offenbar nicht weiter. Nur iPadOS 26 erhält noch Sicherheitsaktualisierungen.</p>",
+   "date_published": "2026-12-23T11:55:07+00:00",
+   "authors": [
+    {
+     "name": "Ben Schwan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba8914c3",
+   "_first_seen": "2026-12-23T12:26:38+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba8914c2": {
+   "title": "Fahrerlose Taxis: Verne und Uber planen Tests in Berlin",
+   "url": "https://www.heise.de/news/Fahrerlose-Taxis-Verne-und-Uber-planen-Tests-in-Berlin-11570689.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Fahrerlose-Taxis-Verne-und-Uber-planen-Tests-in-Berlin-11570689.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/6/3/1/Baidu_company_provide_fully_driverless_autonomous_ride_hailing_services_multiple_cities-3083e36d48652019.jpeg\" alt=\"Fahrerloses Taxi von Baidu in China\"></a></p><p>Das Start-up Verne bereitet zusammen mit Pony.ai und Uber Tests fahrerloser Taxis in Berlin vor. Bis Ende 2027 soll ein kommerzieller Dienst folgen.</p>",
+   "date_published": "2026-12-23T11:55:07+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba8914c2",
+   "_first_seen": "2026-12-23T12:26:38+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba8914c1": {
+   "title": "Bundeskartellamt gibt Teslas Erwerb von EMAG-Vermögenswerten frei",
+   "url": "https://www.heise.de/news/Kartellamt-Tesla-darf-Teile-des-Maschinenbauers-EMAG-uebernehmen-11570591.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Kartellamt-Tesla-darf-Teile-des-Maschinenbauers-EMAG-uebernehmen-11570591.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/5/8/1/Tesla_Optimus-cc9286582f369f31.jpeg\" alt=\"Tesla Optimus\"></a></p><p>Das Bundeskartellamt hat Teslas Erwerb von Vermögenswerten des Werkzeugmaschinenbauers EMAG freigegeben. Dessen Anlagen fertigen auch Roboterteile.</p>",
+   "date_published": "2026-12-23T11:55:07+00:00",
+   "authors": [
+    {
+     "name": "Florian Pillau"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba8914c1",
+   "_first_seen": "2026-12-23T12:26:38+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba8914bf": {
+   "title": "Apples erstes iPad mini mit OLED: Interessantes aus dem Teardown",
+   "url": "https://www.heise.de/news/iPad-mini-8-im-Teardown-Leichter-zu-reparieren-11568738.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/iPad-mini-8-im-Teardown-Leichter-zu-reparieren-11568738.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/6/6/8/aufmacher-1797875185564-f35ae9474701bf8f.png\" alt=\"Versiegelung beim iPad mini 8: Noch recht klebrig\"></a></p><p>iFixIt hat sich das Innenleben von Apples erstem OLED-Kompakttablet angesehen. Dabei gab es einige Überraschungen.</p>",
+   "date_published": "2026-12-23T11:55:07+00:00",
+   "authors": [
+    {
+     "name": "Ben Schwan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba8914bf",
+   "_first_seen": "2026-12-23T12:26:38+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba8a160b": {
+   "title": "Violet Phone: Smartphone kommt mit nur 6 Apps, Vibe-Coding soll den Rest erledigen",
+   "url": "https://www.golem.de/news/violet-phone-smartphone-kommt-mit-nur-6-apps-vibe-coding-soll-den-rest-erledigen-2612-216695.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216695-615610-615608_rc.jpg\" width=\"416\" height=\"234\" alt=\"216695-615610-615608_rc.jpg\">Das Violet Phone hat weder Android noch Linux als Betriebssystem. Nutzerinnen sollen dem KI-System per Vibe-Coding Apps hinzufügen. (<a href=\"https://www.golem.de/specials/smartphone/\">Smartphone</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216695&amp;page=1&amp;ts=1798025942\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-23T11:46:57+00:00",
+   "authors": [
+    {
+     "name": "Tobias Költzsch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba8a160b",
+   "_first_seen": "2026-12-23T12:26:38+00:00"
   }
  }
 }
