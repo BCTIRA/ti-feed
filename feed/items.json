@@ -1,45 +1,12 @@
 {
- "updated": "2026-12-23T01:36:50+00:00",
+ "updated": "2026-12-23T04:42:33+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-22T12:37:43+00:00",
-  "newest": "2026-12-23T00:35:02+00:00",
+  "oldest": "2026-12-22T12:39:43+00:00",
+  "newest": "2026-12-23T04:11:00+00:00",
   "new_items": 1
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e76459ffa71": {
-   "title": "Risky Bulletin: Your fancy keyboard may get you pwned",
-   "url": "https://risky.biz/RBNEWS648/",
-   "content_html": "<p>Your fancy keyboard might get you hacked, a Dutch STI testing service goes offline after a hack, Google releases its Gemini Titanium cyber model, and Candiru vibe-codes a WeChat exploit.</p> \n \n                 \n                 \n                <h3>Show notes</h3> \n                \t<ul> \n                  \t \n                    \t<li><a href=\"https://risky.biz/risky-bulletin-your-fancy-keyboard-may-get-you-pwned/\">Risky Bulletin: Your fancy keyboard may get you pwned</a></li> \n\t\t\t\t\t\t\t\t\t\t \n                 \t</ul>",
-   "date_published": "2026-12-18T04:23:56+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "audio/mpeg",
-     "url": "https://dts.podtrac.com/redirect.mp3/media3.risky.biz/RBNEWS648.mp3"
-    }
-   ],
-   "authors": [
-    {
-     "name": "Risky Business Media"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76459ffa71",
-   "_first_seen": "2026-12-18T04:38:18+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645993397": {
-   "title": "Auch Nvidia-Vorstand und US-Wächter für Tech-Exporte sollen im US-Senat aussagen",
-   "url": "https://www.heise.de/news/Auch-Nvidia-Vorstand-und-US-Waechter-fuer-Tech-Exporte-sollen-im-US-Senat-aussagen-11565376.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Auch-Nvidia-Vorstand-und-US-Waechter-fuer-Tech-Exporte-sollen-im-US-Senat-aussagen-11565376.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/9/7/4/shutterstock_2815368747-7fcb878bba4f4691.jpeg\" alt=\"Nvidia-Logo auf einem Schild vor einem Bürogebäude, im Hintergrund eine US-amerikanische Flagge.\"></a></p><p>Nach den Nvidia-Affären laden US-Senatoren auch den Konzernvorstand und den für Exportkontrollen zuständigen Staatssekretär zu öffentlichen Befragungen ein.</p>",
-   "date_published": "2026-12-18T04:09:18+00:00",
-   "authors": [
-    {
-     "name": "Frank Schräer"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645993397",
-   "_first_seen": "2026-12-18T04:38:18+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e76459c0886": {
    "title": "Heimkino-Jahresrückblick: Diese Filme klangen 2026 am besten",
    "url": "https://www.heise.de/meinung/Heimkino-Jahresrueckblick-Diese-Filme-klangen-2026-am-besten-11563487.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -8774,6 +8741,19 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71ba4b8ee2",
    "_first_seen": "2026-12-23T01:36:50+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba5a6074": {
+   "title": "SpaceX gelingt erstmals das Auffangen beider Raketenstufen des Starship",
+   "url": "https://www.heise.de/news/SpaceX-gelingt-erstmals-das-Auffangen-beider-Raketenstufen-des-Starship-11570151.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/SpaceX-gelingt-erstmals-das-Auffangen-beider-Raketenstufen-des-Starship-11570151.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/3/8/2/spacex_starship_mechazilla-bcf29f7b453f2e22.jpeg\" alt=\"Starship beim Anflug auf den Startturm\"></a></p><p>Beide Stufen der Starship-Riesenrakete sind unfallfrei zur Erde zurückgekehrt. Ein historischer Erfolg für SpaceX, denn bislang ging immer ein Teil verloren.</p>",
+   "date_published": "2026-12-23T04:11:00+00:00",
+   "authors": [
+    {
+     "name": "Frank Schräer"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba5a6074",
+   "_first_seen": "2026-12-23T04:42:33+00:00"
   }
  }
 }
