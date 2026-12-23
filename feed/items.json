@@ -1,245 +1,12 @@
 {
- "updated": "2026-12-23T12:26:38+00:00",
+ "updated": "2026-12-23T13:32:10+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-22T17:34:36+00:00",
-  "newest": "2026-12-23T12:13:55+00:00",
-  "new_items": 11
+  "oldest": "2026-12-22T21:25:26+00:00",
+  "newest": "2026-12-23T13:21:31+00:00",
+  "new_items": 25
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7645da0a7e": {
-   "title": "Golem-Community: Auch Führungskräfte brauchen jemanden zum Austausch",
-   "url": "https://www.golem.de/news/golem-community-auch-fuehrungskraefte-brauchen-jemanden-zum-austausch-2612-216006.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216006-612272-612270_rc.jpg\" width=\"416\" height=\"234\" alt=\"216006-612272-612270_rc.jpg\">Was beschäftigt andere IT-Führungskräfte? Lerne sie in der Golem Community kennen. (<a href=\"https://www.golem.de/specials/golem.de/\">In eigener Sache</a>, <a href=\"https://www.golem.de/specials/wirtschaft/\">Wirtschaft</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216006&amp;page=1&amp;ts=1797598802\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-18T13:09:15+00:00",
-   "authors": [
-    {
-     "name": "Andrea Pawlowski"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645da0a7e",
-   "_first_seen": "2026-12-18T13:12:57+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645db0aff": {
-   "title": "Microsoft Security Scan Triggered Major Azure Outage",
-   "url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2024/08/Microsoft-Azure.jpeg\" alt=\"Microsoft-Azure.jpeg\"></p><p>An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions.</p> \n<p>The post <a href=\"https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/\">Microsoft Security Scan Triggered Major Azure Outage</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-18T13:01:49+00:00",
-   "authors": [
-    {
-     "name": "Eduard Kovacs"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645db0aff",
-   "_first_seen": "2026-12-18T13:12:57+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645db33b7": {
-   "title": "'Techflation' will swallow much of next year's IT budget increases",
-   "url": "https://www.theregister.com/on-prem/2026/12/18/techflation-will-swallow-much-of-next-years-it-budget-increases/5317619",
-   "content_html": "Companies are planning bigger technology budgets for 2027, but higher prices will absorb a substantial share of the increase before they buy any additional capability, according to IDC. The analyst's Future Enterprise Resiliency and Spending Outlook survey found that 59 percent of enterprises plan significantly higher budgets. Among those organizations, about 40 percent of the extra spending is attributable to higher hardware, software, and cloud prices. Across all enterprises surveyed, the average planned increase over expected 2026 spending was 20 percent. IDC calls this pressure \"techflation.\" Reg readers will be all too aware that prices for various IT essentials have been on a steep escalator over the past year or so as the AI infrastructure boom fuels demand for high-performance compute and squeezes component supplies. Average server selling prices rose 51 percent in the third quarter of 2026, compared with a year ago, for example. IDC reported in early December that average selling prices for Windows laptops sold through North American distributors were up 60 percent year on year over the preceding four weeks. Even plain old rotating hard disk drives are in such demand for AI applications that smaller cloud operators like Backblaze report they cannot get hold of particular models as hyperscaler demand constrains availability. Cloud operators face the same pressures. TrendForce predicted in August that major providers' capital expenditure would rise 98 percent in 2026, driven by infrastructure expansion and higher memory prices. It projected that DRAM and NAND would account for 47 percent of total capex in 2026 and 68 percent in 2027, potentially adding pressure to cloud service pricing. Memory chipmaker Micron just this week said it expects memory prices to keep rising in 2027, and that the supply of DRAM and NAND will be even tighter than it was in 2026. With this in mind, IDC advises that enterprises should plan for techflation, the sustained rise in technology costs, separately from their investment in new capabilities. \"Budget growth is not the same as buying power,\" said Rick Villars, IDC's group vice president for technology and AI investment outlook. \"Tech leaders should separate the share of 2027 growth that goes to higher prices from the share that funds new capability and hold AI proposals to measurable milestones and multiyear commitments that give them greater cost certainty.\" For suppliers, the lesson is that they can expect their customers to have larger budgets, but this will likely come with closer scrutiny of what those dollars deliver, IDC says. ®",
-   "date_published": "2026-12-18T13:00:44+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5242833&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645db33b7",
-   "_first_seen": "2026-12-18T13:12:57+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645db33ab": {
-   "title": "Three UK councils suffer disruption amid suspected NemesIIS fallout",
-   "url": "https://www.theregister.com/security/2026/12/18/three-uk-councils-suffer-disruption-amid-suspected-nemesiis-fallout/5317639",
-   "content_html": "Three neighboring Cambridgeshire councils have spent more than a week with disrupted online services after taking systems offline in response to what they describe as a Microsoft cybersecurity incident. Huntingdonshire, South Cambridgeshire, and Cambridge City councils began reporting problems on December 10, and while al three say no personal data was breached, benefits, council tax, planning and housing services were affected. Only South Cambridgeshire District Council has restored all systems, per a Thursday update, although it warned there may still be delays in council representatives responding to queries, owing to a week-long backlog caused by the downtime. Cambridge City Council is still working to restore services including housing repairs, tenancies, leaseholds, and land charges. Huntingdonshire District Council said work is ongoing to restore services related to benefits, business rates systems, and council tax. The disruption has also affected council meetings, which have been pushed back several days. Payment facilities remained operational throughout the week of downtime, both for payments made to the council and those made to residents, although many other council processes were offline. Bin collections were also unaffected in all three council areas. The councils have not publicly identified the vulnerability involved. Notices on their procurement portals reference security updates addressing NemesIIS (CVE-2026-142748) and two other IIS flaws, CVE-2026-105519 and CVE-2026-145705, but those notices do not establish whether the vulnerabilities were exploited against council systems. Offering greater certainty, the e-tendering and procurement portals for all three councils are currently displaying large banners indicating that recent security updates address NemesIIS, as well as two other IIS vulnerabilities, CVE-2026-105519 and CVE-2026-145705. Despite only being disclosed as recently as December 8, NemesIIS already looks set to be one of the more memorable vulnerabilities of the year. NemesIIS was being exploited at scale within hours of disclosure. Attackers subsequently used it to deploy ransomware, while a self-propagating worm automated attacks on vulnerable servers. Bigger and better-resourced organizations have been affected by these exploits, including cybersecurity company Trend Micro and the US Department of Justice. ®",
-   "date_published": "2026-12-18T13:00:44+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=246570&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645db33ab",
-   "_first_seen": "2026-12-18T13:12:57+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645db4d07": {
-   "title": "Raumfahrt: Australien ebnet Weg für neuen Weltraumbahnhof",
-   "url": "https://www.golem.de/news/raumfahrt-australien-ebnet-weg-fuer-neuen-weltraumbahnhof-2612-216555.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216555-614903-614901_rc.jpg\" width=\"416\" height=\"234\" alt=\"216555-614903-614901_rc.jpg\">An Australiens Südküste soll Mitte 2027 der Bau eines Weltraumbahnhofs beginnen. Dafür wurden eigens die Naturschutzbestimmungen gelockert. (<a href=\"https://www.golem.de/specials/raumfahrt/\">Raumfahrt</a>, <a href=\"https://www.golem.de/specials/satelliten/\">Satelliten</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216555&amp;page=1&amp;ts=1797598322\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-18T13:00:00+00:00",
-   "authors": [
-    {
-     "name": "Przemyslaw Szymanski"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645db4d07",
-   "_first_seen": "2026-12-18T13:12:57+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645db9574": {
-   "title": "Anonymisierendes Linux Tails 7.19.1 schließt Sicherheitslücken",
-   "url": "https://www.heise.de/news/Anonymisierendes-Linux-Tails-7-19-1-schliesst-Sicherheitsluecken-11566079.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Anonymisierendes-Linux-Tails-7-19-1-schliesst-Sicherheitsluecken-11566079.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/3/2/1/2026-12-18-Tails-7.19.1-Desktop-auf-Notebook-Aufmacher-a30f5fdd2cfc1001.jpeg\" alt=\"Der Tails-Desktop auf einem Laptop auf einem Tisch.\"></a></p><p>Ein ungeplantes Zwischenrelease des anonymisierenden Linux Tails schließt Sicherheitslücken und bessert Fehler aus.</p>",
-   "date_published": "2026-12-18T12:57:43+00:00",
-   "authors": [
-    {
-     "name": "Dirk Knop"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645db9574",
-   "_first_seen": "2026-12-18T13:12:57+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645db9567": {
-   "title": "Developer-Häppchen: Tracebit lenkt KI-Agenten mit Videospielen ab",
-   "url": "https://www.heise.de/news/Developer-Haeppchen-Tracebit-lenkt-KI-Agenten-mit-Videospielen-ab-11562726.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Developer-Haeppchen-Tracebit-lenkt-KI-Agenten-mit-Videospielen-ab-11562726.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/6/2/8/shutterstock_1308890458-62e2324ee1b8ebf8.jpeg\" alt=\"Verschiedene mexikanische Speisen und Zutaten auf einem Tisch\"></a></p><p>Kleine, aber interessante Meldungshäppchen vom News-Buffet zu OpenSilver, ADK, PHP, TensorFlow, Eclipse Theia, Kubernetes, Tracebit, KubeLB und log4cxx.</p>",
-   "date_published": "2026-12-18T12:57:43+00:00",
-   "authors": [
-    {
-     "name": "Matthias Parbel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645db9567",
-   "_first_seen": "2026-12-18T13:12:57+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645c489fc": {
-   "title": "Anzeige: 1 TByte große Samsung 9100 Pro mit PCIe 5.0 unter 200 Euro bei Amazon",
-   "url": "https://www.golem.de/news/anzeige-1-tbyte-grosse-samsung-9100-pro-mit-pcie-5-0-unter-200-euro-bei-amazon-2612-216546.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216546-614861-614859_rc.jpg\" width=\"416\" height=\"234\" alt=\"216546-614861-614859_rc.jpg\">Amazon verkauft die Samsung-9100-Pro-NVMe-M.2-SSD mit 1 TByte wieder zum niedrigsten Preis in Monaten. (<a href=\"https://www.golem.de/specials/solidstatedrive/\">Solid State Drive</a>, <a href=\"https://www.golem.de/specials/speichermedien/\">Speichermedien</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216546&amp;page=1&amp;ts=1797597602\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-18T12:50:19+00:00",
-   "authors": [
-    {
-     "name": "Erik Körner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645c489fc",
-   "_first_seen": "2026-12-18T13:12:57+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645c5bd41": {
-   "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-   "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-   "content_html": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. \n \nLiteLLM is an open-source AI gateway that sits between a company's applications and its AI model providers, holding the keys for those",
-   "date_published": "2026-12-18T12:41:17+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEidM1EXEroggAfv5qoMRqakyPzZAs6SxlWH9R90GIgFJ76QtEuDE_d0N96THDM7BLcrSyidjVPPPLiRNY2BQXStmzeoKrbQD1gh71tNihQRCXDhtqfRDNVAVCllcTRoZwxO33IR1TDr42PbAsgjoY6mQF8fHZAgWTMxAbgOINNW-Z-Je6o8nyV0UeWHMLw/s1600/litellm.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645c5bd41",
-   "_first_seen": "2026-12-18T13:12:57+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645c5bd1f": {
-   "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-   "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
-   "content_html": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. \n \nIt's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts. First signs of the activity were recorded in July 2026. \n \n\"The July and December infrastructure point to the",
-   "date_published": "2026-12-18T12:41:17+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinzBV77rVm5FkwzWPCOi231Khmdi__H6VAY5B0My_U4sWQwKKplS_HZf21xohji32tZbQBv04S1m111iKUjeu9yXjnviAJqVnBpCA-o_QB7SHHD59AM0fsJ4AOBOZQ2M3ihQsn6Y0LCC-NYSbIqcsZ_TBRxEKg8sxu03zwc_QtjGZicTZho-E0Ri8FCQDf/s1600/iran-cbc.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645c5bd1f",
-   "_first_seen": "2026-12-18T13:12:57+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645c5bd07": {
-   "title": "How to Prove Your AI Guardrails Stop Real Attacks",
-   "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
-   "content_html": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. \n \nThe controls around AI applications haven't progressed to the same standard yet. Most went into production configured, switched on, and reported as done, without facing a real prompt injection or jailbreak. And",
-   "date_published": "2026-12-18T12:41:17+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrXPm3sfB1ieb40ruTcw59ZDlugiSk1GXQxeNAc-QhHnkM9O5G3GqoMyL7rEHjHRJpi29NKZech5uHGSixXYwtjgXorrJ_dtYcLEW-kbj8lP7C4JhkPmNT6dW6r5-KgltyQMWtp-Q7QvuMc-VoHdIQvqZVr8355JJ93a4xEH7TTswUJKyc3_lx2Q4CBhU/s1600/picus-main.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645c5bd07",
-   "_first_seen": "2026-12-18T13:12:57+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645c5fb3c": {
-   "title": "heise+ | Günstige Mini-PCs im Test: Asus NUC 16 gegen lüfterlose Zotac ZBox CI451 nano",
-   "url": "https://www.heise.de/tests/Guenstige-Mini-PCs-im-Test-Asus-NUC-16-gegen-luefterlose-Zotac-ZBox-CI451-nano-11515439.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "content_html": "<p><a href=\"https://www.heise.de/tests/Guenstige-Mini-PCs-im-Test-Asus-NUC-16-gegen-luefterlose-Zotac-ZBox-CI451-nano-11515439.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/1/9/6/6/9/9/chh.Wildcat_L-2038295441-ONLINE-wod-00063c76c49cbec1.jpeg\" alt=\"Ein Zotac Mini-PC mit einem kleineren Gerät auf der Oberseite und einem Streichholz\"></a></p><p>Mini-PCs mit Wildcat-Lake-CPUs bieten Wi-Fi 7 und Thunderbolt 4 zum moderaten Preis. Wir prüfen zwei davon auf Leistung, Lautstärke und Linux-Tauglichkeit.</p>",
-   "date_published": "2026-12-18T12:39:28+00:00",
-   "authors": [
-    {
-     "name": "Christian Hirsch"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645c5fb3c",
-   "_first_seen": "2026-12-18T13:12:57+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645c5fb2b": {
-   "title": "Anthropics neue Forschungsinitiative: Claude vermutet, Wissenschaftler testen",
-   "url": "https://www.heise.de/news/Anthropics-neuer-Forschungsansatz-KI-liefert-Ideen-Wissenschaftler-pruefen-sie-11566009.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Anthropics-neuer-Forschungsansatz-KI-liefert-Ideen-Wissenschaftler-pruefen-sie-11566009.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/2/8/6/shutterstock_1922200124-6c215659a0c27895.jpeg\" alt=\"Eine Forscher sitzt in einen Labor und schaut in ein Mikroskop.\"></a></p><p>Anthropic veröffentlicht einen großen Katalog KI-generierter Hypothesen aus der Biologie und fördert deren Überprüfung mit bis zu 100 Millionen US-Dollar.</p>",
-   "date_published": "2026-12-18T12:39:28+00:00",
-   "authors": [
-    {
-     "name": "Tomislav  Bezmalinović"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645c5fb2b",
-   "_first_seen": "2026-12-18T13:12:57+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645c6ffff": {
-   "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
-   "url": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2024/04/Palo-Alto-Networks.jpeg\" alt=\"Palo-Alto-Networks.jpeg\"></p><p>Clutch Security’s AI agent discovery and identity protection capabilities will be integrated into Palo Alto Networks’ Prisma AIRS and Idira platforms.</p> \n<p>The post <a href=\"https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/\">Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-18T12:31:52+00:00",
-   "authors": [
-    {
-     "name": "SecurityWeek News"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645c6ffff",
-   "_first_seen": "2026-12-18T13:12:57+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645c7111c": {
-   "title": "(g+) Die Bausteine künstlicher Intelligenz: Wie KI mit Tokens arbeitet",
-   "url": "https://www.golem.de/news/die-bausteine-kuenstlicher-intelligenz-wie-ki-mit-tokens-arbeitet-2612-216040.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216040-614634-614632_rc.jpg\" width=\"416\" height=\"234\" alt=\"216040-614634-614632_rc.jpg\">Tokens sind die Bausteine, mit der die meisten KI-Systeme rechnen. Wer versteht, wie KI-Modelle Texte und Bilder zerlegen, kann deren Schwächen besser einschätzen und gezielter prompten. Von Tim Elsner (<a href=\"https://www.golem.de/specials/llm/\">LLM</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216040&amp;page=1&amp;ts=1797597002\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-18T12:31:22+00:00",
-   "authors": [
-    {
-     "name": "Tim Elsner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645c7111c",
-   "_first_seen": "2026-12-18T13:12:57+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645c71118": {
-   "title": "Anzeige: Smart-Steckdose mit Matter-Unterstützung von Sonoff für unter 9 Euro",
-   "url": "https://www.golem.de/news/anzeige-smart-steckdose-mit-matter-unterstuetzung-von-sonoff-fuer-unter-9-euro-2612-216552.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216552-614889-614887_rc.jpg\" width=\"416\" height=\"234\" alt=\"216552-614889-614887_rc.jpg\">Sonoffs smarte Steckdose misst den Stromverbrauch angeschlossener Geräte und bindet sie dank Matter in verschiedene Smart-Home-Systeme ein. Amazon verkauft sie für unter 9 Euro. (<a href=\"https://www.golem.de/specials/smarthome/\">Smart Home</a>, <a href=\"https://www.golem.de/specials/amazon/\">Amazon</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216552&amp;page=1&amp;ts=1797596462\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-18T12:31:22+00:00",
-   "authors": [
-    {
-     "name": "Erik Körner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645c71118",
-   "_first_seen": "2026-12-18T13:12:57+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7645d3086d": {
    "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
    "url": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
@@ -349,86 +116,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7645defb81",
-   "_first_seen": "2026-12-18T14:04:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645df3cb6": {
-   "title": "Qualcomm puts Alphawave jobs on the chopping block a year after $2.4B takeover",
-   "url": "https://www.theregister.com/systems/2026/12/18/qualcomm-puts-alphawave-jobs-on-the-chopping-block-a-year-after-24b-takeover/5317696",
-   "content_html": "Qualcomm is delivering some decidedly un-festive news to staff in its datacenter business, confirming job cuts exactly a year after completing its $2.4 billion acquisition of Alphawave Semi. In a filing with the London Stock Exchange (LSE) on Friday, the US chipmaker said it expects around 5 percent of former Alphawave employees who now work in its datacenter unit to lose their jobs as part of a company-wide headcount reduction. The announcement was issued by Qualcomm and its acquisition subsidiary, Aqua Acquisition Sub LLC. \"These further headcount reductions do not impact Qualcomm's and Bidco's fundamental rationale for the Acquisition,\" the filing states. The cuts mark a change of tune for Qualcomm, which previously said it did not anticipate material reductions in Alphawave's headcount beyond some potential trimming of corporate and administrative functions associated with the company's delisting from the LSE. Qualcomm hasn't said how many jobs are at risk globally, or how many affected Alphawave staff are based in the UK. We've asked the chipmaker for more details. News of Qualcomm's wider redundancy plans first surfaced in October, when Reuters obtained an internal memo from CEO Cristiano Amon outlining plans for a \"performance-focused reduction\" following the company's annual employee reviews. Qualcomm is already preparing to shed more than 500 jobs in California. According to filings with the state's Employment Development Department, the chipmaker plans to cut 442 jobs in San Diego and another 75 in Santa Clara County, with most of the layoffs due to take effect on January 12. The layoffs at Alphawave are particularly noteworthy given how much Qualcomm has staked on its expansion beyond smartphones. The chipmaker announced its bid for Alphawave in June last year, shortly after confirming it was getting back into the datacenter silicon game. Qualcomm had abandoned its previous effort to crack the server processor market in 2018. Alphawave specializes in high-speed wired connectivity technologies, including custom silicon and chiplets, which Qualcomm sees as complementary to its Oryon CPUs and Hexagon neural processing units. When Qualcomm wrapped up the acquisition last December, a quarter ahead of schedule, it put Alphawave co-founder and CEO Tony Pialis in charge of its datacenter operations. Meanwhile, Qualcomm's bread-and-butter smartphone business is having a tougher time. Soaring memory prices are denting demand for consumer electronics, while Apple is increasingly ditching Qualcomm's modems in favor of its own silicon. That makes the timing of the cuts all the more curious, given Qualcomm spent $2.4 billion just a year ago to bolster the very business in which it's now shedding some staff. ®",
-   "date_published": "2026-12-18T13:30:22+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=227772&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645df3cb6",
-   "_first_seen": "2026-12-18T14:04:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645df89bd": {
-   "title": "systemd 263: Doppelt hält besser – auch beim Entsperren",
-   "url": "https://www.heise.de/news/systemd-263-Doppelt-haelt-besser-auch-beim-Entsperren-11566031.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/systemd-263-Doppelt-haelt-besser-auch-beim-Entsperren-11566031.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/2/9/7/linux_tools-83051e93197fd2e2.png\" alt=\"Pinguin hält einen großen Schraubenschlüssel vor rotem Hintergrund\"></a></p><p>Verschlüsselte Datenträger doppelt absichern und Terminalsitzungen später fortsetzen: systemd 263 bringt neue Funktionen für Linux-Nutzer und Administratoren.</p>",
-   "date_published": "2026-12-18T13:28:01+00:00",
-   "authors": [
-    {
-     "name": "Moritz Förster"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645df89bd",
-   "_first_seen": "2026-12-18T14:04:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645df89bb": {
-   "title": "heise+ | Airfolgskopfhörer: 10 Jahre Apple AirPods",
-   "url": "https://www.heise.de/hintergrund/Airfolgskopfhoerer-10-Jahre-Apple-AirPods-11552096.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Airfolgskopfhoerer-10-Jahre-Apple-AirPods-11552096.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/2/4/7/10-jahre-airpods-trkl-cd56ae22a28e412a.jpeg\" alt=\"AirPods mit iPhone\"></a></p><p>Von belächelten Zahnbürstenköpfen zum Marktführer: Mit den AirPods wurden True-Wireless-Kopfhörer salonfähig. Ein Blick auf die zehnjährige Erfolgsgeschichte.</p>",
-   "date_published": "2026-12-18T13:28:01+00:00",
-   "authors": [
-    {
-     "name": "Sebastian Trepesch"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645df89bb",
-   "_first_seen": "2026-12-18T14:04:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645df89b9": {
-   "title": "iPhone 18, 18e und Air 2: Neue Dummy-Fotos zeigen mögliches Design",
-   "url": "https://www.heise.de/news/iPhone-18-18e-und-Air-2-Neue-Dummy-Fotos-zeigen-moegliches-Design-11566119.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/iPhone-18-18e-und-Air-2-Neue-Dummy-Fotos-zeigen-moegliches-Design-11566119.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/3/4/1/iPhones-2025_tre__3-3bc63cf4ea7c0341.jpeg\" alt=\"Nahaufnahme der Kamera auf der Rückseite eines Smartphones\"></a></p><p>Ein Leaker hat im sozialen Netzwerk X Fotos von Dummies veröffentlicht, die Aufschluss über Bauform und Kameras geben.</p>",
-   "date_published": "2026-12-18T13:28:01+00:00",
-   "authors": [
-    {
-     "name": "Malte Kirchner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645df89b9",
-   "_first_seen": "2026-12-18T14:04:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645d8ce89": {
-   "title": "KI-Exportkontrollen: Nvidia-Verwaltungsrat soll zu Chipschmuggel befragt werden",
-   "url": "https://www.golem.de/news/ki-exportkontrollen-nvidia-verwaltungsrat-soll-zu-chipschmuggel-befragt-werden-2612-216556.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216556-614908-614906_rc.jpg\" width=\"416\" height=\"234\" alt=\"216556-614908-614906_rc.jpg\">Nach Jensen Huang und dem US-Handelsminister soll sich auch der Verwaltungsrat von Nvidia zum Chipschmuggel äußern. (<a href=\"https://www.golem.de/specials/nvidia/\">Nvidia</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216556&amp;page=1&amp;ts=1797599642\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-18T13:18:26+00:00",
-   "authors": [
-    {
-     "name": "Tobias Költzsch"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645d8ce89",
-   "_first_seen": "2026-12-18T14:04:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7645d8f727": {
-   "title": "heise-Angebot: iX-Workshop IT-Grundschutz-Praktiker mit Zertifikat",
-   "url": "https://www.heise.de/news/iX-Workshop-IT-Grundschutz-Praktiker-mit-Zertifikat-11548682.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/iX-Workshop-IT-Grundschutz-Praktiker-mit-Zertifikat-11548682.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/5/1/3/IT-Grundschutz-Praktiker-Ticker-Header-16-9-3b25514de35f3d8a.jpeg\" alt=\"Online-Workshops: Systematische Sicherheit mit dem IT-Grundschutz des BSI\"></a></p><p>Erhalten Sie einen umfassenden Einblick in die Praxis der IT-Grundschutz-Methodik des BSI. Mit anschließender Prüfung und Zertifizierung.</p>",
-   "date_published": "2026-12-18T13:17:15+00:00",
-   "authors": [
-    {
-     "name": "Ilona Krause"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7645d8f727",
    "_first_seen": "2026-12-18T14:04:46+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e7645d52f7f": {
@@ -8449,6 +8136,354 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71ba8a160b",
    "_first_seen": "2026-12-23T12:26:38+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba85fc49": {
+   "title": "Cyberattack in Belgium: 143 municipalities listed after the hacking of Total Waste Solutions",
+   "url": "https://databreaches.net/2026/12/23/cyberattack-in-belgium-143-municipalities-listed-after-the-hacking-of-total-waste-solutions/",
+   "content_html": "Seen on the French Breaches website: The hacking of Total Waste Solutions (TWS), a software provider used by many Belgian local authorities, has taken on considerable scale. The list published by the Flemish authorities counts 143 municipalities. Names, addresses, dates of birth, national register numbers and identity card numbers are among the compromised information. Several...",
+   "date_published": "2026-12-23T13:21:31+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba85fc49",
+   "_first_seen": "2026-12-23T13:32:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba86c544": {
+   "title": "Trump-Konten: Musk verschenkt SpaceX-Aktien an Kinder",
+   "url": "https://www.golem.de/news/trump-konten-musk-verschenkt-spacex-aktien-an-kinder-2612-216692.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216692-615582-615580_rc.jpg\" width=\"416\" height=\"234\" alt=\"216692-615582-615580_rc.jpg\">Elon Musk und SpaceX übertragen Aktien an 9,2 Millionen Kinder in den USA. Viele Familien haben ihre neuen Anlagekonten noch nicht aktiviert. (<a href=\"https://www.golem.de/specials/spacex/\">SpaceX</a>, <a href=\"https://www.golem.de/specials/wirtschaft/\">Wirtschaft</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216692&amp;page=1&amp;ts=1798031642\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-23T13:15:38+00:00",
+   "authors": [
+    {
+     "name": "Michael Linden"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba86c544",
+   "_first_seen": "2026-12-23T13:32:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba86feb6": {
+   "title": "120 Hertz: Probleme mit M5-Macs und Apples Studio Display XDR",
+   "url": "https://www.heise.de/news/120-Hertz-Probleme-mit-M5-Macs-und-Apples-Studio-Display-XDR-11568914.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/120-Hertz-Probleme-mit-M5-Macs-und-Apples-Studio-Display-XDR-11568914.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/7/5/6/aufmacher-1797946044968-a00464a122540cd3.png\" alt=\"Studio Display XDR von Apple\"></a></p><p>Offenbar schalten M5-Rechner von Apple bei Nutzung von 120-Hertz-Displays in eine Art GPU-Throttle-Modus, berichten Nutzer. Der Fehler besteht seit Längerem.</p>",
+   "date_published": "2026-12-23T13:13:47+00:00",
+   "authors": [
+    {
+     "name": "Ben Schwan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba86feb6",
+   "_first_seen": "2026-12-23T13:32:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba86feb5": {
+   "title": "heise-Angebot: Agentic AI mit Spring: Online-Konferenz betterCode() Spring 2027 am 22. April",
+   "url": "https://www.heise.de/news/Agentic-AI-mit-Spring-Online-Konferenz-betterCode-Spring-2027-am-22-April-11568980.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Agentic-AI-mit-Spring-Online-Konferenz-betterCode-Spring-2027-am-22-April-11568980.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/7/8/9/bc__Spring-2027-Ticker-Header-16-9-2753873dc8ea778a.jpeg\" alt=\"Ast mit Frühlingsblüten\"></a></p><p>Bei der betterCode() Spring steht 2027 die KI-gestützte Softwareentwicklung im Fokus. Bis zum 31. März gibt es Tickets zum Frühbucherpreis.</p>",
+   "date_published": "2026-12-23T13:13:47+00:00",
+   "authors": [
+    {
+     "name": "Rainald Menge-Sonnentag"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba86feb5",
+   "_first_seen": "2026-12-23T13:32:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba86feb4": {
+   "title": "Festplattenspieler INT 13h: Rattern und Modempfeifen gegen den Feiertagsstress",
+   "url": "https://www.heise.de/hintergrund/Festplattenspieler-INT-13h-Nerd-Nostalgie-fuer-stille-Minuten-im-Feiertagstrubel-11567110.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Festplattenspieler-INT-13h-Nerd-Nostalgie-fuer-stille-Minuten-im-Feiertagstrubel-11567110.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/8/3/9/93619fc9-eb7c-48a9-a7fd-8ab96cabf69f-70f8b1343d949724.jpeg\" alt=\"Unser &quot;Festplattenspieler&quot; in voller Pracht mit verschneiten Laufwerken, Modem, Mailbox und Spektrumgruß\"></a></p><p>Zu viel Trubel an den Feiertagen? Klackernde Festplatten, pfeifende Modems: Unser Browser-Tool simuliert Retro-Sounds – inklusive MIDI-Musik und Headcrash. \n</p>",
+   "date_published": "2026-12-23T13:13:47+00:00",
+   "authors": [
+    {
+     "name": "Ákos Fodor"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba86feb4",
+   "_first_seen": "2026-12-23T13:32:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba86feb3": {
+   "title": "„Die elektronische Patientenakte muss für Patienten nutzbar sein“",
+   "url": "https://www.heise.de/hintergrund/ePA4Y-Rentner-Start-up-will-bei-elektronischer-Patientenakte-unterstuetzen-11564416.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/ePA4Y-Rentner-Start-up-will-bei-elektronischer-Patientenakte-unterstuetzen-11564416.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/4/8/8/shutterstock_1425303080_overlay_interview-7e7efca621ed7c97.jpeg\" alt=\"Ältere Person am Smartphone\"></a></p><p>Informationen sammeln sich in der ePA an, doch oft fehlt der Überblick. Die ePA4Y-Gründer erklären, wie sie helfen wollen.</p>",
+   "date_published": "2026-12-23T13:13:47+00:00",
+   "authors": [
+    {
+     "name": "Marie-Claire Koch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba86feb3",
+   "_first_seen": "2026-12-23T13:32:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba877974": {
+   "title": "Former Acorn bigwig on taking the BBC Micro to market",
+   "url": "https://www.theregister.com/offbeat/2026/12/23/former-acorn-bigwig-on-taking-the-bbc-micro-to-market/5311224",
+   "content_html": "The Acorn-built BBC Microcomputer – commissioned for the UK's national public service broadcaster's Computer Literacy Project – got over early production snags to become a massive success, and shifted over 1.5 million units. It has now been 45 years since the BBC Micro was launched. Acorn's former marketing boss, John Caswell, spoke to The Register about the ups and downs in selling the company's hardware to a public still getting to grips with this newfangled home computer thing… It was December 1981. The place was the Langham, a smart building in London which at the time was owned by the BBC, but is now an upscale hotel. The event was the unveiling of the BBC Microcomputer, a device put together in record time and one that wouldn't ship in any meaningful quantity until the following year. \"It wasn't production ready at that time,\" recalls Caswell. But \"the BBC needed it to launch. We needed it to launch…\" and so a working unit was presented to the invited press, \"and we got away with it.\" \"Although things weren't quite ready for a full production run,\" says Caswell, \"I can't imagine any company, other than probably Apple, these days who magically make it happen perfectly every time, where they've got stocks built up, all tested, ready to rock, give a launch date, and then they surprise their customers with happiness by delivering four or five days early. \"This was the absolute opposite of that, because everything was having to be built new.\" The history of the BBC Micro is well documented, as is its connection to the BBC, which commissioned a television series, The Computer Programme and used the device to promote computer literacy. The hardware turned up in classrooms throughout the UK, although in December 1981 there were precious few computers available. Shipments wouldn't start in earnest until early 1982. Marketing the technology was very much a learning process for Caswell and others at the time. Caswell paid tribute to the \"colossal achievement\" of the team that wrote the software, got the hardware working, and packaged it into the now-familiar case, and recalls the problem of getting the general public to understand the product: \"It was fascinating, because nobody really knew what a microcomputer was.\" \"It was such a revelation to people to see things happening on a screen … everything was new. Everything was like 'wow, this is just so incredible.'\" And, in Caswell's words, the BBC connection was \"the big cherry on the cake.\" Speaking about Acorn Computers' rival Sinclair Research, Caswell says: \"Had Sinclair got it, then there would have been a Sinclair revolution.\" But Acorn won the day. The system was strong but, \"without that television series, it would have been a very different matter.\" However, the BBC connection only went so far, which is where the marketing kicked in. \"The first experience for me,\" says Caswell, \"was around developing almost like awareness with the media about our name. Acorn Computer. What was this relationship to the BBC Microcomputer? There were all sorts of tensions: why Acorn and not Sinclair?\" And then there was the problem of educating the public about what the machine could do; the BBC television show only went so far. Caswell remembers the challenge: \"What does this machine do? What is the capability? What is the utility of it? What are applications?\" The problem was that there was very little experience in the UK of how to go about this sort of marketing. The team had \"to understand audiences at a much deeper level and, of course, for something like the BBC Micro, you obviously had schools, you had families, individuals. \"And then, as we started developing the business lines off the back of the BBC Micro, you'd see how businesses needed different kinds of applications.\" In the early days, Caswell recalls attending big consumer shows, putting out literature, and supporting wholesalers and retailers. As demand from the early days waned, the marketing became more sophisticated, although, in hindsight, Caswell wonders if Acorn might have done things differently. Taking aside what he calls the \"total catastrophe\" of the Acorn Electron – Acorn Computers' budget home version of the BBC Micro released in 1983, which is a story in its own right – \"Looking back, you would have refreshed the product line as quickly as you'd refresh the marketing.\" That's not to say that, as the competition became more advanced, the marketing team threw in the towel. The focus then moved from the product itself to what the customer could do with it. Then there were bundles, which offered the user something more: \"A word processor or a printer in with the pack,\" recalls Caswell, \"or a dual disk drive.\" Caswell left Acorn later in the 1980s, choosing to depart as the firm fell under the control of Italian computer giant Olivetti in the mid-1980s. Caswell laughs that the company's chip development, which would later form the basis of the Arm architecture of today, was driven in part by a desire to avoid the chip dependencies that caused such problems for the Electron. Caswell still has a fondness for the BBC Microcomputer, however, which proved to be a durable device. \"The BBC Micro,\" he says, \"is still a bloody good product.\" Indeed it is. The fact that it endured in classrooms for years, at the hands of often less-than-sympathetic users, is a gift to marketers. ®",
+   "date_published": "2026-12-23T13:10:07+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=183275&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba877974",
+   "_first_seen": "2026-12-23T13:32:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba87f24e": {
+   "title": "MQ-25A Stingray: Tankdrohne der US-Marine fliegt autonom 1.400 Kilometer weit",
+   "url": "https://www.golem.de/news/mq-25a-stingray-tankdrohne-der-us-marine-fliegt-autonom-1-400-km-weit-2612-216691.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216691-615574-615572_rc.jpg\" width=\"416\" height=\"234\" alt=\"216691-615574-615572_rc.jpg\">Der erste Überführungsflug ist gelungen: Die unbemannte Tankdrohne der US-Marine soll künftig Kampfjets in der Luft mit Treibstoff versorgen. (<a href=\"https://www.golem.de/specials/luftfahrt/\">Luftfahrt</a>, <a href=\"https://www.golem.de/specials/mobilitaet/\">Mobilität</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216691&amp;page=1&amp;ts=1798030561\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-23T13:06:31+00:00",
+   "authors": [
+    {
+     "name": "Michael Linden"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba87f24e",
+   "_first_seen": "2026-12-23T13:32:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba80a2a2": {
+   "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+   "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+   "content_html": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. \n \nAn attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve forged answers for nonexistent names in the parent zone above it, without intercepted traffic or",
+   "date_published": "2026-12-23T13:01:23+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKSCynIuNbXm-43phJhhIp1x-kJKrVoGSNt_cBiygzxv_7lkYzNb973NSjSIv6HBkVp0A03EjYpmtiGQmeyyBoMALYS4nttM1XGqFHudwQACBZfXQEfxN9AIrVfCT5Wv5h-Y8Oa1p4vgDsK8Ee8The2CFaTg97P98VB3xEAxUMPKGmoDyDgAzNbJolW2I/s1600/dnssec.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba80a2a2",
+   "_first_seen": "2026-12-23T13:32:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba80a296": {
+   "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+   "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+   "content_html": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. \n \nAmong them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces and virtual network devices the attack requires. \n \nThe fix is already in the stable kernels released",
+   "date_published": "2026-12-23T13:01:23+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjGvqn6S_IkpV5t-PU3-D4jnqFEr7rWpPTO4Mv-cmlQikqf6Gq2AMEZ1LMuwTBL4dhHlC7bU_I77tG0eBl-NeBdDFmtSgOdvcz8l0_2QKmSOiAFtSkrU3g9DWOWCeZITVbbTkiltmd8Do2nkZiUVel1Jw9F7a7hDc6nOoQixPDYaWp98LdP63euPhNNhVo/s1600/linux-kernel.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba80a296",
+   "_first_seen": "2026-12-23T13:32:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba80a279": {
+   "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+   "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+   "content_html": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. \n \nIt has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers. \n \nWhich systems the credentials unlocked, when the access began, and who was behind it remain",
+   "date_published": "2026-12-23T13:01:23+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwu9JBtJ4Zy24fZbnYtgzJjOPoUXvEjB72KAFKGaYOm2EtXFyxYXH2QJ39-_4wSjsFICl7NrRAJz0oXR8qBYc233EeXTOZmXL_lSxMEEl45LBqfCMMgcjXtX49OpUekrjff-_CNsD7Zq9gGhU2GdszlCVwSWYr-OwXlE9vRYDxRtBDU-P1mUsWbnLPpOQ/s1600/redis-hack.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba80a279",
+   "_first_seen": "2026-12-23T13:32:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba8193f6": {
+   "title": "Developer-Häppchen: TypeScript-Code besser bearbeiten – mit neuer API",
+   "url": "https://www.heise.de/news/Developer-Haeppchen-TypeScript-Code-besser-bearbeiten-mit-neuer-API-11570477.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Developer-Haeppchen-TypeScript-Code-besser-bearbeiten-mit-neuer-API-11570477.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/5/2/4/shutterstock_1308890458-62e2324ee1b8ebf8.jpeg\" alt=\"Verschiedene mexikanische Speisen und Zutaten auf einem Tisch\"></a></p><p>Kleine, aber interessante Meldungshäppchen vom News-Buffet zu Apache Flink, TypeScript, Eclipse Theia, Groovy und Git.</p>",
+   "date_published": "2026-12-23T12:54:03+00:00",
+   "authors": [
+    {
+     "name": "Matthias Parbel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba8193f6",
+   "_first_seen": "2026-12-23T13:32:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba8193ed": {
+   "title": "Festplattenspieler INT 13h: Nerd-Nostalgie für stille Minuten im Feiertagstrubel",
+   "url": "https://www.heise.de/hintergrund/Festplattenspieler-INT-13h-Nerd-Nostalgie-fuer-stille-Minuten-im-Feiertagstrubel-11567110.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Festplattenspieler-INT-13h-Nerd-Nostalgie-fuer-stille-Minuten-im-Feiertagstrubel-11567110.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/8/3/9/93619fc9-eb7c-48a9-a7fd-8ab96cabf69f-70f8b1343d949724.jpeg\" alt=\"Unser &quot;Festplattenspieler&quot; in voller Pracht mit verschneiten Laufwerken, Modem, Mailbox und Spektrumgruß\"></a></p><p>Zu viel Trubel an den Feiertagen? Klackernde Festplatten, pfeifende Modems: Unser Browser-Tool simuliert Retro-Sounds – inklusive MIDI-Musik und Headcrash. \n</p>",
+   "date_published": "2026-12-23T12:54:03+00:00",
+   "authors": [
+    {
+     "name": "Ákos Fodor"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba8193ed",
+   "_first_seen": "2026-12-23T13:32:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba82b800": {
+   "title": "heise+ | Raus aus Öl und Gas? Die Energiewende 2026 im Realitätscheck",
+   "url": "https://www.heise.de/hintergrund/Raus-aus-Oel-und-Gas-Die-Energiewende-2026-im-Realitaetscheck-11543726.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Raus-aus-Oel-und-Gas-Die-Energiewende-2026-im-Realitaetscheck-11543726.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/1/0/1/3/shutterstock_2176756867-18a0bd97328102d9.jpeg\" alt=\"Wind, Windkraft, Windenergie, Windrad\"></a></p><p>Erneuerbare liefern 2026 so viel Strom wie nie. Doch das Rekordjahr zeigte auch alte und neue Schwächen beim Umbau des deutschen Energiesystems auf.</p>",
+   "date_published": "2026-12-23T12:44:40+00:00",
+   "authors": [
+    {
+     "name": "Sophia Zimmermann"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba82b800",
+   "_first_seen": "2026-12-23T13:32:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba82b7ff": {
+   "title": "ePA4Y: Rentner-Start-up will bei elektronischer Patientenakte unterstützen",
+   "url": "https://www.heise.de/hintergrund/ePA4Y-Rentner-Start-up-will-bei-elektronischer-Patientenakte-unterstuetzen-11564416.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/ePA4Y-Rentner-Start-up-will-bei-elektronischer-Patientenakte-unterstuetzen-11564416.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/4/8/8/shutterstock_1425303080_overlay_interview-7e7efca621ed7c97.jpeg\" alt=\"Ältere Person am Smartphone\"></a></p><p>Arztbriefe und Befunde sammeln sich an, doch oft fehlt der Überblick. Die ePA4Y-Gründer erklären, was sie anbieten und warum sie eine ePA-Community planen.</p>",
+   "date_published": "2026-12-23T12:44:40+00:00",
+   "authors": [
+    {
+     "name": "Marie-Claire Koch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba82b7ff",
+   "_first_seen": "2026-12-23T13:32:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba82b7fc": {
+   "title": "Helmholtz-Forscher entwickeln Salzbatterie ohne kritische Rohstoffe",
+   "url": "https://www.heise.de/news/Forschungsteam-entwickelt-Salzbatterie-ohne-Nickel-11570735.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Forschungsteam-entwickelt-Salzbatterie-ohne-Nickel-11570735.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/6/5/4/hp-a1775bcefbc24edb.jpeg\" alt=\"Demonstrator mit Natrium-Metallchlorid-Zellen auf Eisen-Zink-Basis\"></a></p><p>Ein deutsch-schweizerisches Team will die bewährten Salzbatterien verbessern, indem es einen kritischen Rohstoff ersetzt. \n</p>",
+   "date_published": "2026-12-23T12:44:40+00:00",
+   "authors": [
+    {
+     "name": "Werner Pluta"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba82b7fc",
+   "_first_seen": "2026-12-23T13:32:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba82b7f8": {
+   "title": "iOS 27 notwendig: iPhones mit iOS 26 bleiben wohl unsicher",
+   "url": "https://www.heise.de/news/iOS-26-Offenbar-Ende-der-Sicherheitsupdates-Umzug-auf-iOS-27-noetig-11570625.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/iOS-26-Offenbar-Ende-der-Sicherheitsupdates-Umzug-auf-iOS-27-noetig-11570625.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/5/9/9/shutterstock_1739408351-a4773045c78a8150.jpeg\" alt=\"Update bei einem iPhone\"></a></p><p>Apple pflegt den Vorgänger seines aktuellen iPhone-Betriebssystems offenbar nicht weiter. Nur iPadOS 26 erhält noch Sicherheitsaktualisierungen.</p>",
+   "date_published": "2026-12-23T12:44:40+00:00",
+   "authors": [
+    {
+     "name": "Ben Schwan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba82b7f8",
+   "_first_seen": "2026-12-23T13:32:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba82b7f7": {
+   "title": "Autonomes Fahren: Robotaxis rollen bald durch Berlin",
+   "url": "https://www.heise.de/news/Fahrerlose-Taxis-Verne-und-Uber-planen-Tests-in-Berlin-11570689.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Fahrerlose-Taxis-Verne-und-Uber-planen-Tests-in-Berlin-11570689.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/6/3/1/Baidu_company_provide_fully_driverless_autonomous_ride_hailing_services_multiple_cities-3083e36d48652019.jpeg\" alt=\"Fahrerloses Taxi von Baidu in China\"></a></p><p>Das Start-up Verne bereitet zusammen mit Pony.ai und Uber Tests fahrerloser Taxis in Berlin vor. Bis Ende 2027 soll ein kommerzieller Dienst folgen.</p>",
+   "date_published": "2026-12-23T12:44:40+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba82b7f7",
+   "_first_seen": "2026-12-23T13:32:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba8366a7": {
+   "title": "Cyberattack leaves servers of 13 of 14 affected institutions non-functional: Bangladesh Bank",
+   "url": "https://databreaches.net/2026/12/23/cyberattack-leaves-servers-of-13-of-14-affected-institutions-non-functional-bangladesh-bank/",
+   "content_html": "Views Bangladesh reports: Servers at 13 of the 14 banks and financial institutions targeted in recent cyberattacks were found to be non-functional by Bangladesh Bank inspection teams. However, some institutions have begun partially restoring their digital services after conducting the necessary checks in line with directives from the National Cyber Security Agency (NCSA). Bangladesh Bank...",
+   "date_published": "2026-12-23T12:39:11+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba8366a7",
+   "_first_seen": "2026-12-23T13:32:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba8366a3": {
+   "title": "Allstate cut hundreds of tech jobs the week before its cyber nightmare began",
+   "url": "https://databreaches.net/2026/12/23/allstate-cut-hundreds-of-tech-jobs-the-week-before-its-cyber-nightmare-began/",
+   "content_html": "Henry Chandonnet and Madeline Berg report: Allstate’s cyber nightmare started November 18. Over the next several weeks, AI tools tried almost constantly to break into the company’s technology systems, the company’s CEO later said. Rolling system outages disabled customers’ access to their accounts on Allstate’s website and in its mobile app. Allstate responded to the...",
+   "date_published": "2026-12-23T12:39:11+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba8366a3",
+   "_first_seen": "2026-12-23T13:32:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba8366a1": {
+   "title": "CloudSEK allegedly hit by cyberattack, WhiteArmor hackers claim data theft",
+   "url": "https://databreaches.net/2026/12/23/cloudsek-allegedly-hit-by-cyberattack-whitearmor-hackers-claim-data-theft/",
+   "content_html": "IANS reports that a new group known as WhiteArmor launched a cyberattack against cybersecurity firm CloudSEK days after the firm released a report on the hackers. The group’s claims about what they acquired, which have not been confirmed, were posted on their darkweb leak site. At the time of this reporting, that leak site is...",
+   "date_published": "2026-12-23T12:39:11+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba8366a1",
+   "_first_seen": "2026-12-23T13:32:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba83669f": {
+   "title": "Sompo Japan warns of potential data breach affecting 27.6 million customer records",
+   "url": "https://databreaches.net/2026/12/23/sompo-japan-warns-of-potential-data-breach-affecting-27-6-million-customer-records/",
+   "content_html": "Intelligent CISO reports: Sompo Japan Insurance is investigating the potential exposure of millions of customer records following a cybersecurity incident involving third-party service provider Scala Communications. In an official statement issued on December 21, the Japanese insurer provided an update on its investigation into unauthorised access to servers hosting a survey platform operated by Scala...",
+   "date_published": "2026-12-23T12:39:11+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba83669f",
+   "_first_seen": "2026-12-23T13:32:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba83669e": {
+   "title": "Kansas Governor Laura Kelly Issues Disaster Declaration, Executive Order in Response to Cyberattack",
+   "url": "https://databreaches.net/2026/12/23/kansas-governor-laura-kelly-issues-disaster-declaration-executive-order-in-response-to-cyberattack/",
+   "content_html": "From the office of Kansas Governor Laura Kelly: Post Date:12/21/2026 11:03 AM TOPEKA – On Monday, December 21, Governor Laura Kelly proclaimed a state of disaster emergency declaration and issued an executive order in response to the recent AI-driven cyberattack on the Kansas Department of Labor (KDOL). The state of disaster and executive order suspends...",
+   "date_published": "2026-12-23T12:39:11+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba83669e",
+   "_first_seen": "2026-12-23T13:32:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba83669d": {
+   "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+   "url": "https://databreaches.net/2026/12/23/ivanti-shuts-down-itsm-cloud-services-after-ai-driven-cyberattack/",
+   "content_html": "Sergiu Gatlan reports: Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. After Ivanti implemented earlier restrictions (including VPN/service lockouts and access limits) to contain the attack first detected on Thursday, the malicious activity spread to other environments...",
+   "date_published": "2026-12-23T12:39:11+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba83669d",
+   "_first_seen": "2026-12-23T13:32:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71ba83e8d7": {
+   "title": "(g+) Licht statt Kupfer: Wenn die Datenübertragung zum Flaschenhals der Rechenleistung wird",
+   "url": "https://www.golem.de/news/licht-statt-kupfer-wenn-die-datenuebertragung-zum-flaschenhals-der-rechenleistung-wird-2612-216608.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216608-615187-615185_rc.jpg\" width=\"416\" height=\"234\" alt=\"216608-615187-615185_rc.jpg\"> Immer schnellere Prozessoren brauchen neue Verbindungen. Dabei wird Licht zum Schlüssel für die nächste Generation von Chips. Eine Analyse von Klaus Manhart (<a href=\"https://www.golem.de/specials/post-silicon/\">Post-Silicon</a>, <a href=\"https://www.golem.de/specials/cpu/\">Prozessor</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216608&amp;page=1&amp;ts=1798029002\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-23T12:35:15+00:00",
+   "authors": [
+    {
+     "name": "Klaus Manhart"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71ba83e8d7",
+   "_first_seen": "2026-12-23T13:32:10+00:00"
   }
  }
 }
