@@ -1,32 +1,12 @@
 {
- "updated": "2026-12-24T07:40:28+00:00",
+ "updated": "2026-12-24T08:40:08+00:00",
  "last_snapshot": {
   "item_count": 100,
   "oldest": "2026-12-23T11:04:46+00:00",
-  "newest": "2026-12-24T07:32:12+00:00",
-  "new_items": 4
+  "newest": "2026-12-24T08:39:09+00:00",
+  "new_items": 3
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e764449f27f": {
-   "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
-   "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
-   "content_html": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. \n \nThe result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. \n \nA kernel fix has been available since October. Horn ran the test on a modified kernel that widened the",
-   "date_published": "2026-12-19T08:01:41+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1-f8jWAlpgO2yNXevoT48AZpPpg7bi8Ti4mrMpa2JB_amf2oHKqPnXxrIqvlLFe_5DtLWhTMKGJ5BGCsPyjvFcpax21IpFf5Yk4l3sA3ahcu7uo1AGapPjoVDmg2fpi1bg-_sfui7xqVsyje2rGLZv3MW0JdaXWqbVTUXbY116b_J0uJGfjr8wfd4F6c/s1600/linux-tcp%20%281%29.png"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764449f27f",
-   "_first_seen": "2026-12-19T08:36:15+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7644422114": {
    "title": "Handyticket.de-Ausfall: Deutschlandticket-App wieder lauffähig – Rest noch nicht",
    "url": "https://www.heise.de/news/Handyticket-de-Ausfall-Deutschlandticket-App-wieder-lauffaehig-Rest-noch-nicht-11566013.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -120,19 +100,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76444d15b7",
-   "_first_seen": "2026-12-19T09:33:25+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76444ec6a5": {
-   "title": "Bundestag: IP-Adressen: drei Monate auf Vorrat",
-   "url": "https://www.golem.de/news/bundestag-ip-adressen-drei-monate-auf-vorrat-2612-216565.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216565-614957-614955_rc.jpg\" width=\"416\" height=\"234\" alt=\"216565-614957-614955_rc.jpg\">Provider müssen IP-Adressen künftig drei Monate lang speichern, auch ohne Verdacht. Der Bundesdatenschutzbeauftragte hält das für zu lange. (<a href=\"https://www.golem.de/specials/vorratsdatenspeicherung/\">Vorratsdatenspeicherung</a>, <a href=\"https://www.golem.de/specials/datenschutz/\">Datenschutz</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216565&amp;page=1&amp;ts=1797669302\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-19T08:38:03+00:00",
-   "authors": [
-    {
-     "name": "Andreas Donath"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76444ec6a5",
    "_first_seen": "2026-12-19T09:33:25+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e764446d05b": {
@@ -8216,6 +8183,49 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71baff2051",
    "_first_seen": "2026-12-24T07:40:28+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b90b4747": {
+   "title": "»Schlauer als Menschen« – OpenAI-Chef fordert Behörde zur KI-Regulierung auf",
+   "url": "https://www.spiegel.de/netzwelt/netzpolitik/schlauer-als-menschen-openai-chef-fordert-behoerde-zur-ki-regulierung-a-92ff8edb-0c53-46f1-8611-93b53031c99e#ref=rss",
+   "content_html": "Künstliche Intelligenz bricht aus Testumgebungen aus und täuscht Entwickler. OpenAI-Chef Sam Altman fordert nun eine Aufsicht, die KI-Systemen Grenzen setzt. Doch im Weißen Haus dürfte das auf wenig Gegenliebe stoßen.",
+   "date_published": "2026-12-24T08:39:09+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/d97d1a7c-f27d-411e-a346-c3df8e899844_w520_r2.08_fpx68.72_fpy48.99.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b90b4747",
+   "_first_seen": "2026-12-24T08:40:08+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71baf4599f": {
+   "title": "»Schlauer als Menschen«– OpenAI-Chef fordert Behörde zur KI-Regulierung auf",
+   "url": "https://www.spiegel.de/netzwelt/netzpolitik/schlauer-als-menschen-openai-chef-fordert-behoerde-zur-ki-regulierung-a-92ff8edb-0c53-46f1-8611-93b53031c99e#ref=rss",
+   "content_html": "Künstliche Intelligenz bricht aus Testumgebungen aus und täuscht Entwickler. OpenAI-Chef Sam Altman fordert nun eine Aufsicht, die KI-Systemen Grenzen setzt. Doch im Weißen Haus dürfte das auf wenig Gegenliebe stoßen.",
+   "date_published": "2026-12-24T08:29:25+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/d97d1a7c-f27d-411e-a346-c3df8e899844_w520_r2.08_fpx68.72_fpy48.99.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71baf4599f",
+   "_first_seen": "2026-12-24T08:40:08+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71baf6a37f": {
+   "title": "Anzeige: Geschäftsreise planen: Praktische Tipps für mehr Effizienz",
+   "url": "https://www.golem.de/news/anzeige-geschaeftsreise-planen-praktische-tipps-fuer-mehr-effizienz-2612-216618.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216618-615226-615224_rc.jpg\" width=\"416\" height=\"234\" alt=\"216618-615226-615224_rc.jpg\">Von der Buchung über Versicherung und Lounge bis zu Mobilität und Reisekosten: So holst du aus einer Geschäftsreise das Beste für dein Business raus. (<a href=\"https://www.golem.de/specials/reisen/\">Reisen</a>, <a href=\"https://www.golem.de/specials/wirtschaft/\">Wirtschaft</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216618&amp;page=1&amp;ts=1798099202\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-24T08:09:29+00:00",
+   "authors": [
+    {
+     "name": "American Express"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71baf6a37f",
+   "_first_seen": "2026-12-24T08:40:08+00:00"
   }
  }
 }
