@@ -1,38 +1,12 @@
 {
- "updated": "2026-12-24T20:03:34+00:00",
+ "updated": "2026-12-24T21:05:34+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-23T16:35:08+00:00",
-  "newest": "2026-12-24T20:01:51+00:00",
-  "new_items": 3
+  "oldest": "2026-12-23T16:55:50+00:00",
+  "newest": "2026-12-24T20:41:17+00:00",
+  "new_items": 2
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e764488cf08": {
-   "title": "iOS 27.4: Siri AI könnte auf den HomePod kommen",
-   "url": "https://www.golem.de/news/ios-27-4-siri-ai-koennte-auf-den-homepod-kommen-2612-216574.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216574-615009-615007_rc.jpg\" width=\"416\" height=\"234\" alt=\"216574-615009-615007_rc.jpg\">Der Code der ersten Beta von iOS 27.4 deutet auf Siri AI auf dem Homepod und acht neue Sprachen für Apple Intelligence hin. (<a href=\"https://www.golem.de/specials/ios/\">iOS</a>, <a href=\"https://www.golem.de/specials/apple/\">Apple</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216574&amp;page=1&amp;ts=1797710582\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-19T20:12:09+00:00",
-   "authors": [
-    {
-     "name": "Andreas Donath"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764488cf08",
-   "_first_seen": "2026-12-19T20:29:06+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76448d4a71": {
-   "title": "About 350,000 Albertans may be affected by cyberattack, province says",
-   "url": "https://databreaches.net/2026/12/19/about-350000-albertans-may-be-affected-by-cyberattack-province-says/",
-   "content_html": "Jennifer Keiller reports: The province estimates about 350,000 people may be affected by the recent cyberattack on Alberta government systems. In a news release Saturday, the province said the number could fluctuate as it reviews the leaked data and identifies duplicate records. The province says the exposed personal information may include names, birthdates, addresses, health...",
-   "date_published": "2026-12-19T20:59:16+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76448d4a71",
-   "_first_seen": "2026-12-19T21:01:30+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7644917549": {
    "title": "Attorney General James Secures $1.1 Million and Cybersecurity Reforms from Evolve Bank After Data Breach",
    "url": "https://databreaches.net/2026/12/19/attorney-general-james-secures-1-1-million-and-cybersecurity-reforms-from-evolve-bank-after-data-breach/",
@@ -8623,6 +8597,34 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b941ce8d",
    "_first_seen": "2026-12-24T20:03:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b946d269": {
+   "title": "Singapore healthcare data breach impacts 1.1 million people",
+   "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2022/08/22/healthcare-cyber.jpg\" alt=\"healthcare-cyber.jpg\"></p>Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+   "date_published": "2026-12-24T20:41:17+00:00",
+   "authors": [
+    {
+     "name": "Lawrence Abrams"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b946d269",
+   "_first_seen": "2026-12-24T21:05:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b9400885": {
+   "title": "Künstliche Intelligenz: OpenAI-Chef fordert Behörde zur KI-Regulierung",
+   "url": "https://www.spiegel.de/netzwelt/netzpolitik/kuenstliche-intelligenz-openai-chef-fordert-behoerde-zur-ki-regulierung-a-92ff8edb-0c53-46f1-8611-93b53031c99e#ref=rss",
+   "content_html": "Künstliche Intelligenz bricht aus Testumgebungen aus und täuscht Entwickler. OpenAI-Chef Sam Altman fordert nun eine Aufsicht, die KI-Systemen Grenzen setzt. Doch im Weißen Haus dürfte das auf wenig Gegenliebe stoßen.",
+   "date_published": "2026-12-24T20:24:30+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/d97d1a7c-f27d-411e-a346-c3df8e899844_w520_r2.08_fpx68.72_fpy48.99.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b9400885",
+   "_first_seen": "2026-12-24T21:05:34+00:00"
   }
  }
 }
