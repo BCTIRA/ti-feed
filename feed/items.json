@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-24T17:44:43+00:00",
+ "updated": "2026-12-24T18:20:07+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-23T15:45:20+00:00",
-  "newest": "2026-12-24T17:40:42+00:00",
-  "new_items": 2
+  "oldest": "2026-12-23T15:50:16+00:00",
+  "newest": "2026-12-24T17:52:43+00:00",
+  "new_items": 1
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e764475704d": {
@@ -8576,6 +8576,21 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b93264fc",
    "_first_seen": "2026-12-24T17:44:43+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b93537e5": {
+   "title": "Apply mitigations now for this unpatched Windows SMB bug",
+   "url": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418",
+   "content_html": "An unpatched flaw in Windows’ Server Message Block (SMB) implementation could allow attackers who intercept certain SMB traffic to read or change shared files without a server account. Microsoft warned that CVE-2026-126983, a nonce reuse weakness in SMB 3.1.1, affects multiple Windows 11 releases (versions 23H2 through 26H2), along with Windows Server 2022 and 2025. It listed the bug as publicly disclosed, with no known exploitation, and deemed exploitation “less likely.” “An attacker who can intercept SMB traffic for a session that negotiated AES-GMAC signing could forge signed SMB messages for that session,” Redmond warned in a Wednesday security advisory. “The attacker could then read, modify or delete files that the signed-in user can access.” Redmond acknowledged OpenAI Global Government Cyber CTO Dave Aitel and Stefan Metzmacher of the Samba Team in its advisory. Samba is the open source project that lets Linux and Unix systems use SMB to communicate with Windows. Microsoft said that it is developing a patch, but, in the meantime, urged organizations to apply one of three mitigations: Enforce SMB encryption, remove AES-GMAC from the signing algorithm order, or disable SMB Multichannel. The Windows giant also noted that “each mitigation trades some performance or functionality for protection, so customers should choose the option that fits their environment, with particular care for systems using SMB over RDMA.” This, we’re told, is because of a pre-existing issue in RDMA payload signing that causes a system bug check when a signing algorithm other than AES-GMAC is used. While there’s also a fix in the works for this issue, in the meantime, the only supported mitigation for systems using SMB over RDMA is to enforce SMB encryption. This option protects encrypted traffic against forged signatures - but the tradeoff is that clients without SMB 3.0 or later cannot connect. Option 2 - removing AES-GMAC from the signing algorithm order - should not be used on systems running SMB over RDMA because of the risk of a system bug check. This option prevents AES-GMAC from being selected during SMB2 NEGOTIATE. “When GMAC is not negotiated, the connection uses AES-CMAC (the next preferred algorithm), which is not vulnerable to nonce reuse because it is a PRF-based MAC,” Redmond explained. Microsoft’s disclosure also includes instructions for all three mitigation methods. Option 3 - disabling SMB Multichannel - prevents session binding entirely and thus eliminates the session-binding nonce reuse path. The downside, however, is that it significantly reduces performance in multi-NIC and RDMA environments and also disables SMB Direct. ®",
+   "date_published": "2026-12-24T17:52:43+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5274310&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b93537e5",
+   "_first_seen": "2026-12-24T18:20:07+00:00"
   }
  }
 }
