@@ -1,25 +1,12 @@
 {
- "updated": "2026-12-24T16:14:37+00:00",
+ "updated": "2026-12-24T17:00:48+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-23T15:10:52+00:00",
-  "newest": "2026-12-24T16:10:58+00:00",
-  "new_items": 4
+  "oldest": "2026-12-23T15:33:45+00:00",
+  "newest": "2026-12-24T16:43:28+00:00",
+  "new_items": 5
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e76447bcf0f": {
-   "title": "Oxnard Union confirms data breach two weeks after cyberattack",
-   "url": "https://databreaches.net/2026/12/19/oxnard-union-confirms-data-breach-two-weeks-after-cyberattack/",
-   "content_html": "Here’s another recent breach where threat actors reached out directly to those affected when a district didn’t respond to their demands. Makena Huey reports: Oxnard Union High School District administration confirmed Dec. 18 that some student’s and staff member’s personal data was compromised in a cyberattack two weeks earlier. The confirmation came in a message...",
-   "date_published": "2026-12-19T16:37:31+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76447bcf0f",
-   "_first_seen": "2026-12-19T16:38:23+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7644794713": {
    "title": "Europas XXL-Batteriespeicher kommt nach Baden-Württemberg",
    "url": "https://www.heise.de/news/Europas-XXL-Batteriespeicher-kommt-nach-Baden-Wuerttemberg-11567026.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -44,47 +31,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e764479470e",
-   "_first_seen": "2026-12-19T17:26:37+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764479d8a3": {
-   "title": "Künstliche Intelligenz: Anthropic schränkt das Training von Claude ein",
-   "url": "https://www.spiegel.de/netzwelt/web/angst-vor-kuenstlicher-intelligenz-anthropic-schraenkt-das-training-von-claude-ein-a-b986d426-19a2-4ea9-8f0b-69c9e82aac40#ref=rss",
-   "content_html": "Die führenden KI-Firmen ringen mit der Sicherheit ihrer mächtigsten Modelle: Anthropic schränkt die Forschung mit seiner nächsten Version von Claude ein, bei Google kündigt ein weiterer Forscher.",
-   "date_published": "2026-12-19T16:56:49+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://cdn.prod.www.spiegel.de/images/8781c5a2-fb6e-4109-99e1-f94f9b9a11c0_w520_r2.08_fpx70_fpy44.98.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764479d8a3",
-   "_first_seen": "2026-12-19T17:26:37+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764479fbd0": {
-   "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-   "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-   "content_html": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
-   "date_published": "2026-12-19T16:55:28+00:00",
-   "authors": [
-    {
-     "name": "Ax Sharma"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764479fbd0",
-   "_first_seen": "2026-12-19T17:26:37+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76447a47de": {
-   "title": "Influencer müssen Hunderttausende Euro Steuern nachzahlen",
-   "url": "https://www.heise.de/news/Influencer-muessen-Hunderttausende-Euro-Steuern-nachzahlen-11567032.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Influencer-muessen-Hunderttausende-Euro-Steuern-nachzahlen-11567032.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/8/0/0/shutterstock_1633625578-960f2e66ef18e80e.jpeg\" alt=\"Junge, nur halb sichtbare Frau präsentiert vor einer Kamera verschiedene Kosmetik-Gegenstände.\"></a></p><p>Rund 560.000 Euro Nachzahlungen: Baden-Württembergs Fiskus prüft Influencer. Auch Gratis-Reisen und Geschenke können steuerliche Folgen haben.</p>",
-   "date_published": "2026-12-19T16:52:43+00:00",
-   "authors": [
-    {
-     "name": "dpa"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76447a47de",
    "_first_seen": "2026-12-19T17:26:37+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e764475704d": {
@@ -8551,6 +8497,85 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b924fbba",
    "_first_seen": "2026-12-24T16:14:37+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b93cbcea": {
+   "title": "Singapore Health Group Investigates Cyberattack",
+   "url": "https://databreaches.net/2026/12/24/singapore-health-group-investigates-cyberattack/",
+   "content_html": "Simon Yoon reports: Singapore public health care group NHG Health and national health technology agency Synapxe are investigating a cyberattack that may have involved artificial intelligence tools and allowed unauthorized access to information belonging to about 1.1 million people. The information potentially accessed includes names, contact details, national identification numbers, ages and administrative codes associated...",
+   "date_published": "2026-12-24T16:43:28+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b93cbcea",
+   "_first_seen": "2026-12-24T17:00:48+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b93cbce5": {
+   "title": "Melbourne Dental Clinic patients warned after two former staff steal private data",
+   "url": "https://databreaches.net/2026/12/24/melbourne-dental-clinic-patients-warned-after-two-former-staff-steal-private-data/",
+   "content_html": "Kate Stephenson reports: Melbourne Dental Clinic patients have been left blindsided after their patient data was secretly stolen in an internal data breach. Patients of the university’s Melbourne Dental Clinic in Carlton were notified on Wednesday night of a breach, but the clinic claimed a recent wave of cyber attacks were not to blame. “The...",
+   "date_published": "2026-12-24T16:43:28+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b93cbce5",
+   "_first_seen": "2026-12-24T17:00:48+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b93d9f5d": {
+   "title": "Healthcare Sector Gets New AI-Focused Playbooks",
+   "url": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
+   "content_html": "Two new playbooks from the Coalition for Health AI aim to help healthcare organizations defend against AI attacks and strengthen security operations.",
+   "date_published": "2026-12-24T16:36:12+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt6b501fd239cea948/6a7205c2f2df87f4451c6c0b/Playbook(1800)_Ivelin_Radkov_Alamy.png?width=1600&amp;quality=80&amp;disable=upscale"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Arielle Waldman"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b93d9f5d",
+   "_first_seen": "2026-12-24T17:00:48+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b93e0e1d": {
+   "title": "Frohe Weihnachten: Wir wünschen von Herzen erholsame und besinnliche Feiertage!",
+   "url": "https://www.heise.de/news/Frohe-Weihnachten-Wir-wuenschen-von-Herzen-erholsame-und-besinnliche-Feiertage-11561636.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Frohe-Weihnachten-Wir-wuenschen-von-Herzen-erholsame-und-besinnliche-Feiertage-11561636.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/0/7/0/shutterstock_2375147069-1c6fbde4e67bc720.png\" alt=\"Abstrakte Digitalgrafik mit einem Weihnachtsbaum und leuchtenden Kugeln auf dunklem Grund.\"></a></p><p>Die Redaktionen von heise wünschen eine erfreuliche, erholsame und friedliche Zeit zwischen den Jahren. Wir halten Sie in den kommenden Tagen auf dem Laufenden.</p>",
+   "date_published": "2026-12-24T16:31:04+00:00",
+   "authors": [
+    {
+     "name": "Martin Holland"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b93e0e1d",
+   "_first_seen": "2026-12-24T17:00:48+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b93eb771": {
+   "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+   "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+   "content_html": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers. \n \nThe software company said it has been made aware of \"complex AI-generated multi-step attacks\" that are being developed and used against NG/MF servers as part of \"targeted exploitation\" efforts, citing information",
+   "date_published": "2026-12-24T16:24:49+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbOO2nAWAvhFG6OYJGzXgjFJDSiMdB-qNelq428tTButcyPqXPxsDvjRi9aCaVgJaLQQXqj4dx_yZMvOIH1_76Ut_U6dLCd3zKozwE6_5Od9hY9rGg4rqW_9v7b3hKYw0M09v149dhCfhUUp2KPhjHsfEeIse29ijqsnl0tSOS3fgF58TdD0K4mF4dTIhW/s1600/1000132130.png"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b93eb771",
+   "_first_seen": "2026-12-24T17:00:48+00:00"
   }
  }
 }
