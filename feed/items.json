@@ -1,105 +1,12 @@
 {
- "updated": "2026-12-24T11:57:42+00:00",
+ "updated": "2026-12-24T12:47:31+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-23T12:39:11+00:00",
-  "newest": "2026-12-24T11:36:41+00:00",
-  "new_items": 3
+  "oldest": "2026-12-23T12:54:03+00:00",
+  "newest": "2026-12-24T12:38:10+00:00",
+  "new_items": 6
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7644525ec6": {
-   "title": "Russian Jailed in US for Role in ICS Hacking Spree",
-   "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2024/03/hacker-sentenced-prison.jpeg\" alt=\"hacker-sentenced-prison.jpeg\"></p><p>Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems.</p> \n<p>The post <a href=\"https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/\">Russian Jailed in US for Role in ICS Hacking Spree</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-19T12:26:32+00:00",
-   "authors": [
-    {
-     "name": "Ionut Arghire"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7644525ec6",
-   "_first_seen": "2026-12-19T12:44:37+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764452d1cf": {
-   "title": "FAA: Flugsicherung in den USA bereitet offenbar umfassenden KI-Einsatz vor",
-   "url": "https://www.golem.de/news/faa-flugsicherung-in-den-usa-bereitet-offenbar-umfassenden-ki-einsatz-vor-2612-216571.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216571-614990-614985_rc.jpg\" width=\"416\" height=\"234\" alt=\"216571-614990-614985_rc.jpg\">Die FAA plant, in der Flugsicherung umfangreich KI einzusetzen. Dabei sollen Menschen nur noch in Notfällen eingreifen. (<a href=\"https://www.golem.de/specials/luftfahrt/\">Luftfahrt</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216571&amp;page=1&amp;ts=1797682621\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-19T12:21:23+00:00",
-   "authors": [
-    {
-     "name": "Tobias Költzsch"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764452d1cf",
-   "_first_seen": "2026-12-19T12:44:37+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7644532a70": {
-   "title": "Angst vor künstlicher Intelligenz: Anthropic schränkt das Training von Claude ein",
-   "url": "https://www.spiegel.de/netzwelt/web/angst-vor-kuenstlicher-intelligenz-anthropic-schraenkt-das-training-von-claude-ein-a-b986d426-19a2-4ea9-8f0b-69c9e82aac40#ref=rss",
-   "content_html": "Die führenden KI-Firmen ringen mit der Sicherheit ihrer mächtigsten Modelle: Anthropic schränkt die Forschung mit seiner nächsten Version von Claude ein, bei Google kündigt ein weiterer Forscher.",
-   "date_published": "2026-12-19T12:17:26+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://cdn.prod.www.spiegel.de/images/8781c5a2-fb6e-4109-99e1-f94f9b9a11c0_w520_r2.08_fpx70_fpy44.98.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7644532a70",
-   "_first_seen": "2026-12-19T12:44:37+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764453c7c1": {
-   "title": "heise-Angebot: iX-Workshop: BCM – Notfallplanung und Notfallübungen",
-   "url": "https://www.heise.de/news/iX-Workshop-BCM-Notfallplanung-und-Notfalluebungen-11548690.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/iX-Workshop-BCM-Notfallplanung-und-Notfalluebungen-11548690.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/3/5/1/7/Notfallplanung-Ticker-Header-16-9-244600d9999341cb.jpeg\" alt=\"Online-Workshop: BCM-Notfallplanung für den Security-Ernstfall\"></a></p><p>Erstellen Sie für Ihr Unternehmen einen Leitfaden zur professionellen IT-Notfallplanung im interaktiven Workshop.</p>",
-   "date_published": "2026-12-19T12:10:29+00:00",
-   "authors": [
-    {
-     "name": "Ilona Krause"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764453c7c1",
-   "_first_seen": "2026-12-19T12:44:37+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764453c7bd": {
-   "title": "Nvidia-Affäre: USA bereiten Anklage gegen Alice Huang vor",
-   "url": "https://www.heise.de/news/Nvidia-Affaere-USA-bereiten-Anklage-gegen-Alice-Huang-vor-11566956.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Nvidia-Affaere-USA-bereiten-Anklage-gegen-Alice-Huang-vor-11566956.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/7/6/2/shutterstock_2586173003-44ba24207c26c2cd.jpeg\" alt=\"US-Handelsminister Howard Lutnick sitzt an einem Pult mit einem Mikrofon.\"></a></p><p>US-Handelsminister Howard Lutnick wurde im US-Senat zum Schmuggel von Nvidia-Chips nach China befragt. Zum Auftakt gab es eine überraschende Ankündigung.</p>",
-   "date_published": "2026-12-19T12:10:29+00:00",
-   "authors": [
-    {
-     "name": "Nico Ernst"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764453c7bd",
-   "_first_seen": "2026-12-19T12:44:37+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76445cc03c": {
-   "title": "Shelly Cloud: Rücksetzen der Zugangsdaten nach Cybervorfall",
-   "url": "https://www.heise.de/news/Shelly-Cloud-Ruecksetzen-der-Zugangsdaten-nach-Cybervorfall-11566942.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Shelly-Cloud-Ruecksetzen-der-Zugangsdaten-nach-Cybervorfall-11566942.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/7/5/5/shutterstock_2780112095-521309ae441a0601.jpeg\" alt=\"Mehrere Shelly-Smart-Home-Geräte auf einer Hutschiene in einem Schaltschrank\"></a></p><p>Wer die Shelly Cloud etwa zur Fernsteuerung der Heimautomatisierung nutzt, muss wegen eines IT-Vorfalls neue Zugangsdaten erstellen.</p>",
-   "date_published": "2026-12-19T12:00:20+00:00",
-   "authors": [
-    {
-     "name": "Dirk Knop"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76445cc03c",
-   "_first_seen": "2026-12-19T12:44:37+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76445cc031": {
-   "title": "Cyberangriff trifft Polens Energiekonzern Orlen in mehreren Ländern",
-   "url": "https://www.heise.de/news/Cyberangriff-auf-Mineraloelkonzern-Orlen-stoert-Kartenzahlungen-11566595.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Cyberangriff-auf-Mineraloelkonzern-Orlen-stoert-Kartenzahlungen-11566595.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/5/8/1/shutterstock_2070351383-0ddd3070fe28b76d.jpeg\" alt=\"Zapfsäulen mit Schläuchen und Heck eines Autos\"></a></p><p>Eine Cyberattacke auf Polens größten Energiekonzern stört Kartenzahlungen, Tanklager und den Flughafen Warschau. Die Raffinerien laufen weiter.</p>",
-   "date_published": "2026-12-19T12:00:20+00:00",
-   "authors": [
-    {
-     "name": "Stefan Krempl"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76445cc031",
-   "_first_seen": "2026-12-19T12:44:37+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e764455cd70": {
    "title": "Never-before-seen cyberweapon used in US water system attacks",
    "url": "https://databreaches.net/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/",
@@ -8324,6 +8231,84 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b918ffe2",
    "_first_seen": "2026-12-24T11:57:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b91017c3": {
+   "title": "(g+) Nachwuchs in der Softwareentwicklung: Wie Junior-Entwickler trotz KI ihr Handwerk lernen",
+   "url": "https://www.golem.de/news/nachwuchs-in-der-softwareentwicklung-wie-junior-entwickler-trotz-ki-ihr-handwerk-lernen-2612-216642.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216642-615342-615340_rc.jpg\" width=\"416\" height=\"234\" alt=\"216642-615342-615340_rc.jpg\"> KI kann den Programmiernachwuchs beim Lernen unterstützen. Doch dafür darf sie ihm nicht jede Arbeit abnehmen. Ein Ratgebertext von Klaus Manhart (<a href=\"https://www.golem.de/specials/stirbtdascoding/\">Stirbt das Coding?</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216642&amp;page=1&amp;ts=1798115402\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-24T12:38:10+00:00",
+   "authors": [
+    {
+     "name": "Klaus Manhart"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b91017c3",
+   "_first_seen": "2026-12-24T12:47:31+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b9103c22": {
+   "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+   "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+   "content_html": "<p>The vulnerabilities could allow attackers to create administrator accounts and use them to access the application.</p> \n<p>The post <a href=\"https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/\">CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-24T12:36:46+00:00",
+   "authors": [
+    {
+     "name": "Ionut Arghire"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b9103c22",
+   "_first_seen": "2026-12-24T12:47:31+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b9108b63": {
+   "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+   "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2024/09/update-patch-exploited.jpeg\" alt=\"update-patch-exploited.jpeg\"></p><p>The vulnerabilities allow attackers to execute OS commands and obtain sensitive information.</p> \n<p>The post <a href=\"https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/\">Three Movable Type Vulnerabilities Exploited in Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-24T12:34:05+00:00",
+   "authors": [
+    {
+     "name": "Ionut Arghire"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b9108b63",
+   "_first_seen": "2026-12-24T12:47:31+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b911b89d": {
+   "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+   "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2025/02/data_breach.jpeg\" alt=\"data_breach.jpeg\"></p><p>A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments.</p> \n<p>The post <a href=\"https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/\">ScyllaDB Cloud Breach Exposes Customer Data and Source Code</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-24T12:23:35+00:00",
+   "authors": [
+    {
+     "name": "Ionut Arghire"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b911b89d",
+   "_first_seen": "2026-12-24T12:47:31+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b912e1f8": {
+   "title": "Anthropic’s 222 Cryptography Research Results",
+   "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
+   "content_html": "<p>Without fanfare or explanation, Anthropic created a <a href=\"https://github.com/anthropics/crypto-notes/tree/main/notes\">Github repository</a> with 222 cryptography research papers. <a href=\"https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/\">Initial perusals</a> aren’t very positive:</p> \n<blockquote><p>Takeaway:</p> \n<p>AI-assisted theorem proving is genuinely useful for formalizing well-scoped mathematics, and some of the pure-math and complexity notes in this repository check out cleanly.</p> \n<p>What breaks down here is the gap between volume-driven headlines and engineering reality. In the theoretical notes, “public-key encryption from symmetric cryptography” repeatedly turns out to mean unrunnable constructions with 2^2^2^2^42,000-bit keys built on broken MACs or universe-wide toy ciphers. In the applied notes that touch NIST standards and shipping Rust code, the same Lean badges sit over quantum reductions slower than brute force (000007), quantum password proofs that collapse after 80,700 logins (000005), modified NIST finalists that assume away their own unforgeability (000006), constant-time proofs that leak decrypted ML-KEM secrets on Apple M2 silicon (000003), and an 88-standard specification library with an estimated 80 to 170 undocumented omissions (000014).</p> \n<p>Dumping 222 dense notes in one release ensures that titles and “proved in Lean” badges travel far faster than anyone can check the fine print. A formal proof only guarantees that a conclusion follows from its definitions and assumptions. Deciding whether those definitions match real hardware, whether the assumptions hold up, and whether the bounds mean anything at real sizes is still design-level cryptographic judgment.</p></blockquote>",
+   "date_published": "2026-12-24T12:12:53+00:00",
+   "authors": [
+    {
+     "name": "Bruce Schneier"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b912e1f8",
+   "_first_seen": "2026-12-24T12:47:31+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b913860f": {
+   "title": "Nvidia Jetson: US-Chips in iranischen Drohnen entdeckt",
+   "url": "https://www.golem.de/news/nvidia-jetson-us-chips-in-iranischen-drohnen-entdeckt-2612-216713.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216713-615718-615716_rc.jpg\" width=\"416\" height=\"234\" alt=\"216713-615718-615716_rc.jpg\">US-Dienste haben Nvidia-Chips in iranischen Drohnen gefunden. Handelsverbote und Kontrollen sind offenbar sinnlos. (<a href=\"https://www.golem.de/specials/nvidia/\">Nvidia</a>, <a href=\"https://www.golem.de/specials/politik-recht/\">Politik</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216713&amp;page=1&amp;ts=1798113482\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-24T12:07:17+00:00",
+   "authors": [
+    {
+     "name": "Andreas Donath"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b913860f",
+   "_first_seen": "2026-12-24T12:47:31+00:00"
   }
  }
 }
