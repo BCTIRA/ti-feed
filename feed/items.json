@@ -1,51 +1,12 @@
 {
- "updated": "2026-12-24T09:30:04+00:00",
+ "updated": "2026-12-24T10:20:00+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-23T11:55:07+00:00",
-  "newest": "2026-12-24T09:28:31+00:00",
-  "new_items": 4
+  "oldest": "2026-12-23T12:13:55+00:00",
+  "newest": "2026-12-24T10:06:52+00:00",
+  "new_items": 8
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7644422114": {
-   "title": "Handyticket.de-Ausfall: Deutschlandticket-App wieder lauffähig – Rest noch nicht",
-   "url": "https://www.heise.de/news/Handyticket-de-Ausfall-Deutschlandticket-App-wieder-lauffaehig-Rest-noch-nicht-11566013.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Handyticket-de-Ausfall-Deutschlandticket-App-wieder-lauffaehig-Rest-noch-nicht-11566013.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/2/8/8/dticketka_effekt_glitch-d23754b50d830a18.png\" alt=\"Die nach wie vor teilweise kaputte Deutschlandticket-App\"></a></p><p>Init Cloud Solutions hat ihre Deutschlandticket-App wieder zum Laufen gebracht. Es fehlen weiter Informationen über die Hintergründe des Ausfalls.</p>",
-   "date_published": "2026-12-19T09:31:30+00:00",
-   "authors": [
-    {
-     "name": "Ben Schwan"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7644422114",
-   "_first_seen": "2026-12-19T09:33:25+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764446d05b": {
-   "title": "Datenpanne bei Identitätsprüfung: Booking.com warnt vor Diebstahl von Ausweisdaten",
-   "url": "https://www.golem.de/news/datenpanne-bei-identitaetspruefung-booking-com-warnt-vor-diebstahl-von-ausweisdaten-2612-216567.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216567-614977-614975_rc.jpg\" width=\"416\" height=\"234\" alt=\"216567-614977-614975_rc.jpg\">Booking.com warnt vor einer Datenpanne bei einem Prüfdienstleister. Es könnten Ausweisdaten und Verifizierungsbilder betroffen sein. (<a href=\"https://www.golem.de/specials/booking.com/\">Booking.com</a>, <a href=\"https://www.golem.de/specials/datenschutz/\">Datenschutz</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216567&amp;page=1&amp;ts=1797674881\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-19T10:09:35+00:00",
-   "authors": [
-    {
-     "name": "Andreas Donath"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764446d05b",
-   "_first_seen": "2026-12-19T10:28:52+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76444166c6": {
-   "title": "Nürburgring: BYD verdrängt Porsche vom Nordschleifen-Thron",
-   "url": "https://www.golem.de/news/nuerburgring-byd-verdraengt-porsche-vom-nordschleifen-thron-2612-216568.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216568-614969-614967_rc.jpg\" width=\"416\" height=\"234\" alt=\"216568-614969-614967_rc.jpg\">Porsche ist um 4,569 Sekunden langsamer: BYDs Denza Z Racing hat in der Grünen Hölle am Nürburgring einen neuen Rekord aufgestellt. (<a href=\"https://www.golem.de/specials/byd/\">BYD</a>, <a href=\"https://www.golem.de/specials/elektroauto/\">Elektroauto</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216568&amp;page=1&amp;ts=1797672841\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-19T09:39:55+00:00",
-   "authors": [
-    {
-     "name": "Tobias Költzsch"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76444166c6",
-   "_first_seen": "2026-12-19T10:28:52+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e76445afc65": {
    "title": "Arbeitsbedingungen in Rechenzentren: OVHcloud-Techniker streiken wegen Hitze und Personalmangel",
    "url": "https://www.golem.de/news/arbeitsbedingungen-in-rechenzentren-ovhcloud-techniker-streiken-wegen-hitze-und-personalmangel-2612-216570.html",
@@ -8198,6 +8159,130 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b908ffa0",
    "_first_seen": "2026-12-24T09:30:04+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b90177c7": {
+   "title": "Minister: Wildberger baut Space Invaders mit KI nach",
+   "url": "https://www.golem.de/news/minister-wildberger-baut-space-invaders-mit-ki-nach-2612-216714.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216714-615710-615708_rc.jpg\" width=\"416\" height=\"234\" alt=\"216714-615710-615708_rc.jpg\">Digitalminister Karsten Wildberger nutzt KI auch in seiner Freizeit und baute das Spiel Space Invaders in 3D nach. (<a href=\"https://www.golem.de/specials/karstenwildberger/\">Karsten Wildberger</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216714&amp;page=1&amp;ts=1798106522\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-24T10:06:52+00:00",
+   "authors": [
+    {
+     "name": "Andreas Donath"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b90177c7",
+   "_first_seen": "2026-12-24T10:20:00+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b90194ce": {
+   "title": "The AI-pilled are freaking out about recursive self-improvement, but you shouldn't",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/24/what-is-recursive-self-improvement-rsi/5317844",
+   "content_html": "As part of their long-running AI fire drill, Anthropic and OpenAI are now hyping the risk posed by recursive self-improvement, or RSI, which describes AI systems iteratively improving their own capabilities or those of their successors. Take Anthropic CEO Dario Amodei's recent remarks on the subject: \"My first concern is that, since roughly this summer, AI has been advancing drastically faster, driven primarily by AI’s growing ability to build the next generation of AI. This dynamic is called recursive self-improvement, and it is starting to happen across the industry, including at Anthropic, as we and others have described. Left unchecked, it could outrun our ability to understand and control these systems, and so must be pursued very carefully, if at all.\" He's not necessarily wrong, though the pace of recursive self-improvement would depend in part on available compute and funding. It would certainly help to have a cloud provider account with no cost controls and a credit card with no limit – the kind of financial discipline practiced at OpenAI. And since it is fair to say that we don't fully understand AI systems and that existing safeguards are not consistently reliable, one might reasonably conclude that a model left to improve itself might become more opaque and harder to control. Anthropic and OpenAI already restrict what users can see of their models' reasoning through the concealment of raw reasoning traces and what users can obtain from their models through controls that cause them to refuse certain prompts related to cryptography and cybersecurity. OpenAI CEO Sam Altman was talking about the power of RSI as far back as 2015, citing it as a reason that it's difficult to predict whether machine intelligence is a decade or a century away. And in July 2026, Google DeepMind cofounder and chair Demis Hassabis called for \"robust safeguards to maintain control of increasingly agentic, recursively self-improving systems.\" What exactly is RSI? Like artificial general intelligence (AGI), RSI lacks a clear, consistent, and measurable definition. As UC Riverside researchers have observed, \"The term is used for inference-time output revision, training loops on self-generated data, agents that rewrite their own code, and systems that autonomously conduct AI research. These differ enormously in ambition and risk profile, yet the literature’s 'self-X' vocabulary (self-refine, self-reward, self-play, self-distill, self-evolve, self-verify) obscures the differences.\" Dr. Heidy Khlaaf, chief AI scientist at the AI Now Institute, told The Register that it's difficult to discuss RSI clearly because \"those who tout RSI purposely do not define it in a falsifiable, well-defined, or verifiable way to allow us to assess this property. In fact, I would argue that RSI is purposely vague and unfalsifiable to allow companies to claim plausible deniability from regulation, whilst weaponizing it to restrict access to others to further concentrate power. So the term RSI is usually re-defined in specific contexts to serve certain narratives.\" Khlaaf said AI labs have a long history of redefining RSI, AGI, and superintelligence. \"In 2016, the primary concern and identifier was an 'AGI'-like system that achieves sample efficiency (something Jack Clark still discusses),\" Khlaaf explained. \"That being, an AI's ability to master a new task with high performance using relatively few training examples. That idea was very quickly discarded with scaling laws, where both an enormous amount of compute and data became all that's necessary to achieve the simplest of tasks.\" The idea of AGI, she said, then moved on to recursive self-improvement, which is based on the idea that an AI model can accelerate its development and improve its performance without human direction. \"Various people have pointed to code generation as being a step towards this direction, but the definition of this recursive self-improvement is vague and broad enough that one can easily ascribe any AI capabilities towards this task, and any capabilities improvement could be cherry-picked to confirm these views,\" Khlaaf said. \"Yet those who claim that RSI is inevitable dismiss credible research that demonstrates AI models collapse when trained on recursively generated data, and even more recently, how large language models exhibit robust semantic collapse when given opportunity for open-ended exploration in closed-loop settings. Ultimately, there is no falsifiable and consistent definition to RSI/AGI/Superintelligence, and over the course of the years evidence that credibly pointed to otherwise has largely been ignored.\" OpenAI describes RSI thus: \"Full recursive self-improvement is a closed development loop in which AI systems design, train, and use successive generations of models, without humans assessing the research and deciding which results to adopt or scale.\" OpenAI on December 14 said it's not pursuing RSI and that it's renaming its RSI team to dispel confusion that might arise from having a team named for a research goal the lab is ostensibly not investigating. That's perhaps for the best, given that AI researchers from Oxford University and King's College London contend RSI isn't enough to assure consistent advancement, because a closed-loop system lacks the error correction capacity of human scientific endeavor, which depends on being able to reject and recover from errant conjectures. As Hector Zenil, Abicumaran Uthamacumaran, and Luan Ozelim put it in a preprint paper released in September, \"A generated modification becomes an improvement only relative to some criterion, and the criterion itself must remain meaningful as the system changes. If the same model family supplies the proposal, the target and the judgement, a positive score can reflect increasing internal agreement rather than increasing competence with respect to the world or to an independently specified task.\" A more generic framing of that argument might be that AI models can't think outside the box as long as they're within the box. Iterations without humans Sebastian Raschka, a machine learning researcher and author, told The Register that originally, RSI referred to the ability of large language models (LLMs) to improve themselves iteratively without human intervention. \"Ideally, each generation gets better than the previous one,\" he explained. \"Today, since most research and engineering teams already use LLMs in the process, they refer to this setting as 'soft' or 'partial' RSI.\" RSI, said Raschka, can be applied to improve various parts of the training process and to enhance benchmark performance. \"It's about coming up with tweaks to those training algorithms, as well as the LLM architecture designs themselves,\" he explained. \"However, keep in mind that while the definition of RSI is somewhat binary (the system improves itself or not), in practice, it is more of a spectrum. For instance, one can have more or less efficient RSI, and the bottleneck is still the available compute.\" To illustrate that point, Raschka described an arbitrary benchmark on a scale of 0 to 100, where a current model sits at 50 and the company involved has only enough compute resources to train two or three flagship models at a time. \"Now, the RSI loop at company A may suggest an improvement that raises the benchmark from 50 to 52 after training is complete,\" he said. \"Company B may have an RSI loop that improves from 50 to 54. Another company uses an RSI-human hybrid that improves from 50 to 55, and so on. What I am trying to get at is that even if a company employs RSI, it doesn't necessarily mean it is leapfrogging the competition.\" The potential limitations of RSI appear to be similar to those posed by training on synthetic data – data generated by machine rather than data that comes from human-authored sources or real-world observation. Raschka said that presently almost all frontier models include synthetic data as part of their pre-training mix because it",
+   "date_published": "2026-12-24T10:05:55+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5317857&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b90194ce",
+   "_first_seen": "2026-12-24T10:20:00+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b902b87e": {
+   "title": "MongoDB warns of critical flaw enabling admin password resets",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/24/mondogb_headpic.jpg\" alt=\"mondogb_headpic.jpg\"></p>MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
+   "date_published": "2026-12-24T09:56:02+00:00",
+   "authors": [
+    {
+     "name": "Sergiu Gatlan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b902b87e",
+   "_first_seen": "2026-12-24T10:20:00+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b903acd9": {
+   "title": "Luftraumverletzung: Finnische Luftwaffe schießt Flugobjekt aus Richtung Russland ab",
+   "url": "https://www.golem.de/news/luftraumverletzung-finnische-luftwaffe-schiesst-flugobjekt-aus-richtung-russland-ab-2612-216715.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216715-615690-615688_rc.jpg\" width=\"416\" height=\"234\" alt=\"216715-615690-615688_rc.jpg\">Die finnische Luftwaffe hat ein Flugobjekt, das mutmaßlich aus Russland über dem eigenen Gebiet abgeschossen. (<a href=\"https://www.golem.de/specials/russland/\">Russland</a>, <a href=\"https://www.golem.de/specials/politik-recht/\">Politik</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216715&amp;page=1&amp;ts=1798105262\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-24T09:47:20+00:00",
+   "authors": [
+    {
+     "name": "Andreas Donath"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b903acd9",
+   "_first_seen": "2026-12-24T10:20:00+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b90c1dbb": {
+   "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+   "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+   "content_html": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. \n \nAccording to JFrog, the campaign involves more than 40 systematically named repositories featuring malicious pickle payloads, crafted model files, malformed SafeTensors objects, and probes for",
+   "date_published": "2026-12-24T09:43:16+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgf3vssbBX93M_FaTd-YThGeLxMkWKkykTg22m0Km31x26Sa13DPsc9kFyfjnJCyUXXUHyg5ifloutC3BeHZLe0wzezxh_vA48Mgg4mfaYgy_VOK_0IM_ses76_wc2fCnZ816z3n4Z_Emw_K09wIRoPtZFnqxwcgEQOfbXY0kjnzX0JxloX9j9cDjIZCetW/s1600/hug-ai.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b90c1dbb",
+   "_first_seen": "2026-12-24T10:20:00+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b90c1db1": {
+   "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+   "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+   "content_html": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. \n \nThe three critical-severity security flaws are listed below - \n \n \n  CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vulnerability that could allow an attacker to gain access to protected information.",
+   "date_published": "2026-12-24T09:43:16+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYVVMKV3BW5gdqSApL-NrHTGZ2vYMWhWORGAk02NGkVl5Ia8HYcDY5jA-AbCh5kAwd2mJ8tm1U9bUZW25L1OF7p9cNf-lQH4uoGnUJ3AJvM4PvSfHDfEEQjH-Gr58KEWP5OSgWyHcNZL8iYryieXb_jfc0ziqGX_mjleL-geco5YXZuc0FC3HekgaNSjxK/s1600/trellix.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b90c1db1",
+   "_first_seen": "2026-12-24T10:20:00+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b90c505d": {
+   "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
+   "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
+   "content_html": "SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October, two months after its founder, Elon Musk, said such decisions rested with the U.S. government.",
+   "date_published": "2026-12-24T09:41:27+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/png",
+     "url": "http://cms.therecord.media/uploads/Support_Forces_of_Ukraine_soldier_installing_a_Starlink_terminal_1c3952720c.png"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b90c505d",
+   "_first_seen": "2026-12-24T10:20:00+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b90ce541": {
+   "title": "HPE digs not-so-secret escape tunnel for VMware inmates",
+   "url": "https://www.theregister.com/virtualization/2026/12/24/hpe-digs-not-so-secret-escape-tunnel-for-vmware-inmates/5317345",
+   "content_html": "HPE is starting to capture disgruntled VMware customers with its VM Essentials (VME) software. Nearly 2,800 customers are running it on roughly 1.8 million cores through 1,100 plus resale partners, we're told, and HPE claims more VMware refugees – including some big names – are in the sales pipeline.  VME, which is built on a kernel-based virtual machine hypervisor and Morpheus management tech, started shipping around 18 months ago. It emerged into a troubled market after Broadcom snapped up VMware in 2023 and revised products, support structures, licenses, and more, then waved goodbye to the majority of resellers and cloud service providers (CSPs) in its sales channel.  At HPE's Discover event in Barcelona two years ago, CTO Fidelma Russo told us that VME was aimed at peripheral and new workloads rather than taking on VMware. The Register asked her at the latest event earlier this month what's changed.  \"We still ship a lot of VMware,\" she said. \"I still have a lot of great friends there.\" But those friends clearly now have competition. \"Our customers have demonstrated that in certain cases they have a preference for VME and for Morpheus,\" Russo said, adding that HPE has put in \"an incredible amount of engineering work\" and partner training since. Adoption of VME is progressing. Russo trotted out the numbers that show an increase from the 2,000 customers and one million cores HPE confirmed six months ago.  Broadcom cited 300,000 VMware customers in September last year, and claimed more than nine in ten of its largest 10,000 accounts had shifted to VMware Cloud Foundation, a subscription-based service.  Some customers, however, no longer fit the VMware mold under its new owner. Product bundles, and different licensing terms, and support changes meant some smaller and medium-sized orgs left and sought shelter from rivals Nutanix, Red Hat, and HPE.  Kristian Kerr, HPE VP for hybrid cloud channel and partner ecosystem, conceded that prizing loose an incumbent still takes work, though he said VMware's installed base had been \"hit\" by \"licensing fees\" in recent years.  He said a third of HPE's integrated private cloud solutions now ship with VM Essentials.  Many VMware partners \"have been terminated,\" Kerr noted, leaving them with large installed bases and customers who need somewhere to go. Kerr said HPE is currently talking to large enterprises about VME, including a 40,000 VM contract under negotiation.  \"I don't think there's a single customer who is not prepared to entertain a conversation about reducing their virtualization costs.\" AT&amp;T claimed VMware quoted it a 1,050 percent price rise, and some CSPs in Europe estimate a 500 to 800 percent hike. English football club Tottenham Hotspur switched to HPE and talked of saving 85 percent.  Simon Ewington, HPE's head of worldwide channels, told The Register: \"We're now winning some pretty large enterprise customers, which I think in due time will probably become references,\" he said. \"Some pretty big household names are now looking at or moving to VME.\" VME has matured, he said: new features in Morpheus 9 include centralized fleet management, agentic AI ops, bare metal as a service, advanced enterprise virtualization, software defined networking, and microsegmentation.  To grease the skids, channel partners can run VM Essentials in their own IT departments with free licenses for three years, paying only for support. HPE confirmed at Discover it has extended that offer to the end of April.  Ewington called the logic simple: get them eating their own dog food before they sell it to punters.  Promotions have done some lifting too, including 0 percent financing and $1 HPE Zerto migration licenses for 25 VMs at a time. Kerr said these have driven \"a lot of those 2,800 customers.\" HPE admitted it couldn't lay on enough training courses to meet partner demand this year, and that migration and deployment remain among the biggest challenges.  That's the awkward bit of any great escape, as someone still has to dig the tunnel. ®",
+   "date_published": "2026-12-24T09:36:04+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5317370&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b90ce541",
+   "_first_seen": "2026-12-24T10:20:00+00:00"
   }
  }
 }
