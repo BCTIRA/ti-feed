@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-24T14:31:01+00:00",
+ "updated": "2026-12-24T15:25:34+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-23T13:21:31+00:00",
-  "newest": "2026-12-24T14:19:09+00:00",
-  "new_items": 4
+  "oldest": "2026-12-23T14:45:03+00:00",
+  "newest": "2026-12-24T15:12:58+00:00",
+  "new_items": 11
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e7644625c6d": {
@@ -31,32 +31,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7644625c6a",
-   "_first_seen": "2026-12-19T15:59:25+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764463f14c": {
-   "title": "Bluetti Elite 400 im Test: Leise Powerstation mit 2600 Watt und 3,84 kWh",
-   "url": "https://www.heise.de/bestenlisten/testbericht/bluetti-elite-400-im-test-leise-powerstation-mit-2600-watt-und-384-kwh/wh2f2xz?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p>Räder und Teleskopgriff machen die 40-kg-Powerstation auf ebenem Untergrund beweglich. Im Test: USV, Effizienz und App in der Praxis.</p>",
-   "date_published": "2026-12-19T15:11:17+00:00",
-   "authors": [
-    {
-     "name": "heise online"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764463f14c",
-   "_first_seen": "2026-12-19T15:59:25+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764463f14b": {
-   "title": "Node.js 26.15.1 wird zum kritischen Sicherheitsupdate",
-   "url": "https://www.heise.de/news/Node-js-26-15-1-schliesst-kritische-Sicherheitsluecke-11566952.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Node-js-26-15-1-schliesst-kritische-Sicherheitsluecke-11566952.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/7/6/0/shutterstock_2649976727-b846c89e081c9766.jpeg\" alt=\"Warnsymbol vor digitalem Rauschen\"></a></p><p>Das Node.js-Projekt sieht sich gezwungen, während der Randzeiten die neue Version 26.15.1 zum kritischen Sicherheitsupdate zu erklären.</p>",
-   "date_published": "2026-12-19T15:11:17+00:00",
-   "authors": [
-    {
-     "name": "Niklas Engelking"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764463f14b",
    "_first_seen": "2026-12-19T15:59:25+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e76447bcf0f": {
@@ -8374,6 +8348,179 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b9282467",
    "_first_seen": "2026-12-24T14:31:01+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b9271ecc": {
+   "title": "Withings U-Scan im Test: Smarte Urinanalyse für zu Hause",
+   "url": "https://www.heise.de/bestenlisten/testbericht/withings-u-scan-im-test-smarte-urinanalyse-fuer-zu-hause/rg21l0m?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p>Urinanalyse zu Hause statt beim Arzt? Der Withings U-Scan ist ein ungewöhnliches Gesundheits-Gadget. Wir wagen den Test.</p>",
+   "date_published": "2026-12-24T15:12:58+00:00",
+   "authors": [
+    {
+     "name": "heise online"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b9271ecc",
+   "_first_seen": "2026-12-24T15:25:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b9276346": {
+   "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
+   "url": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
+   "content_html": "The move marks another significant shift by the Trump administration from the more restrained approach practiced by previous ones for fear of geopolitical blowback or online escalation between nation-states.",
+   "date_published": "2026-12-24T15:10:44+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/pentagon_dod_sign_88f707b288.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b9276346",
+   "_first_seen": "2026-12-24T15:25:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b927ba25": {
+   "title": "Trump’s AI task force tells agencies to address risks with existing laws",
+   "url": "https://fedscoop.com/trump-ai-force-agencies-risks-existing-law-memo/",
+   "content_html": "<p><img src=\"https://fedscoop.com/wp-content/uploads/sites/5/2026/12/GettyImages-2297764008.jpg\" alt=\"GettyImages-2297764008.jpg\"></p><p>The post <a href=\"https://fedscoop.com/trump-ai-force-agencies-risks-existing-law-memo/\">Trump’s AI task force tells agencies to address risks with existing laws</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
+   "date_published": "2026-12-24T15:07:35+00:00",
+   "authors": [
+    {
+     "name": "Greg Otto"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b927ba25",
+   "_first_seen": "2026-12-24T15:25:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b927c9e7": {
+   "title": "(g+) Romane, Filme, Serien: Wir leben längst in der Zukunft, die sich Science-Fiction-Autoren ausmalten",
+   "url": "https://www.golem.de/news/romane-filme-serien-wir-leben-laengst-in-der-zukunft-die-sich-science-fiction-autoren-ausmalten-2612-216703.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216703-615646-615644_rc.jpg\" width=\"416\" height=\"234\" alt=\"216703-615646-615644_rc.jpg\">Von den Jetsons bis James Bond: Die Financial Times geht der Frage nach, welche Zukunftsvisionen längst Alltag sind. Von John Thornhill (<a href=\"https://www.golem.de/specials/science-fiction/\">Science-Fiction</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216703&amp;page=1&amp;ts=1798124402\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-24T15:06:55+00:00",
+   "authors": [
+    {
+     "name": "John Thornhill"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b927c9e7",
+   "_first_seen": "2026-12-24T15:25:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b922790d": {
+   "title": "Kommentar zur KI-Kryptoanalyse: Nichts Genaues weiß man immer noch nicht",
+   "url": "https://www.heise.de/meinung/Kommentar-zur-KI-Kryptoanalyse-Nichts-Genaues-weiss-man-immer-noch-nicht-11570649.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/meinung/Kommentar-zur-KI-Kryptoanalyse-Nichts-Genaues-weiss-man-immer-noch-nicht-11570649.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/6/1/1/overlay-mixer-20261223-173541-d2fbd6bd14f4b2b8.png\" alt=\"\"></a></p><p>Zwei KI-generierte Paper heizen die Gerüchteküche um möglicherweise gebrochene ECC weiter an. Kathrin Stoll fragt sich: Ist das die Zukunft der Forschung?</p>",
+   "date_published": "2026-12-24T14:42:29+00:00",
+   "authors": [
+    {
+     "name": "Kathrin Stoll"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b922790d",
+   "_first_seen": "2026-12-24T15:25:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b9234430": {
+   "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+   "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+   "content_html": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. \n \nGuardio Labs, which shared its findings with The Hacker News ahead of publication, said the payment pages are associated with portals for parking fines, utility",
+   "date_published": "2026-12-24T14:35:17+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhaYXd2E1EcP8_1r5lOWK0Ju6qGo_Q7Be2_BqYeI96O0JtIdzmKlLxWD0qcIZdzTfaB9Oc7-E7RpQa8IlRbylpmKrmXz_w7nbczXdacm45U7gwJtKKO14vWCPeryNsPwC3LmYJUvDSj0RhJ_ol1WCcOQt7PjSwl_HNv8jpdufvjiGJNv-8nP1exU_NVrFZz/s1600/payment-skimmer.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b9234430",
+   "_first_seen": "2026-12-24T15:25:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b923440b": {
+   "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+   "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+   "content_html": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. \n \nThe people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of which time zone they worked in just by keeping track of when they replied. \n \nThat leaves the",
+   "date_published": "2026-12-24T14:35:17+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgedg8ykBoqnn0qPRnIXEJmTrq3u_WXwrjYSUB7-65yawtiIkvBOTkbojHlQ_91Li0yX14ktlxyOGTFLEQHCAg8tXVQluHDcgigRg-KsZYFmia3uNwyBCaHHGkf8AwZtk7FP8XXlN6XDN2A4dLJs6ciWjkF-OUpKAjL-Ca33UqSt1D5jNiQ4cuv2A7CPuDc/s1600/thday.png"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b923440b",
+   "_first_seen": "2026-12-24T15:25:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b923599a": {
+   "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
+   "url": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
+   "content_html": "Security culture works best when the dull, essential routines become the easiest thing for people to do.",
+   "date_published": "2026-12-24T14:34:56+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltc7b6e3fa835daba6/6b2c208f41cbf41d5ea3816e/boring-easy-freshsplash-getty-1496098052.jpg?width=1600&amp;quality=80&amp;disable=upscale"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Chris Skipworth"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b923599a",
+   "_first_seen": "2026-12-24T15:25:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b9235988": {
+   "title": "F5 Bets Agent Intent will Become a Critical Security Control",
+   "url": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
+   "content_html": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
+   "date_published": "2026-12-24T14:34:56+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltd945eed336ba764e/682dca17e1e69c4d0b21f2b8/permissions-Cybrain-AdobeStock.png?width=1600&amp;quality=80&amp;disable=upscale"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Jeffrey Schwartz"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b9235988",
+   "_first_seen": "2026-12-24T15:25:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b923a41d": {
+   "title": "Niederlande: Verkaufsverbot für Meta-Brillen, Verarbeitungsverbot für Bilddaten",
+   "url": "https://www.heise.de/news/Niederlande-Verkaufsverbot-fuer-Meta-Brillen-Verarbeitungsverbot-fuer-Bilddaten-11571571.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Niederlande-Verkaufsverbot-fuer-Meta-Brillen-Verarbeitungsverbot-fuer-Bilddaten-11571571.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/0/6/9/shutterstock_2397215569-7b8dcf5e6fb89ba5.jpeg\" alt=\"Nahaufnahme einer schwarzen Ray-Ban-Meta-Smart-Brille mit integrierter Kamera im Brillenrahmen und verspiegelten Gläsern auf einem Holztisch.\"></a></p><p>Wegen schwerer DSGVO-Verstöße und Risiken für die Privatsphäre stoppt ein Gericht in Amsterdam den Verkauf von Metas smarten Brillen.</p>",
+   "date_published": "2026-12-24T14:31:51+00:00",
+   "authors": [
+    {
+     "name": "Falk Steiner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b923a41d",
+   "_first_seen": "2026-12-24T15:25:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b923a417": {
+   "title": "Streit um Drohnen-Nutzung: SpaceX ändert Starlink-Regeln für Ukraine",
+   "url": "https://www.heise.de/news/SpaceX-Starlink-Tempolimit-in-Ukraine-teilweise-aufgehoben-11571553.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/SpaceX-Starlink-Tempolimit-in-Ukraine-teilweise-aufgehoben-11571553.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/0/6/0/shutterstock_2597107603-6de4333e0ce945e2.jpeg\" alt=\"Ukrainische Flagge, im Vordergrund ein Smartphone mit Starlink-Logo\"></a></p><p>Ein Starlink-Tempolimit sorgte für Aufruhr in der Ukraine. Betreiber SpaceX nimmt nun Stellung dazu und hebt Beschränkungen teilweise auf.</p>",
+   "date_published": "2026-12-24T14:31:51+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b923a417",
+   "_first_seen": "2026-12-24T15:25:34+00:00"
   }
  }
 }
