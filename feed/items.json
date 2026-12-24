@@ -1,40 +1,12 @@
 {
- "updated": "2026-12-24T10:20:00+00:00",
+ "updated": "2026-12-24T11:13:05+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-23T12:13:55+00:00",
-  "newest": "2026-12-24T10:06:52+00:00",
-  "new_items": 8
+  "oldest": "2026-12-23T12:39:11+00:00",
+  "newest": "2026-12-24T11:06:35+00:00",
+  "new_items": 4
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e76445afc65": {
-   "title": "Arbeitsbedingungen in Rechenzentren: OVHcloud-Techniker streiken wegen Hitze und Personalmangel",
-   "url": "https://www.golem.de/news/arbeitsbedingungen-in-rechenzentren-ovhcloud-techniker-streiken-wegen-hitze-und-personalmangel-2612-216570.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216570-614973-614971_rc.jpg\" width=\"416\" height=\"234\" alt=\"216570-614973-614971_rc.jpg\">Der Streik hat drei französische Standorte erfasst: Gefordert werden ein 200 Euro höherer Monatslohn und Hitzezuschlag. (<a href=\"https://www.golem.de/specials/streik/\">Streik</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216570&amp;page=1&amp;ts=1797677222\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-19T10:51:19+00:00",
-   "authors": [
-    {
-     "name": "Tobias Költzsch"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76445afc65",
-   "_first_seen": "2026-12-19T11:02:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76445bf1d3": {
-   "title": "Never-before-seen cyberweapon used in US water system attacks",
-   "url": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848",
-   "content_html": "The number of known malware strains designed to disrupt critical industrial systems hit double digits this year, with a newly discovered cyberweapon used in Iran-linked attacks on US water systems. Operational technology (OT) security firm Dragos spotted the tenth known strain of industrial control system (ICS) malware and named it Turntag. “Turntag can be used against all controllers, anywhere, indiscriminately, as long as they don't have security controls enabled, and it can be reached from the internet, which the ones that they targeted were,” Dragos’ adversary hunter Jay Deen told The Register. Deen focuses on Middle Eastern threat groups targeting OT infrastructure worldwide and describes Turntag as a relatively “low-sophistication” piece of malware: just two Python scripts totaling 400 lines of code. “It could be written by hand, but they probably did use an LLM to help them build it,” he told us. But low sophistication doesn’t make it ineffective. The malware doesn’t require any vulnerability to exploit, nor does it need controller management credentials. It searches for industrial controllers reachable from the internet and abuses the same native industrial protocol functions that legitimate operators use. In July 2026, a new threat group that Dragos calls Struvite targeted more than 2,000 internet-exposed Rockwell Automation programmable logic controllers (PLCs) across multiple countries, including the US, in a campaign that involved its Turntag malware. “What we saw behind the scenes: up to 100 [water utilities] were impacted,” Deen said. “And then we started seeing reports coming not just in the US water utilities, but beyond that. So we were liaising with the UK government and some of the power infrastructure that [has been] hit.” ICS malware: Stuxnet to Turntag Malware expressly designed to target industrial control systems and operational technology is a rare breed – there have only been 10 of these malicious tools ever discovered, compared to well over 1 billion unique IT malware samples with hundreds of thousands of new variants discovered every single day. However, unlike their IT counterparts, which do things like encrypt data and steal login credentials, OT and ICS malware are cyberweapons that connect the digital and physical worlds. They can cause real-world physical damage and threaten essential services, or even human safety. Researchers largely consider Stuxnet, discovered in 2010, to be the first industrial cyberweapon. It was reportedly developed in a joint operation between the US and Israel to sabotage Iran's uranium-enrichment centrifuges. In 2024, researchers discovered two new ICS-specific malware variants dubbed Fuxnet and FrostyGoop. Both were used in the Russia-Ukraine war, shutting off heat to more than 600 apartment buildings in Ukraine in one instance, and jamming communications to gas, water, and sewage network sensors in Moscow in the other. Historically, ICS malware has been time consuming and difficult to build, requiring deep operational tech knowledge and even deeper pockets. “But at number 10 and even number nine with FrostyGoop, they took a lot less effort to operationalize and have an effect in a real life situation,” Deen said. “These malware are becoming more accessible, and they're lowering the barrier of sophistication to what adversaries can then enter into the ICS landscape.” Meet Struvite In a December report, Dragos identified the threat group behind the Turntag malware campaign as Struvite. According to the OT threat hunters, the group has been targeting internet-exposed PLCs since March. In April, the FBI, CISA, and other federal agencies warned that Iranian-affiliated groups had escalated their intrusions into critical US water and energy facilities, in some cases disrupting operations by targeting internet-exposed PLCs, including Rockwell Automation's Allen-Bradley devices. While Dragos does not attribute cyberattacks to specific individuals or nation-states, it does say that Struvite has “directly impacted the water, oil and natural gas, and electric sectors throughout 2026,” and the report notes that Struvite’s Turntag malware campaign targeting PLCs does coincide with intrusions at more than 100 water utilities across the US. Security researchers have blamed these water system attacks on Iran, and attributed the PLC compromises to CyberAv3ngers, a hacktivist crew linked to Iran's Islamic Revolutionary Guard Corps (IRGC). Dragos, however, says CyberAv3ngers overlaps with the group it tracks as Bauxite, while tracking Struvite separately based on their respective OT and ICS threat profiles. One week, two waves The July water attacks ran in two waves over one week, according to Dragos’ reporting. Between July 26 and 27, miscreants compromised internet-exposed Rockwell Automation MicroLogix 1100 and 1400 controllers, changing passwords and IP addresses, which caused operators to lose visibility and control over the devices. While Dragos wasn’t able to analyze the tooling used in this first wave, the OT threat hunters say it was likely based on EtherSploit/IP, a publicly available ICS security exploitation tool designed to interact with Rockwell Automation MicroLogix controllers. The attacks targeted water and wastewater systems in at least 12 states, according to public reporting cited by Dragos. Then, between July 28 and 31, a second wave of attacks by the same attackers, this time using Turntag, hit about 300 CompactLogix controllers. Around 97 percent of the targeted controllers had at least one value altered. “This activity did not attempt to lock operators out of the controllers. Instead, Turntag modified configured values on the targeted CompactLogix controllers, which would likely have continued to run with the new values in place,” the report says. “While the first wave removed operators' view and control, the second targeted the process's integrity.” In November, a hacktivist persona calling itself The American Reckoning released a set of artifacts it claimed were tied to the July 2026 water attacks. Dragos analyzed them, and assessed “with high confidence” that they were real and used in the July campaign targeting internet-exposed Rockwell Automation PLCs. It has since designated the scripts as ICS malware called Turntag. The threat group hasn’t disappeared. “The characteristics of the attack chain is: reconnaissance, enumeration, development, and attack,” Deen said, describing Struvite’s pattern. “We saw them doing reconnaissance earlier in the year, moving into enumeration, and then into attack in July. And we're starting to see them doing reconnaissance again as of late November. So at some point, we will likely see another attack attempt. I can't predict the future, but it's likely that they will operationalize again.” ®",
-   "date_published": "2026-12-19T10:40:45+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5294407&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76445bf1d3",
-   "_first_seen": "2026-12-19T11:02:07+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e76445e7afd": {
    "title": "GPT-Live-1.2: ChatGPT tritt in die physische Welt ein",
    "url": "https://www.golem.de/news/gpt-live-1-2-chatgpt-tritt-in-die-physische-welt-ein-2612-216566.html",
@@ -46,19 +18,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e76445e7afd",
-   "_first_seen": "2026-12-19T11:58:48+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7644590f4b": {
-   "title": "Gemini Helium: Google präsentiert die nächste KI",
-   "url": "https://www.heise.de/news/Gemini-Helium-Google-praesentiert-die-naechste-KI-11566710.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Gemini-Helium-Google-praesentiert-die-naechste-KI-11566710.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/6/3/9/google-gemini-shutterstock-8ca59f6731c08865.jpeg\" alt=\"Finger schwebt über Gemini-App-Icon auf dem Smartphone-Bildschirm.\"></a></p><p>Googles neues KI-Modell Gemini Helium soll seinen Vorgänger Hydrogen in bestimmten Punkten deutlich toppen.</p>",
-   "date_published": "2026-12-19T11:12:07+00:00",
-   "authors": [
-    {
-     "name": "Niklas Engelking"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7644590f4b",
    "_first_seen": "2026-12-19T11:58:48+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e7644525ec6": {
@@ -8283,6 +8242,60 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b90ce541",
    "_first_seen": "2026-12-24T10:20:00+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b91a7804": {
+   "title": "20 Jahre Twilight Princess: Erst kein Fisch an der Angel, dann wieder im Zelda-Fieber",
+   "url": "https://www.golem.de/news/20-jahre-twilight-princess-erst-kein-fisch-an-der-angel-dann-wieder-im-zelda-fieber-2612-216559.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216559-614928-614926_rc.jpg\" width=\"416\" height=\"234\" alt=\"216559-614928-614926_rc.jpg\">Link als Wolf und Schwertkämpfe zu Pferd: Twilight Princess war vor 20 Jahren ein ungewöhnliches Zelda - und begeistert mich, trotz zähen Einstiegs, auch beim Wiederspielen. Von Sönke Siemens und Benedikt Plass-Fleßenkämper (<a href=\"https://www.golem.de/specials/zelda/\">Zelda</a>, <a href=\"https://www.golem.de/specials/nintendo/\">Nintendo</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216559&amp;page=1&amp;ts=1798110002\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-24T11:06:35+00:00",
+   "authors": [
+    {
+     "name": "Sönke Siemens"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b91a7804",
+   "_first_seen": "2026-12-24T11:13:05+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b91af8c0": {
+   "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+   "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/09/Windows.jpg\" alt=\"Windows.jpg\"></p>Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
+   "date_published": "2026-12-24T11:02:33+00:00",
+   "authors": [
+    {
+     "name": "Sergiu Gatlan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b91af8c0",
+   "_first_seen": "2026-12-24T11:13:05+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b9060b15": {
+   "title": "Exponential Moving Average: Naughty-or-nice behavioral smoothing for optimizing sleigh deliveries",
+   "url": "https://www.theregister.com/databases/2026/12/24/exponential-moving-average-naughty-or-nice-behavioral-smoothing-for-optimizing-sleigh-deliveries/5317675",
+   "content_html": "Strip away the festive magic, and Christmas is really just a massive data problem. The Register asked top database experts how they would build the North Pole's gifting system. First, we heard from DuckLabs CEO Hannes Mühleisen on how best to collate meaningful behavioral events. On Tuesday we had some last-on, first-off sleigh loading from Luigi Nardi, associate professor at Lund University and founder and CEO of DBtune. Then we had an ACID-compliant solution from Andy Pavlo, VP of research at ClickHouse Labs and Professor of Databaseology at Carnegie Mellon University. Our final offering is from Alastair Turner, Postgres and Community Evangelist, Percona, with tips on how to avoid dud records, optimize data quality, and score the world's kids on a scale of terribly naughty to amazingly nice. ______________________________________________________________________________ Santa is a proven technology, \"if it's not broken, don't fix it\" kind of guy: reindeer, sleigh… check. So, for data management, that probably means he's a relational database guy. He's also forced to keep up with what's new, at least through the present requests. So, with one thing and another, I do think that Santa's tech team will be in the Just Use PostgreSQL camp. The Naughty and Nice list is probably the first encounter that anyone has with a curated dataset. It's also where data quality questions first arise. The dataset does not have to be all that complex. We'd need an identifier for each child. Geographic coordinates of the tree (or the room the tree is in), a third dimension to account for how people live stacked on each other would give a household, and a name would identify a child. Then the all-important score. Holding onto every single scorable event is going to lead to an enormous database, and take a huge batch job to aggregate in early December. Naughty/Nice scores also don't work that way. The closest algorithmic match is probably an Exponential Moving Average (EMA) – where later values have greater effect on the aggregate than earlier ones. Behaving well in October will have a greater impact on a child's chance of that massive Lego set than behaving badly in March. The intermediate state for an EMA is also conveniently small. Having feedback from the massive fleet of parents, elves on shelves, grandparents, and other sources updated into a current state table sounds like the worst nightmare for the PostgreSQL in-place approach to Multi-Version Concurrency Control (MVCC). However, if Santa is willing to accept some bloat upfront, by dropping the fill factor on the table, we can keep the bloat contained. Heap Only Tuple (HOT) updates will write the update into the same heap page, if there is space, and avoid a dead record in the indexes. For most of the year, this is a write-only system, with no read operations locking tuples and preventing the reuse of the older tuple’s space. With a generous amount of free space allocated in the table and an index on the compound identifier, that’s around 400GB for managing the famous list and the overhead of the frequent updates. The list of requests is going to be more space-intensive. What needs to be in the database is a sorted list of request items for each child, with the requests standardized in some way. This is an area where LLMs, or at least embedding models, may have some value. You can build a list of what the elves know how to make and produce an embedding vector for each item. Depending on how long that list is, it may be worth indexing it, or a sequential search may be good enough over a few thousand items. Then produce an embedding vector for each request and, through the magic of vector similarity, figure out which item the child is talking about. The real magic is, of course, in the embedding model, which the AI elves will have to fine-tune to ensure it knows about the latest toy trends. Raw text of the requests can be stored in cheap and deep object storage for reprocessing when either the product list or the model changes. Producing the embedding vectors can be scaled out across a fleet of GPU-equipped hosts, and the vector search can be scaled out across a set of read replicas of the database. This will account for most of the compute requirement, dwarfing the kit needed to run the primary database. If there's a convenient northpole-1 cloud region, a lot of it could be spun up just for the request list update job. ®",
+   "date_published": "2026-12-24T10:35:50+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5317688&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b9060b15",
+   "_first_seen": "2026-12-24T11:13:05+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b9070ad1": {
+   "title": "Satelliteninternet im Ukraine-Krieg: SpaceX erklärt Starlink-Drosselung mit Drohnennutzung",
+   "url": "https://www.golem.de/news/satelliteninternet-im-ukraine-krieg-spacex-erklaert-starlink-drosselung-mit-drohnennutzung-2612-216718.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216718-615730-615728_rc.jpg\" width=\"416\" height=\"234\" alt=\"216718-615730-615728_rc.jpg\">Laut SpaceX wurden für die Steuerung von Drohnen kommerzielle statt der autorisierten militärischen Starlink-Terminals eingesetzt. (<a href=\"https://www.golem.de/specials/ukraine-krieg/\">Ukrainekrieg</a>, <a href=\"https://www.golem.de/specials/politik-recht/\">Politik</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216718&amp;page=1&amp;ts=1798107782\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-24T10:27:45+00:00",
+   "authors": [
+    {
+     "name": "Mike Faust"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b9070ad1",
+   "_first_seen": "2026-12-24T11:13:05+00:00"
   }
  }
 }
