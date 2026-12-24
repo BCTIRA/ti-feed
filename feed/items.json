@@ -1,38 +1,12 @@
 {
- "updated": "2026-12-24T18:20:07+00:00",
+ "updated": "2026-12-24T19:20:08+00:00",
  "last_snapshot": {
   "item_count": 100,
   "oldest": "2026-12-23T15:50:16+00:00",
-  "newest": "2026-12-24T17:52:43+00:00",
+  "newest": "2026-12-24T19:06:17+00:00",
   "new_items": 1
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e764475704d": {
-   "title": "Top 10: Die beste Dockingstation im Test – Strom, Bild & Daten über ein Kabel",
-   "url": "https://www.heise.de/bestenlisten/testsieger/top-10-die-beste-dockingstation-im-test-strom-bild-und-daten-per-usb-c/nvxfwxg?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p>Egal, ob Macbook oder Windows-Laptop: Anschlüsse für LAN, USB-A oder HDMI sind Mangelware. Wir zeigen die zehn besten USB-C-Dockingstations.</p>",
-   "date_published": "2026-12-19T19:13:14+00:00",
-   "authors": [
-    {
-     "name": "heise online"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764475704d",
-   "_first_seen": "2026-12-19T19:31:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764475704a": {
-   "title": "Baugenehmigung für Gigawatt-Batteriespeicher in Baden-Württemberg erteilt",
-   "url": "https://www.heise.de/news/Europas-XXL-Batteriespeicher-kommt-nach-Baden-Wuerttemberg-11567026.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Europas-XXL-Batteriespeicher-kommt-nach-Baden-Wuerttemberg-11567026.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/7/9/7/ADS-TEC-Energy_SWLB_BESS5000_Delivery_Ludwigsburg_2026-3fbd330bc62851fb.jpeg\" alt=\"Ein halbgroßer Seecontainer auf einem Tieflader. Daneben ein Kran mit vier Schwerlastschlaufen.\"></a></p><p>Ein gigantischer Batteriespeicher bei Pulverdingen soll eine Strommenge vorhalten, die dem Tagesstromverbrauch hunderttausender Einfamilienhäuser entspricht.</p>",
-   "date_published": "2026-12-19T19:13:14+00:00",
-   "authors": [
-    {
-     "name": "dpa"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764475704a",
-   "_first_seen": "2026-12-19T19:31:31+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e764488cf08": {
    "title": "iOS 27.4: Siri AI könnte auf den HomePod kommen",
    "url": "https://www.golem.de/news/ios-27-4-siri-ai-koennte-auf-den-homepod-kommen-2612-216574.html",
@@ -8591,6 +8565,19 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b93537e5",
    "_first_seen": "2026-12-24T18:20:07+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b94e5f8b": {
+   "title": "Exposed servers reveal how AI agents are going after the US government",
+   "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
+   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2296886678-1.jpg\" alt=\"GettyImages-2296886678-1.jpg\"></p><p>Autonomous AI agents running an open-source hacking framework attacked or probed 51 U.S. government organizations and broke into defense suppliers, according to research published Wednesday by SOCRadar.</p> \n \n \n \n<p>The company’s Threat Research Unit <a href=\"https://socradar.io/research/artex-agents-us-government-networks/\">based its findings</a> on five servers used by attackers that had been left exposed to the internet, which held agent transcripts, custom scripts and stolen data. Across five campaigns recorded on those servers, operators chose the targets while the agents handled scanning, exploitation and documentation.</p> \n \n \n \n<p>The majority of the activity, which grew over the past two months, was carried out with ARTEX. According to the company, a search on Nov. 4 found 1,852 exposed consoles running ARTEX or rebranded copies with names such as AntiFox, ARTEX MX and SHRIKE. A company feed counted 23,755 hosts running ARTEX and two similar frameworks across 103 countries on Dec. 21, led by the United States with 5,840.</p> \n \n \n \n<p>The company did not attribute the campaigns to one particular group, noting that the five campaigns worked in different languages. Faruk Şener, a senior threat researcher at SOCRadar, told CyberScoop in an email it “found no evidence of state direction, and the activity is equally consistent with independent actors misusing a freely available tool.”</p> \n \n \n \n<p>According to the company, intrusions from this activity reached sensitive systems owned by the U.S. government or its contractors. At a U.S. firearms manufacturer, an agent turned an exposed file-upload function into a full database dump containing orders and accounts tied to 14 U.S. government and law-enforcement email domains, and the operator took 12 gigabytes of backups and uploads. Additionally, agents executed code on systems belonging to three defense suppliers.</p> \n \n \n \n<p>At a federal health department, an agent reached the administration console of a content-syndication platform, created its own administrator account and extracted 14 password hashes.</p> \n \n \n \n<p>On a Defense Department software-development platform, agents registered under false identities, one posing as an Air Force colonel, enrolled in multi-factor authentication and obtained access tokens, though the accounts remained low-privileged.</p> \n \n \n \n<p>In another campaign, agents routed their traffic through a U.S.-based server so it appeared domestic and read files from a pre-production service at a federal fiscal agency that holds estate, bond and claims records.</p> \n \n \n \n<p>In a separate campaign, agents tested 108 credential pairs drawn from 81 government and military email domains against mail servers; none were validated.</p> \n \n \n \n<p>SOCRadar told CyberScoop it began notifying the affected organizations before it published the research.</p> \n \n \n \n<p>The most advanced activity was linked to the exploitation of <a href=\"https://cyberscoop.com/nemesiis-cve-2026-142748-microsoft-aspnet-vulnerability-exploited/\">a Microsoft Windows vulnerability known as NemesIIS</a>. In one particular instance that took advantage of the vulnerability, agents deployed web shells at a federal foreign-affairs department, gained administrator rights on a database server and exfiltrated 1,221 files, 120 of them marked “Sensitive But Unclassified.”</p> \n \n \n \n<p>The research comes as many federal agencies have dealt with cybersecurity incidents in the past few weeks. Among the affected have been <a href=\"https://www.nbcnews.com/politics/national-security/state-department-payment-tool-shuts-hack-sources-say-rcna613305\">State</a>, <a href=\"https://cyberscoop.com/fincen-investigates-cybersecurity-incident-systems-offline/\">Treasury</a>, <a href=\"https://defensescoop.com/2026/12/04/cyber-experts-call-for-accountability-following-cloud-one-breach/\">Defense</a>, <a href=\"https://www.nbcnews.com/politics/national-security/agriculture-department-breached-hackers-sources-say-rcna610497\">Agriculture</a>, and the <a href=\"https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/\">U.S. Postal Service</a>, along with <a href=\"https://cyberscoop.com/kash-patel-fbi-ncic-database-hack/\">the FBI</a>, <a href=\"https://cyberscoop.com/cia-odni-osint-data-breach/\">the CIA</a> and the <a href=\"https://cyberscoop.com/bae-systems-cybersecurity-incident-us-bankruptcy-courts/\">U.S. Courts’ bankruptcy systems</a>.</p> \n \n \n \n<p>The broader wave has been linked to widely exploited vulnerabilities and <a href=\"https://cyberscoop.com/ai-powered-cyberattacks-artex-cyberstrike-ai-xalgorix-security-hygiene/\">agentic offensive frameworks</a> that give attackers highly automated tools to leverage those vulnerabilities.</p> \n \n \n \n<p>Other research released this month found evidence of similar activity, with UK cybersecurity firm <a href=\"https://infrawatch.com/blog/artex-us-government-servers-nemesiis\">Infrawatch mapping 80 government agencies</a> affected by attackers using ARTEX to exploit the NemisIIS vulnerability.</p> \n<p>The post <a href=\"https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/\">Exposed servers reveal how AI agents are going after the US government</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
+   "date_published": "2026-12-24T19:06:17+00:00",
+   "authors": [
+    {
+     "name": "Greg Otto"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b94e5f8b",
+   "_first_seen": "2026-12-24T19:20:08+00:00"
   }
  }
 }
