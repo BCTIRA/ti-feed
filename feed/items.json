@@ -1,106 +1,12 @@
 {
- "updated": "2026-12-24T06:25:25+00:00",
+ "updated": "2026-12-24T07:40:28+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-23T10:48:07+00:00",
-  "newest": "2026-12-24T06:22:02+00:00",
-  "new_items": 2
+  "oldest": "2026-12-23T11:04:46+00:00",
+  "newest": "2026-12-24T07:32:12+00:00",
+  "new_items": 4
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7644305707": {
-   "title": "RC-Auto Arrma Limitless 120 im Test: Komplett absurd und schneller als ein echtes Auto",
-   "url": "https://www.golem.de/news/rc-auto-arrma-limitless-120-im-test-komplett-absurd-und-schneller-als-ein-echtes-auto-2612-216517.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216517-614722-614720_rc.jpg\" width=\"416\" height=\"234\" alt=\"216517-614722-614720_rc.jpg\">Der Limitless 120 soll 190 km/h schnell sein und hat mich erst einmal stutzen lassen. Ich habe mich als Laie trotzdem ans Steuer gewagt. Ein Erfahrungsbericht von Oliver Nickel (<a href=\"https://www.golem.de/specials/unterhaltung-und-hobby/\">Unterhaltung &amp; Hobby</a>, <a href=\"https://www.golem.de/specials/luefter/\">Lüfter</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216517&amp;page=1&amp;ts=1797661802\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-19T06:38:24+00:00",
-   "authors": [
-    {
-     "name": "Oliver Nickel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7644305707",
-   "_first_seen": "2026-12-19T06:44:15+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7644351305": {
-   "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
-   "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
-   "content_html": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \n \n\"This will help personalise your experience and show you better content, including more relevant ads and shopping recommendations,\" the social media giant said. \n \nThe company has described Interests as",
-   "date_published": "2026-12-19T07:21:30+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwoo4Wap-jwbcwy1IStNORHtrjfliSjkLrvdKoOZqfdkJCcMMbxAtjht0QEt5aD-3CUw2cKFgQEBGR6_UJ0ECE_K2mygff9o5wnkkaTnDz9jfM7lhGJ2dwfjHj3xP-L7TEESsFHNb7ighp6pICPDj66UMQeHl5hNmIVOgTJzFyHXQi8HUpidty6rS0w0E/s1600/muse-agen.png"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7644351305",
-   "_first_seen": "2026-12-19T07:44:16+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e76443512ee": {
-   "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
-   "content_html": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation. \n \nThe pair of vulnerabilities affects the Acronis Backup plugin for cPanel and WHM for Linux",
-   "date_published": "2026-12-19T07:21:30+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6C_sZ2CzzYizrj3pXzfsG56pdn_O9BNXwI8LtgFoCEuSK_lqoWII3akszeDsuZ4xD4L_O_Vr5Btw0xpiSPsEbdUhpPXVdpH640En2yV-0dVMKQpSCxkySJ_9G9WHQPygmhU6Y94oTZgBAqpu2S0NN0Ve1yl2NPD0RI5KMTgfpGTyHwQg8QLFosGDH5uzT/s1600/whm.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e76443512ee",
-   "_first_seen": "2026-12-19T07:44:16+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7644351bdd": {
-   "title": "»NYT«: US-Luftfahrtbehörde FAA will Fluglotsen-Aufgaben an KI übertragen",
-   "url": "https://www.spiegel.de/netzwelt/nyt-us-luftfahrtbehoerde-faa-will-fluglotsen-aufgaben-an-ki-uebertragen-a-1756f1ae-9095-4192-9c1c-70f844bbaa1d#ref=rss",
-   "content_html": "Schon jetzt unterstützt ein KI-System namens »Smart« Fluglotsen in den USA bei ihrem Job. Der Einsatz könnte ausgeweitet werden: Die FAA will die KI künftig Flugzeuge in großen Höhen offenbar selbstständig dirigieren lassen.",
-   "date_published": "2026-12-19T07:21:02+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://cdn.prod.www.spiegel.de/images/b77efed4-6d35-464f-8bfd-b226eaf15a97_w520_r2.08_fpx34_fpy44.97.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7644351bdd",
-   "_first_seen": "2026-12-19T07:44:16+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764435a474": {
-   "title": "Licht und Farben halten inne: Die Bilder der Woche 51",
-   "url": "https://www.heise.de/news/Licht-und-Farben-halten-inne-Die-Bilder-der-Woche-51-11565724.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Licht-und-Farben-halten-inne-Die-Bilder-der-Woche-51-11565724.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/1/4/9/1612_Die-Stille-des-Nordens-6ab58fce1cd0b233.jpeg\" alt=\"\"></a></p><p>Bilder, die die Zeit anhalten: Die Auswahl dieser Woche zeigt stille Momente zwischen winterlichen Gipfeln, Wäldern und Wasser.</p>",
-   "date_published": "2026-12-19T07:14:37+00:00",
-   "authors": [
-    {
-     "name": "Robin Ahrens"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764435a474",
-   "_first_seen": "2026-12-19T07:44:16+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764435a473": {
-   "title": "Kommentar: Wer programmiert hier wen arbeitslos?",
-   "url": "https://www.heise.de/meinung/Kommentar-Die-KI-Revolution-frisst-ihre-Kinder-11566522.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/meinung/Kommentar-Die-KI-Revolution-frisst-ihre-Kinder-11566522.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/5/4/4/shutterstock_1706180383_overlay_kommentar-13eb80d6d9baeab1.jpeg\" alt=\"Eine weiße Flagge mit rotem Logo und der Aufschrift Agentur für Arbeit vor einem Gebäude.\"></a></p><p>Ein Informatikstudium galt lange als Jobgarantie. Mit dem Siegeszug der KI ist diese Gewissheit dahin, meint Oliver Diedrich.</p>",
-   "date_published": "2026-12-19T07:14:37+00:00",
-   "authors": [
-    {
-     "name": "Dr. Oliver Diedrich"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764435a473",
-   "_first_seen": "2026-12-19T07:44:16+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e764449f27f": {
    "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
    "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
@@ -8251,6 +8157,65 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71baf9f2e9",
    "_first_seen": "2026-12-24T06:25:25+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71baf260dc": {
+   "title": "Elektroauto: Unsere Lieblingsautos 2026",
+   "url": "https://www.golem.de/news/elektroauto-unsere-lieblingsautos-2026-2612-216545.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216545-615557-615555_rc.jpg\" width=\"416\" height=\"234\" alt=\"216545-615557-615555_rc.jpg\">Im Jahr 2026 haben wir bei Golem von Alfa Romeo bis Xpeng mehr als 30 Elektroautos getestet - das sind die Favoriten unserer drei Autoren. Von Tobias Költzsch, Friedhelm Greis und Dirk Kunde (<a href=\"https://www.golem.de/specials/elektroauto/\">Elektroauto</a>, <a href=\"https://www.golem.de/specials/psvita/\">PS Vita</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216545&amp;page=1&amp;ts=1798097402\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-24T07:32:12+00:00",
+   "authors": [
+    {
+     "name": "Tobias Költzsch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71baf260dc",
+   "_first_seen": "2026-12-24T07:40:28+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71baf3a536": {
+   "title": "heise-Angebot: iX-Workshop: Sichere Softwareentwicklung – Schwachstellen erkennen und vermeiden",
+   "url": "https://www.heise.de/news/iX-Workshop-Sichere-Softwareentwicklung-Schwachstellen-erkennen-und-vermeiden-11550335.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/iX-Workshop-Sichere-Softwareentwicklung-Schwachstellen-erkennen-und-vermeiden-11550335.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/3/5/0/Sichere-Softwareentwicklung_ticker_1920x1080-1261a0ddbc36e68e.png\" alt=\"Schiff auf einem Fluss mit beleuchteten Ufern\"></a></p><p>Lernen Sie praxisnah, wie Sie Schwachstellen in Anwendungen gezielt vorbeugen und einen sicheren Entwicklungsprozess in Ihrem Unternehmen verankern.</p>",
+   "date_published": "2026-12-24T07:19:01+00:00",
+   "authors": [
+    {
+     "name": "Ilona Krause"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71baf3a536",
+   "_first_seen": "2026-12-24T07:40:28+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bafd3345": {
+   "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+   "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+   "content_html": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. \n \nAn attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any files the signed-in user can access, without having an account on the server.",
+   "date_published": "2026-12-24T07:02:05+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjixtVS-S8PMc0nVQ04Htqshse1AlakB-hd0dax2NEHLVX5CsB-_l0Be57NO_PdTdC12VvJym4NyjjNBAkoJjUHI-2nmewYOOVKDwi7s2RLDRQeeTgeonzbR3HEZKEXHM2Xu6yQgxRGh7J_OtR2GdCG8GCIud-3nnX1zas4sYtiCeuqwCDnUwZ4er4obSk/s1600/windows-smb.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bafd3345",
+   "_first_seen": "2026-12-24T07:40:28+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71baff2051": {
+   "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+   "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/02/API-security-risks.jpeg\" alt=\"API-security-risks.jpeg\"></p><p>Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October.</p> \n<p>The post <a href=\"https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/\">Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-24T06:40:32+00:00",
+   "authors": [
+    {
+     "name": "Eduard Kovacs"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71baff2051",
+   "_first_seen": "2026-12-24T07:40:28+00:00"
   }
  }
 }
