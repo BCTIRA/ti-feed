@@ -1,38 +1,12 @@
 {
- "updated": "2026-12-24T15:25:34+00:00",
+ "updated": "2026-12-24T16:14:37+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-23T14:45:03+00:00",
-  "newest": "2026-12-24T15:12:58+00:00",
-  "new_items": 11
+  "oldest": "2026-12-23T15:10:52+00:00",
+  "newest": "2026-12-24T16:10:58+00:00",
+  "new_items": 4
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7644625c6d": {
-   "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
-   "url": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
-   "content_html": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
-   "date_published": "2026-12-19T15:28:39+00:00",
-   "authors": [
-    {
-     "name": "Ax Sharma"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7644625c6d",
-   "_first_seen": "2026-12-19T15:59:25+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7644625c6a": {
-   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-   "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/18/konami.jpg\" alt=\"konami.jpg\"></p>Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
-   "date_published": "2026-12-19T15:28:39+00:00",
-   "authors": [
-    {
-     "name": "Bill Toulas"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7644625c6a",
-   "_first_seen": "2026-12-19T15:59:25+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e76447bcf0f": {
    "title": "Oxnard Union confirms data breach two weeks after cyberattack",
    "url": "https://databreaches.net/2026/12/19/oxnard-union-confirms-data-breach-two-weeks-after-cyberattack/",
@@ -8521,6 +8495,62 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b923a417",
    "_first_seen": "2026-12-24T15:25:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b93878e9": {
+   "title": "Top 10: Speicher für Balkonkraftwerk im Test – ohne Cloud, lokal steuerbar",
+   "url": "https://www.heise.de/bestenlisten/testsieger/top-10-speicher-fuer-balkonkraftwerk-im-test-ohne-cloud-lokal-steuerbar/9g7b03h?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p>Wir zeigen die besten Speicher für Balkonkraftwerke. Viele Modelle lassen sich inzwischen lokal über Home Assistant ansteuern.</p>",
+   "date_published": "2026-12-24T16:10:58+00:00",
+   "authors": [
+    {
+     "name": "heise online"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b93878e9",
+   "_first_seen": "2026-12-24T16:14:37+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b93aad16": {
+   "title": "Curiosity rover breaks Opportunity's record for longest operating Mars surface mission",
+   "url": "https://www.theregister.com/science/2026/12/24/curiosity-rover-breaks-opportunitys-record-for-longest-operating-mars-surface-mission/5318410",
+   "content_html": "NASA's Curiosity rover has become the longest-operating mission on the surface of Mars, breaking Opportunity's record on Wednesday, December 23. The plutonium-powered trundlebot landed in Gale Crater in 2012 and has spent the last 14 years rolling across the Martian surface. All told, the rover has operated for 5,112 Martian days, a day more than Opportunity's. Curiosity has yet to surpass the distance traveled by its predecessor – at the time of writing, the rover is just shy of 24 miles, compared to the 28.06 miles achieved by Opportunity before a dust storm ended its mission – but it did set a record-breaking elevation gain of 1 kilometer as it climbed up the slope of Mount Sharp, rising from the floor of Gale Crater. The rover began ascending the foothills of Mount Sharp two years after landing. Curiosity's longevity is due, in part, to the multi-mission radioisotope thermoelectric generator (MMRTG) that recharges the rover's batteries. The MMRTG decays over time, which means it will take increasingly longer to charge the batteries and this will eventually bring the mission to an end (unless something else breaks first). However, engineers at NASA's Jet Propulsion Laboratory are experts when it comes to eking out power from a dwindling supply – take the Voyager mission, which is approaching 50 years of operation from its RTGs. The rover and its sibling, Perseverance, have therefore benefited from multiple updates over the years. Reducing the amount of time the rover needs to be active is key, and, in 2021, the team looked into ways of combining two or three tasks – could the rover talk to an orbiter while rolling, or moving its arm? Could it take a nap if it finishes its tasks early? The answer was yes, maximizing the power supply's lifetime. The latest selfie snapped by the rover – a combination of dozens of images captured by the Mars Hand Lens Imager (MAHLI) camera on the end of the 2.5-meter-long robot arm, along with some extra from the rover's mast camera for scenery – shows visible damage from Martian rocks on the rover's wheels. According to JPL, \"while engineers closely monitor any new damage, they aren't worried … despite some punctures, the wheels have years' worth of travel in them. (And in a worst-case scenario, Curiosity could remove the damaged part of the wheel's \"tread\" and still drive on the remaining part.)\" The selfie, however, is an example of how operators are adapting to extend the rover's lifespan. The first selfie was taken in 2012 and required a careful choreography of arm motions. The process has since been adapted to reduce wear to about a day of normal science operations. NASA rover driver Joseph Carsten created and adapted the selfie process, calling the portrait and the procedure updates \"a highlight of my career.\" \"It's a testament to all the people who built and operated Curiosity that it is still collecting valuable science data, now longer than any other Mars surface mission.\" ®",
+   "date_published": "2026-12-24T15:51:45+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5318414&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b93aad16",
+   "_first_seen": "2026-12-24T16:14:37+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b93aad15": {
+   "title": "BSOD calls timeout on basketball machine",
+   "url": "https://www.theregister.com/offbeat/2026/12/24/bsod-calls-timeout-on-basketball-machine/5318389",
+   "content_html": "Today's bork is a reminder to patch .NET, or to get your ball in the net. One of the two. Spotted by eagle-eyed Register reader Mike, from the UK county of Hertfordshire, a basketball game has disgraced itself rather spectacularly in a Northern European hotel. Where there should be encouragement for children and adults alike to part with hard-earned cash, or graphics to track progress, there is instead an unmistakable blue screen with all-too-familiar white text. Of course, we say familiar, but this particular blue-screen variant has long since been removed from modern Windows versions, meaning something like Windows 7 (or an embedded version) is running behind the scenes. Mike told us that the game itself was a UNIS \"To Tha Net\" unit, featuring \"stunning graphics, immersive sound effects, and a 65-inch interactive LCD backboard.\" We're not sure that a good, old-fashioned, Windows Blue Screen of Death (BSoD) counts as \"stunning graphics.\" But at least it's something to lob basketballs at. As for the error itself, BUGCODE_USB_DRIVER suggests that something is amiss with the USB hub driver. Since the cabinet likely hasn't received an update recently, we'd have to go along with Mike's assessment (with the help of an AI assistant) that some hardware is probably no longer properly connected. After all, Windows 98 famously blue-screened live on stage during a 1998 demonstration when a USB device was plugged in, so it's good to see that a USB whoopsie can still trip up Windows all these years later. We're really not sure Windows is the best operating system for something that involves the physical interaction of In Tha Net. Certainly, it seems to have done the equivalent of taking away its ball after one impact too many. Or simply crashed to pass the time. According to Mike, \"the hotel rebooted it, so it's working now,\" which is a bit of a shame. Telling a child they can't play an arcade machine because mean old Microsoft can't produce an operating system more stable than a bowl of Jell-O is surely the tech equivalent of dodging a purchase by telling a poppet that when the truck is playing music, it means it's run out of ice cream. ®",
+   "date_published": "2026-12-24T15:51:45+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5318393&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b93aad15",
+   "_first_seen": "2026-12-24T16:14:37+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b924fbba": {
+   "title": "WhatsApp: Private Chats werden postquantensicher",
+   "url": "https://www.heise.de/news/WhatsApp-Private-Chats-werden-postquantensicher-11571579.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/WhatsApp-Private-Chats-werden-postquantensicher-11571579.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/0/7/3/whatsapp-app-icon-shutterstock-b69010bbc7f6641a.jpeg\" alt=\"Finger zeigt auf Whatsapp-App auf dem Smartphone-Bildschirm\"></a></p><p>Meta will die Umstellung seiner Dienste auf postquantensichere Verschlüsselung bis Ende 2027 vollzogen haben. Den Anfang machen Einzelchats in WhatsApp.</p>",
+   "date_published": "2026-12-24T15:31:51+00:00",
+   "authors": [
+    {
+     "name": "Kathrin Stoll"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b924fbba",
+   "_first_seen": "2026-12-24T16:14:37+00:00"
   }
  }
 }
