@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-24T13:44:08+00:00",
+ "updated": "2026-12-24T14:31:01+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-23T13:13:47+00:00",
-  "newest": "2026-12-24T13:40:38+00:00",
-  "new_items": 8
+  "oldest": "2026-12-23T13:21:31+00:00",
+  "newest": "2026-12-24T14:19:09+00:00",
+  "new_items": 4
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e7644625c6d": {
@@ -8315,6 +8315,65 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b91703f4",
    "_first_seen": "2026-12-24T13:44:08+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b92cfa69": {
+   "title": "Anthropic Claude Code: Planen dauert bald länger als Programmieren",
+   "url": "https://www.golem.de/news/anthropic-claude-code-planen-dauert-bald-laenger-als-programmieren-2612-216711.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216711-615682-615680_rc.jpg\" width=\"416\" height=\"234\" alt=\"216711-615682-615680_rc.jpg\">Boris Cherny von Anthropic meint, das Programmieren könnte schon bald weniger Zeit kosten als die Beantwortung der Frage, was überhaupt gebaut werden soll. (<a href=\"https://www.golem.de/specials/anthropic/\">Anthropic</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216711&amp;page=1&amp;ts=1798121882\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-24T14:19:09+00:00",
+   "authors": [
+    {
+     "name": "Andreas Donath"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b92cfa69",
+   "_first_seen": "2026-12-24T14:31:01+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b92e2ef6": {
+   "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+   "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/24/kfc.jpg\" alt=\"kfc.jpg\"></p>KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+   "date_published": "2026-12-24T14:08:02+00:00",
+   "authors": [
+    {
+     "name": "Bill Toulas"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b92e2ef6",
+   "_first_seen": "2026-12-24T14:31:01+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b92e6e1d": {
+   "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
+   "url": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
+   "content_html": "The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.",
+   "date_published": "2026-12-24T14:05:49+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt5e71d7a5bb01a524/673ca1e63b1c941581463a36/Breach_(1800)_Anthony_Brown_Alamy.jpg?width=1600&amp;quality=80&amp;disable=upscale"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Arielle Waldman"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b92e6e1d",
+   "_first_seen": "2026-12-24T14:31:01+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b9282467": {
+   "title": "PwC und Nvidia: Whiskey mit Jensen Huang bringt PwC-Chef Ärger ein",
+   "url": "https://www.golem.de/news/pwc-und-nvidia-whiskey-mit-jensen-huang-bringt-pwc-chef-aerger-ein-2612-216720.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216720-615734-615732_rc.jpg\" width=\"416\" height=\"234\" alt=\"216720-615734-615732_rc.jpg\">Ein Auftritt von PwC-USA-Chef Griggs mit Nvidia-Gründer Huang wirft Fragen zur Unabhängigkeit der Abschlussprüfung auf. (<a href=\"https://www.golem.de/specials/nvidia/\">Nvidia</a>, <a href=\"https://www.golem.de/specials/wirtschaft/\">Wirtschaft</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216720&amp;page=1&amp;ts=1798119781\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-24T13:50:06+00:00",
+   "authors": [
+    {
+     "name": "Andreas Donath"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b9282467",
+   "_first_seen": "2026-12-24T14:31:01+00:00"
   }
  }
 }
