@@ -1,38 +1,12 @@
 {
- "updated": "2026-12-24T17:00:48+00:00",
+ "updated": "2026-12-24T17:44:43+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-23T15:33:45+00:00",
-  "newest": "2026-12-24T16:43:28+00:00",
-  "new_items": 5
+  "oldest": "2026-12-23T15:45:20+00:00",
+  "newest": "2026-12-24T17:40:42+00:00",
+  "new_items": 2
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7644794713": {
-   "title": "Europas XXL-Batteriespeicher kommt nach Baden-Württemberg",
-   "url": "https://www.heise.de/news/Europas-XXL-Batteriespeicher-kommt-nach-Baden-Wuerttemberg-11567026.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Europas-XXL-Batteriespeicher-kommt-nach-Baden-Wuerttemberg-11567026.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/7/9/7/ADS-TEC-Energy_SWLB_BESS5000_Delivery_Ludwigsburg_2026-3fbd330bc62851fb.jpeg\" alt=\"Ein halbgroßer Seecontainer auf einem Tieflader. Daneben ein Kran mit vier Schwerlastschlaufen.\"></a></p><p>Ein gigantischer Batteriespeicher bei Pulverdingen soll eine Strommenge vorhalten, die dem Tagesstromverbrauch hunderttausender Einfamilienhäuser entspricht.</p>",
-   "date_published": "2026-12-19T17:02:10+00:00",
-   "authors": [
-    {
-     "name": "dpa"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7644794713",
-   "_first_seen": "2026-12-19T17:26:37+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e764479470e": {
-   "title": "Student rekonstruiert mit GPT 6.3 geschredderte Dokumente zu 90 Prozent",
-   "url": "https://www.heise.de/news/Student-rekonstruiert-mit-GPT-6-3-geschredderte-Dokumente-zu-90-Prozent-11567040.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Student-rekonstruiert-mit-GPT-6-3-geschredderte-Dokumente-zu-90-Prozent-11567040.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/8/0/4/Epstein-Schredder-6e3cf8f1220e8e34.png\" alt=\"Ausdruck einer Hotelbuchung, geschreddert und zusammengesetzt per KI.\"></a></p><p>Ein Stanford-Student hat einen Teil der öffentlichen Epstein-Akten aus einem PDF des FBI zu weiten Teilen lesbar gemacht. Sie sind weiterhin geschwärzt.</p>",
-   "date_published": "2026-12-19T17:02:10+00:00",
-   "authors": [
-    {
-     "name": "Nico Ernst"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e764479470e",
-   "_first_seen": "2026-12-19T17:26:37+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e764475704d": {
    "title": "Top 10: Die beste Dockingstation im Test – Strom, Bild & Daten über ein Kabel",
    "url": "https://www.heise.de/bestenlisten/testsieger/top-10-die-beste-dockingstation-im-test-strom-bild-und-daten-per-usb-c/nvxfwxg?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -8576,6 +8550,32 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b93eb771",
    "_first_seen": "2026-12-24T17:00:48+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b9368bd6": {
+   "title": "Pentagon unveils new cyber strategy that highlights AI threats and opportunities",
+   "url": "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/",
+   "content_html": "<p><img src=\"https://defensescoop.com/wp-content/uploads/sites/8/2023/12/Generative-AI.jpg\" alt=\"Generative-AI.jpg\"></p><p>The post <a href=\"https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/\">Pentagon unveils new cyber strategy that highlights AI threats and opportunities</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
+   "date_published": "2026-12-24T17:40:42+00:00",
+   "authors": [
+    {
+     "name": "Greg Otto"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b9368bd6",
+   "_first_seen": "2026-12-24T17:44:43+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b93264fc": {
+   "title": "How Hackers Are Stealing Your Deepest Secrets and AI is Helping",
+   "url": "https://databreaches.net/2026/12/24/how-hackers-are-stealing-your-deepest-secrets-and-ai-is-helping/",
+   "content_html": "Tawnell D. Hobbs, Danielle Ivory, and Yanan Sun report: In June, a group of international cybercriminals unleashed an artificial intelligence agent on a small hospital in rural Missouri. The A.I. analyzed troves of data and found the most sensitive information: financials, employee files and thousands of medical records, including photos of naked patients. The hackers,...",
+   "date_published": "2026-12-24T17:02:40+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b93264fc",
+   "_first_seen": "2026-12-24T17:44:43+00:00"
   }
  }
 }
