@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-25T22:35:36+00:00",
+ "updated": "2026-12-25T23:24:53+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-24T10:06:52+00:00",
-  "newest": "2026-12-25T22:05:39+00:00",
+  "oldest": "2026-12-24T10:27:45+00:00",
+  "newest": "2026-12-25T23:08:45+00:00",
   "new_items": 1
  },
  "items": {
@@ -8636,6 +8636,26 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b9cb780b",
    "_first_seen": "2026-12-25T22:35:36+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b9cfd737": {
+   "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+   "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+   "content_html": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. \n \nThe five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance",
+   "date_published": "2026-12-25T23:08:45+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha71F6gEIq3KLJzbk5w4PMcjDpVN5Dx6Lf_dwRSQZfAg-78sWmGbcYJdefTaZXK70mWMKnATdcLr0WIwnetOghUVFI3lL1WRd7lrTomhy59uT5__oADJLWPXEv5mbVo7wyMzHBIDYGACCKrZlp3WLGZyz_aFJCdD3sgv02YSgYPxIS1nOdsJaGvbTPTr5H/s1600/1000132574.png"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b9cfd737",
+   "_first_seen": "2026-12-25T23:24:53+00:00"
   }
  }
 }
