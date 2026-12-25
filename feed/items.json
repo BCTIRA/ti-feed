@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-25T07:46:23+00:00",
+ "updated": "2026-12-25T08:37:53+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-23T17:24:22+00:00",
-  "newest": "2026-12-25T07:08:42+00:00",
-  "new_items": 2
+  "oldest": "2026-12-23T18:38:50+00:00",
+  "newest": "2026-12-25T08:23:23+00:00",
+  "new_items": 5
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e7644b3ca3f": {
@@ -8657,6 +8657,75 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b97f7ef2",
    "_first_seen": "2026-12-25T07:46:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b9767f88": {
+   "title": "iPhone neu einrichten: Elf Tipps für Neulinge",
+   "url": "https://www.spiegel.de/netzwelt/gadgets/iphone-neu-einrichten-elf-tipps-fuer-neulinge-a-bd4db982-e9e8-4456-942d-7136399585f7#ref=rss",
+   "content_html": "Unterm Tannenbaum lag ein neues iPhone? Dann haben Sie jetzt ein paar Dinge zu tun. Unser Smartphone-Experte erklärt, welche Einstellungen er zuerst ändert.",
+   "date_published": "2026-12-25T08:23:23+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/14340af5-6aa4-4458-ad12-3e9251308278_w520_r2.08_fpx47.99_fpy50.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b9767f88",
+   "_first_seen": "2026-12-25T08:37:53+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b9767f85": {
+   "title": "Android-Handy einrichten: Zehn Tipps für das neue Smartphone",
+   "url": "https://www.spiegel.de/netzwelt/gadgets/android-handy-einrichten-zehn-tipps-fuer-das-neue-smartphone-a-32c12cc1-cc01-4ec2-a657-2ab273884b50#ref=rss",
+   "content_html": "Unterm Tannenbaum lag ein Android-Smartphone? Dann empfiehlt unser Experte einige Feineinstellungen. So finden Sie Ihr Gerät im Notfall, behalten die Übersicht über Ihre Fotos – und schlafen womöglich besser.",
+   "date_published": "2026-12-25T08:23:23+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/4138889e-4f36-48ab-9c8d-d7e6d83d3303_w520_r2.08_fpx61.49_fpy50.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b9767f85",
+   "_first_seen": "2026-12-25T08:37:53+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b977b5c8": {
+   "title": "Anzeige: Huawei bringt mechanische Blutdruckmessung ans Handgelenk",
+   "url": "https://www.golem.de/news/anzeige-huawei-bringt-mechanische-blutdruckmessung-ans-handgelenk-2612-216620.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216620-615230-615228_rc.jpg\" width=\"416\" height=\"234\" alt=\"216620-615230-615228_rc.jpg\">Die Huawei Watch D3 kommt mit einem Mikropumpensystem, das eine verlässliche Blutdruckmessung ermöglicht - ganz ohne klassische Oberarmmanschette. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>, <a href=\"https://www.golem.de/specials/huawei/\">Huawei</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216620&amp;page=1&amp;ts=1798185602\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-25T08:10:38+00:00",
+   "authors": [
+    {
+     "name": "Huawei"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b977b5c8",
+   "_first_seen": "2026-12-25T08:37:53+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b9700e0f": {
+   "title": "Neu in .NET 11.0 [3]: Support für 24 Monate, aber nicht für alle Teile",
+   "url": "https://www.heise.de/blog/Neu-in-NET-11-0-3-Support-fuer-24-Monate-aber-nicht-fuer-alle-Teile-11569367.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/blog/Neu-in-NET-11-0-3-Support-fuer-24-Monate-aber-nicht-fuer-alle-Teile-11569367.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/9/8/7/dotnet-sign-f6c3faf94630d972.jpeg\" alt=\"Verkehrsschild mit Aufschrift .NET\"></a></p><p>.NET 11.0 ist eine Version mit Standard Term Support (STS) für 24 Monate. Für einige Bibliotheken ist der Support aber deutlich kürzer.</p>",
+   "date_published": "2026-12-25T08:07:03+00:00",
+   "authors": [
+    {
+     "name": "Dr. Holger Schwichtenberg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b9700e0f",
+   "_first_seen": "2026-12-25T08:37:53+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b9700e0c": {
+   "title": "30 Jahre „Mario Kart 64“: Liebe auf den ersten Drift",
+   "url": "https://www.heise.de/hintergrund/30-Jahre-Mario-Kart-64-Liebe-auf-den-ersten-Drift-11565706.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/30-Jahre-Mario-Kart-64-Liebe-auf-den-ersten-Drift-11565706.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/1/4/0/Artwork_02-2b323ac9af5b7b2b.jpeg\" alt=\"Mehrere Charaktere fahren Rennkarts auf einer asphaltierten Strecke\"></a></p><p>1996 ließ Nintendo einige seiner bekanntesten Figuren mit Vollgas in der 3D-Zukunft ankommen. „Mario Kart 64“ stellte Freundschaften auf eine sehr harte Probe.</p>",
+   "date_published": "2026-12-25T08:07:03+00:00",
+   "authors": [
+    {
+     "name": "Paul Kautz"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b9700e0c",
+   "_first_seen": "2026-12-25T08:37:53+00:00"
   }
  }
 }
