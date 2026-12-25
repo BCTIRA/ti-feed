@@ -1,25 +1,12 @@
 {
- "updated": "2026-12-25T17:59:41+00:00",
+ "updated": "2026-12-25T19:36:06+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-24T09:47:20+00:00",
-  "newest": "2026-12-25T17:54:56+00:00",
-  "new_items": 1
+  "oldest": "2026-12-24T10:05:55+00:00",
+  "newest": "2026-12-25T19:14:51+00:00",
+  "new_items": 2
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7644e76080": {
-   "title": "Top 10: Die beste Powerstation im Test – Energie für Stromausfall & Camping",
-   "url": "https://www.heise.de/bestenlisten/testsieger/top-10-die-beste-powerstation-im-test-energie-fuer-stromausfall-und-camping/1f379f0?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p>Mobile Solargeneratoren liefern netzunabhängig Strom – unterwegs oder daheim. Wir zeigen die besten zehn Powerstations aus über 60 Tests.</p>",
-   "date_published": "2026-12-20T19:11:35+00:00",
-   "authors": [
-    {
-     "name": "heise online"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7644e76080",
-   "_first_seen": "2026-12-20T19:37:28+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7644f89933": {
    "title": "Google-Mutter Alphabet zahlt kaum Steuern in Europa",
    "url": "https://www.spiegel.de/netzwelt/google-mutter-alphabet-zahlt-kaum-steuern-in-europa-a-9f3919f6-9a7e-44d0-a42b-a8c0aafa9d4c#ref=rss",
@@ -8631,6 +8618,39 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b9a433fb",
    "_first_seen": "2026-12-25T17:59:41+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b9be4596": {
+   "title": "Kleiner Akku, keine Federgabel, viel Fahrspaß: Die 10 besten leichten E-Bikes",
+   "url": "https://www.heise.de/bestenlisten/testsieger/bestes-leichtes-e-bike-im-test-die-top-10/j2zddqy?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p>Ein leichtes E-Bike fährt sich fast wie ein normales Fahrrad und lässt sich auch mal die Treppe hochtragen. Wir zeigen die zehn besten aus unseren Tests.</p>",
+   "date_published": "2026-12-25T19:14:51+00:00",
+   "authors": [
+    {
+     "name": "heise online"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b9be4596",
+   "_first_seen": "2026-12-25T19:36:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b9b8ea27": {
+   "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+   "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+   "content_html": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \n \n\"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall,\" Censys researchers Andrew Northern and",
+   "date_published": "2026-12-25T18:36:44+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAXWFfXP2r9CM4SreXKkXvFunBN8DqblHrS3vnr_PTPAE1XTVu5KhNBmNuF1-s2szW22ejXm9BJ7GqNiNld_6kiXiX_IwKOJiOndlRzxOx1vAQ4aeCTkBbDR5ErJRd8MOxsj2iNEZ5G0omMfc1jN5RC3xJCFVfPmDe0zlW_NFQf43O1AxNeiG4iPR87IZt/s1600/wordpress-exploit.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b9b8ea27",
+   "_first_seen": "2026-12-25T19:36:06+00:00"
   }
  }
 }
