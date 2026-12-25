@@ -1,64 +1,12 @@
 {
- "updated": "2026-12-25T14:48:37+00:00",
+ "updated": "2026-12-25T15:28:12+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-24T06:40:32+00:00",
-  "newest": "2026-12-25T14:38:26+00:00",
-  "new_items": 2
+  "oldest": "2026-12-24T07:32:12+00:00",
+  "newest": "2026-12-25T15:25:15+00:00",
+  "new_items": 3
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7644dc4fb6": {
-   "title": "Stuttgarter Impulse: Mehrheit gegen zentrale Datenschutzaufsicht",
-   "url": "https://www.heise.de/news/Stuttgarter-Impulse-Mehrheit-gegen-zentrale-Datenschutzaufsicht-11547324.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Stuttgarter-Impulse-Mehrheit-gegen-zentrale-Datenschutzaufsicht-11547324.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/8/2/6/shutterstock_2776316347-5e576898f25b71af.jpeg\" alt=\"Waage und Gerichtshammer\"></a></p><p>Die Landesdatenschützer haben Stellungnahmen zu ihren Vorschlägen ausgewertet. Demnach sind die meisten für die föderale Aufsicht. Der Bund plant das Gegenteil.</p>",
-   "date_published": "2026-12-20T15:19:19+00:00",
-   "authors": [
-    {
-     "name": "Marie-Claire Koch"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7644dc4fb6",
-   "_first_seen": "2026-12-20T15:32:57+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7644dc4fb2": {
-   "title": "Großformat-3D-Drucker für 350 Euro: Bambu Lab A2L Combo druckt präzise",
-   "url": "https://www.heise.de/bestenlisten/testbericht/grossformat-3d-drucker-fuer-350-euro-bambu-lab-a2l-combo-druckt-praezise/3xzcjrd?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p>Offener Bauraum, viel Platz auf der Druckplatte und gewohnt hervorragende Qualität von Drucken, Hardware und Software. Ist der A2L perfekt für den Hobbykeller?</p>",
-   "date_published": "2026-12-20T15:19:19+00:00",
-   "authors": [
-    {
-     "name": "heise online"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7644dc4fb2",
-   "_first_seen": "2026-12-20T15:32:57+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7644dd5ad3": {
-   "title": "Siri: Apple sucht Forscher für KI-Agenten auf dem iPhone",
-   "url": "https://www.golem.de/news/siri-apple-sucht-forscher-fuer-ki-agenten-auf-dem-iphone-2612-216584.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216584-615071-615069_rc.jpg\" width=\"416\" height=\"234\" alt=\"216584-615071-615069_rc.jpg\">Apple entwickelt offenbar KI-Agenten, die Aufgaben direkt auf dem iPhone erledigen. (<a href=\"https://www.golem.de/specials/siri/\">Siri</a>, <a href=\"https://www.golem.de/specials/apple/\">Apple</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216584&amp;page=1&amp;ts=1797778981\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-20T15:07:25+00:00",
-   "authors": [
-    {
-     "name": "Andreas Donath"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7644dd5ad3",
-   "_first_seen": "2026-12-20T15:32:57+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7644dde9cf": {
-   "title": "Wero übertrifft Erwartungen: Mehr Nutzer und Ausbau in Europa",
-   "url": "https://www.heise.de/news/Wero-uebertrifft-Erwartungen-Mehr-Nutzer-und-Ausbau-in-Europa-11567284.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Wero-uebertrifft-Erwartungen-Mehr-Nutzer-und-Ausbau-in-Europa-11567284.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/9/2/6/shutterstock_2662120999-ba9a5b385f1a0ae3.jpeg\" alt=\"Wero-App auf einem Smartphone\"></a></p><p>Die Paypal-Alternative Wero erreicht in Deutschland 12,6 Millionen Registrierungen. Sie soll stärker mit Systemen in Südeuropa und Skandinavien zusammenspielen.</p>",
-   "date_published": "2026-12-20T15:01:23+00:00",
-   "authors": [
-    {
-     "name": "Stefan Krempl"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7644dde9cf",
-   "_first_seen": "2026-12-20T15:32:57+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7644d4020c": {
    "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
    "url": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
@@ -8563,6 +8511,45 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b997f806",
    "_first_seen": "2026-12-25T14:48:37+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b9a9a703": {
+   "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+   "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/25/malicious-linux.jpg\" alt=\"malicious-linux.jpg\"></p>Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+   "date_published": "2026-12-25T15:25:15+00:00",
+   "authors": [
+    {
+     "name": "Lawrence Abrams"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b9a9a703",
+   "_first_seen": "2026-12-25T15:28:12+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b9aa9ac3": {
+   "title": "Überwachungskamera mit Flutlicht: Reolink Trackflex Floodlight WiFi im Test",
+   "url": "https://www.heise.de/bestenlisten/testbericht/ueberwachungskamera-mit-flutlicht-reolink-trackflex-floodlight-wifi-im-test/6n2hq4z?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p>Zwei Objektive, Schwenkkopf, 3000 Lumen Flutlicht und lokale KI-Suche: Wie gut überwacht die Reolink Trackflex Floodlight WiFi Einfahrt und Hof?</p>",
+   "date_published": "2026-12-25T15:13:49+00:00",
+   "authors": [
+    {
+     "name": "heise online"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b9aa9ac3",
+   "_first_seen": "2026-12-25T15:28:12+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b9ab6e4d": {
+   "title": "Trump akzeptiert KI-Chip-Exportverbote, China droht mit Vergeltung",
+   "url": "https://www.heise.de/news/Trump-akzeptiert-KI-Chip-Exportverbote-China-droht-mit-Vergeltung-11571771.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Trump-akzeptiert-KI-Chip-Exportverbote-China-droht-mit-Vergeltung-11571771.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/1/7/1/shutterstock_677261236-92f06cff4bca987e.jpeg\" alt=\"Donald Trump\"></a></p><p>Trump will trotz wirtschaftlicher Bedenken schärfere Exportkontrollen unterzeichnen. Auch europäische Chipausrüster wie ASML geraten unter Druck.</p>",
+   "date_published": "2026-12-25T15:04:13+00:00",
+   "authors": [
+    {
+     "name": "Hartmut Gieselmann"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b9ab6e4d",
+   "_first_seen": "2026-12-25T15:28:12+00:00"
   }
  }
 }
