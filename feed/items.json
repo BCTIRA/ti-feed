@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-25T17:26:23+00:00",
+ "updated": "2026-12-25T17:59:41+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-24T09:43:16+00:00",
-  "newest": "2026-12-25T17:25:25+00:00",
-  "new_items": 5
+  "oldest": "2026-12-24T09:47:20+00:00",
+  "newest": "2026-12-25T17:54:56+00:00",
+  "new_items": 1
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e7644e76080": {
@@ -8611,6 +8611,26 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b9a15fa2",
    "_first_seen": "2026-12-25T17:26:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b9a433fb": {
+   "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+   "content_html": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. \n \nIt called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected. \n \n\"Earlier this morning we detected a deposit processing bug that was exploited",
+   "date_published": "2026-12-25T17:54:56+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinwm3y8LfpqK5yBdVrADlCuclNW6CMaQg_ThVBlHm4eMBPbGTuIcS7RPZGAVA3dGkWgGnYVsfC-u8YnBgorEJaY8enRkAuddQ88W0bdneXefLTA_bXqtevEIM2ira0MwjSK89ksAFxOWJpRSzKWQ2fTJAWuVm7Tav0n2HTSNuX7eW0ZMyoREYJhjqZ8Wk/s1600/COINBASE.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b9a433fb",
+   "_first_seen": "2026-12-25T17:59:41+00:00"
   }
  }
 }
