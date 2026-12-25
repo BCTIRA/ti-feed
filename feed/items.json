@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-25T15:28:12+00:00",
+ "updated": "2026-12-25T16:09:45+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-24T07:32:12+00:00",
-  "newest": "2026-12-25T15:25:15+00:00",
+  "oldest": "2026-12-24T08:39:09+00:00",
+  "newest": "2026-12-25T16:07:42+00:00",
   "new_items": 3
  },
  "items": {
@@ -53,19 +53,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e7644d6386c",
-   "_first_seen": "2026-12-20T16:51:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7644d276ef": {
-   "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
-   "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/10/08/Hacker_prison.jpg\" alt=\"Hacker_prison.jpg\"></p>A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
-   "date_published": "2026-12-20T15:40:07+00:00",
-   "authors": [
-    {
-     "name": "Bill Toulas"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7644d276ef",
    "_first_seen": "2026-12-20T16:51:23+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e7644e9fbc9": {
@@ -8550,6 +8537,45 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b9ab6e4d",
    "_first_seen": "2026-12-25T15:28:12+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b9adf58d": {
+   "title": "Nvidia und Super Micro: Serverattrappen sollen Schmuggel von Nvidia-Chip erlaubt haben",
+   "url": "https://www.golem.de/news/nvidia-und-super-micro-serverattrappen-sollen-schmuggel-von-nvidia-chip-erlaubt-haben-2612-216728.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216728-615778-615776_rc.jpg\" width=\"416\" height=\"234\" alt=\"216728-615778-615776_rc.jpg\">US-Behörden werfen Beschäftigten von Super Micro vor, Nvidia-Chips über Umwege nach China geschleust zu haben. (<a href=\"https://www.golem.de/specials/nvidia/\">Nvidia</a>, <a href=\"https://www.golem.de/specials/server/\">Server</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216728&amp;page=1&amp;ts=1798214641\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-25T16:07:42+00:00",
+   "authors": [
+    {
+     "name": "Andreas Donath"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b9adf58d",
+   "_first_seen": "2026-12-25T16:09:45+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b9ae3a0d": {
+   "title": "Seoul National University Hospital payment agency hacked… some patient information leaked",
+   "url": "https://databreaches.net/2026/12/25/seoul-national-university-hospital-payment-agency-hacked-some-patient-information-leaked/",
+   "content_html": "Eum Young-tae reports: The card payment processing agency for Seoul National University Hospital has been hacked, leading to the leak of some patients’ personal information. According to a notice posted on the Seoul National University Hospital website on the 24th, an unauthorized outsider gained access to the merchant system of Korea Payment Network, the hospital’s...",
+   "date_published": "2026-12-25T16:04:32+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b9ae3a0d",
+   "_first_seen": "2026-12-25T16:09:45+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b9a8851d": {
+   "title": "Oft ungeplant: Supercomputer Jupiter fiel 2026 für Wochen aus",
+   "url": "https://www.golem.de/news/oft-ungeplant-supercomputer-jupiter-fiel-2026-fuer-wochen-aus-2612-216729.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216729-615806-615804_rc.jpg\" width=\"416\" height=\"234\" alt=\"216729-615806-615804_rc.jpg\">Die Administration eines Supercomputers ist nicht trivial. Jupiter musste 2026 mehrfach ungeplant abgeschaltet werden. (<a href=\"https://www.golem.de/specials/supercomputer/\">Supercomputer</a>, <a href=\"https://www.golem.de/specials/computer/\">Computer</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216729&amp;page=1&amp;ts=1798212841\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-25T15:38:27+00:00",
+   "authors": [
+    {
+     "name": "Johannes Hiltscher"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b9a8851d",
+   "_first_seen": "2026-12-25T16:09:45+00:00"
   }
  }
 }
