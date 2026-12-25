@@ -1,60 +1,12 @@
 {
- "updated": "2026-12-25T16:09:45+00:00",
+ "updated": "2026-12-25T16:50:05+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-24T08:39:09+00:00",
-  "newest": "2026-12-25T16:07:42+00:00",
+  "oldest": "2026-12-24T09:09:24+00:00",
+  "newest": "2026-12-25T16:36:12+00:00",
   "new_items": 3
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7644d4020c": {
-   "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
-   "url": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
-   "content_html": "Recent warnings about cryptographic weaknesses have security leaders accelerating the post-quantum cryptography migration plans, but moving faster without breaking things is hard.",
-   "date_published": "2026-12-20T16:47:33+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltecb7c262cbfa9b05/64f171cf2263b30895ad2627/race_car-James_Forrester-Alamy.jpg?width=1600&amp;quality=80&amp;disable=upscale"
-    }
-   ],
-   "authors": [
-    {
-     "name": "Jeffrey Schwartz"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7644d4020c",
-   "_first_seen": "2026-12-20T16:51:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7644d41309": {
-   "title": "Meta Muse Glimmer 1.5: Neues offenes KI-Modell für Coding",
-   "url": "https://www.heise.de/news/Meta-Muse-Glimmer-1-5-Neues-offenes-KI-Modell-fuer-Coding-11567304.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Meta-Muse-Glimmer-1-5-Neues-offenes-KI-Modell-fuer-Coding-11567304.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/9/3/6/shutterstock_2648970427-621a4a7490d99947.jpeg\" alt=\"Leuchtendes Meta-Logo auf einem dunklen Bildschirm, umgeben von blau beleuchteten Tastaturtasten.\"></a></p><p>Metas neues KI-Modell Muse Glimmer 1.5 läuft lokal und überzeugt beim Coden. Bei reinem Faktenwissen zeigt es jedoch Schwächen.</p>",
-   "date_published": "2026-12-20T16:46:52+00:00",
-   "authors": [
-    {
-     "name": "Niklas Engelking"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7644d41309",
-   "_first_seen": "2026-12-20T16:51:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7644d6386c": {
-   "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
-   "url": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
-   "content_html": "Kirsten Davies, the nominee to be the new National Cyber Director, wasn’t taken up by Congress — and it’s unclear whether she will be before Democrats retake the majority in January.",
-   "date_published": "2026-12-20T16:25:41+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/kirsten_davies_billington_2026_aab4faaf40.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7644d6386c",
-   "_first_seen": "2026-12-20T16:51:23+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7644e9fbc9": {
    "title": "„Fast Tech“ als Weihnachtsgeschenk – die versteckten Risiken",
    "url": "https://www.heise.de/news/Fast-Tech-als-Weihnachtsgeschenk-die-versteckten-Risiken-11567324.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -8576,6 +8528,45 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b9a8851d",
    "_first_seen": "2026-12-25T16:09:45+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b9a343dc": {
+   "title": "Meta Hyperion: Für Meta-Stromleitung sollen Grundstücke enteignet werden",
+   "url": "https://www.golem.de/news/meta-hyperion-fuer-meta-stromleitung-sollen-grundstuecke-enteignet-werden-2612-216730.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216730-615810-615808_rc.jpg\" width=\"416\" height=\"234\" alt=\"216730-615810-615808_rc.jpg\">Für Rechenzentren sollen in den USA neue Hochspannungsleitungen gebaut werden. Das führt zu Konflikten mit Anwohnern, über deren Land sie führen. (<a href=\"https://www.golem.de/specials/energie/\">Energie</a>, <a href=\"https://www.golem.de/specials/rechenzentrum/\">Rechenzentrum</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216730&amp;page=1&amp;ts=1798216502\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-25T16:36:12+00:00",
+   "authors": [
+    {
+     "name": "Johannes Hiltscher"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b9a343dc",
+   "_first_seen": "2026-12-25T16:50:05+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b9ac7f57": {
+   "title": "Datenklau bei KFC Japan: Möglicherweise bis zu 17,45 Millionen Kunden betroffen",
+   "url": "https://www.heise.de/news/Datenklau-bei-KFC-Japan-Moeglicherweise-bis-zu-17-45-Millionen-Kunden-betroffen-11571775.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Datenklau-bei-KFC-Japan-Moeglicherweise-bis-zu-17-45-Millionen-Kunden-betroffen-11571775.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/1/7/3/kfc-logo-2018_effekt_glitch-c50c8dae59b94786.jpeg\" alt=\"Das KFC-Logo mit starkem Glitch-Effekt.\"></a></p><p>Kurz vor Weihnachten haben sich Angreifer Zugriff auf einen Server mit Nutzerdaten der KFC-App verschafft. Es geht um zahlreiche sensible Daten.</p>",
+   "date_published": "2026-12-25T16:23:24+00:00",
+   "authors": [
+    {
+     "name": "Benjamin Kraft"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b9ac7f57",
+   "_first_seen": "2026-12-25T16:50:05+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b9ad72f6": {
+   "title": "Datendeal mit den USA: Dobrindt bereitet Verhandlungen über Polizeidaten vor",
+   "url": "https://www.heise.de/news/Datendeal-mit-den-USA-Dobrindt-bereitet-Verhandlungen-ueber-Polizeidaten-vor-11571801.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Datendeal-mit-den-USA-Dobrindt-bereitet-Verhandlungen-ueber-Polizeidaten-vor-11571801.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/1/8/6/shutterstock_2684868329-512967309acb5bb6.jpeg\" alt=\"Bundesfinanzminister Klingbeil, Bundeskanzler Merz und Bundesinnenminister Dobrindt.\"></a></p><p>Die EU hat das umstrittene Biometrie-Abkommen mit den USA unterzeichnet. Datenschützer warnen vor Rasterfahndung und politisch motivierten Datenabfragen.</p>",
+   "date_published": "2026-12-25T16:13:07+00:00",
+   "authors": [
+    {
+     "name": "Hartmut Gieselmann"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b9ad72f6",
+   "_first_seen": "2026-12-25T16:50:05+00:00"
   }
  }
 }
