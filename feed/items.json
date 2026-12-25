@@ -1,66 +1,12 @@
 {
- "updated": "2026-12-25T13:12:08+00:00",
+ "updated": "2026-12-25T14:04:17+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-23T20:54:40+00:00",
-  "newest": "2026-12-25T12:59:57+00:00",
-  "new_items": 3
+  "oldest": "2026-12-24T06:10:33+00:00",
+  "newest": "2026-12-25T14:04:15+00:00",
+  "new_items": 4
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e7644c5dbca": {
-   "title": "Tesla plant Tausende neue Mitarbeiter für Werksausbau",
-   "url": "https://www.heise.de/news/Tesla-plant-Tausende-neue-Mitarbeiter-fuer-Werksausbau-11567228.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Tesla-plant-Tausende-neue-Mitarbeiter-fuer-Werksausbau-11567228.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/8/9/8/shutterstock_1837404886-d97d4d578286abe6.jpeg\" alt=\"Blick auf das Tesla-Werk in Grünheide aus der Luft.\"></a></p><p>Tesla will die Gigafactory für die Cybercab-Produktion ausbauen. Dafür sind 20.000 Pfähle und viele neue Beschäftigte geplant.</p>",
-   "date_published": "2026-12-20T13:32:51+00:00",
-   "authors": [
-    {
-     "name": "dpa"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7644c5dbca",
-   "_first_seen": "2026-12-20T13:49:35+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7644c5dbc8": {
-   "title": "Samsung: Gehaltsstopp für 600 Manager nach Verlusten",
-   "url": "https://www.heise.de/news/Samsung-reagiert-auf-steigende-Kosten-Kein-Gehaltsanstieg-fuer-Fuehrungskraefte-11567208.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Samsung-reagiert-auf-steigende-Kosten-Kein-Gehaltsanstieg-fuer-Fuehrungskraefte-11567208.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/8/8/8/shutterstock_2772848361-fc71671b3a7f5b55.jpeg\" alt=\"Samsung-Schriftzug an einem Bürogebäude\"></a></p><p>Rekordgewinne im Speicherbereich, Verluste bei Smartphones: Samsung friert die Gehälter von 600 Managern ein.</p>",
-   "date_published": "2026-12-20T13:32:51+00:00",
-   "authors": [
-    {
-     "name": "Lutz Labs"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7644c5dbc8",
-   "_first_seen": "2026-12-20T13:49:35+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7644c5f521": {
-   "title": "Go vs. Rust: PlanetScale programmer helps you pick your poison",
-   "url": "https://www.theregister.com/devops/2026/12/20/go-vs-rust-planetscale-programmer-helps-you-pick-your-poison/5317840",
-   "content_html": "Rewriting code is now relatively easy thanks to AI, and goodness knows there's no shortage of crappy software needing a refresh. So which language to use? Ahmed Darwich, a developer educator at the cloud database company PlanetScale, dissected both the Go and Rust programming languages to reveal their respective advantages and drawbacks. Each language has its place under the sun for very specific reasons, Darwich argued in a blog post. To illustrate, Darwich referenced Laravel PHP, which was recently ported into both a Rust version and, a day later, a Go variant. A subsequent Laravel Cloud benchmark showed Laravel Rust ran 18 times as fast as Laravel PHP, serving 1,774 requests per second, versus 97 requests per second. On the other hand, Go builds take only about a third of the time of Rust’s – 1 minute 4 seconds for Laravel Go vs. 3 minutes 1 second for Laravel Rust, the benchmark reported. “Performance improvements like that don't just happen. They come down to how each language compiles your code, manages memory, and handles concurrency,” Darwich wrote. TL;DR? Use Go for distributed networking services, and Rust for heavy computation with stingy SLAs (or if you need some downtime, which Rust’s long builds handily provide when the boss is looking). Build times or binary bloat Both Go and Rust are statically typed and compile code into native binaries, but their approaches to compilation differ considerably, Darwich explained. During compile time, Rust does a lot of upfront work optimizing and safety checking. Go, in contrast, favors speedy compilation, leaving the dev to catch certain problems, such as data races, in testing with its runtime race detector. “Go, much like its name suggests, is built for build speed,” Darwich wrote. The binary itself is a different story. Rust ships pretty much bare binary code. It checks ownership and borrowing rules at compile time and inserts code to clean up owned values when they go out of scope, dispensing with the need for a garbage collector. Go, on the other hand, embeds an entire Go runtime into the binary to take care of memory cleanup and other tasks when the program actually executes. Dangling pointers or parallel processing  These diverse approaches play out differently when it comes to memory management and concurrent operations, Darwich explained. Rust offers memory safety at compile time thanks to the borrow checker, which is basically the language’s airport gate attendant for memory. It verifies that references don’t outlive the data they point to, while Rust’s ownership rules tell the compiler when to drop values and free their memory. In contrast, Go treats memory more like a party bus, allowing heap allocations to pile on and having a garbage collector occasionally police the group to boot the deadweight. So, RAM usage may balloon and the performance may suffer. But, hey, it compiles. Go excels at concurrency, however, thanks to a bundled scheduler that can map a large number of goroutines onto a small set of runtime-managed threads, minimizing context-switching overhead. “This makes running thousands of concurrent tasks trivial in Go,” Darwich wrote. That’s a trickier task in Rust, which lacks a built-in async runtime and could run up against operating system limits if each task were given its own thread. Many Rustaceans turn to the Tokio async library, which, according to Darwich, minimizes the number of threads needed. “You still have to manage async/await yourself though,” Darwich noted. Rust or bust? Go or no? The programming language wars are always great fun to tune into, though they’ve been increasingly practical of late. PlanetScale uses both Go and Rust for its own services. The Postgres-sharding Neki and the MySQL-sharding Vitess are both written in Go. Sharding spreads data across multiple database instances, making low-latency networking particularly important for high-volume distributed workloads. In contrast, the company’s Postgres full-text search extensions TIN and Lead are Rust-laden, where cramming code straight into Postgres’ C internals is worth the longer build times. As always, “Use the best tool for the job,” Darwich concluded. ®",
-   "date_published": "2026-12-20T13:31:39+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5317854&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7644c5f521",
-   "_first_seen": "2026-12-20T13:49:35+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e7644c650d3": {
-   "title": "ADS-TEC: In Süddeutschland entsteht ein 4-GWh-Großspeicher",
-   "url": "https://www.golem.de/news/ads-tec-in-sueddeutschland-entsteht-ein-4-gwh-grossspeicher-2612-216583.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216583-615065-615063_rc.jpg\" width=\"416\" height=\"234\" alt=\"216583-615065-615063_rc.jpg\">ADS-TEC Energy hat die Genehmigung für einen Batteriespeicher mit 4 GWh Kapazität bei Markgröningen erhalten. (<a href=\"https://www.golem.de/specials/energiewende/\">Energiewende</a>, <a href=\"https://www.golem.de/specials/akku/\">Akku</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216583&amp;page=1&amp;ts=1797772861\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-20T13:27:15+00:00",
-   "authors": [
-    {
-     "name": "Andreas Donath"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e7644c650d3",
-   "_first_seen": "2026-12-20T13:49:35+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e7644d8244d": {
    "title": "Grünheide: Tesla plant Tausende neue Jobs für Robotaxi-Produktion",
    "url": "https://www.golem.de/news/gruenheide-tesla-plant-tausende-neue-jobs-fuer-robotaxi-produktion-2612-216580.html",
@@ -8591,6 +8537,58 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b9983ab9",
    "_first_seen": "2026-12-25T13:12:08+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b9905eaa": {
+   "title": "South Korea says cyberattack may have exposed data of 860,000 travelers",
+   "url": "https://databreaches.net/2026/12/25/south-korea-says-cyberattack-may-have-exposed-data-of-860000-travelers/",
+   "content_html": "SANA reports: South Korean customs authorities said Friday that a suspected AI-assisted cyberattack targeting the country’s online customs declaration system may have exposed the personal information of approximately 860,000 travelers. The Korea Customs Service (KCS) detected suspicious activity on the website on Tuesday and immediately blocked unauthorized access, Yonhap News Agency reported. The potentially compromised...",
+   "date_published": "2026-12-25T14:04:15+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b9905eaa",
+   "_first_seen": "2026-12-25T14:04:17+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b9905ea9": {
+   "title": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
+   "url": "https://databreaches.net/2026/12/25/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/",
+   "content_html": "From the nobody-could-have-possibly-foreseen-this-right? dept., Jessica Lyons reports: ARTEX AI agents posed as an Air Force colonel and used fake military identities to register on a US Department of Defense (DoD) DevSecOps platform, enroll in multi-factor authentication, and obtain access tokens. In the same ARTEX campaign, uncovered by SOCRadar, agents also gained access to a federal...",
+   "date_published": "2026-12-25T14:04:15+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b9905ea9",
+   "_first_seen": "2026-12-25T14:04:17+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b991f6b9": {
+   "title": "Linux: Hintertür in Debian und Ubuntu nach einem Jahr geschlossen",
+   "url": "https://www.heise.de/news/Linux-Hintertuer-in-Debian-und-Ubuntu-nach-einem-Jahr-geschlossen-11571719.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Linux-Hintertuer-in-Debian-und-Ubuntu-nach-einem-Jahr-geschlossen-11571719.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/1/4/4/shutterstock_606174707-7e979a9851d2af69.jpeg\" alt=\"Das Wort Linux aus Klötzen geformt, eingebettet in ein Feld aus dunklen Säulen.\"></a></p><p>Über einen manipulierten Patch gelangte Schadcode in Debian testing und Ubuntu 26.10, der Angreifern volle Systemrechte verschaffte. Ein Fix steht bereit.</p>",
+   "date_published": "2026-12-25T13:44:18+00:00",
+   "authors": [
+    {
+     "name": "Benjamin Kraft"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b991f6b9",
+   "_first_seen": "2026-12-25T14:04:17+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b9932de1": {
+   "title": "Öffentlicher Nahverkehr: Verkehrsverbund Berlin-Brandenburg hält Papierticket für überholt",
+   "url": "https://www.golem.de/news/oeffentlicher-nahverkehr-verkehrsverbund-berlin-brandenburg-haelt-papierticket-fuer-ueberholt-2612-216724.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216724-615758-615756_rc.jpg\" width=\"416\" height=\"234\" alt=\"216724-615758-615756_rc.jpg\">Der VBB will schrittweise auf digitale Tickets umstellen. Papier und Bargeld sollen weniger werden, aber nicht von heute auf morgen verschwinden. (<a href=\"https://www.golem.de/specials/vbb/\">VBB</a>, <a href=\"https://www.golem.de/specials/bvg/\">BVG</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216724&amp;page=1&amp;ts=1798205221\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-25T13:29:25+00:00",
+   "authors": [
+    {
+     "name": "Andreas Donath"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b9932de1",
+   "_first_seen": "2026-12-25T14:04:17+00:00"
   }
  }
 }
