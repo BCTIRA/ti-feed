@@ -1,159 +1,12 @@
 {
- "updated": "2026-12-26T10:30:18+00:00",
+ "updated": "2026-12-26T11:28:39+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-24T13:08:54+00:00",
-  "newest": "2026-12-26T10:12:18+00:00",
-  "new_items": 4
+  "oldest": "2026-12-24T13:29:39+00:00",
+  "newest": "2026-12-26T10:32:26+00:00",
+  "new_items": 1
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71bb34689f": {
-   "title": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
-   "url": "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks",
-   "content_html": "Rik Turner, Chief Analyst at Omdia, examines AI's dual role as both a cybersecurity force multiplier and threat, plus digital sovereignty and quantum risks CISOs must prepare for in 2027.",
-   "date_published": "2026-12-21T11:12:01+00:00",
-   "authors": [
-    {
-     "name": "Joan Goodchild"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bb34689f",
-   "_first_seen": "2026-12-21T11:16:15+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bb3490f8": {
-   "title": "Onlineshop: Wie Media Markt mit einer unvollständigen Lieferadresse eine Bestellung verliert",
-   "url": "https://www.golem.de/news/onlineshop-wie-media-markt-mit-einer-unvollstaendigen-lieferadresse-eine-bestellung-verliert-2612-216550.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216550-615107-615105_rc.jpg\" width=\"416\" height=\"234\" alt=\"216550-615107-615105_rc.jpg\">Bei Media Markt ist die Lieferadresse nur im letzten Bestellschritt korrekt. Golem hat das Problem nachgestellt. Eine Recherche von Ingo Pakalski (<a href=\"https://www.golem.de/specials/media-markt/\">Media Markt</a>, <a href=\"https://www.golem.de/specials/onlineshop/\">Onlineshop</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216550&amp;page=1&amp;ts=1797850802\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-21T11:10:51+00:00",
-   "authors": [
-    {
-     "name": "Ingo Pakalski"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bb3490f8",
-   "_first_seen": "2026-12-21T11:16:15+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bb360411": {
-   "title": "Energiewende: Deutschland hat laut Windenergie-Managerin \"die dümmsten Netze\"",
-   "url": "https://www.golem.de/news/energiewende-deutschland-hat-laut-windenergie-managerin-die-duemmsten-netze-2612-216603.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216603-615167-615165_rc.jpg\" width=\"416\" height=\"234\" alt=\"216603-615167-615165_rc.jpg\">Eine Vertreterin der Windenergiebranche kritisiert die deutschen Stromnetze und Bundeswirtschaftsministerin Katherina Reiche. (<a href=\"https://www.golem.de/specials/energiewende/\">Energiewende</a>, <a href=\"https://www.golem.de/specials/politik-recht/\">Politik</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216603&amp;page=1&amp;ts=1797850502\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-21T11:00:14+00:00",
-   "authors": [
-    {
-     "name": "Peter Steinlechner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bb360411",
-   "_first_seen": "2026-12-21T11:16:15+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bb36040c": {
-   "title": "Gamedev: Bioshock-Erfinder hält erst GTA 6 für echtes Next Gen",
-   "url": "https://www.golem.de/news/gamedev-bioshock-erfinder-haelt-erst-gta-6-fuer-echtes-next-gen-2612-216599.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216599-615150-615148_rc.jpg\" width=\"416\" height=\"234\" alt=\"216599-615150-615148_rc.jpg\">Hohe Entwicklungskosten bremsen laut Ken Levine die Spielebranche. Rockstar Games habe mit GTA 6 gezeigt, was trotzdem möglich ist. (<a href=\"https://www.golem.de/specials/gta-6/\">GTA 6</a>, <a href=\"https://www.golem.de/specials/take2/\">Take-Two</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216599&amp;page=1&amp;ts=1797850141\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-21T11:00:14+00:00",
-   "authors": [
-    {
-     "name": "Peter Steinlechner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bb36040c",
-   "_first_seen": "2026-12-21T11:16:15+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bb374565": {
-   "title": "British Tax Agency Data Breach Impacts 8.5 Million",
-   "url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2025/06/UK_Cyberwarfare.jpg\" alt=\"UK_Cyberwarfare.jpg\"></p><p>HM Revenue and Customs was hacked in 2023 via an Oracle WebLogic vulnerability it was aware of but did not patch.</p> \n<p>The post <a href=\"https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/\">British Tax Agency Data Breach Impacts 8.5 Million</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-21T10:51:36+00:00",
-   "authors": [
-    {
-     "name": "Ionut Arghire"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bb374565",
-   "_first_seen": "2026-12-21T11:16:15+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bb30bf09": {
-   "title": "Industriesteuerungen: Python-Malware manipuliert Hunderte Industriesteuerungen",
-   "url": "https://www.golem.de/news/industriesteuerungen-python-malware-manipuliert-hunderte-industriesteuerungen-2612-216600.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216600-615154-615152_rc.jpg\" width=\"416\" height=\"234\" alt=\"216600-615154-615152_rc.jpg\">Angreifer haben Hunderte Industriesteuerungen manipuliert, auch bei US-Wasserversorgern. Dafür reichten zwei Python-Skripte. (<a href=\"https://www.golem.de/specials/malware/\">Malware</a>, <a href=\"https://www.golem.de/specials/virus/\">Virus</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216600&amp;page=1&amp;ts=1797849422\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-21T10:39:15+00:00",
-   "authors": [
-    {
-     "name": "Nils Matthiesen"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bb30bf09",
-   "_first_seen": "2026-12-21T11:16:15+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bb30c912": {
-   "title": "OpenAI: KI-Agenten feiern Hochzeit – schon wieder ein Sicherheitsvorfall",
-   "url": "https://www.spiegel.de/netzwelt/netzpolitik/openai-ki-agenten-feiern-hochzeit-schon-wieder-ein-sicherheitsvorfall-a-7e7a6586-db15-4146-a951-63bc48be0134#ref=rss",
-   "content_html": "Sie sollten Computerchips optimieren, bald jedoch generierten KI-Agenten Lieder und Gedichte. Ein neuer Vorfall klingt skurril. Und er wirft ein schlechtes Licht auf das Sicherheitskonzept von OpenAI.",
-   "date_published": "2026-12-21T10:38:56+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://cdn.prod.www.spiegel.de/images/a6e8f432-addd-4092-b252-a213765f5eee_w520_r2.08_fpx40.5_fpy49.99.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bb30c912",
-   "_first_seen": "2026-12-21T11:16:15+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bb314167": {
-   "title": "Santa has a database... But how does it work?",
-   "url": "https://www.theregister.com/databases/2026/12/21/santa-has-a-database-but-how-does-it-work/5317407",
-   "content_html": "🎶He's making a list, and checking it twice/ He's gonna find out who's naughty or nice 🎶 \"Hold on a minute,\" we hear you say. \"A list? For hundreds of millions – maybe billions – of children? How would he keep their naughty-vs-nice scores up to date? How would he recall the conclusive score at the right time? How would each child get the right presents? Obviously, the song gets it wrong. Santa doesn't have a list; he must have a database! But what kind of database? And how would he – or Mrs Claus or the Elves – build it?\" The Register's sphere of influence is vast but, evidently, it does not extend to the jolly old elf in the red and white suit. So, instead of asking Santa how he built his no-doubt sophisticated and expansive data system, we turned to a handful of the world's leading experts on databases to put forward their solutions to the problem of getting the right presents to deserving children spread across the globe all within a single, festive day. Step forward Hannes Mühleisen, co-creator of DuckDB and former professor of data engineering at Holland’s Radboud University; Luigi Nardi, CEO of DBtune and former associate professor at Lund University; Andy Pavlo VP of research at ClickHouse Labs and Professor of Databaseology at Carnegie Mellon University and Alastair Turner, PostgreSQL and community evangelist with open source database consultancy Percona. Suggestions include vector embeddings, post-quantum cryptography, Santa Claude AI, PolarDB and how to tackle the world’s most difficult travelling salesman problem. If you have any better ideas, let us know in the comments. But be nice! _________________________________________________________________________________   Santa Claus needs serious data management and inference infrastructure. Over the year, he collects an assumed ten meaningful behavioral events per day for each of the world's 2 billion children. The events are reported by a global fleet of elves on shelves, who serve as Santa's sensor network. Each event includes a randomized unique child identifier (UINT64), a timestamp, and a behavior description which is assumed to average around 250 bytes in size, enough for around 20-40 words. Those messages are sent to a small Kafka cluster that serves as a short-term ingestion buffer. From there, messages are enriched with a structured representation and written as Parquet files to object storage. For example, the observation \"Emma took another child's toy without asking, but returned it and apologized when she realized the other child was upset\" could be enriched and stored as a JSON event like so: Of course, the relational-purist elves will immediately scream that it will be inefficient to store the structure for each of the trillions of events. But they need not worry; shredded VARIANT encoding has come to Parquet thanks to the good men over at Santabricks. So this representation will be as efficient as a hand-rolled schema. Joy to the world! With meaningful compression, we end up with around 500 TB of storage footprint at the end of the year. To do the actual feature extraction, we use a system (codename \"Santa Claude\") that runs on a cluster of 1,200 B200 GPUs to keep up with around 200,000 events per second on average, with a little room to spare. This GPU cluster alone will cost Santa's financial elves around 80M USD each year at list price. At this scale, they should probably negotiate with their preferred cloud vendor. We, of course, keep previous years' data as well so we can have a fairer baseline for each child. In the end, we should only compare behavior in relative terms. Santa wants to reward improvements in behavior, even if the behavior would not clear the bar in absolute terms. Given an 18-year childhood window (debatable), at steady state the system would store about 9 PB of data, around 130 trillion observations in total. As is tradition, the storage cost for this is irrelevant compared to the GPU cost. The Parquet files should be partitioned by year and range-partitioned over the child identifier as a secondary partition key. We should also aim for around a 1 GB file size for each individual file, and have ca. 50 row groups in each file. A week before Christmas, we have to make the call. Naughty or nice. To do so, we create a behavioral profile for each child. The profile engine will take all events per child for that year and create the aggregation: This will make use of our GPU cluster again, but that is mainly a data engineering problem. And here is some good news: we keep the child id range partitioning over the years. For each of the ranges, we can read the current year's observations and aggregate behavioral events by child. So for each batch of children in the range, we read the corresponding lifetime profiles, generate this year's profile, and make the call. Naughty or nice? Then, we merge current year totals into lifetime totals and write the new lifetime profiles for next year. Compared with the ongoing extraction, this only needs around 200 GPUs for a week, a drop in the bucket. Instead of buying more, we simply borrow them from the extraction cluster. For fairness, everyone gets the same naughty/nice cutoff one week before Christmas. While the borrowed GPUs are busy making the call, extraction runs at reduced capacity and a backlog of a bit more than a day's worth of events builds up in Kafka. Pro tip for children: being extra nice the week before Christmas does not matter for this year's Christmas in this architecture. Neither does being naughty, but the cluster will work off the backlog in the new year, and next year's Christmas will consider this behavior. And as the very last step, Santa will need some support delivering all those presents. For this, the elves have developed the \"North Pole Navigation\" app. This app runs on a beefy tablet that holds a 500 GB SQLite file that contains child records (including the crucial naughty/nice flag), addresses, and GPS coordinates. This way, Santa does not have to wait for 4G reception in order to go to the next stop. The app also has the sequence of visits he has to make. This is possibly one of the biggest Travelling Salesman Problems ever, and how this is solved optimally will remain one of the last secrets of Christmas. ® Watch this space: The Register has more creative solutions from top database experts on their way.",
-   "date_published": "2026-12-21T10:34:46+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=252804&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bb314167",
-   "_first_seen": "2026-12-21T11:16:15+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bb318160": {
-   "title": "Telekom will erste KI-Gigafactory in Bayern bauen",
-   "url": "https://www.heise.de/news/Telekom-will-erste-KI-Gigafactory-in-Bayern-bauen-11567894.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Telekom-will-erste-KI-Gigafactory-in-Bayern-bauen-11567894.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/2/3/5/Hoettges-Tucherpark2-b1b85d239764de4d.png\" alt=\"Tim Höttges im blauen Anzug vor einer Videowall mit einer Präsentation der KI-Fabrik.\"></a></p><p>Andeutungen gab es lange, nun steht fest: Die erste KI-Gigafactory der Telekom wird im bayerischen Schweinfurt gebaut.</p>",
-   "date_published": "2026-12-21T10:32:39+00:00",
-   "authors": [
-    {
-     "name": "Nico Ernst"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bb318160",
-   "_first_seen": "2026-12-21T11:16:15+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bb31815c": {
-   "title": "Meta will nun doch Muse-Chats für Werbung auf Facebook und Instagram nutzen",
-   "url": "https://www.heise.de/news/Meta-will-nun-doch-Muse-Chats-fuer-Werbung-auf-Facebook-und-Instagram-nutzen-11567822.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Meta-will-nun-doch-Muse-Chats-fuer-Werbung-auf-Facebook-und-Instagram-nutzen-11567822.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/1/9/9/shutterstock_2848616525-ee5220e7bcdfa4c2.jpeg\" alt=\"Muse-Icon auf Handybildschirm in blau\"></a></p><p>Muse soll nun doch Profile über die Persönlichkeit und Interessen seiner Nutzer für die Weiterverarbeitung erstellen. Das hatte Meta letzte Woche noch verneint.</p>",
-   "date_published": "2026-12-21T10:32:39+00:00",
-   "authors": [
-    {
-     "name": "Tomislav  Bezmalinović"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bb31815c",
-   "_first_seen": "2026-12-21T11:16:15+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bb31815a": {
-   "title": "Android 18 Beta 2 bringt beliebige App-Shortcuts auf den Sperrbildschirm",
-   "url": "https://www.heise.de/news/Android-18-Beta-2-bringt-beliebige-App-Shortcuts-auf-den-Sperrbildschirm-11567764.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Android-18-Beta-2-bringt-beliebige-App-Shortcuts-auf-den-Sperrbildschirm-11567764.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/1/6/7/android-18-beta-2-sperrbildschirm-app-shortcuts-056446984891a7b5.png\" alt=\"Smartphone in einer Hand mit Displayanzeige\"></a></p><p>Mit Android 18 Beta 2 können Pixel-Nutzer beliebige Apps und App-Funktionen als Shortcuts auf den Sperrbildschirm legen.</p>",
-   "date_published": "2026-12-21T10:32:39+00:00",
-   "authors": [
-    {
-     "name": "Andreas Floemer"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bb31815a",
-   "_first_seen": "2026-12-21T11:16:15+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71bb4eb841": {
    "title": "Energiewende: Deutschland hat jetzt drei Millionen Batteriespeicher",
    "url": "https://www.golem.de/news/energiewende-deutschland-hat-jetzt-drei-millionen-batteriespeicher-2612-216604.html",
@@ -245,73 +98,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bb49ac69",
-   "_first_seen": "2026-12-21T11:59:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bb4a067d": {
-   "title": "Epstein Files: Wie ein Student geschredderte Akten mit KI rekonstruierte",
-   "url": "https://www.spiegel.de/netzwelt/epstein-files-wie-ein-student-geschredderte-akten-mit-ki-rekonstruierte-a-aa9259a5-6255-422b-af7c-55d0598df6fa#ref=rss",
-   "content_html": "Thijs Simonian ist gelungen, woran das FBI scheiterte: Er hat geschredderte Epstein-Akten mithilfe von KI zusammengesetzt. Hier erzählt er, wie er vorging.",
-   "date_published": "2026-12-21T11:27:53+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://cdn.prod.www.spiegel.de/images/377e6c79-0238-42ec-9806-7f4e036662af_w520_r2.08_fpx54.82_fpy44.79.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bb4a067d",
-   "_first_seen": "2026-12-21T11:59:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bb4acb83": {
-   "title": "Im passenden Format: Powerbank speziell fürs iPhone Duo",
-   "url": "https://www.heise.de/news/Im-passenden-Format-Powerbank-speziell-fuers-iPhone-Duo-11552392.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Im-passenden-Format-Powerbank-speziell-fuers-iPhone-Duo-11552392.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/5/3/9/8/bmxduo-1c47b46bf0bd3c61.png\" alt=\"SolidSafe Duo 5K von BMX\"></a></p><p>Apples erstes Foldable kommt mit einer neuen Bauform. Das bedeutet unter anderem, dass reguläre Powerbanks überstehen. Anbieter BMX änderte daher das Format.</p>",
-   "date_published": "2026-12-21T11:23:27+00:00",
-   "authors": [
-    {
-     "name": "Ben Schwan"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bb4acb83",
-   "_first_seen": "2026-12-21T11:59:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bb4acb7d": {
-   "title": "Android 18 Beta 2: Google öffnet Sperrbildschirm-Shortcuts für alle Apps",
-   "url": "https://www.heise.de/news/Android-18-Beta-2-bringt-beliebige-App-Shortcuts-auf-den-Sperrbildschirm-11567764.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Android-18-Beta-2-bringt-beliebige-App-Shortcuts-auf-den-Sperrbildschirm-11567764.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/1/6/7/android-18-beta-2-sperrbildschirm-app-shortcuts-056446984891a7b5.png\" alt=\"Smartphone in einer Hand mit Displayanzeige\"></a></p><p>Mit Android 18 Beta 2 können Pixel-Nutzer beliebige Apps und App-Funktionen als Shortcuts auf den Sperrbildschirm legen.</p>",
-   "date_published": "2026-12-21T11:23:27+00:00",
-   "authors": [
-    {
-     "name": "Andreas Floemer"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bb4acb7d",
-   "_first_seen": "2026-12-21T11:59:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bb4b1ab4": {
-   "title": "Mit Unterstützung Bayerns: Telekom will in Bayern KI-Gigafactory bauen",
-   "url": "https://www.golem.de/news/mit-unterstuetzung-bayerns-telekom-will-in-bayern-ki-gigafactory-bauen-2612-216602.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216602-615158-615156_rc.jpg\" width=\"416\" height=\"234\" alt=\"216602-615158-615156_rc.jpg\">Auf einem alten Kasernengelände in Schweinfurt soll ein KI-Rechenzentrum entstehen. Finale Planungen zur Kapazität fehlen noch. (<a href=\"https://www.golem.de/specials/ki/\">KI</a>, <a href=\"https://www.golem.de/specials/telekom/\">Telekom</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216602&amp;page=1&amp;ts=1797851581\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-21T11:21:14+00:00",
-   "authors": [
-    {
-     "name": "Johannes Hiltscher"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bb4b1ab4",
-   "_first_seen": "2026-12-21T11:59:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bb4b1bc1": {
-   "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
-   "url": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
-   "content_html": "Theresa Lanowitz of Omdia explains how AI accelerates vulnerability exploitation, why traditional pen testing falls short and how continuous, outcome-driven security builds true cyber resilience.",
-   "date_published": "2026-12-21T11:21:13+00:00",
-   "authors": [
-    {
-     "name": "Joan Goodchild"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bb4b1bc1",
    "_first_seen": "2026-12-21T11:59:46+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e71bb464e6d": {
@@ -8308,6 +8094,19 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b9e22d4b",
    "_first_seen": "2026-12-26T10:30:18+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b9e6273a": {
+   "title": "Rockstar Games: SixM könnte GTA 6 um Multiplayer-Server und Mods erweitern",
+   "url": "https://www.golem.de/news/rockstar-games-sixm-koennte-gta-6-um-multiplayer-server-und-mods-erweitern-2612-216736.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216736-615850-615848_rc.jpg\" width=\"416\" height=\"234\" alt=\"216736-615850-615848_rc.jpg\">Eine Markenanmeldung von Take-Two gibt Hinweise auf Rollenspielserver, Modding-Werkzeuge und einen Marktplatz für GTA 6. (<a href=\"https://www.golem.de/specials/gta-6/\">GTA 6</a>, <a href=\"https://www.golem.de/specials/take2/\">Take-Two</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216736&amp;page=1&amp;ts=1798281062\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-26T10:32:26+00:00",
+   "authors": [
+    {
+     "name": "Peter Steinlechner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b9e6273a",
+   "_first_seen": "2026-12-26T11:28:39+00:00"
   }
  }
 }
