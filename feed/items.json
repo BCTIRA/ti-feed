@@ -1,105 +1,12 @@
 {
- "updated": "2026-12-26T15:00:34+00:00",
+ "updated": "2026-12-26T16:00:18+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-24T14:31:51+00:00",
-  "newest": "2026-12-26T14:33:44+00:00",
-  "new_items": 2
+  "oldest": "2026-12-24T14:34:56+00:00",
+  "newest": "2026-12-26T15:33:57+00:00",
+  "new_items": 3
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71bb69c248": {
-   "title": "Ultrahuman Ring Pro im Test: Smart Ring mit zwei Wochen Akkulaufzeit",
-   "url": "https://www.heise.de/bestenlisten/testbericht/ultrahuman-ring-pro-im-test-smart-ring-mit-zwei-wochen-akkulaufzeit/r9hb1yg?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p>Schlafanalyse auf Oura-Niveau, kein Pflicht-Abo und nachts kaum störendes Licht: Der Ultrahuman Ring Pro überzeugt, hat aber auch Schwächen.</p>",
-   "date_published": "2026-12-21T15:25:22+00:00",
-   "authors": [
-    {
-     "name": "heise online"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bb69c248",
-   "_first_seen": "2026-12-21T15:30:29+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bb69c246": {
-   "title": "Zweifel an OpenAIs Bonität: Kreditgeber fordern schnellere Rückzahlung",
-   "url": "https://www.heise.de/news/OpenAI-unter-Druck-Kreditgeber-fordern-schnellere-Rueckzahlung-11568398.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/OpenAI-unter-Druck-Kreditgeber-fordern-schnellere-Rueckzahlung-11568398.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/4/9/4/OpenAI-Logo-Sam_Altman-69a006855711a0af.jpeg\" alt=\"Eine Hand hält ein Smartphone mit dem OpenAI-Logo neben einem unscharfen Porträt von Sam Altman.\"></a></p><p>Ausgerechnet beim Ausbau seiner KI-Infrastruktur drohen OpenAI strengere Kreditbedingungen. Zuletzt blieb das Umsatzwachstum hinter den Erwartungen zurück.</p>",
-   "date_published": "2026-12-21T15:25:22+00:00",
-   "authors": [
-    {
-     "name": "Tomislav  Bezmalinović"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bb69c246",
-   "_first_seen": "2026-12-21T15:30:29+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bb69f411": {
-   "title": "Anzeige: Apple Airpods Pro 3 jetzt wieder unter 200 Euro bei Amazon",
-   "url": "https://www.golem.de/news/anzeige-apple-airpods-pro-3-jetzt-wieder-unter-200-euro-bei-amazon-2612-216624.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216624-615246-615244_rc.jpg\" width=\"416\" height=\"234\" alt=\"216624-615246-615244_rc.jpg\">Die Airpods Pro 3 filtern mehr Lärm als die Vorgänger, messen beim Sport den Puls und sind bei Amazon günstiger als bei Apple. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216624&amp;page=1&amp;ts=1797866221\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-21T15:23:52+00:00",
-   "authors": [
-    {
-     "name": "Boris Connemann"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bb69f411",
-   "_first_seen": "2026-12-21T15:30:29+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bb6aa097": {
-   "title": "Hackers target Libyan state-owned telecom provider, disrupting government services",
-   "url": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
-   "content_html": "Tripoli-based Libya Telecom and Technology (LTT) and government responders said they were working to contain an attack on the company, determine its origin and fully restore affected services.",
-   "date_published": "2026-12-21T15:18:52+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/tripoli_libya_ahmed_almakhzanji_unsplash_475972fee4.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bb6aa097",
-   "_first_seen": "2026-12-21T15:30:29+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bb6afbdd": {
-   "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
-   "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/posts/2026/12/17/specops-please-logon.jpg\" alt=\"specops-please-logon.jpg\"></p>Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and prevent their continued use. [...]",
-   "date_published": "2026-12-21T15:16:15+00:00",
-   "authors": [
-    {
-     "name": "Sponsored by Specops Software"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bb6afbdd",
-   "_first_seen": "2026-12-21T15:30:29+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bb6b5cd4": {
-   "title": "Keine Interessanten Perspektiven: \"Interviews mit Technik-CEOs sind nutzlos\"",
-   "url": "https://www.golem.de/news/keine-interessanten-perspektiven-interviews-mit-technik-ceos-sind-nutzlos-2612-216622.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216622-615242-615240_rc.jpg\" width=\"416\" height=\"234\" alt=\"216622-615242-615240_rc.jpg\">Ein Youtuber kritisiert ausweichende Antworten von Technik-CEOs und bezeichnet Tim Cook als Endgegner darin, Fragen nicht zu beantworten. (<a href=\"https://www.golem.de/specials/youtube/\">Youtube</a>, <a href=\"https://www.golem.de/specials/interview/\">Interview</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216622&amp;page=1&amp;ts=1797865741\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-21T15:13:29+00:00",
-   "authors": [
-    {
-     "name": "Mike Faust"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bb6b5cd4",
-   "_first_seen": "2026-12-21T15:30:29+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bb546b6b": {
-   "title": "Jolla kündigt Google-freies Sailfish-OS-Tablet mit optionalem E-Ink-Cover an",
-   "url": "https://www.heise.de/news/Jolla-kuendigt-Google-freies-Sailfish-OS-Tablet-mit-optionalem-E-Ink-Cover-an-11568388.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Jolla-kuendigt-Google-freies-Sailfish-OS-Tablet-mit-optionalem-E-Ink-Cover-an-11568388.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/4/8/9/jolla-smartpad-a17fd640b5dbf23e.jpeg\" alt=\"Das Jolla Smartpad mit Sailfish OS in zwei Ansichten\"></a></p><p>Das finnische Unternehmen Jolla hat ein Google-freies Tablet auf Basis von Sailfish OS angekündigt. Optional kommt das Smartpad mit rückseitigem E-Ink-Display.</p>",
-   "date_published": "2026-12-21T15:06:02+00:00",
-   "authors": [
-    {
-     "name": "Andreas Floemer"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bb546b6b",
-   "_first_seen": "2026-12-21T15:30:29+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71bb62aa3c": {
    "title": "OpenAI: KI-Agenten feiern virtuelle Hochzeit – schon wieder ein Sicherheitsvorfall",
    "url": "https://www.spiegel.de/netzwelt/netzpolitik/openai-ki-agenten-feiern-virtuelle-hochzeit-schon-wieder-ein-sicherheitsvorfall-a-7e7a6586-db15-4146-a951-63bc48be0134#ref=rss",
@@ -234,93 +141,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bb6d1e13",
-   "_first_seen": "2026-12-21T16:24:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bb6f0d9d": {
-   "title": "Failed December update install? Microsoft suggests the nuclear option: reinstall Windows",
-   "url": "https://www.theregister.com/os-platforms/2026/12/21/failed-december-update-install-microsoft-suggests-the-nuclear-option-reinstall-windows/5317933",
-   "content_html": "Microsoft has a solution for customers struggling to install the December 2026 security update – reinstall Windows, and the problem might go away. The reinstallation option appears at the end of a list of possible solutions, where devices encounter errors such as 0x800f081f during the update installation. According to Microsoft, \"Devices that encounter this issue now initiate an automatic repair through Windows Update, allowing updates to be installed successfully.\" If that doesn't work? Do not worry, there's the built-in Windows Update recovery option to repair Windows without removing apps, personal files, or settings. And if that isn't there? Well, then there's the nuclear option – reinstall the current version of Windows. For many longtime users of Windows, the \"nuke it from orbit\" option has long been the fallback position when Windows gets its knickers in a twist after prolonged usage, or if (as in this instance) something has gone amiss related to an update. As for fixing the problem itself, Microsoft wrote it \"plans to resolve the problem that is triggering the installation error in a future Windows update.\" The installation problem is connected to the October 2026 preview update. Unlike the December 2026 security update, this was not a mandatory update, but users who installed it might be affected by the subsequent issues. Initially, Microsoft stated it was investigating reports from affected users. Things have now moved on somewhat, and the Windows behemoth has admitted there is indeed a problem that requires attention from the company's automatic repair functionality or, worst case, a reinstall. 2026 was supposed to be the year Microsoft dealt with longstanding quality and stability issues in Windows. Judging by the relentless flow of problems, some of which required emergency out-of-band updates to fix, the company has yet to succeed. Microsoft is not as nimble as it once was, and changing the trajectory of a product like Windows can be likened to adjusting the course of a supertanker. However, letting users move the taskbar around the screen again is a poor substitute for a distinct lack of update quality. Particularly when those updates are mandatory. ®",
-   "date_published": "2026-12-21T15:46:23+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=228060&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bb6f0d9d",
-   "_first_seen": "2026-12-21T16:24:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bb6f1fc1": {
-   "title": "Tarifkonflikt bei Volkswagen: Gewerkschaft stimmt für Arbeitsniederlegungen",
-   "url": "https://www.heise.de/news/Tarifkonflikt-bei-Volkswagen-Gewerkschaft-stimmt-fuer-Arbeitsniederlegungen-11568514.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Tarifkonflikt-bei-Volkswagen-Gewerkschaft-stimmt-fuer-Arbeitsniederlegungen-11568514.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/5/5/6/VW-Werk_Wolfsburg-5a8ca0ae6faa0da3.jpeg\" alt=\"VW-Werk Wolfsburg\"></a></p><p>In den Tarifverhandlungen mit Volkswagen erhöht die IG Metall den Druck und stimmt für Warnstreiks. Wann legen die Beschäftigten los?</p>",
-   "date_published": "2026-12-21T15:45:51+00:00",
-   "authors": [
-    {
-     "name": "Julian Weber"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bb6f1fc1",
-   "_first_seen": "2026-12-21T16:24:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bb6f73a5": {
-   "title": "Anzeige: USB-C-Sicherheitsschlüssel mit NFC von Yubico für unter 35 Euro bei Amazon",
-   "url": "https://www.golem.de/news/anzeige-usb-c-sicherheitsschluessel-mit-nfc-von-yubico-fuer-unter-35-euro-bei-amazon-2612-216613.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216613-615205-615203_rc.jpg\" width=\"416\" height=\"234\" alt=\"216613-615205-615203_rc.jpg\">Der Security Key C NFC von Yubico ermöglicht auch die Anmeldung ohne Passwort. Am Smartphone funktioniert das sogar kontaktlos. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>, <a href=\"https://www.golem.de/specials/amazon/\">Amazon</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216613&amp;page=1&amp;ts=1797867602\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-21T15:43:19+00:00",
-   "authors": [
-    {
-     "name": "Erik Körner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bb6f73a5",
-   "_first_seen": "2026-12-21T16:24:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bb6844d8": {
-   "title": "Coinbase data breach exposes customer KYC verification information",
-   "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/21/coinbase.jpg\" alt=\"coinbase.jpg\"></p>Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
-   "date_published": "2026-12-21T15:36:51+00:00",
-   "authors": [
-    {
-     "name": "Sergiu Gatlan"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bb6844d8",
-   "_first_seen": "2026-12-21T16:24:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bb68ae47": {
-   "title": "Fortnite: Epic wirft Palworld aus dem Store und verschenkt es an Käufer",
-   "url": "https://www.golem.de/news/fortnite-epic-wirft-palworld-aus-dem-store-und-verschenkt-es-an-kaeufer-2612-216625.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216625-615251-615249_rc.jpg\" width=\"416\" height=\"234\" alt=\"216625-615251-615249_rc.jpg\">Nur drei Tage nach der Veröffentlichung ist Palworld nicht mehr im Epic Games Store. Eine Zusammenarbeit mit Fortnite ist geplatzt. (<a href=\"https://www.golem.de/specials/palworld/\">Palworld</a>, <a href=\"https://www.golem.de/specials/epic-games/\">Epic Games</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216625&amp;page=1&amp;ts=1797866702\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-21T15:33:41+00:00",
-   "authors": [
-    {
-     "name": "Peter Steinlechner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bb68ae47",
-   "_first_seen": "2026-12-21T16:24:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bb68d163": {
-   "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
-   "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
-   "content_html": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. \n \nThe newer stuff isn't much more reassuring. A job interview can end in a company breach. An official software download can come with malware. Even a simple friend request can put a phone at risk without the owner",
-   "date_published": "2026-12-21T15:32:33+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgntqM-6C_RYTtrnhQNz1nYBrnbCbZ2j6Q0X8LgFz9O6LTkY-dERoQ0fCNodzgWeoMBziweSvQpxTJ8quP0aIFKExlIu58iEbbQDl2ior61v92fkXDE2boWwAINiHVit2L1tONXvr1k7X5vVSaLIFZTxU63fOoZV914QhY8PV5I0eRBxong_goRQCLqQTpA/s1600/recap-dec-last.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bb68d163",
    "_first_seen": "2026-12-21T16:24:23+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e71bb7bc54a": {
@@ -7507,6 +7327,45 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b9f42587",
    "_first_seen": "2026-12-26T15:00:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b80da555": {
+   "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2025/03/14/coinbase-header-bright.jpg\" alt=\"coinbase-header-bright.jpg\"></p>Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
+   "date_published": "2026-12-26T15:33:57+00:00",
+   "authors": [
+    {
+     "name": "Lawrence Abrams"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b80da555",
+   "_first_seen": "2026-12-26T16:00:18+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b80ecbe4": {
+   "title": "Industrie: Produktion geht zurück, Chancen durch KI",
+   "url": "https://www.heise.de/news/Industrie-Produktion-geht-zurueck-Chancen-durch-KI-11571931.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Industrie-Produktion-geht-zurueck-Chancen-durch-KI-11571931.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/2/5/1/hp-0c0f870945f58895.jpeg\" alt=\"Sparks,In,Nickel,Or,Ferronickel,Production,Smelter,Furnaces\"></a></p><p>Zum fünften Mal in Folge sinkt die Produktion in der deutschen Industrie. Betriebe machen dicht. Wie geht es weiter?</p>",
+   "date_published": "2026-12-26T15:20:51+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b80ecbe4",
+   "_first_seen": "2026-12-26T16:00:18+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b80fa075": {
+   "title": "IKEA, Flaconi & Co.: Datenabfluss bei Dienstleister betrifft Millionen",
+   "url": "https://www.heise.de/news/IKEA-Flaconi-Co-Datenabfluss-bei-Dienstleister-betrifft-Millionen-11571923.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/IKEA-Flaconi-Co-Datenabfluss-bei-Dienstleister-betrifft-Millionen-11571923.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/2/4/7/online-shopping-681c817b6d84bf2d.jpeg\" alt=\"Online-Shop auf dem Smartphone-Bildschirm\"></a></p><p>IKEA, Flaconi, Patagonia und andere melden den Abfluss von Kundendaten. Millionen sind betroffen. Dahinter steckt ein Vorfall bei einem globalen Dienstleister.</p>",
+   "date_published": "2026-12-26T15:11:12+00:00",
+   "authors": [
+    {
+     "name": "Volker Briegleb"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b80fa075",
+   "_first_seen": "2026-12-26T16:00:18+00:00"
   }
  }
 }
