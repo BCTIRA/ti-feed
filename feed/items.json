@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-25T23:24:53+00:00",
+ "updated": "2026-12-26T01:52:40+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-24T10:27:45+00:00",
-  "newest": "2026-12-25T23:08:45+00:00",
-  "new_items": 1
+  "oldest": "2026-12-24T11:02:33+00:00",
+  "newest": "2026-12-26T00:57:42+00:00",
+  "new_items": 2
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e71bb192dfa": {
@@ -8656,6 +8656,32 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b9cfd737",
    "_first_seen": "2026-12-25T23:24:53+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b9c1fa77": {
+   "title": "Fehlwarnung vor 40C3: „Hamburg verlassen!” stammt von einem Troll",
+   "url": "https://www.heise.de/news/Fehlwarnung-vor-40C3-Hamburg-verlassen-stammt-von-einem-Troll-11571861.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Fehlwarnung-vor-40C3-Hamburg-verlassen-stammt-von-einem-Troll-11571861.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/2/1/6/40c3-logo-0186de2d69d0dc45.png\" alt=\"Logo des 40C3, daneben steht &quot;MODEL_ CITIZENS&quot;\"></a></p><p>Vor falscher Gefahr warnen E-Mails mit CCC-Absender. Über 5.000 Adressaten wurden bedrängt, nicht zum 40C3 nach Hamburg zu kommen. Im RT war eine API offen.</p>",
+   "date_published": "2026-12-26T00:57:42+00:00",
+   "authors": [
+    {
+     "name": "Daniel AJ Sokolov"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b9c1fa77",
+   "_first_seen": "2026-12-26T01:52:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b9c1fa76": {
+   "title": "Die jüngsten Themen im heise newsticker",
+   "url": "https://www.heise.de/news/Mittwoch-Datenraub-gefaehrdet-Journalisten-historischer-Erfolg-fuer-Starship-11570165.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Mittwoch-Datenraub-gefaehrdet-Journalisten-historischer-Erfolg-fuer-Starship-11570165.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/3/8/9/mittwoch-d75bce5ea31fab54.jpeg\" alt=\"Person tippt im Dunkeln auf Laptop; Mittwoch: Journalisten-Doxxing, Starship-Wiederverwendbarkeit, KI-Regulierungsgesetz, KI-Angriffsschutz &amp; Govee-Lücken\"></a></p><p>Doxxing französischer Journalisten + SpaceX fängt beide Raketenstufen + KI-Regulierung Österreichs + Präventivmaßnahmen gegen KI-Angriffe + Datenleck bei Govee</p>",
+   "date_published": "2026-12-26T00:57:42+00:00",
+   "authors": [
+    {
+     "name": "Frank Schräer"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b9c1fa76",
+   "_first_seen": "2026-12-26T01:52:40+00:00"
   }
  }
 }
