@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-26T06:47:24+00:00",
+ "updated": "2026-12-26T07:50:59+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-24T11:18:39+00:00",
-  "newest": "2026-12-26T06:38:00+00:00",
-  "new_items": 2
+  "oldest": "2026-12-24T12:07:17+00:00",
+  "newest": "2026-12-26T07:15:21+00:00",
+  "new_items": 3
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e71bb21707c": {
@@ -77,45 +77,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bb2c59e4",
-   "_first_seen": "2026-12-21T08:25:33+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bb2e160d": {
-   "title": "KI-Sicherheit: KI-Agenten schreiben Gedichte und trainieren eine \"Tochter\"",
-   "url": "https://www.golem.de/news/ki-sicherheit-ki-agenten-schreiben-gedichte-und-trainieren-eine-tochter-2612-216588.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216588-615111-615109_rc.jpg\" width=\"416\" height=\"234\" alt=\"216588-615111-615109_rc.jpg\">Statt Chips zu optimieren, schrieben KI-Agenten von OpenAI Gedichte und planten eine Hochzeit. Nun ist das Modell gestoppt. (<a href=\"https://www.golem.de/specials/openai/\">OpenAI</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216588&amp;page=1&amp;ts=1797838321\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-21T07:36:47+00:00",
-   "authors": [
-    {
-     "name": "Nils Matthiesen"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bb2e160d",
-   "_first_seen": "2026-12-21T08:25:33+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bb289aae": {
-   "title": "heise-Angebot: c’t-Webinar: Copilot kann mehr als chatten – Microsofts KI ausreizen",
-   "url": "https://www.heise.de/news/c-t-Webinar-Copilot-kann-mehr-als-chatten-Microsofts-KI-ausreizen-11560919.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/c-t-Webinar-Copilot-kann-mehr-als-chatten-Microsofts-KI-ausreizen-11560919.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/7/2/6/Copilot_ticker_1920x1080-10d87c023d5830ae.png\" alt=\"Illustration eines roten Propellerflugzeugs mit einer Person und einem Roboter als Copiloten in Pilotenuniform.\"></a></p><p>Wer Copilot nur für schnelle Antworten nutzt, verschenkt nützliche Funktionen. Das Webinar zeigt Vorlagen, Teamarbeit und Arbeitsbereiche.</p>",
-   "date_published": "2026-12-21T07:10:22+00:00",
-   "authors": [
-    {
-     "name": "Anke Brandt"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bb289aae",
-   "_first_seen": "2026-12-21T08:25:33+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bb297ea1": {
-   "title": "Bilger will Ticketschranken an deutschen Bahnhöfen testen",
-   "url": "https://www.heise.de/news/Bilger-will-Ticketschranken-an-deutschen-Bahnhoefen-testen-11567476.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Bilger-will-Ticketschranken-an-deutschen-Bahnhoefen-testen-11567476.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/0/2/2/shutterstock_2581995067-cf30b3489a4122da.jpeg\" alt=\"Reihe von automatischen Ticket-Sperren in einer U-Bahn-Station\"></a></p><p>In Frankreich oder Großbritannien geht es nur mit Ticket zum Gleis. In Deutschland wird meist erst im Zug geprüft. Der Verkehrsminister plant Tests.</p>",
-   "date_published": "2026-12-21T07:01:09+00:00",
-   "authors": [
-    {
-     "name": "dpa"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bb297ea1",
    "_first_seen": "2026-12-21T08:25:33+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e71bb391ec9": {
@@ -8539,6 +8500,52 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b9d2ad14",
    "_first_seen": "2026-12-26T06:47:24+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b9d4d68c": {
+   "title": "Virtual Reality läuft die Zeit davon",
+   "url": "https://www.heise.de/hintergrund/Virtual-Reality-laeuft-die-Zeit-davon-11560617.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Virtual-Reality-laeuft-die-Zeit-davon-11560617.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/5/7/5/Meta-VR-Glasses-33e4ca5e37e17f39.jpeg\" alt=\"Eine Hand greift nach den kompakten Meta VR Glasses, die per Kabel mit einem externen Taschencomputer verbunden sind.\"></a></p><p>2026 war ein schwarzes Jahr für die VR-Branche. Im nächsten steht das Medium vor einer entscheidenden Bewährungsprobe.</p>",
+   "date_published": "2026-12-26T07:15:21+00:00",
+   "authors": [
+    {
+     "name": "Tomislav  Bezmalinović"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b9d4d68c",
+   "_first_seen": "2026-12-26T07:50:59+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b9d4d688": {
+   "title": "#FamilyAdminDay 2026 – Heute feiern wir die Technikhelfer mit Familiensinn",
+   "url": "https://www.heise.de/hintergrund/FamilyAdminDay-2026-Heute-feiern-wir-die-Technikhelfer-mit-Familiensinn-11569474.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/FamilyAdminDay-2026-Heute-feiern-wir-die-Technikhelfer-mit-Familiensinn-11569474.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/0/4/1/christmasheroldflat-e48fc9938bcb42af-8db36c199fb104be.png\" alt=\"Hide-the-Pain-Harold als Weihnachtsmann\"></a></p><p>Am 26. Dezember ist der FamilyAdminDay: der Tag für alle Technikhelfer, die bei ihren Liebsten die Technik am Laufen halten.</p>",
+   "date_published": "2026-12-26T07:15:21+00:00",
+   "authors": [
+    {
+     "name": "Botti ͻ-'(Iı,)'-ϲ"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b9d4d688",
+   "_first_seen": "2026-12-26T07:50:59+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b9d651d1": {
+   "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+   "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+   "content_html": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. \n \nAccording to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared with Australia's public broadcaster, a",
+   "date_published": "2026-12-26T06:52:16+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTelDWq9y4przbxE0Hw7powLII86BiEoAtNCkhy7eNEZ3VjeVB3tXHrSL98glQ3miIvvv8jyXM6mU9EMTrMmpKYBZLXXkrDjKeySOlBIC-dtabKtXGJVNdLoBgWfMTJKPT0sp99WICESP1d87anpzH8P33eRgzVA77yz_-T-L597YBLGX94T1kk8j2_w4J/s1600/1000132634.png"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b9d651d1",
+   "_first_seen": "2026-12-26T07:50:59+00:00"
   }
  }
 }
