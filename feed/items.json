@@ -1,148 +1,12 @@
 {
- "updated": "2026-12-26T16:00:18+00:00",
+ "updated": "2026-12-26T17:03:26+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-24T14:34:56+00:00",
-  "newest": "2026-12-26T15:33:57+00:00",
-  "new_items": 3
+  "oldest": "2026-12-24T14:35:17+00:00",
+  "newest": "2026-12-26T16:57:17+00:00",
+  "new_items": 2
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71bb62aa3c": {
-   "title": "OpenAI: KI-Agenten feiern virtuelle Hochzeit – schon wieder ein Sicherheitsvorfall",
-   "url": "https://www.spiegel.de/netzwelt/netzpolitik/openai-ki-agenten-feiern-virtuelle-hochzeit-schon-wieder-ein-sicherheitsvorfall-a-7e7a6586-db15-4146-a951-63bc48be0134#ref=rss",
-   "content_html": "Sie sollten Computerchips optimieren, bald jedoch generierten KI-Agenten Lieder und Gedichte. Ein neuer Vorfall klingt skurril. Und er wirft ein schlechtes Licht auf das Sicherheitskonzept von OpenAI.",
-   "date_published": "2026-12-21T16:20:00+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://cdn.prod.www.spiegel.de/images/a6e8f432-addd-4092-b252-a213765f5eee_w520_r2.08_fpx40.5_fpy49.99.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bb62aa3c",
-   "_first_seen": "2026-12-21T16:24:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bb6300be": {
-   "title": "EUDI-Wallet d-you: Bundesregierung reagiert auf Bedrohungen für Verschlüsselung",
-   "url": "https://www.heise.de/news/EUDI-Wallet-d-you-Bundesregierung-reagiert-auf-Bedrohungen-fuer-Verschluesselung-11568380.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/EUDI-Wallet-d-you-Bundesregierung-reagiert-auf-Bedrohungen-fuer-Verschluesselung-11568380.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/4/8/5/dyou-350ee8890fbdbdc5.jpeg\" alt=\"Der Digitalminister bei der Vorstellung von d-you.\"></a></p><p>Vor dem Start der Wallet-App d-you wachsen die Zweifel an den kryptografischen Verfahren. Nun erklärt der Bund, wann er auf Alternativen umsteigen will. </p>",
-   "date_published": "2026-12-21T16:17:24+00:00",
-   "authors": [
-    {
-     "name": "Christian Wölbert"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bb6300be",
-   "_first_seen": "2026-12-21T16:24:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bb63e4e5": {
-   "title": "Quest says data stolen in October cyberattack affects more than 2.4 million people",
-   "url": "https://therecord.media/quest-cyberattack-data-sec",
-   "content_html": "Nearly two-and-a-half million people had sensitive data stolen during a cyberattack on a key system used by Quest Diagnostics to manage medical test results, the company told the Securities and Exchange Commission.",
-   "date_published": "2026-12-21T16:10:50+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/quest_diagnostics_9f0b065b16.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bb63e4e5",
-   "_first_seen": "2026-12-21T16:24:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bb63f33c": {
-   "title": "LastPass warns of new phishing attacks targeting master passwords",
-   "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/06/23/lastpass.jpg\" alt=\"lastpass.jpg\"></p>LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
-   "date_published": "2026-12-21T16:10:23+00:00",
-   "authors": [
-    {
-     "name": "Bill Toulas"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bb63f33c",
-   "_first_seen": "2026-12-21T16:24:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bb6c4b15": {
-   "title": "Why longer lifecycles, not bigger budgets, are the answer to rising infrastructure hardware costs",
-   "url": "https://www.theregister.com/storage/2026/12/21/sponsored-why-longer-lifecycles-not-bigger-budgets-are-the-answer-to-rising-infrastructure-hardware-costs/5317236",
-   "content_html": "For the past three years – since its acquisition by Broadcom – VMware customers have been obliged to undergo successive waves of disruptive change. First came price hikes – driven by the shift from perpetual to bundled subscriptions – followed by rising support costs, technology and channel partner ecosystem shrinkage, and then divisive overhauls to partner programs. On top of these impositions comes the October 2027 deadline ending general support (including bug fixes and security patches) for VMware vSphere 8. After that date, customers face the prospect of shifting to a bundled subscription model widely seen as pricier and geared toward enterprise installs. These pressures have not occurred in isolation. At the same time IT teams are having to keep pace with relentless business demands. Most pressingly, they are tasked with facilitating deployment of agentic AI and cloud-native applications alongside modern containers and existing workloads running on traditional or virtualized infrastructure. And all of this while working around limitations in new hardware availability due to the global memory shortages causing higher prices, supply chain chokes and fulfillment uncertainty. IDC’s latest ‘Enterprise Storage Systems Market Insights’ tracker, for example, shows enterprise storage demand and spending increasing due to the surge in AI workloads. New and evolving compliance requirements in highly regulated sectors are also heightening data storage requirements. Mandates such as GDPR, HIPAA and SOX require companies to retain more sensitive records for longer. Traditional refresh model limitations For IT planners this string of industry upheavals means that traditional storage hardware refresh cycles – which once served as a predictable concomitant to VMware migrations – are becoming untenable. In such a high-stakes scenario enterprises can no longer expect scheduled delivery of backordered hardware. Instead, they are exploring alternative approaches to serve as both immediate stopgaps and longer-term strategic solutions. “Traditional, rigid storage models can’t keep pace – especially where their scalability and flexibility remain restrictively coupled to processors,” according to Ketan Shah, Vice President of Products at Nutanix. “With supply chain constraints and new urgencies affecting a VMware exit strategy, enterprises are thinking twice about replacing perfectly functional server and storage infrastructure,” Shah says. Importantly, adds Shah, they are realizing that they do not necessarily need to extensively refresh their hardware infrastructure in order to replatform their software infrastructure. “With the architectural flexibility of decoupled compute and storage, organizations can replatform the virtualization layer while extending the lifecycle of their installed storage arrays,” Shah says. Decoupling as evolution of replatforming In enterprise IT terms, decoupling compute and storage means separating where data is processed from where it is stored into two independent, individually scalable layers. By pairing compute-only nodes with external storage arrays, organizations can scale high-throughput CPU and GPU resources precisely when demand spikes without overprovisioning storage capacity. Shah cites the advantages of compute/storage decoupling to meet the exacting demands of emergent IT operating models supporting agentic AI. “In environments where compute and storage were fixed into the same physical servers, if you needed more disk space you had to buy more servers that also came with extra processors you didn’t need,” Shah points out. “Nutanix Cloud Platform [NCP], by the way, is designed to enable enterprises to fully decouple compute and storage, and to optimize their existing storage arrays in innovative ways, driving ROI.” NCP also provisions a governed, dual-native architecture which runs traditional VMs and containerized/Kubernetes-based AI workloads concurrently on a single, consistent infrastructure. Operational benefits of decoupling Decoupling opens up a modular architecture that better supports the scalable agility required for high-throughput, latency-sensitive workloads, while still constituting a foundation for tomorrow’s advanced analytics and data-intensive enterprise applications. As Shah explains, “Organizations can independently scale up high-density CPU and GPU resources to provision demanding AI pipelines while maintaining their external enterprise storage assets.” Upgrading enterprise storage in line with future AI requirements can deliver a compelling ROI in the long term, argues Shah, because it pays back when businesses are scaling multi-agent inference workloads that hit storage bottlenecks or stringent data governance. IT teams know that overprovisioning incurs unnecessary cost. They must nonetheless provision against AI project delivery delays caused by technological capability shortfalls. Decoupling may enable them to achieve this without procuring more IT than they need. “Customers are realizing that by decoupling they can scale storage without having to buy surplus compute power,” Shah says. “Astute customers see this not as simply augmenting existing storage, but as underwriting the long-term value of their IT architecture.\" Storage steps up to meet evolved needs Generative AI and agentic AI place fundamentally different demands on storage infrastructure. Generative AI typically treats storage as a passive source for training datasets, model weights or read-heavy retrieval. Agentic AI turns storage into an active, stateful, high-frequency reasoning and memory layer with continuous read/write execution loops across multiple data sources. While traditional generative AI operates like a stateless content engine (prompt in, response out), agentic AI functions as an autonomous system that plans, executes tools, verifies outcomes, and – importantly – retains memory across multi-step workflows. This distinction is not always recognized in the race to AI implementation, Shah suspects: “Because agentic AI is, of course, stateful in a way generative AI is not, it pulls on storage resources much more.” Early generative AI operated largely as a stateless prediction engine, explains Shah: “Because those early models treated each prompt like a blank slate, storage was seen merely as a static archive for raw training data, rather than an active, real-time part of the intelligence loop.” As they navigate a host of commercial shifts, while also modernizing applications and innovating with agentic AI, Shah sees stark challenges ahead for VMware migrators. “While it’s always critical that IT keeps pace with business dynamics, many of them just want to restabilize operations before they’re hit by any more technology supplier curveballs,” says Shah. Shah continues: “Our unified platform now extends well beyond standard hyperconverged infrastructure (HCI), enabling organizations to integrate their disaggregated server and storage investments, and build an agile foundation for VMs, containers and agentic AI. And with Nutanix Cloud Infrastructure (NCI), we are breaking down silos again – this time between the compute and storage layers.” NCI, with its built-in AHV enterprise-grade hypervisor, provides the infrastructural foundation of Nutanix Cloud Platform, enabling enterprises to run and manage workloads across hybrid cloud environments, explains Shah: “NCI brings together compute, storage, networking and virtualization capabilities to provide a consistent operating model across different infrastructural environments.” Being named a Leader in the 2026 Gartner ‘Magic Quadrant for Server Virtualization Platforms’ highlights how Nutanix continues to support a broad range of workloads by offering deployment architectures across an expanding list of server and storage hardware, reports Shah. More specifically, Nutanix external storage integration allows its compute and virtualization to run with external storage arrays instead of ",
-   "date_published": "2026-12-21T16:07:43+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5317398&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bb6c4b15",
-   "_first_seen": "2026-12-21T16:24:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bb6c5c16": {
-   "title": "Pünktlichkeit der Bahn so schlecht wie nie",
-   "url": "https://www.heise.de/news/Puenktlichkeit-der-Bahn-so-schlecht-wie-nie-11568538.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Puenktlichkeit-der-Bahn-so-schlecht-wie-nie-11568538.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/5/6/8/shutterstock_124099447-f2ed6f1477dbd1aa.jpeg\" alt=\"Zugsignale, Oberleitungen und ein Schienennetz im Gegenlicht\"></a></p><p>Nur 57 Prozent der Fernzüge und 82 Prozent der Nahverkehrszüge kamen 2025 pünktlich an. Die Bundesnetzagentur legt ihre Marktuntersuchung Eisenbahnen 2026 vor.</p>",
-   "date_published": "2026-12-21T16:07:10+00:00",
-   "authors": [
-    {
-     "name": "Malte Kirchner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bb6c5c16",
-   "_first_seen": "2026-12-21T16:24:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bb6c5c14": {
-   "title": "Wettbewerb: EU-Kommission prüft Nvidias Milliardenübernahme von Hugging Face",
-   "url": "https://www.heise.de/news/Wettbewerb-EU-Kommission-prueft-Nvidias-Milliardenuebernahme-von-Hugging-Face-11568524.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Wettbewerb-EU-Kommission-prueft-Nvidias-Milliardenuebernahme-von-Hugging-Face-11568524.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/5/6/1/shutterstock_1742705531-9eff1da32d26760b.jpeg\" alt=\"Das Nvidia-Logo an einem Firmengebäude\"></a></p><p>Die EU-Kommission prüft Nvidias Kauf der KI-Plattform Hugging Face – auf eigenen Wunsch des Chipkonzerns.</p>",
-   "date_published": "2026-12-21T16:07:10+00:00",
-   "authors": [
-    {
-     "name": "Stefan Krempl"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bb6c5c14",
-   "_first_seen": "2026-12-21T16:24:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bb6c5c13": {
-   "title": "VW-Tarifrunde eskaliert: IG Metall droht mit Warnstreiks nach Jahreswechsel",
-   "url": "https://www.heise.de/news/Tarifkonflikt-bei-Volkswagen-Gewerkschaft-stimmt-fuer-Arbeitsniederlegungen-11568514.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Tarifkonflikt-bei-Volkswagen-Gewerkschaft-stimmt-fuer-Arbeitsniederlegungen-11568514.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/5/5/6/VW-Werk_Wolfsburg-5a8ca0ae6faa0da3.jpeg\" alt=\"VW-Werk Wolfsburg\"></a></p><p>In den Tarifverhandlungen mit Volkswagen erhöht die IG Metall den Druck und stimmt für Warnstreiks. Wann legen die Beschäftigten los?</p>",
-   "date_published": "2026-12-21T16:07:10+00:00",
-   "authors": [
-    {
-     "name": "Julian Weber"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bb6c5c13",
-   "_first_seen": "2026-12-21T16:24:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bb6cd710": {
-   "title": "Spiele auf Discs: Playstation löscht romantisierendes Weihnachtsposting nach Shitstorm",
-   "url": "https://www.golem.de/news/spiele-auf-discs-playstation-loescht-romantisierendes-weihnachtsposting-nach-shitstorm-2612-216626.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216626-615255-615253_rc.jpg\" width=\"416\" height=\"234\" alt=\"216626-615255-615253_rc.jpg\">Sony will ab 2028 keine neuen Playstation-Spiele auf Discs veröffentlichen - erinnert in einem Weihnachtsposting aber an alte Zeiten. (<a href=\"https://www.golem.de/specials/playstation/\">Playstation</a>, <a href=\"https://www.golem.de/specials/sony/\">Sony</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216626&amp;page=1&amp;ts=1797868381\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-21T16:03:27+00:00",
-   "authors": [
-    {
-     "name": "Tobias Költzsch"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bb6cd710",
-   "_first_seen": "2026-12-21T16:24:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bb6d1e13": {
-   "title": "Microsoft’s Nadella says cyber defense is becoming a ‘permanent tax’ on the world",
-   "url": "https://cyberscoop.com/satya-nadella-microsoft-ai-cyber-defense-economics-permanent-tax/",
-   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2299101893-1.jpg\" alt=\"GettyImages-2299101893-1.jpg\"></p><p>Microsoft CEO Satya Nadella says artificial intelligence has broken the economics of cyber defense, with attackers exploiting software flaws faster than defenders can fix them, and each AI advance raising the cost of staying secure.</p> \n \n \n \n<p>The essay posted <a href=\"https://x.com/satyanadella/status/2134674194805731805\">on X</a> and <a href=\"https://www.linkedin.com/feed/update/urn:li:activity:7540441598204186624/\">LinkedIn</a>, echoes a quote from JPMorgan Chase CEO Jamie Dimon, <a href=\"https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1?syn-25a6b1a6=1\">who said in November</a> that paying frontier AI labs for cyber defense amounts to “buying a fire extinguisher from the arsonists.” Nadella wrote one of his biggest concerns is whether AI is “breaking more things than we’re building.”</p> \n \n \n \n<p>“We should all be wary of a world in which every time a frontier lab releases a more powerful model, a business has to pay more, just to be as secure as it was the day before,” Nadella wrote. “Left unchecked, every advance in AI capability raises what everyone else has to spend on defense, imposing a permanent tax on the world.”</p> \n \n \n \n<p>Moving forward, Nadella suggested “a cyber model system that could orchestrate and use all leading frontier models and was priced at the cost of compute (vs. tokens with high margins) for all defenders across the economy,” an outcome he said “requires industry standards and market incentives that force an outcome like this.”</p> \n \n \n \n<p>The cybersecurity industry has been overwhelmed with AI’s effects on technology, especially in the past few weeks as attackers use agentic offensive frameworks like ARTEX to breach thousands of organizations, both in the public and private sector. One particular flaw discovered recently <a href=\"https://cyberscoop.com/nemesiis-cve-2026-142748-microsoft-aspnet-vulnerability-exploited/\">in Microsoft’s ASP.NET software</a> has <a href=\"https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/\">been an entry point</a> in many recent security incidents.</p> \n \n \n \n<p>“AI models are finding vulnerabilities everywhere, and things are getting broken faster than they can be fixed. The floor for cyberattacks has fallen,” Nadella wrote. “Someone can now send a simple message to an AI agent and unleash a persistent attacker with capabilities that once required a nation-state.”</p> \n \n \n \n<p>Nadella also calls for frontier AI labs to do more when it comes to their role in this new cybersecurity paradigm.</p> \n \n \n \n<p>“I wish frontier labs put more of their effort into defensive advances, such as verification by design, rather than into finding exploits in binaries,” Nadella wrote.</p> \n \n \n \n<p>He proposed policies that “give defenders trusted early access to the most advanced AI capabilities while restricting their use by malicious actors,” and asked that governments use “diplomatic and national security channels” to make clear to state actors that attacks “will have consequences.”</p> \n \n \n \n<p>The cost curve is visible in Microsoft’s own numbers. The company said <a href=\"https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/\">earlier this month</a> that it had fixed more than 5,500 critical or important vulnerabilities in the first 11 months of 2026, roughly 4.5 times the amount it fixed in 2025.</p> \n \n \n \n<p>“Humanity learned to harness fire by getting better at containing it,” he wrote. “This time, we have to build the hearths and the fire codes while the fire is already burning.”</p> \n<p>The post <a href=\"https://cyberscoop.com/satya-nadella-microsoft-ai-cyber-defense-economics-permanent-tax/\">Microsoft’s Nadella says cyber defense is becoming a ‘permanent tax’ on the world</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
-   "date_published": "2026-12-21T16:01:24+00:00",
-   "authors": [
-    {
-     "name": "Greg Otto"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bb6d1e13",
-   "_first_seen": "2026-12-21T16:24:23+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71bb7bc54a": {
    "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
    "url": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
@@ -167,47 +31,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bb646271",
-   "_first_seen": "2026-12-21T17:11:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bb60328f": {
-   "title": "heise+ | Flexibler Monitor für jeden Raum: LG StanbyME 2 im Test",
-   "url": "https://www.heise.de/tests/Flexibler-Monitor-fuer-jeden-Raum-LG-StanbyME-2-im-Test-11543217.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "content_html": "<p><a href=\"https://www.heise.de/tests/Flexibler-Monitor-fuer-jeden-Raum-LG-StanbyME-2-im-Test-11543217.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/0/7/5/7/uk.Mobil_TV-2039258881-ONLINE-wod-d2181039949760b3.jpeg\" alt=\"Zwei Bildschirme auf runden Standfüßen nebeneinander\"></a></p><p>Ein smartes Display, das dem Besitzer wie R2-D2 artig folgen kann, auf Berührungen reagiert und auch als Monitor taugt. Solche Visionen bedient LGs StanbyME. </p>",
-   "date_published": "2026-12-21T16:37:45+00:00",
-   "authors": [
-    {
-     "name": "Ulrike Kuhlmann"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bb60328f",
-   "_first_seen": "2026-12-21T17:11:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bb60327c": {
-   "title": "Generalsanierung zeigt Wirkung – doch Netz bleibt überlastet",
-   "url": "https://www.heise.de/news/Puenktlichkeit-der-Bahn-so-schlecht-wie-nie-11568538.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Puenktlichkeit-der-Bahn-so-schlecht-wie-nie-11568538.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/5/6/8/shutterstock_124099447-f2ed6f1477dbd1aa.jpeg\" alt=\"Zugsignale, Oberleitungen und ein Schienennetz im Gegenlicht\"></a></p><p>Nur 57 Prozent der Fernzüge und 82 Prozent der Nahverkehrszüge kamen 2025 pünktlich an. Die Bundesnetzagentur legt ihre Marktuntersuchung Eisenbahnen 2026 vor.</p>",
-   "date_published": "2026-12-21T16:37:45+00:00",
-   "authors": [
-    {
-     "name": "Malte Kirchner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bb60327c",
-   "_first_seen": "2026-12-21T17:11:46+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bb603e2a": {
-   "title": "Chip industry raking in cash ... for now, thanks to AI. But the future looks uncertain",
-   "url": "https://www.theregister.com/systems/2026/12/21/chip-industry-raking-in-cash-for-now-thanks-to-ai-but-the-future-looks-uncertain/5317945",
-   "content_html": "The chipmaking industry logged a huge rise in revenue last quarter thanks to AI, but a bumpier road lies ahead thanks to growing US export restrictions and high prices killing consumer demand. According to market intelligence firm TrendForce, the semiconductor industry is swelling its coffers thanks to the continuing craze for AI infrastructure. This is good news for shareholders, but bad news for buyers, who face inflated prices all round. Its latest figures address the IC design industry, meaning companies that develop and sell chips but have them manufactured by other companies, such as contract manufacturing giant TSMC. This category includes well-known brands such as Nvidia and AMD, but not others such as Intel that own and operate their own chip factories. TrendForce says that this segment saw its revenue increase by 81 percent during the third quarter of 2026, compared with the same period last year, reaching $168.57 billion. The market watcher has used revenue figures adjusted to calendar year periods - some of the firms report earnings to a fiscal year. Two of the largest firms – Nvidia and Broadcom – saw triple digit year-on-year growth, it claims. Nvidia’s performance is partly due to its Vera Rubin datacenter AI platform turning over $20 billion in revenue for the firm during its first quarter of shipments, but the GPU giant’s networking business also contributed more than $21 billion. As for Broadcom, its performance is largely due to its XPU custom AI accelerator ASIC portfolio, which accounted for approximately 75 percent of it $24.6 billion revenue during the quarter, TrendForce claims. Three of its XPU designs entered mass production in 2026, with one additional design scheduled to enter production in each of 2027 and 2028. The Register covered Broadcom’s fiscal Q4, which ended on November 1, here. The Taiwanese market intelligence firm notes that the US has expanded existing geographical restrictions on advanced technology exports to also cover remote access to AI chips. This means that cloud operators that provide AI compute resources have to limit who is allowed to access them. The new restrictions came in the wake of allegations about Nvidia GPUs being smuggled into China, and have set many companies back in the country, formerly one of the largest markets for Nvidia. But it could have wider implications, such as affecting future datacenter construction, TrendForce says. Qualcomm recently cut jobs in its Alphawave datacenter subsidiary, for example. Demand for key equipment such as switches and optical modules could be impacted, as well as other components. And for chip design firms with more exposure to the consumer market, there may be disruption stemming from falling demand in areas such as the PC market. Analyst IDC recently forecast that PC shipments will fall 13.9 percent to 255 million units by the end of 2026, while smartphone shipments will decline 14 percent to 1.09 billion. Both markets are expected to shrink further in 2027. This is due to the memory shortage pushing up prices, which in turn discourage many consumers from buying, and the effect is seen in other consumer electronics. These IC design businesses affected by the consumer downturn are likely to shift their focus toward increasing semiconductor content value through specification upgrades, TrendForce believes. Most chip designers saw a year-on-year increase in revenues. One exception was Qualcomm, which has suffered falling demand in its handset chip business related to the decline in smartphone shipments. This was partially offset by strong growth in the firm’s Automotive segment. ®",
-   "date_published": "2026-12-21T16:37:24+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=259509&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bb603e2a",
    "_first_seen": "2026-12-21T17:11:46+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e71bb7c9f2b": {
@@ -7366,6 +7189,32 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b80fa075",
    "_first_seen": "2026-12-26T16:00:18+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b80680eb": {
+   "title": "Orlando Health confirms AI-powered ARTEX cyberattack",
+   "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/26/orlando-health.jpg\" alt=\"orlando-health.jpg\"></p>Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+   "date_published": "2026-12-26T16:57:17+00:00",
+   "authors": [
+    {
+     "name": "Lawrence Abrams"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b80680eb",
+   "_first_seen": "2026-12-26T17:03:26+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8012b2f": {
+   "title": "Datenpanne: Newsletter-Versender CleverReach gehackt",
+   "url": "https://www.golem.de/news/datenpanne-newsletter-versender-cleverreach-gehackt-2612-216737.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216737-615862-615860_rc.jpg\" width=\"416\" height=\"234\" alt=\"216737-615862-615860_rc.jpg\">Der Newsletter-Versender CleverReach ist Opfer eines Hackerangriffs geworden, wobei auch personenbezogene Daten abflossen. (<a href=\"https://www.golem.de/specials/datenschutz/\">Datenschutz</a>, <a href=\"https://www.golem.de/specials/spam/\">Spam</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216737&amp;page=1&amp;ts=1798301761\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-26T16:26:01+00:00",
+   "authors": [
+    {
+     "name": "Andreas Donath"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8012b2f",
+   "_first_seen": "2026-12-26T17:03:26+00:00"
   }
  }
 }
