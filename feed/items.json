@@ -1,77 +1,12 @@
 {
- "updated": "2026-12-27T17:59:22+00:00",
+ "updated": "2026-12-27T18:43:07+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-25T15:04:13+00:00",
-  "newest": "2026-12-27T17:25:28+00:00",
-  "new_items": 3
+  "oldest": "2026-12-25T15:13:49+00:00",
+  "newest": "2026-12-27T18:01:02+00:00",
+  "new_items": 1
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71ba11aaa5": {
-   "title": "Fruchtfliegen: 30 Aminosäuren lenken Enzymkomplex zu Entwicklungsgenen",
-   "url": "https://www.heise.de/news/Fruchtfliegen-30-Aminosaeuren-lenken-Enzymkomplex-zu-Entwicklungsgenen-11567396.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Fruchtfliegen-30-Aminosaeuren-lenken-Enzymkomplex-zu-Entwicklungsgenen-11567396.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/9/8/2/drosophila__2_-2a8931521c45808d.png\" alt=\"Die Aufnahmen zeigen erwachsene männliche Fruchtfliegen (Drosophila melanogaster). Links ist eine normal entwickelte Fliege (Wildtyp) zu sehen. Fehlt der Asx-PHD-Finger (Mitte) oder das Partnerprotein Sba (rechts), entwickeln sich die Tiere zwar weitgehend normal, zeigen aber leichte Fehlbildungen und Pigmentierungsänderungen an einzelnen Hinterleibssegmenten (Pfeilspitzen, Stern und Pfeil).\"></a></p><p>Ein kurzer Abschnitt im Protein Asx verbindet PR-DUB mit dem DNA-bindenden Protein Pho. Forschende zeigen, warum das für die Genregulation wichtig ist.</p>",
-   "date_published": "2026-12-22T18:13:13+00:00",
-   "authors": [
-    {
-     "name": "Marie-Claire Koch"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba11aaa5",
-   "_first_seen": "2026-12-22T18:17:41+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba11aaa2": {
-   "title": "„Zelda“-Film: Nintendo zeigt ersten Trailer mit Link, Zelda und Ganondorf",
-   "url": "https://www.heise.de/news/Erster-Trailer-zum-Zelda-Film-So-sehen-Link-Zelda-und-Ganondorf-aus-11569981.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Erster-Trailer-zum-Zelda-Film-So-sehen-Link-Zelda-und-Ganondorf-aus-11569981.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/2/9/7/zelda1-99fa4f17c2f95af9.jpeg\" alt=\"Prinzessin Zelda (Bo Bragason) mit Pfeil und Bogen\"></a></p><p>Blutmond, Master-Schwert, Zora: Die ersten Filmszenen stecken voller Anspielungen auf die Spiele. Im Kino läuft der Film ab 29. April 2027.</p>",
-   "date_published": "2026-12-22T18:13:13+00:00",
-   "authors": [
-    {
-     "name": "Dr. Volker Zota"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba11aaa2",
-   "_first_seen": "2026-12-22T18:17:41+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba11b78c": {
-   "title": "KI-Chips: Intel sichert sich Milliarden-Zusagen für Crescent Island in China",
-   "url": "https://www.golem.de/news/ki-chips-intel-sichert-sich-milliarden-zusagen-fuer-crescent-island-in-china-2612-216679.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216679-615519-615517_rc.jpg\" width=\"416\" height=\"234\" alt=\"216679-615519-615517_rc.jpg\">Große Cloud-Anbieter in China sollen den Kauf von über 2 Millionen Crescent-Island-Chips von Intel zugesagt haben. Doch der US-Kongress könnte das Geschäft noch verhindern. (<a href=\"https://www.golem.de/specials/intel/\">Intel</a>, <a href=\"https://www.golem.de/specials/cuda/\">Cuda</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216679&amp;page=1&amp;ts=1797962641\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-22T18:12:48+00:00",
-   "authors": [
-    {
-     "name": "Achim Sawall"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba11b78c",
-   "_first_seen": "2026-12-22T18:17:41+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba11b77b": {
-   "title": "Krise: EZB rät wegen Cyberangriffen auf Banken zu Bargeldvorrat",
-   "url": "https://www.golem.de/news/krise-ezb-raet-wegen-cyberangriffen-auf-banken-zu-bargeldvorrat-2612-216677.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216677-615507-615505_rc.jpg\" width=\"416\" height=\"234\" alt=\"216677-615507-615505_rc.jpg\">Banken werden häufiger Ziel von Cyberangriffen. EZB-Aufseherin Anneli Tuominen empfiehlt deshalb, genug Bargeld vorrätig zu haben. (<a href=\"https://www.golem.de/specials/online-banking/\">Onlinebanking</a>, <a href=\"https://www.golem.de/specials/finanzsoftware/\">Finanzsoftware</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216677&amp;page=1&amp;ts=1797962581\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-22T18:12:48+00:00",
-   "authors": [
-    {
-     "name": "Michael Linden"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba11b77b",
-   "_first_seen": "2026-12-22T18:17:41+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba12d619": {
-   "title": "Erster Trailer zum „Zelda“-Film: So sehen Link, Zelda und Ganondorf aus",
-   "url": "https://www.heise.de/news/Erster-Trailer-zum-Zelda-Film-So-sehen-Link-Zelda-und-Ganondorf-aus-11569981.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Erster-Trailer-zum-Zelda-Film-So-sehen-Link-Zelda-und-Ganondorf-aus-11569981.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/2/9/7/zelda1-99fa4f17c2f95af9.jpeg\" alt=\"Prinzessin Zelda (Bo Bragason) mit Pfeil und Bogen\"></a></p><p>Blutmond, Master-Schwert, Zora: Die ersten Filmszenen stecken voller Anspielungen auf die Spiele. Im Kino läuft der Film ab 29. April 2027.</p>",
-   "date_published": "2026-12-22T18:03:58+00:00",
-   "authors": [
-    {
-     "name": "Dr. Volker Zota"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba12d619",
-   "_first_seen": "2026-12-22T18:17:41+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71ba2ad684": {
    "title": "D-you: BSI sorgt sich um Sicherheit der digitalen Brieftasche",
    "url": "https://www.golem.de/news/d-you-bsi-sorgt-sich-um-sicherheit-der-digitalen-brieftasche-2612-216680.html",
@@ -122,61 +57,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71ba152d28",
-   "_first_seen": "2026-12-22T19:39:39+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba17a09a": {
-   "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
-   "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-   "content_html": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. \n \nThe attacker got in late last week and moved through internal systems for 32 hours before being cut off. \n \nThe attacker also read or",
-   "date_published": "2026-12-22T18:30:37+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYsnUafazldnm0KvACdYa1j1dkDtOmE7EguDRizQUmBKF4P2r0DjapJt5TB7rGNJuAjN-doRBrBfqETVXq-xqOHAX6A1oXjhYut83Veoa3IND-VVjbKM3SF7QJ2uFZVKwL-YjwgsQ6M1mnG11ydemCZUgDh0dPdv1TQRsaDpPEdsrD6yEhFAZStN5a-UM/s1600/www.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba17a09a",
-   "_first_seen": "2026-12-22T19:39:39+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba17a089": {
-   "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-   "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-   "content_html": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. \n \nThe discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026, disguised as an Adobe Sign request lure",
-   "date_published": "2026-12-22T18:30:37+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghmN49fukzWREvUnvYyMl2mIPJu_3KO8z61cKYbhelW8_l4NX3aoeg-Q60WKj0I_BDVbY0NBewfi3HY7LfT6EVNp2tKn1tsONBPzEdg_LgY6SH03jWns_m_6NwZ89O-zFd9EMzWUHKVpDw4Y2VQa3kCKo5RnTjjWSvwkY6wsorN2IyYI7CC6eyUCXFlLlM/s1600/ms365-deamon.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba17a089",
-   "_first_seen": "2026-12-22T19:39:39+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba10a9d7": {
-   "title": "FTC sues Roblox, alleging it failed to protect children from predators",
-   "url": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children",
-   "content_html": "At the heart of the complaint are the chat features central to Roblox’s gameplay, which allow users to interact with other players.",
-   "date_published": "2026-12-22T18:21:42+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/oberon_copeland_veryinformed_com_T_Wc_T7g_G59js_unsplash_924e6c630a.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba10a9d7",
    "_first_seen": "2026-12-22T19:39:39+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e71ba22e185": {
@@ -5253,6 +5133,19 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b879501a",
    "_first_seen": "2026-12-27T17:59:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b87ca3c3": {
+   "title": "EUDI-Wallet: D-You vorerst \"einfach nur eine teure App\"",
+   "url": "https://www.golem.de/news/eudi-wallet-d-you-vorerst-einfach-nur-eine-teure-app-2612-216750.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216750-615954-615952_rc.jpg\" width=\"416\" height=\"234\" alt=\"216750-615954-615952_rc.jpg\">In wenigen Tagen startet die deutsche Eudi-Wallet D-You. Doch die digitale Brieftasche ist für wichtige Zwecke nicht nutzbar. Ein Bericht von Friedhelm Greis (<a href=\"https://www.golem.de/specials/40c3/\">40C3</a>, <a href=\"https://www.golem.de/specials/datenschutz/\">Datenschutz</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216750&amp;page=1&amp;ts=1798393982\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-27T18:01:02+00:00",
+   "authors": [
+    {
+     "name": "Friedhelm Greis"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b87ca3c3",
+   "_first_seen": "2026-12-27T18:43:07+00:00"
   }
  }
 }
