@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-27T14:29:27+00:00",
+ "updated": "2026-12-27T15:06:52+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-25T09:11:04+00:00",
-  "newest": "2026-12-27T14:21:53+00:00",
-  "new_items": 2
+  "oldest": "2026-12-25T10:47:13+00:00",
+  "newest": "2026-12-27T14:52:08+00:00",
+  "new_items": 3
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e71ba0a3da4": {
@@ -18,166 +18,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71ba0a3da4",
-   "_first_seen": "2026-12-22T15:16:10+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba0b57ac": {
-   "title": "Farbiger 3D-Drucker Creality Sparkx i7 im Test: gut für Einsteiger",
-   "url": "https://www.heise.de/bestenlisten/testsieger/farbiger-3d-drucker-creality-sparkx-i7-im-test-gut-fuer-einsteiger/nl1hb4c?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p>Der Creality Sparkx i7 ist einer der günstigsten 3D-Drucker mit Vierfach-Materialwechselsystem und Standard-Bauraumgröße – und macht verdammt viel richtig.</p>",
-   "date_published": "2026-12-22T15:06:19+00:00",
-   "authors": [
-    {
-     "name": "heise online"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba0b57ac",
-   "_first_seen": "2026-12-22T15:16:10+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba0bf7b8": {
-   "title": "Why and how The Register created new hardware benchmarks to test CPUs, laptops, and workstations for the AI age",
-   "url": "https://www.theregister.com/systems/2026/12/22/why-and-how-the-register-created-new-hardware-benchmarks-to-test-cpus-laptops-and-workstations-for-the-ai-age/5318029",
-   "content_html": "Reviews have been a mainstay of tech publications forever, but we've only done them sporadically. We're aiming to change that in 2027, and you can expect to see a whole lot more hardware come across the Systems desk at El Reg. To test that hardware, we needed benchmarks. A lot of existing test suites offer little insight into performance beyond \"bigger number better.\" The classic example is Cinebench. Sure, it can tell you which chip is faster, but unless you're running Cinema 4D, it's not that useful. In a bid to make our benchmarks more reflective of real-world uses in real-world enterprises, we've put together a suite of tests we're calling Rambler Bench. We expect that it will offer better insights not only into how hardware performs, but why it performs the way it does. You've already seen some of our work in action. Earlier this year, we published our first reviews based on our in-house CPU benchmark suite. Meanwhile, we've been hard at work developing better ways of measuring AI workstation performance, as well as a battery benchmark to see how the latest generation of notebooks hold up to manufacturer claims when you step away from the outlet. Last we checked, folks aren't spending thousands on a notebook just to stream offline video for 24 hours straight. So, as the year's end approaches, we thought it would be a good time to share some of the work we've been doing, why we're doing it the way we are, and what to expect in 2027. Rambler Bench CPU We'll kick things off with our CPU benchmark. When we published our first CPU benchmark earlier this year, we could have just licensed SPEC CPU, GeekBench, or downloaded a copy of the Phoronix Test Suite and called it a day. All are excellent tools for profiling CPU performance across a wide range of scenarios, but they're not the most intuitive. We could run either benchmark to completion and at the end we'd have a mountain of data, plenty of charts, and little if any idea what any of it meant. Instead, we focused on a small collection of production and synthetic benchmarks that reflect what workloads actually look like, or would help us understand why they run the way they do. Here’s the list:  7Zip — File system compression / decompression Compression and decompression are two of the most common and still intensive file operations today. This benchmark tests the CPU’s compression and decompression performance, measured in millions of instructions per second (MIPS) for single threaded, all-core, and multi-threaded scenarios. CPUs with higher clock speeds tend to do well in the single-threaded benchmark, while higher core-count CPUs can eke out an advantage in overall throughput.  Blender — 3D modeling and rendering Blender is one of the most popular and widely used 3D modeling and rendering software suites today, which in our opinion makes it a far better benchmark than something like Cinebench. 3D rendering is commonly offloaded to GPUs, but due to VRAM limitations large, complex scenes are usually rendered on CPUs. In this test, we measure the CPU's rendering performance in samples per minute (SPM) across the three scenes: Classroom, Monster, and Junkshop using Blender’s cycles renderer.  Handbrake — a popular video transcoding app built at top  Handbrake is an open source cross-platform video transcoding suite built atop FFMPEG. Hardware encoders and decoders, like Intel’s Quick Sync or Nvidia’s NVENC, usually offer better performance, while software-based encoders usually deliver better quality at the expense of speed. We test this by transcoding a 10 minute long 4K 60 FPS H.264 video file to a 1080P H.265 clip using the medium x265 preset and a constant quality of 18. Faster chips, particularly, with support for wide vector units tend to do well here.  LLVM — code compilation As modern workloads go, code compilation is still one of the most time-consuming. For complex software, it can take several minutes or even hours to compile them. To test CPU performance in this task, we compile LLVM from source using Clang, the LLD linker, and Ninja on Windows. Since code compilation is an integer-heavy workload, it doesn’t benefit as heavily from single instruction, multiple data (SIMD) instructions like AVX or SSE, and instead scales with core count and clocks.  ODT2PDF — LibreOffice ODT to PDF conversion test To see how these chips fare in more mundane tasks, we use LibreOffice to convert 50 image-heavy ODT files into PDFs sequentially one after another. This is an exceptionally lightly threaded workload that tends to favor higher clock speeds.  GROMACS — molecular dynamics benchmark (Linux only) GROMACS is a high performance computing (HPC) workload commonly used by scientists and researchers to simulate proteins, lipids, and nucleic acids. In this test we measure the efficiency of the CPU using the GROMACS Alcohol Dehydrogenase benchmark, which simulates a 134,000 atom system for 50,000 time steps and returns a result in nanoseconds per day. While this workload can be run effectively on modern GPUs, it still provides a baseline for CPU performance in molecular dynamics simulations.  OpenFOAM 13 — Computational fluid ynamics (Linux only) OpenFOAM is a popular open source computational fluid dynamics (CFD) suite commonly employed in automotive and aerospace simulations. In our case, we run the motorbike demo, which as the name suggests, measures the time required to simulate the flow of air over a motorcycle. This process is both core-heavy and, like a lot of HPC workloads, favors fast memory.  STREAM — Memory bandwidth  It can be difficult to pin down whether a system performs better because its cores are faster or because its memory is actually able to keep them fed. For this reason, we run STREAM. If you're not familiar, the benchmark was developed in the 1990s by John McCalpin, to measure, you guessed it, memory bandwidth. So, If a chip performs better in OpenFOAM but worse on STREAM than another, that tells it's probably the cores doing the heavy lifting rather than the memory controller or vice versa.  Primesieve — Vector stress test There are few better burn-in tests than a prime sieve. The idea is simple: count the primes up to a certain threshold, the first one done wins. For CPU benchmarking it’s particularly useful for quantifying any uplift from wider SIMD vector extensions like AVX-512 support on AMD’s Zen 5 processors.  Llama.cpp — CPU-based LLM inference When it comes to local AI, GPUs offer better performance, but often lack the VRAM necessary to run larger models, which makes CPU-based inference an attractive use case. We test this using OpenAI’s gpt-oss 20B and Google’s Gemma-3 4B models at 4-bit precision on the CPU using Llama.cpp. Inference is an interesting test case as it can easily load up a CPU’s cores while processing a prompt, and saturate the available memory bandwidth when generating a response. Faster cores process prompts in less time, while those with speedier memory controllers or more channels can churn out tokens faster.  Whisper.cpp — CPU-based AI transcription Where Llama.cpp allows large language models efficiently on CPU hardware, Whisper.cpp does the same for voice-to-text models. To test it, we task OpenAI’s Whisper Medium.en with transcribing a 10-minute audio clip with performance represented as a speed up over real time.  Frequency validation — Clock speed verification For CPU reviews, we run a series of integer and SIMD-heavy stress tests to see under which conditions the chip hits its max clock and all core clocks. For the moment this test is limited to Linux which allows us to better control background tasks.  Power profiling — power consumption under different load scenarios The same benchmarks we run to validate clock speeds also provide us insights into reported CPU power consumption in S-TUI when under single- and all-core workloads. Technically, it would be more accurate to measure power at the EPS 12 volt cable, but we currently lack the equipment",
-   "date_published": "2026-12-22T15:01:58+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5318065&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba0bf7b8",
-   "_first_seen": "2026-12-22T15:16:10+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba0bf7b3": {
-   "title": "Italy probes Google and Microsoft over moving subscription goalposts",
-   "url": "https://www.theregister.com/saas/2026/12/22/italy-probes-google-and-microsoft-over-moving-subscription-goalposts/5318161",
-   "content_html": "Italy's competition watchdog has opened investigations into Google and Microsoft over allegations that the tech giants moved the goalposts on paying subscribers by imposing new usage restrictions on their digital services. The Italian Competition Authority (AGCM) announced this week that it was investigating both companies over potential breaches of consumer protection laws, with Google's Gemini AI services and Microsoft's Xbox Game Pass subscriptions in the regulator's crosshairs. In Google's case, the watchdog suspects the advertising giant hasn't been sufficiently forthcoming about how much AI punters actually get for their money. The AGCM is concerned that information about usage limits is neither complete nor clear enough for customers to properly compare subscription tiers. Also under scrutiny is Google's decision to change how it calculates those limits, basing allowances on the computing resources required to process users' requests rather than the number of prompts they submit. The regulator suspects Google made the changes to the detriment of paying customers without giving them sufficient notice, the opportunity to cancel their contracts, or the option to continue using the service under the terms they originally signed up for. Google announced the changes at its annual I/O developer conference in May, saying the complexity of users' prompts, the features they use, and the length of their conversations would determine how quickly they burn through their allowances. Usage limits refresh every five hours until users hit a weekly cap. Those hoping to establish precisely how much AI they can squeeze out of their subscriptions may not find much comfort in Google's support documentation, which warns that limits \"may change without notice, including due to capacity constraints.\" Over in Microsoft's corner, the AGCM is investigating whether Redmond's decision to put a timer on Xbox Cloud Gaming runs afoul of consumer protection laws. Microsoft announced in September that it would do away with unlimited cloud gaming from November, introducing monthly streaming allowances of 15 hours for Game Pass Ultimate subscribers, 10 hours for Premium customers, and just five hours for those on the Essential tier. Gamers who exhaust their allowances can cough up for additional hours. Microsoft blamed the rising cost of providing cloud gaming services for the changes, estimating that four percent of Game Pass subscribers would be affected. \"We understand that for some players the practical result is a higher cost,\" the company said at the time. The Italian watchdog reckons the restrictions could substantially curtail subscribers' ability to play games online. The two investigations mark the first time the AGCM has invoked Article 135-vicies semel of Italy's Consumer Code, which governs changes to digital services and the protections afforded to customers when providers alter what they originally agreed to supply. The regulator has yet to establish whether either company has broken the law. The Register has asked Google and Microsoft for comment. ®",
-   "date_published": "2026-12-22T15:01:58+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5318169&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba0bf7b3",
-   "_first_seen": "2026-12-22T15:16:10+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbf4b1ca": {
-   "title": "heise meets … „Angreifer warten nicht, bis die Hausaufgaben gemacht sind“",
-   "url": "https://www.heise.de/news/heise-meets-Angreifer-warten-nicht-bis-die-Hausaufgaben-gemacht-sind-11569647.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/heise-meets-Angreifer-warten-nicht-bis-die-Hausaufgaben-gemacht-sind-11569647.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/1/2/9/heise_meets_Keyvisual_1024x576_mitLogo-e379749fa616ddf0.jpeg\" alt=\"Ein Mikrofon und ein Laptop neben digitaler Grafik\"></a></p><p>Marco Di Filippo von Whitelisthackers hält absoluten Schutz für eine Illusion. Unternehmen sollten resilienter werden und sich früh extern testen lassen.</p>",
-   "date_published": "2026-12-22T14:56:44+00:00",
-   "authors": [
-    {
-     "name": "Markus Schraudolph"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbf4b1ca",
-   "_first_seen": "2026-12-22T15:16:10+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbf50be0": {
-   "title": "Sicherheitsvorfall beim Bewertungsdienst: Caseking-Kundendaten bei Dienstleister Yotpo entwendet",
-   "url": "https://www.golem.de/news/sicherheitsvorfall-beim-bewertungsdienst-caseking-kundendaten-bei-dienstleister-yotpo-entwendet-2612-216662.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216662-615452-615450_rc.jpg\" width=\"416\" height=\"234\" alt=\"216662-615452-615450_rc.jpg\">Caseking hat die Zusammenarbeit mit Yotpo nach eigenen Angaben beendet und die Löschung der dort verbliebenen Kundendaten veranlasst. (<a href=\"https://www.golem.de/specials/datenleck/\">Datenleck</a>, <a href=\"https://www.golem.de/specials/sicherheitsluecke/\">Sicherheitslücke</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216662&amp;page=1&amp;ts=1797950941\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-22T14:54:06+00:00",
-   "authors": [
-    {
-     "name": "Mike Faust"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbf50be0",
-   "_first_seen": "2026-12-22T15:16:10+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbf6078b": {
-   "title": "Bundesnetzagentur rügt Twitch wegen DSA-Verstößen",
-   "url": "https://www.heise.de/news/Bundesnetzagentur-ruegt-Twitch-wegen-DSA-Verstoessen-11569685.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Bundesnetzagentur-ruegt-Twitch-wegen-DSA-Verstoessen-11569685.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/1/4/8/shutterstock_1718907406-eb562df69c947a0c.jpeg\" alt=\"Eine Hand hält ein Smartphone mit dem Twitch-Logo vor violettem Hintergrund\"></a></p><p>Der deutsche Digital Services Coordinator (DSC) hat in einem Verfahren gegen die Streamingplattform Verstöße festgestellt und fordert Nachbesserungen.</p>",
-   "date_published": "2026-12-22T14:46:42+00:00",
-   "authors": [
-    {
-     "name": "Stefan Krempl"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbf6078b",
-   "_first_seen": "2026-12-22T15:16:10+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbf60787": {
-   "title": "Autonomes Fahren: Audi und VW-Tochter Cariad testen auf Autobahnen bis Tempo 130",
-   "url": "https://www.heise.de/news/Audi-und-Cariad-duerfen-autonome-Systeme-auf-Autobahnen-testen-11569423.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Audi-und-Cariad-duerfen-autonome-Systeme-auf-Autobahnen-testen-11569423.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/0/1/5/Cariad_Cockpit-b729e2db93c07b5e.png\" alt=\"Cariad Cockpit\"></a></p><p>Fahrassistenten helfen bereits heute in vielen Autos. Was Audi und Cariad auf Autobahnen testen dürfen – und wo der Fahrer gefragt bleibt.</p>",
-   "date_published": "2026-12-22T14:46:42+00:00",
-   "authors": [
-    {
-     "name": "dpa"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbf60787",
-   "_first_seen": "2026-12-22T15:16:10+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbf60784": {
-   "title": "Nvidia ausgebremst: Intel plant KI-Chip-Offensive in China",
-   "url": "https://www.heise.de/news/USA-beschraenken-Nvidia-Exporte-nach-China-Intel-nutzt-die-Chance-mit-GPU-D270-11569526.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/USA-beschraenken-Nvidia-Exporte-nach-China-Intel-nutzt-die-Chance-mit-GPU-D270-11569526.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/0/6/7/newsroom-intel-gpu-d270-16-9-c296410f24d8bc24.jpeg\" alt=\"Foto des KI-Beschleunigers Intel GPU D270\"></a></p><p>Intel will Hunderttausende KI-Beschleuniger vom Typ Crescent Island mit LPDDR5X-RAM an chinesische Firmen liefern. Doch schärfere Exportregeln drohen.</p>",
-   "date_published": "2026-12-22T14:46:42+00:00",
-   "authors": [
-    {
-     "name": "Christof Windeck"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbf60784",
-   "_first_seen": "2026-12-22T15:16:10+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbf7595c": {
-   "title": "USA beschränken Nvidia-Exporte nach China, Intel nutzt die Chance mit GPU D270",
-   "url": "https://www.heise.de/news/USA-beschraenken-Nvidia-Exporte-nach-China-Intel-nutzt-die-Chance-mit-GPU-D270-11569526.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/USA-beschraenken-Nvidia-Exporte-nach-China-Intel-nutzt-die-Chance-mit-GPU-D270-11569526.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/0/6/7/newsroom-intel-gpu-d270-16-9-c296410f24d8bc24.jpeg\" alt=\"Foto des KI-Beschleunigers Intel GPU D270\"></a></p><p>Intel will Hunderttausende KI-Beschleuniger vom Typ Crescent Island mit LPDDR5X-RAM an chinesische Firmen liefern. Doch schärfere Exportregeln drohen.</p>",
-   "date_published": "2026-12-22T14:36:55+00:00",
-   "authors": [
-    {
-     "name": "Christof Windeck"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbf7595c",
-   "_first_seen": "2026-12-22T15:16:10+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbf7a3cd": {
-   "title": "Playstation: Sony will die Controller-Latenz mit KI austricksen",
-   "url": "https://www.golem.de/news/playstation-sony-will-die-controller-latenz-mit-ki-austricksen-2612-216663.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216663-615444-615442_rc.jpg\" width=\"416\" height=\"234\" alt=\"216663-615444-615442_rc.jpg\">Noch bevor eine Taste vollständig gedrückt ist, soll ein Controller von Sony den entsprechenden Befehl auslösen. (<a href=\"https://www.golem.de/specials/playstation/\">Playstation</a>, <a href=\"https://www.golem.de/specials/sony/\">Sony</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216663&amp;page=1&amp;ts=1797949741\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-22T14:34:54+00:00",
-   "authors": [
-    {
-     "name": "Peter Steinlechner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbf7a3cd",
-   "_first_seen": "2026-12-22T15:16:10+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbf7a3c5": {
-   "title": "Anzeige: Nothing Ear (3a) für unter 80 Euro bei Amazon",
-   "url": "https://www.golem.de/news/anzeige-nothing-ear-3a-fuer-unter-80-euro-bei-amazon-2612-216664.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216664-615438-615436_rc.jpg\" width=\"416\" height=\"234\" alt=\"216664-615438-615436_rc.jpg\">Amazon verkauft die Nothing Ear (3a) in zwei Farben für jeweils 20 Euro unter der unverbindlichen Preisempfehlung. (<a href=\"https://www.golem.de/specials/kopfhoerer/\">Kopfhörer</a>, <a href=\"https://www.golem.de/specials/amazon/\">Amazon</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216664&amp;page=1&amp;ts=1797949502\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-22T14:34:54+00:00",
-   "authors": [
-    {
-     "name": "Erik Körner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbf7a3c5",
-   "_first_seen": "2026-12-22T15:16:10+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbf7d0a7": {
-   "title": "Game Over: Continue?",
-   "url": "https://www.securityweek.com/game-over-continue/",
-   "content_html": "<p>Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever.</p> \n<p>The post <a href=\"https://www.securityweek.com/game-over-continue/\">Game Over: Continue?</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-22T14:33:35+00:00",
-   "authors": [
-    {
-     "name": "Tod Beardsley"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbf7d0a7",
    "_first_seen": "2026-12-22T15:16:10+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e71ba03429c": {
@@ -5768,6 +5608,47 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b86aedc6",
    "_first_seen": "2026-12-27T14:29:27+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b86dc2ea": {
+   "title": "KI kann keine Dächer decken: Digitalminister Wildberger rät zur Lehre",
+   "url": "https://www.golem.de/news/ki-kann-keine-daecher-decken-digitalminister-wildberger-raet-zur-lehre-2612-216746.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216746-615950-615945_rc.jpg\" width=\"416\" height=\"234\" alt=\"216746-615950-615945_rc.jpg\">Der Digitalminister sieht im Handwerk einen vergleichsweise stabilen Weg durch den KI-Wandel. Studien stützen diese Einschätzung mit Einschränkungen. (<a href=\"https://www.golem.de/specials/karstenwildberger/\">Karsten Wildberger</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216746&amp;page=1&amp;ts=1798383001\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-27T14:52:08+00:00",
+   "authors": [
+    {
+     "name": "Andreas Donath"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b86dc2ea",
+   "_first_seen": "2026-12-27T15:06:52+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b86f2674": {
+   "title": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
+   "url": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834",
+   "content_html": "Alan Morris was a software test engineer at Microsoft from 1996 until 2014, specializing in Windows print functionality. If you've had to restart the spooler service or wondered what happened to testing at Microsoft, he likely has the answer. Morris left Microsoft in 2014, just as the company decided it didn't need the testing teams of old. \"We had a boatload of testers that were pounding on Windows every day, he recalls. \"You wanted to make sure that you found the bugs and that we could fix the bugs before any customers ever had those.\" Bugs still escaped, and testers had to judge which edge cases customers were likely to encounter. \"I also spent time managing the print lab, which originally was basically two regular offices with a little bit of additional electrical outlets. The rooms were lined with shelves that had printers to the ceiling, and then we had a bunch of computers on the floor, and those were our print servers. \"The testing environment wasn't the greatest,\" Morris laughs, \"until later when we actually got real lab space [in around 1996].\" Morris says his goal, working on Windows and testing the print system, was to ensure that as far as the consumer was concerned, he did not exist: \"That things just worked because we found everything that could go wrong. That's every engineer's dream.\" Printing is harder to ignore when it stops working. \"Quite frankly, I hate printer drivers,\" says Morris. \"I love printer driver developers – I worked with a bunch of them – but just print drivers in general. I hate them. I don't want to test your code.\" The problem is that it was impossible to avoid a vendor's driver, and that driver had to be loaded and could wreak havoc in the Printer Spooler service and the operating system. Morris recalls bugs in Windows that evaded detection in testing. One he nicknamed the \"49 and a half day bug,\" which struck after a print server had been running for roughly 49 days and 17 hours. \"There's a tick timer in Windows,\" Morris explains, \"and it's basically how long the system has been up, and it keeps this number, and it keeps going – it's a 32-bit number – and eventually it starts at zero again.\" All good, except the print spooler team decided to use this number for print jobs. On reflection, the consequence was obvious. When the counter reset, a job could be left stuck in the queue. It didn't print, but there were no errors. \"It was just sitting in the queue,\" Morris says, \"not printing, not doing anything.\" Very much a programmer's nightmare. Morris waited nearly 50 days to reproduce the problem. \"I love crashes,\" he says, \"because when you have a crash you can go 'It's right here in the code!' and you can go fix it.\" Something that takes a while to manifest is not so easy to find, but very satisfying to fix. And then there is security. Morris remembers the security push at Microsoft that resulted in Windows XP Service Pack 2. \"From a security perspective, loading vendor code has always been trusted by the spooler. But at the same time, the print team knows that's not the safest way to go.\" \"During XP SP2 [Windows XP SP2 was released in 2004] there were security policies put in place so that you got warnings when you made a connection to a shared queue, and it like popped up: 'Do you trust the server?' and all this other fun stuff. And then when those policies went into effect and became the defaults, there were so many people that were IT admins just going, 'What the heck? This is scaring my client base. How do I turn this off?' \"I spent a lot of time on Microsoft forums telling people how to turn off Windows print restrictions. So you turn on security, and the first pushback you get from the environment is, 'Oh, we don't want that.'\" There is also backward compatibility. \"Our biggest competitor when we were developing Windows was the previous OS,\" says Morris. \"We always wanted to make sure that the new OS would work with the previous OS in that kind of environment. You always want to build in the interoperability and the compatibility between older and newer versions of Windows, but is that the safest and smartest thing to do? Probably not.\" By the time Morris left Microsoft, testing had taken a back seat. \"There are still good people there,\" he says, \"but there's no more test division for sure. When I was leaving, test became the data team, which was all about telemetry and getting information back from the software to find out what people were doing and how things were working.\" The Windows printing system has become a target for malware authors. The PrintNightmare vulnerability disclosed in 2021 allowed remote code execution on a domain controller. Morris acknowledges: \"In the end, there's still people trying to exploit Microsoft code, and some of that's new code and some of that's old code, but you know there're always people out in the wild that are going to be poking at your code trying to get in any way they can.\" Version 4 printer drivers arrived with Windows 8, near the end of Morris's tenure. Microsoft is now taking a different approach with Windows Ready Print and Windows protected print mode, which avoid loading third-party printer drivers. That should reduce the risks Morris describes, although compatibility remains a challenge. As for Morris, he's now working for PaperCut and focused on what he calls \"responsible printing\" – cutting the waste generated by users printing documents and then not collecting the output. \"When I was at Microsoft, we investigated how to do print management,\" he recalls. However, \"from an architectural point of view, tracking who printed is not really a focus for Microsoft.\" For PaperCut's print release systems, which hold jobs until users arrive to collect them, tracking the user is essential. \"You know, security is really important to Microsoft. And security is really important to PaperCut too. We're in a weird state right now where AI and everything is poking at everything, and if somebody can find an exploit, they're going to exploit things. So we got to be secure. We have to remain diligent.\" But his aim remains simple: \"I still want printing to be simple. I don't want people to have that 'Well, what's going on?'\" ®",
+   "date_published": "2026-12-27T14:34:40+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=254867&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b86f2674",
+   "_first_seen": "2026-12-27T15:06:52+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b86f60ef": {
+   "title": "40C3: Datenschutz könnte unter den Omnibus geraten",
+   "url": "https://www.heise.de/news/40C3-Datenschutz-koennte-unter-den-Omnibus-geraten-11572135.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/40C3-Datenschutz-koennte-unter-den-Omnibus-geraten-11572135.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/3/5/4/Schrems-C3_DSC6496_1-3083bb3b10b69ec0.png\" alt=\"Ein junger Mann mit kurzen Haaren und Hoodie steht hinter einem Rednerpult aus Karton.\"></a></p><p>Der bekannte österreichische Datenschutzaktivist Max Schrems warnt beim Chaos Communication Congress vor heimlichem Aushöhlen der Datenschutzrechte.</p>",
+   "date_published": "2026-12-27T14:31:47+00:00",
+   "authors": [
+    {
+     "name": "Falk Steiner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b86f60ef",
+   "_first_seen": "2026-12-27T15:06:52+00:00"
   }
  }
 }
