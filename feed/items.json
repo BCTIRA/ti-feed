@@ -1,132 +1,12 @@
 {
- "updated": "2026-12-27T11:36:06+00:00",
+ "updated": "2026-12-27T12:43:23+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-24T20:01:51+00:00",
-  "newest": "2026-12-27T11:29:25+00:00",
-  "new_items": 5
+  "oldest": "2026-12-25T05:17:44+00:00",
+  "newest": "2026-12-27T12:31:08+00:00",
+  "new_items": 6
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71bbef3230": {
-   "title": "LPDIMM: Longsys kündigt LPDDR auf steckbarem Modul an",
-   "url": "https://www.golem.de/news/lpdimm-longsys-kuendigt-lpddr-auf-steckbarem-modul-an-2612-216652.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216652-615379-615377_rc.jpg\" width=\"416\" height=\"234\" alt=\"216652-615379-615377_rc.jpg\">LPDDR5 ist sparsamer und schneller als DDR5-RAM, wird aber bislang meist verlötet. LPDIMM soll eine kostengünstige Alternative zu LPCAMM werden. (<a href=\"https://www.golem.de/specials/ram/\">RAM</a>, <a href=\"https://www.golem.de/specials/notebook/\">Notebook</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216652&amp;page=1&amp;ts=1797939062\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-22T11:40:54+00:00",
-   "authors": [
-    {
-     "name": "Johannes Hiltscher"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbef3230",
-   "_first_seen": "2026-12-22T11:46:38+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbe1d489": {
-   "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
-   "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-   "content_html": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. \n \nAnthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major improvements over their predecessors, Claude Opus 5.5 and Sonnet 5.5. \n \n\"Like previous models, Opus 5.6 and Sonnet 5.6",
-   "date_published": "2026-12-22T12:18:59+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgT11upDYYjwq5jq7hNk_ZCwH7PVAbsuaJ2hxw-BktLunoqggm1iPu6I-wFECfvo3As0IcnqnFfhyRTwfZjOE1pVwk62dbwBUmpSRx7Jy6KMF8jqzV8EPUB7tW4pX1rXEkCjIXwjcoL2ESrWjCnPznSd6A5apgCzrVhqpIzokCxwru8q5F3J-DzwXKva4nl/s1600/gpt-6.2.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbe1d489",
-   "_first_seen": "2026-12-22T12:28:00+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbe1d476": {
-   "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
-   "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
-   "content_html": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for authorized red-teaming, penetration testing, and automated binary and web vulnerability validation.",
-   "date_published": "2026-12-22T12:18:59+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjRct8hniNpVqVPJdZAJ9zTLJF66Tjw58rnBDom-IRm5rDQOpN-_kWIwX0HWpfF_nA27jrwAU_uP32hdLvCJvzpm-bNmKNJrxaQTI6s8vpgS8NWnlOi_bqwdtsG2WRitVTERIofP7BzSDVpdv_XXVzKugOT1zAkOGFXOI09tCLafJXP7SL9X5SZy5jq3fM/s1600/monk.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbe1d476",
-   "_first_seen": "2026-12-22T12:28:00+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbec820d": {
-   "title": "British tax agency rejects hack ‘cover-up’ claims after 8.5 million people’s data stolen",
-   "url": "https://therecord.media/hmrc-denies-cover-up-amid-breach-criticism",
-   "content_html": "British lawmakers from three parties are criticizing the country’s tax agency, HM Revenue &amp; Customs, over a 2023 hack that exposed 8.5 million people’s data and the agency’s subsequent decision not to tell them about the breach.",
-   "date_published": "2026-12-22T11:59:52+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/png",
-     "url": "http://cms.therecord.media/uploads/Screenshot_2026_12_22_at_11_48_04_d01fd85a66.png"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbec820d",
-   "_first_seen": "2026-12-22T12:28:00+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbec9c67": {
-   "title": "US Charges Two Suspected ShinyHunters Hackers Held in France",
-   "url": "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/09/cybercrime-hacker.jpeg\" alt=\"cybercrime-hacker.jpeg\"></p><p>Adel Zohair El Mainy and Rafael Lenoir allegedly participated in ShinyHunters operations starting in 2020 and established BreachForums v2 in 2023.</p> \n<p>The post <a href=\"https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/\">US Charges Two Suspected ShinyHunters Hackers Held in France</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-22T11:59:02+00:00",
-   "authors": [
-    {
-     "name": "Ionut Arghire"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbec9c67",
-   "_first_seen": "2026-12-22T12:28:00+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbecb7f3": {
-   "title": "OpenAI: GPT-6.2 Cyber findet und schließt Lücken auch ohne Quellcode",
-   "url": "https://www.heise.de/news/OpenAI-GPT-6-2-Cyber-findet-und-schliesst-Luecken-auch-ohne-Quellcode-11569329.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/OpenAI-GPT-6-2-Cyber-findet-und-schliesst-Luecken-auch-ohne-Quellcode-11569329.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/9/6/7/GPT-6-2-Cyber-b826a93616ab3018.png\" alt=\"Schriftzug „GPT-6.2 Cyber“ vor einem schwarz-orangefarbenen Hintergrund mit einem leuchtenden Bogen und verstreuten Programmierzeichen.\"></a></p><p>GPT-6.2 Cyber soll weitgehend selbstständig Sicherheitslücken aufspüren und schließen können, auch ohne Zugriff auf den Quellcode.</p>",
-   "date_published": "2026-12-22T11:58:14+00:00",
-   "authors": [
-    {
-     "name": "Tomislav  Bezmalinović"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbecb7f3",
-   "_first_seen": "2026-12-22T12:28:00+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbedb30a": {
-   "title": "Anzeige: Matter-Steckdosen mit Strommessung (4 Stk.) nur rund 8 Euro pro Stück bei Amazon",
-   "url": "https://www.golem.de/news/anzeige-matter-steckdosen-mit-strommessung-4-stk-nur-rund-8-euro-pro-stueck-bei-amazon-2612-216654.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216654-615398-615396_rc.jpg\" width=\"416\" height=\"234\" alt=\"216654-615398-615396_rc.jpg\">Die Antela-Steckdosen messen den Stromverbrauch, laufen dank Matter mit Alexa, Google und Homekit und sind im Viererpack reduziert. (<a href=\"https://www.golem.de/specials/smarthome/\">Smart Home</a>, <a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216654&amp;page=1&amp;ts=1797940081\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-22T11:51:16+00:00",
-   "authors": [
-    {
-     "name": "Boris Connemann"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbedb30a",
-   "_first_seen": "2026-12-22T12:28:00+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbedb308": {
-   "title": "Sorge vor KI-Angriffen: Signal Iduna nimmt zum Jahreswechsel Kundenportal offline",
-   "url": "https://www.golem.de/news/sorge-vor-ki-angriffen-signal-iduna-nimmt-zum-jahreswechsel-kundenportal-offline-2612-216651.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216651-615387-615385_rc.jpg\" width=\"416\" height=\"234\" alt=\"216651-615387-615385_rc.jpg\">Die Lage um KI-gestützte Cyberangriffe könnte sich über die Feiertage weiter verschärfen. Die Versicherung Signal Iduna schaltet vorsorglich ab. (<a href=\"https://www.golem.de/specials/cybercrime/\">Cybercrime</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216651&amp;page=1&amp;ts=1797939782\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-22T11:51:16+00:00",
-   "authors": [
-    {
-     "name": "Marc Stöckel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbedb308",
-   "_first_seen": "2026-12-22T12:28:00+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71bbf82166": {
    "title": "Großbritannien: Mehr Cyberangriffe denn je, aber weniger Ransomware",
    "url": "https://www.golem.de/news/grossbritannien-mehr-cyberangriffe-denn-je-aber-weniger-ransomware-2612-216656.html",
@@ -249,131 +129,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bbe5fe24",
-   "_first_seen": "2026-12-22T13:33:34+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbe6e986": {
-   "title": "(g+) Open Source im Mobilfunk: Das eigene 5G-Netz auf einem Linux-Rechner",
-   "url": "https://www.golem.de/news/open-source-im-mobilfunk-das-eigene-5g-netz-auf-einem-linux-rechner-2612-216605.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216605-615175-615173_rc.jpg\" width=\"416\" height=\"234\" alt=\"216605-615175-615173_rc.jpg\">Ocudu und GNU Radio arbeiten enger zusammen. Wie weit kommt man beim Mobilfunk heute mit Open Source? Ein Ratgebertext von Antonino Zambito (<a href=\"https://www.golem.de/specials/mobilfunk/\">Mobilfunk</a>, <a href=\"https://www.golem.de/specials/linux/\">Linux</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216605&amp;page=1&amp;ts=1797942602\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-22T12:41:11+00:00",
-   "authors": [
-    {
-     "name": "Antonino Zambito"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbe6e986",
-   "_first_seen": "2026-12-22T13:33:34+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbe71906": {
-   "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
-   "url": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/12/Nestle.jpeg\" alt=\"Nestle.jpeg\"></p><p>A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names.</p> \n<p>The post <a href=\"https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/\">1 Million Email Addresses Exposed in Nestle Data Breach</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-22T12:39:43+00:00",
-   "authors": [
-    {
-     "name": "Ionut Arghire"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbe71906",
-   "_first_seen": "2026-12-22T13:33:34+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbe75c11": {
-   "title": "heise+ | High-End-Duell: Vivo X500 Pro Max und Xiaomi 18 Pro Max im Vergleichstest",
-   "url": "https://www.heise.de/tests/High-End-Duell-Vivo-X500-Pro-Max-und-Xiaomi-18-Pro-Max-im-Vergleichstest-11534023.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "content_html": "<p><a href=\"https://www.heise.de/tests/High-End-Duell-Vivo-X500-Pro-Max-und-Xiaomi-18-Pro-Max-im-Vergleichstest-11534023.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/6/1/0/0/VergleichXiaomiVsVivo-ONLINE-wod-936f63e8f82160ab.jpeg\" alt=\"Zwei Smartphones liegen auf einer Holzoberfläche nebeneinander\"></a></p><p>Die zwei Luxus-Smartphones aus China kommen mit feinster Technik, die teils aus Deutschland stammt – nämlich von Leica und Zeiss.</p>",
-   "date_published": "2026-12-22T12:37:43+00:00",
-   "authors": [
-    {
-     "name": "Steffen Herget"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbe75c11",
-   "_first_seen": "2026-12-22T13:33:34+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbe7c519": {
-   "title": "UK tax collector gambled on delaying 6-year-old patch – and lost 8.5M customer records",
-   "url": "https://www.theregister.com/public-sector/2026/12/22/uk-tax-collector-gambled-on-delaying-6-year-old-patch-and-lost-85m-customer-records/5317960",
-   "content_html": "Britain's tax collector knowingly left a nearly six-year-old security vulnerability unpatched because it was planning to move out of a legacy datacenter – a move that didn't happen quickly enough to stop hackers making off with millions of people's personal data. The Information Commission (ICO) has reprimanded HM Revenue and Customs (HMRC) over the 2023 intrusion, which saw an attacker steal customer contact data relating to 8,500,001 people. The vulnerability in question, CVE-2017-10271, affects Oracle's WebLogic Server and carries a CVSS severity score of 7.5. A patch had been available since October 19, 2017, though it wasn't until a third party alerted HMRC to the presence of the flaw in March 2023 that the tax collector became aware of it. Even then, HMRC decided not to patch it, telling the ICO that \"the risk was first assessed in March 2023 and deemed acceptable given the proximity of imminent migration.\" By \"imminent,\" HMRC meant December 2023, when it expected to have completed its exit from the datacenter housing the vulnerable server. The tax collector said patching its aging infrastructure \"required a high degree of planning\" and risked disrupting critical customer-facing applications. As is often the case with government IT projects, things didn't quite go to plan. HMRC told the regulator the migration was taking longer than expected \"due to the complexity of the environment.\" The attacker broke in on September 1, 2023, more than five months after the tax collector learned of the vulnerability. That's quite some leeway given HMRC's own patch management policy, dated January 2023, stipulated that high-risk vulnerabilities be fixed within 30 days of a patch becoming available. The government's Cyber Essentials scheme allows just 14 days. Once inside HMRC's systems, the attacker found another opportunity to take advantage of the department's patching shortcomings. An attempt to move laterally through its network involved exploiting CVE-2020-2555, another Oracle vulnerability, this time with a critical severity score of 9.8 and a fix that had been available since January 2020. While those efforts were unsuccessful, HMRC admitted it hadn't spotted that vulnerability either. The department confirmed it had neither scanned the affected systems for vulnerabilities nor subjected them to penetration testing ahead of the intrusion. HMRC was none the wiser as the attacker siphoned off personal data on multiple occasions in October 2023. The tax collector only began investigating after the National Cyber Security Centre (NCSC) alerted it to a possible intrusion on January 19 the following year, nearly three months after the attacker's last recorded activity. HMRC finally patched the two vulnerabilities on February 9, 2024, though it took until December 13 to finish the job. The stolen data, taken from HMRC's call center records, included names, addresses, and the dates and times customers had contacted the tax collector. In one individual's case, the attacker also made off with their date of birth, sex, telephone numbers, and National Insurance number. None of the 8.5 million-plus people affected were individually notified of the breach. HMRC argued that given the age of the data and the nature of the attack, there was little to be gained from contacting customers. The ICO agreed that the incident did not warrant notification under the UK GDPR. The regulator found that HMRC had been in breach of data protection law for more than six years, dating back to the introduction of the GDPR in May 2018. It opted against imposing a fine, however, citing the low sensitivity of most of the stolen data, the lack of evidence of harm, and HMRC's ongoing struggles with technical debt. In its response to the reprimand, HMRC said no personal or business tax accounts were accessed, and it had found no evidence of fraud or financial losses linked to the intrusion. As for HMRC's efforts to rid itself of its legacy infrastructure, those are still ongoing. The department says it \"currently anticipate[s] closing all remaining legacy data centres by the end of 2028.\" Here's hoping that deadline sticks. . ®",
-   "date_published": "2026-12-22T12:34:49+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=4094072&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbe7c519",
-   "_first_seen": "2026-12-22T13:33:34+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbe7c513": {
-   "title": "Apple wraps up another iPhone zero-day just in time for Christmas",
-   "url": "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126",
-   "content_html": "Apple has squeezed in another round of security updates before Christmas, plugging an iPhone zero-day that may have been used in highly targeted attacks. Cupertino on Monday released iOS and iPadOS 27.3.1 to address three security vulnerabilities, including an arbitrary code execution bug in the operating systems' MobileBackup component. The bug, assigned CVE-2026-145459, has to do with how Apple's software handles SQLite databases as part of the backup process. An attacker could take advantage of this behavior using a specially crafted database. Apple's fix places tighter restrictions on where in the filesystem those databases can be processed. The iPhone maker warned that the vulnerability may have been exploited in an \"extremely sophisticated attack against specific targeted individuals\" running versions of iOS prior to 27.3. Apple credited Maddie Stone of OpenAI and Bill Marczak of the University of Toronto's Citizen Lab with discovering the flaw. The latter organization has been instrumental in uncovering the use of commercial spyware against journalists, human rights defenders, and other members of civil society, though Apple hasn't said whether spyware was involved in this instance. The company also hasn't disclosed who was targeted, who was behind the attacks, or how long the vulnerability may have been exploited. Among the other bugs squashed in Monday's update is CVE-2026-145443, a WebKit vulnerability that undermines Apple's Private Relay privacy feature by letting websites determine a user's IP address even when the service is enabled. The flaw, identified by security researchers Talal Haj Bakry and Tommy Mysk, had previously been patched in August, only to rear its head again with last week's release of iOS 27.3. Apple also fixed a certificate validation vulnerability in BoringSSL, tracked as CVE-2026-114015, that could allow an attacker with a privileged position on the network to intercept traffic. Researchers associated with both OpenAI and Anthropic were among those credited with reporting the issue. Conspicuously absent from Apple's latest security advisory is any mention of hotd0g, the iOS sandbox escape that a frustrated security researcher made public earlier this month after claiming Cupertino had spent nearly five months sitting on their vulnerability report. The researcher, who goes by lostfnm, forfeited their eligibility for an Apple bug bounty by publishing details of the exploit, which could allow malicious apps to access and modify files belonging to other applications. The bug hunter claimed to have notified Apple on July 24 and said that an estimated fix scheduled for the fall had subsequently disappeared. Monday's advisory offers no indication that the vulnerability has since been addressed, but iPhone owners have at least three more reasons to spend a few minutes installing software updates over the holidays. ®",
-   "date_published": "2026-12-22T12:34:49+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5318137&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbe7c513",
-   "_first_seen": "2026-12-22T13:33:34+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbe7c50f": {
-   "title": "SpaceX launches Starship and catches a Super Heavy Booster",
-   "url": "https://www.theregister.com/science/2026/12/22/spacex-launches-starship-and-catches-a-super-heavy-booster/5318101",
-   "content_html": "SpaceX has caught its first V3 Super Heavy Booster, and it might repeat the crowd-pleasing catch of a Starship later today. The launch from Starbase Pad 2 occurred at 2114 UTC on Monday, December 21, a day late because a propellant leak from ground support equipment forced a scrub minutes before launch. One goal of the previous mission, Flight 15, was to catch the Super Heavy Booster, but according to SpaceX, low fuel mass meant the booster was dumped in the Gulf after a brief hover. The second stage, Starship, was, however, caught successfully by the launch tower. Elon Musk's rocketeers had no such problems this time. All 33 Raptor engines worked as expected during the ascent, although one failed to relight during the booster's return to the launch tower. The failure did not present an issue, and the booster was captured by the launch tower's \"chopsticks\" – a first since Flight Test 8. Unlike Flight Test 8, where the second stage Starship failed, the Starship of Flight Test 16 then headed to orbit to deploy 24 Starlink V3 satellites. According to SpaceX, each satellite will add 1 terabit of capacity to the constellation. As with Flight Test 15, some satellites will be equipped with cameras to let the vehicle's operators check Starship's heat shield ahead of reentry. SpaceX modified three satellites, and the data, according to SpaceX, \"is one of several data sources to help inform Starship's readiness to return to the launch site.\" Starship made a successful reentry on Flight Test 15 and was captured by the launch tower. SpaceX has tweaked the heat shield for Flight Test 16 and expanded the coverage area with a curved tile design. Work still remains before the heat shield can be declared fully reusable. However, reusability is the name of the game, particularly if SpaceX is to achieve the hundreds or thousands of Starship launches promised by its boss. Starship is currently orbiting the Earth. SpaceX already demonstrated that a successful reentry and catch of the vehicle were possible on the previous flight; a repeat on Flight Test 16 and subsequent missions runs a happy risk of making such a technological feat start to become commonplace. ®",
-   "date_published": "2026-12-22T12:34:49+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5318105&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbe7c50f",
-   "_first_seen": "2026-12-22T13:33:34+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbe00950": {
-   "title": "AI agents used in hacking campaign targeting US, European defense industries",
-   "url": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies",
-   "content_html": "In a report published Monday, cybersecurity firm Hunt.io said it had discovered evidence of an operation in which AI agents were used to identify potential victims, exploit security vulnerabilities, assess the success of attacks and determine their next steps, often without human intervention.",
-   "date_published": "2026-12-22T12:32:41+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/missile_airplane_military_5aa889b7df.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbe00950",
-   "_first_seen": "2026-12-22T13:33:34+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbe07640": {
-   "title": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
-   "url": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2024/05/healthcare-medical-data-breach-.jpeg\" alt=\"healthcare-medical-data-breach-.jpeg\"></p><p>AdvancedMD took its cloud platform offline after detecting unauthorized activity, leaving medical practices without key tools.</p> \n<p>The post <a href=\"https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/\">Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-22T12:29:32+00:00",
-   "authors": [
-    {
-     "name": "Eduard Kovacs"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbe07640",
-   "_first_seen": "2026-12-22T13:33:34+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbe07db7": {
-   "title": "Archetyp dark web marketplace admin gets nine years in prison",
-   "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/11/30/Prison-man.jpg\" alt=\"Prison-man.jpg\"></p>The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
-   "date_published": "2026-12-22T12:29:19+00:00",
-   "authors": [
-    {
-     "name": "Sergiu Gatlan"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbe07db7",
    "_first_seen": "2026-12-22T13:33:34+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e71bbf1391d": {
@@ -6076,6 +5831,88 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b859f519",
    "_first_seen": "2026-12-27T11:36:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b85137f3": {
+   "title": "Industrieroboter: Kawasaki-Chef bremst den Hype um Humanoide",
+   "url": "https://www.golem.de/news/industrieroboter-kawasaki-chef-bremst-den-hype-um-humanoide-2612-216745.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216745-615923-615921_rc.jpg\" width=\"416\" height=\"234\" alt=\"216745-615923-615921_rc.jpg\">Kawasaki-Chef Hashimoto zweifelt am Fabriknutzen humanoider Roboter und setzt vorerst auf Spezialmaschinen mit klaren Aufgaben. (<a href=\"https://www.golem.de/specials/kawasaki/\">Kawasaki</a>, <a href=\"https://www.golem.de/specials/robots/\">Roboter</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216745&amp;page=1&amp;ts=1798374241\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-27T12:31:08+00:00",
+   "authors": [
+    {
+     "name": "Andreas Donath"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b85137f3",
+   "_first_seen": "2026-12-27T12:43:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8522e05": {
+   "title": "heise-Angebot: c’t-Webinar: Die faszinierende Welt der Quantenphysik verstehen",
+   "url": "https://www.heise.de/news/c-t-Webinar-Die-faszinierende-Welt-der-Quantenphysik-verstehen-11560093.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/c-t-Webinar-Die-faszinierende-Welt-der-Quantenphysik-verstehen-11560093.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/3/0/8/Quantenphysik-ticker-1920x1080-63e19aef4e7b3a46.png\" alt=\"Stilisierte Darstellung eines Atoms mit einer roten Kugel im Zentrum und mehreren farbigen Kugeln auf elliptischen Bahnen.\"></a></p><p>Entdecken Sie die faszinierende Welt der Quantenphysik! Das Webinar führt kompakt durch die Grundlagen, von Schrödingers Katze bis zum Quantencomputer.</p>",
+   "date_published": "2026-12-27T12:19:32+00:00",
+   "authors": [
+    {
+     "name": "Dr. Sabrina Patsch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8522e05",
+   "_first_seen": "2026-12-27T12:43:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8522e01": {
+   "title": "KI schickt immer mehr Menschen zum Giftnotruf",
+   "url": "https://www.heise.de/news/KI-Hinweise-treiben-Anrufe-beim-Giftnotruf-in-die-Hoehe-11572047.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/KI-Hinweise-treiben-Anrufe-beim-Giftnotruf-in-die-Hoehe-11572047.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/3/1/0/shutterstock_1146470141-690e061e1b7fb83f.jpeg\" alt=\"Gift in einer Flasche mit Zettel, auf dem ein Totenkopf gemalt ist\"></a></p><p>Bei Fragen zu Pflanzen, Nahrung oder Chemikalien wird oft KI befragt. Das hat deutliche Auswirkungen für die Experten beim Giftnotruf.</p>",
+   "date_published": "2026-12-27T12:19:32+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8522e01",
+   "_first_seen": "2026-12-27T12:43:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8531d02": {
+   "title": "GPS-Spoofing: Russische Hacker sollen Daten von mehr als 2000 britischen Flügen manipuliert haben",
+   "url": "https://www.spiegel.de/netzwelt/gps-spoofing-russische-hacker-sollen-daten-von-mehr-als-2000-britischen-fluegen-manipuliert-haben-a-68499bd3-c7cf-41e2-ae48-a8a0288dc216#ref=rss",
+   "content_html": "Ein Flugzeug über Bulgarien wurde über der Krim angezeigt: Hacker haben einem Bericht zufolge im Laufe des Jahres die GPS-Daten zahlreicher Flüge britischer Airlines verändert. Womöglich hatten sie aber andere Ziele.",
+   "date_published": "2026-12-27T12:07:28+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/58066e12-1875-491f-bc85-c4af27012145_w520_r2.08_fpx52.66_fpy55.01.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8531d02",
+   "_first_seen": "2026-12-27T12:43:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b853ac77": {
+   "title": "Weltraum: Curiosity nun längste Mission auf fremdem Planeten",
+   "url": "https://www.golem.de/news/weltraum-curiosity-nun-laengste-mission-auf-fremdem-planeten-2612-216744.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216744-615919-615917_rc.jpg\" width=\"416\" height=\"234\" alt=\"216744-615919-615917_rc.jpg\">Mehr als 14 Jahre nach der Landung macht der Mars-Rover Curiosity noch immer neue Entdeckungen - und übertrifft jetzt die Missionsdauer eines Vorgängers. (<a href=\"https://www.golem.de/specials/curiosity/\">Curiosity</a>, <a href=\"https://www.golem.de/specials/nasa/\">Nasa</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216744&amp;page=1&amp;ts=1798372262\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-27T12:00:31+00:00",
+   "authors": [
+    {
+     "name": "Johannes Hiltscher"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b853ac77",
+   "_first_seen": "2026-12-27T12:43:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b85c7cc9": {
+   "title": "Supercomputing gets trendy as the AI kids confront the same problems HPC boffins have been solving for decades",
+   "url": "https://www.theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276",
+   "content_html": "The 39th International Conference for High Performance Computing, Networking, Storage, and Analysis – aka SC26 – in Chicago in November pulled in a final count of 23,777 people. That's 44 percent more than last year's 16,499 in St Louis and still more than 30 percent above the old record of 18,104 set in Atlanta in 2024. So why the big jump? The famous Chicago deep dish pizza? Vienna all-beef hotdogs? Did we suddenly do a whole lot more science in 2026? Nope. I've been saying for years that HPC is not an application or a set of applications. HPC is a broad category of workloads that share a set of demanding characteristics: high computational intensity, fast time-to-solution and quality-of-solution requirements, and problems that cannot be efficiently run or scaled reliably on garden-variety compute infrastructure. The outcomes from HPC applications are critically important whether pushing the boundaries of pure science, discovering new materials, designing airplane wings, or making sure products are safe and effective. AI is one application within the HPC category. It's a very important one, yes, and will have a huge impact, but AI isn't a completely different \"thing\" as too many seem to think. I think most of the new SC attendees are from commercial AI and enterprise teams who have discovered that adding AI to their application mix ramps up compute infrastructure requirements (and costs) to painful levels. Many of them don't think of themselves as HPC in any way. But as they start running serious AI workloads, they are expanding into HPC whether they call it that or not. They flocked to SC26 to learn about the technology, techniques, and practices that the HPC community has been developing for decades. So what did they learn? On the floor, the new commercial attendees were mostly asking practical questions. How much power does this actually draw under load? Can I retrofit liquid cooling into the facility I already have, or do I need a new build? How do I get more useful work out of the GPUs I can actually get my hands on? Those are the same questions traditional HPC shops have been answering for years. High performance systems with AI accelerators are power hungry and the need for more juice is only growing. So the first lesson is that power is the final boss. Electricity has been the binding constraint on this kind of computing for at least twenty years. Far more organizations now feel this directly and understand that using it efficiently is critical. Nearly every watt a system draws turns into heat that has to be removed, so higher power density immediately becomes a cooling problem, a facility problem, and an operating-cost problem. Facility upgrades often take longer than the hardware lead time, and \"just buy more power\" is no longer a simple answer when grid interconnect times are measured in years. But as chips become more tolerant of higher temperatures, the need for expensive and power sucking chillers drops radically. Dry coolers are much less expensive to acquire and run, which improves both the capex and opex of a redesigned cooling infrastructure. That's why there were so many vendors pitching liquid cooling at SC26. This is no longer a niche topic for hyperscalers and national labs; it's going mainstream. The same is true for the narrower accelerator options that were more visible this year. None of them is going to displace general-purpose GPUs, but some of them offer better efficiency or simpler facility requirements on specific workloads. When fresh GPUs are scarce and expensive, those tradeoffs become worth measuring. Two other results from the conference reinforce why efficiency and operations matter more than raw scale for most of the new attendees. This excellent blog entry from ARC Compute highlights some recent research, including one analysis of 14 million GPU jobs across a dozen institutions that found roughly 90 percent used a single GPU and 99 percent stayed on one node. Most real work does not need massive multi-node clusters. An Nvidia study looking at reliability in mature GPU clusters found a small fraction of nodes cause a large fraction of the failures and nodes which fail more than once have a median time between failures of only about five days. Operational process matters more than the hardware badge. Both findings underline the same point: efficiency, right-sizing, and day-to-day operations are becoming more important than raw scale. I would add that operational efficiency skills, basic blocking, and tackling best practices performed on a rinse and repeat basis will go a long ways towards getting the most bang for the buck out of your infrastructure. Overall, SC26 looked less like a pure research conference and more like the place where a wider set of organizations came to learn how to run dense compute inside real power and facility limits. The constraints are not new. The number of people who have to live with them is. To me, that's the clearest takeaway from the record attendance, my meetings, and floor conversations. Additional footnote: In the run-up to SC26, I thought there was a better than even chance that we'd see anti-datacenter demonstrators attempting to disrupt the show. It seemed to me that this conference would have been the perfect target, no? But they didn’t show up. That's too bad. I was hoping to see how those arguments went over when confronted by people who actually understand the power and water numbers. Oh well, maybe next year. ®",
+   "date_published": "2026-12-27T11:50:01+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5313346&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b85c7cc9",
+   "_first_seen": "2026-12-27T12:43:23+00:00"
   }
  }
 }
