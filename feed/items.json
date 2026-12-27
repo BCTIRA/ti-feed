@@ -1,25 +1,12 @@
 {
- "updated": "2026-12-27T15:06:52+00:00",
+ "updated": "2026-12-27T16:01:42+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-25T10:47:13+00:00",
-  "newest": "2026-12-27T14:52:08+00:00",
-  "new_items": 3
+  "oldest": "2026-12-25T12:30:15+00:00",
+  "newest": "2026-12-27T15:42:24+00:00",
+  "new_items": 2
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71ba0a3da4": {
-   "title": "Aus Abfall: Wasserstoff aus Biomüll als Energiequelle",
-   "url": "https://www.golem.de/news/aus-abfall-wasserstoff-aus-biomuell-als-energiequelle-2612-216666.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216666-615448-615446_rc.jpg\" width=\"416\" height=\"234\" alt=\"216666-615448-615446_rc.jpg\">Bis zu 20 Prozent des deutschen Energiebedarfs könnten aus einer wenig beachteten Quelle gewonnen werden. Das System dazu wird gerade entwickelt. (<a href=\"https://www.golem.de/specials/wasserstoff/\">Wasserstoff</a>, <a href=\"https://www.golem.de/specials/energiewende/\">Energiewende</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216666&amp;page=1&amp;ts=1797952021\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-22T15:14:01+00:00",
-   "authors": [
-    {
-     "name": "Mario Petzold"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba0a3da4",
-   "_first_seen": "2026-12-22T15:16:10+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71ba03429c": {
    "title": "USPS confirms cyberattack after ‘The Cabal’ claims data theft",
    "url": "https://databreaches.net/2026/12/22/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
@@ -46,158 +33,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71ba0356a6",
-   "_first_seen": "2026-12-22T16:03:47+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba0c44f2": {
-   "title": "Gericht in Rio: Disney+ muss Nutzer für Wegfall von HDR entschädigen",
-   "url": "https://www.heise.de/news/Gericht-in-Rio-Disney-muss-Nutzer-fuer-Wegfall-von-HDR-entschaedigen-11569755.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Gericht-in-Rio-Disney-muss-Nutzer-fuer-Wegfall-von-HDR-entschaedigen-11569755.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/1/8/4/shutterstock_1272496885-da76ec8e49680146.jpeg\" alt=\"Disney+-Logo auf Fernseher, auf den eine Fernsteuerung gerichtet ist\"></a></p><p>Das 6. Wirtschaftsgericht von Rio de Janeiro verpflichtet Disney nach einer Patentrechtsverletzung zur Entschädigung der Disney+-Abonnenten für fehlendes HDR.</p>",
-   "date_published": "2026-12-22T15:55:23+00:00",
-   "authors": [
-    {
-     "name": "Nico Jurran"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba0c44f2",
-   "_first_seen": "2026-12-22T16:03:47+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba0c63a7": {
-   "title": "Mit Link: So sieht Nintendos Zelda-Kinofilm aus",
-   "url": "https://www.golem.de/news/mit-link-so-sieht-nintendos-zelda-kinofilm-aus-2612-216670.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216670-615479-615474_rc.jpg\" width=\"416\" height=\"234\" alt=\"216670-615479-615474_rc.jpg\">Gut zwei Minuten voller Fantasy: Nintendo hat den ersten Trailer zur Realverfilmung von The Legend of Zelda veröffentlicht. (<a href=\"https://www.golem.de/specials/zelda/\">Zelda</a>, <a href=\"https://www.golem.de/specials/nintendo/\">Nintendo</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216670&amp;page=1&amp;ts=1797954242\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-22T15:54:29+00:00",
-   "authors": [
-    {
-     "name": "Peter Steinlechner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba0c63a7",
-   "_first_seen": "2026-12-22T16:03:47+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba0c65e5": {
-   "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-   "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-   "content_html": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database.  \n \nAccording to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release pipeline. \n \nThe",
-   "date_published": "2026-12-22T15:54:25+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxNEFx_R0C6NrZVnE5WfG7yJeik4EietbMimnVF5W5cJpOsq_d8KizsxGVZeXy4U-8mKro52aEfVOE5RFtls_qh9vRQ6GO9CZswY44VOhyQup8Som50k3DnQT9ugaF1H5tCt9p_ZwjCGeVMAX0AQUlaFvmmT5Zp2Y5yf8TlXFux4Pr27qjhdfIQHQgENj5/s1600/python-code.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba0c65e5",
-   "_first_seen": "2026-12-22T16:03:47+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba0c6dc1": {
-   "title": "Ivanti takes ITSM cloud offline after automated attack using AI tools",
-   "url": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/",
-   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2025/04/WAWPWY.jpg\" alt=\"WAWPWY.jpg\"></p><p>Security software company Ivanti suspended all of its IT Service Management (ITSM) cloud environments after an automated attack powered by ARTEX was used to abuse the platform’s legitimate functions.</p> \n \n \n \n<p>The company took the systems offline to contain the incident and has set no date for restoring service.</p> \n \n \n \n<p><a href=\"https://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US\">In an alert</a>, the company says the first suspicious activity appeared Dec. 17 inside its Washington (WAZ) data center region. By Dec. 20, suspicious logins had surfaced in additional environments, with initial traffic traced to Hong Kong, China and Singapore.</p> \n \n \n \n<p>“We are working to restore functionality as quickly as possible. We do not yet have an estimated time for restoration, and we do not want to give you a date we cannot stand behind,” the company wrote in the alert. “The teams are and have been working continuously to resolve the security incident, and we will continue to share information as it is available.”</p> \n \n \n \n<p><a href=\"https://x.com/MsftSecIntel/status/2135135786915807389\">Microsoft says</a> it has tracked the campaign since Dec. 19 and assigned it the designation Storm-3429. The company’s threat intelligence unit says the intruders targeted application integrations that Ivanti creates in customer’s Microsoft Entra ID tenants. With credentials taken from those integrations, the actor used Microsoft Graph for reconnaissance, mailbox searches and persistent access.</p> \n \n \n \n<p>Ivanti traced the exposure to a database holding credentials shared with the ITSM platform. It’s observed harvested credentials being used in a limited number of customer environments, and that a small group may have had data affected.<br><br>Ivanti products are a <a href=\"https://cyberscoop.com/ivanti-exploited-vulnerabilities-network-edge-devices-kev-list/\">frequent target for attackers</a> of various motivations in the network edge space. CISA has flagged 36 Ivanti defects on its <a href=\"https://www.cisa.gov/known-exploited-vulnerabilities-catalog?f%5B0%5D=vendor_project%3A817&amp;page=0\">known exploited vulnerabilities catalog</a> since late 2021. At least 6 defects across Ivanti products have been exploited since late January.<br><br>Attacks driven by agentic offensive frameworks like ARTEX are leaving defenders overwhelmed, and incident response firms are turning some customers away. <a href=\"https://cyberscoop.com/ai-powered-cyberattacks-artex-cyberstrike-ai-xalgorix-security-hygiene/\">The frameworks have allowed bad actors</a> to exploit years of old, outdated or insecure IT built up by organizations in the public and private sector.</p> \n<p>The post <a href=\"https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/\">Ivanti takes ITSM cloud offline after automated attack using AI tools</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
-   "date_published": "2026-12-22T15:54:12+00:00",
-   "authors": [
-    {
-     "name": "Greg Otto"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba0c6dc1",
-   "_first_seen": "2026-12-22T16:03:47+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba0db1f2": {
-   "title": "USPS says it contained cyberattack after finding suspicious activity on servers",
-   "url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
-   "content_html": "After discovering the hackers in USPS systems, they “took appropriate steps to investigate, contain, and remediate the activity.”",
-   "date_published": "2026-12-22T15:44:54+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/usps_4c9968eebc.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba0db1f2",
-   "_first_seen": "2026-12-22T16:03:47+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba0dbb82": {
-   "title": "Anzeige: Dect Fritz!Fon C6 Black zum 90-Tage-Tiefpreis unter 70 Euro bei Amazon",
-   "url": "https://www.golem.de/news/anzeige-dect-fritz-fon-c6-black-zum-90-tage-tiefpreis-unter-70-euro-bei-amazon-2612-216667.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216667-615456-615454_rc.jpg\" width=\"416\" height=\"234\" alt=\"216667-615456-615454_rc.jpg\">Das Fritz!Fon C6 Black telefoniert in HD, steuert Smart Home und Fritzbox und ist bei Amazon so günstig wie seit drei Monaten nicht. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>, <a href=\"https://www.golem.de/specials/dect/\">DECT</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216667&amp;page=1&amp;ts=1797954001\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-22T15:44:37+00:00",
-   "authors": [
-    {
-     "name": "Boris Connemann"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba0dbb82",
-   "_first_seen": "2026-12-22T16:03:47+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba0dec9f": {
-   "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-   "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2024/04/25/usps.jpg\" alt=\"usps.jpg\"></p>The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
-   "date_published": "2026-12-22T15:43:16+00:00",
-   "authors": [
-    {
-     "name": "Lawrence Abrams"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba0dec9f",
-   "_first_seen": "2026-12-22T16:03:47+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba0f5741": {
-   "title": "UK: HMRC Data Breach Exposes 8.5 Million Taxpayers as Cover-Up Allegations Spark Outrage",
-   "url": "https://databreaches.net/2026/12/22/uk-hmrc-data-breach-exposes-8-5-million-taxpayers-as-cover-up-allegations-spark-outrage/",
-   "content_html": "Ayesha Irum MS reports: Britain’s tax authority, HM Revenue and Customs (HMRC), is facing scrutiny after a 2023 cyberattack exposed personal information linked to 8.5 million taxpayers through an unpatched server vulnerability. The UK’s Information Commissioner’s Office (ICO) reprimanded the agency over its security failures, while questions have emerged about why affected individuals were never...",
-   "date_published": "2026-12-22T15:34:33+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba0f5741",
-   "_first_seen": "2026-12-22T16:03:47+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba0f5740": {
-   "title": "Yazio data breach exposes personal data of 26.5 million users",
-   "url": "https://databreaches.net/2026/12/22/yazio-data-breach-exposes-personal-data-of-26-5-million-users/",
-   "content_html": "Bill Toulas reports: Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. The platform first disclosed the incident on December 2, explaining that the compromise occurred on November 15 and was discovered three days later. Yazio GmbH is a German...",
-   "date_published": "2026-12-22T15:34:33+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba0f5740",
-   "_first_seen": "2026-12-22T16:03:47+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba0f573f": {
-   "title": "AU: Queensland Health confirms data breach affecting nearly 29,000 individuals",
-   "url": "https://databreaches.net/2026/12/22/au-queensland-health-confirms-data-breach-affecting-nearly-29000-individuals/",
-   "content_html": "Mark Bowen reports: Queensland Health is working with a third-party technology provider following a cyberattack that compromised information relating to thousands of individuals and businesses. The Australian state government department confirmed on December 22 that an unauthorised user had accessed MAPLE, a technology platform used to support its licensing and regulatory compliance functions. The platform...",
-   "date_published": "2026-12-22T15:34:33+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba0f573f",
-   "_first_seen": "2026-12-22T16:03:47+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba0f6e6b": {
-   "title": "US-Gesetz: ASML will trotz Match Act mehr DUV-Belichter bauen",
-   "url": "https://www.golem.de/news/us-gesetz-asml-will-trotz-match-act-mehr-duv-belichter-bauen-2612-216669.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216669-615472-615470_rc.jpg\" width=\"416\" height=\"234\" alt=\"216669-615472-615470_rc.jpg\">Die Verabschiedung des Match Acts stößt in Europa und Japan auf Kritik. ASML bleibt trotz möglicher Auswirkungen auf das China-Geschäft optimistisch. (<a href=\"https://www.golem.de/specials/halbleiterfertigung/\">Halbleiterfertigung</a>, <a href=\"https://www.golem.de/specials/politik-recht/\">Politik</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216669&amp;page=1&amp;ts=1797953401\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-22T15:33:54+00:00",
-   "authors": [
-    {
-     "name": "Johannes Hiltscher"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba0f6e6b",
    "_first_seen": "2026-12-22T16:03:47+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e71ba0537a8": {
@@ -5649,6 +5484,32 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b86f60ef",
    "_first_seen": "2026-12-27T15:06:52+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8615366": {
+   "title": "Rogers warns of data breach impacting internet and TV customers",
+   "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/27/rogers-header.jpg\" alt=\"rogers-header.jpg\"></p>Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+   "date_published": "2026-12-27T15:42:24+00:00",
+   "authors": [
+    {
+     "name": "Lawrence Abrams"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8615366",
+   "_first_seen": "2026-12-27T16:01:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b86c11b3": {
+   "title": "40C3: Warum verschlüsselte Gruppenchats trügerische Sicherheit bieten",
+   "url": "https://www.heise.de/news/40C3-Warum-verschluesselte-Gruppenchats-truegerische-Sicherheit-bieten-11572173.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/40C3-Warum-verschluesselte-Gruppenchats-truegerische-Sicherheit-bieten-11572173.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/3/7/3/Gegenhuber-Judmayer-99d4985d3af68ea1.jpeg\" alt=\"Gabriel Gegenhuber und Aljosha Judmayer bei ihrem Vortrag auf dem 40C3.\"></a></p><p>Auf dem 40C3 zeigten Forscher, dass Ende-zu-Ende-Verschlüsselung nicht vor Manipulation schützt – und warum Anbieter wie WhatsApp das Problem nicht lösen.</p>",
+   "date_published": "2026-12-27T15:12:31+00:00",
+   "authors": [
+    {
+     "name": "Stefan Krempl"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b86c11b3",
+   "_first_seen": "2026-12-27T16:01:42+00:00"
   }
  }
 }
