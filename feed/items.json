@@ -1,216 +1,12 @@
 {
- "updated": "2026-12-27T07:50:06+00:00",
+ "updated": "2026-12-27T09:34:27+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-24T16:10:58+00:00",
-  "newest": "2026-12-27T06:49:23+00:00",
-  "new_items": 1
+  "oldest": "2026-12-24T16:31:04+00:00",
+  "newest": "2026-12-27T09:10:01+00:00",
+  "new_items": 2
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71bbc0753a": {
-   "title": "Claude Opus 5.6 schlägt Fable 5.2 in Benchmarks zum halben Tokenpreis",
-   "url": "https://www.heise.de/news/Claude-Opus-5-6-schlaegt-Fable-5-2-in-Benchmarks-zum-halben-Tokenpreis-11569014.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Claude-Opus-5-6-schlaegt-Fable-5-2-in-Benchmarks-zum-halben-Tokenpreis-11569014.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/8/0/6/Claude-Opus-5-6-Claude-Sonnet-5-6-8affc10247b91b1b.jpeg\" alt=\"Die Schriftzüge „Claude Opus 5.6“ und „Claude Sonnet 5.6“ vor einem dunkelgrünen und einem blauen Hintergrund mit Naturmotiven.\"></a></p><p>Laut Anthropic liefern Opus 5.6 und Sonnet 5.6 mehr Leistung zu unveränderten API-Preisen. Unabhängige Tests bestätigen Fortschritte.</p>",
-   "date_published": "2026-12-22T08:32:40+00:00",
-   "authors": [
-    {
-     "name": "Tomislav  Bezmalinović"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbc0753a",
-   "_first_seen": "2026-12-22T08:33:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbc09af0": {
-   "title": "Limitierungen für Entwickler: Anthropic zieht die Leiter hinter sich hoch",
-   "url": "https://www.golem.de/news/limitierungen-fuer-entwickler-anthropic-zieht-die-leiter-hinter-sich-hoch-2612-216621.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216621-615263-615261_rc.jpg\" width=\"416\" height=\"234\" alt=\"216621-615263-615261_rc.jpg\">Anthropic erlaubt in Zukunft keine Forschung zu bestimmten LLM-Themen mehr. Das kann am Ende zu einem Angriff auf die Freiheit werden. Ein IMHO von Tim Elsner (<a href=\"https://www.golem.de/specials/digitalesouveraenitaet/\">Souveränität</a>, <a href=\"https://www.golem.de/specials/urheberrecht/\">Urheberrecht</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216621&amp;page=1&amp;ts=1797928202\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-22T08:31:31+00:00",
-   "authors": [
-    {
-     "name": "Tim Elsner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbc09af0",
-   "_first_seen": "2026-12-22T08:33:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbc1b779": {
-   "title": "Badminton-Roboter muss sich Ex-Weltmeister nur knapp geschlagen geben",
-   "url": "https://www.heise.de/news/Badminton-Roboter-muss-sich-Ex-Weltmeister-nur-knapp-geschlagen-geben-11568996.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Badminton-Roboter-muss-sich-Ex-Weltmeister-nur-knapp-geschlagen-geben-11568996.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/7/9/7/Shi_Yuqi-5c11069cc6e64774.jpeg\" alt=\"Der Ex-Badminton-Weltmeister Shin Yuqi in einem Badminton-Spiel.\"></a></p><p>Noch ist der Mensch im Badminton einem Roboter überlegen. Doch der Yulong No. 1 hat einen Schaukampf nur knapp verloren.</p>",
-   "date_published": "2026-12-22T08:22:46+00:00",
-   "authors": [
-    {
-     "name": "Oliver Bünte"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbc1b779",
-   "_first_seen": "2026-12-22T08:33:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbc1b776": {
-   "title": "Samba: Passworthashes durch kritische Lücke abgreifbar",
-   "url": "https://www.heise.de/news/Samba-Passworthashes-durch-kritische-Luecke-abgreifbar-11569004.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Samba-Passworthashes-durch-kritische-Luecke-abgreifbar-11569004.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/8/0/1/2026-12-11-Samba-Logo-Sicheheit-Problem-0548e363b4dfeb0f.png\" alt=\"Der Text SAMBA in einem stilisierten, grauen Blockschriften-Design vor einem grünen Matrix-Code-Hintergrund\"></a></p><p>Samba-Updates schließen unter anderem eine kritische Lücke in dem Netzwerkserver, durch die Passworthashes entfleuchen können.</p>",
-   "date_published": "2026-12-22T08:22:46+00:00",
-   "authors": [
-    {
-     "name": "Dirk Knop"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbc1b776",
-   "_first_seen": "2026-12-22T08:33:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbcc3e51": {
-   "title": "Ivanti stoppt IT-Service-Management-Cloud nach Cybervorfall",
-   "url": "https://www.heise.de/news/Ivanti-stoppt-IT-Service-Management-Cloud-nach-Cybervorfall-11568976.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Ivanti-stoppt-IT-Service-Management-Cloud-nach-Cybervorfall-11568976.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/7/8/7/shutterstock_2839481119-c4ec6fde56f92761.jpeg\" alt=\"Hände tippen auf einer Laptop-Tastatur, darüber ein digitales Schloss-Symbol\"></a></p><p>Um die Folgen eines Cyberangriffs einzudämmen, hat Ivanti die IT-Service-Management-Cloud offline genommen. Admins müssen ran.</p>",
-   "date_published": "2026-12-22T08:02:48+00:00",
-   "authors": [
-    {
-     "name": "Dirk Knop"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbcc3e51",
-   "_first_seen": "2026-12-22T08:33:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbcc7147": {
-   "title": "Anzeige: Mit der E-Rechnung Effizienz gewinnen",
-   "url": "https://www.golem.de/news/anzeige-mit-der-e-rechnung-effizienz-gewinnen-2612-216616.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216616-615218-615216_rc.jpg\" width=\"416\" height=\"234\" alt=\"216616-615218-615216_rc.jpg\">E-Rechnung? Klingt erst einmal nach Pflicht und kompliziert. Tatsächlich punktet sie mit Effizienz, wenn man etwa mit DATEV Unternehmen online E-Rechnungen verarbeitet und in die eigenen Prozesse integriert. Ihre Steuerkanzlei unterstützt Sie dabei. (<a href=\"https://www.golem.de/specials/datev/\">Datev</a>, <a href=\"https://www.golem.de/specials/software/\">Software</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216616&amp;page=1&amp;ts=1797926402\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-22T08:01:11+00:00",
-   "authors": [
-    {
-     "name": "DATEV"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbcc7147",
-   "_first_seen": "2026-12-22T08:33:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbcd683c": {
-   "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
-   "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
-   "content_html": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. \n \nThe indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 23, of Bolbec, France, and Rafael Lenoir (aka Hollow, Clown Piece, and Trihash), 27, of Valdalliere, France, with two",
-   "date_published": "2026-12-22T07:52:07+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAy5DeQqGUOpGrIfrjJwrxb4OpjmB_Pmg6owL2svsmgjt6Noh7_n2p0memcwgV4WU5P61mxDdw8nrNF2e5xRhO07hnOIMkL13PYHt9kDd5dXRs1lP8bVpWZmwFImc35BobT7KAlQIS5EjlJtVkFibL0wD_qAh7M34Au04XG77MsRxO7m-CyE1K5cmqxlmo/s1600/shine.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbcd683c",
-   "_first_seen": "2026-12-22T08:33:07+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbda4677": {
-   "title": "Cybercrime-Gruppe Shinyhunters: Breachforums-Betreiber sollen Daten von über 60 Firmen gestohlen haben",
-   "url": "https://www.golem.de/news/cybercrime-gruppe-shinyhunters-breachforums-betreiber-sollen-daten-von-ueber-60-firmen-gestohlen-haben-2612-216640.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216640-615333-615331_rc.jpg\" width=\"416\" height=\"234\" alt=\"216640-615333-615331_rc.jpg\">Laut US-Anklage soll einer der Männer durch Erpressung über 6,9 Millionen US-Dollar erhalten haben. (<a href=\"https://www.golem.de/specials/cybercrime/\">Cybercrime</a>, <a href=\"https://www.golem.de/specials/datenschutz/\">Datenschutz</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216640&amp;page=1&amp;ts=1797931141\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-22T09:22:05+00:00",
-   "authors": [
-    {
-     "name": "Mike Faust"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbda4677",
-   "_first_seen": "2026-12-22T09:24:48+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbda4668": {
-   "title": "Schnellzüge: Datenleck betrifft Fahrgäste von Eurostar",
-   "url": "https://www.golem.de/news/schnellzuege-datenleck-betrifft-fahrgaeste-von-eurostar-2612-216639.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216639-615328-615326_rc.jpg\" width=\"416\" height=\"234\" alt=\"216639-615328-615326_rc.jpg\">Bei einem Zulieferer sind Daten von Eurostar-Fahrgästen abgeflossen. Auch E-Mail-Adressen und Rufnummern sind dabei. Es drohen Phishingangriffe. (<a href=\"https://www.golem.de/specials/datenleck/\">Datenleck</a>, <a href=\"https://www.golem.de/specials/phishing/\">Phishing</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216639&amp;page=1&amp;ts=1797930662\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-22T09:22:05+00:00",
-   "authors": [
-    {
-     "name": "Marc Stöckel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbda4668",
-   "_first_seen": "2026-12-22T09:24:48+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbdbdca9": {
-   "title": "US charges ShinyHunters members of operating BreachForums hacker forum",
-   "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/22/Hackers.jpg\" alt=\"Hackers.jpg\"></p>The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
-   "date_published": "2026-12-22T09:09:16+00:00",
-   "authors": [
-    {
-     "name": "Sergiu Gatlan"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbdbdca9",
-   "_first_seen": "2026-12-22T09:24:48+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbc400f5": {
-   "title": "The missing middle of AI infrastructure",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/22/partner-content-the-missing-middle-of-ai-infrastructure/5317749",
-   "content_html": "The AI pilot worked. Now the business wants it available to everyone, connected to internal systems and running throughout the working day. Somewhere in IT, somebody has inherited a production service. That is where the infrastructure questions become harder to defer. How much will usage cost? Which data can leave the organization? What happens when several departments need capacity at once? Cloud APIs are often the quickest route into production, and for many workloads they will remain a sensible choice. But sustained demand, data-handling requirements and the need for greater control can make local inference worth considering. The obstacle is not always the price of the compute. A business may be willing to buy hardware without being willing - or able -to build a suitable facility around it. This is the missing middle xFusion addressed at GITEX Global 2026 with its Token Factory architecture and TokenBox™ inference appliance. Local AI systems already exist. The opportunity is to make them practical for organizations whose premises and IT teams were not built around running AI infrastructure. Owning the capacity means owning the job Cloud inference turns consumption into a bill. Local infrastructure turns it into a capacity-planning exercise, with maintenance attached. Neither arrangement is inherently cheaper. An enterprise with steady, predictable demand may find a good use for dedicated hardware. One with occasional bursts of activity could spend much of its time powering an underused asset. Model requirements also change, sometimes faster than hardware procurement cycles. Keeping inference on-site can give an organization more direct control over where processing happens. It does not remove the need for access controls, software updates or oversight of what an agent is permitted to do. These trade-offs are easily lost in a comparison between API prices and a server’s purchase cost. The useful unit of comparison is the service the business needs: its availability, response times, data requirements and operating cost. xFusion’s Token Factory architecture approaches that through four layers covering infrastructure, models and computing services, measurement and operations, and workload matching. The last two are particularly relevant once a deployment moves beyond a demonstration. An overnight document queue and a coding assistant used by an entire development team do not need the same service characteristics. One can wait; the other has people waiting on it. Understanding that difference helps determine what to run locally, how much capacity to buy and where shared resources are likely to become congested. The office is part of the specification TokenBox is xFusion’s attempt to reduce the facilities burden of that decision. The company says the appliance supports models of up to 1.6 trillion parameters on a single node, uses datacenter-grade liquid cooling and operates below 35 dBA. It is designed for deployment without a dedicated machine room. The acoustic claim is not a minor detail. Equipment intended to share space with people faces constraints that a datacenter rack does not. A system can fit comfortably into a room and still make that room unpleasant to work in. Cooling presents a similar problem. Liquid cooling carries heat away from components, but the heat still has to go somewhere. The building’s electrical supply and room cooling remain part of the installation, whether or not the equipment is sold as an appliance. For an enterprise considering TokenBox, those requirements belong in the initial discussion, alongside performance. Model capacity is useful information, but it does not tell a buyer how many simultaneous users the system can serve at an acceptable response time. That requires testing with the intended model, context lengths and workload, together with confirmation of the conditions behind the noise figure. There is a worthwhile proposition here if the appliance reduces the work needed to establish local inference. A regional office or development department may have a sound reason to keep processing nearby without having enough demand to justify a dedicated facility. The value would come from making that deployment manageable - not merely making the hardware compact. The work around the model Even a self-contained inference appliance does not make the rest of an enterprise application disappear. A customer-service agent may need to retrieve account records, check permissions and update a business system. A coding assistant depends on repositories and development tools. Those services need capacity and maintenance of their own. This is the role xFusion assigns to CPU infrastructure such as the FusionServer 2158H V9 alongside TokenBox. The architectural point matters more here than a benchmark score: faster inference cannot compensate for an overloaded backend or a slow data pipeline. It also brings xFusion’s “From Watt to Value” proposition down to a practical level. Compute, power, cooling and software have to work within the same deployment constraints. Improving one component is useful only if the rest of the service can take advantage of it. For buyers, the next step should be a representative workload in the proposed environment, with the people who will actually operate it involved in the evaluation. That is where the costs and complications left out of a model demonstration become visible. The missing middle will not be filled by model capacity alone. It needs systems that an enterprise IT team can install, support and keep useful. TokenBox is xFusion’s bid for that job. But simplifying the installation is only part of the work. Someone still has to investigate why responses have changed, manage updates and spot when capacity is running short. An appliance designed to run without a dedicated machine room can make local inference a more practical option. Its lasting value will depend on whether the team already running the business’s IT can take it on without inheriting a second full-time job. Supplied by xFusion",
-   "date_published": "2026-12-22T09:08:10+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5317765&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbc400f5",
-   "_first_seen": "2026-12-22T09:24:48+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbc4dfe0": {
-   "title": "Elektroflugzeug: Dieser Flieger soll 400 Kilometer ohne Kerosin schaffen",
-   "url": "https://www.golem.de/news/elektroflugzeug-dieser-flieger-soll-400-kilometer-ohne-kerosin-schaffen-2612-216636.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216636-615316-615314_rc.jpg\" width=\"416\" height=\"234\" alt=\"216636-615316-615314_rc.jpg\">Ein Münchner Startup will Regionalflüge elektrisch machen. Tickets sollen etwa so viel kosten wie die 1. Klasse im ICE. (<a href=\"https://www.golem.de/specials/flugzeug/\">Flugzeug</a>, <a href=\"https://www.golem.de/specials/wirtschaft/\">Wirtschaft</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216636&amp;page=1&amp;ts=1797929581\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-22T09:01:22+00:00",
-   "authors": [
-    {
-     "name": "Nils Matthiesen"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbc4dfe0",
-   "_first_seen": "2026-12-22T09:24:48+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbc63404": {
-   "title": "Exportkontrollen für KI-Chips: Europa soll bei neuen US-Chipkontrollen mitmachen",
-   "url": "https://www.golem.de/news/exportkontrollen-fuer-ki-chips-europa-soll-bei-neuen-us-chipkontrollen-mitmachen-2612-216638.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216638-615324-615322_rc.jpg\" width=\"416\" height=\"234\" alt=\"216638-615324-615322_rc.jpg\">Ein neues Gesetzespaket soll China in der KI-Entwicklung beschränken. China und die EU kündigen Widerstand gegen die Auflagen an. (<a href=\"https://www.golem.de/specials/ki/\">KI</a>, <a href=\"https://www.golem.de/specials/nvidia/\">Nvidia</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216638&amp;page=1&amp;ts=1797928801\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-22T08:50:41+00:00",
-   "authors": [
-    {
-     "name": "Tobias Költzsch"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbc63404",
-   "_first_seen": "2026-12-22T09:24:48+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbc720ba": {
-   "title": "Apple gibt iOS 27.3.1 und weitere Updates raus – Patch für ausgenutzte Lücke",
-   "url": "https://www.heise.de/news/Apple-gibt-iOS-27-3-1-und-weitere-Updates-raus-Patch-fuer-ausgenutzte-Luecke-11568892.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Apple-gibt-iOS-27-3-1-und-weitere-Updates-raus-Patch-fuer-ausgenutzte-Luecke-11568892.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/7/4/5/shutterstock_2592693077-764a4623f137b082.jpeg\" alt=\"Mac mit Schloss (Symbolbild)\"></a></p><p>Apple hat in der Nacht zum Dienstag alle Betriebssysteme aktualisiert – inklusive älteren Versionen. Es gibt mindestens einen Bericht zu Angriffen.</p>",
-   "date_published": "2026-12-22T08:43:19+00:00",
-   "authors": [
-    {
-     "name": "Ben Schwan"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbc720ba",
-   "_first_seen": "2026-12-22T09:24:48+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbc720b5": {
-   "title": "Sicherheitsupdates: Angreifer können 2FA bei Nextcloud Server umgehen",
-   "url": "https://www.heise.de/news/Sicherheitsupdates-Angreifer-koennen-2FA-bei-Nextcloud-Server-umgehen-11569054.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Sicherheitsupdates-Angreifer-koennen-2FA-bei-Nextcloud-Server-umgehen-11569054.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/8/2/6/shutterstock_1861629355-c6bf8dee1497afbe.jpeg\" alt=\"Eine Frau drück einen symbolsichen Updateknopf.\"></a></p><p>Stimmen die Voraussetzungen, können Angreifer unbefugt auf mit Nextcloud Server gehostete Daten zugreifen.</p>",
-   "date_published": "2026-12-22T08:43:19+00:00",
-   "authors": [
-    {
-     "name": "Dennis Schirrmacher"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbc720b5",
-   "_first_seen": "2026-12-22T09:24:48+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71bbd3acd8": {
    "title": "Mac, Windows, Android: Arc-Browser wird heute deaktiviert",
    "url": "https://www.heise.de/news/Mac-Windows-Android-Arc-Browser-wird-heute-deaktiviert-11568904.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -6516,6 +6312,32 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b84a9d96",
    "_first_seen": "2026-12-27T07:50:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b840c157": {
+   "title": "heise-Angebot: iX-Workshop: Active Directory Hardening – Vom Audit zur sicheren Umgebung",
+   "url": "https://www.heise.de/news/iX-Workshop-Active-Directory-Hardening-Vom-Audit-zur-sicheren-Umgebung-11550429.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/iX-Workshop-Active-Directory-Hardening-Vom-Audit-zur-sicheren-Umgebung-11550429.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/3/9/7/active_directory_hardening_vom_audit_zur_sicheren_umgebung_ticker-1920x1080px-ed917233aaef44d4.png\" alt=\"Active Directory Hardening - Vom Audit zur sicheren Umgebung\"></a></p><p>Lernen in einer Übungsumgebung: Sicherheitsrisiken in der Windows-Active-Directory-Infrastruktur erkennen und beheben, um die IT vor Cyberangriffen zu schützen.</p>",
+   "date_published": "2026-12-27T09:10:01+00:00",
+   "authors": [
+    {
+     "name": "Ilona Krause"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b840c157",
+   "_first_seen": "2026-12-27T09:34:27+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8414eff": {
+   "title": "(g+) Digitale Souveränität: Libreoffice überall, Linux fast nirgends",
+   "url": "https://www.golem.de/news/digitale-souveraenitaet-libreoffice-ueberall-linux-fast-nirgends-2612-216696.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216696-615614-615612_rc.jpg\" width=\"416\" height=\"234\" alt=\"216696-615614-615612_rc.jpg\">183 Fachverfahren brauchen noch Microsoft Office. Warum Schleswig-Holsteins Abschied von Microsoft so schwierig ist und was IT-Verantwortliche aus diesem Umstieg lernen können. Eine Analyse von Steffen Zahn (<a href=\"https://www.golem.de/specials/digitalesouveraenitaet/\">Souveränität</a>, <a href=\"https://www.golem.de/specials/microsoft/\">Microsoft</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216696&amp;page=1&amp;ts=1798362002\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-27T09:02:26+00:00",
+   "authors": [
+    {
+     "name": "Steffen Zahn"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8414eff",
+   "_first_seen": "2026-12-27T09:34:27+00:00"
   }
  }
 }
