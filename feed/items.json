@@ -1,192 +1,12 @@
 {
- "updated": "2026-12-27T09:34:27+00:00",
+ "updated": "2026-12-27T10:30:11+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-24T16:31:04+00:00",
-  "newest": "2026-12-27T09:10:01+00:00",
-  "new_items": 2
+  "oldest": "2026-12-24T17:02:40+00:00",
+  "newest": "2026-12-27T10:21:59+00:00",
+  "new_items": 4
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71bbd3acd8": {
-   "title": "Mac, Windows, Android: Arc-Browser wird heute deaktiviert",
-   "url": "https://www.heise.de/news/Mac-Windows-Android-Arc-Browser-wird-heute-deaktiviert-11568904.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Mac-Windows-Android-Arc-Browser-wird-heute-deaktiviert-11568904.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/7/5/1/warnungarc-56f1b2886fb78441.png\" alt=\"Arc-Warnmitteilung vom Dienstag\"></a></p><p>Am heutigen Dienstag ist endgültig Schluss mit dem einst beliebten Browser der Browser Company of New York. Die Accounts werden abgedreht.</p>",
-   "date_published": "2026-12-22T10:14:44+00:00",
-   "authors": [
-    {
-     "name": "Ben Schwan"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbd3acd8",
-   "_first_seen": "2026-12-22T10:16:06+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbd3c243": {
-   "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/03/apple.jpg\" alt=\"apple.jpg\"></p>Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
-   "date_published": "2026-12-22T10:13:59+00:00",
-   "authors": [
-    {
-     "name": "Sergiu Gatlan"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbd3c243",
-   "_first_seen": "2026-12-22T10:16:06+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbd3dd74": {
-   "title": "ShinyHunters: Hacker soll aus der Haft Mord an IT-Sicherheitsexperten geplant haben",
-   "url": "https://www.spiegel.de/netzwelt/web/shinyhunters-hacker-soll-aus-der-haft-mord-an-it-sicherheitsexperten-geplant-haben-a-29f0859d-95d2-40dd-b724-e1d79282cbbd#ref=rss",
-   "content_html": "Obwohl er als Mitglied einer berüchtigten Hackergruppe in den Niederlanden im Gefängnis sitzt, soll ein 24-Jähriger versucht haben, zwei mögliche Zeugen ermorden zu lassen. Ermittler sind alarmiert.",
-   "date_published": "2026-12-22T10:13:14+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://cdn.prod.www.spiegel.de/images/6e845d33-f842-4183-9ead-213c3acdd4d6_w520_r2.08_fpx63.33_fpy44.98.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbd3dd74",
-   "_first_seen": "2026-12-22T10:16:06+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbdd0a6f": {
-   "title": "LLMs im Browser – Teil 2: Fehler vermeiden und Performance optimieren",
-   "url": "https://www.heise.de/hintergrund/LLMs-im-Browser-Teil-2-Fehler-vermeiden-und-Performance-optimieren-11567850.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/LLMs-im-Browser-Teil-2-Fehler-vermeiden-und-Performance-optimieren-11567850.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/2/1/3/LLM-Browser-11dba7d34582612e.png\" alt=\"Maschinelles Gehirn im Browser\"></a></p><p>Wer LLMs im Browser betreibt, muss Modellformat, Quantisierung, Caching und Speicherbudget im Griff haben – sonst drohen Wartezeiten und Abbrüche.</p>",
-   "date_published": "2026-12-22T10:04:11+00:00",
-   "authors": [
-    {
-     "name": "Sebastian Springer"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbdd0a6f",
-   "_first_seen": "2026-12-22T10:16:06+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbdd8e1b": {
-   "title": "Kernel-Release: Linux 7.4 bringt HDMI 2.1 für AMD-GPUs, Zen6- und M4-Support",
-   "url": "https://www.golem.de/news/kernel-release-linux-7-4-bringt-hdmi-2-1-fuer-amd-gpus-zen6-und-m4-support-2612-216635.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216635-615350-615348_rc.jpg\" width=\"416\" height=\"234\" alt=\"216635-615350-615348_rc.jpg\">Der neue Linux-Kernel bringt umfassende Neuerungen und Unterstützung für AMD- und Apple-CPUs. Die nächste LTS-Version wird er aber wohl nicht. (<a href=\"https://www.golem.de/specials/linux/\">Linux</a>, <a href=\"https://www.golem.de/specials/apple/\">Apple</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216635&amp;page=1&amp;ts=1797933362\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-22T10:00:04+00:00",
-   "authors": [
-    {
-     "name": "Johannes Hiltscher"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbdd8e1b",
-   "_first_seen": "2026-12-22T10:16:06+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbde6032": {
-   "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
-   "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2024/02/Ivanti-Risks-Exploits.jpg\" alt=\"Ivanti-Risks-Exploits.jpg\"></p><p>The attacker has used credentials harvested during the attack to target customer environments and succeeded in at least one instance.</p> \n<p>The post <a href=\"https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/\">Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-22T09:53:22+00:00",
-   "authors": [
-    {
-     "name": "Ionut Arghire"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbde6032",
-   "_first_seen": "2026-12-22T10:16:06+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbdea71c": {
-   "title": "Technische Probleme: Kühlkreislauf auf der ISS ausgefallen",
-   "url": "https://www.golem.de/news/technische-probleme-kuehlkreislauf-auf-der-iss-ausgefallen-2612-216643.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216643-615346-615344_rc.jpg\" width=\"416\" height=\"234\" alt=\"216643-615346-615344_rc.jpg\">Seit Montag ist eines der Kühlsysteme der Internationalen Raumstation nicht mehr in Betrieb. Für die Besatzung soll keine Gefahr bestehen. (<a href=\"https://www.golem.de/specials/iss/\">ISS</a>, <a href=\"https://www.golem.de/specials/nasa/\">Nasa</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216643&amp;page=1&amp;ts=1797932461\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-22T09:51:00+00:00",
-   "authors": [
-    {
-     "name": "Mario Petzold"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbdea71c",
-   "_first_seen": "2026-12-22T10:16:06+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbded539": {
-   "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
-   "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
-   "content_html": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. \n \nThe flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface for managing OpenWrt routers. \n \nThe default firewall blocks access to the web server from the internet, so with standard",
-   "date_published": "2026-12-22T09:49:32+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQZyn-hu0frkBBpl6flDjh0MDOykIeAa2U78HtYsy2HfGh6Ciw8UHhOChwPIQmktVhji8T4MUo3ZkxQYtzlzxE6nztLlVFeB-5Q0Vls3SIc-L1vcLh3iBolL676Z8YjoFDIiUTdrRMzvOfuZ4xBD3CWcBkD8LVaLKmhUKzveaYrie9y_b_3_e-kwLN3wo/s1600/openwrt-hack.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbded539",
-   "_first_seen": "2026-12-22T10:16:06+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbdf8f94": {
-   "title": "heise+ | Motorradhelm Arai RX-7V Evo im Test: Leiser, luftiger, aerodynamischer",
-   "url": "https://www.heise.de/tests/Motorradhelm-Arai-RX-7V-Evo-im-Test-Leiser-luftiger-aerodynamischer-11544833.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "content_html": "<p><a href=\"https://www.heise.de/tests/Motorradhelm-Arai-RX-7V-Evo-im-Test-Leiser-luftiger-aerodynamischer-11544833.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/1/5/7/6/Helm-31f7174494514011.jpeg\" alt=\"Motorradhelm Arai RX-7V Evo\"></a></p><p>Der neue Arai RX-7V Evo musste sich eine Saison lang auf tausenden Kilometern bewähren. Schwächen leistete sich teure Helm nicht.</p>",
-   "date_published": "2026-12-22T09:43:39+00:00",
-   "authors": [
-    {
-     "name": "Ingo Gach"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbdf8f94",
-   "_first_seen": "2026-12-22T10:16:06+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbdf8f91": {
-   "title": "heise+ | Zirkulationspumpe smart steuern mit ESP32-S3",
-   "url": "https://www.heise.de/ratgeber/Zirkulationspumpe-smart-steuern-mit-ESP32-S3-11534864.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "content_html": "<p><a href=\"https://www.heise.de/ratgeber/Zirkulationspumpe-smart-steuern-mit-ESP32-S3-11534864.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/6/5/2/7/Aufmacher-neu-breit_Kopie-e32c7b4f597e0c9c.jpeg\" alt=\",\"></a></p><p>Mit Temperaturfühlern und einem ESP32-S3-Controller lernt diese Zirkulationspumpe den Tagesrhythmus, nach etwa zwei Wochen steht ein brauchbares Wochenprofil.</p>",
-   "date_published": "2026-12-22T09:43:39+00:00",
-   "authors": [
-    {
-     "name": "Dirk Eichel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbdf8f91",
-   "_first_seen": "2026-12-22T10:16:06+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbdf8f8f": {
-   "title": "iOS 27.3.1, macOS 27.3.1 & weitere Updates verfügbar: Apple warnt vor Exploit",
-   "url": "https://www.heise.de/news/Apple-gibt-iOS-27-3-1-und-weitere-Updates-raus-Patch-fuer-ausgenutzte-Luecke-11568892.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Apple-gibt-iOS-27-3-1-und-weitere-Updates-raus-Patch-fuer-ausgenutzte-Luecke-11568892.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/7/4/5/shutterstock_2592693077-764a4623f137b082.jpeg\" alt=\"Mac mit Schloss (Symbolbild)\"></a></p><p>Apple hat in der Nacht zum Dienstag alle Betriebssysteme aktualisiert – inklusive älteren Versionen. Es gibt mindestens einen Bericht zu Angriffen.</p>",
-   "date_published": "2026-12-22T09:43:39+00:00",
-   "authors": [
-    {
-     "name": "Ben Schwan"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbdf8f8f",
-   "_first_seen": "2026-12-22T10:16:06+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbdfc997": {
-   "title": "Anzeige: Fotodrucker für Smartphones mit 50 Blatt jetzt unter 94 Euro bei Amazon",
-   "url": "https://www.golem.de/news/anzeige-fotodrucker-fuer-smartphones-mit-50-blatt-jetzt-unter-94-euro-bei-amazon-2612-216641.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216641-615337-615335_rc.jpg\" width=\"416\" height=\"234\" alt=\"216641-615337-615335_rc.jpg\">Der Liene Pearl K100 druckt Smartphone-Fotos ohne Tinte als Sticker im Scheckkartenformat und ist pünktlich zur Silvesterparty reduziert. (<a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>, <a href=\"https://www.golem.de/specials/smartphone/\">Smartphone</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216641&amp;page=1&amp;ts=1797932042\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-22T09:41:49+00:00",
-   "authors": [
-    {
-     "name": "Boris Connemann"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbdfc997",
-   "_first_seen": "2026-12-22T10:16:06+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbd888d6": {
-   "title": "Zero coal in prod: Nine nines SLA uptime for Santa",
-   "url": "https://www.theregister.com/databases/2026/12/22/zero-coal-in-prod-nine-nines-sla-uptime-for-santa/5317636",
-   "content_html": "Strip away the festive magic, and Christmas is really just a massive data problem. Someone has to control the ingestion of billions of messy wish lists, keep the naughty-or-nice ledger consistent, and run split-second predictions from a super-fast sleigh. The Register asked a few top database experts how they would build the North Pole's system. Yesterday we heard from Hannes Mühleisen, co-creator of DuckDB, Co-Founder and CEO at DuckLabs, and former professor of data engineering at Holland’s Radboud University. Today we have the spirited calculations of Luigi Nardi, associate professor at Lund University and founder and CEO of DBtune, a leading company driving advancements in AI. ________________________________________________________________________ Santa has a big job. This is the ultimate SLA: one night, every child, no second chances. You want to try to make it as smooth as possible. You might have around 2 billion children, but that is not really the scary part. It is the seasonality. All year, Santa receives signals saying whether children are behaving well or not, and the workshop builds toys to a forecast, because it can't wait for the final list. Then in December the analytics peak: scores are settled, the list is checked twice, and every present is assigned. The final bit is Christmas Eve, when Santa jumps on the sleigh, flies south from the North Pole to the date line, then chases midnight west across 30-plus time zones. The database settings that are perfect in March are wrong in December and dangerous on Christmas Eve. Nobody can retune a database that fast by hand, so it has to tune itself. With maybe a kilobyte per kid and two billion rows, that is a two or three-terabyte database, which Santa could fit in one node, a single PostgreSQL instance. The letters are handwritten, so a junior elf first digitizes them. Each wish is then pulled out of the letter and turned into an embedding, a vector that captures what the child means rather than the exact words. The pgvector PostgreSQL extension then finds the closest toy in the workshop's catalogue. So 'a blue dinosaur that roars' matches a real toy even if the letter says 'dinasor' (sic). But Santa also needs to find each chimney and the right spot to deliver each present. This is where PostgreSQL extension PostGIS will help. If you add all the embeddings, you're looking at six to seven additional terabytes. That's still in the ten-terabyte ballpark, so it could run on one node. But Santa can't have any downtime whatsoever, so he'd run replicas that take over instantly. I'd also partition the tables by time zone, because that's how the work moves on Christmas Eve. If he ever outgrows one machine, those partitions become shards to make it a distributed PostgreSQL system with multiple nodes. This needs to run on an open-source database because Santa cannot get locked in. I took the liberty of mocking up such a system, using a stack with a Python/FastAPI backend, React frontend, and PostgreSQL with PostGIS and pgvector extensions. The architecture is containerized with Docker Compose and tuned automatically by DBtune. In my design, there are multiple users: Santa, then the elves: junior elves in the mail room to transcribe the letters, and senior elves for the hard cases. Naughty or nice isn't a yes/no flag; it's a rolling score, and most children are clearly one or the other. The ones right on the line go to a senior elf, so nobody gets coal just because an algorithm said so. Then there is the sleigh crew, who load the sleigh. The scaled database is a proof-of-concept running on my laptop to simulate 100,000 kids, of whom 82,000 are nice. PostGIS stores every chimney, and the map is drawn on OpenStreetMap. The system also runs the workshop: it forecasts demand for every toy so the elves know what to build months before the list is final. The elves are good at many things, but they are not DBAs, so Santa needs an autonomous PostgreSQL system like DBtune. The database also governs loading the sleigh, which needs to be done on a last-on, first-off basis. So the children in Honolulu will be the last to get presents, but they will be first on the sleigh. Otherwise, Santa would spend all his time digging among the presents to find the right ones, the whole mission would go off-track, and millions of children would end up devastated.   Don't miss the next in this series, a Christmas ops schema devised by Andy Pavlo, VP of research at ClickHouse Labs and Professor of Databaseology at Carnegie Mellon University. ®",
-   "date_published": "2026-12-22T09:35:46+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=250810&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbd888d6",
-   "_first_seen": "2026-12-22T10:16:06+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71bbd5a711": {
    "title": "Stiftung Warentest zum iOS-Kinderschutz: „Löcher nicht zeitnah geschlossen“",
    "url": "https://www.heise.de/hintergrund/Stiftung-Warentest-zum-iOS-Kinderschutz-Loecher-nicht-zeitnah-geschlossen-11569114.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -239,19 +59,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bbd0f8a6",
-   "_first_seen": "2026-12-22T11:00:15+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbd31d3d": {
-   "title": "GPS-Spoofing: Ukraine lässt russische Drohnen glauben, sie seien in Peru",
-   "url": "https://www.golem.de/news/gps-spoofing-ukraine-laesst-russische-drohnen-glauben-sie-seien-in-peru-2612-216644.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216644-615354-615352_rc.jpg\" width=\"416\" height=\"234\" alt=\"216644-615354-615352_rc.jpg\">Das Störsystem Lima soll Tausende Drohnen abgelenkt haben. Unabhängig belegt ist das nicht, in Kyjiw spinnen aber die Navis. (<a href=\"https://www.golem.de/specials/drohne/\">Drohne</a>, <a href=\"https://www.golem.de/specials/gps/\">GPS</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216644&amp;page=1&amp;ts=1797934322\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-22T10:19:21+00:00",
-   "authors": [
-    {
-     "name": "Nils Matthiesen"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbd31d3d",
    "_first_seen": "2026-12-22T11:00:15+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e71bbef3230": {
@@ -6338,6 +6145,58 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b8414eff",
    "_first_seen": "2026-12-27T09:34:27+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b85b6135": {
+   "title": "Gewinne in Chinas Autobranche brechen um fast 30 Prozent ein",
+   "url": "https://www.heise.de/news/Gewinne-in-Chinas-Autobranche-brechen-um-fast-30-Prozent-ein-11572033.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Gewinne-in-Chinas-Autobranche-brechen-um-fast-30-Prozent-ein-11572033.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/3/0/3/XPeng_P7_Dirk_Kunde-3ab74f7abae1a551__1_-518a21422328a823.jpeg\" alt=\"Ein Elektroauto XPeng P7 steht an einer Ladesäule.\"></a></p><p>China exportiert Rekordmengen an Autos, doch auf dem Heimatmarkt steckt die Branche in der Krise. Das hinterlässt Spuren in den Bilanzen.</p>",
+   "date_published": "2026-12-27T10:21:59+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b85b6135",
+   "_first_seen": "2026-12-27T10:30:11+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b85b64aa": {
+   "title": "Volkswagen und Xpeng: Chinesische VWs könnten nach Deutschland kommen",
+   "url": "https://www.golem.de/news/volkswagen-und-xpeng-chinesische-vws-koennten-nach-deutschland-kommen-2612-216739.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216739-615891-615889_rc.jpg\" width=\"416\" height=\"234\" alt=\"216739-615891-615889_rc.jpg\">VW prüft, in China entwickelte Autos nach Europa zu holen. Damit könnten in Deutschland zwei technische VW-Welten nebeneinander stehen. (<a href=\"https://www.golem.de/specials/volkswagen/\">VW</a>, <a href=\"https://www.golem.de/specials/elektroauto/\">Elektroauto</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216739&amp;page=1&amp;ts=1798366562\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-27T10:21:49+00:00",
+   "authors": [
+    {
+     "name": "Andreas Donath"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b85b64aa",
+   "_first_seen": "2026-12-27T10:30:11+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b844e8c3": {
+   "title": "Tanium Converge 2026: Dem KI-Wildwuchs begegnen",
+   "url": "https://www.heise.de/hintergrund/Tanium-Converge-2026-Dem-KI-Wildwuchs-begegnen-11571853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Tanium-Converge-2026-Dem-KI-Wildwuchs-begegnen-11571853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/2/1/2/taniumpodc_overlay_analyse-93067434e4b0cb66.jpeg\" alt=\"Tanium-CTO Harman Kaur mit Podcaster Steven Bartlett auf der Tanium Converge 2026\"></a></p><p>Endpoint-Security-Spezialist Tanium nutzte seine Hauskonferenz, um Kurs in Richtung Agentic Defense zu setzen. Das hat auch mit den Usern zu tun. Ein Rückblick.</p>",
+   "date_published": "2026-12-27T10:01:56+00:00",
+   "authors": [
+    {
+     "name": "Ben Schwan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b844e8c3",
+   "_first_seen": "2026-12-27T10:30:11+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8464325": {
+   "title": "Universitäten: China setzt auf KI-Studiengänge statt auf Geisteswissenschaften",
+   "url": "https://www.golem.de/news/universitaeten-china-setzt-auf-ki-studiengaenge-statt-auf-geisteswissenschaften-2612-216741.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216741-615907-615905_rc.jpg\" width=\"416\" height=\"234\" alt=\"216741-615907-615905_rc.jpg\">Chinas Führung will bei Technik an den USA vorbeiziehen. Um das zu ermöglichen, sollen die Absolventenzahlen technischer Studiengänge steigen. (<a href=\"https://www.golem.de/specials/bildung/\">Bildung</a>, <a href=\"https://www.golem.de/specials/robots/\">Roboter</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216741&amp;page=1&amp;ts=1798364342\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-27T09:43:11+00:00",
+   "authors": [
+    {
+     "name": "Johannes Hiltscher"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8464325",
+   "_first_seen": "2026-12-27T10:30:11+00:00"
   }
  }
 }
