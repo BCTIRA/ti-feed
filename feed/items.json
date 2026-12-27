@@ -1,178 +1,12 @@
 {
- "updated": "2026-12-26T23:32:56+00:00",
+ "updated": "2026-12-27T06:47:27+00:00",
  "last_snapshot": {
   "item_count": 100,
   "oldest": "2026-12-24T15:51:45+00:00",
-  "newest": "2026-12-26T23:15:21+00:00",
+  "newest": "2026-12-27T06:36:36+00:00",
   "new_items": 1
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71bbab0e12": {
-   "title": "Two more alleged ShinyHunters named while accusations fly of murder-for-hire plot against ex-Google threat hunter",
-   "url": "https://www.theregister.com/security/2026/12/22/two-more-alleged-shinyhunters-named-while-accusations-fly-of-murder-for-hire-plot-against-ex-google-threat-hunter/5318089",
-   "content_html": "A US grand jury indictment unsealed on Monday names two alleged ShinyHunters members, 23-year-old Adel Zohair El Mainy and 27-year-old Rafael Lenoir. The two men, both French nationals, were arrested in France in 2025 and face prosecution. Also on Monday, another suspected ShinyHunter – one of the cybercrime gang’s alleged leaders, Pepijn van der Stap – appeared in a Dutch court where prosecutors reportedly named two intended victims of an alleged murder-for-hire plot that Van der Stap is accused of masterminding. Van der Stap allegedly hired a thug named “Alex” to kill Austin Larsen, a prominent security researcher who tracked ShinyHunters and associated threat group The Com for Google’s threat intelligence team. Wired first reported that Larsen was one of the two targeted individuals. The other alleged target was identified by Dutch news outlet RTL as “Adel E,” a French former member of ShinyHunters, who appears to be El Mainy. Larsen, who was first made aware of the murder plot against him in September, told The Register: “I am proud of my work tracking and disrupting cybercriminal groups and helping impacted organizations respond to their intrusions. Even after facing repeated threats and harassment from these groups over the years, the allegations in this case represent a serious escalation, and I am grateful to the FBI and Dutch authorities for their work.” Van der Stap, according to RTL, said the murder orders were “not meant to be taken seriously.” A ShinyHunters spokesperson previously told The Register, “we don't attack human beings.” According to the indictment, El Mainy and Lenoir were key members of ShinyHunters between 2020 and 2021, during which time they and other criminals victimized more than 60 companies in the US and abroad, stealing data and demanding ransom payments. In June 2023, the two men allegedly established BreachForums v2 as ShinyHunters’ primary data leak site and an online marketplace where other crooks could buy and sell stolen access credentials and hacking services. “El Mainy also profited by selling stolen data himself to forum members who reached out to him through the forum,” the court documents allege. “For example, in or about January 2024, El Mainy sold a database containing data that he had hacked from a telecommunications company that contained more than 70 million customer records, including the customers’ Social Security Numbers, dates of birth, and other PII to a member of BreachForums v2 for $10,000.” While the court documents don't name the victimized telecom firm, the date and 70 million customer record count match up with the massive AT&amp;T breach, which has been attributed to ShinyHunters. By 2023, El Mainy had allegedly begun using the name ShinyHunters for his own cybercrime activities and extorting victim companies by demanding ransom payments in exchange for promising to destroy stolen data. In some cases, those promises were false, according to the court documents. “Not only did El Mainy lie to companies to obtain ransom payments, he also stole from other hackers by lying about the amount of ransom payments and keeping more than his agreed-upon share,” Acting US Attorney Neil Floyd for the Western District of Washington said in a statement, echoing allegations in the indictment. In one case, the crook allegedly demanded $300,000 to delete a foreign restaurant chain’s data. The victim paid him about $200,000, the court documents claim, adding that El Mainy did not delete the files. El Mainy apparently told his co-conspirators that he only received about $100,000 from the victim. After promising the other crims he would pay them 65 percent of the extortion money, he allegedly kept $135,000 of the payment instead of $70,000. El Mainy has been in French custody since his arrest in June 2025. Lenoir has been in French custody since his arrest in September 2025. If convicted in the US, the two men face lengthy sentences. The conspiracy charges carry a maximum penalty of 10 years in prison, and the conspiracy to commit wire fraud charge carries a maximum penalty of 27 years. Aggravated identity theft carries a mandatory penalty of two years in prison to run consecutively to any other sentence imposed, and wire fraud carries a maximum penalty of 20 years. In addition to El Mainy and Lenoir, at least three other alleged ShinyHunters members, including Van der Stap, have been arrested, and the FBI previously said law enforcement has arrested “multiple” suspects following the high-profile FBI hack in September. ®",
-   "date_published": "2026-12-22T00:33:45+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=252487&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbab0e12",
-   "_first_seen": "2026-12-22T00:43:20+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bba64918": {
-   "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-   "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-   "content_html": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. \n \nThe vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database. \n \nThe iPhone maker said the issue was addressed by restricting",
-   "date_published": "2026-12-22T03:14:42+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivro-GN6bBa8IC_4mRriJpWJGjAzvD_H59VAju2-eOJtjpRiTU9OBS4EdhxbCr0ZFdG4Vp5HdqQDOC9mTZKtjQ45ZPb44E0sgGld-YHkK_xwgY-4OFa-j8E6XQeu5_LybAbNBbeZUOtoEmSO_PtTG35vtGThqpsxUJqakvdN9Ck5VC8UXukWO7f1sun2Oa/s1600/apple-iphone.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bba64918",
-   "_first_seen": "2026-12-22T03:39:27+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bba64914": {
-   "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-   "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-   "content_html": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. \n \nThe campaign is being tracked by the tech giant under the moniker Storm-3429. \n \n\"The activity involved unauthorized access and use of application credentials used to access",
-   "date_published": "2026-12-22T03:14:42+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0MEfBnWNIrrsV-37K-tak5zNSqgFcjuZDkrhgMDNXdJOuPWqxh3RlvP9KiJPPzam5OK-jobUdFuISO8OUhQfRqG1oZavkslNFBU34AZrAhOWb2_ooyhRmas9GXGUCqR-QHrESris9iFI7FPEDv3659mwgKtz9IuShC1eoldxh7vL32Yrgno4HUWm45Dgc/s1600/ivanti-hacks.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bba64914",
-   "_first_seen": "2026-12-22T03:39:27+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bba64901": {
-   "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
-   "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
-   "content_html": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \n \n\"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual activity,\" Click said in an alert. \n \n\"We are treating this matter as a high priority and are working",
-   "date_published": "2026-12-22T03:14:42+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVToHsiF5fqHzUwWqm9qkXI7-5BjpvM8g0Bk1DUHMULhE2s3aXz2ndr0aGc71BuJRKn1mgWqOyasT0le3wG47iOdgDwccCC9Iiq8KX6eklJIRr83IGY2Fe76Ms0d_Y8nTYnq5kOIZPvj5K0qdlzJW8iNKiD4Fzn6h8HeBHPYmaTo5UnuDwHsFhyphenhyphenr0dQD-I/s1600/click-down.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bba64901",
-   "_first_seen": "2026-12-22T03:39:27+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbb966d5": {
-   "title": "US-Parlament einstimmig: Exportverbot für KI-Chips wird verschärft",
-   "url": "https://www.heise.de/news/US-Parlament-einstimmig-Exportverbot-fuer-KI-Chips-wird-verschaerft-11568900.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/US-Parlament-einstimmig-Exportverbot-fuer-KI-Chips-wird-verschaerft-11568900.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/7/4/9/Capitol-Senate-f193e8a54c9ecb88.jpeg\" alt=\"US Capitol\"></a></p><p>In ungewöhnlicher Eile und Einigkeit verschärft das US-Parlament Exportverbote für KI-Chips. In beiden Kammern gab es nicht einmal eine Gegenstimme.</p>",
-   "date_published": "2026-12-22T04:18:24+00:00",
-   "authors": [
-    {
-     "name": "Daniel AJ Sokolov"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbb966d5",
-   "_first_seen": "2026-12-22T04:41:11+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbb33b88": {
-   "title": "Dienstag: OpenAI beschränkt Zugang zu Spitzen-KI, AT&T zahlt viele Millionen",
-   "url": "https://www.heise.de/news/Dienstag-OpenAI-beschraenkt-Zugang-zu-Spitzen-KI-AT-T-zahlt-viele-Millionen-11568874.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Dienstag-OpenAI-beschraenkt-Zugang-zu-Spitzen-KI-AT-T-zahlt-viele-Millionen-11568874.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/7/3/6/Wochentage-source-sans-b8e8b01d14402b2a.png\" alt=\"OpenAI-Logo an Glasfassade eines Bürogebäudes vor blauem Himmel mit Wolken., dazu Text: DIENSTAG OpenAI, AT&amp;T-Sicherheitspannen, Bargeldvorrat, Überwachung &amp; EUDI-Wallet d-you\"></a></p><p>Zugang zu KI-Modellen + Millionen für Sicherheit + Bargeldvorrat wegen Cyberattacken + Überwachungsklausel verlängert + Zweifel an kryptografischen Verfahren</p>",
-   "date_published": "2026-12-22T05:30:34+00:00",
-   "authors": [
-    {
-     "name": "Andreas Knobloch"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbb33b88",
-   "_first_seen": "2026-12-22T05:33:05+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbbd2978": {
-   "title": "Heimkino-Jahresrückblick: Unsere liebsten Filme 2026",
-   "url": "https://www.heise.de/meinung/Heimkino-Jahresrueckblick-Unsere-liebsten-Filme-2026-11567370.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/meinung/Heimkino-Jahresrueckblick-Unsere-liebsten-Filme-2026-11567370.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/9/6/9/Beste_Filme_2026-e4cd82feca34ac96.jpeg\" alt=\"Beste Heimkinofilme 2026\"></a></p><p>Wenn einzelne Blockbuster alle Aufmerksamkeit auf sich ziehen, gehen sehenswerte Filme unter. Unsere Favoriten zeigen, was 2026 abseits davon zu entdecken war.</p>",
-   "date_published": "2026-12-22T05:09:59+00:00",
-   "authors": [
-    {
-     "name": "Hartmut Gieselmann"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbbd2978",
-   "_first_seen": "2026-12-22T05:33:05+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbbe25d6": {
-   "title": "Shinyhunters soll Mord an Sicherheitsforscher beauftragt haben",
-   "url": "https://www.heise.de/news/Shinyhunters-soll-Mord-an-Sicherheitsforscher-beauftragt-haben-11568896.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Shinyhunters-soll-Mord-an-Sicherheitsforscher-beauftragt-haben-11568896.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/7/4/7/shutterstock_2000088929-813a98173774339e.jpeg\" alt=\"Zeichen auf Würfeln buchstabieren CYBER-CRIME. Ein Finger bewegt gerdae die letzten beiden Würfel, um den Text zu CYBER-SECURITY zu ändern.\"></a></p><p>Ein niederländischer IT-Verbrecher soll aus dem Gefängnis heraus zwei Morde in Auftrag gegeben haben. Ein Ziel war ein ehemaliger Googler.</p>",
-   "date_published": "2026-12-22T04:58:48+00:00",
-   "authors": [
-    {
-     "name": "Daniel AJ Sokolov"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbbe25d6",
-   "_first_seen": "2026-12-22T05:33:05+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbb63a2a": {
-   "title": "Anzeige: KI-Governance im Unternehmen aufbauen und Risiken bewerten",
-   "url": "https://www.golem.de/news/anzeige-ki-governance-im-unternehmen-aufbauen-und-risiken-bewerten-2612-216424.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216424-614261-614259_rc.jpg\" width=\"416\" height=\"234\" alt=\"216424-614261-614259_rc.jpg\">KI-Governance schafft klare Zuständigkeiten für den Einsatz künstlicher Intelligenz. Ein Workshop zeigt, wie Unternehmen Risiken bewerten und Freigabeprozesse gestalten. (<a href=\"https://www.golem.de/specials/golemakademie/\">Golem Karrierewelt</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216424&amp;page=1&amp;ts=1797920104\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-22T06:22:58+00:00",
-   "authors": [
-    {
-     "name": "Golem Karrierewelt"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbb63a2a",
-   "_first_seen": "2026-12-22T06:24:21+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbb63a27": {
-   "title": "GPT-Ada: OpenAI gibt Super-KI nur für Partner frei",
-   "url": "https://www.golem.de/news/gpt-ada-openai-gibt-super-ki-nur-fuer-partner-frei-2612-216628.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216628-615267-615265_rc.jpg\" width=\"416\" height=\"234\" alt=\"216628-615267-615265_rc.jpg\">OpenAI öffnet Voyager zunächst nur für Partner. GPT-Ada verspricht viel, doch unabhängige Belege für den Nutzen fehlen noch. (<a href=\"https://www.golem.de/specials/openai/\">OpenAI</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216628&amp;page=1&amp;ts=1797920101\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-22T06:22:58+00:00",
-   "authors": [
-    {
-     "name": "Andreas Donath"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbb63a27",
-   "_first_seen": "2026-12-22T06:24:21+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbb05c56": {
-   "title": "Starship: Fangversuch bei 16. Testflug gelungen",
-   "url": "https://www.heise.de/news/Starship-Fangversuch-bei-16-Testflug-gelungen-11568956.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Starship-Fangversuch-bei-16-Testflug-gelungen-11568956.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/7/7/7/Starship-6a8bb23ad8dc3788.jpeg\" alt=\"Starship kurz nach dem Start. Sicht von der Raketenspitze nach unten.\"></a></p><p>Elon Musk ist seinem Ziel, den Mars zu erschließen, näher gekommen. Der 16. Testflug begann mit einem Teilerfolg.</p>",
-   "date_published": "2026-12-22T06:00:40+00:00",
-   "authors": [
-    {
-     "name": "dpa"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbb05c56",
-   "_first_seen": "2026-12-22T06:24:21+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71bbcf9288": {
    "title": "Meta: KI-Agenten machen jetzt untereinander Termine aus",
    "url": "https://www.golem.de/news/meta-ki-agenten-machen-jetzt-untereinander-termine-aus-2612-216632.html",
@@ -236,58 +70,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bbca8d8a",
-   "_first_seen": "2026-12-22T07:39:56+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbb4576f": {
-   "title": "Mobilität: 255 Millionen Euro für 341 neue Hamburger Busse",
-   "url": "https://www.golem.de/news/mobilitaet-255-millionen-euro-fuer-341-neue-hamburger-busse-2612-216630.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216630-615283-615281_rc.jpg\" width=\"416\" height=\"234\" alt=\"216630-615283-615281_rc.jpg\">Hamburg plant 255 Millionen Euro für 341 neue Busse ein. Die Flotte soll elektrisch wachsen, mit Dieselbussen als Reserve. (<a href=\"https://www.golem.de/specials/elektrobus/\">Elektrobus</a>, <a href=\"https://www.golem.de/specials/elektromobilitaet/\">Elektromobilität</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216630&amp;page=1&amp;ts=1797921422\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-22T06:42:17+00:00",
-   "authors": [
-    {
-     "name": "Andreas Donath"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbb4576f",
-   "_first_seen": "2026-12-22T07:39:56+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbb472b6": {
-   "title": "heise+ | Angriffe durch KI-Agenten: Wie Sie sich schützen",
-   "url": "https://www.heise.de/ratgeber/Angriffe-durch-KI-Agenten-Wie-Sie-sich-schuetzen-11537962.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "content_html": "<p><a href=\"https://www.heise.de/ratgeber/Angriffe-durch-KI-Agenten-Wie-Sie-sich-schuetzen-11537962.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/8/0/9/7/jo.Agentensc-2039067549-mbr_ONLINE-ca690e91736cb8c9.jpeg\" alt=\"Roboterkoepfe brechen aus einem Rechenzentrum aus\"></a></p><p>Agentenschwärme hacken schneller und auf breiter Front, aber über altbekannte Wege. Wer die Grundlagen absichert, macht es auch KI-Agenten schwer.</p>",
-   "date_published": "2026-12-22T06:41:14+00:00",
-   "authors": [
-    {
-     "name": "Frank Ully"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbb472b6",
-   "_first_seen": "2026-12-22T07:39:56+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbb472b1": {
-   "title": "Schutz vor Cyberangriffen: Unnötige Systeme aus, Signal Iduna machts vor",
-   "url": "https://www.heise.de/news/Schutz-vor-Cyberangriffen-Unnoetige-Systeme-aus-Signal-Iduna-machts-vor-11568962.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Schutz-vor-Cyberangriffen-Unnoetige-Systeme-aus-Signal-Iduna-machts-vor-11568962.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/7/8/0/shutterstock_1017657610-d6b29ea9bb494593.jpeg\" alt=\"Blick in einen Serverraum mit Reihen von Serverracks und gekachelten Boden\"></a></p><p>Die Angriffsfläche zu reduzieren, ist eine empfohlene Schutzmaßnahme. Zwischen den Jahren Dienste ausschalten? Signal Iduna macht das.</p>",
-   "date_published": "2026-12-22T06:41:14+00:00",
-   "authors": [
-    {
-     "name": "Dirk Knop"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbb472b1",
-   "_first_seen": "2026-12-22T07:39:56+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bbb5541b": {
-   "title": "Anthropic: Claude Opus 5.6 und Sonnet 5.6 sollen besser programmieren",
-   "url": "https://www.golem.de/news/anthropic-claude-opus-5-6-und-sonnet-5-6-sollen-besser-programmieren-2612-216629.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216629-615275-615273_rc.jpg\" width=\"416\" height=\"234\" alt=\"216629-615275-615273_rc.jpg\">Anthropic hat zwei neue KI-Modelle vorgestellt. Opus 5.6 und Sonnet 5.6 sollen vor allem bei Code, Appdesign und 3D-Objekten punkten. (<a href=\"https://www.golem.de/specials/claude/\">Claude</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216629&amp;page=1&amp;ts=1797921001\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-22T06:32:02+00:00",
-   "authors": [
-    {
-     "name": "Andreas Donath"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bbb5541b",
    "_first_seen": "2026-12-22T07:39:56+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e71bbc0753a": {
@@ -6799,6 +6581,19 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b823e212",
    "_first_seen": "2026-12-26T23:32:56+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b84b649f": {
+   "title": "Widerstand in Wenzenbach: Wie sich ein Dorf gegen ein KI-Rechenzentrum wehrte",
+   "url": "https://www.golem.de/news/widerstand-in-wenzenbach-wie-sich-ein-dorf-gegen-ein-ki-rechenzentrum-wehrte-2612-216637.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216637-615320-615318_rc.jpg\" width=\"416\" height=\"234\" alt=\"216637-615320-615318_rc.jpg\">In Wenzenbach ist ein 300-Megawatt-Rechenzentrum vorerst gescheitert. Warum der Protest in Deutschland immer lauter wird und welche Rolle die Bürgerinitiative in Wenzenbach spielte. Ein Bericht von Markus Feilner (<a href=\"https://www.golem.de/specials/rechenzentrum/\">Rechenzentrum</a>, <a href=\"https://www.golem.de/specials/webservice/\">Web Service</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216637&amp;page=1&amp;ts=1798353002\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-27T06:36:36+00:00",
+   "authors": [
+    {
+     "name": "Markus Feilner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b84b649f",
+   "_first_seen": "2026-12-27T06:47:27+00:00"
   }
  }
 }
