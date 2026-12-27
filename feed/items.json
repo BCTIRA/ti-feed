@@ -1,92 +1,12 @@
 {
- "updated": "2026-12-27T17:04:23+00:00",
+ "updated": "2026-12-27T17:59:22+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-25T14:04:15+00:00",
-  "newest": "2026-12-27T17:01:14+00:00",
-  "new_items": 6
+  "oldest": "2026-12-25T15:04:13+00:00",
+  "newest": "2026-12-27T17:25:28+00:00",
+  "new_items": 3
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71ba1f18cd": {
-   "title": "BSI sieht Nachbesserungsbedarf bei »digitaler Brieftasche«",
-   "url": "https://www.spiegel.de/netzwelt/bsi-sieht-nachbesserungsbedarf-bei-digitaler-brieftasche-a-0cd6264c-9942-483e-9095-afde16781b29#ref=rss",
-   "content_html": "Ab dem 2. Januar soll man sich per App sicher online ausweisen können. Kurz vor dem Start attestiert das BSI dem Projekt Schwächen. Für die Beteiligten dürften die Feiertage anstrengend werden.",
-   "date_published": "2026-12-22T17:31:05+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://cdn.prod.www.spiegel.de/images/b95ecff1-49f4-41fc-97d7-73b7bf2ff04a_w520_r2.08_fpx53_fpy54.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba1f18cd",
-   "_first_seen": "2026-12-22T17:33:58+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba1831ea": {
-   "title": "Autonomes Fahren: Level-4-Fahren von Audi und Cariad soll getestet werden",
-   "url": "https://www.golem.de/news/autonomes-fahren-level-4-fahren-von-audi-und-cariad-soll-getestet-werden-2612-216675.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216675-615499-615497_rc.jpg\" width=\"416\" height=\"234\" alt=\"216675-615499-615497_rc.jpg\">Audi und Cariad wollen Level-4-Fahren auf Autobahnen testen. Damit müssten Autofahrer nicht mehr durchgehend aufpassen. (<a href=\"https://www.golem.de/specials/cariad/\">Cariad</a>, <a href=\"https://www.golem.de/specials/auto/\">Auto</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216675&amp;page=1&amp;ts=1797960002\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-22T17:22:49+00:00",
-   "authors": [
-    {
-     "name": "Tobias Költzsch"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba1831ea",
-   "_first_seen": "2026-12-22T17:33:58+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba193a04": {
-   "title": "Afterbuy nach Cyberangriff: Neustart im Weihnachtsgeschäft",
-   "url": "https://www.heise.de/news/Afterbuy-nach-Cyberangriff-Neustart-im-Weihnachtsgeschaeft-11569823.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Afterbuy-nach-Cyberangriff-Neustart-im-Weihnachtsgeschaeft-11569823.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/2/1/8/Bildschirmfoto_2026-12-22_um_17.40.21_ausschnitt-43c73605bd487113.png\" alt=\"Statusseite von Afterbuy\"></a></p><p>Ein Cyberangriff legte die E-Commerce-Plattform Afterbuy lahm. Zudem kam es zum Datenabfluss bei zahlreichen Kunden.</p>",
-   "date_published": "2026-12-22T17:14:58+00:00",
-   "authors": [
-    {
-     "name": "Marie-Claire Koch"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba193a04",
-   "_first_seen": "2026-12-22T17:33:58+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba1939ff": {
-   "title": "SK Hynix demonstriert ferroelektrischen NAND-Speicherchip mit 176 Lagen",
-   "url": "https://www.heise.de/news/SK-Hynix-demonstriert-ferroelektrischen-NAND-Speicherchip-mit-176-Lagen-11569921.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/SK-Hynix-demonstriert-ferroelektrischen-NAND-Speicherchip-mit-176-Lagen-11569921.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/2/6/7/SK-Hynix-FeNAND-16-9-3b44f9423d84628c.jpeg\" alt=\"Mehrere Abbildungen aus einem IEDM-Paper von SK Hynix zu FeNAND-Speicher.\"></a></p><p>4D FeNAND soll schneller und sparsamer arbeiten als konventioneller NAND-Flash-Speicher mit Ladungsfallen und soll sich besser für Compute-in-Memory eignen.</p>",
-   "date_published": "2026-12-22T17:14:58+00:00",
-   "authors": [
-    {
-     "name": "Christof Windeck"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba1939ff",
-   "_first_seen": "2026-12-22T17:33:58+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba1939fd": {
-   "title": "Betatest: WhatsApp will Nutzer per E-Mail zurücklocken",
-   "url": "https://www.heise.de/news/WhatsApp-testet-E-Mail-Benachrichtigungen-fuer-verpasste-Nachrichten-11569827.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/WhatsApp-testet-E-Mail-Benachrichtigungen-fuer-verpasste-Nachrichten-11569827.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/2/2/0/whatsapp-app-icon-shutterstock-b69010bbc7f6641a.jpeg\" alt=\"Finger zeigt auf Whatsapp-App auf dem Smartphone-Bildschirm\"></a></p><p>WhatsApp testet eine Funktion, die Nutzer per E-Mail informiert, wenn sie Nachrichten, Anrufe oder Gruppenaktivitäten verpasst haben.</p>",
-   "date_published": "2026-12-22T17:14:58+00:00",
-   "authors": [
-    {
-     "name": "Malte Kirchner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba1939fd",
-   "_first_seen": "2026-12-22T17:33:58+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba19770c": {
-   "title": "Apple patches iPhone flaws, including one suspected in targeted attacks",
-   "url": "https://cyberscoop.com/apple-patches-ios-27-3-1-zero-day-cve-2026-145459-mobilebackup/",
-   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2305304745.jpg\" alt=\"GettyImages-2305304745.jpg\"></p><p>Apple’s <a href=\"https://support.apple.com/en-us/150281#:~:text=MobileBackup\">latest iOS software update</a> addressed three security vulnerabilities, including a zero-day the company said may have been exploited in an extremely sophisticated attack against specific targeted individuals on earlier versions of iOS.</p> \n \n \n \n<p>The exploited flaw, tracked as CVE-2026-145459, resides in MobileBackup, which handles device backups. Apple said a maliciously crafted SQLite database processed during a backup could run arbitrary code, and that it closed the gap by restricting the folders where such databases are handled.</p> \n \n \n \n<p>Maddie Stone of OpenAI and Bill Marczak of The Citizen Lab <a href=\"https://x.com/maddiestone/status/2135098405185900775\">reported the flaw</a>. Given that the lab studies mercenary spyware attacks, its involvement has been read by security researchers as a sign the exploit is tied to such an attack. Apple did not release information on possible attacks or targets.</p> \n \n \n \n<p>A second fix closes CVE-2026-145443 in WebKit, the Safari browser engine, which allowed a website to determine a user’s IP address even with Private Relay turned on. The bug was first patched in August <a href=\"https://appleinsider.com/articles/26/12/15/icloud-private-relay-is-leaky-again-in-ios-273\">then resurfaced</a> in iOS 27.3 last week.</p> \n \n \n \n<p>The third vulnerability, CVE-2026-114015 in the BoringSSL cryptography library, carried the highest severity score of the three, 8.1 out of 10 on the CVSS scoring scale. A certificate validation error left an attacker in a privileged network position able to intercept network traffic.</p> \n \n \n \n<p>Apple closed a similar zero-day earlier this year, reporting and fixing a <a href=\"https://cyberscoop.com/apple-zero-day-vulnerability-cve-2026-20700/\">memory corruption bug in February</a> that also looked to be used by spyware developers.</p> \n \n \n \n<p>In September, <a href=\"https://www.avertium.com/flash-notices/apple-coregraphics-zero-day-remote-code-execution-active-exploitation\">Apple patched a CoreGraphics flaw</a> that enabled arbitrary code execution through maliciously crafted files.</p> \n<p>The post <a href=\"https://cyberscoop.com/apple-patches-ios-27-3-1-zero-day-cve-2026-145459-mobilebackup/\">Apple patches iPhone flaws, including one suspected in targeted attacks</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
-   "date_published": "2026-12-22T17:13:20+00:00",
-   "authors": [
-    {
-     "name": "Greg Otto"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba19770c",
-   "_first_seen": "2026-12-22T17:33:58+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71ba11aaa5": {
    "title": "Fruchtfliegen: 30 Aminosäuren lenken Enzymkomplex zu Entwicklungsgenen",
    "url": "https://www.heise.de/news/Fruchtfliegen-30-Aminosaeuren-lenken-Enzymkomplex-zu-Entwicklungsgenen-11567396.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -150,99 +70,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71ba12d619",
-   "_first_seen": "2026-12-22T18:17:41+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba1c08e5": {
-   "title": "Linux auf Apple Silicon: Aurora-Beta für Macs mit M1 bis M6 und A18 Pro",
-   "url": "https://www.heise.de/news/Linux-auf-Apple-Silicon-Aurora-Beta-fuer-Macs-mit-M1-bis-M6-und-A18-Pro-11569909.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Linux-auf-Apple-Silicon-Aurora-Beta-fuer-Macs-mit-M1-bis-M6-und-A18-Pro-11569909.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/2/6/1/CleanShot_2026-12-22_at_17.55.42-1b563440096d8070.jpeg\" alt=\"Ein Laptop zeigt eine Webseite mit dem Text Linux und Windows on Apple Silicon.\"></a></p><p>Das auf Asahi aufbauende Projekt Aurora installiert Linux neben macOS auf Apple-Silicon-Macs. Vieles ist aber noch ungetestet.</p>",
-   "date_published": "2026-12-22T17:54:27+00:00",
-   "authors": [
-    {
-     "name": "Malte Kirchner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba1c08e5",
-   "_first_seen": "2026-12-22T18:17:41+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba1c2843": {
-   "title": "USPS confirms cyberattack after extortion group claims theft of customer, employee data",
-   "url": "https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/",
-   "content_html": "<p>The U.S. Postal Service said it investigated and contained a cyberattack after a data theft extortion group calling itself “The Cabal” claimed to have stolen customer, employee and financial data from the agency.</p> \n \n \n \n<p>In a statement to CyberScoop, the Postal Service said it initiated its “established cybersecurity incident response procedures” upon identifying suspicious activity and “took appropriate steps to investigate, contain, and remediate the activity.”</p> \n \n \n \n<p>“The incident has been contained, and remediation measures have been implemented,” the agency told CyberScoop, adding that investigators have found “no indication of a widespread attack against the Postal Service enterprise” and that systems “remain available and operational” through the holiday season.</p> \n \n \n \n<p>The agency did not respond to CyberScoop’s questions about when the intrusion occurred, or whether the group’s claims were accurate. The Cabal listed USPS on its extortion site earlier this week, offering an archive of commercial mailer records, verified addresses, USPS staff directories and postage payments, in standard spreadsheet-style formats.</p> \n \n \n \n<p>The group says it holds the full databases and is demanding payment to release the sample. </p> \n \n \n \n<figure><img height=\"771\" width=\"1352\" alt=\"A screenshot of The Cabal's dark web blog, listing a tranche of data from the U.S. Postal Service.\" src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/Screenshot-2026-12-22-at-11.35.22-AM.png\"></figure> \n \n \n \n<p>The Cabal is a relatively new data extortion new group that has claimed responsibility for recent breaches at <a href=\"https://help.doordash.com/en-us/consumers/article/november-2026-security-incident\">DoorDash</a> and <a href=\"https://www.nestle.com/ask-nestle/our-company/answers/cyber-security-incident\">Nestlé</a>. According to the breach notification service Have I Been Pwned, the data allegedly stolen in those incidents included about <a href=\"https://haveibeenpwned.com/Breach/DoorDash2026\">274 million</a> and <a href=\"https://haveibeenpwned.com/Breach/Nestle\">1 million</a> unique email addresses, respectively.</p> \n \n \n \n<p>The disclosure makes the Postal Service the latest federal agency to report a breach, following the departments of <a href=\"https://www.nbcnews.com/politics/national-security/state-department-payment-tool-shuts-hack-sources-say-rcna613305\">State</a>, <a href=\"https://cyberscoop.com/fincen-investigates-cybersecurity-incident-systems-offline/\">Treasury</a>, <a href=\"https://defensescoop.com/2026/12/04/cyber-experts-call-for-accountability-following-cloud-one-breach/\">Defense</a>, and <a href=\"https://www.nbcnews.com/politics/national-security/agriculture-department-breached-hackers-sources-say-rcna610497\">Agriculture</a>, along with <a href=\"https://cyberscoop.com/kash-patel-fbi-ncic-database-hack/\">the FBI</a>, <a href=\"https://cyberscoop.com/cia-odni-osint-data-breach/\">the CIA</a> and the <a href=\"https://cyberscoop.com/bae-systems-cybersecurity-incident-us-bankruptcy-courts/\">U.S. Courts’ bankruptcy systems</a>.</p> \n \n \n \n<p>The broader wave has been linked to widely exploited vulnerabilities and <a href=\"https://cyberscoop.com/ai-powered-cyberattacks-artex-cyberstrike-ai-xalgorix-security-hygiene/\">agentic offensive frameworks</a> that give attackers highly automated tools to leverage those vulnerabilities.</p> \n<p>The post <a href=\"https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/\">USPS confirms cyberattack after extortion group claims theft of customer, employee data</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
-   "date_published": "2026-12-22T17:53:23+00:00",
-   "authors": [
-    {
-     "name": "Greg Otto"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba1c2843",
-   "_first_seen": "2026-12-22T18:17:41+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba1c4798": {
-   "title": "UK Labour Party confirms member data ‘accessed’ in cyber incident",
-   "url": "https://therecord.media/uk-labor-party-data-breach",
-   "content_html": "In an email to members seen by Recorded Future News, the party said some personal data belonging to Labour Party members and to supporters was compromised.",
-   "date_published": "2026-12-22T17:52:26+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/uk_labour_party_logo_98e248cfa5.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba1c4798",
-   "_first_seen": "2026-12-22T18:17:41+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba1c5e94": {
-   "title": "Anzeige: NIS 2 in bestehende Sicherheitskonzepte integrieren",
-   "url": "https://www.golem.de/news/anzeige-nis-2-in-bestehende-sicherheitskonzepte-integrieren-2612-216425.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216425-614265-614263_rc.jpg\" width=\"416\" height=\"234\" alt=\"216425-614265-614263_rc.jpg\">Die Umsetzung von NIS 2 erfordert einen Abgleich mit bestehenden Sicherheitskonzepten. Ein Workshop zeigt, wie Unternehmen ihr Risikomanagement entsprechend anpassen. (<a href=\"https://www.golem.de/specials/golemakademie/\">Golem Karrierewelt</a>, <a href=\"https://www.golem.de/specials/unternehmenssoftware/\">Unternehmenssoftware</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216425&amp;page=1&amp;ts=1797961502\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-22T17:51:42+00:00",
-   "authors": [
-    {
-     "name": "Golem Karrierewelt"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba1c5e94",
-   "_first_seen": "2026-12-22T18:17:41+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba1c5e92": {
-   "title": "5G-Ausbau: Telekom modernisiert in 2027 offenbar Tausende Standorte mit Huawei",
-   "url": "https://www.golem.de/news/5g-ausbau-telekom-modernisiert-in-2027-offenbar-tausende-standorte-mit-huawei-2612-216678.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216678-615515-615513_rc.jpg\" width=\"416\" height=\"234\" alt=\"216678-615515-615513_rc.jpg\">Milliardeninvestition trotz drohendem Bann: Im Großprojekt Nemo rüstet die Telekom 2027 Tausende Mobilfunkstandorte auf, überwiegend mit Technik von Huawei. (<a href=\"https://www.golem.de/specials/telekom/\">Telekom</a>, <a href=\"https://www.golem.de/specials/huawei/\">Huawei</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216678&amp;page=1&amp;ts=1797961262\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-22T17:51:42+00:00",
-   "authors": [
-    {
-     "name": "Achim Sawall"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba1c5e92",
-   "_first_seen": "2026-12-22T18:17:41+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba1ea1c5": {
-   "title": "Facebook-Fanpage: Vergleich statt Rechtsklarheit",
-   "url": "https://www.heise.de/news/Facebook-Fanpage-Vergleich-statt-Rechtsklarheit-11569969.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Facebook-Fanpage-Vergleich-statt-Rechtsklarheit-11569969.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/2/9/1/shutterstock_558937273-ca92dd98a886f9bf.jpeg\" alt=\"Eine Lupe vergrößert den Schriftzug Facebook auf einem Bildschirm.\"></a></p><p>Der jahrelange Streit zwischen Bundesdatenschutzbeauftragtem und Bundesregierung um eine Facebook-Fanpage endet mit einem Vergleich.</p>",
-   "date_published": "2026-12-22T17:34:36+00:00",
-   "authors": [
-    {
-     "name": "Falk Steiner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba1ea1c5",
-   "_first_seen": "2026-12-22T18:17:41+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba1ea1c3": {
-   "title": "Megakamera des ELT empfängt erstes Licht",
-   "url": "https://www.heise.de/news/Max-Planck-Institut-testet-Kamera-fuer-Riesenteleskop-11569883.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Max-Planck-Institut-testet-Kamera-fuer-Riesenteleskop-11569883.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/2/4/8/000_ausschnitt-583742e587393aab.jpeg\" alt=\"Das Instrument Micado im MPE in Garching\"></a></p><p>Die 20-Tonnen-Kamera des Extremely Large Telescope hat ihre erste Aufnahme geliefert. Das Bild zeigt allerdings keine Sterne. \n</p>",
-   "date_published": "2026-12-22T17:34:36+00:00",
-   "authors": [
-    {
-     "name": "Werner Pluta"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba1ea1c3",
    "_first_seen": "2026-12-22T18:17:41+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e71ba2ad684": {
@@ -5387,6 +5214,45 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b8675be1",
    "_first_seen": "2026-12-27T17:04:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b87f8c13": {
+   "title": "Nature.com seit Heiligabend offline: Verlag spricht von Sicherheitsvorfall",
+   "url": "https://www.heise.de/news/Nature-com-seit-Heiligabend-offline-Verlag-spricht-von-Sicherheitsvorfall-11572219.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Nature-com-seit-Heiligabend-offline-Verlag-spricht-von-Sicherheitsvorfall-11572219.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/3/9/6/Screenshot_2026-12-27_172500-6bf5fb3cc89e250f.png\" alt=\"Fehlermeldung 503 Service Unavailable von Springer Nature.\"></a></p><p>Seit Heiligabend sind Nature.com, Springer Nature Link und das Einreichungssystem Snapp nicht erreichbar. Der Verlag meldet einen Sicherheitsvorfall.</p>",
+   "date_published": "2026-12-27T17:25:28+00:00",
+   "authors": [
+    {
+     "name": "Kristina Beer"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b87f8c13",
+   "_first_seen": "2026-12-27T17:59:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b87f8c0f": {
+   "title": "Cyberangriff auf Adesso: Kundendaten betroffen",
+   "url": "https://www.heise.de/news/IT-Sicherheitsvorfall-bei-Adesso-Auch-Kunden-werden-informiert-11572213.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/IT-Sicherheitsvorfall-bei-Adesso-Auch-Kunden-werden-informiert-11572213.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/3/9/3/JL14097-0635-1e707596d63581e8.jpeg\" alt=\"Blick auf den Hauptsitz von Adesso in Dortmund\"></a></p><p>Die IT-Beratung Adesso meldet einen Cyberangriff auf Projektmanagement-Tools. Auch Kunden und Behörden wurden informiert.</p>",
+   "date_published": "2026-12-27T17:25:28+00:00",
+   "authors": [
+    {
+     "name": "Niklas Engelking"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b87f8c0f",
+   "_first_seen": "2026-12-27T17:59:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b879501a": {
+   "title": "FreakHosting LTD security breach: entire customer database copied",
+   "url": "https://databreaches.net/2026/12/27/freakhosting-ltd-security-breach-entire-customer-database-copied/",
+   "content_html": "A reader alerted us to this breach notification on FreakHosting’s Discord server: ||@everyone||: **Security breach at FREAKHOSTING: please change your passwords** On Saturday 26 December 2026, someone broke into our systems and copied our customer database. If you have or had an account with us, your details were in it. I’m sorry. **What was copied**...",
+   "date_published": "2026-12-27T17:05:40+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b879501a",
+   "_first_seen": "2026-12-27T17:59:22+00:00"
   }
  }
 }
