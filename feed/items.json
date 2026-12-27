@@ -1,174 +1,12 @@
 {
- "updated": "2026-12-27T16:01:42+00:00",
+ "updated": "2026-12-27T17:04:23+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-25T12:30:15+00:00",
-  "newest": "2026-12-27T15:42:24+00:00",
-  "new_items": 2
+  "oldest": "2026-12-25T14:04:15+00:00",
+  "newest": "2026-12-27T17:01:14+00:00",
+  "new_items": 6
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71ba03429c": {
-   "title": "USPS confirms cyberattack after ‘The Cabal’ claims data theft",
-   "url": "https://databreaches.net/2026/12/22/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-   "content_html": "Lawrence Abrams reports: The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. In a statement to BleepingComputer, USPS said the incident had been contained, and its systems remain operational during the...",
-   "date_published": "2026-12-22T16:02:35+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba03429c",
-   "_first_seen": "2026-12-22T16:03:47+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba0356a6": {
-   "title": "Memory-centric design helps AI data centers work smarter, not harder",
-   "url": "https://www.theregister.com/storage/2026/12/22/partner-content-memory-centric-design-helps-ai-data-centers-work-smarter-not-harder/5317244",
-   "content_html": "For more than a decade, AI infrastructure design has walked a familiar path: start with the GPU. That mindset made sense when model training was the dominant workload and computing bandwidth was the primary constraint. The highly competitive AI arms race favored companies with the fastest processors and largest GPU clusters for optimizing progressively sophisticated models. That center of gravity is shifting. AI model training may have laid the foundation for the underlying intelligence that now drives inference across generative, agentic and multimodal workloads. But along the way, the data center industry has begun awakening to the fact that compute is no longer the principal bottleneck. In a growing number of cases, GPUs are spending valuable clock cycles waiting for data. As this new reality dawns, AI infrastructure designers are coming to the understanding that the choice of memory and storage architecture is as important as processor selection in determining AI outcomes. That’s because system performance depends not only on which GPU is installed, but on how effectively data can be delivered to it. In an environment where inference now consumes substantially more compute resources than training, memory is taking its place alongside the processor as a co-equal AI enabler. Expanding the GPU-first tent Historically, compute has been the long pole of AI infrastructure design planning. Data center architects first selected GPUs, then surrounded them with networking, storage and power systems. That sensibility appointed compute as the primary driver of performance. However, as AI models grow larger and inference workloads become more complex, the amount of data that must be stored, retrieved and reused expands significantly. In this scenario, even the most powerful GPU engines sputter when starved of data. The industry refers to this chokepoint as the \"memory wall.\" GPUs may process information at extraordinary speeds, but their productivity depends on a steady stream of data arriving exactly when needed. When that pipeline slows, throughput declines. Compute resources fall idle. Data centers consume power without generating proportional business value. In an inference-intensive application, simply adding GPUs addresses the wrong problem. More compute can even compromise data center efficiency by increasing power consumption and cooling requirements while leaving underlying data bottlenecks unresolved. Data center designers take note: GPU-first thinking is no longer the prime mover for the next generation of AI infrastructure. Start with the workload A more effective design philosophy begins with a different question. Instead of asking, \"Which GPU should we buy?\" architects should first ask, \"What behavior will this workload exhibit?\" Modern AI systems rely heavily on data retrieval and real-time context generation. A single user prompt often triggers scores of underlying operations. Agentic AI systems may execute multiple queries, consult dozens of knowledge sources and chain together numerous reasoning steps – all before generating a single response. The challenge becomes even more pronounced as multimodal AI enters production. Images, video, audio and physical sensor data increase the volume of information that must be stored and accessed. Inference engines that used to process language tokens are now managing ever-larger data sets while also maintaining real-time responsiveness. These workloads reveal an important truth in that AI performance depends as much on data movement as it does on raw computation. Viewed through that lens, storage and memory are no longer supporting infrastructure. They are architectural building blocks that directly influence productivity across an entire AI system. The benefits of a memory-centric AI architecture The importance of memory reflects a broader shift underway across hyperscale infrastructure. For years, AI investments were dominated by model training. Today, inference workloads are enabling AI agents, copilots, recommendation engines and autonomous systems that require constant access to data. This shift changes the economics of AI infrastructure design. Training environments reward peak compute performance. Inference environments demand efficient access to information. Data must remain available, persistent and accessible at all times. As a result, memory and storage play a larger role in determining overall system effectiveness. The AI ecosystem is responding with new ways to extend memory capacity. Here again, conventional wisdom is adapting to the new realities imposed by AI inference. This includes DRAM, which has been the bedrock of mainstream computing for a half-century. And it extends to DRAM’s finely tuned variant – high-bandwidth memory (HBM) – which plays a similar role within AI systems. Despite its widespread use, HBM is struggling to overcome a series of well-documented capacity, power, scalability and cost constraints. These physical – and fiscal – limitations are undermining the ability of HBM to keep up with the accelerating data demands that AI inference imposes on next-generation data centers. The popular remedy – adding more GPU-attached memory – is losing its efficacy. The industry is now exploring new ways to supplement HBM, for example, by incorporating high-performance, low-latency NAND flash memory closer to the compute layer. This multi-tiered, task-oriented approach to memory allocation supports a viewpoint shared by Sandisk and others across the industry that AI infrastructure development is moving from a compute-centric architecture toward a memory-centric model. The evolution is not about devaluing GPUs. It’s about recognizing that memory now plays an elevated role in determining system performance. Storage determines system efficiency Processor optimization depends on timely access to models, datasets, key-value caches and intermediate results. At a time when idle GPU cycles represent wasted power and squandered capital, a more efficient approach to data management opens a new path. By moving the right data, at the right time, into the appropriate memory and storage tiers, operators can help reduce bottlenecks and improve throughput. High-performance flash augments HBM as an extension of the memory hierarchy, allowing frequently accessed data to remain close to compute resources without consuming expensive HBM capacity. The result is a data center that works smarter not harder. This has profound economic implications for helping to reduce energy use and cooling requirements and to increase work-per-watt performance. Designing for a memory-centric future The next phase of AI design requires a broader perspective where data center infrastructure is aligned with workload behavior and storage is a first-order architectural decision. It also incentivizes operators to optimize for data temperature. The distinction between hot, warm and cold data is becoming increasingly important. Understanding which data requires immediate access and which can reside in lower-cost tiers creates opportunities for both performance and efficiency gains. As inference, agentic AI and multimodal workloads continue to expand, the challenge is delivering contextually relevant data exactly when and where the processor demands it. Those that recognize this shift will build AI infrastructure that optimizes performance, productivity and economic returns. In the age of inference, memory doesn’t just support data center architecture – it shapes it. Supplied by Sandisk",
-   "date_published": "2026-12-22T16:02:02+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5317248&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba0356a6",
-   "_first_seen": "2026-12-22T16:03:47+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba0537a8": {
-   "title": "Digitale Brieftasche: BSI gibt grünes Licht für d-you – allerdings mit Auflagen",
-   "url": "https://www.heise.de/news/Digitale-Brieftasche-BSI-gibt-gruenes-Licht-fuer-d-you-allerdings-mit-Auflagen-11569793.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Digitale-Brieftasche-BSI-gibt-gruenes-Licht-fuer-d-you-allerdings-mit-Auflagen-11569793.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/2/0/3/260907-d-you-logo-Ministerpraesentation_16_zu_9-fd5d4b9fceabb0e6.jpeg\" alt=\"\"></a></p><p>Deutschlands IT-Sicherheitsbehörde hat keine Einwände gegen den Start von d-you am 2. Januar. Das gilt aber unter Bedingungen und nicht für alle Szenarien.</p>",
-   "date_published": "2026-12-22T16:45:55+00:00",
-   "authors": [
-    {
-     "name": "Christian Wölbert"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba0537a8",
-   "_first_seen": "2026-12-22T16:53:02+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba058608": {
-   "title": "Vorhersageplattformen: USA beschließt Gesetz gegen Wetten auf Kriege und Todesfälle",
-   "url": "https://www.golem.de/news/vorhersageplattformen-usa-beschliesst-gesetz-gegen-wetten-auf-kriege-und-todesfaelle-2612-216672.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216672-615487-615485_rc.jpg\" width=\"416\" height=\"234\" alt=\"216672-615487-615485_rc.jpg\">Die internationale Plattform von Polymarket ist nicht in den USA registriert und deshalb nicht von dem Gesetz betroffen. (<a href=\"https://www.golem.de/specials/onlinehandel/\">Onlinehandel</a>, <a href=\"https://www.golem.de/specials/politik-recht/\">Politik</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216672&amp;page=1&amp;ts=1797957422\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-22T16:43:55+00:00",
-   "authors": [
-    {
-     "name": "Mike Faust"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba058608",
-   "_first_seen": "2026-12-22T16:53:02+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba0596d3": {
-   "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
-   "url": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
-   "content_html": "<p>Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information.</p> \n<p>The post <a href=\"https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/\">Hackers Accessed Data of 26.5 Million Yazio Users</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-22T16:43:28+00:00",
-   "authors": [
-    {
-     "name": "Ionut Arghire"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba0596d3",
-   "_first_seen": "2026-12-22T16:53:02+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba0675da": {
-   "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-   "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/22/crates.jpg\" alt=\"crates.jpg\"></p>Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
-   "date_published": "2026-12-22T16:37:05+00:00",
-   "authors": [
-    {
-     "name": "Bill Toulas"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba0675da",
-   "_first_seen": "2026-12-22T16:53:02+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba06a6f8": {
-   "title": "heise+ | Lean: Wie der Beweisassistent KI-Mathematik verifiziert",
-   "url": "https://www.heise.de/hintergrund/Lean-Wie-der-Beweisassistent-KI-Mathematik-verifiziert-11502089.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Lean-Wie-der-Beweisassistent-KI-Mathematik-verifiziert-11502089.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/1/8/9/9/1/6/wid.Mathemati-2037880695-jnac_ONLINE_1_-1b91db2d4228c6cb.jpeg\" alt=\"\"></a></p><p>KI-Unternehmen formalisieren ihre Mathebeweise meist mit Lean. Um zu sehen, wie es funktioniert, haben wir ein paar einfache Beweise durchgekaut.</p>",
-   "date_published": "2026-12-22T16:35:42+00:00",
-   "authors": [
-    {
-     "name": "Wilhelm Drehling"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba06a6f8",
-   "_first_seen": "2026-12-22T16:53:02+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba071925": {
-   "title": "UK PM tells ministers to move faster on cyber defense as AI risk accelerates",
-   "url": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
-   "content_html": "Prime Minister Andy Burnham told the new Cabinet Committee on Artificial Intelligence that the government must work faster to respond to developments in cyberthreats from AI.",
-   "date_published": "2026-12-22T16:32:39+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/burnham_20261216_flickr_0e234332b0.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba071925",
-   "_first_seen": "2026-12-22T16:53:02+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba00386c": {
-   "title": "FSD Supervised: Tesla führt Assisted Driving in Deutschland ein",
-   "url": "https://www.golem.de/news/fsd-supervised-tesla-fuehrt-assisted-driving-in-deutschland-ein-2612-216673.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216673-615491-615489_rc.jpg\" width=\"416\" height=\"234\" alt=\"216673-615491-615489_rc.jpg\">Das jüngst umbenannte FSD Supervised kommt nach Deutschland: Tesla Assisted Driving ist die Zulassung erteilt worden. (<a href=\"https://www.golem.de/specials/tesla/\">Tesla</a>, <a href=\"https://www.golem.de/specials/elektroauto/\">Elektroauto</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216673&amp;page=1&amp;ts=1797956102\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-22T16:24:25+00:00",
-   "authors": [
-    {
-     "name": "Tobias Költzsch"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba00386c",
-   "_first_seen": "2026-12-22T16:53:02+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba015301": {
-   "title": "Vorratsdatenspeicherung: Datenschützer kritisieren Bundestagsbeschluss scharf",
-   "url": "https://www.heise.de/news/Vorratsdatenspeicherung-Datenschuetzer-kritisieren-Bundestagsbeschluss-scharf-11569667.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Vorratsdatenspeicherung-Datenschuetzer-kritisieren-Bundestagsbeschluss-scharf-11569667.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/1/3/9/shutterstock_1444553939-48c4773511aec7be.jpeg\" alt=\"Blau beleuchtete Serverracks in einem Rechenzentrum aus der Froschperspektive, davor schweben schemenhaft weiße Ziffern als Symbol für Datenströme.\"></a></p><p>Die Datenschutzkonferenz kritisiert den Bundestagsbeschluss zur Vorratsdatenspeicherung von IP-Adressen als unverhältnismäßig und unzureichend begründet.</p>",
-   "date_published": "2026-12-22T16:16:10+00:00",
-   "authors": [
-    {
-     "name": "Marie-Claire Koch"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba015301",
-   "_first_seen": "2026-12-22T16:53:02+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba019d92": {
-   "title": "Nurflügler im Selbstbau: 290 Gramm leichter Langstreckenflieger fliegt 20 km weit",
-   "url": "https://www.golem.de/news/nurfluegler-im-selbstbau-290-gramm-leichter-langstreckenflieger-fliegt-20-km-weit-2612-216671.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216671-615483-615481_rc.jpg\" width=\"416\" height=\"234\" alt=\"216671-615483-615481_rc.jpg\">Mit Schaumstoff und leichter Elektronik hat ein Youtuber einen sehr leichten Nurflügler gebaut - der autonom ziemlich weit kommt. (<a href=\"https://www.golem.de/specials/diy-do-it-yourself/\">DIY - Do it yourself</a>, <a href=\"https://www.golem.de/specials/drohne/\">Drohne</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216671&amp;page=1&amp;ts=1797955562\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-22T16:14:04+00:00",
-   "authors": [
-    {
-     "name": "Tobias Költzsch"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba019d92",
-   "_first_seen": "2026-12-22T16:53:02+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba01c937": {
-   "title": "Microsoft summons the ghost of Windows XP to close out 2026",
-   "url": "https://www.theregister.com/os-platforms/2026/12/22/microsoft-summons-the-ghost-of-windows-xp-to-close-out-2026/5318157",
-   "content_html": "Microsoft closed out 2026 with a year-end message to Windows Insiders that paired a nostalgic Windows XP wallpaper with a reference to Microsoft's \"commitment to Windows quality\" that might get critics going, especially in light of the OS's ongoing update bugs. The throwback free wallpaper pack comes in the form of what the company calls \"Windows Insider Horizon Theme,\" but it bears a distinct resemblance to the \"Bliss\" desktop background, which became the default for Windows XP. Charles \"Chuck\" O'Rear, who passed away earlier this month at the age of 84, took the image. It showed a saturated blue sky with white clouds over rolling green hills near California's Napa Valley in 1996. Thirty years after the original photo, a Windows 11-ized version is available, with the green hills replaced by a green-hued bloom on a blue sky background. It's nice enough, and Windows boss Pavan Davuluri offered it as a thank you to Windows Insiders for their efforts over the past year. Davuluri wrote in March about a \"commitment to Windows quality,\" and Windows customers would be forgiven for hoping for something a bit more than a big bitmap from the company to make up for the succession of emergency out-of-band updates the tech giant issued in 2026. Then again, a Windows XP throwback is a good deal cheaper than rehiring a team dedicated to testing the tech giant's output. Microsoft has not had the best of years as far as its \"commitment to Windows quality\" is concerned. Davuluri pointed to a moveable taskbar (a feature in earlier versions of Windows but removed in Windows 11 because Microsoft Knew Better), improved performance, and reliability. A cynic might point Davuluri to the company's own Release Health Dashboard and issues serious enough to require an emergency out-of-band update. Problems have ranged from the venerable Windows Task Manager reporting the wrong CPU speed to mandatory updates failing to install. In what might strike fear into the hearts of users impacted by Microsoft's approach to coding and validation these days, Davuluri wrote: \"In 2027, we'll continue to stay focused on quality and fundamentals, on making Windows the most secure platform, and on building a well-crafted experience that's great for everyone.\" These are sentiments we applaud, and we're sure that whatever remains of team Microsoft will too. The workforce has, after all, suffered from job cuts (\"weighing heavily\" on the CEO) despite the company reporting eye-popping revenues. In October 2026, it announced a voluntary exit offer that is open to approximately 60,000 employees. Davuluri's gratitude and some nice desktop wallpaper are intended to close out 2026 and pay tribute to the Windows Insiders who continue to provide the unpaid testing service on which Microsoft has come to depend. That \"commitment to quality\" will need to come through in 2027, since the company's customers are unlikely to be fobbed off with nostalgia-infused wallpaper while another out-of-band update needs to be installed. ®",
-   "date_published": "2026-12-22T16:12:54+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5318164&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba01c937",
-   "_first_seen": "2026-12-22T16:53:02+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71ba1f18cd": {
    "title": "BSI sieht Nachbesserungsbedarf bei »digitaler Brieftasche«",
    "url": "https://www.spiegel.de/netzwelt/bsi-sieht-nachbesserungsbedarf-bei-digitaler-brieftasche-a-0cd6264c-9942-483e-9095-afde16781b29#ref=rss",
@@ -247,45 +85,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71ba19770c",
-   "_first_seen": "2026-12-22T17:33:58+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba1aebac": {
-   "title": "Bundesregierung: Jahrelanger Streit um Facebook-Fanseiten beigelegt",
-   "url": "https://www.golem.de/news/bundesregierung-jahrelanger-streit-um-facebook-fanseiten-beigelegt-2612-216674.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216674-615495-615493_rc.jpg\" width=\"416\" height=\"234\" alt=\"216674-615495-615493_rc.jpg\">Der neue Bundesdatenschutzbeauftragte will die Nutzung von Facebook durch die Regierung nicht mit übermäßigem Datenschutz erschweren. (<a href=\"https://www.golem.de/specials/bfdi/\">Bundesbeauftragter für Datenschutz und I</a>, <a href=\"https://www.golem.de/specials/socialnetwork/\">Soziales Netz</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216674&amp;page=1&amp;ts=1797958561\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-22T17:03:03+00:00",
-   "authors": [
-    {
-     "name": "Friedhelm Greis"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba1aebac",
-   "_first_seen": "2026-12-22T17:33:58+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba1bf392": {
-   "title": "Max-Planck-Institut testet Kamera für Riesenteleskop",
-   "url": "https://www.heise.de/news/Max-Planck-Institut-testet-Kamera-fuer-Riesenteleskop-11569883.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Max-Planck-Institut-testet-Kamera-fuer-Riesenteleskop-11569883.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/2/4/8/000_ausschnitt-583742e587393aab.jpeg\" alt=\"Das Instrument Micado im MPE in Garching\"></a></p><p>Die 20-Tonnen-Kamera des Extremely Large Telescope hat ihre erste Aufnahme geliefert. Das Bild zeigt allerdings keine Sterne. \n</p>",
-   "date_published": "2026-12-22T16:55:32+00:00",
-   "authors": [
-    {
-     "name": "Werner Pluta"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba1bf392",
-   "_first_seen": "2026-12-22T17:33:58+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba1bf391": {
-   "title": "WhatsApp testet E-Mail-Benachrichtigungen für verpasste Nachrichten",
-   "url": "https://www.heise.de/news/WhatsApp-testet-E-Mail-Benachrichtigungen-fuer-verpasste-Nachrichten-11569827.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/WhatsApp-testet-E-Mail-Benachrichtigungen-fuer-verpasste-Nachrichten-11569827.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/2/2/0/whatsapp-app-icon-shutterstock-b69010bbc7f6641a.jpeg\" alt=\"Finger zeigt auf Whatsapp-App auf dem Smartphone-Bildschirm\"></a></p><p>WhatsApp testet eine Funktion, die Nutzer per E-Mail informiert, wenn sie Nachrichten, Anrufe oder Gruppenaktivitäten verpasst haben.</p>",
-   "date_published": "2026-12-22T16:55:32+00:00",
-   "authors": [
-    {
-     "name": "Malte Kirchner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba1bf391",
    "_first_seen": "2026-12-22T17:33:58+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e71ba11aaa5": {
@@ -5510,6 +5309,84 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b86c11b3",
    "_first_seen": "2026-12-27T16:01:42+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b879b69f": {
+   "title": "(g+) Intelligente Robotik: Die nächste KI-Revolution könnte am Fließband stattfinden",
+   "url": "https://www.golem.de/news/intelligente-robotik-die-naechste-ki-revolution-koennte-am-fliessband-stattfinden-2612-216707.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216707-615658-615656_rc.jpg\" width=\"416\" height=\"234\" alt=\"216707-615658-615656_rc.jpg\">Bei Foxconn verkürzen intelligente Roboter die Montagezeiten, bei Siemens hat KI die Produktivität einer Verpackungslinie mehr als verdoppelt. Wie lernfähige Roboter schon heute die Produktivität steigern. Von The Editorial Board (<a href=\"https://www.golem.de/specials/ki/\">KI</a>, <a href=\"https://www.golem.de/specials/robots/\">Roboter</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216707&amp;page=1&amp;ts=1798390801\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-27T17:01:14+00:00",
+   "authors": [
+    {
+     "name": "The Editorial Board"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b879b69f",
+   "_first_seen": "2026-12-27T17:04:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b879dbff": {
+   "title": "IT-Sicherheitsvorfall bei Adesso: Auch Kunden werden informiert",
+   "url": "https://www.heise.de/news/IT-Sicherheitsvorfall-bei-Adesso-Auch-Kunden-werden-informiert-11572213.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/IT-Sicherheitsvorfall-bei-Adesso-Auch-Kunden-werden-informiert-11572213.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/3/9/3/JL14097-0635-1e707596d63581e8.jpeg\" alt=\"Blick auf den Hauptsitz von Adesso in Dortmund\"></a></p><p>Die IT-Beratung Adesso meldet einen Cyberangriff auf Projektmanagement-Tools. Auch Kunden und Behörden wurden informiert.</p>",
+   "date_published": "2026-12-27T16:59:34+00:00",
+   "authors": [
+    {
+     "name": "Niklas Engelking"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b879dbff",
+   "_first_seen": "2026-12-27T17:04:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b879dbfa": {
+   "title": "Kryptobörse Coinbase erleidet Cyberangriff",
+   "url": "https://www.heise.de/news/Waehrend-der-Weihnachtstage-Kryptoboerse-Coinbase-erleidet-Cyberangriff-11572151.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Waehrend-der-Weihnachtstage-Kryptoboerse-Coinbase-erleidet-Cyberangriff-11572151.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/3/6/2/shutterstock_2283269045-7e1f70dfd0caf83b.jpeg\" alt=\"Ether-Münzen vor Coinbase-Schriftzug\"></a></p><p>Unbekannte haben bei Coinbase Kryptowährung im Wert von vermutlich rund 86 Millionen US-Dollar entwendet.</p>",
+   "date_published": "2026-12-27T16:59:34+00:00",
+   "authors": [
+    {
+     "name": "Niklas Engelking"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b879dbfa",
+   "_first_seen": "2026-12-27T17:04:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b87ab223": {
+   "title": "Vodafone data breach exposes banking details of some UK customers",
+   "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2025/06/05/Vodafone.jpg\" alt=\"Vodafone.jpg\"></p>Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+   "date_published": "2026-12-27T16:50:31+00:00",
+   "authors": [
+    {
+     "name": "Lawrence Abrams"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b87ab223",
+   "_first_seen": "2026-12-27T17:04:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8665c68": {
+   "title": "Bitkom: Drohnenshows gewinnen an Zustimmung",
+   "url": "https://www.heise.de/news/Bitkom-Drohnenshows-gewinnen-an-Zustimmung-11572161.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Bitkom-Drohnenshows-gewinnen-an-Zustimmung-11572161.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/3/6/7/shutterstock_1842755839-6c8d516d53a5c7fe.jpeg\" alt=\"Front eines Feuerwehrfahrzeugs\"></a></p><p>51 Prozent wären laut Bitkom offen für eine Drohnenshow statt klassischen Feuerwerks. Die Zustimmung ist gegenüber dem Vorjahr gestiegen.</p>",
+   "date_published": "2026-12-27T16:12:59+00:00",
+   "authors": [
+    {
+     "name": "Kristina Beer"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8665c68",
+   "_first_seen": "2026-12-27T17:04:23+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8675be1": {
+   "title": "Während der Weihnachtstage: Kryptobörse Coinbase erleidet Cyberangriff",
+   "url": "https://www.heise.de/news/Waehrend-der-Weihnachtstage-Kryptoboerse-Coinbase-erleidet-Cyberangriff-11572151.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Waehrend-der-Weihnachtstage-Kryptoboerse-Coinbase-erleidet-Cyberangriff-11572151.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/3/6/2/shutterstock_2283269045-7e1f70dfd0caf83b.jpeg\" alt=\"Ether-Münzen vor Coinbase-Schriftzug\"></a></p><p>Unbekannte haben bei Coinbase Kryptowährung im Wert von vermutlich rund 86 Millionen US-Dollar entwendet.</p>",
+   "date_published": "2026-12-27T16:03:01+00:00",
+   "authors": [
+    {
+     "name": "Niklas Engelking"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8675be1",
+   "_first_seen": "2026-12-27T17:04:23+00:00"
   }
  }
 }
