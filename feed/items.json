@@ -1,25 +1,12 @@
 {
- "updated": "2026-12-28T00:34:39+00:00",
+ "updated": "2026-12-28T03:46:10+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-25T16:07:42+00:00",
-  "newest": "2026-12-28T00:30:17+00:00",
+  "oldest": "2026-12-25T16:13:07+00:00",
+  "newest": "2026-12-28T03:23:17+00:00",
   "new_items": 1
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71ba4b8ee2": {
-   "title": "Rethinking Data Breach Notification Laws: Regulatory Expectations Must Evolve",
-   "url": "https://databreaches.net/2026/12/22/rethinking-data-breach-notification-laws-regulatory-expectations-must-evolve/",
-   "content_html": "Theodore J. Kobus III of BakerHostetler Law writes: What we are experiencing currently is fundamentally changing the incident response landscape. Organizations are struggling to secure experienced legal counsel, forensic investigators and other critical resources. As organizations rethink how they respond to cybersecurity incidents, regulators must also reconsider their expectations. For years, organizations have been encouraged...",
-   "date_published": "2026-12-23T00:35:02+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba4b8ee2",
-   "_first_seen": "2026-12-23T01:36:50+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71ba5a6074": {
    "title": "SpaceX gelingt erstmals das Auffangen beider Raketenstufen des Starship",
    "url": "https://www.heise.de/news/SpaceX-gelingt-erstmals-das-Auffangen-beider-Raketenstufen-des-Starship-11570151.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -4978,6 +4965,26 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b8994983",
    "_first_seen": "2026-12-28T00:34:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b895aa92": {
+   "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+   "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+   "content_html": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. \n \nThe editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw. \n \nThe flaw, tracked as CVE-2026-160591 and rated 8.5 (High) on the",
+   "date_published": "2026-12-28T03:23:17+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBf4yl7tEDVuJ6kiXrXE9FJ6OxfF2g01HpacuiQSUe0NJAgMB2Ib8YxO5e0NJn2cve3nmYBE8t2CouITcoRYX6YTRT0Kk-Lp4vsbpRm1SnAm2jkaTxNN8ciEyB34r5BewXeL-_bJalUPGfH3zJez6BqMd1jLAGvHrg3zHJ_92C4uVtTphyphenhyphenijVXdfnbCl0/s1600/vim-linux.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b895aa92",
+   "_first_seen": "2026-12-28T03:46:10+00:00"
   }
  }
 }
