@@ -1,78 +1,12 @@
 {
- "updated": "2026-12-28T15:41:20+00:00",
+ "updated": "2026-12-28T16:33:21+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-27T12:50:07+00:00",
-  "newest": "2026-12-28T15:38:27+00:00",
-  "new_items": 4
+  "oldest": "2026-12-27T14:34:40+00:00",
+  "newest": "2026-12-28T16:33:08+00:00",
+  "new_items": 11
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71baa904c4": {
-   "title": "Apple Support Community: Apples deutsches Hilfeforum ist Geschichte",
-   "url": "https://www.golem.de/news/apple-support-community-apples-deutsches-hilfeforum-ist-geschichte-2612-216708.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216708-615666-615664_rc.jpg\" width=\"416\" height=\"234\" alt=\"216708-615666-615664_rc.jpg\">Apple hat seine letzten beiden Support-Foren geschlossen - darunter auch das deutschsprachige. (<a href=\"https://www.golem.de/specials/apple/\">Apple</a>, <a href=\"https://www.golem.de/specials/onlineforum/\">Onlineforum</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216708&amp;page=1&amp;ts=1798041422\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-23T16:05:07+00:00",
-   "authors": [
-    {
-     "name": "Tobias Költzsch"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71baa904c4",
-   "_first_seen": "2026-12-23T16:07:37+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71baab1205": {
-   "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
-   "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-   "content_html": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday. \n \nThe flaw is reachable by any user with the Viewer role, which lets someone view dashboards but not edit them, and by visitors without accounts on",
-   "date_published": "2026-12-23T15:50:16+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEO8WRdCTZoeeenkxoAL7mi1mp_PdB4O58c0nYj-mCTm8omixTOP1rGVo_ttvQ_Fd_djlc-OowxNIu5uhRS20xHE52M_Gvf1iPmj83EOmg-8HyZhyMtqk9E0Mz_V7BLbqWTQ3j67q2TcRE6gGZ6yM3UWvzkoBD8imhgFnrijyJoEXFyH0N5QoldPArb_k/s1600/grafana.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71baab1205",
-   "_first_seen": "2026-12-23T16:07:37+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71baab11d5": {
-   "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-   "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-   "content_html": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to infected computers. \n \nThe five affected sites are Vimm's Lair, MyRealGames, Ziperto,",
-   "date_published": "2026-12-23T15:50:16+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDiZsi-6HASuhGFt5o8BnlcRpMvfdrK6PAMpHXtPIne4u4J8WcWL_LpT9OtywMPqYwCd1vQEzxsr9bxJLBNbRhFct_UWmaFiBJCflqLheNLK2fqMROoHXpEZ4h_I7ejHZSaJ7mGCJ8LCSGRfWWmNpwTtHmz8RsTB8mrTn3KS4rSgTeng5bxkNA54paWj7O/s1600/zips.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71baab11d5",
-   "_first_seen": "2026-12-23T16:07:37+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71baabb3d4": {
-   "title": "Retrogaming: Verschollene Software für Nintendo Playstation aufgetaucht",
-   "url": "https://www.golem.de/news/retrogaming-verschollene-software-fuer-nintendo-playstation-aufgetaucht-2612-216705.html",
-   "content_html": "<img src=\"https://www.golem.de/2002/146640-222240-222238_rc.jpg\" width=\"0\" height=\"0\" alt=\"146640-222240-222238_rc.jpg\">Rund 35 Jahre nach dem Aus der Nintendo Playstation sind Entwicklungssoftware und der Quellcode zweier Spiele aufgetaucht. (<a href=\"https://www.golem.de/specials/nintendo/\">Nintendo</a>, <a href=\"https://www.golem.de/specials/sony/\">Sony</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216705&amp;page=1&amp;ts=1798040162\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-23T15:45:20+00:00",
-   "authors": [
-    {
-     "name": "Peter Steinlechner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71baabb3d4",
-   "_first_seen": "2026-12-23T16:07:37+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71baa2388d": {
    "title": "Fidelity becomes latest UK investment platform to report data breach",
    "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
@@ -101,19 +35,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71baaca571",
-   "_first_seen": "2026-12-23T16:54:15+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71baaf9699": {
-   "title": "Satellitenmobilfunk: US-Netzbetreiber setzen gegen Starlink auf neuen Partner",
-   "url": "https://www.golem.de/news/satellitenmobilfunk-us-netzbetreiber-setzen-gegen-starlink-auf-neuen-partner-2612-216709.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216709-615670-615668_rc.jpg\" width=\"416\" height=\"234\" alt=\"216709-615670-615668_rc.jpg\">Mit einem Joint Venture wollen AT&amp;T, T-Mobile US und Verizon eine Alternative zu SpaceX aufbauen. Mit AST Spacemobile ist der erste strategische Satellitenpartner benannt worden. (<a href=\"https://www.golem.de/specials/spacex/\">SpaceX</a>, <a href=\"https://www.golem.de/specials/telekom/\">Telekom</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216709&amp;page=1&amp;ts=1798042142\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-23T16:14:52+00:00",
-   "authors": [
-    {
-     "name": "Achim Sawall"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71baaf9699",
    "_first_seen": "2026-12-23T16:54:15+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e71baa5b046": {
@@ -4360,6 +4281,177 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b8ecbf3e",
    "_first_seen": "2026-12-28T15:41:20+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8f967e2": {
+   "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+   "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+   "content_html": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. \n \nThe activity, detailed by Broadcom's cybersecurity division, took place between October 10 and 16, 2026. It involved a single IP address (\"",
+   "date_published": "2026-12-28T16:33:08+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhet9U4XF9y-7neLhAkXNmHy_Jc-sHzZZTH95ruVsQ-xeLB6gZyg5Mq1tOWAVkMuJlEBn4WWljxeBTzbwkn_LquWjqqyrArRKapJJFZb5vcPRgyjg_Ct2rPUxfwSVQLIylUY5XKQTtkgg_dPz9fBJc0IHVt8fOqHHYYexvXLPyr_E0ITBJTeqIfSxajpRI_/s1600/llm-keys.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8f967e2",
+   "_first_seen": "2026-12-28T16:33:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8f967c3": {
+   "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+   "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+   "content_html": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. \n \nThe incident, which took place on December 24, 2026, involved backdoored versions 1.1.5 to 1.1.13 that run a credential stealer targeting artificial intelligence (AI) API keys, cloud credentials, SSH",
+   "date_published": "2026-12-28T16:33:08+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPfKh3PEynMWNKtqWSwcjWNu1YFrbb0kZbQxl5tAR9CRocBRTPbmMBof6XqfRALBtP0gM5DdrSsLPkOC5cHtzZxG2VCuHoBML_d8xTvn88TOqCmyP7WTLycqvB6TnI5Y3uSGPF1HF5XLLzFpBCoUxFLaZRxMRI6uHzYYLDJzbrAvoCnSkN_8C5CHtNrVAp/s1600/adalflow.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8f967c3",
+   "_first_seen": "2026-12-28T16:33:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8f967b5": {
+   "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+   "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+   "content_html": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). \n \nThe malware kit, according to SafeDep, is split across the three packages so that no single package detonates the attack. The packages in question, which have been taken down from npm, are",
+   "date_published": "2026-12-28T16:33:08+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjC95KY9wI6LrWqfzAPLD3F5NRr5a7u2vLJEAkKc6Dv8oFwypHHzSHjNgSXZ7R8tUY-HkQL-pRk5pyNlKBdGPfOZdSRUlAxQUP115Ppe_zAWclyhZuvsTUGtELkL3loW2WzDoFn60ZZgNS-laNDtBNI81iWmdLp03e6oHS8mKSco3TuGmm_eBoVYboun7Pl/s1600/npm-svg.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8f967b5",
+   "_first_seen": "2026-12-28T16:33:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8f9678a": {
+   "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+   "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+   "content_html": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI. \n \nTo that end, the company has updated its Generative AI Prohibited Use Policy to explicitly prohibit the use of its models to break or reduce the security",
+   "date_published": "2026-12-28T16:33:08+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjrZV0kXOC6IN1QHBt83yfa_Q6ham0RGvNjPy7oyIB86qqz6LUqKgFJlAdFJWWVmiheamWU_PBNC0YrpsDou5BsbBrcO5AJT560vrRjbJPDpy-52jH3vXKpTjbO7SYA0aeqzTyE3S7ThXLDjGCSGfAsW_aV1W_eIGnVcpQmNcD9sgwEPHrbOW5xpThr2ksv/s1600/gemini-ai.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8f9678a",
+   "_first_seen": "2026-12-28T16:33:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8f97f5f": {
+   "title": "AI Slop: Französische Stadt geht gegen KI-Plakate vor",
+   "url": "https://www.golem.de/news/ai-slop-franzoesische-stadt-geht-gegen-ki-plakate-vor-2612-216781.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216781-616146-616144_rc.jpg\" width=\"416\" height=\"234\" alt=\"216781-616146-616144_rc.jpg\">Vereine im südfranzösischen Sète können KI-generierte Plakate nicht mehr kostenlos von der städtischen Druckerei anfertigen lassen. (<a href=\"https://www.golem.de/specials/ki/\">KI</a>, <a href=\"https://www.golem.de/specials/software/\">Software</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216781&amp;page=1&amp;ts=1798475042\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-28T16:32:27+00:00",
+   "authors": [
+    {
+     "name": "Tobias Költzsch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8f97f5f",
+   "_first_seen": "2026-12-28T16:33:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8fb2161": {
+   "title": "Mistral bestätigt Cyberangriff auf isolierte Cloud-Umgebungen von Vibe",
+   "url": "https://www.heise.de/news/Mistral-bestaetigt-Cyberangriff-auf-isolierte-Cloud-Umgebungen-von-Vibe-11572604.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Mistral-bestaetigt-Cyberangriff-auf-isolierte-Cloud-Umgebungen-von-Vibe-11572604.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/5/8/9/shutterstock_2450169659-e7a484f942afc684.jpeg\" alt=\"Smartphone mit Mistral-AI-Logo.\"></a></p><p>Unbefugte griffen unlängst auf Sandboxes von Mistral zu. Was genau erbeutet wurde, ist unklar. Darunter könnten aber brisante API-Schlüssel und Quellcode sein.</p>",
+   "date_published": "2026-12-28T16:19:54+00:00",
+   "authors": [
+    {
+     "name": "Stefan Krempl"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8fb2161",
+   "_first_seen": "2026-12-28T16:33:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8e53b43": {
+   "title": "Jamming: Mit 95 Zeilen Python-Code auf GPS-Satellitenjagd",
+   "url": "https://www.golem.de/news/jamming-mit-95-zeilen-python-code-auf-gps-satellitenjagd-2612-216780.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216780-616142-616140_rc.jpg\" width=\"416\" height=\"234\" alt=\"216780-616142-616140_rc.jpg\"> Mit Hardware für weniger als 50 US-Dollar lassen sich extrem schwache Satellitensignale aufspüren und Angriffe auf das Navigationssystem erkennen. (<a href=\"https://www.golem.de/specials/gps/\">GPS</a>, <a href=\"https://www.golem.de/specials/python/\">Python</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216780&amp;page=1&amp;ts=1798473722\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-28T16:03:25+00:00",
+   "authors": [
+    {
+     "name": "Peter Steinlechner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8e53b43",
+   "_first_seen": "2026-12-28T16:33:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8e663b5": {
+   "title": "Geothermie im Pazifik: Tonga will einen Vulkan unter dem Meer anzapfen",
+   "url": "https://www.golem.de/news/geothermie-im-pazifik-tonga-will-einen-vulkan-unter-dem-meer-anzapfen-2612-216760.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216760-616033-616031_rc.jpg\" width=\"416\" height=\"234\" alt=\"216760-616033-616031_rc.jpg\">Mit einem Geothermie-Kraftwerk will der pazifische Inselstaat auf dem Meeresboden autarker werden. Ein Test an anderer Stelle scheiterte nach wenigen Sekunden. (<a href=\"https://www.golem.de/specials/geothermie/\">Geothermie</a>, <a href=\"https://www.golem.de/specials/vulkan/\">Vulkan</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216760&amp;page=1&amp;ts=1798472822\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-28T15:54:26+00:00",
+   "authors": [
+    {
+     "name": "Andreas Donath"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8e663b5",
+   "_first_seen": "2026-12-28T16:33:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8e6ac7a": {
+   "title": "Mistral AI discloses breach, asks users to rotate credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/28/Mistral-AI.jpg\" alt=\"Mistral-AI.jpg\"></p>Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+   "date_published": "2026-12-28T15:52:09+00:00",
+   "authors": [
+    {
+     "name": "Sergiu Gatlan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8e6ac7a",
+   "_first_seen": "2026-12-28T16:33:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8e70407": {
+   "title": "Verbraucherzentrale mahnt Meta wegen KI-Agent Muse und fehlendem Impressum ab",
+   "url": "https://www.heise.de/news/Verbraucherzentrale-mahnt-Meta-wegen-KI-Agent-Muse-und-fehlendem-Impressum-ab-11572642.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Verbraucherzentrale-mahnt-Meta-wegen-KI-Agent-Muse-und-fehlendem-Impressum-ab-11572642.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/6/0/8/shutterstock_2848616525-ee5220e7bcdfa4c2.jpeg\" alt=\"Muse-Icon auf Handybildschirm in blau\"></a></p><p>Klauseln in den Nutzungsbedingungen von Metas KI-Agent Muse benachteiligen Anwender laut Verbraucherschützern unangemessen. Auch beim Datenschutz hapere es.</p>",
+   "date_published": "2026-12-28T15:49:28+00:00",
+   "authors": [
+    {
+     "name": "Stefan Krempl"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8e70407",
+   "_first_seen": "2026-12-28T16:33:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8e7b49a": {
+   "title": "iPhone-Duo-Zubehör: Mediamarkt-Besitzer verlangt bis zu 11.400 Euro für iPhone-Duo-Hülle",
+   "url": "https://www.golem.de/news/iphone-duo-zubehoer-jd-com-verlangt-bis-zu-11-400-euro-fuer-iphone-duo-huelle-mit-gold-2612-216778.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216778-616134-616132_rc.jpg\" width=\"416\" height=\"234\" alt=\"216778-616134-616132_rc.jpg\">In der Hülle für Apples iPhone Duo stecken bis zu 100 Gramm Gold. Damit wird es richtig ärgerlich, das Smartphone zu verlieren. (<a href=\"https://www.golem.de/specials/iphoneduo/\">iPhone Duo</a>, <a href=\"https://www.golem.de/specials/smartphone/\">Smartphone</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216778&amp;page=1&amp;ts=1798471921\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-28T15:43:41+00:00",
+   "authors": [
+    {
+     "name": "Tobias Költzsch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8e7b49a",
+   "_first_seen": "2026-12-28T16:33:21+00:00"
   }
  }
 }
