@@ -1,92 +1,12 @@
 {
- "updated": "2026-12-28T14:56:17+00:00",
+ "updated": "2026-12-28T15:41:20+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-27T12:19:32+00:00",
-  "newest": "2026-12-28T14:52:30+00:00",
+  "oldest": "2026-12-27T12:50:07+00:00",
+  "newest": "2026-12-28T15:38:27+00:00",
   "new_items": 4
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71ba9767a7": {
-   "title": "SpaceX ticks full recovery off its Starship list",
-   "url": "https://www.theregister.com/offbeat/2026/12/23/spacex-ticks-full-recovery-off-its-starship-list/5318272",
-   "content_html": "SpaceX has demonstrated that it can completely recover its Starship launch system, setting up the potential for full reusability of the monster rocket in the near future. After successfully catching the Flight 16 Super Heavy Booster following the rocket's launch on Monday, December 21, SpaceX repeated the feat by, after wheeling away the recovered booster, catching the Starship second stage after approximately 22 hours in orbit. The achievement is the first time the company has managed to catch both parts of the launch system. On Flight 15, it caught the Starship second stage for the first time using the \"chopsticks\" on the launch tower, but was forced to send the Super Heavy Booster into the Gulf. It had demonstrated booster recovery in earlier tests, but the entire system was recovered on Flight 16 - an undoubted milestone for the company. For full reusability, the company will need to relaunch both parts of the system, but recovering both vehicles is still a feat of engineering prowess. According to the company's boss, Elon Musk, \"Both ship and booster are in good shape and will be reflown.\" Other orbital launch systems have been partially reusable at best. NASA's Space Shuttle, for example, was mostly reusable but discarded its external propellant tank and required considerable time between missions for refurbishment. Blue Origin's New Shepard is fully reusable, but only suborbital. There were a few relatively minor issues during the mission, in which 24 Starlink V3 satellites were deployed. One of the Raptor engines on the Super Heavy Booster appeared to fail during the return to the launch site, and it looked like heat shield tiles were lost during the launch. Neither prevented the successful recovery of the entire orbital launch system, but will give engineers something to think about before the next mission. Also requiring thought are a demonstration of propellant transfer between two vehicles, essential for NASA's Artemis plans, and a docking test for the Artemis III mission. Both are scheduled for 2027. NASA Administrator Jared Isaacman, doubtless heaving a sigh of relief at the milestone, gave SpaceX his congratulations and wrote, \"An extraordinary threshold crossed in space exploration. What a way to end the year.\" ®",
-   "date_published": "2026-12-23T15:16:56+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5318276&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba9767a7",
-   "_first_seen": "2026-12-23T15:18:42+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba97a3f7": {
-   "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/11/27/InfraTrust-headpic.jpg\" alt=\"InfraTrust-headpic.jpg\"></p>Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
-   "date_published": "2026-12-23T15:15:08+00:00",
-   "authors": [
-    {
-     "name": "Lawrence Abrams"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba97a3f7",
-   "_first_seen": "2026-12-23T15:18:42+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba9036a5": {
-   "title": "Für 33 € richtig gut: Mini-Bluetooth-Lautsprecher Tronsmart Mirtune H1 im Test",
-   "url": "https://www.heise.de/bestenlisten/testbericht/fuer-33-euro-richtig-gut-mini-bluetooth-lautsprecher-tronsmart-mirtune-h1-im-test/b19hkdb?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p>Tronsmart nimmt mit dem Mirtune H1 den JBL Clip 5 ins Visier und verlangt deutlich weniger. Unser Test zeigt, was der Mini-Bluetooth-Lautsprecher taugt.</p>",
-   "date_published": "2026-12-23T15:10:52+00:00",
-   "authors": [
-    {
-     "name": "heise online"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba9036a5",
-   "_first_seen": "2026-12-23T15:18:42+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba9036a1": {
-   "title": "Potenzieller Treibhauseffekt durch fluorierte Treibhausgase gesunken",
-   "url": "https://www.heise.de/news/Potenzieller-Treibhauseffekt-durch-fluorierte-Treibhausgase-gesunken-11570905.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Potenzieller-Treibhauseffekt-durch-fluorierte-Treibhausgase-gesunken-11570905.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/7/3/9/wp-a466644d7a0bcf5b.jpeg\" alt=\"Wärmepumpe vor einem Haus\"></a></p><p>Fluorierte Treibhausgase werden in unterschiedlichen Branchen eingesetzt. In Deutschland gibg der Einsatz 2025 zurück.</p>",
-   "date_published": "2026-12-23T15:10:52+00:00",
-   "authors": [
-    {
-     "name": "Werner Pluta"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba9036a1",
-   "_first_seen": "2026-12-23T15:18:42+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba90369d": {
-   "title": "Berlin, Hamburg, München: Robotaxi-Pläne nehmen Fahrt auf",
-   "url": "https://www.heise.de/hintergrund/Berlin-Hamburg-Muenchen-Robotaxi-Plaene-nehmen-Fahrt-auf-11570921.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Berlin-Hamburg-Muenchen-Robotaxi-Plaene-nehmen-Fahrt-auf-11570921.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/7/4/2/Lucid_Gravity_als_autonomes_Taxi_Lucid_Motors-2cc4788455d2b6b3.jpeg\" alt=\"Lucid_Gravity\"></a></p><p>In den USA und China gehören Robotaxis in vielen Städten zum Alltag. In Deutschland passierte lange nicht viel – doch jetzt gibt es Bewegung.</p>",
-   "date_published": "2026-12-23T15:10:52+00:00",
-   "authors": [
-    {
-     "name": "Andrej Sokolow"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba90369d",
-   "_first_seen": "2026-12-23T15:18:42+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba90f734": {
-   "title": "Kinderschutz: US-Verbraucherschutzbehörde verklagt Roblox und den Firmenchef",
-   "url": "https://www.golem.de/news/kinderschutz-us-verbraucherschutzbehoerde-verklagt-roblox-und-den-firmenchef-2612-216701.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216701-615634-615632_rc.jpg\" width=\"416\" height=\"234\" alt=\"216701-615634-615632_rc.jpg\">Die FTC wirft der Plattform irreführende Sicherheitsversprechen vor. Roblox weist die Vorwürfe zurück. (<a href=\"https://www.golem.de/specials/roblox/\">Roblox</a>, <a href=\"https://www.golem.de/specials/jugendschutz/\">Jugendschutz</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216701&amp;page=1&amp;ts=1798037942\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-23T15:05:33+00:00",
-   "authors": [
-    {
-     "name": "Tobias Költzsch"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba90f734",
-   "_first_seen": "2026-12-23T15:18:42+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71baa904c4": {
    "title": "Apple Support Community: Apples deutsches Hilfeforum ist Geschichte",
    "url": "https://www.golem.de/news/apple-support-community-apples-deutsches-hilfeforum-ist-geschichte-2612-216708.html",
@@ -151,47 +71,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71baabb3d4",
-   "_first_seen": "2026-12-23T16:07:37+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba94472f": {
-   "title": "DSA-Datenbank: Marktplätze verschleiern illegale Ware mit AGB-Labels",
-   "url": "https://www.heise.de/news/DSA-Datenbank-Marktplaetze-verschleiern-illegale-Ware-mit-AGB-Labels-11570959.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/DSA-Datenbank-Marktplaetze-verschleiern-illegale-Ware-mit-AGB-Labels-11570959.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/7/6/3/shutterstock_2301969301-15c81a088c76cdab.jpeg\" alt=\"Apps von Temu und Shein auf einem Smartphone\"></a></p><p>Eine Auswertung von Verbraucherschützern nach dem DSA offenbart kaputte Zeitstempel bei Amazon, lange Laufzeiten bei Temu und kaum Treffer auf illegale Inhalte.</p>",
-   "date_published": "2026-12-23T15:40:51+00:00",
-   "authors": [
-    {
-     "name": "Stefan Krempl"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba94472f",
-   "_first_seen": "2026-12-23T16:07:37+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba9534bc": {
-   "title": "Suspected scam compound boss extradited to US from Japan",
-   "url": "https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us",
-   "content_html": "Chinese national Su Yuanmiao appeared in a U.S. federal court on Tuesday — the first time a suspected leader of the scamming industry in Southeast Asia has been brought to the U.S. to face charges.",
-   "date_published": "2026-12-23T15:33:45+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/Su_Yuanmiao_dec_2026_a2447a0761.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba9534bc",
-   "_first_seen": "2026-12-23T16:07:37+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba9665e8": {
-   "title": "Preisverfall: Telefónica muss Freenet stark entgegenkommen",
-   "url": "https://www.golem.de/news/preisverfall-telefonica-muss-freenet-stark-entgegenkommen-2612-216700.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216700-615638-615636_rc.jpg\" width=\"416\" height=\"234\" alt=\"216700-615638-615636_rc.jpg\">Wegen eines neuen Vertrags mit Telefónica hebt Freenet die Gewinnerwartungen deutlich an. Telefónica bleibt bei Partnerschaften unter Druck. (<a href=\"https://www.golem.de/specials/freenet/\">Freenet</a>, <a href=\"https://www.golem.de/specials/telefonica/\">Telefónica</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216700&amp;page=1&amp;ts=1798039022\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-23T15:24:52+00:00",
-   "authors": [
-    {
-     "name": "Achim Sawall"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba9665e8",
    "_first_seen": "2026-12-23T16:07:37+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e71baa2388d": {
@@ -4427,6 +4306,60 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b8eadc91",
    "_first_seen": "2026-12-28T14:56:17+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8e059f3": {
+   "title": "40C3: Was CRISPR-Gentherapien heute schon leisten können",
+   "url": "https://www.heise.de/news/40C3-Was-CRISPR-Gentherapien-heute-schon-leisten-koennen-11572566.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/40C3-Was-CRISPR-Gentherapien-heute-schon-leisten-koennen-11572566.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/5/7/0/signal-2026-12-28-15-30-59-132_002-032e1b1618f25d78.png\" alt=\"Vortrag zu Geneditierung\"></a></p><p>Prof. Dennis Özcelik gab beim 40. Chaos Communication Congress in Hamburg einen Überblick zum Hacken eines besonderen Codes, des menschlichen Genoms.</p>",
+   "date_published": "2026-12-28T15:38:27+00:00",
+   "authors": [
+    {
+     "name": "Dr. Anna Laura Gundler"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8e059f3",
+   "_first_seen": "2026-12-28T15:41:20+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8e1643c": {
+   "title": "Anthropic removes Claude app system scanner after backlash",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/10/12/anthropic.jpg\" alt=\"anthropic.jpg\"></p>Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
+   "date_published": "2026-12-28T15:30:03+00:00",
+   "authors": [
+    {
+     "name": "Bill Toulas"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8e1643c",
+   "_first_seen": "2026-12-28T15:41:20+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8e2554f": {
+   "title": "6G-Technik ISAC: Der Mobilfunkmast als Auge des Mordor",
+   "url": "https://www.golem.de/news/6g-technik-isac-der-mobilfunkmast-als-auge-des-mordor-2612-216777.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216777-616130-616128_rc.jpg\" width=\"416\" height=\"234\" alt=\"216777-616130-616128_rc.jpg\"> Der neue Mobilfunkstandard 6G kann Radartechnik zur Ortung von Objekten und Menschen nutzen. Das könnte eine bislang ungeahnte Überwachung ermöglichen. Ein Bericht von Friedhelm Greis (<a href=\"https://www.golem.de/specials/6g/\">6G</a>, <a href=\"https://www.golem.de/specials/datenschutz/\">Datenschutz</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216777&amp;page=1&amp;ts=1798471022\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-28T15:22:15+00:00",
+   "authors": [
+    {
+     "name": "Friedhelm Greis"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8e2554f",
+   "_first_seen": "2026-12-28T15:41:20+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8ecbf3e": {
+   "title": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
+   "url": "https://therecord.media/france-cyberattack-ransomware-anubis",
+   "content_html": "A prominent French law firm whose clients have included Telegram founder Pavel Durov and former French President Nicolas Sarkozy confirmed over the weekend that it was hit by a cyberattack after a ransomware group claimed responsibility for the incident.",
+   "date_published": "2026-12-28T15:02:38+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/Briefcase_b22e074260.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8ecbf3e",
+   "_first_seen": "2026-12-28T15:41:20+00:00"
   }
  }
 }
