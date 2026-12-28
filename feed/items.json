@@ -1,64 +1,12 @@
 {
- "updated": "2026-12-28T07:01:18+00:00",
+ "updated": "2026-12-28T08:29:40+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-25T22:05:39+00:00",
-  "newest": "2026-12-28T06:39:24+00:00",
-  "new_items": 8
+  "oldest": "2026-12-26T09:17:47+00:00",
+  "newest": "2026-12-28T08:29:35+00:00",
+  "new_items": 13
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71ba6fced6": {
-   "title": "Warnung vor Angriffen auf Lücken in ServiceNow AI Platform und iOS",
-   "url": "https://www.heise.de/news/Warnung-vor-Angriffen-auf-Luecken-in-ServiceNow-AI-Platform-und-iOS-11570193.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Warnung-vor-Angriffen-auf-Luecken-in-ServiceNow-AI-Platform-und-iOS-11570193.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/4/0/3/shutterstock_2649976727-b846c89e081c9766.jpeg\" alt=\"Ein rotes Warndreieck vor einem verpixelten, digitalen Hintergrund.\"></a></p><p>Die US-IT-Sicherheitsbehörde CISA bestätigt Angriffe auf eine am Montag geschlossene iOS-Lücke und die ServiceNow AI Platform.</p>",
-   "date_published": "2026-12-23T07:33:07+00:00",
-   "authors": [
-    {
-     "name": "Dirk Knop"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba6fced6",
-   "_first_seen": "2026-12-23T07:40:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba6fcecf": {
-   "title": "Was die überarbeitete Suzuki SV-7S jetzt kann",
-   "url": "https://www.heise.de/news/Suzuki-SV-7S-Alter-Wein-in-neuen-Schlaeuchen-11564853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Suzuki-SV-7S-Alter-Wein-in-neuen-Schlaeuchen-11564853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/7/0/8/Suzuki_SV-7S-e15d8d032c525d42.jpeg\" alt=\"\"></a></p><p>Suzuki erinnert sich gern an bewährte Konzepte. Bei der SV650 war nicht viel neu zu entwickeln, der erprobten Suzuki genügte eine umfassende Modernisierung.</p>",
-   "date_published": "2026-12-23T07:33:07+00:00",
-   "authors": [
-    {
-     "name": "Ingo Gach"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba6fcecf",
-   "_first_seen": "2026-12-23T07:40:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba6a0ae6": {
-   "title": "heise-Angebot: iX-Workshop: ISO 27001 als Admin im Unternehmen praktisch umsetzen",
-   "url": "https://www.heise.de/news/iX-Workshop-ISO-27001-als-Admin-im-Unternehmen-praktisch-umsetzen-11550311.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/iX-Workshop-ISO-27001-als-Admin-im-Unternehmen-praktisch-umsetzen-11550311.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/3/3/8/ISO-27001-Admins-ticker_1920x1080-411567efc3c52b5a.png\" alt=\"iX-Workshop ISO 27001 für Admins – ISMS praktisch umsetzen\"></a></p><p>Administratoren und IT-Verantwortliche lernen ihre Rolle im ISMS kennen und trainieren, wie sie Maßnahmen der ISO 27001 technisch und organisatorisch umsetzen.</p>",
-   "date_published": "2026-12-23T07:11:15+00:00",
-   "authors": [
-    {
-     "name": "Ilona Krause"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba6a0ae6",
-   "_first_seen": "2026-12-23T07:40:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba6a0adb": {
-   "title": "Vodafone: eSIM-Transfer zwischen Android und iOS jetzt möglich",
-   "url": "https://www.heise.de/news/Vodafone-eSIM-Transfer-zwischen-Android-und-iOS-jetzt-moeglich-11567698.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Vodafone-eSIM-Transfer-zwischen-Android-und-iOS-jetzt-moeglich-11567698.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/1/3/3/shutterstock_2471840961-411b34503af162be.jpeg\" alt=\"Ein Smartphone mit der Anzeige &quot;eSIM Activated&quot; und einem Häkchen-Symbol auf dem Display.\"></a></p><p>Vodafone-Kunden können eine eSIM nun auch zwischen iOS- und Android-Geräten übertragen, ohne QR-Code oder Registrierungsunterlagen.</p>",
-   "date_published": "2026-12-23T07:11:15+00:00",
-   "authors": [
-    {
-     "name": "Malte Kirchner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba6a0adb",
-   "_first_seen": "2026-12-23T07:40:31+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71ba611de9": {
    "title": "Externe Prüfung: Menschen können Anthropics KI-Agenten nicht vollständig überwachen",
    "url": "https://www.golem.de/news/externe-pruefung-menschen-koennen-anthropics-ki-agenten-nicht-vollstaendig-ueberwachen-2612-216684.html",
@@ -136,71 +84,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71ba616277",
-   "_first_seen": "2026-12-23T08:37:47+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba623fd8": {
-   "title": "Cyberangriff: Gestohlene Ivanti-Zugänge umgehen Mehrfaktorschutz",
-   "url": "https://www.golem.de/news/cyberangriff-gestohlene-ivanti-zugaenge-umgehen-mehrfaktorschutz-2612-216683.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216683-615544-615542_rc.jpg\" width=\"416\" height=\"234\" alt=\"216683-615544-615542_rc.jpg\">Ivanti hat seine Cloud abgeschaltet. Sicher sind Firmen erst, wenn sie alle Schlüssel tauschen und fremde Zugänge entfernen. (<a href=\"https://www.golem.de/specials/cybercrime/\">Cybercrime</a>, <a href=\"https://www.golem.de/specials/sap/\">SAP</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216683&amp;page=1&amp;ts=1798013761\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-23T08:24:38+00:00",
-   "authors": [
-    {
-     "name": "Nils Matthiesen"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba623fd8",
-   "_first_seen": "2026-12-23T08:37:47+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba6ca369": {
-   "title": "Anzeige: Titan, Keramik und 21-Tage-Akku - das steckt in Smartwatches",
-   "url": "https://www.golem.de/news/anzeige-titan-keramik-und-21-tage-akku-das-steckt-in-smartwatches-2612-216617.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216617-615222-615220_rc.jpg\" width=\"416\" height=\"234\" alt=\"216617-615222-615220_rc.jpg\">Kratzfestes Saphirglas, Leichtbau-Legierungen und energieeffiziente Sensorik: Bei modernem Wearable-Design rückt das Zusammenspiel aus physischer Robustheit und langer Betriebsdauer in den Fokus. (<a href=\"https://www.golem.de/specials/huawei/\">Huawei</a>, <a href=\"https://www.golem.de/specials/technik-und-hardware/\">Technik/Hardware</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216617&amp;page=1&amp;ts=1798012802\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-23T08:04:33+00:00",
-   "authors": [
-    {
-     "name": "Huawei"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba6ca369",
-   "_first_seen": "2026-12-23T08:37:47+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba6cc2b5": {
-   "title": "heise+ | Heizung, Strom, Förderung: Planungsleitfaden für 2027",
-   "url": "https://www.heise.de/hintergrund/Heizung-Strom-Foerderung-Planungsleitfaden-fuer-2027-11554427.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Heizung-Strom-Foerderung-Planungsleitfaden-fuer-2027-11554427.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/6/4/3/9/Wo_LW_Kaskade_2023__c_Wolf_GmbH-cf4c6554083112ef.jpeg\" alt=\"\"></a></p><p>Das Jahr 2027 setzt bekannte Entwicklungen fort, wirft aber auch ein paar neue Fragen auf. Ein kleiner Planungsleitfaden für die wichtigsten Punkte.</p>",
-   "date_published": "2026-12-23T08:03:31+00:00",
-   "authors": [
-    {
-     "name": "Clemens Gleich"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba6cc2b5",
-   "_first_seen": "2026-12-23T08:37:47+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba6db6a5": {
-   "title": "Cyberangriff: W3C über öffentlichen HTML-Validator gehackt",
-   "url": "https://www.golem.de/news/cyberangriff-w3c-ueber-oeffentlichen-html-validator-gehackt-2612-216681.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216681-615539-615537_rc.jpg\" width=\"416\" height=\"234\" alt=\"216681-615539-615537_rc.jpg\">Durch eine Lücke im HTML-Validator ist ein Angreifer in die IT des W3C eingedrungen. Er hatte unter anderem Zugriff auf Passwort-Hashes. (<a href=\"https://www.golem.de/specials/cybercrime/\">Cybercrime</a>, <a href=\"https://www.golem.de/specials/server/\">Server</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216681&amp;page=1&amp;ts=1798012082\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-23T07:54:05+00:00",
-   "authors": [
-    {
-     "name": "Marc Stöckel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba6db6a5",
-   "_first_seen": "2026-12-23T08:37:47+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba6ebb87": {
-   "title": "Autonomes Fahren: Hamburg erlaubt 100 Robotaxis",
-   "url": "https://www.golem.de/news/autonomes-fahren-hamburg-erlaubt-100-robotaxis-2612-216682.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216682-615535-615533_rc.jpg\" width=\"416\" height=\"234\" alt=\"216682-615535-615533_rc.jpg\">Neun Firmen sprechen mit der Stadt über autonome Taxis. Wer mehr als 100 Autos will, muss den Nutzen belegen. (<a href=\"https://www.golem.de/specials/elektroauto/\">Elektroauto</a>, <a href=\"https://www.golem.de/specials/tesla/\">Tesla</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216682&amp;page=1&amp;ts=1798011542\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-23T07:43:51+00:00",
-   "authors": [
-    {
-     "name": "Nils Matthiesen"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba6ebb87",
    "_first_seen": "2026-12-23T08:37:47+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e71ba7bee8a": {
@@ -5015,6 +4898,177 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b8a240e8",
    "_first_seen": "2026-12-28T07:01:18+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8b332f4": {
+   "title": "Drohnenprogramm: USA haben Kuba angegriffen",
+   "url": "https://www.golem.de/news/drohnenprogramm-usa-haben-kuba-angegriffen-2612-216758.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216758-616023-616021_rc.jpg\" width=\"416\" height=\"234\" alt=\"216758-616023-616021_rc.jpg\">Ziel sei das Raketen- und Drohnenprogramm gewesen, so US-Präsident Donald Trump. Er warnt Kuba davor, zurückzuschlagen. (<a href=\"https://www.golem.de/specials/donaldtrump/\">Donald Trump</a>, <a href=\"https://www.golem.de/specials/politik-recht/\">Politik</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216758&amp;page=1&amp;ts=1798446242\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-28T08:29:35+00:00",
+   "authors": [
+    {
+     "name": "Tobias Költzsch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8b332f4",
+   "_first_seen": "2026-12-28T08:29:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8b355f3": {
+   "title": "What evil lurks in the hearts of LLMs? AI forensics is on the case",
+   "url": "https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953",
+   "content_html": "Any sufficiently advanced technology is indistinguishable from magic, and never leave your AI in charge of life support and the pod bay doors. Two ineluctable 20th-century truths from the Arthurian legend himself that have only become more potent in the 21st. The M in LLM might as well stand for magic. Nobody completely understands how the damn things work, which is slightly concerning for two reasons – they sometimes don't work, and they are being left in charge of the life support of modern commerce, data, code, and infrastructure. Using powerful technology you don't understand has potentially existential consequences, as evidenced by the environmental consequences of that earlier industrial revolution. AI researchers know this and are gratifyingly public about the problem. Better yet, a branch of forensic investigation into LLMs' generative processes has grown up alongside the model making. Known by the frankly ugly phrase \"mechanistic interpretability,\" this research field has started making significant advances lately. It's yet to hit mainstream awareness – it will – but the speed at which it is developing and its potential to divest LLMs of their mysteries make it a good contender for one of the most important areas of research in 2026. It's also very hard. With billions of parameters and an internal logic evolved from training rather than design, there's no immediate pattern to investigate. The models are intrinsically perplexing. It's relatively easy to identify neurons that activate with great specificity, firing when a particular object or concept is of interest, but the same neurons also fire on a set of completely unrelated things. This polysemanticity limits straightforward analysis. In practice, mechanistic interpretability has evolved into a set of techniques that look at different aspects of an LLM's internal processes. Sparse autoencoders and dictionary learning break a model's internal activations into a larger set of more interpretable items or features that light up or fire for a specific city, coding bugs, even abstract concepts like honesty or happiness. Anthropic has shown that this can work in production models, not just small experimental ones, although this is hard to replicate by those outside the company with no access to the actual model. Identifying individual features is only part of the problem. Another approach, circuit tracing, investigates how they interact. Researchers build an approximate replacement model using cross-layer transcoders to stand in for the original model's multi-layer perceptrons (MLPs), then trace connections between features. The catch is that the replacement isn't a perfect replica: its explanations need checking against the original model. There are plenty of deliberately interventionist techniques, such as removing a feature or vastly amplifying its importance. Amplifying a feature can produce obsessive models that try to relate everything back to the subject of their obsession. These are not models to go to the pub with. As each AI lab has its own LLM architecture and history of investigating function, there are many variations on mechanistic interpretability and many details aren't published. This leads to questions about regulation and abuse, and the importance of forensic analysis on the widest scale. As these tools co-evolve with LLMs, they increase potential transparency and offer routes to effective regulation. New models may be required to come with appropriate diagnostic and descriptive features. The big problems of hallucination, deception, and motivational control can't be accurately measured or properly detected yet, which is like bringing a new medicine to market without proper trials for side effects. These tools may close that gap to the point where regulators consider it reasonable to mandate research to remedy this. The other side of mechanistic interpretability is the possibility of steering models toward particular behaviors by manipulating their internal features. There are many regimes and movements who prefer their idea of truth to that of the consensus. Tools intended to encourage honesty or reduce harmful behavior could also be used to reinforce systematic biases. Think of the telescope or DNA sequencing. The first findings are transformative, and that transformation only grows as the technologies underlying it improve. This may be dramatic – after all, this is at heart reverse engineering, and AI is proving extraordinarily good at that. LLM, heal thyself. One big problem needs fixing soonest: the name. \"Mechanistic interpretability\" is inelegant, indigestible jargon, and this matters. This needs to escape from the lab and onto the front page. It needs to be talked about at the top levels of conversation among politicians, regulators, executives, and everyone who controls or cares about our future as an AI-symbiont species. Which is to say, everyone. Anything would be a better name. Neural network forensics, or vector semantics, or chain-of-reason analytics, which has a nice acronym in CORA. Let's go for broke. In honor of the deep interdependence between AI and science fiction, may we suggest \"neuromancy.\" It's there for the taking, and harks back to William Gibson's classic 1984 cyberpunk novel Neuromancer. It does sound supernatural and slightly sinister, but that's hardly inappropriate for the industry of Musk and Zuckerberg. A little irony is good for the soul. Even a mechanical one. ®",
+   "date_published": "2026-12-28T08:28:29+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5316962&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8b355f3",
+   "_first_seen": "2026-12-28T08:29:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8bcf41e": {
+   "title": "Bedienung im Auto: China macht Schluss mit Gangwahl per Touchscreen",
+   "url": "https://www.golem.de/news/bedienung-im-auto-china-macht-schluss-mit-gangwahl-per-touchscreen-2612-216756.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216756-616011-616009_rc.jpg\" width=\"416\" height=\"234\" alt=\"216756-616011-616009_rc.jpg\">Neun Funktionen brauchen künftig eigene Bedienelemente. Das dürfte vor allem Tesla treffen, doch die Fristen reichen bis 2029. (<a href=\"https://www.golem.de/specials/touchscreen/\">Touchscreen</a>, <a href=\"https://www.golem.de/specials/display/\">Display</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216756&amp;page=1&amp;ts=1798445461\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-28T08:14:23+00:00",
+   "authors": [
+    {
+     "name": "Nils Matthiesen"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8bcf41e",
+   "_first_seen": "2026-12-28T08:29:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8be2376": {
+   "title": "Energiepolitik: Energiewende ausgebremst, zerredet, verwässert",
+   "url": "https://www.golem.de/news/energiepolitik-energiewende-ausgebremst-zerredet-verwaessert-2612-216501.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216501-616019-616017_rc.jpg\" width=\"416\" height=\"234\" alt=\"216501-616019-616017_rc.jpg\">Die Bundesregierung hat das Vertrauen in erneuerbare Energien 2026 nicht gestärkt. Rückblick auf ein teils verschenktes Jahr. Ein IMHO von Mario Petzold (<a href=\"https://www.golem.de/specials/energiewende/\">Energiewende</a>, <a href=\"https://www.golem.de/specials/solarenergie/\">Solarenergie</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216501&amp;page=1&amp;ts=1798444802\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-28T08:04:57+00:00",
+   "authors": [
+    {
+     "name": "Mario Petzold"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8be2376",
+   "_first_seen": "2026-12-28T08:29:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8bea4a3": {
+   "title": "40C3: Forscher zeigt Weitergabe und Diebstahl von Identitäten bei d-you",
+   "url": "https://www.heise.de/news/40C3-Forscher-zeigt-Weitergabe-und-Diebstahl-von-Identitaeten-bei-d-you-11572305.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/40C3-Forscher-zeigt-Weitergabe-und-Diebstahl-von-Identitaeten-bei-d-you-11572305.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/4/3/9/martin-aa9b64dcb5862e96.png\" alt=\"Screenshot aus dem Talk: Martin Tschirsich erklärt PID\"></a></p><p>Martin Tschirsich hat auf dem 40C3 Schwächen der „d-you“-Wallet aufgezeigt. Mit nachgebauter App konnte er in der Sandbox fremde digitale Identitäten kapern.</p>",
+   "date_published": "2026-12-28T08:00:19+00:00",
+   "authors": [
+    {
+     "name": "Marie-Claire Koch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8bea4a3",
+   "_first_seen": "2026-12-28T08:29:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8beebaa": {
+   "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+   "url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+   "content_html": "<p>The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches.</p> \n<p>The post <a href=\"https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/\">Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-28T07:57:33+00:00",
+   "authors": [
+    {
+     "name": "Eduard Kovacs"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8beebaa",
+   "_first_seen": "2026-12-28T08:29:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8bf18f7": {
+   "title": "KI-Chip-Exporte nach China: Trump lehnt neue Exportkontrollen ab, will sie aber nicht verhindern",
+   "url": "https://www.golem.de/news/ki-chip-exporte-nach-china-trump-lehnt-neue-exportkontrollen-ab-will-sie-aber-nicht-verhindern-2612-216755.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216755-616007-616005_rc.jpg\" width=\"416\" height=\"234\" alt=\"216755-616007-616005_rc.jpg\">Der US-Präsident Donald Trump warnt laut Medienberichten vor einem dritten Weltkrieg und bezeichnet Taiwan-Chips als chinesisch. (<a href=\"https://www.golem.de/specials/ki/\">KI</a>, <a href=\"https://www.golem.de/specials/cpu/\">Prozessor</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216755&amp;page=1&amp;ts=1798444262\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-28T07:55:57+00:00",
+   "authors": [
+    {
+     "name": "Ingo Pakalski"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8bf18f7",
+   "_first_seen": "2026-12-28T08:29:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8b91408": {
+   "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+   "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+   "content_html": "<p>PaperCut recommends disconnecting servers from the internet until patches are released on December 28.</p> \n<p>The post <a href=\"https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/\">PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-28T07:36:18+00:00",
+   "authors": [
+    {
+     "name": "Ionut Arghire"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8b91408",
+   "_first_seen": "2026-12-28T08:29:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8b936be": {
+   "title": "Internetsprache: Gyurareru ist Japans Wort des Jahres für Jobverlust durch KI",
+   "url": "https://www.golem.de/news/internetsprache-gyurareru-ist-japans-wort-des-jahres-fuer-jobverlust-durch-ki-2612-216753.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216753-615968-615962_rc.jpg\" width=\"416\" height=\"234\" alt=\"216753-615968-615962_rc.jpg\">Es ist das Wort des Jahres in Japan: Gyurareru beschreibt, durch KI den Job zu verlieren oder überflüssig zu werden. (<a href=\"https://www.golem.de/specials/ki/\">KI</a>, <a href=\"https://www.golem.de/specials/software/\">Software</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216753&amp;page=1&amp;ts=1798442882\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-28T07:35:09+00:00",
+   "authors": [
+    {
+     "name": "Andreas Donath"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8b936be",
+   "_first_seen": "2026-12-28T08:29:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8ba4b1c": {
+   "title": "Microsoft: Windows-Quellcode mit Flüchen und Trump-Witzen aufgetaucht",
+   "url": "https://www.golem.de/news/microsoft-windows-quellcode-mit-fluechen-und-trump-witzen-aufgetaucht-2612-216752.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216752-615998-615996_rc.jpg\" width=\"416\" height=\"234\" alt=\"216752-615998-615996_rc.jpg\">Der Quellcode von Windows 3.1 ist offenbar online aufgetaucht. Er enthält derbe Kommentare und Witze über Donald Trump und Bill Gates- (<a href=\"https://www.golem.de/specials/microsoft/\">Microsoft</a>, <a href=\"https://www.golem.de/specials/ibm/\">IBM</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216752&amp;page=1&amp;ts=1798442221\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-28T07:24:19+00:00",
+   "authors": [
+    {
+     "name": "Andreas Donath"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8ba4b1c",
+   "_first_seen": "2026-12-28T08:29:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8bac5b4": {
+   "title": "heise-Angebot: iX-Workshop MS Intune: Mobile Endgeräte und Apps sicher in der Cloud verwalten",
+   "url": "https://www.heise.de/news/iX-Workshop-MS-Intune-Mobile-Endgeraete-und-Apps-sicher-in-der-Cloud-verwalten-11550439.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/iX-Workshop-MS-Intune-Mobile-Endgeraete-und-Apps-sicher-in-der-Cloud-verwalten-11550439.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/4/0/2/Mobile-Device-Management-Ticker-Header-16-9-6b2826bdf71b7398.jpeg\" alt=\"Workshop Mobile Device Management mit Intune\"></a></p><p>Mobile Endgeräte sicher und effektiv verwalten, Sicherheitsrichtlinien festlegen und Unternehmensanwendungen verteilen.</p>",
+   "date_published": "2026-12-28T07:19:18+00:00",
+   "authors": [
+    {
+     "name": "Ilona Krause"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8bac5b4",
+   "_first_seen": "2026-12-28T08:29:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8bac5b1": {
+   "title": "Elektroautos: Warum Schnellladen unausweichlich ist",
+   "url": "https://www.heise.de/meinung/Pro-Schnellladefaehigkeit-Fortschritt-laesst-sich-nicht-verhindern-11547334.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/meinung/Pro-Schnellladefaehigkeit-Fortschritt-laesst-sich-nicht-verhindern-11547334.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/8/3/1/XPeng_G9-57517cdea4e14037.jpeg\" alt=\"XPeng G9\"></a></p><p>E-Autos laden immer schneller: Christoph M. Schwarzer kommentiert, warum dieser Trend unausweichlich ist und was er für Infrastruktur und Ölkonzerne bedeutet.</p>",
+   "date_published": "2026-12-28T07:19:18+00:00",
+   "authors": [
+    {
+     "name": "Christoph M. Schwarzer"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8bac5b1",
+   "_first_seen": "2026-12-28T08:29:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8bb4286": {
+   "title": "Hacking: KI-Angriffe setzen Banken unter Druck",
+   "url": "https://www.golem.de/news/hacking-ki-angriffe-setzen-banken-unter-druck-2612-216751.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216751-615990-615988_rc.jpg\" width=\"416\" height=\"234\" alt=\"216751-615990-615988_rc.jpg\">KI macht Cyberangriffe leichter und schneller. Banken stocken ihre Abwehr auf, doch Sicherheitsteams kommen offenbar kaum noch hinterher. (<a href=\"https://www.golem.de/specials/hacker/\">Hacker</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216751&amp;page=1&amp;ts=1798441802\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-28T07:14:09+00:00",
+   "authors": [
+    {
+     "name": "Andreas Donath"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8bb4286",
+   "_first_seen": "2026-12-28T08:29:40+00:00"
   }
  }
 }
