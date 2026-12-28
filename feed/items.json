@@ -1,55 +1,12 @@
 {
- "updated": "2026-12-28T19:38:41+00:00",
+ "updated": "2026-12-28T20:28:22+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-28T03:23:17+00:00",
-  "newest": "2026-12-28T19:24:05+00:00",
-  "new_items": 6
+  "oldest": "2026-12-28T05:14:37+00:00",
+  "newest": "2026-12-28T20:05:50+00:00",
+  "new_items": 2
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71baca398c": {
-   "title": "Australian agencies pause online services over holidays to thwart hackers",
-   "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/23/AUS.jpg\" alt=\"AUS.jpg\"></p>Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
-   "date_published": "2026-12-23T20:20:48+00:00",
-   "authors": [
-    {
-     "name": "Bill Toulas"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71baca398c",
-   "_first_seen": "2026-12-23T20:27:43+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bacb7778": {
-   "title": "Nvidia appoints interim crisis team for the next time something goes Huang",
-   "url": "https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310",
-   "content_html": "Nvidia is infamous for having no designated successor to CEO Jensen Huang, a problem that bit the AI arms dealer when he briefly resigned. Now, the company's board is at least getting ready for the possibility it could be without him again. \"Recently, I worked with the board and we created a new idea called the interim chief operating team,\" Huang said as the next stop on his humiliation tour saw him appear on the No Priors podcast this week. Huang said that \"in the event I'm hit by a bus,\" this crisis team would be responsible for keeping \"the company executing on the quarters, executing on the business, executing on everything that it's executing on without missing a heartbeat.\" The formation of this team follows a roller coaster ride for Wall Street that began when revelations of Huang's extramarital affairs with employees and business partners, including a woman US authorities suspected of spying for Beijing, led to his resignation in November. The turmoil sent the company's share price into a nosedive, and while Huang was reinstated just 11 days after Nvidia announced his resignation, succession planning remains a concern among shareholders. The team would be designated in advance to maintain continuity if Huang were no longer able to carry out his duties. This crisis team, Huang noted, isn't a replacement for a succession plan. Speaking before the Senate Banking Committee earlier this month, Huang argued the company didn't need to name his successor in advance, essentially because Nvidia is just built different. Speaking on the No Priors podcast this week, he argued that designating an heir apparent wasn't the right model for Nvidia. \"Nobody today can determine years from now or even several years from now what would be the best CEO for the company for the next 10, 20 years,\" he said. Instead, Huang argued that Nvidia's board should be creating the conditions so that when the time comes, there is a large pool of internal and external candidates who could step in. \"Hopefully, when I finally go, I could tell the board a year in advance, and we can all work together to create the conditions … to find the next CEO,\" he said. But while Huang believes this is the right way to think about succession planning, he admits he's still working with the board to ensure Nvidia has a \"world-class succession planning system.\" ®",
-   "date_published": "2026-12-23T20:07:52+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5311670&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bacb7778",
-   "_first_seen": "2026-12-23T20:27:43+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bacba3a8": {
-   "title": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
-   "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
-   "content_html": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S.",
-   "date_published": "2026-12-23T20:06:11+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/Omaha_Neb_fce974a5cc.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bacba3a8",
-   "_first_seen": "2026-12-23T20:27:43+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71bace9eab": {
    "title": "Casio says Yotpo breach exposed 1.35 million customer records",
    "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
@@ -101,19 +58,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bacffb83",
-   "_first_seen": "2026-12-23T21:09:04+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bac9874b": {
-   "title": "Tödlicher Unfall: Klage gegen Tesla",
-   "url": "https://www.heise.de/news/Toedlicher-Unfall-Klage-gegen-Tesla-11571199.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Toedlicher-Unfall-Klage-gegen-Tesla-11571199.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/8/8/3/shutterstock_1837170067-1eee1e9bd63e2276.jpeg\" alt=\"\"></a></p><p>Eine Klage im Zusammenhang mit einem Unfall macht die Fahrassistenztechnologie des Autoherstellers Tesla für den Tod des Fahrers verantwortlich.</p>",
-   "date_published": "2026-12-23T20:28:10+00:00",
-   "authors": [
-    {
-     "name": "Andreas Knobloch"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bac9874b",
    "_first_seen": "2026-12-23T21:09:04+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e71bac30b62": {
@@ -4449,6 +4393,32 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b8f53631",
    "_first_seen": "2026-12-28T19:38:41+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf02047a": {
+   "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/10/21/cloud-servers.jpg\" alt=\"cloud-servers.jpg\"></p>Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
+   "date_published": "2026-12-28T20:05:50+00:00",
+   "authors": [
+    {
+     "name": "Bill Toulas"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf02047a",
+   "_first_seen": "2026-12-28T20:28:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf03235a": {
+   "title": "Suchen ohne KI-Texte: So einfach können Google und Bing sein",
+   "url": "https://www.heise.de/news/Suchen-ohne-KI-Texte-So-einfach-koennen-Google-und-Bing-sein-11562277.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Suchen-ohne-KI-Texte-So-einfach-koennen-Google-und-Bing-sein-11562277.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/3/9/7/shutterstock_2263440441-4dce4889f81277f6.jpeg\" alt=\"Zwei Hande an der Tastatur eiunes aufgeklappten Laptops; darüber schweben ein Suchfeld &quot;Search&quot; samt Symbolen für KI, Chat, einen Roboter und vier Personen.\"></a></p><p>Die großen Suchmaschinen stellen Suchergebnisse inzwischen hinten an, Ausgaben großer Sprachmodelle kommen zuerst. Das muss so nicht sein.</p>",
+   "date_published": "2026-12-28T19:54:04+00:00",
+   "authors": [
+    {
+     "name": "Daniel AJ Sokolov"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf03235a",
+   "_first_seen": "2026-12-28T20:28:22+00:00"
   }
  }
 }
