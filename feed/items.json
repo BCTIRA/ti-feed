@@ -1,51 +1,12 @@
 {
- "updated": "2026-12-28T05:53:28+00:00",
+ "updated": "2026-12-28T07:01:18+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-25T16:56:37+00:00",
-  "newest": "2026-12-28T05:14:37+00:00",
-  "new_items": 3
+  "oldest": "2026-12-25T22:05:39+00:00",
+  "newest": "2026-12-28T06:39:24+00:00",
+  "new_items": 8
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71ba57a8f8": {
-   "title": "Anzeige: Mit dem Elastic Stack Logdaten erfassen und auswerten",
-   "url": "https://www.golem.de/news/anzeige-mit-dem-elastic-stack-logdaten-erfassen-und-auswerten-2612-216426.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216426-614269-614267_rc.jpg\" width=\"416\" height=\"234\" alt=\"216426-614269-614267_rc.jpg\">Der Elastic Stack verbindet die Erfassung, Verarbeitung und Visualisierung von Daten. Ein dreitägiger Workshop vermittelt die Einrichtung und den Betrieb der Komponenten. (<a href=\"https://www.golem.de/specials/golemakademie/\">Golem Karrierewelt</a>, <a href=\"https://www.golem.de/specials/serverapps/\">Server-Applikationen</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216426&amp;page=1&amp;ts=1798006501\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-23T06:16:56+00:00",
-   "authors": [
-    {
-     "name": "Golem Karrierewelt"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba57a8f8",
-   "_first_seen": "2026-12-23T06:25:54+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba504027": {
-   "title": "ISS: Astronauten sollen an Weihnachten Kühlsystem reparieren",
-   "url": "https://www.heise.de/news/ISS-Astronauten-sollen-an-Weihnachten-Kuehlsystem-reparieren-11570177.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/ISS-Astronauten-sollen-an-Weihnachten-Kuehlsystem-reparieren-11570177.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/3/9/5/s116e05983-0f06383d3b80a0b1.jpeg\" alt=\"Astronaut außen an ISS.\"></a></p><p>So wirklich gemütlich ist Weihnachten an Bord der Internationalen Raumstation ohnehin schon nicht. Jetzt kommen auch noch Probleme mit einem Kühlkreislauf dazu.</p>",
-   "date_published": "2026-12-23T06:10:29+00:00",
-   "authors": [
-    {
-     "name": "dpa"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba504027",
-   "_first_seen": "2026-12-23T06:25:54+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba504024": {
-   "title": "Studie: Große Unterschiede beim Glasfaserausbau in Baden-Württemberg",
-   "url": "https://www.heise.de/news/Glasfaserausbau-Der-Suedwesten-hinkt-hinterher-11570169.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Glasfaserausbau-Der-Suedwesten-hinkt-hinterher-11570169.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/3/9/1/shutterstock_2393083399-27ec51378f09bb05.jpeg\" alt=\"Baustelle eines Neubaugebiets in Barsinghausen bei Hannover, im Vordergrund ein kleiner Bagger und eine Rolle Glasfaserkabel.\"></a></p><p>Nur etwas mehr als jeder Dritte Haushalt in Baden-Württemberg kann Glasfaser bis ins Gebäude nutzen. Auch die Topografie des Südwestens bremst den Ausbau.</p>",
-   "date_published": "2026-12-23T06:10:29+00:00",
-   "authors": [
-    {
-     "name": "dpa"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba504024",
-   "_first_seen": "2026-12-23T06:25:54+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71ba6fced6": {
    "title": "Warnung vor Angriffen auf Lücken in ServiceNow AI Platform und iOS",
    "url": "https://www.heise.de/news/Warnung-vor-Angriffen-auf-Luecken-in-ServiceNow-AI-Platform-und-iOS-11570193.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -96,58 +57,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71ba6a0adb",
-   "_first_seen": "2026-12-23T07:40:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba6b3f5a": {
-   "title": "Suzuki SV-7S: Alter Wein in neuen Schläuchen",
-   "url": "https://www.heise.de/news/Suzuki-SV-7S-Alter-Wein-in-neuen-Schlaeuchen-11564853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Suzuki-SV-7S-Alter-Wein-in-neuen-Schlaeuchen-11564853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/7/0/8/Suzuki_SV-7S-e15d8d032c525d42.jpeg\" alt=\"\"></a></p><p>Suzuki erinnert sich gern an bewährte Konzepte. Bei der SV650 war nicht viel neu zu entwickeln, der erprobten Suzuki genügte eine umfassende Modernisierung.</p>",
-   "date_published": "2026-12-23T07:00:18+00:00",
-   "authors": [
-    {
-     "name": "Ingo Gach"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba6b3f5a",
-   "_first_seen": "2026-12-23T07:40:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba6b7b9c": {
-   "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
-   "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/05/Trellix.jpeg\" alt=\"Trellix.jpeg\"></p><p>The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived.</p> \n<p>The post <a href=\"https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/\">Critical Trellix Vulnerabilities Linked to Zero-Day Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-23T06:58:07+00:00",
-   "authors": [
-    {
-     "name": "Eduard Kovacs"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba6b7b9c",
-   "_first_seen": "2026-12-23T07:40:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba55005b": {
-   "title": "heise+ | Android ohne Google: So installieren Sie CalyxOS auf Fairphone, Pixel & Co.",
-   "url": "https://www.heise.de/ratgeber/Android-ohne-Google-So-installieren-Sie-CalyxOS-auf-Fairphone-Pixel-Co-11534303.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "content_html": "<p><a href=\"https://www.heise.de/ratgeber/Android-ohne-Google-So-installieren-Sie-CalyxOS-auf-Fairphone-Pixel-Co-11534303.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/6/2/4/2/spo.CalyxOS-2038948771-ONLINE-340d6a781f49a298.jpeg\" alt=\"Zwei Smartphones nebeneinander, Vorder- und Rückseite\"></a></p><p>Mit dem Custom-ROM CalyxOS schützen Sie Ihre Daten. Wir erklären die Installation, zeigen optimale Einstellungen und beschreiben die Grenzen.</p>",
-   "date_published": "2026-12-23T06:42:49+00:00",
-   "authors": [
-    {
-     "name": "Stefan Porteck"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba55005b",
-   "_first_seen": "2026-12-23T07:40:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba550056": {
-   "title": "Kühlkreislauf an ISS fällt aus: Reparatur über Weihnachten nötig",
-   "url": "https://www.heise.de/news/ISS-Astronauten-sollen-an-Weihnachten-Kuehlsystem-reparieren-11570177.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/ISS-Astronauten-sollen-an-Weihnachten-Kuehlsystem-reparieren-11570177.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/3/9/5/s116e05983-0f06383d3b80a0b1.jpeg\" alt=\"Astronaut außen an ISS.\"></a></p><p>So wirklich gemütlich ist Weihnachten an Bord der Internationalen Raumstation ohnehin schon nicht. Jetzt kommen auch noch Probleme mit einem Kühlkreislauf dazu.</p>",
-   "date_published": "2026-12-23T06:42:49+00:00",
-   "authors": [
-    {
-     "name": "dpa"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba550056",
    "_first_seen": "2026-12-23T07:40:31+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e71ba611de9": {
@@ -4993,6 +4902,119 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b8adbaca",
    "_first_seen": "2026-12-28T05:53:28+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8a67966": {
+   "title": "Contra E-Autos schnell Laden: Faszinierend, aber nur selten tatsächlich wichtig",
+   "url": "https://www.heise.de/meinung/Contra-E-Autos-schnell-Laden-Faszinierend-aber-nur-selten-tatsaechlich-wichtig-11547153.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/meinung/Contra-E-Autos-schnell-Laden-Faszinierend-aber-nur-selten-tatsaechlich-wichtig-11547153.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/7/3/8/61-8a127fcbbbc1cf05.jpeg\" alt=\"Xpeng X9 an einer 400 kW Ladesäule\"></a></p><p>Rasantes Laden nimmt in vielen Debatten rund um den Antriebswandel eine zentrale Rolle ein. Dabei ist es nur selten wirklich nötig, kommentiert Martin Franz.</p>",
+   "date_published": "2026-12-28T06:39:24+00:00",
+   "authors": [
+    {
+     "name": "Martin Franz"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8a67966",
+   "_first_seen": "2026-12-28T07:01:18+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8a67962": {
+   "title": "Pro Schnellladefähigkeit: Fortschritt lässt sich nicht verhindern",
+   "url": "https://www.heise.de/meinung/Pro-Schnellladefaehigkeit-Fortschritt-laesst-sich-nicht-verhindern-11547334.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/meinung/Pro-Schnellladefaehigkeit-Fortschritt-laesst-sich-nicht-verhindern-11547334.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/2/8/3/1/XPeng_G9-57517cdea4e14037.jpeg\" alt=\"XPeng G9\"></a></p><p>E-Autos laden immer schneller: Christoph M. Schwarzer kommentiert, warum dieser Trend unausweichlich ist und was er für Infrastruktur und Ölkonzerne bedeutet.</p>",
+   "date_published": "2026-12-28T06:39:24+00:00",
+   "authors": [
+    {
+     "name": "Christoph M. Schwarzer"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8a67962",
+   "_first_seen": "2026-12-28T07:01:18+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8a6ffbd": {
+   "title": "11.700 Bauprojekte: Vodafone mit wenig Zuwachs beim Datenverkehr im Kabelnetz",
+   "url": "https://www.golem.de/news/11-700-bauprojekte-vodafone-mit-wenig-zuwachs-beim-datenverkehr-im-kabelnetz-2612-216676.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216676-615503-615501_rc.jpg\" width=\"416\" height=\"234\" alt=\"216676-615503-615501_rc.jpg\">Um 28 Prozent ist die übertragene Datenmenge im Vodafone-Mobilfunk gewachsen, im Kabelnetz nur um 8 Prozent. Beim Glasfaserausbau bleibt die Lücke groß. (<a href=\"https://www.golem.de/specials/vodafone/\">Vodafone</a>, <a href=\"https://www.golem.de/specials/glasfaser/\">Glasfaser</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216676&amp;page=1&amp;ts=1798439402\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-28T06:33:30+00:00",
+   "authors": [
+    {
+     "name": "Achim Sawall"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8a6ffbd",
+   "_first_seen": "2026-12-28T07:01:18+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8a7e9dd": {
+   "title": "Nvidia-Affäre: Singapur klagt Cloudanbieter Megaspeed wegen Chip-Exports an",
+   "url": "https://www.spiegel.de/netzwelt/nvidia-affaere-singapur-klagt-cloudanbieter-megaspeed-wegen-chip-exports-an-a-6b31763f-7655-4042-9661-d663ebfeac28#ref=rss",
+   "content_html": "Die Affäre um den Export von leistungsstarken KI-Chips nach China hat erste Folgen für den mutmaßlich beteiligten Cloudkonzern Megaspeed. Das Unternehmen muss sich nun in Singapur vor Gericht verantworten.",
+   "date_published": "2026-12-28T06:23:18+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/b3179c39-e4e8-4fa7-8d24-8e49b29c2bf4_w520_r2.08_fpx65.32_fpy49.99.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8a7e9dd",
+   "_first_seen": "2026-12-28T07:01:18+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8a7ee75": {
+   "title": "Anzeige: Mit Keycloak Anmeldungen und Zugriffsrechte zentral verwalten",
+   "url": "https://www.golem.de/news/anzeige-mit-keycloak-anmeldungen-und-zugriffsrechte-zentral-verwalten-2612-216430.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216430-614285-614283_rc.jpg\" width=\"416\" height=\"234\" alt=\"216430-614285-614283_rc.jpg\">Keycloak ermöglicht die zentrale Verwaltung von Identitäten und Zugriffsrechten. Ein dreitägiger Workshop zeigt, wie Administratoren Single Sign-on und MFA einrichten. (<a href=\"https://www.golem.de/specials/golemakademie/\">Golem Karrierewelt</a>, <a href=\"https://www.golem.de/specials/serverapps/\">Server-Applikationen</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216430&amp;page=1&amp;ts=1798438501\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-28T06:23:08+00:00",
+   "authors": [
+    {
+     "name": "Golem Karrierewelt"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8a7ee75",
+   "_first_seen": "2026-12-28T07:01:18+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8a0447e": {
+   "title": "China setzt Touchscreens im Auto Grenzen",
+   "url": "https://www.heise.de/news/China-setzt-Touchscreens-im-Auto-Grenzen-11572331.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/China-setzt-Touchscreens-im-Auto-Grenzen-11572331.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/4/5/2/03-12e36cb6937452bf.jpeg\" alt=\"Xpeng X9 Cockpit\"></a></p><p>Zu viel Bildschirm, zu wenige Knöpfe? Nach den Türgriffen nimmt Peking aus Sicherheitsgründen die Bedienung von Autos ins Visier.</p>",
+   "date_published": "2026-12-28T06:19:14+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8a0447e",
+   "_first_seen": "2026-12-28T07:01:18+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8a0a7b3": {
+   "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+   "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+   "content_html": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. \n \nThe advisory, published yesterday on the Cacti project's GitHub page, lists versions 1.2.0 through 1.2.31 as affected, scores the flaw",
+   "date_published": "2026-12-28T06:14:48+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRu1zZP86zhlG2dHeXK22_wWPaHSYJodepm9rMUsV3hpvjcg7yHKThV1zPjuAF2Z6oIavxrQLJpAgGnG_Xv9UDVVdt8Y8LIC55XHKrSi2i9l512JCcTcC4waFiU6H7P8kzcLkxrYGqBInq0PoaSkfVWv57S-MzyF4BXgufqwM1pAIhulBUhefJyb_hYnkp/s1600/1000133272.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8a0a7b3",
+   "_first_seen": "2026-12-28T07:01:18+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8a240e8": {
+   "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+   "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/12/Rogers.jpeg\" alt=\"Rogers.jpeg\"></p><p>Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces.</p> \n<p>The post <a href=\"https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/\">Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-28T05:55:49+00:00",
+   "authors": [
+    {
+     "name": "Eduard Kovacs"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8a240e8",
+   "_first_seen": "2026-12-28T07:01:18+00:00"
   }
  }
 }
