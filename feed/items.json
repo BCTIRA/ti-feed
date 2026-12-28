@@ -1,84 +1,12 @@
 {
- "updated": "2026-12-28T18:05:15+00:00",
+ "updated": "2026-12-28T19:38:41+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-27T17:25:28+00:00",
-  "newest": "2026-12-28T17:52:17+00:00",
-  "new_items": 3
+  "oldest": "2026-12-28T03:23:17+00:00",
+  "newest": "2026-12-28T19:24:05+00:00",
+  "new_items": 6
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71babf202d": {
-   "title": "House leaders press financial industry on quantum-era encryption",
-   "url": "https://cyberscoop.com/house-leaders-press-financial-industry-on-quantum-era-encryption/",
-   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2262195818.jpg\" alt=\"GettyImages-2262195818.jpg\"></p><p>A bipartisan group of leaders from two House committees overseeing the financial system and intelligence community are calling on financial institutions to speed their transition to post-quantum cryptography.</p> \n \n \n \n<p>The letter, sent Tuesday, was signed by Reps. French Hill and Rick Crawford, the Arkansas Republicans who chair the House Financial Services and Intelligence committees, and Reps. Maxine Waters of California and Jim Himes of Connecticut, the respective panels’ ranking Democrats. It was sent to 48 trade associations spanning banking, insurance, credit unions, payments and digital assets, among them the American Bankers Association, the Electronic Payments Coalition and the global bank messaging network SWIFT.</p> \n \n \n \n<p>“The risks of cyberattacks against the financial sector are higher than perhaps any other sector of the economy,” the letter reads. “We must contend with the threats posed by nation-state actors, but also increasingly by sophisticated criminal organizations that can leverage the growing number of highly capable open-weight models. And the stakes are immeasurable: Americans and the global economy must have absolute confidence in the integrity of financial data and the authenticity of transactions.”</p> \n \n \n \n<p>The letter urges industry to lead what it calls a “cryptographic sprint,” calls the shift a “no-fail mission” for the economy and national security, pledges “all appropriate support from the U.S. government” and asks institutions to flag any barriers they face.<br><br>The letter comes as both the public and private sector has had to reckon with a series of cryptic announcements from <a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\">government</a> and <a href=\"https://x.com/Cloudflare/status/2128331729010115041/photo/1\">industry</a> urging faster implementation of newer, “post-quantum” forms of encryption. The National Institute of Standards and Technology, which evaluates and validates cryptographic standards, <a href=\"https://cyberscoop.com/nist-post-quantum-encryption-standards-deprecation-timeline/\">told CyberScoop earlier this month</a> it is planning to release a “more aggressive depreciation timeline” for older encryption assets that require migrating to new post-quantum standards.</p> \n \n \n \n<p>The federal government <a href=\"https://cyberscoop.com/nsa-post-quantum-cryptography-advisory/\">recently sped up its own timelines</a> for switching to post-quantum encryption, from 2035 to 2030, while companies like <a href=\"https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/\">Microsoft</a>, Google and Cloudflare have set similar or shorter timeframes for migrating their tech.</p> \n \n \n \n<p>You can read the full letter below.</p> \n \n \n \n<div><object style=\"width:100%;height:600px;\" type=\"application/x-shockwave-flash\"><param name=\"allowScriptAccess\" value=\"never\"><param name=\"allowNetworking\" value=\"internal\"></object><a href=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/2026_12_22_house_letter_to_financial_services_leaders.pdf\">2026_12_22_house_letter_to_financial_services_leaders</a><a href=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/2026_12_22_house_letter_to_financial_services_leaders.pdf\">Download</a></div> \n<p>The post <a href=\"https://cyberscoop.com/house-leaders-press-financial-industry-on-quantum-era-encryption/\">House leaders press financial industry on quantum-era encryption</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
-   "date_published": "2026-12-23T18:18:05+00:00",
-   "authors": [
-    {
-     "name": "Greg Otto"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71babf202d",
-   "_first_seen": "2026-12-23T18:21:11+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bab042a2": {
-   "title": "Hell, günstig & mit Netflix: 36 Full-HD-Beamer im Test – das sind die 10 besten",
-   "url": "https://www.heise.de/bestenlisten/testsieger/hell-guenstig-und-mit-netflix-36-full-hd-beamer-im-test-das-sind-die-10-besten/qpx0dvs?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p>Ein Full-HD-Beamer bringt Filme, Sport und Spiele groß an die Wand. Wir haben 36 Modelle getestet und zeigen, welcher hell, scharf und leise genug ist.</p>",
-   "date_published": "2026-12-23T19:20:07+00:00",
-   "authors": [
-    {
-     "name": "heise online"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bab042a2",
-   "_first_seen": "2026-12-23T19:38:21+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bab1b7f3": {
-   "title": "Jacksonville University Targeted by Qilin: Documents Containing Personal Information of Students and Family Members Published",
-   "url": "https://databreaches.net/2026/12/23/jacksonville-university-targeted-by-qilin-documents-containing-personal-information-of-students-and-family-members-published/",
-   "content_html": "Over on SuspectFile, Marco A. De Felice reports: Jacksonville University (JU) is an independent private university located in Jacksonville, Florida, United States. Founded in 1934, the institution offers more than 100 academic programs, including undergraduate degrees, master’s degrees, and doctoral programs. Its academic areas include business, engineering, marine sciences, nursing, and aviation, among others. The...",
-   "date_published": "2026-12-23T19:06:25+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bab1b7f3",
-   "_first_seen": "2026-12-23T19:38:21+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bab1eb41": {
-   "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
-   "url": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
-   "content_html": "A single campaign combines credential-stealing malware, ClickFix attacks, and payment skimming to profit off compromised WordPress admins, visitors, and shoppers.",
-   "date_published": "2026-12-23T19:04:35+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt3ea4bf53df491872/6b2c0084758653914faf9566/WordPress_home_page-inbj-GettyImages-458239301.jpg?width=1600&amp;quality=80&amp;disable=upscale"
-    }
-   ],
-   "authors": [
-    {
-     "name": "Alexander Culafi"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bab1eb41",
-   "_first_seen": "2026-12-23T19:38:21+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71babcbf5e": {
-   "title": "W3C resets all account passwords after hackers breach its systems",
-   "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/23/w3c.jpg\" alt=\"w3c.jpg\"></p>The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
-   "date_published": "2026-12-23T18:38:50+00:00",
-   "authors": [
-    {
-     "name": "Bill Toulas"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71babcbf5e",
-   "_first_seen": "2026-12-23T19:38:21+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71baca398c": {
    "title": "Australian agencies pause online services over holidays to thwart hackers",
    "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
@@ -4439,6 +4367,88 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b8f1e5c9",
    "_first_seen": "2026-12-28T18:05:15+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf0df420": {
+   "title": "University of Arizona delays classes after cyberattack",
+   "url": "https://therecord.media/arizona-cyberattack-university-ai",
+   "content_html": "A cyberattack forced the University of Arizona to shut down most campus systems and delay winter classes.",
+   "date_published": "2026-12-28T19:24:05+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/U_of_Arizona_5e12a8de27.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf0df420",
+   "_first_seen": "2026-12-28T19:38:41+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf0f103d": {
+   "title": "Top 10: Das beste Tiefeinsteiger-E-Bike für Damen und Herren – Gazelle vor Engwe",
+   "url": "https://www.heise.de/bestenlisten/testsieger/top-10-das-beste-tiefeinsteiger-e-bike-fuer-damen-und-herren-gazelle-vor-engwe/4x3lw9p?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p>Ein Tiefeinsteiger-E-Bike ist für Damen und Herren bequem, denn man muss das Bein beim Aufsteigen kaum heben. Wir zeigen die zehn besten aus über 40 Tests.</p>",
+   "date_published": "2026-12-28T19:12:41+00:00",
+   "authors": [
+    {
+     "name": "heise online"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf0f103d",
+   "_first_seen": "2026-12-28T19:38:41+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf0ff7b3": {
+   "title": "Cyberattack disrupts access to hundreds of scientific journals",
+   "url": "https://therecord.media/cyberattack-disrupts-access-to-science-journals",
+   "content_html": "Springer Nature, which reportedly hosts more than 13 percent of the world’s scientific papers, said in a Sunday press release that there is no evidence that research records have been affected by the breach.",
+   "date_published": "2026-12-28T19:03:47+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/brain_1_65ffe32af5.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf0ff7b3",
+   "_first_seen": "2026-12-28T19:38:41+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf09a18a": {
+   "title": "Datenleck beim 40C3: Mailinglisten-Archive veröffentlicht",
+   "url": "https://www.heise.de/news/Datenleck-beim-40C3-Mailinglisten-Archive-veroeffentlicht-11572768.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Datenleck-beim-40C3-Mailinglisten-Archive-veroeffentlicht-11572768.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/6/7/1/40c3-logo-0186de2d69d0dc45.png\" alt=\"Logo des 40C3\"></a></p><p>Die Daten stammen von E-Mail-Verteilern der Congress-Orga. Offenbar ursächlich: eine Sicherheitslücke in der webbasierten Archivsoftware. </p>",
+   "date_published": "2026-12-28T18:47:23+00:00",
+   "authors": [
+    {
+     "name": "Dr. Christopher Kunz"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf09a18a",
+   "_first_seen": "2026-12-28T19:38:41+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf09a17d": {
+   "title": "Root-Zugriff auf Starlink: Hacker knacken Satellitenschüssel",
+   "url": "https://www.heise.de/news/40C3-Erfolgreicher-Root-Zugriff-auf-Starlink-Nutzerterminal-demonstriert-11572662.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/40C3-Erfolgreicher-Root-Zugriff-auf-Starlink-Nutzerterminal-demonstriert-11572662.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/6/1/8/SpaceX-4e0e7c1c5b1000c0.png\" alt=\"Johannes Berndorfer und Gerog Felber auf der Bühne beim 40C3\"></a></p><p>Beim 40C3 präsentierten Georg Felber und Johannes Berndorfer den ersten vollständigen Remote-Exploit des Starlink-Nutzerterminals.</p>",
+   "date_published": "2026-12-28T18:47:23+00:00",
+   "authors": [
+    {
+     "name": "Dr. Volker Zota"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf09a17d",
+   "_first_seen": "2026-12-28T19:38:41+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8f53631": {
+   "title": "Starlink-Terminals gehackt: Wiener Studenten kassieren 100.000 US-Dollar Prämie",
+   "url": "https://www.golem.de/news/starlink-terminals-gehackt-wiener-studenten-kassieren-100-000-us-dollar-praemie-2612-216783.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216783-616162-616160_rc.jpg\" width=\"416\" height=\"234\" alt=\"216783-616162-616160_rc.jpg\"> Über eine komplexe Exploit-Kette haben sich zwei Wiener Studenten Zugang zu Starlink-Terminals verschafft. Ein Bericht von Friedhelm Greis (<a href=\"https://www.golem.de/specials/starlink/\">Starlink</a>, <a href=\"https://www.golem.de/specials/malware/\">Malware</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216783&amp;page=1&amp;ts=1798481461\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-28T18:12:43+00:00",
+   "authors": [
+    {
+     "name": "Friedhelm Greis"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8f53631",
+   "_first_seen": "2026-12-28T19:38:41+00:00"
   }
  }
 }
