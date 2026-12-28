@@ -1,27 +1,12 @@
 {
- "updated": "2026-12-28T21:08:44+00:00",
+ "updated": "2026-12-28T22:03:00+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-28T05:14:37+00:00",
-  "newest": "2026-12-28T21:08:27+00:00",
-  "new_items": 1
+  "oldest": "2026-12-28T06:14:48+00:00",
+  "newest": "2026-12-28T21:41:18+00:00",
+  "new_items": 2
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71bac30b62": {
-   "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
-   "url": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
-   "content_html": "New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the lawsuit.",
-   "date_published": "2026-12-23T21:37:30+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/Moneygram_envoi_dargent_96e6bf4288.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bac30b62",
-   "_first_seen": "2026-12-23T22:03:41+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71badd17ec": {
    "title": "Developers share 3 ways to keep your AI agents from going rogue",
    "url": "https://www.theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331",
@@ -4381,6 +4366,32 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bf043550",
    "_first_seen": "2026-12-28T21:08:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf19586b": {
+   "title": "Blackboard confirms security breach behind global LMS outage",
+   "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/28/blackboard.jpg\" alt=\"blackboard.jpg\"></p>Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
+   "date_published": "2026-12-28T21:41:18+00:00",
+   "authors": [
+    {
+     "name": "Bill Toulas"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf19586b",
+   "_first_seen": "2026-12-28T22:03:00+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf1a33e1": {
+   "title": "Geheimdienstreform ist „Traum für autoritäre Regierungen“: Klagen angekündigt",
+   "url": "https://www.heise.de/news/Geheimdienstreform-ist-Traum-fuer-autoritaere-Regierungen-Klagen-angekuendigt-11572792.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Geheimdienstreform-ist-Traum-fuer-autoritaere-Regierungen-Klagen-angekuendigt-11572792.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/6/8/3/Bildschirmfoto_2026-12-28_um_13.47.26_ausschnitt-af5bb1fabeb4b0b1.png\" alt=\"Franziska Görlitz auf dem 40C3 zum Überwachungsstaat\"></a></p><p>Kurz vor Inkrafttreten der Reform des Nachrichtendienstrechts kritisieren GFF und Reporter ohne Grenzen massive Grundrechtseingriffe und prüfen Beschwerden.</p>",
+   "date_published": "2026-12-28T21:31:01+00:00",
+   "authors": [
+    {
+     "name": "Marie-Claire Koch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf1a33e1",
+   "_first_seen": "2026-12-28T22:03:00+00:00"
   }
  }
 }
