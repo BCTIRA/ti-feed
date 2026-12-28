@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28T17:24:59+00:00",
+ "updated": "2026-12-28T18:05:15+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-27T17:01:14+00:00",
-  "newest": "2026-12-28T17:18:40+00:00",
-  "new_items": 9
+  "oldest": "2026-12-27T17:25:28+00:00",
+  "newest": "2026-12-28T17:52:17+00:00",
+  "new_items": 3
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e71babf202d": {
@@ -18,47 +18,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71babf202d",
-   "_first_seen": "2026-12-23T18:21:11+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bab9917c": {
-   "title": "Train schedule board derails to demand an update",
-   "url": "https://www.theregister.com/offbeat/2026/12/23/train-schedule-board-derails-to-demand-an-update/5318288",
-   "content_html": "Welcome to New Zealand! Home to fictional creatures, sheep, and proof that even on the other side of the world, you can't escape Windows Update. An eagle-eyed Register reader spotted this bit of digital signage at Wellington Station in New Zealand. It looks like Windows wants to elbow its way into the scheduling fun, suggesting that passengers looking for departures might instead fancy a dalliance with a Windows update. \"Let's cross this one off your list\" is the perky suggestion, with an estimate of how long that crossing might take. Aside from the fact that we strongly doubt that any passengers had updating Windows on their to-do lists at Wellington Station, we're not sure an update would be such a good idea anyway. For somebody who wants to get home after a day in the office, the risk that the signage might suffer a bout of electronic indigestion when all they want to know is where to get the next train to Upper Hutt is one they'd rather not take. For those unfamiliar with New Zealand, Wellington is the country's capital. You'll find it at the southwestern tip of the North Island, and the country's Parliament and Supreme Court are located there. According to the Wellington government website, it is \"the world's southernmost capital city\" and \"a leading centre for creative industries, such as film and computer technology.\" What better place, therefore, for some borked signage? It demonstrates that the city is bang up to date (even if the computer running behind the scenes has an update pending). Indeed, Metlink rolled out new hardware at Wellington Station in 2020 to replace the elderly \"Shipley's\" system from the 1990s. According to Metlink, the previous system used \"older style dot matrix displays\" and the backend system was \"unreliable with little resilience.\" Those are words that could never be applied to Microsoft Windows, which, as demonstrated here, is robust, resilient, and totally reliable. And would also very much like an update, if that's OK? ®",
-   "date_published": "2026-12-23T17:57:40+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5318291&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bab9917c",
-   "_first_seen": "2026-12-23T18:21:11+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71baba0ca2": {
-   "title": "Anzeige: Linux-Systeme mit Bash, systemd und SSH administrieren",
-   "url": "https://www.golem.de/news/anzeige-linux-systeme-mit-bash-systemd-und-ssh-administrieren-2612-216428.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216428-614273-614271_rc.jpg\" width=\"416\" height=\"234\" alt=\"216428-614273-614271_rc.jpg\">Die Linux-Systemadministration reicht von der Benutzerverwaltung bis zur Fernwartung. Ein fünftägiger Workshop vermittelt die Grundlagen für mehrere Distributionen. (<a href=\"https://www.golem.de/specials/golemakademie/\">Golem Karrierewelt</a>, <a href=\"https://www.golem.de/specials/suse/\">Suse</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216428&amp;page=1&amp;ts=1798047901\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-23T17:53:43+00:00",
-   "authors": [
-    {
-     "name": "Golem Karrierewelt"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71baba0ca2",
-   "_first_seen": "2026-12-23T18:21:11+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71babacd8c": {
-   "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-   "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/15/credit-cards.jpg\" alt=\"credit-cards.jpg\"></p>Hackers compromised third-party scripts used by companies including DigiCert and Barnes &amp; Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
-   "date_published": "2026-12-23T17:47:18+00:00",
-   "authors": [
-    {
-     "name": "Bill Toulas"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71babacd8c",
    "_first_seen": "2026-12-23T18:21:11+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e71bab042a2": {
@@ -4432,6 +4391,54 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b8fe64d8",
    "_first_seen": "2026-12-28T17:24:59+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8f787b1": {
+   "title": "Anzeige: Mit Ansible die Verwaltung von Linux-Systemen automatisieren",
+   "url": "https://www.golem.de/news/anzeige-mit-ansible-die-verwaltung-von-linux-systemen-automatisieren-2612-216431.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216431-614289-614287_rc.jpg\" width=\"416\" height=\"234\" alt=\"216431-614289-614287_rc.jpg\">Mit Ansible lassen sich Linux-Systeme zentral verwalten und Anwendungen automatisiert bereitstellen. Ein viertägiger Workshop vermittelt den Einsatz von Playbooks und Rollen. (<a href=\"https://www.golem.de/specials/golemakademie/\">Golem Karrierewelt</a>, <a href=\"https://www.golem.de/specials/serverapps/\">Server-Applikationen</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216431&amp;page=1&amp;ts=1798479901\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-28T17:52:17+00:00",
+   "authors": [
+    {
+     "name": "Golem Karrierewelt"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8f787b1",
+   "_first_seen": "2026-12-28T18:05:15+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8f7b4e5": {
+   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+   "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+   "content_html": "Cover up the first half of a few stories this week and try to guess how the attackers got in. \n \nSomeone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on software builds? \n \nIt works the other way around, too.",
+   "date_published": "2026-12-28T17:50:35+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4SrsNjP4rCrZnMpkiEKSU89zcOqaGUKUCj6zd1vZxVHmqiUkyKnfyMrLgdOh-s6CQusq6TXvpfwmIvAU4naHRLzmyrDIbxeUVDmEPp0SE6AbDJVASDLT5qhF9mMi7bwEg5ocEX0UAcHw27YwtRGAR2J6b43hesCeEO9PYQn1MvIyfavHgLXvtXPiWjIJO/s1600/c-recap.png"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8f7b4e5",
+   "_first_seen": "2026-12-28T18:05:15+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8f1e5c9": {
+   "title": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
+   "url": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
+   "content_html": "The fraudulent emails, sent in German and English, claimed there was a security threat to the 40th Chaos Communication Congress (40C3) and its attendees.",
+   "date_published": "2026-12-28T17:32:07+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/hamburg_414c6d3f75.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8f1e5c9",
+   "_first_seen": "2026-12-28T18:05:15+00:00"
   }
  }
 }
