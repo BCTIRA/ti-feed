@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28T22:03:00+00:00",
+ "updated": "2026-12-28T23:05:05+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-28T06:14:48+00:00",
-  "newest": "2026-12-28T21:41:18+00:00",
-  "new_items": 2
+  "oldest": "2026-12-28T06:23:18+00:00",
+  "newest": "2026-12-28T22:56:16+00:00",
+  "new_items": 3
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e71badd17ec": {
@@ -4392,6 +4392,54 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bf1a33e1",
    "_first_seen": "2026-12-28T22:03:00+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf12e65d": {
+   "title": "Japan suspends some online services after My Number Portal breach",
+   "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/28/japan.jpg\" alt=\"japan.jpg\"></p>Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
+   "date_published": "2026-12-28T22:56:16+00:00",
+   "authors": [
+    {
+     "name": "Bill Toulas"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf12e65d",
+   "_first_seen": "2026-12-28T23:05:05+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf132140": {
+   "title": "Anthropic under fire for hoovering up metadata on Claude users",
+   "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+   "content_html": "If you use Claude Desktop or the Claude Code CLI, Anthropic might have collected a treasure trove of metadata about your system. A company employee has acknowledged that some of the data collection was part of a test. It is not unusual for large software developers to collect anonymized metadata from users' computers – the keyword here being anonymized. But the volume of data Anthropic's applications were reportedly capable of collecting could be enough to build a detailed profile of a customer, including their username, regional settings, activity, and system configuration. Posting to the social network formerly known as Twitter, a Chinese-language user with the handle @WildVariable01 highlighted reports of a device inspection module called Umber Finch in Claude Desktop and a separate data collection mechanism in the Claude Code CLI. The user listed 128 data points and checks across the two apps, including:  Regional and language settings  Unique device identifiers  Computer hardware information  Network and proxy information  User activity  Windows system and security status  Virtual machine and cloud server environments  Client and runtime environment  Account and Git repository information from the Claude Code CLI  The post also linked to a GitHub repo detailing the findings. In response to the post, Addy Osmani, a member of Anthropic's technical staff who works on Claude Code, wrote: \"This was a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude, which is against our policy. It didn’t read your chats and we’ve turned off the test. We’ll share more about how it works if we decide to make this part of our abuse prevention.\" Following the post, the devs behind the GitHub repo confirmed that Umber Finch had been removed from the latest Windows and macOS builds of Claude Desktop. \"Confirmed: The Windows and macOS versions of Claude Desktop 20.3155.2 no longer contain the Umber Finch device inspection module. The official installation packages no longer contain umber-finch.bin, and all related code has disappeared from app.asar. We found no trace of it in the Linux version's app.asar either,\" the devs wrote in a post translated from Chinese. However, it is necessary to remind everyone that this functionality could still be added back at some point in the future, or could appear in a different guise. While Osmani was the first to acknowledge the extent of Anthropic's snooping, he emphasized in a separate post that he had \"zero involvement in this change being shipped and pushed for it to be removed as soon as I learned what happened.\" \"I feel it was overzealous in what was being collected. For folks who have followed me, I deeply care about developer experience and have asked that we hold a way higher bar here,\" he said. El Reg has reached out to Anthropic for comment regarding the extent of its metadata collection scheme, how it used the data collected, how many users were affected, and whether metadata collection will be reintroduced in future versions. We'll let you know if we hear anything back. The controversy comes as the US government moves to curb the unauthorized distillation of American LLMs by Chinese model houses and restrict the Middle Kingdom's access to advanced AI computing resources overseas. Whether Umber Finch is related isn't clear. However, Anthropic CEO Dario Amodei has been outspoken in his belief that China should not benefit from Anthropic's work through distillation, never mind that Anthropic trained its models on mountains of work created by others. ®",
+   "date_published": "2026-12-28T22:53:32+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5318509&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf132140",
+   "_first_seen": "2026-12-28T23:05:05+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf1c0b65": {
+   "title": "A Tour of Hacktivism in the United States",
+   "url": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
+   "content_html": "Dark Reading Confidential Episode 24: Threat landscape experts offer an overview of hacktivism in the US, including what is and isn't hacktivism, and who needs to care about it.",
+   "date_published": "2026-12-28T22:43:02+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt0469f94bd17817ff/6642699959fdc64aa5f9c5fa/dark-reading-confidential-logo-sq.jpg?width=1600&amp;quality=80&amp;disable=upscale"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Dark Reading Editorial Team"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf1c0b65",
+   "_first_seen": "2026-12-28T23:05:05+00:00"
   }
  }
 }
