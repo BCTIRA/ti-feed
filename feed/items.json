@@ -1,97 +1,12 @@
 {
- "updated": "2026-12-28T14:00:36+00:00",
+ "updated": "2026-12-28T14:56:17+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-27T11:29:25+00:00",
-  "newest": "2026-12-28T13:49:51+00:00",
-  "new_items": 7
+  "oldest": "2026-12-27T12:19:32+00:00",
+  "newest": "2026-12-28T14:52:30+00:00",
+  "new_items": 4
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71ba9e1ca7": {
-   "title": "Sporttechnik: Garmin plant offenbar neue Sensoren für Kraftsportler",
-   "url": "https://www.golem.de/news/sporttechnik-garmin-plant-offenbar-neue-sensoren-fuer-kraftsportler-2612-216697.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216697-615626-615624_rc.jpg\" width=\"416\" height=\"234\" alt=\"216697-615626-615624_rc.jpg\">Garmin soll an Sensoren für Langhanteln und Sprinttraining arbeiten. Die Messung der Sauerstoffsättigung in den Muskeln könnte hinzukommen. (<a href=\"https://www.golem.de/specials/garmin/\">Garmin</a>, <a href=\"https://www.golem.de/specials/uwb/\">UWB</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216697&amp;page=1&amp;ts=1798035781\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-23T14:24:50+00:00",
-   "authors": [
-    {
-     "name": "Peter Steinlechner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba9e1ca7",
-   "_first_seen": "2026-12-23T14:27:53+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba9f942d": {
-   "title": "KI-Update Deep-Dive: Macht KI uns besser oder dümmer?– Beides!",
-   "url": "https://www.heise.de/news/KI-Update-Deep-Dive-Macht-KI-uns-besser-oder-duemmer-Beides-11555850.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/KI-Update-Deep-Dive-Macht-KI-uns-besser-oder-duemmer-Beides-11555850.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/7/1/6/1/KIupdate_Titel_122023-40c6bd56627dea8a.jpeg\" alt=\"KI-Update-Logo\"></a></p><p>KI hilft unseren Redaktionen, noch gründlicher zu arbeiten. Gleichzeitig kritisiert heise-Chefredakteur Volker Zota, dass KI-Anbieter die Inhalte abgreifen.</p>",
-   "date_published": "2026-12-23T14:13:04+00:00",
-   "authors": [
-    {
-     "name": "Isabel Grünewald"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba9f942d",
-   "_first_seen": "2026-12-23T14:27:53+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba9f9421": {
-   "title": "heise+ | Familienfotos: Tipps für stimmungsvolle Winter- und Weihnachtsbilder",
-   "url": "https://www.heise.de/ratgeber/Familienfotos-Tipps-fuer-stimmungsvolle-Winter-und-Weihnachtsbilder-11567870.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "content_html": "<p><a href=\"https://www.heise.de/ratgeber/Familienfotos-Tipps-fuer-stimmungsvolle-Winter-und-Weihnachtsbilder-11567870.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/2/2/3/Am-Weihnachtsbaum-kl-2dbd167cb60cf6b3.jpeg\" alt=\"\"></a></p><p>Ob mit Kamera oder Smartphone: Mit einfachen Kniffen und der richtigen Deko lassen sich stimmungsvolle Winter- und Weihnachtsfotos mit Kindern gestalten.</p>",
-   "date_published": "2026-12-23T14:13:04+00:00",
-   "authors": [
-    {
-     "name": "Christine Bruns"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba9f9421",
-   "_first_seen": "2026-12-23T14:27:53+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba9f9417": {
-   "title": "Developer-Häppchen: Flink 2.4, TypeScript 7.1, Git 2.98 und mehr",
-   "url": "https://www.heise.de/news/Developer-Haeppchen-TypeScript-Code-besser-bearbeiten-mit-neuer-API-11570477.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Developer-Haeppchen-TypeScript-Code-besser-bearbeiten-mit-neuer-API-11570477.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/5/2/4/shutterstock_1308890458-62e2324ee1b8ebf8.jpeg\" alt=\"Verschiedene mexikanische Speisen und Zutaten auf einem Tisch\"></a></p><p>Kleine, aber interessante Meldungshäppchen vom News-Buffet zu Apache Flink, TypeScript, Eclipse Theia, Groovy und Git.</p>",
-   "date_published": "2026-12-23T14:13:04+00:00",
-   "authors": [
-    {
-     "name": "Matthias Parbel"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba9f9417",
-   "_first_seen": "2026-12-23T14:27:53+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba98cc05": {
-   "title": "Identity Security 2027: Four Predictions and Recommendations",
-   "url": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
-   "content_html": "Agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and identity platform consolidation — my identity security predictions for the New Year.",
-   "date_published": "2026-12-23T14:03:56+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt062a1d97205571d8/6b2aee5fbe7fd4333875091f/fortune_cookie_easyBuy4You_Getty.jpg?width=1600&amp;quality=80&amp;disable=upscale"
-    }
-   ],
-   "authors": [
-    {
-     "name": "Todd Thiemann"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba98cc05",
-   "_first_seen": "2026-12-23T14:27:53+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba993c62": {
-   "title": "Game marketplace itch.io discloses data breach affecting early users",
-   "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/23/itch-io.jpg\" alt=\"itch-io.jpg\"></p>Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
-   "date_published": "2026-12-23T14:00:45+00:00",
-   "authors": [
-    {
-     "name": "Sergiu Gatlan"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba993c62",
-   "_first_seen": "2026-12-23T14:27:53+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71ba9767a7": {
    "title": "SpaceX ticks full recovery off its Starship list",
    "url": "https://www.theregister.com/offbeat/2026/12/23/spacex-ticks-full-recovery-off-its-starship-list/5318272",
@@ -170,54 +85,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71ba90f734",
-   "_first_seen": "2026-12-23T15:18:42+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba92f0e1": {
-   "title": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
-   "url": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223",
-   "content_html": "<p>Samuel R. Madden ’99, MEng ’99, the inaugural College of Computing Distinguished Professor of Computing at MIT, has been named the new head of the MIT Department of Electrical Engineering and Computer Science (EECS), effective Jan. 16, 2027.</p><p>“Sam is an accomplished, thoughtful scholar and leader. His commitment to excellence and ability to bring academic and industry perspectives together make him exceptionally well suited as the next leader of EECS,” says Dan Huttenlocher, dean of the MIT Schwarzman College of Computing and the Panasonic Professor of Electrical Engineering and Computer Science. “I’m confident his experience and passion will help the department build on its strengths and shape its future.”</p><p>A faculty member in EECS, Madden has served as faculty head of computer science in the department since 2024. He is a principal investigator in the Computer Science and Artificial Intelligence Laboratory, where he co-directs the MIT Data Systems Group. A leading expert in database systems, he studies database analytics and query processing, ranging from clouds to sensors to modern high-performance server architectures. He and his team investigate issues related to systems and algorithms for data, focusing on applying new methodologies for processing data, including applying AI to optimize the performance and correctness of data systems and engineering software systems that are able to apply AI to data at scale. </p><p>Outside of his academic work, Madden is co-founder and chief scientist of Cambridge Mobile Telematics, which uses smartphone sensors and AI to analyze driving behavior and make roads safer.</p><p>In his role as the head of computer science in EECS for the past several years, he has been involved in a number of initiatives, including leading the departmental faculty searches in computer science, working to adapt the computer science curriculum for AI, and serving as a member of the departmental leadership group that oversees the day-to-day operations of the department.</p><p>Beyond his leadership in EECS, Madden serves on both the Computing Council and the Engineering Council and has helped shape Institute-wide initiatives. He was co-chair of the Ad Hoc Committee on AI Use in Teaching, Learning, and Research Training, which published its report in August. The committee’s work has helped inform MIT’s approach to AI in its academic offerings. Most recently, he was named faculty co-director of the Learning Exchange, part of the broader MIT AI Exchange. The Learning Exchange aims to deepen understanding of how AI affects learning and ensure that teaching practices reflect that knowledge. </p><p>“Sam has already shown deep and thoughtful commitment to the department in his role as faculty head for computer science. He makes careful and collaborative decisions, has a strong record of mentorship and support of graduate students and faculty, and is able to convene critical stakeholders across the department,” says Paula T. Hammond, dean of the School of Engineering and Institute Professor. “His leadership role in the recent AI and Education report has also shown his ability to think carefully about the role of technology in education and society more broadly, and the need for MIT to be a leader in these discussions.”</p><p>Madden succeeds Professor Asu Ozdaglar, who has led EECS from 2018 until January 2027. She will continue serving as deputy dean of the MIT Schwarzman College of Computing. </p><p>“I’m deeply grateful to Asu for her exceptional leadership of EECS. I’ve had the pleasure of working closely with her both as department head and as deputy dean of the college. Her dedication to the EECS community and to MIT more broadly, her thoughtful, people-centered approach to leadership, and the initiatives she has championed across the department and the college connecting computing across the Institute have had such a tremendous impact,” says Huttenlocher.</p><p>“Asu’s leadership has been transformative for the department. From overseeing the remarkable growth in EECS’s degree programs, leading its reorganization into three distinct but interconnected faculties, and connecting EECS with other academic departments, she helped shape the future of engineering and computing education at MIT,” adds Hammond.</p><p>Throughout his career, Madden has been recognized both for his research contributions and his commitment as an educator. A fellow of the Association for Computing Machinery (ACM), he has also received the Edgar F. Codd Innovations Award for his contributions to the data management field, as well as “Test of Time” Awards from ACM SIGMOD, ACM Sensys, ACM SIGMOBILE, and VLDB. He is also the recipient of an NSF CAREER Award, a Sloan Foundation Fellowship, and was named one of <em>MIT Technology Review</em>'s “Top 35 Under 35” in 2005. He was honored for his dedication as a teacher with the Burgess (1952) and Elizabeth Jamieson Prize for Excellence in Teaching in 2018.</p><p>Madden’s connection to EECS began as an undergraduate. He earned his bachelor’s and MEng degrees in computer science from MIT in 1999, then received his PhD from the University of California at Berkeley. There, he worked on TinyDB, a system for collecting data from sensor networks. Before joining the MIT faculty in 2004, Madden spent six months at Intel Research Berkeley.</p>",
-   "date_published": "2026-12-23T14:50:10+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/mit-eecs-Sam-Madden.jpg?itok=sY95ZHFc"
-    }
-   ],
-   "authors": [
-    {
-     "name": "School of Engineering | MIT Schwarzman College of Computing"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba92f0e1",
-   "_first_seen": "2026-12-23T15:18:42+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba938fc9": {
-   "title": "Batteriespeicher: Europa verdoppelt Speicherkapazität im Stromnetz",
-   "url": "https://www.golem.de/news/batteriespeicher-europa-verdoppelt-speicherkapazitaet-im-stromnetz-2612-216699.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216699-615630-615628_rc.jpg\" width=\"416\" height=\"234\" alt=\"216699-615630-615628_rc.jpg\">Zahlen aus aller Welt zeigen eine rasante Zunahme von Großspeichern im Stromnetz, darunter mehrere Projekte im Gigawattbereich. Europa ist mittendrin. (<a href=\"https://www.golem.de/specials/akku/\">Akku</a>, <a href=\"https://www.golem.de/specials/solarenergie/\">Solarenergie</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216699&amp;page=1&amp;ts=1798037041\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-23T14:45:03+00:00",
-   "authors": [
-    {
-     "name": "Mario Petzold"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba938fc9",
-   "_first_seen": "2026-12-23T15:18:42+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba93df2b": {
-   "title": "Hackers test bank accounts after cyberattack on French accounting software firm",
-   "url": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
-   "content_html": "Cegid, a Lyon-based maker of accounting and payroll software that says it has 750,000 customers in 130 countries, said it was “investigating a security problem\" affecting two of its services.",
-   "date_published": "2026-12-23T14:42:33+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpg",
-     "url": "http://cms.therecord.media/uploads/cegid_44f7111692.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba93df2b",
    "_first_seen": "2026-12-23T15:18:42+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e71baa904c4": {
@@ -4506,6 +4373,60 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b8d282fb",
    "_first_seen": "2026-12-28T14:00:36+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8edf628": {
+   "title": "Microsoft to disable Exchange Online basic auth by default in January",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/28/Exchange-Online.jpg\" alt=\"Exchange-Online.jpg\"></p>Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
+   "date_published": "2026-12-28T14:52:30+00:00",
+   "authors": [
+    {
+     "name": "Sergiu Gatlan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8edf628",
+   "_first_seen": "2026-12-28T14:56:17+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8ee0a11": {
+   "title": "Gefälschte Rezensionen: Amazons Kampf gegen Fake-Bewertungen",
+   "url": "https://www.golem.de/news/gefaelschte-rezensionen-amazons-kampf-gegen-fake-bewertungen-2612-216776.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216776-616124-616122_rc.jpg\" width=\"416\" height=\"234\" alt=\"216776-616124-616122_rc.jpg\">Amazon ist in Deutschland nach eigenen Angaben gegen zahlreiche Angebote für gefälschte Bewertungen vorgegangen. (<a href=\"https://www.golem.de/specials/amazon/\">Amazon</a>, <a href=\"https://www.golem.de/specials/politik-recht/\">Politik</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216776&amp;page=1&amp;ts=1798469402\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-28T14:52:01+00:00",
+   "authors": [
+    {
+     "name": "Andreas Donath"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8ee0a11",
+   "_first_seen": "2026-12-28T14:56:17+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8ee96dd": {
+   "title": "Bahn schwört auf harte Zeiten ein: Zwei Jahre Geduldsprobe",
+   "url": "https://www.heise.de/news/Bahn-schwoert-auf-harte-Zeiten-ein-Zwei-Jahre-Geduldsprobe-11572576.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Bahn-schwoert-auf-harte-Zeiten-ein-Zwei-Jahre-Geduldsprobe-11572576.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/5/7/5/schiene-e736d49cdf76b0a9.jpeg\" alt=\"Bahnschienen\"></a></p><p>Die Bahn baut so viel wie nie im maroden Schienennetz. Für Fahrgäste bedeutet das mindestens 24 weitere Monate „Geduldsprobe“.</p>",
+   "date_published": "2026-12-28T14:47:18+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8ee96dd",
+   "_first_seen": "2026-12-28T14:56:17+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8eadc91": {
+   "title": "Hollywood-style cyberattacks became a reality in 2026, thanks to AI",
+   "url": "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335",
+   "content_html": "Launched in July 2026, ARTEX has only recently come onto the radar. As of December 2026, the offensive framework and cousins like CAIRN, CyberStrikeAI, HexStrike AI, and PentAGI have struck fear into the hearts of defenders everywhere with their ability to find and exploit vulns with minimal human involvement. This month alone, we saw digital intruders use ARTEX and other tools to run lightning-fast, automated attack chains against thousands of internet-facing Microsoft IIS servers, planting web shells on more than 80 US government servers, stealing credentials and other secrets from enterprises, and deploying ransomware and other malware across the globe. “We're in a period of SI-enabled attacks right now, with minimal human involvement, and ARTEX certainly being the most popular,” Michael Machtinger, deputy assistant director in the FBI's Cyber Division, told The Register. The FBI and the rest of the US federal government have been directed by President Trump to call the tech “super intelligence” and “SI” instead of artificial intelligence and AI. “We had been in a transition space where, a couple years ago, we saw malicious cyber actors, be they nation-state or criminal actors, using SI in the way that the rest of the population uses it: to help them write things, to help research things,” Machtinger said. Then, in September 2025, law enforcement and the rest of the world got a “preview of what was to come,” he added. This is when Anthropic detected a Chinese state-sponsored cyber-espionage campaign targeting about 30 high-profile companies and government organizations. The cyberspies used its Claude Code AI tool to automate 80 to 90 percent of tactical operations in the attacks, a handful of which succeeded. Since then, attackers’ use of AI to automate every step in their digital break-ins has moved into hyperdrive. By the end of 2026, “we’re at the end of that transition period,” Machtinger told us. “It’s certainly been a shift in tactics that we've had to wrap our arms around, the same way that the rest of the industry has.” This means additional challenges for both security teams defending their organizations from and responding to ARTEX-enabled attacks, and law enforcement hunting the criminals who are operating the AI tools. “For defenders: it's a matter of speed and the broadness of the attacks. Sometimes these attacks can seem like multiple attacks at the same time, when it's actually that the framework orchestration agents are taking different pathways to try to get into the systems,” Machtinger said. “From a law enforcement perspective, attribution is a challenge because these attacks are launched from residential proxies or other infrastructure that's difficult for us to trace back to the specific actor who's conducting it.” This should not come as a surprise to anyone, according to Vasu Jakkal, the chief strategy and business officer at Armadin, which is Kevin Mandia’s security startup that uses swarms of autonomous AI agents to simulate real-world cyberattacks. “We knew that attackers were already using AI hacking tools,” Jakkal told The Register. “With ARTEX, which made this open source agentic offensive security framework available, it's no surprise that bad actors have picked it up to launch automated attacks at scale,” Jakkal continued. “There have been so many watershed moments, just even in the last 45 days, with the ability of attackers now to lower the barriers of attack, and going from finding a vulnerability to exploiting it - really collapsing that time. Agentic AI is enabling them to change that asymmetry of the threat landscape and the cyber attacks.” It has been quite the year. ARTEX’s year in review In July, a developer named Autumn-27 published an open source, autonomous penetration testing platform called ARTEX on GitHub. In early October, Autumn-27 pulled the GitHub repo after reports of multiple attackers abusing the agentic tool to compromise tens of thousands of individuals and organizations. By then, however, the genie was out of the bottle. Attackers continue to use copied forks, archived versions, and a commercial edition called ARTEX PRO. “Adversaries are typically lazy, and even though AI has made it easier for them to build their own coding tools, they were effectively waiting for someone to package it up,” Brandon Dixon, CTO and co-founder of Ent, a security startup that protects endpoints from human and agentic threats, told The Register. “ARTEX did a great job of that.” ARTEX works with almost any LLM, allowing the user to select whatever model they want, and it uses multiple AI agents for different tasks, automating the entire intrusion from recon to data theft. The operator, using natural language, sets goals and targets, and then agents break the attack into separate tasks and execute them, running tools and creating scripts, even developing new plans to achieve the objective if one path is blocked. “We first became aware of ARTEX being used as an offensive cyber tool around the end of the summer, beginning of the fall, during a series of reported attacks that were pretty high-profile in nature,” Machtinger remembered. In late September and early October, financially motivated criminals used ARTEX to break into internet-facing systems at at least five major South Korean banks and stole personal data belonging to about 67,000 people. Later in October, a China-linked group used ARTEX to automate attacks against more than 2,250 downstream Microsoft tenants following a breach involving ConnectWise Cloud Backup, gaining privileged cloud access at a number of organizations. Amazon CISO CJ Moses said suspected Chinese spies used Cairn, another open source pentesting framework, to autonomously find a zero-day bug and break into university networks, carrying out multi-stage intrusions with no human assistance over a 48-hour period in September. Around the same time, Gambit Security's threat intelligence team documented a Chinese-speaking operator using Cairn and other AI tools to carry out at least 105 attacks, managing to compromise, \"to varying degrees,\" at least 27 companies. “Also, in October, we saw a healthcare services institution that was targeted and attacked, which resulted in millions of payment card numbers being exfiltrated,” Machtinger said. Between October 3 and November 5, Amazon’s MadPot honeypot threat sensors detected two ARTEX campaigns: one that allowed thieves to steal AI credentials at “industrial scale” to gain free access to models, and a second that generated deepfake videos to trick live selfie checks. In the first one, miscreants used AI agents to steal API keys and then feed these keys into the ARTEX framework’s model gateway to power more agents searching for more AI model access keys. In a second campaign, attackers used multiple agents to create real-time deepfake videos and forge ID photos in an attempt to bypass identity verification checks at two cryptocurrency exchanges, drain account balances, and cash out stolen coins. While the end goal was stealing cryptocurrency, the campaign illustrates how ARTEX runs several sessions simultaneously, with multiple agents working toward the same result. “Earlier this year, each of those steps would have been a different agent or at least a human orchestrating behind the scenes,” Moses told The Register. “This is all happening multi-step, putting all of these things together in a manner that a human need not be involved except for awaiting the outcome. This is where we started to realize: This is the new situation that we're in. And we're going to have to make sure that we are working to those same timelines.” In other words: defense at machine speed. The FBI also sounded the alarm the same day as Amazon’s ARTEX alert, noting, “ARTEX significantly reduces the time required to chain attack techniques, with some intrusions progressing from initial targeting to privileged access in under three hours.” The federal cops said they’ve tracked ",
+   "date_published": "2026-12-28T14:11:26+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5318372&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8eadc91",
+   "_first_seen": "2026-12-28T14:56:17+00:00"
   }
  }
 }
