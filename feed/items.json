@@ -1,51 +1,12 @@
 {
- "updated": "2026-12-28T03:46:10+00:00",
+ "updated": "2026-12-28T05:53:28+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-25T16:13:07+00:00",
-  "newest": "2026-12-28T03:23:17+00:00",
-  "new_items": 1
+  "oldest": "2026-12-25T16:56:37+00:00",
+  "newest": "2026-12-28T05:14:37+00:00",
+  "new_items": 3
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71ba5a6074": {
-   "title": "SpaceX gelingt erstmals das Auffangen beider Raketenstufen des Starship",
-   "url": "https://www.heise.de/news/SpaceX-gelingt-erstmals-das-Auffangen-beider-Raketenstufen-des-Starship-11570151.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/SpaceX-gelingt-erstmals-das-Auffangen-beider-Raketenstufen-des-Starship-11570151.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/3/8/2/spacex_starship_mechazilla-bcf29f7b453f2e22.jpeg\" alt=\"Starship beim Anflug auf den Startturm\"></a></p><p>Beide Stufen der Starship-Riesenrakete sind unfallfrei zur Erde zurückgekehrt. Ein historischer Erfolg für SpaceX, denn bislang ging immer ein Teil verloren.</p>",
-   "date_published": "2026-12-23T04:11:00+00:00",
-   "authors": [
-    {
-     "name": "Frank Schräer"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba5a6074",
-   "_first_seen": "2026-12-23T04:42:33+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba5c9e61": {
-   "title": "Mittwoch: Datenraub gefährdet Journalisten, historischer Erfolg für Starship",
-   "url": "https://www.heise.de/news/Mittwoch-Datenraub-gefaehrdet-Journalisten-historischer-Erfolg-fuer-Starship-11570165.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Mittwoch-Datenraub-gefaehrdet-Journalisten-historischer-Erfolg-fuer-Starship-11570165.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/3/8/9/mittwoch-d75bce5ea31fab54.jpeg\" alt=\"Person tippt im Dunkeln auf Laptop; Mittwoch: Journalisten-Doxxing, Starship-Wiederverwendbarkeit, KI-Regulierungsgesetz, KI-Angriffsschutz &amp; Govee-Lücken\"></a></p><p>Doxxing französischer Journalisten + SpaceX fängt beide Raketenstufen + KI-Regulierung Österreichs + Präventivmaßnahmen gegen KI-Angriffe + Datenleck bei Govee</p>",
-   "date_published": "2026-12-23T05:21:36+00:00",
-   "authors": [
-    {
-     "name": "Frank Schräer"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba5c9e61",
-   "_first_seen": "2026-12-23T05:33:42+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba5dd446": {
-   "title": "Stellenabbau bei BMW: Wie man ein Abfindungsprogramm vergeigt",
-   "url": "https://www.golem.de/news/stellenabbau-bei-bmw-wie-man-ein-abfindungsprogramm-vergeigt-2612-216668.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216668-615531-615529_rc.jpg\" width=\"416\" height=\"234\" alt=\"216668-615531-615529_rc.jpg\">Nicht nur VW, auch BMW hat ein China-Problem und kämpft um die Profitabilität. Doch beim geplanten Stellenabbau lief einiges schief. Ein Bericht von Friedhelm Greis (<a href=\"https://www.golem.de/specials/bmw/\">BMW</a>, <a href=\"https://www.golem.de/specials/elektroauto/\">Elektroauto</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216668&amp;page=1&amp;ts=1798002002\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-23T05:08:33+00:00",
-   "authors": [
-    {
-     "name": "Friedhelm Greis"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba5dd446",
-   "_first_seen": "2026-12-23T05:33:42+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71ba57a8f8": {
    "title": "Anzeige: Mit dem Elastic Stack Logdaten erfassen und auswerten",
    "url": "https://www.golem.de/news/anzeige-mit-dem-elastic-stack-logdaten-erfassen-und-auswerten-2612-216426.html",
@@ -83,19 +44,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71ba504024",
-   "_first_seen": "2026-12-23T06:25:54+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba52e313": {
-   "title": "Glasfaserausbau: Der Südwesten hinkt hinterher",
-   "url": "https://www.heise.de/news/Glasfaserausbau-Der-Suedwesten-hinkt-hinterher-11570169.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Glasfaserausbau-Der-Suedwesten-hinkt-hinterher-11570169.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/3/9/1/shutterstock_2393083399-27ec51378f09bb05.jpeg\" alt=\"Baustelle eines Neubaugebiets in Barsinghausen bei Hannover, im Vordergrund ein kleiner Bagger und eine Rolle Glasfaserkabel.\"></a></p><p>Nur etwas mehr als jeder Dritte Haushalt in Baden-Württemberg kann Glasfaser bis ins Gebäude nutzen. Auch die Topografie des Südwestens bremst den Ausbau.</p>",
-   "date_published": "2026-12-23T05:40:26+00:00",
-   "authors": [
-    {
-     "name": "dpa"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba52e313",
    "_first_seen": "2026-12-23T06:25:54+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e71ba6fced6": {
@@ -4985,6 +4933,66 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b895aa92",
    "_first_seen": "2026-12-28T03:46:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8adbacf": {
+   "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+   "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+   "content_html": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. \n \nThe sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have held a customer's source code from GitHub repositories, files uploaded to Vibe,",
+   "date_published": "2026-12-28T05:14:37+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtW8O3HgmtWeY1ndp7d5OYijfB9pWGkghbf_AaklfBARbOzm1NX2FterhcEOM4aOqK_4j77UA5tEst36jpAsQH2uXOM4QrsXyOMTBa_7J875os3ieuK-sX6InddyJYPz_YsyT_MOibgAN6Yz-2BPqOfyYppwiBGniO8LMNtSAG46_PwnYvBmtv3Ij0WLQ/s1600/mistral.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8adbacf",
+   "_first_seen": "2026-12-28T05:53:28+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8adbacb": {
+   "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+   "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+   "content_html": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. \n \nThe fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages. \n \nThe vulnerability, tracked as",
+   "date_published": "2026-12-28T05:14:37+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8mer-0He-iARnEp2YtRHZN9ESmCxTyeaVte-p0r8NKElnDC0FqTJmHAgxKCadvtMOIfKMKMeR_Q3ST8YQoGHPGhiW06QMxSyV6tjVdm-Qk5teh0aBi1TVgX74bp0FXD0_Qop1qlCnK_-PmOZkEwVSZ62NLu215v2j-MKesia5B-zMJWkxwCGaeTADTB0/s1600/activemq.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8adbacb",
+   "_first_seen": "2026-12-28T05:53:28+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8adbaca": {
+   "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+   "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+   "content_html": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. \n \nHaloPSA is a platform that managed service providers (MSPs) and IT teams use to manage support tickets, billing, and client work, and its servers can",
+   "date_published": "2026-12-28T05:14:37+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEha06vA6BBasZDCiERvA9os1_nkluJoICzjsEsB7EQMTJZf-jTEhC2h7IA-fozQxon21Jpn5tn4vWpJ6P7Tvm7kRqqZNEFiJTtW_tHDDE6W2ngTaqKKmyKPhVSUAqudsiGSBX2ju5yGmG1apLdtLLXQw4gZOshkN4WgKRCcgwZXprKHH5OXjvqjWa7B5cc/s1600/halo.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8adbaca",
+   "_first_seen": "2026-12-28T05:53:28+00:00"
   }
  }
 }
