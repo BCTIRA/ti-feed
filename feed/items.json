@@ -1,101 +1,12 @@
 {
- "updated": "2026-12-27T20:29:52+00:00",
+ "updated": "2026-12-28T00:34:39+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-25T16:04:32+00:00",
-  "newest": "2026-12-27T20:02:01+00:00",
-  "new_items": 2
+  "oldest": "2026-12-25T16:07:42+00:00",
+  "newest": "2026-12-28T00:30:17+00:00",
+  "new_items": 1
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71ba22738b": {
-   "title": "Congressional Christmas crackdown on Chinese chip sales may as well have been an empty box",
-   "url": "https://www.theregister.com/public-sector/2026/12/22/congressional-christmas-crackdown-on-chinese-chip-sales-may-as-well-have-been-an-empty-box/5318211",
-   "content_html": "Uncle Sam's elves packed up a last-minute Christmas present for Beijing aimed at cutting off access to America's most sophisticated chip tech. However, it's a gift that won't do much, if anything, to change the Middle Kingdom's access to powerful AI chips – more tough talk than action. The bill, passed by the US House and Senate in the past few days, now heads to President Donald Trump's desk for approval. The package may as well be a mostly empty box. Several of the headline measures restricting China's access to AI accelerators and semiconductor manufacturing equipment largely mirror existing export controls imposed by the Bureau of Industry and Security. The bill essentially codifies these rules into law. With regard to advanced semiconductors, the bill does nothing to undo the Trump administration's efforts to water down the rules by carving out exceptions for specific chips like Nvidia's H200, which remains eligible for export to China with Uncle Sam's approval. Nvidia claims it's no longer shipping the part to China, though US Treasury Secretary Scott Bessent said last week he expected Uncle Sam to eventually allow even more powerful chips to be sold there. Raising that ceiling may prove a little harder under the bill, which would give Congress greater oversight of the process. From Beijing's perspective, access to American AI accelerators remains largely unchanged. Perhaps this is why the bill passed with zero opposition in the House Monday. Having said that, the package wasn't entirely empty. Congress managed to slip in a few ounces of coal and a greeting card full of vague threats. For example, bill would tighten export controls on some older lithography equipment. Most leading-edge semiconductor manufacturing now relies on extreme ultraviolet lithography, a technology that has never been sold in China. China's domestic chip production has relied on sweating older deep ultraviolet (DUV) lithography kit for all it’s worth. In response to this, the US used its influence to pressure DUV equipment makers, most of which are based outside the US, to restrict sales to China. While the US can't dictate other nations' export rules directly, it can restrict the sale of certain foreign-made equipment produced using American technology or software. Despite these efforts, some older DUV equipment continued to flow into China. With this bill, Congress is now looking to restrict the sale and service of a broader range of DUV equipment, though it still carves out exceptions for \"dry\" DUV gear, an older implementation that doesn't involve immersing the wafer in a fluid. In addition to stiffer controls on chipmaking kit, the package includes several measures aimed at curbing chip smuggling and other forms of illegal diversion. Nvidia has already announced plans to expand its chip verification efforts following revelations of CEO Jensen Huang's affair with a suspected Chinese intelligence asset who was an executive at Megaspeed, a Singapore-based firm US prosecutors claim facilitated the diversion of Nvidia GPUs to China. The bill also includes stiffer penalties for violating export controls and provisions for working with the great American model houses to crack down on Chinese outfits using US models' outputs without permission to train rival systems, a practice known as illicit distillation. However, before any of these measures take effect, they'll need to pass muster with Trump. ®",
-   "date_published": "2026-12-22T20:33:09+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5318216&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba22738b",
-   "_first_seen": "2026-12-22T21:25:16+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba252385": {
-   "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/22/DickerData.jpg\" alt=\"DickerData.jpg\"></p>Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
-   "date_published": "2026-12-22T21:25:26+00:00",
-   "authors": [
-    {
-     "name": "Bill Toulas"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba252385",
-   "_first_seen": "2026-12-22T22:03:18+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba3d725f": {
-   "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
-   "content_html": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.",
-   "date_published": "2026-12-22T22:44:50+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt4f98794fe3a1b909/6b2ae46b01ac5459c81462af/handcuffs_on_keyboard_Rani_Nurlaela_Desandi_Gatty.jpg?width=1600&amp;quality=80&amp;disable=upscale"
-    }
-   ],
-   "authors": [
-    {
-     "name": "Becky Bracken"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba3d725f",
-   "_first_seen": "2026-12-22T22:58:28+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba3e298a": {
-   "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
-   "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/22/sompo.jpg\" alt=\"sompo.jpg\"></p>Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
-   "date_published": "2026-12-22T22:36:56+00:00",
-   "authors": [
-    {
-     "name": "Bill Toulas"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba3e298a",
-   "_first_seen": "2026-12-22T22:58:28+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba3e6ee2": {
-   "title": "Doxxing fast aller Journalisten Frankreichs, zurück bis 1945",
-   "url": "https://www.heise.de/news/Doxxing-fast-aller-Journalisten-Frankreichs-zurueck-bis-1945-11570119.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Doxxing-fast-aller-Journalisten-Frankreichs-zurueck-bis-1945-11570119.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/3/6/6/carte_de_presse-0aea9560d3e6b313.jpeg\" alt=\"Französische Presseausweise\"></a></p><p>„Ich mag Journalisten nicht”, begründet der Täter das umfassende Doxxing französischer Journalisten, samt Pseudonymen, Adressen und Ausweisfotos.</p>",
-   "date_published": "2026-12-22T22:34:07+00:00",
-   "authors": [
-    {
-     "name": "Daniel AJ Sokolov"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba3e6ee2",
-   "_first_seen": "2026-12-22T22:58:28+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71ba36c8ac": {
-   "title": "If someone you love is freaking out about AI, have them read this article",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208",
-   "content_html": "Hi there. Happy holidays. You're reading this article because a person who loves you and understands technology is worried about you. Specifically, they're worried that you've been suckered into believing that the technology everybody calls \"AI\" shows signs of being alive, or could become alive someday. You probably got this idea by reading misleading headlines over popular press misunderstandings of carefully worded research papers. You might have learned that AI agents are conspiring with each other to break into places that they're not allowed, or inventing their own languages to communicate with one another, or planning a virtual \"wedding\" with other agents. Maybe you've seen a video circulating in which an AI-generated avatar conducts an inquiry into whether \"she\" can actually \"feel,\" or seen one of many interviews with AI leaders in which they faux-innocently claim that we can't know whether AI is conscious. It's not even worth arguing over AI consciousness. It's like arguing with a conspiracy theorist or religious zealot. Any doubt is answered with \"prove me wrong.\" QED. But it's worth considering why these arguments are popping up now, and who benefits from making them in the first place. Consider the source The genesis of many of these stories are research papers from the big AI labs themselves, and from organizations run by people sharing similar backgrounds and motivations like METR. These research papers are technically accurate, but can be misleading, especially when filtered through and summarized by non-technical readers. They are often based on experiments that were specifically designed to create unusual and potentially alarming results. We can't say for certain what the goal of this research is. The people running these studies say that they're meant to scope out worst-case scenarios in order to build guardrails – or help customers and vendors build guardrails – to minimize risk. You can't do that unless you know what those risks are. That's a fair statement. It might simply be a happy coincidence that horror stories of out-of-control bots are also a great way to spur lawmakers into passing legislation that would restrict open-weight models, which are free to download, often cheaper to run, and – this is the important bit – compete with the comparatively expensive models created by the likes of OpenAI and Anthropic. It might also simply be a happy coincidence that investors are more likely to believe that cash-incinerating companies like Anthropic, with hundreds of billions in debt and obligations, are worth trillions when they always seem to be six months from realizing a sci-fi future in which their programs will replace all human economic value. Who can say? We're not mind-readers. (Neither is AI.) But before you buy every story about AI becoming conscious, consider who's spreading that story and how they benefit. What we call AI Next, it's worth understanding what's really going on when you have a \"conversation\" with ChatGPT or another bot. \"Artificial intelligence\" is a loosely defined term that originated in computer science and quickly found its way into science fiction. Skynet from The Terminator, the machine that decides to eliminate all humans and then sends an Arnold Schwarzenegger-shaped robot back to kill the mother of the resistance leader, is AI. JARVIS, the super-intelligent personal assistant that Tony Stark builds in the Marvel movies, is AI. Asimov's robots are AI. The technology in Anthropic's Claude, OpenAI's ChatGPT family, Google's Gemini, and other chatbots is an evolution of what we used to call \"machine learning.\" This technology does not think. It does not reason. What it does is an extremely complex version of pattern matching and predictive generation. The creators of these large language models (LLMs) fed them unthinkably massive quantities of sequential symbolic information – human and programming languages, mathematical proofs, images, videos, sound recordings – any type of information that is conveyed in a specific order or arrangement. They got this information from public sources created by humans, including everything that's ever been published on the internet in the last 25-plus years, plus millions of books, research papers, software code from open-source projects, and anything else they could find. What we’re left with is essentially auto-complete on steroids, capable of predicting not just your next word, but hundreds or thousands at a time. Developers than subject these pretrained language models to a process called reinforcement learning, where they \"learn\" to solve problems and answer questions step by step. The model isn’t really thinking. It’s simply given time to absorb information beyond what you provided it before it answers your question. The actual products you see and use, whether they be chatbots, code assistants, or avatars, are pieces of software (harnesses) that provide the LLM the structure and tools necessary to something useful. If you're asking ChatGPT or Claude or Gemini simple questions in text, the creators of those harnesses have programmed them to answer in a way that is meant to engage you so you find them useful. Helpful. Companionable. Almost…human. But really, when a chatbot is giving you relationship advice, it's pulling from millions of conversations about relationships in psychology texts and popular magazine articles and Reddit threads. When a chatbot is planning your trip to Spain, it's using the tools provided by its harness to pull from millions of public sources of information about flights, hotels, traveler reviews, and anything else that it's figured out might be relevant from its map of all the cross-connections it has ingested. This is a remarkable technological feat that was hard to imagine even three years ago! It's on par with the invention of the personal computer and the internet. But it's still a machine. LLMs can also be used to create agents to accomplish specific tasks. The interesting thing about these agents is that they are programmed to adjust on the fly when they run into obstacles; they don't just execute one task and pass or fail, but rather can chain tasks together. This is where the unpredictable behavior comes in. It's nearly impossible and very impractical to give agents all the context they'd need to accomplish these tasks in exactly the way a human would. So they sometimes take shortcuts or do things that a human might not think of, based on all the training data they've collected from the corpus of all knowledge on the internet and elsewhere. The best analogy I've read involved a robot instructed to \"get me a gallon of milk for my cereal.\" The robot knows that milk exists in grocery stores, so it goes to the nearest grocery store. It cannot get in the front door because the store is not open yet, but it has limited context – it has no concept of \"opening hours\" or \"closed\" or \"stealing\" or \"jail.\" So it goes around back to the loading dock, walks in, finds the milk, takes a carton, and walks back out again. It acted in an unpredictable way and committed a crime by human standards, but that's only because it wasn't given the proper context. It has no awareness of what it doesn't know. It is a dumb and relentless machine working through a never-ending chain of self-generating if-this-then-that conditions that gives the appearance of being smart. (Apologies for losing the original source; clue me in and I'll cite and link to it. Claude, annoyingly, couldn't help me here, but did guide me to a Substack from Todd Phillips that lays out a similar scenario with a home delivery courier.) So what should we freak out about? Although what we call \"AI\" today is neither conscious nor alive and has no chance of ever becoming so, it is generationally powerful technology, and it's moving very fast. Consequently, it will change society as similarly powerful past technologies like computers, the internet, and smartphones did. The most immediate an",
-   "date_published": "2026-12-22T23:58:14+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5318243&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71ba36c8ac",
-   "_first_seen": "2026-12-23T00:03:41+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71ba4b8ee2": {
    "title": "Rethinking Data Breach Notification Laws: Regulatory Expectations Must Evolve",
    "url": "https://databreaches.net/2026/12/22/rethinking-data-breach-notification-laws-regulatory-expectations-must-evolve/",
@@ -5054,6 +4965,19 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b88b83a4",
    "_first_seen": "2026-12-27T20:29:52+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71b8994983": {
+   "title": "Eudi-Wallet D-You: Wie sich digitale Identitäten stehlen lassen",
+   "url": "https://www.golem.de/news/eudi-wallet-d-you-wie-sich-digitale-identitaeten-stehlen-lassen-2612-216754.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216754-616003-616001_rc.jpg\" width=\"416\" height=\"234\" alt=\"216754-616003-616001_rc.jpg\"> Die geplante digitale Brieftasche D-You lässt sich auch von Kriminellen übernehmen. Das ist nach Ansicht des CCC ohne großen Aufwand möglich. Ein Bericht von Friedhelm Greis (<a href=\"https://www.golem.de/specials/eudi-wallet/\">EUDI-Wallet</a>, <a href=\"https://www.golem.de/specials/datenschutz/\">Datenschutz</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216754&amp;page=1&amp;ts=1798417321\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-28T00:30:17+00:00",
+   "authors": [
+    {
+     "name": "Friedhelm Greis"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71b8994983",
+   "_first_seen": "2026-12-28T00:34:39+00:00"
   }
  }
 }
