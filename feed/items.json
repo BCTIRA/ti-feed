@@ -1,45 +1,12 @@
 {
- "updated": "2026-12-29T05:43:12+00:00",
+ "updated": "2026-12-29T06:56:34+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-28T07:35:09+00:00",
-  "newest": "2026-12-29T04:43:50+00:00",
-  "new_items": 6
+  "oldest": "2026-12-28T07:36:18+00:00",
+  "newest": "2026-12-29T06:22:44+00:00",
+  "new_items": 1
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71baf8dbc3": {
-   "title": "Anzeige: Microsoft 365 datenschutzkonform konfigurieren und betreiben",
-   "url": "https://www.golem.de/news/anzeige-microsoft-365-datenschutzkonform-konfigurieren-und-betreiben-2612-216429.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216429-614281-614279_rc.jpg\" width=\"416\" height=\"234\" alt=\"216429-614281-614279_rc.jpg\">Wer Microsoft 365 DSGVO-konform betreiben will, muss Datenresidenz und Drittlandtransfers prüfen. Ein Workshop zeigt, welche technischen Möglichkeiten dafür bestehen. (<a href=\"https://www.golem.de/specials/golemakademie/\">Golem Karrierewelt</a>, <a href=\"https://www.golem.de/specials/serverapps/\">Server-Applikationen</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216429&amp;page=1&amp;ts=1798092901\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-24T06:22:02+00:00",
-   "authors": [
-    {
-     "name": "Golem Karrierewelt"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71baf8dbc3",
-   "_first_seen": "2026-12-24T06:25:25+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71baf9f2e9": {
-   "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-   "content_html": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. \n \nThe vulnerabilities are listed below - \n \n \n  CVE-2026-156441 (CVSS v3 score: 9.1) - A missing authentication for critical function",
-   "date_published": "2026-12-24T06:10:33+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiccndprJOyMDa3BrHE-Cs9_U9-k6j-BcCb8noZVao6gX0kzdOhBfi4TFTQYALxXlmSY9UxH5-QM1jvuPyQGWsYhi9pHJcrWRbXKRrI3F-facr8NsEbAwkvBj_Mhke88I11NOXjsZ5VI3u3LhntpLiuD-GSvvmG3AcKoTP9ZoSErIR6zWaEJKqG26KF3BRo/s1600/dv.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71baf9f2e9",
-   "_first_seen": "2026-12-24T06:25:25+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71baf260dc": {
    "title": "Elektroauto: Unsere Lieblingsautos 2026",
    "url": "https://www.golem.de/news/elektroauto-unsere-lieblingsautos-2026-2612-216545.html",
@@ -84,19 +51,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bafd3345",
-   "_first_seen": "2026-12-24T07:40:28+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71baff2051": {
-   "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
-   "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/02/API-security-risks.jpeg\" alt=\"API-security-risks.jpeg\"></p><p>Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October.</p> \n<p>The post <a href=\"https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/\">Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-24T06:40:32+00:00",
-   "authors": [
-    {
-     "name": "Eduard Kovacs"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71baff2051",
    "_first_seen": "2026-12-24T07:40:28+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e71b90b4747": {
@@ -4580,6 +4534,19 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bf393023",
    "_first_seen": "2026-12-29T05:43:12+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf311369": {
+   "title": "Anzeige: IT-Grundschutz in Unternehmen und Verwaltungen umsetzen",
+   "url": "https://www.golem.de/news/anzeige-it-grundschutz-in-unternehmen-und-verwaltungen-umsetzen-2612-216784.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216784-616166-616164_rc.jpg\" width=\"416\" height=\"234\" alt=\"216784-616166-616164_rc.jpg\">IT-Grundschutz hilft, Sicherheitsmaßnahmen zu prüfen und Risiken einzuschätzen. Ein Online-Workshop vermittelt die BSI-Methodik und endet mit einer Zertifikatsprüfung. (<a href=\"https://www.golem.de/specials/golemakademie/\">Golem Karrierewelt</a>, <a href=\"https://www.golem.de/specials/serverapps/\">Server-Applikationen</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216784&amp;page=1&amp;ts=1798524901\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-29T06:22:44+00:00",
+   "authors": [
+    {
+     "name": "Golem Karrierewelt"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf311369",
+   "_first_seen": "2026-12-29T06:56:34+00:00"
   }
  }
 }
