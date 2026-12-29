@@ -1,55 +1,12 @@
 {
- "updated": "2026-12-29T08:04:14+00:00",
+ "updated": "2026-12-29T08:57:57+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-28T08:29:35+00:00",
-  "newest": "2026-12-29T07:55:25+00:00",
-  "new_items": 7
+  "oldest": "2026-12-28T10:08:43+00:00",
+  "newest": "2026-12-29T08:49:03+00:00",
+  "new_items": 8
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71b90b4747": {
-   "title": "»Schlauer als Menschen« – OpenAI-Chef fordert Behörde zur KI-Regulierung auf",
-   "url": "https://www.spiegel.de/netzwelt/netzpolitik/schlauer-als-menschen-openai-chef-fordert-behoerde-zur-ki-regulierung-a-92ff8edb-0c53-46f1-8611-93b53031c99e#ref=rss",
-   "content_html": "Künstliche Intelligenz bricht aus Testumgebungen aus und täuscht Entwickler. OpenAI-Chef Sam Altman fordert nun eine Aufsicht, die KI-Systemen Grenzen setzt. Doch im Weißen Haus dürfte das auf wenig Gegenliebe stoßen.",
-   "date_published": "2026-12-24T08:39:09+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://cdn.prod.www.spiegel.de/images/d97d1a7c-f27d-411e-a346-c3df8e899844_w520_r2.08_fpx68.72_fpy48.99.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b90b4747",
-   "_first_seen": "2026-12-24T08:40:08+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71baf4599f": {
-   "title": "»Schlauer als Menschen«– OpenAI-Chef fordert Behörde zur KI-Regulierung auf",
-   "url": "https://www.spiegel.de/netzwelt/netzpolitik/schlauer-als-menschen-openai-chef-fordert-behoerde-zur-ki-regulierung-a-92ff8edb-0c53-46f1-8611-93b53031c99e#ref=rss",
-   "content_html": "Künstliche Intelligenz bricht aus Testumgebungen aus und täuscht Entwickler. OpenAI-Chef Sam Altman fordert nun eine Aufsicht, die KI-Systemen Grenzen setzt. Doch im Weißen Haus dürfte das auf wenig Gegenliebe stoßen.",
-   "date_published": "2026-12-24T08:29:25+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://cdn.prod.www.spiegel.de/images/d97d1a7c-f27d-411e-a346-c3df8e899844_w520_r2.08_fpx68.72_fpy48.99.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71baf4599f",
-   "_first_seen": "2026-12-24T08:40:08+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71baf6a37f": {
-   "title": "Anzeige: Geschäftsreise planen: Praktische Tipps für mehr Effizienz",
-   "url": "https://www.golem.de/news/anzeige-geschaeftsreise-planen-praktische-tipps-fuer-mehr-effizienz-2612-216618.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216618-615226-615224_rc.jpg\" width=\"416\" height=\"234\" alt=\"216618-615226-615224_rc.jpg\">Von der Buchung über Versicherung und Lounge bis zu Mobilität und Reisekosten: So holst du aus einer Geschäftsreise das Beste für dein Business raus. (<a href=\"https://www.golem.de/specials/reisen/\">Reisen</a>, <a href=\"https://www.golem.de/specials/wirtschaft/\">Wirtschaft</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216618&amp;page=1&amp;ts=1798099202\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-24T08:09:29+00:00",
-   "authors": [
-    {
-     "name": "American Express"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71baf6a37f",
-   "_first_seen": "2026-12-24T08:40:08+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71b90dc2a7": {
    "title": "Chipkrise: China erwägt schärfere Exportkontrollen für seltene Erden",
    "url": "https://www.golem.de/news/chipkrise-china-erwaegt-schaerfere-exportkontrollen-fuer-seltene-erden-2612-216717.html",
@@ -4594,6 +4551,117 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bf346eac",
    "_first_seen": "2026-12-29T08:04:14+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf42c80a": {
+   "title": "Datenübertragung: Hohle Glasfaser schickt 77,6 TBit/s über 249 Kilometer",
+   "url": "https://www.golem.de/news/datenuebertragung-hohle-glasfaser-schickt-77-6-tbit-s-ueber-249-kilometer-2612-216790.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216790-616188-616186_rc.jpg\" width=\"416\" height=\"234\" alt=\"216790-616188-616186_rc.jpg\">Die beteiligte Hochschule spricht von einer Weltpremiere. Ähnliche Versuche gab es in China allerdings schon vorher. (<a href=\"https://www.golem.de/specials/glasfaser/\">Glasfaser</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216790&amp;page=1&amp;ts=1798534021\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-29T08:49:03+00:00",
+   "authors": [
+    {
+     "name": "Nils Matthiesen"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf42c80a",
+   "_first_seen": "2026-12-29T08:57:57+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf42c807": {
+   "title": "PSWLoader: Mod macht natives Windows 11 auf der Playstation 5 möglich",
+   "url": "https://www.golem.de/news/pswloader-mod-macht-natives-windows-11-auf-der-playstation-5-moeglich-2612-216789.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216789-616183-616181_rc.jpg\" width=\"416\" height=\"234\" alt=\"216789-616183-616181_rc.jpg\">Die Playstation 5 Pro ist in Windows-Benchmarks 40 Prozent schneller als die Standard-Playstation. Beide funktionieren als Mittelklasse-PCs. (<a href=\"https://www.golem.de/specials/playstation-5/\">Playstation 5</a>, <a href=\"https://www.golem.de/specials/directx/\">DirectX</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216789&amp;page=1&amp;ts=1798533602\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-29T08:49:03+00:00",
+   "authors": [
+    {
+     "name": "Oliver Nickel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf42c807",
+   "_first_seen": "2026-12-29T08:57:57+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf431d39": {
+   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+   "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/08/PaperCut-print-management.jpeg\" alt=\"PaperCut-print-management.jpeg\"></p><p>PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution.</p> \n<p>The post <a href=\"https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/\">PaperCut Rolls Out Patches for Exploited Zero-Days</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-29T08:45:48+00:00",
+   "authors": [
+    {
+     "name": "Ionut Arghire"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf431d39",
+   "_first_seen": "2026-12-29T08:57:57+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf43d658": {
+   "title": "Apple: Update-Schleife bei Airpods Pro 3 füllt iPhone-Speicher",
+   "url": "https://www.golem.de/news/apple-update-schleife-bei-airpods-pro-3-fuellt-iphone-speicher-2612-216788.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216788-616179-616177_rc.jpg\" width=\"416\" height=\"234\" alt=\"216788-616179-616177_rc.jpg\">Wegen eines Update-Bugs können Apples Airpods Pro 3 den iPhone-Speicher mit Gigabyte an Daten füllen. Entkoppeln hilft vorläufig. (<a href=\"https://www.golem.de/specials/apple-airpods/\">Airpods</a>, <a href=\"https://www.golem.de/specials/apple/\">Apple</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216788&amp;page=1&amp;ts=1798533240\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-29T08:38:56+00:00",
+   "authors": [
+    {
+     "name": "Tobias Költzsch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf43d658",
+   "_first_seen": "2026-12-29T08:57:57+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf4d62aa": {
+   "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+   "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
+   "content_html": "<p>The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack.</p> \n<p>The post <a href=\"https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/\">Industrial Automation Giant Phoenix Contact Hit by Cyberattack</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-29T08:24:26+00:00",
+   "authors": [
+    {
+     "name": "Eduard Kovacs"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf4d62aa",
+   "_first_seen": "2026-12-29T08:57:57+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf4da46f": {
+   "title": "Citrix discloses breach, urges customers to rotate credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/10/09/Citrix.jpg\" alt=\"Citrix.jpg\"></p>Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
+   "date_published": "2026-12-29T08:21:56+00:00",
+   "authors": [
+    {
+     "name": "Sergiu Gatlan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf4da46f",
+   "_first_seen": "2026-12-29T08:57:57+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf4dbb95": {
+   "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+   "content_html": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. \n \nThe vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server. \n \nAccording to Pluto Security,",
+   "date_published": "2026-12-29T08:21:07+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjWd0uL7sGy1-VZQHmPolv98vhTACJphpWo-LFw5O7iSR9pFzRuII_-EdHZ6FqUIP39U5DFSpYNal1v5kr6OGT29aT94KTkkCBPMDvsDWiObj4PnCExOWYdn0o85fxgfqZiQZsbwztY7j5AbWbyhH-UTUycpLfNdo4jc9X6e2dGREp0_BOKa35JFnvqJ84j/s1600/byte.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf4dbb95",
+   "_first_seen": "2026-12-29T08:57:57+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf4f6d38": {
+   "title": "Cloudsouveränität und Migration: Rack & Stack 2027 zeigt praxisnahe Wege aus Cloudabhängigkeiten",
+   "url": "https://www.golem.de/news/cloudsouveraenitaet-und-migration-rack-stack-2027-zeigt-praxisnahe-wege-aus-cloudabhaengigkeiten-2612-216645.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216645-615358-615356_rc.jpg\" width=\"416\" height=\"234\" alt=\"216645-615358-615356_rc.jpg\">Auf der Golem-Konferenz könnt ihr erfahren, wie Netzwerke, Identitäten und offene Standards einen kontrollierbaren Cloudbetrieb ermöglichen. (<a href=\"https://www.golem.de/specials/digitalesouveraenitaet/\">Souveränität</a>, <a href=\"https://www.golem.de/specials/datenschutz/\">Datenschutz</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216645&amp;page=1&amp;ts=1798531322\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-29T08:06:17+00:00",
+   "authors": [
+    {
+     "name": "Mike Faust"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf4f6d38",
+   "_first_seen": "2026-12-29T08:57:57+00:00"
   }
  }
 }
