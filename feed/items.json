@@ -1,38 +1,12 @@
 {
- "updated": "2026-12-29T16:39:25+00:00",
+ "updated": "2026-12-29T17:27:26+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-28T22:43:02+00:00",
-  "newest": "2026-12-29T16:33:01+00:00",
-  "new_items": 3
+  "oldest": "2026-12-29T07:15:36+00:00",
+  "newest": "2026-12-29T17:27:04+00:00",
+  "new_items": 13
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71b93cbcea": {
-   "title": "Singapore Health Group Investigates Cyberattack",
-   "url": "https://databreaches.net/2026/12/24/singapore-health-group-investigates-cyberattack/",
-   "content_html": "Simon Yoon reports: Singapore public health care group NHG Health and national health technology agency Synapxe are investigating a cyberattack that may have involved artificial intelligence tools and allowed unauthorized access to information belonging to about 1.1 million people. The information potentially accessed includes names, contact details, national identification numbers, ages and administrative codes associated...",
-   "date_published": "2026-12-24T16:43:28+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b93cbcea",
-   "_first_seen": "2026-12-24T17:00:48+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b93cbce5": {
-   "title": "Melbourne Dental Clinic patients warned after two former staff steal private data",
-   "url": "https://databreaches.net/2026/12/24/melbourne-dental-clinic-patients-warned-after-two-former-staff-steal-private-data/",
-   "content_html": "Kate Stephenson reports: Melbourne Dental Clinic patients have been left blindsided after their patient data was secretly stolen in an internal data breach. Patients of the university’s Melbourne Dental Clinic in Carlton were notified on Wednesday night of a breach, but the clinic claimed a recent wave of cyber attacks were not to blame. “The...",
-   "date_published": "2026-12-24T16:43:28+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b93cbce5",
-   "_first_seen": "2026-12-24T17:00:48+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71b9368bd6": {
    "title": "Pentagon unveils new cyber strategy that highlights AI threats and opportunities",
    "url": "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/",
@@ -44,19 +18,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b9368bd6",
-   "_first_seen": "2026-12-24T17:44:43+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b93264fc": {
-   "title": "How Hackers Are Stealing Your Deepest Secrets and AI is Helping",
-   "url": "https://databreaches.net/2026/12/24/how-hackers-are-stealing-your-deepest-secrets-and-ai-is-helping/",
-   "content_html": "Tawnell D. Hobbs, Danielle Ivory, and Yanan Sun report: In June, a group of international cybercriminals unleashed an artificial intelligence agent on a small hospital in rural Missouri. The A.I. analyzed troves of data and found the most sensitive information: financials, employee files and thousands of medical records, including photos of naked patients. The hackers,...",
-   "date_published": "2026-12-24T17:02:40+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b93264fc",
    "_first_seen": "2026-12-24T17:44:43+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e71b93537e5": {
@@ -4869,6 +4830,198 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bf778a28",
    "_first_seen": "2026-12-29T16:39:25+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf8c4418": {
+   "title": "Akkuprobleme: Wie Tesla seine Autobatterien überwacht",
+   "url": "https://www.golem.de/news/akkuprobleme-wie-tesla-seine-autobatterien-ueberwacht-2612-216820.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216820-616317-616315_rc.jpg\" width=\"416\" height=\"234\" alt=\"216820-616317-616315_rc.jpg\">Der VW-Hacker Felix Domke hat nach einem Akkuproblem die Software seines Teslas analysiert. Gab es angebliche Selbstheilung wirklich? Ein Bericht von Friedhelm Greis (<a href=\"https://www.golem.de/specials/tesla/\">Tesla</a>, <a href=\"https://www.golem.de/specials/elektroauto/\">Elektroauto</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216820&amp;page=1&amp;ts=1798564921\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-29T17:27:04+00:00",
+   "authors": [
+    {
+     "name": "Friedhelm Greis"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf8c4418",
+   "_first_seen": "2026-12-29T17:27:26+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf8c6464": {
+   "title": "iOS, iPadOS, Android: Claude baut Home Screen Widgets",
+   "url": "https://www.heise.de/news/iOS-iPadOS-Android-Claude-baut-Home-Screen-Widgets-11568942.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/iOS-iPadOS-Android-Claude-baut-Home-Screen-Widgets-11568942.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/7/7/0/videoframe_9523_effekt_vignette-17c0ac45113e7dab.png\" alt=\"Claude-App mit Widget-Generator\"></a></p><p>Die mobile Claude-App kommt mit einer neuen Funktion, die per Prompting eigene Widgets baut. Diese können dann sofort verwendet werden.</p>",
+   "date_published": "2026-12-29T17:26:08+00:00",
+   "authors": [
+    {
+     "name": "Ben Schwan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf8c6464",
+   "_first_seen": "2026-12-29T17:27:26+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf8c6463": {
+   "title": "40C3: Privatsphäre ist kein Selbstzweck",
+   "url": "https://www.heise.de/news/40C3-Privatsphaere-ist-kein-Selbstzweck-11573133.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/40C3-Privatsphaere-ist-kein-Selbstzweck-11573133.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/8/5/3/Screenshot_from_2026-12-29_16-58-54-36b45882ec15560f.png\" alt=\"Eine Folie aus der Präsentation von Carmela Troncoso, die davor warnt, dass Privatsphärenschutz bei Onlinewerbung die Nutzer selbst nicht schütze. Daneben ist Carmela Troncoso zu sehen.\"></a></p><p>Wer nur Privatheit fordert, verhindert noch keinen Schaden, warnt Carmela Troncoso auf dem 40C3.</p>",
+   "date_published": "2026-12-29T17:26:08+00:00",
+   "authors": [
+    {
+     "name": "Sylvester Tremmel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf8c6463",
+   "_first_seen": "2026-12-29T17:27:26+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf8c6461": {
+   "title": "Cyberattacke auf Dienstleister enthüllt Kontakte von Union und AfD",
+   "url": "https://www.heise.de/news/CleverReach-Kontakte-von-unter-anderem-AfD-und-Union-ausgeleitet-11573137.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/CleverReach-Kontakte-von-unter-anderem-AfD-und-Union-ausgeleitet-11573137.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/8/5/5/shutterstock_680078968-630ceadbe35732f6.jpeg\" alt=\"Ein stilisierter Bildschirm auf dem ein Fenster angibt &quot;Exploit successfull&quot;.\"></a></p><p>Bei einem Angriff auf den Dienstleister CleverReach wurden Daten entwendet. Betroffen sind auch mehrere Fraktionen deutscher Parteien.</p>",
+   "date_published": "2026-12-29T17:26:08+00:00",
+   "authors": [
+    {
+     "name": "Nico Ernst"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf8c6461",
+   "_first_seen": "2026-12-29T17:27:26+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf8c6457": {
+   "title": "Geplanter Digital Networks Act: Angriff auf Netzneutralität und Privatsphäre",
+   "url": "https://www.heise.de/news/Dismantling-Net-Neutrality-Again-Kritik-am-geplanten-Digital-Networks-Act-11572556.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Dismantling-Net-Neutrality-Again-Kritik-am-geplanten-Digital-Networks-Act-11572556.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/5/6/5/bi-b601824a7e450368.jpeg\" alt=\"We value your heartbeat: This street &amp; its trusted third parties use sensing to improve experience.\"></a></p><p>Die EU verhandelt über eine Reform des Telekomrechts. Bürgerrechtler warnen vor dem Ende der Netzneutralität, „Mautstellen“ im Datenverkehr und 6G-Radar.</p>",
+   "date_published": "2026-12-29T17:26:08+00:00",
+   "authors": [
+    {
+     "name": "Marie-Claire Koch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf8c6457",
+   "_first_seen": "2026-12-29T17:27:26+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf8dce31": {
+   "title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
+   "url": "https://therecord.media/starlink-hack-vienna-students",
+   "content_html": "Two university students in Vienna who bought second-hand Starlink dishes found a way to seize control of one of the satellite terminals’ operating systems, earning a $100,000 bug bounty from SpaceX.",
+   "date_published": "2026-12-29T17:15:30+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/Wien_Space_X_1_395347c586.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf8dce31",
+   "_first_seen": "2026-12-29T17:27:26+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf8e588a": {
+   "title": "Claude: Anthropic zieht Überwachungsfunktion nach Spyware-Vorwürfen zurück",
+   "url": "https://www.heise.de/news/Claude-Anthropic-zieht-Ueberwachungsfunktion-nach-Spyware-Vorwuerfen-zurueck-11573129.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Claude-Anthropic-zieht-Ueberwachungsfunktion-nach-Spyware-Vorwuerfen-zurueck-11573129.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/8/5/1/shutterstock_2755945563-b430354074a5e07a.jpeg\" alt=\"Das Claude-Logo von Anthropic auf einem Smartphone-Bildschirm.\"></a></p><p>Nutzer entdeckten ein mutmaßliches Überwachungsprogramm im Code von Claude Desktop. Anthropic räumt Fehler ein und entfernt die Funktion per Update.</p>",
+   "date_published": "2026-12-29T17:11:30+00:00",
+   "authors": [
+    {
+     "name": "Niklas Engelking"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf8e588a",
+   "_first_seen": "2026-12-29T17:27:26+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf8e5887": {
+   "title": "CleverReach: Kontakte von unter anderem AfD und Union ausgeleitet",
+   "url": "https://www.heise.de/news/CleverReach-Kontakte-von-unter-anderem-AfD-und-Union-ausgeleitet-11573137.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/CleverReach-Kontakte-von-unter-anderem-AfD-und-Union-ausgeleitet-11573137.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/8/5/5/shutterstock_680078968-630ceadbe35732f6.jpeg\" alt=\"Ein stilisierter Bildschirm auf dem ein Fenster angibt &quot;Exploit successfull&quot;.\"></a></p><p>Bei einem Angriff auf den Dienstleister CleverReach wurden Daten entwendet. Betroffen sind auch mehrere Fraktionen deutscher Parteien.</p>",
+   "date_published": "2026-12-29T17:11:30+00:00",
+   "authors": [
+    {
+     "name": "Nico Ernst"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf8e5887",
+   "_first_seen": "2026-12-29T17:27:26+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf8e5886": {
+   "title": "„Dismantling Net Neutrality Again“: Kritik am geplanten Digital Networks Act",
+   "url": "https://www.heise.de/news/Dismantling-Net-Neutrality-Again-Kritik-am-geplanten-Digital-Networks-Act-11572556.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Dismantling-Net-Neutrality-Again-Kritik-am-geplanten-Digital-Networks-Act-11572556.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/5/6/5/bi-b601824a7e450368.jpeg\" alt=\"We value your heartbeat: This street &amp; its trusted third parties use sensing to improve experience.\"></a></p><p>Die EU verhandelt über eine Reform des Telekomrechts. Bürgerrechtler warnen vor dem Ende der Netzneutralität, „Mautstellen“ im Datenverkehr und 6G-Radar.</p>",
+   "date_published": "2026-12-29T17:11:30+00:00",
+   "authors": [
+    {
+     "name": "Marie-Claire Koch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf8e5886",
+   "_first_seen": "2026-12-29T17:27:26+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf8ef1e2": {
+   "title": "(g+) Security: Wie KI das Kräfteverhältnis zwischen Banken und Hackern verändert",
+   "url": "https://www.golem.de/news/security-wie-ki-das-kraefteverhaeltnis-zwischen-banken-und-hackern-veraendert-2612-216810.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216810-616271-616269_rc.jpg\" width=\"416\" height=\"234\" alt=\"216810-616271-616269_rc.jpg\">Die Financial Times hat mit Bankmanagern und Sicherheitsexperten über Systemausfälle und überlastete IT-Teams gesprochen. Unsere Leseempfehlung. Von Tabby Kinder (<a href=\"https://www.golem.de/specials/security/\">Security</a>, <a href=\"https://www.golem.de/specials/bitcoin/\">Bitcoin</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216810&amp;page=1&amp;ts=1798563601\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-29T17:07:15+00:00",
+   "authors": [
+    {
+     "name": "Tabby Kinder"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf8ef1e2",
+   "_first_seen": "2026-12-29T17:27:26+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf892477": {
+   "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+   "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+   "content_html": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. \n \nThe cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting Gemini models. \n \n\"The attacker exploited a vulnerability involving an employee",
+   "date_published": "2026-12-29T16:51:14+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhE9QFtTmjKb5SuLFh7Q7spn_TsGsve0uD5MrPQfQNqhYyzHMxoQfCVGKJw8wm8v99RImL66TwSF2wvLsq1Ag4sKdQwO4bcC4SFz8GJ4tMxlDodX-K695o6XKPvcFXES97q6KGcY57tQoJigaKAplM8w9so7l4dr_-TWFweWD_hwA80S4m3mEbbUyUHdMq5/s1600/gemini-code.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf892477",
+   "_first_seen": "2026-12-29T17:27:26+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf892468": {
+   "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+   "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+   "content_html": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. \n \nIn a statement posted today, the artificial intelligence (AI) company said it discontinued what it described as a \"fraud prevention test\" that was run on less than 10% of Free, Pro, Max, and Ultra accounts.",
+   "date_published": "2026-12-29T16:51:14+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9nyTdbG-fq6iN5KJYG5VZmL4FCPyFjr8IciYaIbJXtyMvm75GKZdDnmhAh7hpwJCGgQye9VvOEPAQIQniiY8ITckTKISSJrhALWcckerUxpDhWfmYGTCc0PcDA5mWI5yJ9BMSnu3dQH2hM6k61Q02YPti5cJ7j7BCfSFJGWspFBKkDETuPxgUDB2FMBoS/s1600/claude-ai.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf892468",
+   "_first_seen": "2026-12-29T17:27:26+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf89245f": {
+   "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+   "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+   "content_html": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them. \n \nThe flaw can allow an attacker with admin rights inside a virtual machine to run code on the host machine itself. A reboot from inside the server does not count, and the provider says it will",
+   "date_published": "2026-12-29T16:51:14+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi8SlUaWVYy1PjYvrQMuTLc7Czj9mgLuKrAMqcO8uTcQxlD7NHprK8DlL_bW0r8XPwG287Rn89zqmoDvviqM4iy9-VLfvhDeuc9Mi1vPtD90y9rnTxO3oHdJIfnlvJVQHbwa_rlbAMKQAbxsTz62M0ZL5Mn9LPs7yhc4lLSJdlNWm36nMsISZ2zgKrF3uo/s1600/servers.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf89245f",
+   "_first_seen": "2026-12-29T17:27:26+00:00"
   }
  }
 }
