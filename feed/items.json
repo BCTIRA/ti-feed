@@ -1,40 +1,12 @@
 {
- "updated": "2026-12-29T17:27:26+00:00",
+ "updated": "2026-12-29T18:08:52+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-29T07:15:36+00:00",
-  "newest": "2026-12-29T17:27:04+00:00",
-  "new_items": 13
+  "oldest": "2026-12-29T07:55:25+00:00",
+  "newest": "2026-12-29T18:08:10+00:00",
+  "new_items": 5
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71b9368bd6": {
-   "title": "Pentagon unveils new cyber strategy that highlights AI threats and opportunities",
-   "url": "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/",
-   "content_html": "<p><img src=\"https://defensescoop.com/wp-content/uploads/sites/8/2023/12/Generative-AI.jpg\" alt=\"Generative-AI.jpg\"></p><p>The post <a href=\"https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/\">Pentagon unveils new cyber strategy that highlights AI threats and opportunities</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
-   "date_published": "2026-12-24T17:40:42+00:00",
-   "authors": [
-    {
-     "name": "Greg Otto"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b9368bd6",
-   "_first_seen": "2026-12-24T17:44:43+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b93537e5": {
-   "title": "Apply mitigations now for this unpatched Windows SMB bug",
-   "url": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418",
-   "content_html": "An unpatched flaw in Windows’ Server Message Block (SMB) implementation could allow attackers who intercept certain SMB traffic to read or change shared files without a server account. Microsoft warned that CVE-2026-126983, a nonce reuse weakness in SMB 3.1.1, affects multiple Windows 11 releases (versions 23H2 through 26H2), along with Windows Server 2022 and 2025. It listed the bug as publicly disclosed, with no known exploitation, and deemed exploitation “less likely.” “An attacker who can intercept SMB traffic for a session that negotiated AES-GMAC signing could forge signed SMB messages for that session,” Redmond warned in a Wednesday security advisory. “The attacker could then read, modify or delete files that the signed-in user can access.” Redmond acknowledged OpenAI Global Government Cyber CTO Dave Aitel and Stefan Metzmacher of the Samba Team in its advisory. Samba is the open source project that lets Linux and Unix systems use SMB to communicate with Windows. Microsoft said that it is developing a patch, but, in the meantime, urged organizations to apply one of three mitigations: Enforce SMB encryption, remove AES-GMAC from the signing algorithm order, or disable SMB Multichannel. The Windows giant also noted that “each mitigation trades some performance or functionality for protection, so customers should choose the option that fits their environment, with particular care for systems using SMB over RDMA.” This, we’re told, is because of a pre-existing issue in RDMA payload signing that causes a system bug check when a signing algorithm other than AES-GMAC is used. While there’s also a fix in the works for this issue, in the meantime, the only supported mitigation for systems using SMB over RDMA is to enforce SMB encryption. This option protects encrypted traffic against forged signatures - but the tradeoff is that clients without SMB 3.0 or later cannot connect. Option 2 - removing AES-GMAC from the signing algorithm order - should not be used on systems running SMB over RDMA because of the risk of a system bug check. This option prevents AES-GMAC from being selected during SMB2 NEGOTIATE. “When GMAC is not negotiated, the connection uses AES-CMAC (the next preferred algorithm), which is not vulnerable to nonce reuse because it is a PRF-based MAC,” Redmond explained. Microsoft’s disclosure also includes instructions for all three mitigation methods. Option 3 - disabling SMB Multichannel - prevents session binding entirely and thus eliminates the session-binding nonce reuse path. The downside, however, is that it significantly reduces performance in multi-NIC and RDMA environments and also disables SMB Direct. ®",
-   "date_published": "2026-12-24T17:52:43+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5274310&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b93537e5",
-   "_first_seen": "2026-12-24T18:20:07+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71b94e5f8b": {
    "title": "Exposed servers reveal how AI agents are going after the US government",
    "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
@@ -5022,6 +4994,73 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bf89245f",
    "_first_seen": "2026-12-29T17:27:26+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf8748ab": {
+   "title": "Google-KI Gemini: Angreifer stiehlt Code von Hydrogen und Carbon",
+   "url": "https://www.spiegel.de/netzwelt/google-ki-gemini-angreifer-stiehlt-code-von-hydrogen-und-carbon-a-7eae1428-9340-4491-bdeb-edd19875e493#ref=rss",
+   "content_html": "Ein Angreifer ist in eine Testumgebung von Google eingedrungen und hat Kopien des Codes der Modelle »Gemini 4 Hydrogen« und »Gemini 4 Carbon« erbeutet. Wie schwer der Schaden ist, bleibt unklar. US-Behörden ermitteln.",
+   "date_published": "2026-12-29T18:08:10+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/eb107f43-4a10-49ed-aaa5-ceb9c53747bb_w520_r2.08_fpx61.33_fpy50.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf8748ab",
+   "_first_seen": "2026-12-29T18:08:52+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf8034dc": {
+   "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+   "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/04/Gemini.jpeg\" alt=\"Gemini.jpeg\"></p><p>A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models.</p> \n<p>The post <a href=\"https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/\">Google Working to Identify Hacker Who Stole Gemini AI Code</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-29T18:00:28+00:00",
+   "authors": [
+    {
+     "name": "Eduard Kovacs"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf8034dc",
+   "_first_seen": "2026-12-29T18:08:52+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf8197c0": {
+   "title": "Hackers made off with Google’s AI code, company says in SEC disclosure",
+   "url": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/",
+   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2297807123.jpg\" alt=\"GettyImages-2297807123.jpg\"></p><p>Hackers broke into Google’s systems over the Christmas holiday, stealing code from two of its artificial intelligence models, including one focused on cybersecurity, the tech giant said in a disclosure to regulators Tuesday.</p> \n \n \n \n<p>The attackers obtained copies of Gemini 4 Hydrogen and Gemini 4 Carbon, Google <a href=\"https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm\">listed in a Securities and Exchange Commission</a> filing.</p> \n \n \n \n<p>Publicly disclosed incidents of hackers stealing code from AI makers are rare, but Google’s news arrived just a few days after French AI firm Mistral <a href=\"https://www.reuters.com/legal/government/frances-mistral-says-security-incident-hit-sandboxes-2026-12-27/\">notified customers</a> of a security incident with its Vibe chatbot and coding agent.</p> \n \n \n \n<p>The hackers exploited a vulnerability involving an employee credential to break in, Google said.</p> \n \n \n \n<p>“Google’s security teams blocked the attacker’s access to the testing environment,” it said in the SEC disclosure. “There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data. Google has seen no indication that the perpetrator accessed its other models — including its unreleased, next-generation offerings, and its products and operations continue to operate normally.”</p> \n \n \n \n<p>The company also said it was working with law enforcement to investigate the incident and find out who was behind it.</p> \n \n \n \n<p>Google didn’t say much else; for instance, including whether the stolen material included model weights or other specifics. The company also didn’t respond to a request for further details from CyberScoop Tuesday.</p> \n \n \n \n<p>Google released both Gemini 4 Hydrogen and Gemini 4 Carbon within days of one another in November. <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/\">Gemini 4 Carbon is</a> “our strongest model with frontier performance in cybersecurity capabilities and long-horizon agentic workflows across complex knowledge work, software engineering, and scientific reasoning,” it said upon its release, while Google <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/\">advertised Gemini 4 Hydrogen</a> as bringing “cutting-edge intelligence to everyone.”</p> \n \n \n \n<p>Fergal Glynn, chief marketing officer and AI security advocate at Mindgard, said the stolen copies could be valuable to hackers.</p> \n \n \n \n<p>“A copy gives attackers somewhere to practice without being seen,” Glynn said in an emailed statement. “Any model extracted today becomes a test bench for prompt injection, jailbreaks and evasion against the real deployment tomorrow.”</p> \n<p>The post <a href=\"https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/\">Hackers made off with Google’s AI code, company says in SEC disclosure</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
+   "date_published": "2026-12-29T17:48:31+00:00",
+   "authors": [
+    {
+     "name": "Tim Starks"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf8197c0",
+   "_first_seen": "2026-12-29T18:08:52+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf81a028": {
+   "title": "Anzeige: Ein lokales KI-Labor für IT und Cybersecurity einrichten",
+   "url": "https://www.golem.de/news/anzeige-ein-lokales-ki-labor-fuer-it-und-cybersecurity-einrichten-2612-216803.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216803-616243-616241_rc.jpg\" width=\"416\" height=\"234\" alt=\"216803-616243-616241_rc.jpg\">Ein lokales KI-Labor braucht passende Hardware und Modelle. Ein Online-Workshop zeigt die Einrichtung mit Ollama und Open WebUI. (<a href=\"https://www.golem.de/specials/golemakademie/\">Golem Karrierewelt</a>, <a href=\"https://www.golem.de/specials/serverapps/\">Server-Applikationen</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216803&amp;page=1&amp;ts=1798566301\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-29T17:48:16+00:00",
+   "authors": [
+    {
+     "name": "Golem Karrierewelt"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf81a028",
+   "_first_seen": "2026-12-29T18:08:52+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf82be9c": {
+   "title": "Following outcry, Anthropic removes encrypted ‘fingerprinting’ feature for user devices",
+   "url": "https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology/",
+   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-645699577-1.jpg\" alt=\"GettyImages-645699577-1.jpg\"></p><p>Anthropic has removed a “system fingerprinting” check that was quietly embedded in Anthropic apps and collecting data on users.</p> \n \n \n \n<p>The feature, which Anthropic described as an “anti-fraud prevention test” meant to inspect devices and identify users selling or trading access to their accounts, was initially discovered by users, some of whom accused Anthropic of embedding “spyware” in their apps.</p> \n \n \n \n<p>The inspection module, which was encrypted, collected a range of data on an user’s device. One post on X, which received a direct response from an Anthropic employee, showed the feature collected over 130 different data points, including location and language settings, device identifiers, computer hardware specifications, operating system information, runtime environment and others.</p> \n \n \n \n<p>Initially, Addy Osmani, a member of Anthropic’s technical staff, <a href=\"https://x.com/addyosmani/status/2137276318526148657\">told the user</a> “This was a test on some Claude Desktop accounts to help us catch account farms and people who resell access to Claude, which is against our policy.”</p> \n \n \n \n<p>“It didn’t read your chats and we’ve turned off the test,” Osmani said. “We’ll share more about how it works if we decide to make this part of our abuse prevention.”</p> \n \n \n \n<p>But as questions continued around the breadth of information being collected, and Anthropic’s decision opted to encrypt the module, Osmani <a href=\"https://x.com/addyosmani/status/2137782466043654191\">issued</a> a more direct apology while acknowledging the episode had impacted the “trust” that consumers have around Anthropic’s privacy commitments.</p> \n \n \n \n<p>“I want to say that we’re sorry,” Osmani wrote on X Tuesday. “This system fingerprinting check in the Claude apps is something we should have been way more transparent about and the code was broader than it needed to be. That wasn’t okay at all, whatever our reasons were.”</p> \n \n \n \n<p>While emphasizing that humans made the decision to ship the code, Osmani said Anthropic is reviewing its processes and will still need “to test ways to prevent fraud” but needs to be more transparent.</p> \n \n \n \n<p>“I know some of you trust us less now,” wrote Osmani. “I get it and an apology won’t fix that alone.”</p> \n \n \n \n<p>CyberScoop has reached out to Anthropic for further information and comment.</p> \n \n \n \n<p>According to a Monday <a href=\"https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude\">blog</a> post from Anthropic, the module was used in tests across “fewer than 10%” of its Free, Pro, Max and Ultra accounts and was done in response to a surge in bulk-sale of Claude user accounts to foreign countries or individuals, something that goes against the company’s terms of service.</p> \n \n \n \n<p>The blog states that Anthropic has “ended the test for everyone” and is deleting the collected data.</p> \n \n \n \n<p>“Preventing fraud is important, but with this test we added code to our app that led to confusion about what data we were collecting, and why,” the blog stated. “While our intention was only to gather limited data that would help us prevent abuse, this code was broader than the test required, and could have allowed for access to data that we did not collect.”</p> \n<p>The post <a href=\"https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology/\">Following outcry, Anthropic removes encrypted ‘fingerprinting’ feature for user devices</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
+   "date_published": "2026-12-29T17:38:55+00:00",
+   "authors": [
+    {
+     "name": "djohnson"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf82be9c",
+   "_first_seen": "2026-12-29T18:08:52+00:00"
   }
  }
 }
