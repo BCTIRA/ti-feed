@@ -1,25 +1,12 @@
 {
- "updated": "2026-12-29T14:15:17+00:00",
+ "updated": "2026-12-29T15:03:13+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-28T17:03:38+00:00",
-  "newest": "2026-12-29T14:14:51+00:00",
-  "new_items": 10
+  "oldest": "2026-12-28T18:47:23+00:00",
+  "newest": "2026-12-29T14:56:06+00:00",
+  "new_items": 6
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71b92cfa69": {
-   "title": "Anthropic Claude Code: Planen dauert bald länger als Programmieren",
-   "url": "https://www.golem.de/news/anthropic-claude-code-planen-dauert-bald-laenger-als-programmieren-2612-216711.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216711-615682-615680_rc.jpg\" width=\"416\" height=\"234\" alt=\"216711-615682-615680_rc.jpg\">Boris Cherny von Anthropic meint, das Programmieren könnte schon bald weniger Zeit kosten als die Beantwortung der Frage, was überhaupt gebaut werden soll. (<a href=\"https://www.golem.de/specials/anthropic/\">Anthropic</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216711&amp;page=1&amp;ts=1798121882\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-24T14:19:09+00:00",
-   "authors": [
-    {
-     "name": "Andreas Donath"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b92cfa69",
-   "_first_seen": "2026-12-24T14:31:01+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71b9271ecc": {
    "title": "Withings U-Scan im Test: Smarte Urinanalyse für zu Hause",
    "url": "https://www.heise.de/bestenlisten/testbericht/withings-u-scan-im-test-smarte-urinanalyse-fuer-zu-hause/rg21l0m?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -72,125 +59,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b927c9e7",
-   "_first_seen": "2026-12-24T15:25:34+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b922790d": {
-   "title": "Kommentar zur KI-Kryptoanalyse: Nichts Genaues weiß man immer noch nicht",
-   "url": "https://www.heise.de/meinung/Kommentar-zur-KI-Kryptoanalyse-Nichts-Genaues-weiss-man-immer-noch-nicht-11570649.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/meinung/Kommentar-zur-KI-Kryptoanalyse-Nichts-Genaues-weiss-man-immer-noch-nicht-11570649.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/6/1/1/overlay-mixer-20261223-173541-d2fbd6bd14f4b2b8.png\" alt=\"\"></a></p><p>Zwei KI-generierte Paper heizen die Gerüchteküche um möglicherweise gebrochene ECC weiter an. Kathrin Stoll fragt sich: Ist das die Zukunft der Forschung?</p>",
-   "date_published": "2026-12-24T14:42:29+00:00",
-   "authors": [
-    {
-     "name": "Kathrin Stoll"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b922790d",
-   "_first_seen": "2026-12-24T15:25:34+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b9234430": {
-   "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-   "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-   "content_html": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. \n \nGuardio Labs, which shared its findings with The Hacker News ahead of publication, said the payment pages are associated with portals for parking fines, utility",
-   "date_published": "2026-12-24T14:35:17+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhaYXd2E1EcP8_1r5lOWK0Ju6qGo_Q7Be2_BqYeI96O0JtIdzmKlLxWD0qcIZdzTfaB9Oc7-E7RpQa8IlRbylpmKrmXz_w7nbczXdacm45U7gwJtKKO14vWCPeryNsPwC3LmYJUvDSj0RhJ_ol1WCcOQt7PjSwl_HNv8jpdufvjiGJNv-8nP1exU_NVrFZz/s1600/payment-skimmer.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b9234430",
-   "_first_seen": "2026-12-24T15:25:34+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b923440b": {
-   "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-   "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-   "content_html": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. \n \nThe people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of which time zone they worked in just by keeping track of when they replied. \n \nThat leaves the",
-   "date_published": "2026-12-24T14:35:17+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgedg8ykBoqnn0qPRnIXEJmTrq3u_WXwrjYSUB7-65yawtiIkvBOTkbojHlQ_91Li0yX14ktlxyOGTFLEQHCAg8tXVQluHDcgigRg-KsZYFmia3uNwyBCaHHGkf8AwZtk7FP8XXlN6XDN2A4dLJs6ciWjkF-OUpKAjL-Ca33UqSt1D5jNiQ4cuv2A7CPuDc/s1600/thday.png"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b923440b",
-   "_first_seen": "2026-12-24T15:25:34+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b923599a": {
-   "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
-   "url": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
-   "content_html": "Security culture works best when the dull, essential routines become the easiest thing for people to do.",
-   "date_published": "2026-12-24T14:34:56+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltc7b6e3fa835daba6/6b2c208f41cbf41d5ea3816e/boring-easy-freshsplash-getty-1496098052.jpg?width=1600&amp;quality=80&amp;disable=upscale"
-    }
-   ],
-   "authors": [
-    {
-     "name": "Chris Skipworth"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b923599a",
-   "_first_seen": "2026-12-24T15:25:34+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b9235988": {
-   "title": "F5 Bets Agent Intent will Become a Critical Security Control",
-   "url": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
-   "content_html": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
-   "date_published": "2026-12-24T14:34:56+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltd945eed336ba764e/682dca17e1e69c4d0b21f2b8/permissions-Cybrain-AdobeStock.png?width=1600&amp;quality=80&amp;disable=upscale"
-    }
-   ],
-   "authors": [
-    {
-     "name": "Jeffrey Schwartz"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b9235988",
-   "_first_seen": "2026-12-24T15:25:34+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b923a41d": {
-   "title": "Niederlande: Verkaufsverbot für Meta-Brillen, Verarbeitungsverbot für Bilddaten",
-   "url": "https://www.heise.de/news/Niederlande-Verkaufsverbot-fuer-Meta-Brillen-Verarbeitungsverbot-fuer-Bilddaten-11571571.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Niederlande-Verkaufsverbot-fuer-Meta-Brillen-Verarbeitungsverbot-fuer-Bilddaten-11571571.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/0/6/9/shutterstock_2397215569-7b8dcf5e6fb89ba5.jpeg\" alt=\"Nahaufnahme einer schwarzen Ray-Ban-Meta-Smart-Brille mit integrierter Kamera im Brillenrahmen und verspiegelten Gläsern auf einem Holztisch.\"></a></p><p>Wegen schwerer DSGVO-Verstöße und Risiken für die Privatsphäre stoppt ein Gericht in Amsterdam den Verkauf von Metas smarten Brillen.</p>",
-   "date_published": "2026-12-24T14:31:51+00:00",
-   "authors": [
-    {
-     "name": "Falk Steiner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b923a41d",
-   "_first_seen": "2026-12-24T15:25:34+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b923a417": {
-   "title": "Streit um Drohnen-Nutzung: SpaceX ändert Starlink-Regeln für Ukraine",
-   "url": "https://www.heise.de/news/SpaceX-Starlink-Tempolimit-in-Ukraine-teilweise-aufgehoben-11571553.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/SpaceX-Starlink-Tempolimit-in-Ukraine-teilweise-aufgehoben-11571553.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/0/6/0/shutterstock_2597107603-6de4333e0ce945e2.jpeg\" alt=\"Ukrainische Flagge, im Vordergrund ein Smartphone mit Starlink-Logo\"></a></p><p>Ein Starlink-Tempolimit sorgte für Aufruhr in der Ukraine. Betreiber SpaceX nimmt nun Stellung dazu und hebt Beschränkungen teilweise auf.</p>",
-   "date_published": "2026-12-24T14:31:51+00:00",
-   "authors": [
-    {
-     "name": "dpa"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b923a417",
    "_first_seen": "2026-12-24T15:25:34+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e71b93878e9": {
@@ -4943,6 +4811,93 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bf629174",
    "_first_seen": "2026-12-29T14:15:17+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf782c86": {
+   "title": "HPE boss says there's no AI bubble, just a possible shortage of bottomless money",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/29/hpe-boss-says-theres-no-ai-bubble-just-a-possible-shortage-of-bottomless-money/5317461",
+   "content_html": "HPE chief executive Antonio Neri dismisses fears of an AI bubble, but warns the money needed to keep building infrastructure may not be limitless.  \"On the demand side, no bubble,\" Neri told The Register. \"The question is: is there an infinite amount of capital?\"  The financing question, he suggested, is \"who is willing to continue to add capital to the demand?\" Hand a cloud builder $2 billion, he added, and they will build a cloud because there are enough customers to fill it.  Investors are worried about how durable the cycle is and whether it has peaked. \"My view is that we have not reached the peak,\" he said, predicting \"strong demand through 2030.\" He pointed to Europe as one sign of demand. \"Europe, as a continent, said they're going to build 90 AI large clouds. Not all of them need to be a gigafactory. And when I think about that, that basically tells me Europe is now rallying behind this. They understand the criticality of it for many reasons.\" HPE reported [PDF] revenue of $46.7 billion for the year ended October 31, 2026, up 36 percent year on year. Cloud &amp; AI revenue rose 29 percent to $34.3 billion, while networking revenue increased 74 percent to $11.3 billion. Financing is nonetheless an \"area of concern\" for the AI industry with high interest rates in the US and inflation \"not yet contained,\" Neri added.  Investors also fear the circular nature of the AI industry, in which hyperscalers invest in model makers that then spend the money with their backers. Another worry is that too many neoclouds rely on too few customers for most of their business. Nscale, which relies on a single customer for more than 50 percent of its revenue, recently began a \"managed ramp-down of work\" at its Monarch Compute Campus in West Virginia. Full project financing has yet to be secured, and \"current market conditions are causing it to take more time.\" The sums required are vast. Oracle's mounting debt pile has raised questions over sustainability, and Gartner has warned that AI services are unlikely to generate enough revenue to cover the necessary capex. Consultants at Bain &amp; Company predict the industry needs to deliver $6 trillion in sales by 2031 to keep funding flowing. Microsoft shares fell 21 percent between November 4 and December 17 amid jitters over OpenAI's revenue, the company's AI capital expenditure ($126 billion in fiscal 2026), and the mother of all cloud outages. Meanwhile, Blackstone Digital Infrastructure Trust has agreed to acquire a 75 percent stake in two datacenter joint ventures with AWS in a transaction valued at approximately $5 billion. Some customers also have doubts. AI prices are relatively low and are forecast to rise, something Airbus is factoring into its budget plans. Catherine Jestin, executive vice president at Airbus, told The Register she suspects there is an AI bubble. \"The value that is created by AI in the real economy with the industries, with the services, is not at the level of the spend that is made in infrastructure and development, so there is a kind of disconnect,\" she said. Evidence of productivity gains remains mixed. In an EY poll of 21,500 staff in more than 70 countries and 19 sectors, nearly six in ten felt the time needed to verify an AI agent’s work negated any boost. Neri, who says he spends half of his working life talking to customers, suspects it is \"not the technology\" but \"the culture\" that \"holds people and companies behind.\" Of HPE's own investment in AI, he said: \"We are very comfortable in failing, you know this concept of fail fast and improve. Obviously, you have to have a control, but the demand [for AI] inside the company is insane.\" Is the industry doing a good enough job of explaining the productivity benefits? \"No, I don't think so. And I think that's because people are learning as we go, and this is where product marketing has to do a better job,\" he said. \"One of my pet peeves inside my own company is the connection between product management, which is the person that conceives the value proposition, and the product marketing who creates the marketing messaging about that value proposition.\" Gartner and Forrester have both written about AI pilots failing to reach production in these early days of adoption. \"If you go back in history, any major transformation has its starts and stops until you hit that inflection point,\" Neri said. He noted that it took more than a decade for train services to reach 100 million customers, or for landline networks to reach 50 million users. \"It took a version of a bot two months to get to 100 million users. I mean, it's unbelievable. The scale and the speed is totally different.\" Forrester researchers said in a November report that vendor spending on infrastructure was \"fanning fears of a bubble,\" a concern shared by the Bank of England, the IMF, and the Bank for International Settlements. \"An AI bubble isn't just a hyperscaler or investor issue,\" the authors wrote. \"Whether the bubble ends in a gentle deflation or a hard correction, it will reshape pricing and contracts and potentially trigger startup failures, acquisitions, and product discontinuations.\" The industry may want to buckle up for 2027. It could get bumpy. ®",
+   "date_published": "2026-12-29T14:56:06+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5317470&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf782c86",
+   "_first_seen": "2026-12-29T15:03:13+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf786b3f": {
+   "title": "Bitcoin: China erwägt Verbot für Herstellung von Krypto-Mining-Hardware",
+   "url": "https://www.golem.de/news/bitcoin-china-erwaegt-verbot-fuer-herstellung-von-krypto-mining-hardware-2612-216816.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216816-616293-616291_rc.jpg\" width=\"416\" height=\"234\" alt=\"216816-616293-616291_rc.jpg\">Laut einem Gesetzesentwurf könnten Herstellung, Verkauf und Lagerung von Bitcoin-Mining-Geräten in China verboten werden. (<a href=\"https://www.golem.de/specials/kryptomining/\">Kryptomining</a>, <a href=\"https://www.golem.de/specials/politik-recht/\">Politik</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216816&amp;page=1&amp;ts=1798555622\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-29T14:54:09+00:00",
+   "authors": [
+    {
+     "name": "Michael Linden"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf786b3f",
+   "_first_seen": "2026-12-29T15:03:13+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf790131": {
+   "title": "Hidden Claude Code data collector used on less than 10% of users",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/29/anthropic.jpg\" alt=\"anthropic.jpg\"></p>Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
+   "date_published": "2026-12-29T14:49:06+00:00",
+   "authors": [
+    {
+     "name": "Bill Toulas"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf790131",
+   "_first_seen": "2026-12-29T15:03:13+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf7a7901": {
+   "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
+   "url": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
+   "content_html": "Rapid deployment of AI has expanded enterprise attack surfaces with insecure MCP servers, over-privileged agents, and other issues that threat actors are all too eager to weaponize.",
+   "date_published": "2026-12-29T14:36:42+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt4c7f8bd3b9d5e81d/6b2c1f1bf60ce6cf63b66476/aitrend-Techa_Tungateja-Getty-2284440452.jpg?width=1600&amp;quality=80&amp;disable=upscale"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Rob Wright"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf7a7901",
+   "_first_seen": "2026-12-29T15:03:13+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf7ab15a": {
+   "title": "Saint-Jérôme: KI-Ampeln verursachen Stauchaos in kanadischer Kleinstadt",
+   "url": "https://www.golem.de/news/saint-jerome-ki-ampeln-verursachen-stauchaos-in-kanadischer-kleinstadt-2612-216817.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216817-616301-616299_rc.jpg\" width=\"416\" height=\"234\" alt=\"216817-616301-616299_rc.jpg\">In Saint-Jérôme ist es kurz vor Weihnachten zu einem Verkehrschaos gekommen. Die KI-Ampeln sind mittlerweile nachjustiert worden. (<a href=\"https://www.golem.de/specials/ki/\">KI</a>, <a href=\"https://www.golem.de/specials/verkehr/\">Verkehr</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216817&amp;page=1&amp;ts=1798554782\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-29T14:35:06+00:00",
+   "authors": [
+    {
+     "name": "Tobias Költzsch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf7ab15a",
+   "_first_seen": "2026-12-29T15:03:13+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf6471bc": {
+   "title": "Apple Intelligence nun in China – mit iOS 27.3 und Co.",
+   "url": "https://www.heise.de/news/Apple-Intelligence-nun-in-China-mit-iOS-27-3-und-Co-11568946.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Apple-Intelligence-nun-in-China-mit-iOS-27-3-und-Co-11568946.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/7/7/2/aufmacher-1798391576511-493c84b9381a06b9.png\" alt=\"Beispiel für Apple Intelligence in China\"></a></p><p>Nach mehr als zwei Jahren Wartezeit hat Apple seine ersten KI-Dienste im Reich der Mitte gestartet. Die Technik ist vergleichsweise veraltet.</p>",
+   "date_published": "2026-12-29T14:20:15+00:00",
+   "authors": [
+    {
+     "name": "Ben Schwan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf6471bc",
+   "_first_seen": "2026-12-29T15:03:13+00:00"
   }
  }
 }
