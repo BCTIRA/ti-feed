@@ -1,25 +1,12 @@
 {
- "updated": "2026-12-29T15:51:58+00:00",
+ "updated": "2026-12-29T16:39:25+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-28T21:08:27+00:00",
-  "newest": "2026-12-29T15:47:02+00:00",
-  "new_items": 7
+  "oldest": "2026-12-28T22:43:02+00:00",
+  "newest": "2026-12-29T16:33:01+00:00",
+  "new_items": 3
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71b93878e9": {
-   "title": "Top 10: Speicher für Balkonkraftwerk im Test – ohne Cloud, lokal steuerbar",
-   "url": "https://www.heise.de/bestenlisten/testsieger/top-10-speicher-fuer-balkonkraftwerk-im-test-ohne-cloud-lokal-steuerbar/9g7b03h?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p>Wir zeigen die besten Speicher für Balkonkraftwerke. Viele Modelle lassen sich inzwischen lokal über Home Assistant ansteuern.</p>",
-   "date_published": "2026-12-24T16:10:58+00:00",
-   "authors": [
-    {
-     "name": "heise online"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b93878e9",
-   "_first_seen": "2026-12-24T16:14:37+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71b93cbcea": {
    "title": "Singapore Health Group Investigates Cyberattack",
    "url": "https://databreaches.net/2026/12/24/singapore-health-group-investigates-cyberattack/",
@@ -44,59 +31,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b93cbce5",
-   "_first_seen": "2026-12-24T17:00:48+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b93d9f5d": {
-   "title": "Healthcare Sector Gets New AI-Focused Playbooks",
-   "url": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
-   "content_html": "Two new playbooks from the Coalition for Health AI aim to help healthcare organizations defend against AI attacks and strengthen security operations.",
-   "date_published": "2026-12-24T16:36:12+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt6b501fd239cea948/6a7205c2f2df87f4451c6c0b/Playbook(1800)_Ivelin_Radkov_Alamy.png?width=1600&amp;quality=80&amp;disable=upscale"
-    }
-   ],
-   "authors": [
-    {
-     "name": "Arielle Waldman"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b93d9f5d",
-   "_first_seen": "2026-12-24T17:00:48+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b93e0e1d": {
-   "title": "Frohe Weihnachten: Wir wünschen von Herzen erholsame und besinnliche Feiertage!",
-   "url": "https://www.heise.de/news/Frohe-Weihnachten-Wir-wuenschen-von-Herzen-erholsame-und-besinnliche-Feiertage-11561636.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Frohe-Weihnachten-Wir-wuenschen-von-Herzen-erholsame-und-besinnliche-Feiertage-11561636.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/0/7/0/shutterstock_2375147069-1c6fbde4e67bc720.png\" alt=\"Abstrakte Digitalgrafik mit einem Weihnachtsbaum und leuchtenden Kugeln auf dunklem Grund.\"></a></p><p>Die Redaktionen von heise wünschen eine erfreuliche, erholsame und friedliche Zeit zwischen den Jahren. Wir halten Sie in den kommenden Tagen auf dem Laufenden.</p>",
-   "date_published": "2026-12-24T16:31:04+00:00",
-   "authors": [
-    {
-     "name": "Martin Holland"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b93e0e1d",
-   "_first_seen": "2026-12-24T17:00:48+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b93eb771": {
-   "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
-   "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-   "content_html": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers. \n \nThe software company said it has been made aware of \"complex AI-generated multi-step attacks\" that are being developed and used against NG/MF servers as part of \"targeted exploitation\" efforts, citing information",
-   "date_published": "2026-12-24T16:24:49+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbOO2nAWAvhFG6OYJGzXgjFJDSiMdB-qNelq428tTButcyPqXPxsDvjRi9aCaVgJaLQQXqj4dx_yZMvOIH1_76Ut_U6dLCd3zKozwE6_5Od9hY9rGg4rqW_9v7b3hKYw0M09v149dhCfhUUp2KPhjHsfEeIse29ijqsnl0tSOS3fgF58TdD0K4mF4dTIhW/s1600/1000132130.png"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b93eb771",
    "_first_seen": "2026-12-24T17:00:48+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e71b9368bd6": {
@@ -4892,6 +4826,49 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bf7e6f78",
    "_first_seen": "2026-12-29T15:51:58+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf8b901e": {
+   "title": "Wyoming declares state of emergency after flood of cyberattacks",
+   "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/29/wyoming.jpg\" alt=\"wyoming.jpg\"></p>The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
+   "date_published": "2026-12-29T16:33:01+00:00",
+   "authors": [
+    {
+     "name": "Bill Toulas"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf8b901e",
+   "_first_seen": "2026-12-29T16:39:25+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf7479ec": {
+   "title": "Nordkorea: Geheimdienste melden Rekordbeute bei Kryptohacks",
+   "url": "https://www.spiegel.de/netzwelt/netzpolitik/seoul-geheimdienst-nis-meldet-rekordbeute-von-kim-jong-uns-hackern-a-6b74aaed-14f1-4c40-a554-afaf62ef82ea#ref=rss",
+   "content_html": "Das Regime in Pjöngjang soll in diesem Jahr virtuelle Vermögenswerte in Höhe von 6,5 Milliarden Euro gestohlen haben. Der Angriff auf die Kryptobörse Binance brachte dabei Rekordsummen ein.",
+   "date_published": "2026-12-29T16:26:20+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/568a02ec-6a6a-451c-842e-6031e4b14881_w520_r2.08_fpx48_fpy52.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf7479ec",
+   "_first_seen": "2026-12-29T16:39:25+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf778a28": {
+   "title": "Testing environment for two AI models penetrated by attacker, Google says",
+   "url": "https://therecord.media/google-gemini-cyberattack-ai",
+   "content_html": "A cyber intruder was able to exploit a vulnerability involving a Google employee credential to steal copies of the Gemini 4 Hydrogen and Gemini 4 Carbon AI models from a testing environment, the company said.",
+   "date_published": "2026-12-29T16:04:10+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/Google_1_86308e03b0.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf778a28",
+   "_first_seen": "2026-12-29T16:39:25+00:00"
   }
  }
 }
