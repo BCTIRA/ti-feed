@@ -1,58 +1,12 @@
 {
- "updated": "2026-12-29T06:56:34+00:00",
+ "updated": "2026-12-29T08:04:14+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-28T07:36:18+00:00",
-  "newest": "2026-12-29T06:22:44+00:00",
-  "new_items": 1
+  "oldest": "2026-12-28T08:29:35+00:00",
+  "newest": "2026-12-29T07:55:25+00:00",
+  "new_items": 7
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71baf260dc": {
-   "title": "Elektroauto: Unsere Lieblingsautos 2026",
-   "url": "https://www.golem.de/news/elektroauto-unsere-lieblingsautos-2026-2612-216545.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216545-615557-615555_rc.jpg\" width=\"416\" height=\"234\" alt=\"216545-615557-615555_rc.jpg\">Im Jahr 2026 haben wir bei Golem von Alfa Romeo bis Xpeng mehr als 30 Elektroautos getestet - das sind die Favoriten unserer drei Autoren. Von Tobias Költzsch, Friedhelm Greis und Dirk Kunde (<a href=\"https://www.golem.de/specials/elektroauto/\">Elektroauto</a>, <a href=\"https://www.golem.de/specials/psvita/\">PS Vita</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216545&amp;page=1&amp;ts=1798097402\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-24T07:32:12+00:00",
-   "authors": [
-    {
-     "name": "Tobias Költzsch"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71baf260dc",
-   "_first_seen": "2026-12-24T07:40:28+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71baf3a536": {
-   "title": "heise-Angebot: iX-Workshop: Sichere Softwareentwicklung – Schwachstellen erkennen und vermeiden",
-   "url": "https://www.heise.de/news/iX-Workshop-Sichere-Softwareentwicklung-Schwachstellen-erkennen-und-vermeiden-11550335.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/iX-Workshop-Sichere-Softwareentwicklung-Schwachstellen-erkennen-und-vermeiden-11550335.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/3/5/0/Sichere-Softwareentwicklung_ticker_1920x1080-1261a0ddbc36e68e.png\" alt=\"Schiff auf einem Fluss mit beleuchteten Ufern\"></a></p><p>Lernen Sie praxisnah, wie Sie Schwachstellen in Anwendungen gezielt vorbeugen und einen sicheren Entwicklungsprozess in Ihrem Unternehmen verankern.</p>",
-   "date_published": "2026-12-24T07:19:01+00:00",
-   "authors": [
-    {
-     "name": "Ilona Krause"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71baf3a536",
-   "_first_seen": "2026-12-24T07:40:28+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71bafd3345": {
-   "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-   "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-   "content_html": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. \n \nAn attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any files the signed-in user can access, without having an account on the server.",
-   "date_published": "2026-12-24T07:02:05+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjixtVS-S8PMc0nVQ04Htqshse1AlakB-hd0dax2NEHLVX5CsB-_l0Be57NO_PdTdC12VvJym4NyjjNBAkoJjUHI-2nmewYOOVKDwi7s2RLDRQeeTgeonzbR3HEZKEXHM2Xu6yQgxRGh7J_OtR2GdCG8GCIud-3nnX1zas4sYtiCeuqwCDnUwZ4er4obSk/s1600/windows-smb.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71bafd3345",
-   "_first_seen": "2026-12-24T07:40:28+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71b90b4747": {
    "title": "»Schlauer als Menschen« – OpenAI-Chef fordert Behörde zur KI-Regulierung auf",
    "url": "https://www.spiegel.de/netzwelt/netzpolitik/schlauer-als-menschen-openai-chef-fordert-behoerde-zur-ki-regulierung-a-92ff8edb-0c53-46f1-8611-93b53031c99e#ref=rss",
@@ -4547,6 +4501,99 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bf311369",
    "_first_seen": "2026-12-29T06:56:34+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf48823c": {
+   "title": "US-Angriff auf Kuba: Trumps kubanische Drohnen sind teilweise Spielzeug",
+   "url": "https://www.golem.de/news/us-angriff-auf-kuba-trumps-kubanische-drohnen-sind-teilweise-spielzeug-2612-216786.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216786-616170-616168_rc.jpg\" width=\"416\" height=\"234\" alt=\"216786-616170-616168_rc.jpg\">Die US-Regierung will mit Bildern kubanischer Waffen den Angriff auf das Land rechtfertigen. Die Fotos zeigen praktisch nur teure Spielzeuge. Ein Bericht von Andreas Donath (<a href=\"https://www.golem.de/specials/drohne/\">Drohne</a>, <a href=\"https://www.golem.de/specials/politik-recht/\">Politik</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216786&amp;page=1&amp;ts=1798530541\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-29T07:55:25+00:00",
+   "authors": [
+    {
+     "name": "Andreas Donath"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf48823c",
+   "_first_seen": "2026-12-29T08:04:14+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf497a51": {
+   "title": "Verbraucherschutz und KI: Metas KI-Agent Muse könnte sogar rückwirkend Geld kosten",
+   "url": "https://www.golem.de/news/verbraucherschutz-und-ki-metas-ki-agent-muse-koennte-sogar-rueckwirkend-geld-kosten-2612-216787.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216787-616175-616173_rc.jpg\" width=\"416\" height=\"234\" alt=\"216787-616175-616173_rc.jpg\">Die Verbraucherzentrale Niedersachsen mahnt Meta ab. Auch die Rechte des Konzerns beim Umgang mit persönlichen Daten in Muse stehen in der Kritik. (<a href=\"https://www.golem.de/specials/meta/\">Meta</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216787&amp;page=1&amp;ts=1798530001\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-29T07:45:10+00:00",
+   "authors": [
+    {
+     "name": "Ingo Pakalski"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf497a51",
+   "_first_seen": "2026-12-29T08:04:14+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf4b86fc": {
+   "title": "Sicherheitslücke im Texteditor: Vim-Bug - Textdatei kann Befehle ausführen",
+   "url": "https://www.golem.de/news/sicherheitsluecke-im-texteditor-vim-bug-textdatei-kann-befehle-ausfuehren-2612-216785.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216785-616156-616154_rc.jpg\" width=\"416\" height=\"234\" alt=\"216785-616156-616154_rc.jpg\">Eine Sicherheitslücke in Vim kann beim Öffnen einer präparierten Textdatei Systembefehle ausführen. Es gibt ein Update. (<a href=\"https://www.golem.de/specials/sicherheitsluecke/\">Sicherheitslücke</a>, <a href=\"https://www.golem.de/specials/debian/\">Debian</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216785&amp;page=1&amp;ts=1798528441\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-29T07:23:31+00:00",
+   "authors": [
+    {
+     "name": "Andreas Donath"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf4b86fc",
+   "_first_seen": "2026-12-29T08:04:14+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf344153": {
+   "title": "Silvester: Zehn Last-Minute-Erledigungen rund ums Handy und Internet",
+   "url": "https://www.spiegel.de/netzwelt/web/silvester-zehn-last-minute-erledigungen-rund-ums-handy-und-internet-a-6825b641-6245-4f1a-aab7-a15d4c32533e#ref=rss",
+   "content_html": "Fotos sichern, auf dem Smartphone ausmisten, Newsletter um- oder abbestellen: Zehn Anregungen aus dem Netzwelt-Ressort, was Sie in Sachen Technik zum Jahresende schnell noch erledigen könnten.",
+   "date_published": "2026-12-29T07:15:49+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/c4dd3ee3-9276-4d28-a7a5-99fdbf239b2d_w520_r2.08_fpx46.67_fpy50.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf344153",
+   "_first_seen": "2026-12-29T08:04:14+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf344762": {
+   "title": "heise-Angebot: iX-Workshop: Effizienter programmieren mit Claude Code",
+   "url": "https://www.heise.de/news/iX-Workshop-Effizienter-programmieren-mit-Claude-Code-11550483.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/iX-Workshop-Effizienter-programmieren-mit-Claude-Code-11550483.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/4/2/8/Hands-on-Claude-Code_ticker_1920x1080-61c759c53ec186c9.png\" alt=\"Stilisierte Oberfläche einer Leiterplatte mit blau leuchtenden Rechtecken, darüber orange leuchtende, eine stilisierte 3D-Variante des Logos von Anthropic Claude\"></a></p><p>Erfahren Sie, wie Sie Ihre Entwicklungsaufgaben mit Claude Code autonom bearbeiten lassen und Ihre Workflows mit KI-Agenten spürbar beschleunigen können.</p>",
+   "date_published": "2026-12-29T07:15:36+00:00",
+   "authors": [
+    {
+     "name": "Ilona Krause"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf344762",
+   "_first_seen": "2026-12-29T08:04:14+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf34475e": {
+   "title": "Geheimdienstreform ist „Träume für autoritäre Regierungen“: Klagen angekündigt",
+   "url": "https://www.heise.de/news/Geheimdienstreform-ist-Traum-fuer-autoritaere-Regierungen-Klagen-angekuendigt-11572792.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Geheimdienstreform-ist-Traum-fuer-autoritaere-Regierungen-Klagen-angekuendigt-11572792.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/6/8/3/Bildschirmfoto_2026-12-28_um_13.47.26_ausschnitt-af5bb1fabeb4b0b1.png\" alt=\"Franziska Görlitz auf dem 40C3 zum Überwachungsstaat\"></a></p><p>Kurz vor Inkrafttreten der Reform des Nachrichtendienstrechts kritisieren GFF und Reporter ohne Grenzen massive Grundrechtseingriffe und prüfen Beschwerden.</p>",
+   "date_published": "2026-12-29T07:15:36+00:00",
+   "authors": [
+    {
+     "name": "Marie-Claire Koch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf34475e",
+   "_first_seen": "2026-12-29T08:04:14+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf346eac": {
+   "title": "Autonomes Fahren: Tesla verkauft erstes Cybercab an Privatperson",
+   "url": "https://www.golem.de/news/autonomes-fahren-tesla-verkauft-erstes-cybercab-an-privatperson-2612-216782.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216782-616150-616148_rc.jpg\" width=\"416\" height=\"234\" alt=\"216782-616150-616148_rc.jpg\">Tesla hat erstmals ein Cybercab an eine Privatperson verkauft. Das autonome Auto kostet 29.990 US-Dollar. (<a href=\"https://www.golem.de/specials/cybercab/\">Cybercab</a>, <a href=\"https://www.golem.de/specials/boerse/\">Börse</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216782&amp;page=1&amp;ts=1798527901\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-29T07:13:55+00:00",
+   "authors": [
+    {
+     "name": "Andreas Donath"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf346eac",
+   "_first_seen": "2026-12-29T08:04:14+00:00"
   }
  }
 }
