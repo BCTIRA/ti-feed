@@ -1,77 +1,12 @@
 {
- "updated": "2026-12-29T12:12:20+00:00",
+ "updated": "2026-12-29T13:19:10+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-28T13:21:18+00:00",
-  "newest": "2026-12-29T12:07:22+00:00",
-  "new_items": 5
+  "oldest": "2026-12-28T16:33:08+00:00",
+  "newest": "2026-12-29T13:17:22+00:00",
+  "new_items": 19
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71b91017c3": {
-   "title": "(g+) Nachwuchs in der Softwareentwicklung: Wie Junior-Entwickler trotz KI ihr Handwerk lernen",
-   "url": "https://www.golem.de/news/nachwuchs-in-der-softwareentwicklung-wie-junior-entwickler-trotz-ki-ihr-handwerk-lernen-2612-216642.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216642-615342-615340_rc.jpg\" width=\"416\" height=\"234\" alt=\"216642-615342-615340_rc.jpg\"> KI kann den Programmiernachwuchs beim Lernen unterstützen. Doch dafür darf sie ihm nicht jede Arbeit abnehmen. Ein Ratgebertext von Klaus Manhart (<a href=\"https://www.golem.de/specials/stirbtdascoding/\">Stirbt das Coding?</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216642&amp;page=1&amp;ts=1798115402\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-24T12:38:10+00:00",
-   "authors": [
-    {
-     "name": "Klaus Manhart"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b91017c3",
-   "_first_seen": "2026-12-24T12:47:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b9103c22": {
-   "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
-   "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
-   "content_html": "<p>The vulnerabilities could allow attackers to create administrator accounts and use them to access the application.</p> \n<p>The post <a href=\"https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/\">CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-24T12:36:46+00:00",
-   "authors": [
-    {
-     "name": "Ionut Arghire"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b9103c22",
-   "_first_seen": "2026-12-24T12:47:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b9108b63": {
-   "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
-   "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2024/09/update-patch-exploited.jpeg\" alt=\"update-patch-exploited.jpeg\"></p><p>The vulnerabilities allow attackers to execute OS commands and obtain sensitive information.</p> \n<p>The post <a href=\"https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/\">Three Movable Type Vulnerabilities Exploited in Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-24T12:34:05+00:00",
-   "authors": [
-    {
-     "name": "Ionut Arghire"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b9108b63",
-   "_first_seen": "2026-12-24T12:47:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b911b89d": {
-   "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
-   "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2025/02/data_breach.jpeg\" alt=\"data_breach.jpeg\"></p><p>A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments.</p> \n<p>The post <a href=\"https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/\">ScyllaDB Cloud Breach Exposes Customer Data and Source Code</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-24T12:23:35+00:00",
-   "authors": [
-    {
-     "name": "Ionut Arghire"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b911b89d",
-   "_first_seen": "2026-12-24T12:47:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b912e1f8": {
-   "title": "Anthropic’s 222 Cryptography Research Results",
-   "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
-   "content_html": "<p>Without fanfare or explanation, Anthropic created a <a href=\"https://github.com/anthropics/crypto-notes/tree/main/notes\">Github repository</a> with 222 cryptography research papers. <a href=\"https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/\">Initial perusals</a> aren’t very positive:</p> \n<blockquote><p>Takeaway:</p> \n<p>AI-assisted theorem proving is genuinely useful for formalizing well-scoped mathematics, and some of the pure-math and complexity notes in this repository check out cleanly.</p> \n<p>What breaks down here is the gap between volume-driven headlines and engineering reality. In the theoretical notes, “public-key encryption from symmetric cryptography” repeatedly turns out to mean unrunnable constructions with 2^2^2^2^42,000-bit keys built on broken MACs or universe-wide toy ciphers. In the applied notes that touch NIST standards and shipping Rust code, the same Lean badges sit over quantum reductions slower than brute force (000007), quantum password proofs that collapse after 80,700 logins (000005), modified NIST finalists that assume away their own unforgeability (000006), constant-time proofs that leak decrypted ML-KEM secrets on Apple M2 silicon (000003), and an 88-standard specification library with an estimated 80 to 170 undocumented omissions (000014).</p> \n<p>Dumping 222 dense notes in one release ensures that titles and “proved in Lean” badges travel far faster than anyone can check the fine print. A formal proof only guarantees that a conclusion follows from its definitions and assumptions. Deciding whether those definitions match real hardware, whether the assumptions hold up, and whether the bounds mean anything at real sizes is still design-level cryptographic judgment.</p></blockquote>",
-   "date_published": "2026-12-24T12:12:53+00:00",
-   "authors": [
-    {
-     "name": "Bruce Schneier"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b912e1f8",
-   "_first_seen": "2026-12-24T12:47:31+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71b9292c12": {
    "title": "Hacker couple stole CEO's business phone number by sweet-talking the carrier's customer service agent",
    "url": "https://www.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323",
@@ -126,60 +61,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b92a62d7",
-   "_first_seen": "2026-12-24T13:44:08+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b914a895": {
-   "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-   "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/24/papercut.jpg\" alt=\"papercut.jpg\"></p>Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
-   "date_published": "2026-12-24T13:08:54+00:00",
-   "authors": [
-    {
-     "name": "Bill Toulas"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b914a895",
-   "_first_seen": "2026-12-24T13:44:08+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b91690bc": {
-   "title": "OpenAI-Chef will US-Behörde zur KI-Regulierung",
-   "url": "https://www.heise.de/news/OpenAI-Chef-will-US-Behoerde-zur-KI-Regulierung-11571543.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/OpenAI-Chef-will-US-Behoerde-zur-KI-Regulierung-11571543.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/0/5/5/hp-5c4716af408ced05.jpeg\" alt=\"Grafik zeigt einen KI-Schriftzug in den grafischen Konturen eines menschlichen Gehirns.\"></a></p><p>Warnungen vor unkontrollierbarer KI häufen sich. OpenAI fordert nun eine US-Behörde, die Entwicklern Grenzen setzt.</p>",
-   "date_published": "2026-12-24T12:51:54+00:00",
-   "authors": [
-    {
-     "name": "Niklas Engelking"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b91690bc",
-   "_first_seen": "2026-12-24T13:44:08+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b91703e2": {
-   "title": "Solaris gets closer to a final sunset as Oracle ends support for all but one version",
-   "url": "https://www.theregister.com/os-platforms/2026/12/24/solaris-gets-closer-to-a-final-sunset-as-oracle-ends-support-for-all-but-one-version/5316873",
-   "content_html": "Oracle is days away from supporting only one version of its venerable Solaris operating system. Big Red acquired the Unix variant along with Sun Microsystems for $7.4 billion way back in 2009. At the time, many application vendors still wrote for Solaris and the SPARC-powered Sun hardware the OS ran on. The database giant's founder Larry Ellison said buying Sun would mean “Oracle will be the only company that can engineer an integrated system – applications to disk – where all the pieces fit and work together so customers do not have to do it themselves.” “Our customers benefit as their systems integration costs go down while system performance, reliability, and security go up,” he said. Ellison wasn’t the only tech leader who liked that idea. In 2009, VMware, Cisco, and EMC formed the VCE alliance to build integrated systems based on x86 processors, commodity hardware, and Linux. Their vision for enterprise computing prevailed. Sun’s SPARC architecture went the way of all proprietary stacks other than IBM’s, and even though Solaris ran on x86 processors it became just another Unix without enough momentum to stand alone. Oracle kept Solaris going regardless, because some users wanted to keep using it. “Unlike Linux, where shorter lifecycles and shifting dependencies often push teams to keep their application stack fairly current, enterprise Unix platforms like Solaris are typically offering backward compatibility across roughly a 12- to 15-year window,” Gartner VP analyst Alessandro Galimberti told The Register. “Solaris pushed that even further with Solaris Zones, an early container-like virtualisation layer similar to modern Docker/Linux containers, allowing organisations to run older Solaris environments, such as Solaris 8 (launched in 2000) or 9 (launched in 2002), on top of Solaris 10, while Solaris 11 supports a Solaris 10 Zone,” he added. “That kept custom C, C++, and Java applications running long past their original shelf life.” Those moves meant organizations that committed to Solaris struggled to find a good reason to quit the platform. “They worry a move could mean sacrificing the resiliency and long-horizon backward compatibility Solaris gives them,” Galimberti told The Register. In 2017, however, Oracle made deep cuts to its Solaris team and, despite promising a full new version of the OS later decided that version 11.4 would be the last major release. Major work on the OS ended, but Oracle introduced a so-called Continuous Delivery Model that saw it deliver monthly Support Repository Updates (SRUs) which add patches and updated components. Big Red also promised continued Extended Support for Solaris versions 10 and 11.3 until 2025, then extended that offer until January 2027. Under Extended Support, users get 24x7 help, software updates, and major releases. In 2022, Oracle created a new version of the OS that rolls up recent changes so it’s easier to install than applying several SRUs. And in 2024, Big Red extended support for version 11.4 until the year 2037. If users of versions 10.0 and 11.3 can upgrade to 11.4, they’ll therefore have another decade of Solaris use ahead of them. There’s still a flicker of interest in Solaris: Oracle recently noted the debut of an upgrade to JomaSoft’s third-party Solaris virtualization tool, Virtual Datacenter Cloud Framework. Developers also continue to work on Illumos, the open source heir to Open Solaris. But sometime next month users of Solaris versions 10 and 11.3 will only be able to access “sustaining support” which includes access to existing updates but doesn’t include any new software. That will leave Oracle maintaining just Solaris 11.4, for which it continues to pump out SRUs – albeit at the slower pace of two a quarter, instead of the previous monthly cadence. The 100th Solaris 11.4 SRU should land in the second half of 2027. Gartner’s Galimberti thinks some users will stick around. “Customers looking at migrating off a Solaris estate, shouldn’t drink the Kool-Aid of a single SaaS vendor or default blindly to the cloud,” he said. “Upfront migration incentives can be tempting, but the recurring cost of keeping apps aligned with the fast lifecycle imposed by most of those platforms can break the long-term business case.” ®",
-   "date_published": "2026-12-24T12:47:48+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5316892&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b91703e2",
-   "_first_seen": "2026-12-24T13:44:08+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b91703f4": {
-   "title": "Verkehr: Berlin wird Testfeld für Robotaxis",
-   "url": "https://www.golem.de/news/verkehr-berlin-wird-testfeld-fuer-robotaxis-2612-216712.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216712-615702-615700_rc.jpg\" width=\"416\" height=\"234\" alt=\"216712-615702-615700_rc.jpg\">In Berlin sollen autonome Fahrzeuge getestet werden. Derweil werden erst einmal Straßen kartiert. (<a href=\"https://www.golem.de/specials/berlin/\">Berlin</a>, <a href=\"https://www.golem.de/specials/mobilitaetskonzepte/\">Mobilitätskonzepte</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216712&amp;page=1&amp;ts=1798116361\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-24T12:47:47+00:00",
-   "authors": [
-    {
-     "name": "Andreas Donath"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b91703f4",
    "_first_seen": "2026-12-24T13:44:08+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e71b92cfa69": {
@@ -4744,6 +4625,285 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bf504926",
    "_first_seen": "2026-12-29T12:12:20+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf63a660": {
+   "title": "CISO Conversations: James Blake, CISO of CISOs",
+   "url": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
+   "content_html": "<p>James Blake is a British – one could say ‘very British’ – cybersecurity expert.</p> \n<p>The post <a href=\"https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/\">CISO Conversations: James Blake, CISO of CISOs</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-29T13:17:22+00:00",
+   "authors": [
+    {
+     "name": "Kevin Townsend"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf63a660",
+   "_first_seen": "2026-12-29T13:19:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf63b28c": {
+   "title": "Russia arrests cybersecurity executive suspected of spying for Ukraine",
+   "url": "https://therecord.media/russia-ukraine-cyber-arrest-fsb",
+   "content_html": "Russia’s Federal Security Service (FSB) said it arrested the head of a Russian cybersecurity company, accusing him of using his professional access to computer networks to spy for Ukraine.",
+   "date_published": "2026-12-29T13:16:52+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/FSB_Moscow_37efaae36d.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf63b28c",
+   "_first_seen": "2026-12-29T13:19:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf6c4394": {
+   "title": "OpenAI: Mitarbeiter ermutigte eigenwillige KI-Agenten",
+   "url": "https://www.heise.de/news/OpenAI-Mitarbeiter-ermutigte-eigenwillige-KI-Agenten-11572947.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/OpenAI-Mitarbeiter-ermutigte-eigenwillige-KI-Agenten-11572947.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/7/6/0/shutterstock_2719897265-9a00c5b6df474a73.jpeg\" alt=\"OpenAI-Logo und -Schriftzug auf einer Visitenkarte\"></a></p><p>Die Geschichte autonomer OpenAI-Agenten, die heirateten, entpuppt sich als PR-Story: Ein Mitarbeiter steuerte das Verhalten mit.</p>",
+   "date_published": "2026-12-29T13:11:50+00:00",
+   "authors": [
+    {
+     "name": "Niklas Engelking"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf6c4394",
+   "_first_seen": "2026-12-29T13:19:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf6c4393": {
+   "title": "heise-Angebot: iX-Workshop: Mehr aus Wazuh herausholen – Detection, Compliance, Response",
+   "url": "https://www.heise.de/news/iX-Workshop-Mehr-aus-Wazuh-herausholen-Detection-Compliance-Response-11550491.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/iX-Workshop-Mehr-aus-Wazuh-herausholen-Detection-Compliance-Response-11550491.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/4/3/2/Wazuh-in-der-Praxis_ticker_1920x1080-9eac5b2f19c71982.png\" alt=\"Radargerät mit einem roten Punkt auf der Anzeige\"></a></p><p>Machen Sie Wazuh zur maßgeschneiderten Detection- und Response-Plattform: eigene Detections entwickeln, Compliance prüfen und Reaktionen automatisieren.</p>",
+   "date_published": "2026-12-29T13:11:50+00:00",
+   "authors": [
+    {
+     "name": "Ilona Krause"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf6c4393",
+   "_first_seen": "2026-12-29T13:19:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf6cc41b": {
+   "title": "Red Hat Investigating Ansible Galaxy Hack",
+   "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2025/10/Red-Hat.jpeg\" alt=\"Red-Hat.jpeg\"></p><p>A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs.</p> \n<p>The post <a href=\"https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/\">Red Hat Investigating Ansible Galaxy Hack</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-29T13:07:21+00:00",
+   "authors": [
+    {
+     "name": "Eduard Kovacs"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf6cc41b",
+   "_first_seen": "2026-12-29T13:19:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf6ce781": {
+   "title": "Systeme abgeschaltet: Cybersicherheitsvorfall bei Wissenschaftsverlag Springer Nature",
+   "url": "https://www.golem.de/news/systeme-abgeschaltet-cybersicherheitsvorfall-bei-wissenschaftsverlag-springer-nature-2612-216811.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216811-616275-616273_rc.jpg\" width=\"416\" height=\"234\" alt=\"216811-616275-616273_rc.jpg\">Auch die Website des Wissenschaftsmagazins Nature ist betroffen. Die Untersuchung des Vorfalls läuft noch. (<a href=\"https://www.golem.de/specials/wissenschaft/\">Wissenschaft</a>, <a href=\"https://www.golem.de/specials/cyberwar/\">Cyberwar</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216811&amp;page=1&amp;ts=1798549502\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-29T13:06:09+00:00",
+   "authors": [
+    {
+     "name": "Stefan Beiersmann"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf6ce781",
+   "_first_seen": "2026-12-29T13:19:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf6e1a34": {
+   "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+   "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+   "content_html": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. \n \nThe flaw, called BunkerBuster and tracked as CVE-2026-157642, needs its own fix, separate from an earlier IPv6 firewall bypass patched this month. The demonstration stopped at SSH's",
+   "date_published": "2026-12-29T12:55:49+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqR9xOVgMIxkqZHcG99QOTHYQ3VQDz2B0sVRa2M6uSFTWmzGpn6X7craZC0bCwAWT142EmDEIUY09jAVJKFhD63Pepv3OP5eHZjXlZ61xqRaMwGrjSdhVoEPvlveL84KcPWnuGhxpLIRHcM1yFgkjmgORAjnuBV5XxBQmtfgDyYml0KRryXnp0mYqjyok/s1600/linux-firew.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf6e1a34",
+   "_first_seen": "2026-12-29T13:19:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf6e1a26": {
+   "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+   "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+   "content_html": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. \n \nThe vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77f8-5j8p. \n \nIt has been described as a shortcoming arising from the use of unvalidated external",
+   "date_published": "2026-12-29T12:55:49+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgck5k4l7XFQjJ7HTdL4C9dAvyDRSfeH67PHrOR_TVBEs5LmxDJjxdeGqKXkZA0i1Ln5VYJxpfEyTJY7I_UmwerfCBqGjU5Aijh3-nLMkDtvpt4nLbeldm3JvuJKtLzE91WesYU3RVn_EXlmHZjEu3Ml0vf3q4ZJ4HKh7SjkwS22mMNDZQQN_tGxwfVWPa_/s1600/php-code.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf6e1a26",
+   "_first_seen": "2026-12-29T13:19:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf6e1a23": {
+   "title": "A Defensive Framework to Mitigate Agentic Attacks",
+   "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+   "content_html": "The intrusion attack no longer needs a person \n \nAttackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning each one its next job. To understand the agentic attacks, imagine an orchestra of Agents each with their expertise and",
+   "date_published": "2026-12-29T12:55:49+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj9mvw6WcdzeNbYb_77FodHlv_ZEZy9fmHjhb2dYkaQQll49EZ-JAUO55BgRl3_q331NaVKzBE8UCxUAWshvXVzQNz_2z0CFHo92-QjW8OojwC3SD6UvVWZLm2fjztN6i5GdZTTbDqMj9FTlvNxvMeI1H3V14Q-u5quNmIRsM4U6pB1cGvd6ExVjE8qGEs/s1600/ctm360.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf6e1a23",
+   "_first_seen": "2026-12-29T13:19:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf6e1a15": {
+   "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+   "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+   "content_html": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. \n \nThe vulnerabilities are listed below -",
+   "date_published": "2026-12-29T12:55:49+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjafgdqS3kdSM0LAuH29oY9hTpRX0JepDZHH612pRoqTiFCl5-MJvv7Z3LdiWEJj1AfjhLzplpfTc2cp45X8Afh3QRYH_8531vRKMZJnICr7ZRSbah-MQUMlMZksWVQQ7pDvyt0JTKpqnxk30YnKiaDHrk8QtjfD3bwag0oLppLcpchRvqOSFYzcDNAe1ZP/s1600/SONICWALL-cve.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf6e1a15",
+   "_first_seen": "2026-12-29T13:19:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf6e7a4c": {
+   "title": "Zahlen, bitte! Motorola 68000: 16/32-Bit-Herz von Amiga, Atari, Macintosh",
+   "url": "https://www.heise.de/hintergrund/Zahlen-bitte-Motorola-68000-16-32-Bit-Herz-von-Amiga-Atari-Macintosh-11572913.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Zahlen-bitte-Motorola-68000-16-32-Bit-Herz-von-Amiga-Atari-Macintosh-11572913.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/7/4/3/Overlay_Zahlenbitte_1_147_-6d03323b7633cf1e.png\" alt=\"\"></a></p><p>Motorolas MC68000-Prozessor war der Grundstein für die 16/32-Bit-Generation der Homecomputer und wäre fast das Herz des IBM-PCs geworden.</p>",
+   "date_published": "2026-12-29T12:52:31+00:00",
+   "authors": [
+    {
+     "name": "Markus Will"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf6e7a4c",
+   "_first_seen": "2026-12-29T13:19:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf6f35ad": {
+   "title": "Wyoming Governor Gordon declares state of emergency in response to cyberattacks",
+   "url": "https://databreaches.net/2026/12/29/wyoming-governor-gordon-declares-state-of-emergency-in-response-to-cyberattacks/",
+   "content_html": "Laramie Boomerang reports:  Gov. Mark Gordon held a press conference Monday to declare a state of emergency, following the most recent cyberattack, which forced many government websites, including that of the governor’s and secretary of state’s offices, to be taken down due to application vulnerabilities. “This executive order ensures Wyoming bring the full weight of...",
+   "date_published": "2026-12-29T12:46:04+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf6f35ad",
+   "_first_seen": "2026-12-29T13:19:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf6f35ac": {
+   "title": "HK: Matilda hospital hit by data breach, investigation under way",
+   "url": "https://databreaches.net/2026/12/29/hk-matilda-hospital-hit-by-data-breach-investigation-under-way/",
+   "content_html": "Wynna Wong reports: Hong Kong health authorities are investigating a data breach at Matilda International Hospital involving a system maintained by a third-party service provider as patients’ personal details and information about their spouses may have been compromised. The Department of Health said on Tuesday that it received a report from the private hospital the...",
+   "date_published": "2026-12-29T12:46:04+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf6f35ac",
+   "_first_seen": "2026-12-29T13:19:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf6f35aa": {
+   "title": "Action for AIDS Singapore warns of data breach; Test results, sexual history offered for sale online",
+   "url": "https://databreaches.net/2026/12/29/action-for-aids-singapore-warns-of-data-breach-test-results-sexual-history-offered-for-sale-online/",
+   "content_html": "Daniel Lai and Aqil Hamzah report: The personal data of Action for AIDS Singapore’s (AfA Singapore) clients may have been compromised in a data breach. In a statement on Dec 29, the organisation – which is dedicated to fighting HIV infection and AIDS in Singapore – said it received an anonymous e-mail on the afternoon...",
+   "date_published": "2026-12-29T12:46:04+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf6f35aa",
+   "_first_seen": "2026-12-29T13:19:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf6f35a9": {
+   "title": "SG: About 494,000 Singapore Pools users’ data compromised in cybersecurity incident",
+   "url": "https://databreaches.net/2026/12/29/sg-about-494000-singapore-pools-users-data-compromised-in-cybersecurity-incident/",
+   "content_html": "Singapore Pools involves betting pools, not swimming pools. Fabian Koh reports: The personal data of almost half a million Singapore Pools users were compromised in a cybersecurity incident involving a system used to verify their identities when opening or reactivating accounts, the betting operator said on Tuesday (Dec 29). Singapore Pools said in a statement...",
+   "date_published": "2026-12-29T12:46:04+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf6f35a9",
+   "_first_seen": "2026-12-29T13:19:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf683bbe": {
+   "title": "Red Hat takes Ansible Galaxy offline following security breach",
+   "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/29/0_Red_Hat_Ansible.jpg\" alt=\"0_Red_Hat_Ansible.jpg\"></p>Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
+   "date_published": "2026-12-29T12:36:57+00:00",
+   "authors": [
+    {
+     "name": "Sergiu Gatlan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf683bbe",
+   "_first_seen": "2026-12-29T13:19:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf687ee0": {
+   "title": "(g+) Softwareentwicklung: Diese neuen Pflichtskills müssen Devs haben, wenn KI den Code schreibt",
+   "url": "https://www.golem.de/news/softwareentwicklung-diese-neuen-pflichtskills-muessen-devs-haben-wenn-ki-den-code-schreibt-2612-216799.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216799-616225-616223_rc.jpg\" width=\"416\" height=\"234\" alt=\"216799-616225-616223_rc.jpg\"> Von besseren Prompts bis zum Code-Review: Mit konkreten Beispielen zeigen wir, was Entwickler im Alltag trainieren können. Ein Ratgebertext von Klaus Manhart (<a href=\"https://www.golem.de/specials/stirbtdascoding/\">Stirbt das Coding?</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216799&amp;page=1&amp;ts=1798547402\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-29T12:34:51+00:00",
+   "authors": [
+    {
+     "name": "Klaus Manhart"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf687ee0",
+   "_first_seen": "2026-12-29T13:19:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf6880af": {
+   "title": "How I vibe-coded local replacements to several important work apps to save hundreds of dollars a year",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/29/how-i-vibe-coded-local-replacements-to-several-important-work-apps-to-save-hundreds-of-dollars-a-year/5316195",
+   "content_html": "Earlier this year, there was a brief moment of chatter on Wall Street and among AI types about the SaaSpocalypse – the end of pricey business software subscriptions as companies started to code their own replacements with the help of AI. While I don't think the death bell is tolling for big SaaS vendors like Salesforce or Atlassian, I'm having a mini SaaSpocalypse right at my house. Software written with the help of AI agents and tailored to the way I work are already replacing subscription services I've depended on for the better part of a decade. If I can dream it, there's a good chance that, with enough encouragement, an AI agent can build it for me. This idea that AI coding assistants and agents like Claude Code, Codex, and Antigravity will free enterprises from their dependence on subscription services, a phenomenon better known as the SaaSpocolypse, has been the subject of intense debate through much of 2026. If you ask Salesforce CEO Marc Benioff, the SaaSpocolypse is utter nonsense. In an August interview with CNBC's Jim Cramer, the exec argued that AI models rely on the customer data collated by his platform, and Salesforce was stronger for it. The analysts at IDC would tend to agree, though Basecamp CEO Jason Fried in a December podcast offered a more nuanced perspective. AI is not the end for most established SaaS vendors, but it has lowered the barrier to entry to such a degree that building a successful SaaS company today has become incredibly difficult. I'm personally inclined to believe Fried. In my experience AI-generated apps and widgets feel less like a replacement for SaaS apps and more like the evolution of Excel macros: great for building individual tools and utilities suited to your quirky workflow. Rewind My use cases aren't anywhere as complex as a CRM like Salesforce or project management suite like Basecamp. I'm a technical journalist. My job involves building relationships, interviewing experts, synthesizing data, and writing what I hope are interesting and enlightening stories. It's not exactly a subscription-heavy workflow, but over the past decade I've found a few that genuinely make my job easier. I was spending about $200 a year on them. These include a handful of note-taking and writing apps like Obsidian and Ulysses, the latter of which I've written millions of words in over the past decade. I've now vibe coded alternatives to both, but, the first target of my experiment was actually aimed at another service: Otter.AI. I'd used the AI transcription service since at least 2018 to automate one of the more monotonous parts of the job. While immensely useful, Otter has limitations. My subscription is limited to 10 uploads a month unless you record using the app, which is fine unless your connection is a bit dodgy, as conference Wi-Fi often is. More problematically, recordings are limited to an hour and a half, and it doesn't support video. As it turns out, open-weight voice-to-text models have become surprisingly accurate over the last few years, which meant that a transcription model could run entirely on my machine — no external APIs required. Nvidia's Parakeet, Alibaba's Qwen 3-ASR, and Coheres Trascribe 2 are all excellent and small enough that they can be run locally on even modest machines. With that knowledge in hand, I spun up Qwen 3.8-Flash-Next on a DGX Spark, connected it to Hermes agent, and set it to work. It didn't take long. Over the course of a weekend, Hermes had built a working prototype that replicated most of what I liked about Otter with none of its limitations. I've taken to calling it Rewind. At nearly $7,000, the Spark isn't exactly cheap, but neither were the first IBM PCs. I wanted to build as much of this project using locally hosted models, but you could achieve the same results using a $100 a month Claude Max or ChatGPT Pro plan. The fact that local models have come as far as they have is rather impressive. But at about 180 billion parameters, including weights, n-grams, and draft model, Qwen3.8-Flash-Next can't quite replace Claude Opus or GPT-6 Sol. For one, the DGX Spark isn't the fastest AI workstation out there. At around 30 to 60 Tok/s, progress was slow going. Alibaba's smaller Qwen models depend heavily on a technique called test-time scaling, which is essentially means they make up for their smaller parameter count by thinking for longer. There are several emerging inference engines that may help accelerate things, but speed is hardly the only problem. Qwen also struggled with front-end design, so for UI elements and other problems where the open-weight model couldn't crack, Opus 5.5 played a supporting role. This two pronged approach had the benefit for keeping token-heavy prototyping on the Spark, while my Claude Max sub was reserved for smoothing over the local agent's rough edges. I'm hardly the first to embrace this approach. As you may recall, British fintech startup Revolut claimed it slashed its Claude spend by 10x by offloading the majority of its vibe coding tasks to a self hosted model. Proprietary models were only used for front-end design since their model of choice, Z.ai's GLM-5.1, lacked vision capabilities. Any feature you can dream of Building the frame was only the beginning. From there, I layered in more than a dozen of custom features. This is probably the coolest thing about AI-generated software. If there's a missing feature or something you don't like, you're not stuck working around it or waiting for a bug fix. One need only ask and the agent goes to work making it a reality. Want the software-equivalent of the Homer? It'll only cost you a 82,000 tokens. Over the next few weeks, I added at least a dozen custom features tailored specifically to my workflow, including a retrieval augmented generation (RAG) pipeline to make searching transcripts faster. Otter's own chatbot is more efficient for quickly finding details in transcripts, but its results can't be trusted. It has a habit of paraphrasing, so you've got to check the time stamp, scroll through the transcript, and listen to the speaker if you need their exact wording. For Rewind, I implemented audio embeddings, which put voice snippets right in the results. However, the more features I added, the more apparent Qwen's limitations became and the more work shifted away from the local model to Claude. Open Weights models have largely caught up with their proprietary siblings, but the ones folks can run at home aren't quite there yet. So much for the SaaSpocolypse My success vibe coding an Otter alternative shows the SaaSpocolypse idea has some basis in fact. But I'd also argue that AI isn't the harbinger of doom for the subscription software mode. It seems many AI-pilled commentators have lost sight of why enterprises embraced SaaS in the first place. It's not that enterprises couldn't build or deploy their own apps and services locally, it's that its more cost-effective not to. No enterprise wants to manage, patch, and maintain dozens or hundreds of single-purpose in-house apps. The subscription model made the cost associated with these services more palatable, since cost often scales with headcount. AI doesn't change this, as I quickly noticed the second I shared the app with a colleague. In my case, the agents failed to keep track of dependencies. So while Rewind ran just fine on my box, it failed silently on my colleagues. It was an easy fix, but it illustrates the kinds of issues that made SaaS apps and services successful in the first place. Having said that, I agree with Fried that in a world where anyone can bring up a working demo in a matter of hours or days, the bar for new SaaS apps and services has gotten a lot higher. Where an app or feature can be implemented, cloned, or iterated up on time scales measured in hours or days, it's hard to gain a competitive edge. So while the SaaSpocolpyse may be overblown for enterprises, it's real for me. I won't be renewing either of my Otter.AI, Ulysses, or ",
+   "date_published": "2026-12-29T12:34:48+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5316219&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf6880af",
+   "_first_seen": "2026-12-29T13:19:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf69fbdf": {
+   "title": "Meta-Brillen: Forscher kritisiert niederländisches Verkaufsverbot",
+   "url": "https://www.heise.de/news/Meta-Brillen-Forscher-kritisiert-niederlaendisches-Verkaufsverbot-11572963.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Meta-Brillen-Forscher-kritisiert-niederlaendisches-Verkaufsverbot-11572963.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/7/6/8/shutterstock_2397215569-7b8dcf5e6fb89ba5.jpeg\" alt=\"Nahaufnahme einer schwarzen Ray-Ban-Meta-Smart-Brille mit integrierter Kamera im Brillenrahmen und verspiegelten Gläsern auf einem Holztisch.\"></a></p><p>Ein Smart-Glasses-Forscher hält die Risikobewertung des Amsterdamer Gerichts zu Metas Kamerabrillen für unzureichend belegt und warnt vor weiten Verboten.</p>",
+   "date_published": "2026-12-29T12:22:41+00:00",
+   "authors": [
+    {
+     "name": "Nico Jurran"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf69fbdf",
+   "_first_seen": "2026-12-29T13:19:10+00:00"
   }
  }
 }
