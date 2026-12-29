@@ -1,25 +1,12 @@
 {
- "updated": "2026-12-29T20:32:54+00:00",
+ "updated": "2026-12-29T21:29:21+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-29T08:49:03+00:00",
-  "newest": "2026-12-29T19:49:40+00:00",
-  "new_items": 1
+  "oldest": "2026-12-29T09:23:16+00:00",
+  "newest": "2026-12-29T21:26:21+00:00",
+  "new_items": 3
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71b946d269": {
-   "title": "Singapore healthcare data breach impacts 1.1 million people",
-   "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2022/08/22/healthcare-cyber.jpg\" alt=\"healthcare-cyber.jpg\"></p>Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
-   "date_published": "2026-12-24T20:41:17+00:00",
-   "authors": [
-    {
-     "name": "Lawrence Abrams"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b946d269",
-   "_first_seen": "2026-12-24T21:05:34+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71b953d32e": {
    "title": "„Zenith VR“: Was aus der 45-Millionen-Dollar-Wette auf das Metaverse wurde",
    "url": "https://www.heise.de/hintergrund/Zenith-VR-Was-aus-der-45-Millionen-Dollar-Wette-auf-das-Metaverse-wurde-11565062.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -5081,6 +5068,49 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bf9c8c65",
    "_first_seen": "2026-12-29T20:32:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bfab668a": {
+   "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
+   "url": "https://therecord.media/wyoming-state-government-cyberattacks",
+   "content_html": "The director of Wyoming's Department of Enterprise Technology Service said the state had “experienced a series of separate, similarly styled cyberattacks targeting state websites and infrastructure.”",
+   "date_published": "2026-12-29T21:26:21+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/pete_alexopoulos_ce5kz0_Ztw_PI_unsplash_786c3fce27.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bfab668a",
+   "_first_seen": "2026-12-29T21:29:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf96a9a2": {
+   "title": "AI-free Haiku OS seeing lots of AI-related activity",
+   "url": "https://www.theregister.com/os-platforms/2026/12/29/ai-free-haiku-os-seeing-lots-of-ai-related-activity/5318553",
+   "content_html": "The Haiku Project, which aims to recreate the magic of BeOS in an open source operating system, explicitly bans LLM-generated contributions, but even so, a bug’s a bug, whatever found it. What’s new, though, is a whole family of forks which are embracing LLM-driven enhancements. Whether you’re pro or anti, there are goodies to try. The Haiku Project’s November activity report mentions lots of small improvements in recent weeks, and says that more is to come in the December report. One that sounds especially promising is that the team is actively working on ports for Arm64, RISC-V and SPARC, and the Raspberry Pi 4 is getting close to running: the kernel now starts successfully, but can’t mount the boot device so it stops there. The report says that the project is seeing an influx of bugs found with bots: Also worth noting is that there are now a lot of changes appearing in Haiku that are due to developers noticing problems being fixed (or 'fixed', i.e. incorrectly, in many cases) in the pro-LLM forks of Haiku. While Haiku does not accept any LLM-generated code and all changes are thus hand-written, a bug is a bug no matter how it’s discovered, so we consider this 'fair game'. When we last looked at Haiku beta 6 in September, we mentioned one \"unofficial\" port, called Tabby-PPC, developed by Sean Malseed, AKA YouTuber \"ActionRetro\" with the Claude LLM. This is an out-of-tree build of the OS that runs on G3 and G4 Power Mac hardware. There was also an unofficial Arm64 variant, but developer Rui Carmo, discouraged by Haiku's anti-LLM stance, stopped work. It turns out that others aren't put off so easily, and there's a lot more going on, with several active forks that are eager to embrace LLM coding assistance. air/os air/os is a fork of Haiku OS which has extensively extended the abilities of its parent OS using LLM assistance. It supports both x86-64 and Arm64, with specific support for various hardware models, including PC editions with AMD or Nvidia GPU support, as well as explicit support for various models of Framework hardware. There are also multiple Arm64 versions: versions for Raspberry Pi 4 and 5, several Radxa SBCs, and perhaps most remarkably, an edition for Apple Silicon-based Macs with the M1 SoC. The latter has mainly been tested on the M1 iMac, but in theory ought to work on various M1 MacBooks and Mac mini models as well. It comes with the LLM-reverse-engineered ArtCraft office suite which The Register looked at back in October, plus media and development tools, its own WebKit-based Summit web browser, Android app support, and more. It supports hardware GPU acceleration, too. There’s more information on the GitHub repository. Alongside air/os and its apps, there is also Sente. This is an alternative app store for air/os and Haiku, which includes multiple new native apps for both OSes: an app store called Bento, a web browser called Flit, players for video, local and streaming audio, IPTV, and more. Interestingly, many of the apps seem to be built in the OCaml programming language. Beacon Beacon describes itself as \"a daily-drivable Haiku distribution\". The current version 0.7.1, released two weeks ago, seems to focus mainly on RISC-V. It supports six different RISC-V powered SBCs: the Orange Pi RV and RV2, VisionFive 2 and 2 Lite, and the Milk-V Mars and Jupiter devices. This includes support for the SpacemiT K1 SoC, from the same chip designer whose K3 we covered from the June Ubuntu Summit. It has hardware GPU support, and it too has its own web browser, a fork of Firefox called Webscape Netfarer. Renku OS RenkuOS is another Haiku fork, this time focusing on LLM integration: it's both built with LLM assistance, and includes support for using LLMs with the OS' own dev tools. It offers editions for x86-32 and x86-64, and two Arm64 variants, one targeting QEMU and the other targeting UEFI VMs, for instance on Apple Silicon hardware. Its default office suite is the original BeOS Gobe Productive, and Renku also offers its own app store called Spritz Depot, which contains multiple alternatives, such as the native Atomo123 spreadsheet, as well as a port of the new, independent, Ladybird browser. Renku's screenshot gallery showcases its video player, games console emulation, its own EmailViews mail client, and more. R5 Operating System R5 Operating System is perhaps the flashiest of these LLM-augmented forks. The project put out an alpha test release earlier in December, and it's x86-64 only, at least for now. Its screenshot gallery shows off the desktop's theme support. For us, the BeOS Tracker is one of the most beautiful and elegant desktops ever built, and needs no extra bling – but if for some reason you want floating panels, rounded corners, and transparency effects, then they're all here. R5 OS has GPU acceleration on selected AMD hardware, with Intel support planned for the next alpha release, and it supports multiple user accounts with separate log-ons – which is a novelty in the BeOS world. It also sports a whole catalog of its own apps: a word processor called Writan, a web browser called Aomi, an app store called Appsolutely, and more. It supports dual-head operation – an area where we find Haiku itself restrictive – as well as touch screens and gestures. It has improved support for Bluetooth and game controllers, plus better sound support, improved networking, and driverless network-printer support. There’s a revised Settings app, and support for display DPI scaling is coming in the next alpha release. Vitruvian OS Vitruvian OS, or V\\OS for short, is a different sort of beast. It's not forked from the Haiku codebase: instead, it runs Haiku's display server and desktop on top of a Linux kernel. We mentioned it back in August when the Haiku Project turned 25 years old. Back then, V\\OS was on version 0.6.0 and we couldn't get as far as the desktop. In mid-December, the project released version 0.7.0, and we gave it a test run in the UTM hypervisor. It installed perfectly, and booted up very quickly, although it couldn’t bring up a network connection. It looks and feels very much like Haiku itself. We do not reckon it's at all likely, but we would find it delightful (not to mention hilarious) if the best answer to Linux's ongoing battle between X11 and Wayland, and their dozens of competing desktops, ended up being simply to replace the entire stack with the one Be invented 31 years ago. Rounding up LLM-assisted coding is clearly much faster – although of course, speed is not always a good thing. It’s only been a few months since we last looked at this area and the explosion of activity took us by surprise. Personally, this vulture respects and admires Haiku's strong anti-LLM position. Saying that, though, Haiku does have limitations, such as very limited multi-monitor support. For niche OSes like this, we feel that there's potential in being \"big fish in smaller ponds\" – such as running well on small, inexpensive SBCs which can't usefully run a full Linux desktop, even a lightweight cut-down one like PiOS. Without expansion slots, you know what hardware will be there and can focus on supporting just that. Haiku has been in development for 25 years and still hasn't got to version 1.0 yet. It is lacking in several areas of hardware support, including non-x86 platforms, and especially, in GPU acceleration. None of these LLM-boosted forks expect or plan to send any code back upstream: the Haiku developers will refuse LLM-generated code. Saying that, finding fixes for bugs, building new native apps that don't need to form part of the OS itself, and potentially even device drivers or builds for other platforms: all these are good things. More rival versions, so long as they don’t compete directly with one another, widen the marketplace. Code extruded by LLMs can serve as proofs of concept, and show how to do things that can be re-implemented by hand – the old, artisanal way. ®",
+   "date_published": "2026-12-29T20:51:52+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5318558&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf96a9a2",
+   "_first_seen": "2026-12-29T21:29:21+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf97706c": {
+   "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/29/papercut.jpg\" alt=\"papercut.jpg\"></p>PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+   "date_published": "2026-12-29T20:43:41+00:00",
+   "authors": [
+    {
+     "name": "Bill Toulas"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf97706c",
+   "_first_seen": "2026-12-29T21:29:21+00:00"
   }
  }
 }
