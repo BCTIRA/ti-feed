@@ -1,38 +1,12 @@
 {
- "updated": "2026-12-29T11:27:56+00:00",
+ "updated": "2026-12-29T12:12:20+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-28T12:57:04+00:00",
-  "newest": "2026-12-29T11:22:53+00:00",
-  "new_items": 12
+  "oldest": "2026-12-28T13:21:18+00:00",
+  "newest": "2026-12-29T12:07:22+00:00",
+  "new_items": 5
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71b91eeed8": {
-   "title": "Marktwert stark gesunken: Trump-Kryptoprojekte verlieren 8,5 Milliarden US-Dollar",
-   "url": "https://www.golem.de/news/marktwert-stark-gesunken-trump-kryptoprojekte-verlieren-8-5-milliarden-us-dollar-2612-216719.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216719-615742-615740_rc.jpg\" width=\"416\" height=\"234\" alt=\"216719-615742-615740_rc.jpg\">Während die Krypto-Projekte der Trumps einen starken Marktwertverlust hinnehmen müssen, bleibt deren privates Vermögen geschont. (<a href=\"https://www.golem.de/specials/kryptowaehrung/\">Kryptowährung</a>, <a href=\"https://www.golem.de/specials/wirtschaft/\">Wirtschaft</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216719&amp;page=1&amp;ts=1798112041\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-24T11:36:41+00:00",
-   "authors": [
-    {
-     "name": "Mike Faust"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b91eeed8",
-   "_first_seen": "2026-12-24T11:57:42+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b91fcd5f": {
-   "title": "GTA 6 Leak – Arion Kurtaj, the Fire Stick and the Hotel TV",
-   "url": "https://www.darknet.org.uk/2026/12/gta-6-leak-arion-kurtaj-fire-stickler/",
-   "content_html": "<p><img src=\"https://www.darknet.org.uk/wp-content/uploads/2026/12/gta-6-leak-arion-kurtaj-fire-stickler.webp\" alt=\"gta-6-leak-arion-kurtaj-fire-stickler.webp\"></p>Arion Kurtaj was found unfit to plead in 2023, so a jury decided whether he did the acts behind the GTA 6 leak, not whether he was guilty. A summary of the Stickler Files episode on the hospital order, the appeal, his 2026 guilty pleas and the seven-year sentence.",
-   "date_published": "2026-12-24T11:29:11+00:00",
-   "authors": [
-    {
-     "name": "Darknet"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b91fcd5f",
-   "_first_seen": "2026-12-24T11:57:42+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71b91017c3": {
    "title": "(g+) Nachwuchs in der Softwareentwicklung: Wie Junior-Entwickler trotz KI ihr Handwerk lernen",
    "url": "https://www.golem.de/news/nachwuchs-in-der-softwareentwicklung-wie-junior-entwickler-trotz-ki-ihr-handwerk-lernen-2612-216642.html",
@@ -96,19 +70,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b912e1f8",
-   "_first_seen": "2026-12-24T12:47:31+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b913860f": {
-   "title": "Nvidia Jetson: US-Chips in iranischen Drohnen entdeckt",
-   "url": "https://www.golem.de/news/nvidia-jetson-us-chips-in-iranischen-drohnen-entdeckt-2612-216713.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216713-615718-615716_rc.jpg\" width=\"416\" height=\"234\" alt=\"216713-615718-615716_rc.jpg\">US-Dienste haben Nvidia-Chips in iranischen Drohnen gefunden. Handelsverbote und Kontrollen sind offenbar sinnlos. (<a href=\"https://www.golem.de/specials/nvidia/\">Nvidia</a>, <a href=\"https://www.golem.de/specials/politik-recht/\">Politik</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216713&amp;page=1&amp;ts=1798113482\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-24T12:07:17+00:00",
-   "authors": [
-    {
-     "name": "Andreas Donath"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b913860f",
    "_first_seen": "2026-12-24T12:47:31+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e71b9292c12": {
@@ -4718,6 +4679,71 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bf5e19ae",
    "_first_seen": "2026-12-29T11:27:56+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf6bc2e0": {
+   "title": "On the AI Cryptography “Crisis”",
+   "url": "https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html",
+   "content_html": "<p>I am not very worried about AIs “breaking” the cryptographic systems in current use. Yes, AIs are going to find all sorts of theoretical results, and maybe even some practical results…but conventional software security is so much worse.</p> \n<p>Peter Gutmann wrote a <a href=\"https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html\">nice essay</a> about this:</p> \n<blockquote><p> Let’s go back in time a bit. In 2012 a number of researchers independently discovered that the keys that a great many sites were using for DKIM email protection were extremely weak, going as low as 384 bits for RSA. This use of weak keys was pervasive across a who’s-who of sites that were tested, including Amazon, Apple, Dell, eBay, HP, HSBC, LinkedIn, Match.com, PayPal, SBCGlobal, Twitter, US Bank, and Yahoo. Out of a total of nearly 12,000 DKIM-using domains, over 4,000 were using keys so weak that they could be broken by a dedicated individual. A full fourteen years later there were still nearly 2,500 organisations using keys under 1024 bits, alongside 18 who had published their DKIM private keys in the DNS.</p> \n<p>Aaaand… nothing happened. Despite many of the DKIM keys being laughably weak, there is no evidence that anyone ever attacked them because they weren’t protecting anything worth attacking. The lack of effectiveness was informally confirmed more than a decade later when an evaluation of a range of email providers and software that used DKIM (alongside other email-protection mechanisms like SPF and DMARC) found that all of them were vulnerable to a range of spoofing attacks, making the strength, or lack thereof, of the crypto used irrelevant.</p></blockquote> \n<p>Read the whole thing.</p>",
+   "date_published": "2026-12-29T12:07:22+00:00",
+   "authors": [
+    {
+     "name": "Bruce Schneier"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf6bc2e0",
+   "_first_seen": "2026-12-29T12:12:20+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf5436c9": {
+   "title": "Datensicherheit: Wie der Bund aus normalen iPhones sichere Diensthandys macht",
+   "url": "https://www.golem.de/news/datensicherheit-wie-der-bund-aus-normalen-iphones-sichere-diensthandys-macht-2612-216804.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216804-616247-616245_rc.jpg\" width=\"416\" height=\"234\" alt=\"216804-616247-616245_rc.jpg\"> Bis zu 300.000 Apple-Geräte für Verschlusssachen sieht ein Rahmenvertrag des Bundes vor. Die Sicherheitsprofile sind öffentlich. (<a href=\"https://www.golem.de/specials/40c3/\">40C3</a>, <a href=\"https://www.golem.de/specials/smartphone/\">Smartphone</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216804&amp;page=1&amp;ts=1798545722\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-29T12:03:27+00:00",
+   "authors": [
+    {
+     "name": "Peter Steinlechner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf5436c9",
+   "_first_seen": "2026-12-29T12:12:20+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf568b45": {
+   "title": "40C3: Schwachstellen bei d-you – Interview mit Martin Tschirsich",
+   "url": "https://www.heise.de/news/40C3-Schwachstellen-bei-d-you-Interview-mit-Martin-Tschirsich-11572796.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/40C3-Schwachstellen-bei-d-you-Interview-mit-Martin-Tschirsich-11572796.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/6/8/5/40C3_Thumbvorlage_Martin_und_Christopher-d0a158ef226f1088.png\" alt=\"Martin Tschirsich und Christopher Kunz vor einem Bildschirm mit Text und Logo\"></a></p><p>Auf dem 40C3 sprachen wir mit Sicherheitsforscher Martin Tschirsich darüber, wie es möglich ist, fremde digitale Identitäten in der „d-you“-Wallet zu kapern.</p>",
+   "date_published": "2026-12-29T11:43:02+00:00",
+   "authors": [
+    {
+     "name": "Keywan Tonekaboni"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf568b45",
+   "_first_seen": "2026-12-29T12:12:20+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf569eb7": {
+   "title": "Aktion: Congstar erhöht beim Prepaid-Jahrespaket das Datenvolumen",
+   "url": "https://www.golem.de/news/aktion-congstar-erhoeht-beim-prepaid-jahrespaket-das-datenvolumen-2612-216802.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216802-616237-616235_rc.jpg\" width=\"416\" height=\"234\" alt=\"216802-616237-616235_rc.jpg\">Die Telekom-Tochter startet zum Jahresende mit einer Aktion. Das Jahrespaket bietet 365 statt 240 GByte bei gleicher Grundgebühr. (<a href=\"https://www.golem.de/specials/congstar/\">Congstar</a>, <a href=\"https://www.golem.de/specials/telekom/\">Telekom</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216802&amp;page=1&amp;ts=1798544461\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-29T11:42:19+00:00",
+   "authors": [
+    {
+     "name": "Marius Pieruschka"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf569eb7",
+   "_first_seen": "2026-12-29T12:12:20+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf504926": {
+   "title": "Chainsaw – Hunt Windows Event Logs with Sigma Rules",
+   "url": "https://www.darknet.org.uk/2026/12/chainsaw-windows-event-log-sigma-hunting/",
+   "content_html": "<p><img src=\"https://www.darknet.org.uk/wp-content/uploads/2026/12/chainsaw-windows-event-log-sigma-hunting.webp\" alt=\"chainsaw-windows-event-log-sigma-hunting.webp\"></p>Install Chainsaw 2.18.3, hunt Windows event logs with Sigma rules, and see why keeping your old mapping file leaves rules that load but never fire.",
+   "date_published": "2026-12-29T11:28:17+00:00",
+   "authors": [
+    {
+     "name": "Darknet"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf504926",
+   "_first_seen": "2026-12-29T12:12:20+00:00"
   }
  }
 }
