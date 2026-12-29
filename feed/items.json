@@ -1,66 +1,12 @@
 {
- "updated": "2026-12-29T08:57:57+00:00",
+ "updated": "2026-12-29T09:47:08+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-28T10:08:43+00:00",
-  "newest": "2026-12-29T08:49:03+00:00",
-  "new_items": 8
+  "oldest": "2026-12-28T10:49:37+00:00",
+  "newest": "2026-12-29T09:44:21+00:00",
+  "new_items": 5
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71b90dc2a7": {
-   "title": "Chipkrise: China erwägt schärfere Exportkontrollen für seltene Erden",
-   "url": "https://www.golem.de/news/chipkrise-china-erwaegt-schaerfere-exportkontrollen-fuer-seltene-erden-2612-216717.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216717-615726-615724_rc.jpg\" width=\"416\" height=\"234\" alt=\"216717-615726-615724_rc.jpg\">Als Reaktion auf Zugangsbeschränkungen zu KI-Chips durch die USA, diskutiert China auch einen vollständigen Exportstop für Seltene Erden. (<a href=\"https://www.golem.de/specials/china/\">China</a>, <a href=\"https://www.golem.de/specials/politik-recht/\">Politik</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216717&amp;page=1&amp;ts=1798104181\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-24T09:28:31+00:00",
-   "authors": [
-    {
-     "name": "Mike Faust"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b90dc2a7",
-   "_first_seen": "2026-12-24T09:30:04+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b90fdae8": {
-   "title": "Sportstreaming-Anbieter: Dazn prüft Verkauf, Fusion oder Börsengang",
-   "url": "https://www.golem.de/news/sportstreaming-anbieter-dazn-prueft-verkauf-fusion-oder-boersengang-2612-216716.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216716-615722-615720_rc.jpg\" width=\"416\" height=\"234\" alt=\"216716-615722-615720_rc.jpg\">Der Streaminganbieter Dazn konnte seinen Umsatz zwar weiter steigern, ist aber bei weitem nicht profitabel. (<a href=\"https://www.golem.de/specials/dazn/\">Dazn</a>, <a href=\"https://www.golem.de/specials/disney/\">Disney</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216716&amp;page=1&amp;ts=1798102922\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-24T09:09:24+00:00",
-   "authors": [
-    {
-     "name": "Mike Faust"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b90fdae8",
-   "_first_seen": "2026-12-24T09:30:04+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b90ff28a": {
-   "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
-   "url": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
-   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2024/04/Palo-Alto-Networks.jpeg\" alt=\"Palo-Alto-Networks.jpeg\"></p><p>The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform.</p> \n<p>The post <a href=\"https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/\">Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-24T09:08:30+00:00",
-   "authors": [
-    {
-     "name": "Eduard Kovacs"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b90ff28a",
-   "_first_seen": "2026-12-24T09:30:04+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b908ffa0": {
-   "title": "»Schlauer als Menschen« – OpenAI-Chef fordert Behörde zur KI-Regulierung",
-   "url": "https://www.spiegel.de/netzwelt/netzpolitik/schlauer-als-menschen-openai-chef-fordert-behoerde-zur-ki-regulierung-a-92ff8edb-0c53-46f1-8611-93b53031c99e#ref=rss",
-   "content_html": "Künstliche Intelligenz bricht aus Testumgebungen aus und täuscht Entwickler. OpenAI-Chef Sam Altman fordert nun eine Aufsicht, die KI-Systemen Grenzen setzt. Doch im Weißen Haus dürfte das auf wenig Gegenliebe stoßen.",
-   "date_published": "2026-12-24T08:59:17+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://cdn.prod.www.spiegel.de/images/d97d1a7c-f27d-411e-a346-c3df8e899844_w520_r2.08_fpx68.72_fpy48.99.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b908ffa0",
-   "_first_seen": "2026-12-24T09:30:04+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71b90177c7": {
    "title": "Minister: Wildberger baut Space Invaders mit KI nach",
    "url": "https://www.golem.de/news/minister-wildberger-baut-space-invaders-mit-ki-nach-2612-216714.html",
@@ -113,76 +59,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b903acd9",
-   "_first_seen": "2026-12-24T10:20:00+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b90c1dbb": {
-   "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-   "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-   "content_html": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. \n \nAccording to JFrog, the campaign involves more than 40 systematically named repositories featuring malicious pickle payloads, crafted model files, malformed SafeTensors objects, and probes for",
-   "date_published": "2026-12-24T09:43:16+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgf3vssbBX93M_FaTd-YThGeLxMkWKkykTg22m0Km31x26Sa13DPsc9kFyfjnJCyUXXUHyg5ifloutC3BeHZLe0wzezxh_vA48Mgg4mfaYgy_VOK_0IM_ses76_wc2fCnZ816z3n4Z_Emw_K09wIRoPtZFnqxwcgEQOfbXY0kjnzX0JxloX9j9cDjIZCetW/s1600/hug-ai.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b90c1dbb",
-   "_first_seen": "2026-12-24T10:20:00+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b90c1db1": {
-   "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-   "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-   "content_html": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. \n \nThe three critical-severity security flaws are listed below - \n \n \n  CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vulnerability that could allow an attacker to gain access to protected information.",
-   "date_published": "2026-12-24T09:43:16+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYVVMKV3BW5gdqSApL-NrHTGZ2vYMWhWORGAk02NGkVl5Ia8HYcDY5jA-AbCh5kAwd2mJ8tm1U9bUZW25L1OF7p9cNf-lQH4uoGnUJ3AJvM4PvSfHDfEEQjH-Gr58KEWP5OSgWyHcNZL8iYryieXb_jfc0ziqGX_mjleL-geco5YXZuc0FC3HekgaNSjxK/s1600/trellix.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b90c1db1",
-   "_first_seen": "2026-12-24T10:20:00+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b90c505d": {
-   "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
-   "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
-   "content_html": "SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October, two months after its founder, Elon Musk, said such decisions rested with the U.S. government.",
-   "date_published": "2026-12-24T09:41:27+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/png",
-     "url": "http://cms.therecord.media/uploads/Support_Forces_of_Ukraine_soldier_installing_a_Starlink_terminal_1c3952720c.png"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b90c505d",
-   "_first_seen": "2026-12-24T10:20:00+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b90ce541": {
-   "title": "HPE digs not-so-secret escape tunnel for VMware inmates",
-   "url": "https://www.theregister.com/virtualization/2026/12/24/hpe-digs-not-so-secret-escape-tunnel-for-vmware-inmates/5317345",
-   "content_html": "HPE is starting to capture disgruntled VMware customers with its VM Essentials (VME) software. Nearly 2,800 customers are running it on roughly 1.8 million cores through 1,100 plus resale partners, we're told, and HPE claims more VMware refugees – including some big names – are in the sales pipeline.  VME, which is built on a kernel-based virtual machine hypervisor and Morpheus management tech, started shipping around 18 months ago. It emerged into a troubled market after Broadcom snapped up VMware in 2023 and revised products, support structures, licenses, and more, then waved goodbye to the majority of resellers and cloud service providers (CSPs) in its sales channel.  At HPE's Discover event in Barcelona two years ago, CTO Fidelma Russo told us that VME was aimed at peripheral and new workloads rather than taking on VMware. The Register asked her at the latest event earlier this month what's changed.  \"We still ship a lot of VMware,\" she said. \"I still have a lot of great friends there.\" But those friends clearly now have competition. \"Our customers have demonstrated that in certain cases they have a preference for VME and for Morpheus,\" Russo said, adding that HPE has put in \"an incredible amount of engineering work\" and partner training since. Adoption of VME is progressing. Russo trotted out the numbers that show an increase from the 2,000 customers and one million cores HPE confirmed six months ago.  Broadcom cited 300,000 VMware customers in September last year, and claimed more than nine in ten of its largest 10,000 accounts had shifted to VMware Cloud Foundation, a subscription-based service.  Some customers, however, no longer fit the VMware mold under its new owner. Product bundles, and different licensing terms, and support changes meant some smaller and medium-sized orgs left and sought shelter from rivals Nutanix, Red Hat, and HPE.  Kristian Kerr, HPE VP for hybrid cloud channel and partner ecosystem, conceded that prizing loose an incumbent still takes work, though he said VMware's installed base had been \"hit\" by \"licensing fees\" in recent years.  He said a third of HPE's integrated private cloud solutions now ship with VM Essentials.  Many VMware partners \"have been terminated,\" Kerr noted, leaving them with large installed bases and customers who need somewhere to go. Kerr said HPE is currently talking to large enterprises about VME, including a 40,000 VM contract under negotiation.  \"I don't think there's a single customer who is not prepared to entertain a conversation about reducing their virtualization costs.\" AT&amp;T claimed VMware quoted it a 1,050 percent price rise, and some CSPs in Europe estimate a 500 to 800 percent hike. English football club Tottenham Hotspur switched to HPE and talked of saving 85 percent.  Simon Ewington, HPE's head of worldwide channels, told The Register: \"We're now winning some pretty large enterprise customers, which I think in due time will probably become references,\" he said. \"Some pretty big household names are now looking at or moving to VME.\" VME has matured, he said: new features in Morpheus 9 include centralized fleet management, agentic AI ops, bare metal as a service, advanced enterprise virtualization, software defined networking, and microsegmentation.  To grease the skids, channel partners can run VM Essentials in their own IT departments with free licenses for three years, paying only for support. HPE confirmed at Discover it has extended that offer to the end of April.  Ewington called the logic simple: get them eating their own dog food before they sell it to punters.  Promotions have done some lifting too, including 0 percent financing and $1 HPE Zerto migration licenses for 25 VMs at a time. Kerr said these have driven \"a lot of those 2,800 customers.\" HPE admitted it couldn't lay on enough training courses to meet partner demand this year, and that migration and deployment remain among the biggest challenges.  That's the awkward bit of any great escape, as someone still has to dig the tunnel. ®",
-   "date_published": "2026-12-24T09:36:04+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5317370&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b90ce541",
    "_first_seen": "2026-12-24T10:20:00+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e71b91a7804": {
@@ -4662,6 +4538,73 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bf4f6d38",
    "_first_seen": "2026-12-29T08:57:57+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf44b645": {
+   "title": "2027: Welche Produkte Apple im kommenden Jahr plant",
+   "url": "https://www.heise.de/news/2027-Welche-Produkte-Apple-im-kommenden-Jahr-plant-11570637.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/2027-Welche-Produkte-Apple-im-kommenden-Jahr-plant-11570637.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/6/0/5/videoframe_231180-6b7b82b44fa3d732.png\" alt=\"John Ternus bei der iPhone-Keynote im September 2026\"></a></p><p>Das Jahr endet – Zeit, einen Blick in die Zukunft zu wagen: Im kommenden Jahr hat Apple eine Menge auf dem Zettel. Los geht es vermutlich schon im Frühjahr.</p>",
+   "date_published": "2026-12-29T09:44:21+00:00",
+   "authors": [
+    {
+     "name": "Ben Schwan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf44b645",
+   "_first_seen": "2026-12-29T09:47:08+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf45251b": {
+   "title": "Digitale Forensik: Analoge Lügen, digital entlarvt",
+   "url": "https://www.golem.de/news/digitale-forensik-analoge-luegen-digital-entlarvt-2612-216761.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216761-616044-616042_rc.jpg\" width=\"416\" height=\"234\" alt=\"216761-616044-616042_rc.jpg\">Zwei Morde, eine vorgetäuschte Entführung: Wie Smartwatch, Smartphone und Computer zur Aufklärung beitrugen. Von Elke Wittich (<a href=\"https://www.golem.de/specials/true-crime/\">True Crime</a>, <a href=\"https://www.golem.de/specials/smartphone/\">Smartphone</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216761&amp;page=1&amp;ts=1798536620\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-29T09:40:19+00:00",
+   "authors": [
+    {
+     "name": "Elke Wittich"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf45251b",
+   "_first_seen": "2026-12-29T09:47:08+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf45c212": {
+   "title": "Efficiency, economics, and physics: 3 reasons for the mini-boom in HPC cooling systems",
+   "url": "https://www.theregister.com/hpc/2026/12/29/efficiency-economics-and-physics-3-reasons-for-the-mini-boom-in-hpc-cooling-systems/5312472",
+   "content_html": "The SC26 exhibition area in Chicago in November looked to be more than twice the size of what we had in St. Louis last year. But like that SC25 floor, I couldn't look anywhere without seeing some sort of cooling display. In my first 10 minutes walking the floor, I counted 20 companies I hadn't seen before at any SC show. The large industrial players from last year were back again with their massive displays, but they were joined by even more companies offering full-service systems. The size of their booths and the masses of equipment told me they weren't new to the business, they were just new to SC. There were still plenty of smaller component purveyors and specialists arrayed in every row and aisle. But one thing that stuck out to me was the large number of chip-to-rooftop one-stop shops. Many of them, if not most, offer multiple technology choices. These may have been new names at SC, but they were definitely not new to moving heat from here to there. Questions shift – answers emerging? Whether or not to liquid cool is no longer the question. Physics made that call. Today it's all about customers evaluating different technologies, vendors, scale, and costs while factoring in their unique situation and future path. Watching fluid surge through plumbing next to LEDs flipping PowerPoint marketing slides at a booth isn't going to answer those questions. A very timely new Open Compute Project paper, \"Thermal Boundaries in AI Infrastructure,\" [PDF], which came out in October, is the best public attempt I've seen to sort those questions out. It is dense, and it leans hard on its own framework language, but it is more systematic than most of what is available. The paper's co-authors argue that every cooling method (including air) is bounded by three things: efficiency, economics, and physics. It also argues that the industry only switches methods when it is forced to, because each new approach brings dependencies that operators would rather defer. Read that way, air, single-phase cold plate, two-phase cold plate, and immersion each occupy a different useful range, and none of them solves the whole problem. The conclusion is a multi-technology roadmap in which the industry keeps the supply chains, standards, and skills ready for more than one method. That last part is worth reading carefully. The paper is talking about preparedness at the industry level, not about any single datacenter installing several different cooling technologies side by side \"just in case.\" Cooling infrastructure is a long-lived investment, usually a decade or more. Operators still have to pick the approach that fits the heat profile and the site they actually have, then design around that choice. Extending the planning horizon makes sense. Deploying multiple incompatible systems in the same facility as a hedge does not. On the technologies themselves, the paper is useful and incomplete at the same time. (I can sympathize, as this is often said about me.) Let's go deeper The paper's co-authors, Rolf Brink (Promersion chief), Mohan J Kumar (Architecture and Ecosystems at Oracle), Steve Mills (Technical Lead in Hardware and Data Center Interfaces at Meta), and Kelley Mullick (Avayla CEO), correctly note that two-phase systems can push the physics boundary further out than single-phase cold plates for the highest-flux devices. The reason is straightforward. Single-phase cooling only warms the fluid. Two-phase lets the fluid boil. That phase change carries roughly 10 to 20 times more heat for the same mass of fluid than a practical temperature rise in single-phase, so the flow rates drop dramatically, and the chip surface temperature stays more uniform. The advantage survives the exit of the old 3M fluids. Newer two-phase dielectrics still deliver the latent-heat benefit, and in a closed loop the containment questions are more manageable than the paper sometimes implies. (I do think based direct liquid cooling [DLC] technologies are penalized a bit unfairly by the Open Compute Project's reliability/failure estimates and the associated costs. They consider that every joint and connection is a single point of failure, which is fair, but they then apply a derived failure rate, which is nearly impossible to assess accurately without more real-world data. Given that there are many, many connections in the server loop of a DLC mechanism, summing up all these tiny failure probabilities leads to an inflated overall failure rate. How inflated? I don't know. But I'm guessing experts in other industries might have a better idea.) The paper is more cautious on two-phase immersion, citing the regulatory and supply issues around certain fluorocarbon fluids. I think this is an outdated concern as every dual-phase vendor I'm aware of has already moved well past using the older, bad fluids. It does not discuss systems that avoid a separate facility water loop altogether, such as the two-phase cold-plate approaches that flash liquid to vapor at the chip, let the vapor rise to rooftop dry coolers, and return the condensate by gravity and modest pumping. Those designs were visible on the SC26 floor (at least from dual-phase pioneer ZutaCore) and change the facility-side equation in ways the paper does not address. On the subject of immersion, the paper is positive about whole-system cooling and the reliability gains that come from eliminating fans, dust, and large temperature swings. But they sort of slide by some of the potential problems inherent in the deep fryer method. I chaired a panel discussion on immersion cooling a few Supercomputing Conferences back. It was pretty eye opening for me. First, the immersed nodes need some serious tuning up before they can be dunked. Boards that get through quality control and work perfectly fine in air or with DLC cold plates can cause problems in immersion. Why? Teenie tiny bits of metal can become dislodged over time, like a tiny bit of pork pried out of your teeth by your dentists Water Pik. These bits are very small and light, which means they can meander all over the tank. If they hit the wrong spot in the wrong way, excitement ensues. Constant filtration is required to keep these particles under control. Cable exits have to be managed so fluid does not wick upward. And because nearly all immersion tanks are horizontal, packing the same compute density as vertical racks takes more floor space. There is only one company that I'm aware of, DCX Liquid Cooling Systems, based in Warsaw, who can stack immersion tanks to gain space. Those are not minor footnotes for operators who have to live with the system. Where it's good, It's very good, but… The Open Compute Project's explanation of the physics underlying each method is the strongest part of the paper and the most useful. The governing relationships, the fluid comparisons, and the way each technology runs into its limits are laid out clearly. Great job on this. It's also good where it presents the efficiency, economics, and physics together instead of treating any single method as the default. I think the paper misses by underplaying practical deployment constraints or, for example, treating current two-phase fluids as still defined by yesterday's regulatory problems. The industry has already moved past this for the most part. The cost models and the comparative reliability analysis are open to question. Both rest on stylized assumptions and limited real-world data, and the reliability gap between the model and the cited fleet observations is large. ® ®",
+   "date_published": "2026-12-29T09:34:39+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5312493&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf45c212",
+   "_first_seen": "2026-12-29T09:47:08+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf46fffd": {
+   "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/18/SonicWall-headpic.jpg\" alt=\"SonicWall-headpic.jpg\"></p>The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
+   "date_published": "2026-12-29T09:23:16+00:00",
+   "authors": [
+    {
+     "name": "Sergiu Gatlan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf46fffd",
+   "_first_seen": "2026-12-29T09:47:08+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf47695b": {
+   "title": "Giftnotruf: KI schiebt heikle Fragen ans Telefon ab",
+   "url": "https://www.golem.de/news/giftnotruf-ki-schiebt-heikle-fragen-ans-telefon-ab-2612-216791.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216791-616192-616190_rc.jpg\" width=\"416\" height=\"234\" alt=\"216791-616192-616190_rc.jpg\">Rund 32.450 Anrufe zählt das Giftinformationszentrum in Erfurt. Mehr Personal gibt es für den Ansturm aber bisher nicht. (<a href=\"https://www.golem.de/specials/chatbots/\">Chatbots</a>, <a href=\"https://www.golem.de/specials/google/\">Google</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216791&amp;page=1&amp;ts=1798535401\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-29T09:19:26+00:00",
+   "authors": [
+    {
+     "name": "Nils Matthiesen"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf47695b",
+   "_first_seen": "2026-12-29T09:47:08+00:00"
   }
  }
 }
