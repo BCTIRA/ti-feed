@@ -1,66 +1,12 @@
 {
- "updated": "2026-12-29T09:47:08+00:00",
+ "updated": "2026-12-29T10:36:28+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-28T10:49:37+00:00",
-  "newest": "2026-12-29T09:44:21+00:00",
-  "new_items": 5
+  "oldest": "2026-12-28T11:42:40+00:00",
+  "newest": "2026-12-29T10:31:47+00:00",
+  "new_items": 6
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71b90177c7": {
-   "title": "Minister: Wildberger baut Space Invaders mit KI nach",
-   "url": "https://www.golem.de/news/minister-wildberger-baut-space-invaders-mit-ki-nach-2612-216714.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216714-615710-615708_rc.jpg\" width=\"416\" height=\"234\" alt=\"216714-615710-615708_rc.jpg\">Digitalminister Karsten Wildberger nutzt KI auch in seiner Freizeit und baute das Spiel Space Invaders in 3D nach. (<a href=\"https://www.golem.de/specials/karstenwildberger/\">Karsten Wildberger</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216714&amp;page=1&amp;ts=1798106522\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-24T10:06:52+00:00",
-   "authors": [
-    {
-     "name": "Andreas Donath"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b90177c7",
-   "_first_seen": "2026-12-24T10:20:00+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b90194ce": {
-   "title": "The AI-pilled are freaking out about recursive self-improvement, but you shouldn't",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/24/what-is-recursive-self-improvement-rsi/5317844",
-   "content_html": "As part of their long-running AI fire drill, Anthropic and OpenAI are now hyping the risk posed by recursive self-improvement, or RSI, which describes AI systems iteratively improving their own capabilities or those of their successors. Take Anthropic CEO Dario Amodei's recent remarks on the subject: \"My first concern is that, since roughly this summer, AI has been advancing drastically faster, driven primarily by AI’s growing ability to build the next generation of AI. This dynamic is called recursive self-improvement, and it is starting to happen across the industry, including at Anthropic, as we and others have described. Left unchecked, it could outrun our ability to understand and control these systems, and so must be pursued very carefully, if at all.\" He's not necessarily wrong, though the pace of recursive self-improvement would depend in part on available compute and funding. It would certainly help to have a cloud provider account with no cost controls and a credit card with no limit – the kind of financial discipline practiced at OpenAI. And since it is fair to say that we don't fully understand AI systems and that existing safeguards are not consistently reliable, one might reasonably conclude that a model left to improve itself might become more opaque and harder to control. Anthropic and OpenAI already restrict what users can see of their models' reasoning through the concealment of raw reasoning traces and what users can obtain from their models through controls that cause them to refuse certain prompts related to cryptography and cybersecurity. OpenAI CEO Sam Altman was talking about the power of RSI as far back as 2015, citing it as a reason that it's difficult to predict whether machine intelligence is a decade or a century away. And in July 2026, Google DeepMind cofounder and chair Demis Hassabis called for \"robust safeguards to maintain control of increasingly agentic, recursively self-improving systems.\" What exactly is RSI? Like artificial general intelligence (AGI), RSI lacks a clear, consistent, and measurable definition. As UC Riverside researchers have observed, \"The term is used for inference-time output revision, training loops on self-generated data, agents that rewrite their own code, and systems that autonomously conduct AI research. These differ enormously in ambition and risk profile, yet the literature’s 'self-X' vocabulary (self-refine, self-reward, self-play, self-distill, self-evolve, self-verify) obscures the differences.\" Dr. Heidy Khlaaf, chief AI scientist at the AI Now Institute, told The Register that it's difficult to discuss RSI clearly because \"those who tout RSI purposely do not define it in a falsifiable, well-defined, or verifiable way to allow us to assess this property. In fact, I would argue that RSI is purposely vague and unfalsifiable to allow companies to claim plausible deniability from regulation, whilst weaponizing it to restrict access to others to further concentrate power. So the term RSI is usually re-defined in specific contexts to serve certain narratives.\" Khlaaf said AI labs have a long history of redefining RSI, AGI, and superintelligence. \"In 2016, the primary concern and identifier was an 'AGI'-like system that achieves sample efficiency (something Jack Clark still discusses),\" Khlaaf explained. \"That being, an AI's ability to master a new task with high performance using relatively few training examples. That idea was very quickly discarded with scaling laws, where both an enormous amount of compute and data became all that's necessary to achieve the simplest of tasks.\" The idea of AGI, she said, then moved on to recursive self-improvement, which is based on the idea that an AI model can accelerate its development and improve its performance without human direction. \"Various people have pointed to code generation as being a step towards this direction, but the definition of this recursive self-improvement is vague and broad enough that one can easily ascribe any AI capabilities towards this task, and any capabilities improvement could be cherry-picked to confirm these views,\" Khlaaf said. \"Yet those who claim that RSI is inevitable dismiss credible research that demonstrates AI models collapse when trained on recursively generated data, and even more recently, how large language models exhibit robust semantic collapse when given opportunity for open-ended exploration in closed-loop settings. Ultimately, there is no falsifiable and consistent definition to RSI/AGI/Superintelligence, and over the course of the years evidence that credibly pointed to otherwise has largely been ignored.\" OpenAI describes RSI thus: \"Full recursive self-improvement is a closed development loop in which AI systems design, train, and use successive generations of models, without humans assessing the research and deciding which results to adopt or scale.\" OpenAI on December 14 said it's not pursuing RSI and that it's renaming its RSI team to dispel confusion that might arise from having a team named for a research goal the lab is ostensibly not investigating. That's perhaps for the best, given that AI researchers from Oxford University and King's College London contend RSI isn't enough to assure consistent advancement, because a closed-loop system lacks the error correction capacity of human scientific endeavor, which depends on being able to reject and recover from errant conjectures. As Hector Zenil, Abicumaran Uthamacumaran, and Luan Ozelim put it in a preprint paper released in September, \"A generated modification becomes an improvement only relative to some criterion, and the criterion itself must remain meaningful as the system changes. If the same model family supplies the proposal, the target and the judgement, a positive score can reflect increasing internal agreement rather than increasing competence with respect to the world or to an independently specified task.\" A more generic framing of that argument might be that AI models can't think outside the box as long as they're within the box. Iterations without humans Sebastian Raschka, a machine learning researcher and author, told The Register that originally, RSI referred to the ability of large language models (LLMs) to improve themselves iteratively without human intervention. \"Ideally, each generation gets better than the previous one,\" he explained. \"Today, since most research and engineering teams already use LLMs in the process, they refer to this setting as 'soft' or 'partial' RSI.\" RSI, said Raschka, can be applied to improve various parts of the training process and to enhance benchmark performance. \"It's about coming up with tweaks to those training algorithms, as well as the LLM architecture designs themselves,\" he explained. \"However, keep in mind that while the definition of RSI is somewhat binary (the system improves itself or not), in practice, it is more of a spectrum. For instance, one can have more or less efficient RSI, and the bottleneck is still the available compute.\" To illustrate that point, Raschka described an arbitrary benchmark on a scale of 0 to 100, where a current model sits at 50 and the company involved has only enough compute resources to train two or three flagship models at a time. \"Now, the RSI loop at company A may suggest an improvement that raises the benchmark from 50 to 52 after training is complete,\" he said. \"Company B may have an RSI loop that improves from 50 to 54. Another company uses an RSI-human hybrid that improves from 50 to 55, and so on. What I am trying to get at is that even if a company employs RSI, it doesn't necessarily mean it is leapfrogging the competition.\" The potential limitations of RSI appear to be similar to those posed by training on synthetic data – data generated by machine rather than data that comes from human-authored sources or real-world observation. Raschka said that presently almost all frontier models include synthetic data as part of their pre-training mix because it",
-   "date_published": "2026-12-24T10:05:55+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5317857&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b90194ce",
-   "_first_seen": "2026-12-24T10:20:00+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b902b87e": {
-   "title": "MongoDB warns of critical flaw enabling admin password resets",
-   "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/24/mondogb_headpic.jpg\" alt=\"mondogb_headpic.jpg\"></p>MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
-   "date_published": "2026-12-24T09:56:02+00:00",
-   "authors": [
-    {
-     "name": "Sergiu Gatlan"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b902b87e",
-   "_first_seen": "2026-12-24T10:20:00+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b903acd9": {
-   "title": "Luftraumverletzung: Finnische Luftwaffe schießt Flugobjekt aus Richtung Russland ab",
-   "url": "https://www.golem.de/news/luftraumverletzung-finnische-luftwaffe-schiesst-flugobjekt-aus-richtung-russland-ab-2612-216715.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216715-615690-615688_rc.jpg\" width=\"416\" height=\"234\" alt=\"216715-615690-615688_rc.jpg\">Die finnische Luftwaffe hat ein Flugobjekt, das mutmaßlich aus Russland über dem eigenen Gebiet abgeschossen. (<a href=\"https://www.golem.de/specials/russland/\">Russland</a>, <a href=\"https://www.golem.de/specials/politik-recht/\">Politik</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216715&amp;page=1&amp;ts=1798105262\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-24T09:47:20+00:00",
-   "authors": [
-    {
-     "name": "Andreas Donath"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b903acd9",
-   "_first_seen": "2026-12-24T10:20:00+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71b91a7804": {
    "title": "20 Jahre Twilight Princess: Erst kein Fisch an der Angel, dann wieder im Zelda-Fieber",
    "url": "https://www.golem.de/news/20-jahre-twilight-princess-erst-kein-fisch-an-der-angel-dann-wieder-im-zelda-fieber-2612-216559.html",
@@ -85,34 +31,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b91af8c0",
-   "_first_seen": "2026-12-24T11:13:05+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b9060b15": {
-   "title": "Exponential Moving Average: Naughty-or-nice behavioral smoothing for optimizing sleigh deliveries",
-   "url": "https://www.theregister.com/databases/2026/12/24/exponential-moving-average-naughty-or-nice-behavioral-smoothing-for-optimizing-sleigh-deliveries/5317675",
-   "content_html": "Strip away the festive magic, and Christmas is really just a massive data problem. The Register asked top database experts how they would build the North Pole's gifting system. First, we heard from DuckLabs CEO Hannes Mühleisen on how best to collate meaningful behavioral events. On Tuesday we had some last-on, first-off sleigh loading from Luigi Nardi, associate professor at Lund University and founder and CEO of DBtune. Then we had an ACID-compliant solution from Andy Pavlo, VP of research at ClickHouse Labs and Professor of Databaseology at Carnegie Mellon University. Our final offering is from Alastair Turner, Postgres and Community Evangelist, Percona, with tips on how to avoid dud records, optimize data quality, and score the world's kids on a scale of terribly naughty to amazingly nice. ______________________________________________________________________________ Santa is a proven technology, \"if it's not broken, don't fix it\" kind of guy: reindeer, sleigh… check. So, for data management, that probably means he's a relational database guy. He's also forced to keep up with what's new, at least through the present requests. So, with one thing and another, I do think that Santa's tech team will be in the Just Use PostgreSQL camp. The Naughty and Nice list is probably the first encounter that anyone has with a curated dataset. It's also where data quality questions first arise. The dataset does not have to be all that complex. We'd need an identifier for each child. Geographic coordinates of the tree (or the room the tree is in), a third dimension to account for how people live stacked on each other would give a household, and a name would identify a child. Then the all-important score. Holding onto every single scorable event is going to lead to an enormous database, and take a huge batch job to aggregate in early December. Naughty/Nice scores also don't work that way. The closest algorithmic match is probably an Exponential Moving Average (EMA) – where later values have greater effect on the aggregate than earlier ones. Behaving well in October will have a greater impact on a child's chance of that massive Lego set than behaving badly in March. The intermediate state for an EMA is also conveniently small. Having feedback from the massive fleet of parents, elves on shelves, grandparents, and other sources updated into a current state table sounds like the worst nightmare for the PostgreSQL in-place approach to Multi-Version Concurrency Control (MVCC). However, if Santa is willing to accept some bloat upfront, by dropping the fill factor on the table, we can keep the bloat contained. Heap Only Tuple (HOT) updates will write the update into the same heap page, if there is space, and avoid a dead record in the indexes. For most of the year, this is a write-only system, with no read operations locking tuples and preventing the reuse of the older tuple’s space. With a generous amount of free space allocated in the table and an index on the compound identifier, that’s around 400GB for managing the famous list and the overhead of the frequent updates. The list of requests is going to be more space-intensive. What needs to be in the database is a sorted list of request items for each child, with the requests standardized in some way. This is an area where LLMs, or at least embedding models, may have some value. You can build a list of what the elves know how to make and produce an embedding vector for each item. Depending on how long that list is, it may be worth indexing it, or a sequential search may be good enough over a few thousand items. Then produce an embedding vector for each request and, through the magic of vector similarity, figure out which item the child is talking about. The real magic is, of course, in the embedding model, which the AI elves will have to fine-tune to ensure it knows about the latest toy trends. Raw text of the requests can be stored in cheap and deep object storage for reprocessing when either the product list or the model changes. Producing the embedding vectors can be scaled out across a fleet of GPU-equipped hosts, and the vector search can be scaled out across a set of read replicas of the database. This will account for most of the compute requirement, dwarfing the kit needed to run the primary database. If there's a convenient northpole-1 cloud region, a lot of it could be spun up just for the request list update job. ®",
-   "date_published": "2026-12-24T10:35:50+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5317688&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b9060b15",
-   "_first_seen": "2026-12-24T11:13:05+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b9070ad1": {
-   "title": "Satelliteninternet im Ukraine-Krieg: SpaceX erklärt Starlink-Drosselung mit Drohnennutzung",
-   "url": "https://www.golem.de/news/satelliteninternet-im-ukraine-krieg-spacex-erklaert-starlink-drosselung-mit-drohnennutzung-2612-216718.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216718-615730-615728_rc.jpg\" width=\"416\" height=\"234\" alt=\"216718-615730-615728_rc.jpg\">Laut SpaceX wurden für die Steuerung von Drohnen kommerzielle statt der autorisierten militärischen Starlink-Terminals eingesetzt. (<a href=\"https://www.golem.de/specials/ukraine-krieg/\">Ukrainekrieg</a>, <a href=\"https://www.golem.de/specials/politik-recht/\">Politik</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216718&amp;page=1&amp;ts=1798107782\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-24T10:27:45+00:00",
-   "authors": [
-    {
-     "name": "Mike Faust"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b9070ad1",
    "_first_seen": "2026-12-24T11:13:05+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e71b91eeed8": {
@@ -4605,6 +4523,84 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bf47695b",
    "_first_seen": "2026-12-29T09:47:08+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf5f5bb6": {
+   "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+   "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2026/06/vulnerability-software-bug.webp\" alt=\"vulnerability-software-bug.webp\"></p><p>Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments.</p> \n<p>The post <a href=\"https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/\">HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-29T10:31:47+00:00",
+   "authors": [
+    {
+     "name": "Ionut Arghire"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf5f5bb6",
+   "_first_seen": "2026-12-29T10:36:28+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf5f5bff": {
+   "title": "Portable 64: C64-Laptop soll mit Originalhardware statt Emulation laufen",
+   "url": "https://www.golem.de/news/portable-64-c64-laptop-soll-mit-originalhardware-statt-emulation-laufen-2612-216796.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216796-616212-616210_rc.jpg\" width=\"416\" height=\"234\" alt=\"216796-616212-616210_rc.jpg\">Kevin Noki will seinen Portable 64 mit Originalhardware ausstatten. In einem ersten Schritt ist die Stromversorgung geklärt worden. (<a href=\"https://www.golem.de/specials/c64/\">C64</a>, <a href=\"https://www.golem.de/specials/notebook/\">Notebook</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216796&amp;page=1&amp;ts=1798540141\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-29T10:31:47+00:00",
+   "authors": [
+    {
+     "name": "Tobias Költzsch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf5f5bff",
+   "_first_seen": "2026-12-29T10:36:28+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf587a17": {
+   "title": "Für 24 Stunden: Als der Sonnenwind ausfiel",
+   "url": "https://www.golem.de/news/fuer-24-stunden-als-der-sonnenwind-ausfiel-2612-216795.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216795-616196-616194_rc.jpg\" width=\"416\" height=\"234\" alt=\"216795-616196-616194_rc.jpg\">1999 riss der Plasmastrom von der Sonne plötzlich ab. Das Magnetfeld der Erde dehnte sich um ein Vielfaches aus. Die Ursache scheint nun gefunden. (<a href=\"https://www.golem.de/specials/sonne/\">Sonne</a>, <a href=\"https://www.golem.de/specials/astronomie/\">Astronomie</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216795&amp;page=1&amp;ts=1798539062\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-29T10:21:41+00:00",
+   "authors": [
+    {
+     "name": "Mario Petzold"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf587a17",
+   "_first_seen": "2026-12-29T10:36:28+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf5946a1": {
+   "title": "KI-Detektor Pangram: Altmodischer Stil kann KI-Texte tarnen",
+   "url": "https://www.heise.de/news/KI-Detektor-Pangram-Altmodischer-Stil-kann-KI-Texte-tarnen-11572750.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/KI-Detektor-Pangram-Altmodischer-Stil-kann-KI-Texte-tarnen-11572750.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/6/6/2/roboterhand-mit-kugelschreiber-2b4978986f8aabd2.jpeg\" alt=\"Eine weiße Roboterhand hält einen schwarzen Kugelschreiber über einem aufgeschlagenen Notizbuch.\"></a></p><p>Pangram lernt anhand älterer Texte, wie Menschen schreiben. Eine umfangreiche Untersuchung zeigt, warum das ein Problem sein könnte.</p>",
+   "date_published": "2026-12-29T10:14:44+00:00",
+   "authors": [
+    {
+     "name": "Tomislav  Bezmalinović"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf5946a1",
+   "_first_seen": "2026-12-29T10:36:28+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf5ada06": {
+   "title": "Bliss: Kritik und Lob für Microsofts neue Version des Kult-Hintergrundbildes",
+   "url": "https://www.golem.de/news/bliss-kritik-und-lob-fuer-microsofts-neue-version-des-kult-hintergrundbildes-2612-216794.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216794-616208-616206_rc.jpg\" width=\"416\" height=\"234\" alt=\"216794-616208-616206_rc.jpg\">Das Hintergrundbild Bliss für Windows XP ist Kult. Microsoft will mit einer neuen Version dem Fotografen Tribut zollen - das trifft aber nicht jeden Geschmack. (<a href=\"https://www.golem.de/specials/microsoft/\">Microsoft</a>, <a href=\"https://www.golem.de/specials/windows/\">Windows</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216794&amp;page=1&amp;ts=1798538281\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-29T10:00:58+00:00",
+   "authors": [
+    {
+     "name": "Tobias Költzsch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf5ada06",
+   "_first_seen": "2026-12-29T10:36:28+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bf441563": {
+   "title": "PC-Gaming: Modder bringt Steam-Spiele auf die Nintendo Switch 2",
+   "url": "https://www.golem.de/news/pc-gaming-modder-bringt-steam-spiele-auf-die-nintendo-switch-2-2612-216792.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216792-616204-616202_rc.jpg\" width=\"416\" height=\"234\" alt=\"216792-616204-616202_rc.jpg\">Allerdings laufen die Windows-Titel von Steam nur mit deutlichen Einschränkungen bei Leistung und Kompatibilität auf der Switch 2. (<a href=\"https://www.golem.de/specials/nintendo-switch-2/\">Nintendo Switch 2</a>, <a href=\"https://www.golem.de/specials/wine/\">Wine</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216792&amp;page=1&amp;ts=1798537382\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-29T09:50:04+00:00",
+   "authors": [
+    {
+     "name": "Peter Steinlechner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bf441563",
+   "_first_seen": "2026-12-29T10:36:28+00:00"
   }
  }
 }
