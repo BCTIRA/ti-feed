@@ -1,51 +1,12 @@
 {
- "updated": "2026-12-30T12:20:46+00:00",
+ "updated": "2026-12-30T13:28:59+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-29T13:37:52+00:00",
-  "newest": "2026-12-30T12:13:54+00:00",
-  "new_items": 9
+  "oldest": "2026-12-29T15:10:00+00:00",
+  "newest": "2026-12-30T13:27:47+00:00",
+  "new_items": 13
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71b99daf2c": {
-   "title": "Gericht: Verkauf von Metas Smart Glasses in Niederlanden verboten",
-   "url": "https://www.golem.de/news/gericht-verkauf-von-metas-smart-glasses-in-niederlanden-verboten-2612-216726.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216726-615802-615800_rc.jpg\" width=\"416\" height=\"234\" alt=\"216726-615802-615800_rc.jpg\">Metas Smart Glasses seien aufgrund ihrer Kamera eine inakzeptable Gefahr für die Privatsphäre, so das Gericht. (<a href=\"https://www.golem.de/specials/meta/\">Meta</a>, <a href=\"https://www.golem.de/specials/digitalkamera/\">Kameras</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216726&amp;page=1&amp;ts=1798203301\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-25T12:59:57+00:00",
-   "authors": [
-    {
-     "name": "Johannes Hiltscher"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b99daf2c",
-   "_first_seen": "2026-12-25T13:12:08+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b99fbed1": {
-   "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
-   "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
-   "content_html": "<p>Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices.</p> \n<p>The post <a href=\"https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/\">In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-   "date_published": "2026-12-25T12:35:31+00:00",
-   "authors": [
-    {
-     "name": "SecurityWeek News"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b99fbed1",
-   "_first_seen": "2026-12-25T13:12:08+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b9983ab9": {
-   "title": "Open-Weight: Lokale KI-Modelle liegen elf Monate hinter der Cloud zurück",
-   "url": "https://www.golem.de/news/open-weight-lokale-ki-modelle-liegen-elf-monate-hinter-der-cloud-zurueck-2612-216723.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216723-615766-615764_rc.jpg\" width=\"416\" height=\"234\" alt=\"216723-615766-615764_rc.jpg\">Offene KI-Modelle erreichen die Leistung führender Cloudsysteme offenbar rund elf Monate später, wie eine Analyse zeigt. (<a href=\"https://www.golem.de/specials/ki/\">KI</a>, <a href=\"https://www.golem.de/specials/software/\">Software</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216723&amp;page=1&amp;ts=1798201441\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-25T12:30:15+00:00",
-   "authors": [
-    {
-     "name": "Andreas Donath"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b9983ab9",
-   "_first_seen": "2026-12-25T13:12:08+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71b9905eaa": {
    "title": "South Korea says cyberattack may have exposed data of 860,000 travelers",
    "url": "https://databreaches.net/2026/12/25/south-korea-says-cyberattack-may-have-exposed-data-of-860000-travelers/",
@@ -5518,6 +5479,179 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bfe5fd70",
    "_first_seen": "2026-12-30T12:20:46+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bff17d0c": {
+   "title": "Bundesanwaltschaft: Brandanschlag auf deutschen Drohnenzulieferer geplant",
+   "url": "https://www.golem.de/news/bundesanwaltschaft-brandanschlag-auf-deutschen-drohnenzulieferer-geplant-2612-216838.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216838-616395-616393_rc.jpg\" width=\"416\" height=\"234\" alt=\"216838-616395-616393_rc.jpg\">Die Bundesanwaltschaft ermittelt wegen mutmaßlicher Sabotagepläne auf einen deutschen Drohnen-Hersteller. (<a href=\"https://www.golem.de/specials/militaer/\">Militär</a>, <a href=\"https://www.golem.de/specials/politik-recht/\">Politik</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216838&amp;page=1&amp;ts=1798636862\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-30T13:27:47+00:00",
+   "authors": [
+    {
+     "name": "Andreas Donath"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bff17d0c",
+   "_first_seen": "2026-12-30T13:28:59+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bff26d22": {
+   "title": "Less power, less complexity, less latency: Lambda sings praise for CPO switching",
+   "url": "https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365",
+   "content_html": "Amid the AI boom, copackaged optical (CPO) switching is finally getting its moment to shine and Lambda is one of the first major neoclouds to embrace the technology. Earlier this year, Lambda began fielding Nvidia's Quantum-X CPO switches in its datacenters. Copackaged optical switches move the optical transceivers, which are used to convert electrical signals into light and back again, from pluggable modules that slot into the front plate of the switch to the ASIC package itself. Rather than pluggable (QSFP or OSFP) cages, the front panel is packed with optical connectors that attach to the fiber directly, the most common being multifiber push-on (MPO). For Dave Ward, who heads up product engineering at Lambda, CPO offers a couple of compelling benefits. Some he had expected, and some were a pleasant surprise. More efficient, simpler to deploy The two biggest boons come in the areas of power and complexity. Pluggable optics are easy to service but burn a lot of power. A single 800 Gbps pluggable can consume as much as 30 watts. On a 115.2 Tbps switch like Nvidia's latest Quantum-X offerings, that works out to 4.3 kW just for the pluggables themselves. But by integrating the optics into the ASIC, Nvidia claims, CPO is up to 3.5x more power efficient than a similarly specced pluggable switch. Less power going to networking means there's more of it for GPUs, Nvidia's SVP of Networking Gilad Shainer told El Reg. “Every switch you flip from pluggable to CPO can give you another half a GPU. Two switches gives you a GPU, and essentially it's, it's more than 100k revenue for three years if you just flip from pluggable to CPU,” he said. That figure, if you're wondering, is based on the assumption a gigawatt datacenter with 400,000 GPUs will generate $40 billion a year (yes, really) in revenue. In addition to power, Ward says, ditching pluggables also simplified deployment, enabling them to stand up the compute far faster. “The folks on the ground who were managing it, they thought it was easier because it was less components that they were actually installing,\" he said. CPO switches may use fewer components, but that presents certain challenges when it comes to blast radius. If a pluggable fails, you lose one port and it can easily be swapped. With a CPO switch, a failed optical engine can take out dozens of ports if not all of them. As bad as that might sound, it's not as big an issue in practice, Ward tells El Reg. During a training run, any failure, whether it be a switch or a pluggable is going to be disruptive. But, at least with CPO, there are fewer things not only that could go wrong, but have to be diagnosed after the fact. Even then, Shainer claims the likelihood of a failure should be significantly lower than on pluggable switches. “Transceivers are something that you frequently replace,” he said. “The CPO system is much more reliable.” “The MTBF of a CPO switch is similar to MTBF of a pluggable switch without the transceivers,” he added. Of course that has yet to be proven in production, admits Ward. \"Operationally... these switches are supposed to last for a very long time. They've been working well, but it's not like they've been out there for years at this point.” Beyond power and complexity, Lambda's early testing showed the surprising benefit of lower latency, Ward tells us. When it comes to training, where you'd expect to see large compute clusters like the kind deployed by Lambda today, latency is the enemy. At small scale, Lambda observed a 3.8 percent reduction in latency using CPO, which grew to 10.1 percent with larger clusters. “As we scaled up, we actually got better latency,\" Ward said. With all that said, the benefits of CPO aren't exclusive to Nvidia, nor are they the only name in town. Broadcom has developed similarly capable CPO switch ASICs that companies like Celestica have already commercialized. Lambda's choice in vendors is hardly surprising. As one of the original rent-a-GPU clouds, Lambda has always been a Nvidia house. Staying in Nvidia's walled garden has its benefits too. Nvidia's Quantum-X CPO switches aren't an all or nothing transition point, ward explained. “The thing that I love most about this is that it can go in hybrid mode,\" he said. \"As I'm expanding, I actually can... run both [CPO and non-CPO switches] in parallel and have the same metrics and same tooling.\" This gives Lambda freedom to deploy CPO where they'll benefit from it most, or opt for pluggable switches like Nvidia's Quantum X 800 if supply chains get tight and they'll still work together. ®",
+   "date_published": "2026-12-30T13:19:48+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=1683874&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bff26d22",
+   "_first_seen": "2026-12-30T13:28:59+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bff306f5": {
+   "title": "China streicht Kaufprämien für Verbrenner",
+   "url": "https://www.heise.de/news/China-streicht-Kaufpraemien-fuer-Verbrenner-11573463.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/China-streicht-Kaufpraemien-fuer-Verbrenner-11573463.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/6/0/1/9/BYD_Atto-16919d2a62b26e63.png\" alt=\"BYD Atto\"></a></p><p>Auf dem weltgrößten Automarkt schwächelt die Nachfrage. Peking weitet die Förderung von Elektroautos aus. Für reine Verbrenner fallen dagegen Zuschüsse weg.</p>",
+   "date_published": "2026-12-30T13:14:44+00:00",
+   "authors": [
+    {
+     "name": "Florian Pillau"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bff306f5",
+   "_first_seen": "2026-12-30T13:28:59+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bff306f2": {
+   "title": "OnePlus 15 wird zum Funklabor: Qualcomm-Modem funkt auch mit LoRa und DECT",
+   "url": "https://www.heise.de/news/OnePlus-15-wird-zum-Funklabor-Qualcomm-Modem-funkt-auch-mit-LoRa-und-DECT-11573459.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/OnePlus-15-wird-zum-Funklabor-Qualcomm-Modem-funkt-auch-mit-LoRa-und-DECT-11573459.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/6/0/1/7/Unbenannt-5e4846f3ef6c7b65.png\" alt=\"Screenshot vom Vortrag auf dem 40C3\"></a></p><p>Ein Forscher manipulierte das Qualcomm-Modem seines OnePlus 15: Neben Mobilfunk beherrscht das Smartphone nun auch LoRa, DECT und FM.</p>",
+   "date_published": "2026-12-30T13:14:44+00:00",
+   "authors": [
+    {
+     "name": "Dr. Volker Zota"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bff306f2",
+   "_first_seen": "2026-12-30T13:28:59+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bff306f1": {
+   "title": "heise-Angebot:  iX-Workshop: Wireshark Deep Dive – Netzwerkprobleme gezielt lösen",
+   "url": "https://www.heise.de/news/iX-Workshop-Wireshark-Deep-Dive-Netzwerkprobleme-gezielt-loesen-11550499.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/iX-Workshop-Wireshark-Deep-Dive-Netzwerkprobleme-gezielt-loesen-11550499.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/4/3/6/wireshark-fuer-fortgeschrittene_ticker-1920x1080px-5af8538eb7f53362.png\" alt=\"Online-Workshop: Windows 10 und 11 im Unternehmen absichern\"></a></p><p>Erweitern Sie Ihre Wireshark-Kenntnisse, indem Sie reale Netzwerkprobleme analysieren und Sicherheitsbedrohungen aufdecken.</p>",
+   "date_published": "2026-12-30T13:14:44+00:00",
+   "authors": [
+    {
+     "name": "Ilona Krause"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bff306f1",
+   "_first_seen": "2026-12-30T13:28:59+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bff32fc1": {
+   "title": "Webinar: Why protecting passwords is no longer enough",
+   "url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/29/browser-attacks.jpg\" alt=\"browser-attacks.jpg\"></p>Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
+   "date_published": "2026-12-30T13:13:15+00:00",
+   "authors": [
+    {
+     "name": "BleepingComputer"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bff32fc1",
+   "_first_seen": "2026-12-30T13:28:59+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bff3679a": {
+   "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
+   "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
+   "content_html": "A hacker used autonomous artificial intelligence to scan Uzbekistan’s internet infrastructure and reportedly gained access to dozens of systems in approximately 16 hours, according to new research.",
+   "date_published": "2026-12-30T13:11:36+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/png",
+     "url": "http://cms.therecord.media/uploads/Screenshot_2026_12_30_at_12_56_07_9b45739a12.png"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bff3679a",
+   "_first_seen": "2026-12-30T13:28:59+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bffc42ff": {
+   "title": "Meta muss Italien 25 Millionen Euro Strafe zahlen",
+   "url": "https://www.heise.de/news/Meta-muss-Italien-25-Millionen-Euro-Strafe-zahlen-11573549.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Meta-muss-Italien-25-Millionen-Euro-Strafe-zahlen-11573549.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/6/0/6/2/shutterstock_2752856107-c2c8e2d484c2caaa.jpeg\" alt=\"Meta-Logo an der Fassade eines Firmengebäudes vor blauem Himmel.\"></a></p><p>Eine Kampagne auf Instagram und Facebook sollte vor der Wahl in Italien die Beteiligung erhöhen. Im Hintergrund wurden jedoch Daten gesammelt.</p>",
+   "date_published": "2026-12-30T13:04:14+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bffc42ff",
+   "_first_seen": "2026-12-30T13:28:59+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bffcd60c": {
+   "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+   "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2025/10/31/Linux.jpg\" alt=\"Linux.jpg\"></p>A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
+   "date_published": "2026-12-30T12:59:19+00:00",
+   "authors": [
+    {
+     "name": "Sergiu Gatlan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bffcd60c",
+   "_first_seen": "2026-12-30T13:28:59+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bfff75f8": {
+   "title": "(g+) Security: Die Gitlab-Lücke ist geschlossen, das Risiko bleibt",
+   "url": "https://www.golem.de/news/security-die-gitlab-luecke-ist-geschlossen-das-risiko-bleibt-2612-216807.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216807-616263-616261_rc.jpg\" width=\"416\" height=\"234\" alt=\"216807-616263-616261_rc.jpg\">Eine Gitlab-Lücke hat Serverdateien ohne Anmeldung preisgegeben. Ausgerechnet für den Datenbankschlüssel bietet Gitlab noch keinen regulären Austausch. Was betroffene Admins tun können. Ein Ratgebertext von Steffen Zahn (<a href=\"https://www.golem.de/specials/gitlab/\">Gitlab</a>, <a href=\"https://www.golem.de/specials/sicherheitsluecke/\">Sicherheitslücke</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216807&amp;page=1&amp;ts=1798633802\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-30T12:37:16+00:00",
+   "authors": [
+    {
+     "name": "Steffen Zahn"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bfff75f8",
+   "_first_seen": "2026-12-30T13:28:59+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bff8adc2": {
+   "title": "Sift und Glistening Summit: Weitere Malware in Claude Desktop entdeckt",
+   "url": "https://www.golem.de/news/sift-und-glistening-summit-weitere-malware-in-claude-desktop-entdeckt-2612-216836.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216836-616383-616381_rc.jpg\" width=\"416\" height=\"234\" alt=\"216836-616383-616381_rc.jpg\">Die beiden Tools Sift und Glistening Summit sammeln Daten von Desktop-Usern. Sie sind von der Claude-Community entdeckt worden. (<a href=\"https://www.golem.de/specials/ki/\">KI</a>, <a href=\"https://www.golem.de/specials/virus/\">Virus</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216836&amp;page=1&amp;ts=1798633021\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-30T12:26:51+00:00",
+   "authors": [
+    {
+     "name": "Oliver Nickel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bff8adc2",
+   "_first_seen": "2026-12-30T13:28:59+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bff8ee78": {
+   "title": "NHTSA weitet Tesla-Türgriffuntersuchung auf 3,7 Millionen Autos aus",
+   "url": "https://www.heise.de/news/NHTSA-weitet-Tesla-Tuergriffuntersuchung-auf-3-7-Millionen-Autos-aus-11573413.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/NHTSA-weitet-Tesla-Tuergriffuntersuchung-auf-3-7-Millionen-Autos-aus-11573413.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/9/9/3/Tesla_Model_3-4047591117cae350.png\" alt=\"Tesla Model 3\"></a></p><p>Fällt die 12-Volt-Versorgung aus, öffnen manche Teslas von außen nicht mehr. Die NHTSA prüft fünf Modellreihen vertieft – noch ohne Rückruf.</p>",
+   "date_published": "2026-12-30T12:24:40+00:00",
+   "authors": [
+    {
+     "name": "Florian Pillau"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bff8ee78",
+   "_first_seen": "2026-12-30T13:28:59+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bff8ee75": {
+   "title": "Hamburg: CCC-Kongress kämpft mit Zusatzkosten durch Messe-Umzug",
+   "url": "https://www.heise.de/news/40C3-Azubitag-Live-Gaming-Performance-zum-Sturm-aufs-Kapitol-11573373.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/40C3-Azubitag-Live-Gaming-Performance-zum-Sturm-aufs-Kapitol-11573373.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/9/7/3/40c3symbolbild-c6ee1ec0ecce39d2.jpeg\" alt=\"Große Dekorationen an Traversen auf dem Congress: Der Schriftzug &quot;40C3&quot; ist auf stilisierten Platinen angebracht.\"></a></p><p>Azubitag, Wiper-Malware, Polizeibefugnisse und ein gehacktes Android-Autoradio: Rückblick auf den dritten Tag des 40. Chaos Communication Congress.</p>",
+   "date_published": "2026-12-30T12:24:40+00:00",
+   "authors": [
+    {
+     "name": "Kathrin Stoll"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bff8ee75",
+   "_first_seen": "2026-12-30T13:28:59+00:00"
   }
  }
 }
