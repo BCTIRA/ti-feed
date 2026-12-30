@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-30T10:59:10+00:00",
+ "updated": "2026-12-30T11:39:01+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-29T12:55:49+00:00",
-  "newest": "2026-12-30T10:55:18+00:00",
-  "new_items": 6
+  "oldest": "2026-12-29T13:06:09+00:00",
+  "newest": "2026-12-30T11:37:02+00:00",
+  "new_items": 3
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e71b99ae4d3": {
@@ -5366,6 +5366,45 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bfeea7f4",
    "_first_seen": "2026-12-30T10:59:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bfe6ad85": {
+   "title": "Hydrogel: Ei übersteht Aufprall aus 13 Metern",
+   "url": "https://www.golem.de/news/hydrogel-ei-uebersteht-aufprall-aus-13-metern-2612-216833.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216833-616365-616363_rc.jpg\" width=\"416\" height=\"234\" alt=\"216833-616365-616363_rc.jpg\">Nach dem Aufschlag auf Pflastersteinen blieb ein in das neuartige Hydrogel eingebettetes Ei intakt, bei fünf von sechs Versuchen. (<a href=\"https://www.golem.de/specials/wissenschaft/\">Wissenschaft</a>, <a href=\"https://www.golem.de/specials/wissen/\">Wissen</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216833&amp;page=1&amp;ts=1798629962\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-30T11:37:02+00:00",
+   "authors": [
+    {
+     "name": "Mario Petzold"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bfe6ad85",
+   "_first_seen": "2026-12-30T11:39:01+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bfe14d32": {
+   "title": "Digitale Brieftasche: Warum ich die EUDI-Wallet D-You nicht nutzen werde",
+   "url": "https://www.golem.de/news/digitale-brieftasche-warum-ich-die-eudi-wallet-d-you-nicht-nutzen-werde-2612-216831.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216831-616371-616369_rc.jpg\" width=\"416\" height=\"234\" alt=\"216831-616371-616369_rc.jpg\">Trotz eingeschränkter Funktionen und Sicherheitsdefiziten geht die digitale Brieftasche D-You an den Start. Doch die Nutzung ist mir noch zu riskant. Ein IMHO von Friedhelm Greis (<a href=\"https://www.golem.de/specials/eudi-wallet/\">EUDI-Wallet</a>, <a href=\"https://www.golem.de/specials/datenschutz/\">Datenschutz</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216831&amp;page=1&amp;ts=1798629182\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-30T11:15:43+00:00",
+   "authors": [
+    {
+     "name": "Friedhelm Greis"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bfe14d32",
+   "_first_seen": "2026-12-30T11:39:01+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bfe1d47e": {
+   "title": "How AI can help federal cyber defenders outpace adversaries",
+   "url": "https://cyberscoop.com/ai-federal-cyber-defenders-outpace-adversaries-crogl-op-ed/",
+   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2217792229-1.jpg\" alt=\"GettyImages-2217792229-1.jpg\"></p><p>When an attacker breaches a federal network, the security team must determine how far the attacker got, quickly and without unnecessarily disrupting critical government services.</p> \n \n \n \n<p>In November, the Treasury Department’s Financial Crimes Enforcement Network (FinCEN) <a href=\"https://cyberscoop.com/fincen-investigates-cybersecurity-incident-systems-offline/\">took several systems offline</a> after detecting unauthorized access. The agency had to extend filing deadlines for reports that support national security investigations.</p> \n \n \n \n<p>Around the same time, attackers reportedly used an <a href=\"https://cyberscoop.com/cia-odni-osint-data-breach/\">AI-enabled penetration testing framework</a> to breach an intelligence system used by the CIA and other federal agencies. With AI, attackers can navigate complex IT environments in a fraction of the time a human would need.</p> \n \n \n \n<p>But defenders have access to AI, too. They can use it to piece together evidence across their systems and answer two pressing questions: What do I need to take offline? What can I safely keep running?</p> \n \n \n \n<h4>Cyber defense has a fragmentation problem</h4> \n \n \n \n<p>For years, our industry has operated under the assumption that all security data needs to live in one place and follow a common schema. That is a tall order at a federal agency, where data often must live in separate systems to meet mission requirements.</p> \n \n \n \n<p>Federal security teams have to work with data where it lives, and that creates three problems.</p> \n \n \n \n<p>The first problem is limited data access. I’ve worked with a team that secured access to a data lake, only to discover hours later that its credentials limited queries to one index at a time.</p> \n \n \n \n<p>The second problem is competency barriers. IT teams are built to specialize in different parts of the infrastructure. Attackers don’t operate within those boundaries. To investigate a single intrusion, an operator may need to learn new query languages or pull in specialists from other teams.</p> \n \n \n \n<p>The third problem is a lack of situational awareness. Security teams need to understand how assets, identities and systems interact, but operators are often uncovering new assets and mapping dependencies in the middle of investigations.</p> \n \n \n \n<p>Meanwhile, the adversary could still be operating in the agency’s environment. The security team needs to act quickly. But taking a system offline without understanding its dependencies could disrupt a mission-critical government service.</p> \n \n \n \n<p>This is where AI can help by gathering and connecting the evidence without first consolidating the data.</p> \n \n \n \n<p>General-purpose large language models (LLMs) alone aren’t up to the task. They may confidently reach a wrong conclusion, like assuming an employee opened a malicious email attachment when the employee doesn’t exist. When critical government services are at stake, bad information is worse than no information at all.</p> \n \n \n \n<h4>Three areas where AI can give federal cyber defenders an edge</h4> \n \n \n \n<p>A purpose-built AI system for security investigations can combine the reasoning capabilities of LLMs with rules-based processes that ground investigative findings in actual security data. With the right architecture, operators can see how the system reaches its conclusions.</p> \n \n \n \n<p>AI built this way can help federal security teams move faster in three areas.</p> \n \n \n \n<p>The first area is doing more hunting with the team you have. <strong></strong>An operator shouldn’t have to learn a new query language every time they need to look at an unfamiliar data store. The right AI system can use an LLM to write those queries while keeping the credentials needed to access the data separate from the language model. The system can then correlate the query results across endpoint, network, process and identity telemetry to piece together what happened.<strong></strong></p> \n \n \n \n<p>At one enterprise cyber operations center I worked with, running a full threat-hunting plan required eight operators eight to 10 hours each. They wrote queries by hand, searched data sources one at a time and then pieced together the results to uncover adversary activity that existing alerts had missed.</p> \n \n \n \n<p>With AI, one operator ran the entire plan in under two hours. The team could check the AI’s work because every query, raw result and investigative decision was documented, which gave it time to focus on validating the findings.</p> \n \n \n \n<p>The second area is learning and relearning your environment better than the attacker.</p> \n \n \n \n<p>The middle of an intrusion is the worst time to discover what depends on what. Even if a security team mapped its environment six months ago, things change. Services come online, configurations shift and identities gain and lose privileges.</p> \n \n \n \n<p>What if every investigation left the team knowing a little more about its environment? That’s possible with an AI system engineered to retain what it learns.</p> \n \n \n \n<p>During an active incident at the same cyber operations center, a responder needed to access raw cloud logs that existing tools couldn’t effectively query. An AI system with a knowledge graph learned the structure of the data and added the new source to its graph. The team still uses that connection in investigations today.</p> \n \n \n \n<p>Say an adversary compromises an identity system at a federal agency. Which government applications depend on it? Which accounts have privileged access? What happens if the system goes offline? The more the AI system knows going into an investigation, the faster it can help operators answer those questions.</p> \n \n \n \n<p>The third area is finding attack paths before adversaries exploit them. </p> \n \n \n \n<p>An adversary may compromise a low-value system, then use it as a stepping stone to attack mission-critical assets.</p> \n \n \n \n<p>I’m working with several organizations to use AI for attack path analysis. AI examines system relationships, vulnerabilities and identity privileges. It can identify potential attack paths without generating the additional alerts a live red team exercise would. It’s a way to run a fire drill without sounding the alarm.</p> \n \n \n \n<p>I’d like to see federal defenders take this further and pair continuous attack path analysis with configuration management. Did that last configuration change introduce new exposures to key systems? Answering questions like this can help security teams decide what to fix first.</p> \n \n \n \n<h4>Federal security teams can demand more from AI</h4> \n \n \n \n<p>I often encounter two extremes among security leaders. Some expect off-the-shelf AI to handle complex security investigations. Others believe no AI solution can meet their operational requirements.</p> \n \n \n \n<p>Even teams operating in classified or air-gapped environments have options today. My advice to federal security leaders is to be vocal about requirements and to test AI against your own investigative use cases. That’s how you distinguish what works in a product demonstration from what works in your environment.</p> \n \n \n \n<p>As adversaries accelerate their operations in 2027, you can accelerate your own without sacrificing control over your data or infrastructure.</p> \n<p>The post <a href=\"https://cyberscoop.com/ai-federal-cyber-defenders-outpace-adversaries-crogl-op-ed/\">How AI can help federal cyber defenders outpace adversaries</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
+   "date_published": "2026-12-30T11:11:30+00:00",
+   "authors": [
+    {
+     "name": "Greg Otto"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bfe1d47e",
+   "_first_seen": "2026-12-30T11:39:01+00:00"
   }
  }
 }
