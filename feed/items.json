@@ -1,25 +1,12 @@
 {
- "updated": "2026-12-30T14:23:35+00:00",
+ "updated": "2026-12-30T15:15:39+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-29T16:51:14+00:00",
-  "newest": "2026-12-30T14:17:29+00:00",
-  "new_items": 11
+  "oldest": "2026-12-29T17:26:08+00:00",
+  "newest": "2026-12-30T15:09:22+00:00",
+  "new_items": 8
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71b99582f4": {
-   "title": "Samsung und SK Hynix: KI-Firmen wollen Speicher für sieben Jahre bunkern",
-   "url": "https://www.golem.de/news/samsung-und-sk-hynix-ki-firmen-wollen-speicher-fuer-sieben-jahre-bunkern-2612-216727.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216727-615792-615790_rc.jpg\" width=\"416\" height=\"234\" alt=\"216727-615792-615790_rc.jpg\">Mehrere KI-Unternehmen wollen sich offenbar für bis zu sieben Jahre Speicherchips sichern. Einige erwägen sogar Zehnjahresverträge. (<a href=\"https://www.golem.de/specials/hynix/\">Hynix</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216727&amp;page=1&amp;ts=1798208942\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-25T14:38:26+00:00",
-   "authors": [
-    {
-     "name": "Andreas Donath"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b99582f4",
-   "_first_seen": "2026-12-25T14:48:37+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71b9a9a703": {
    "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
    "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
@@ -31,32 +18,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b9a9a703",
-   "_first_seen": "2026-12-25T15:28:12+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b9aa9ac3": {
-   "title": "Überwachungskamera mit Flutlicht: Reolink Trackflex Floodlight WiFi im Test",
-   "url": "https://www.heise.de/bestenlisten/testbericht/ueberwachungskamera-mit-flutlicht-reolink-trackflex-floodlight-wifi-im-test/6n2hq4z?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p>Zwei Objektive, Schwenkkopf, 3000 Lumen Flutlicht und lokale KI-Suche: Wie gut überwacht die Reolink Trackflex Floodlight WiFi Einfahrt und Hof?</p>",
-   "date_published": "2026-12-25T15:13:49+00:00",
-   "authors": [
-    {
-     "name": "heise online"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b9aa9ac3",
-   "_first_seen": "2026-12-25T15:28:12+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b9ab6e4d": {
-   "title": "Trump akzeptiert KI-Chip-Exportverbote, China droht mit Vergeltung",
-   "url": "https://www.heise.de/news/Trump-akzeptiert-KI-Chip-Exportverbote-China-droht-mit-Vergeltung-11571771.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Trump-akzeptiert-KI-Chip-Exportverbote-China-droht-mit-Vergeltung-11571771.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/1/7/1/shutterstock_677261236-92f06cff4bca987e.jpeg\" alt=\"Donald Trump\"></a></p><p>Trump will trotz wirtschaftlicher Bedenken schärfere Exportkontrollen unterzeichnen. Auch europäische Chipausrüster wie ASML geraten unter Druck.</p>",
-   "date_published": "2026-12-25T15:04:13+00:00",
-   "authors": [
-    {
-     "name": "Hartmut Gieselmann"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b9ab6e4d",
    "_first_seen": "2026-12-25T15:28:12+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e71b9adf58d": {
@@ -5739,6 +5700,114 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bff142ab",
    "_first_seen": "2026-12-30T14:23:35+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be0d8a30": {
+   "title": "Lunarlink: SpaceX plant 605 Satelliten für den Mond",
+   "url": "https://www.golem.de/news/lunarlink-spacex-plant-605-satelliten-fuer-den-mond-2612-216842.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216842-616401-616399_rc.jpg\" width=\"416\" height=\"234\" alt=\"216842-616401-616399_rc.jpg\">SpaceX will ein großes Satelliten-Kommunikationsnetz für den Mond und den Raum zwischen Erde und Mond aufbauen. Ein Antrag zeigt die Pläne. (<a href=\"https://www.golem.de/specials/spacex/\">SpaceX</a>, <a href=\"https://www.golem.de/specials/fcc/\">FCC</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216842&amp;page=1&amp;ts=1798642862\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-30T15:09:22+00:00",
+   "authors": [
+    {
+     "name": "Andreas Donath"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be0d8a30",
+   "_first_seen": "2026-12-30T15:15:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be0eaf54": {
+   "title": "Airport departure board has lost the GPS plot",
+   "url": "https://www.theregister.com/offbeat/2026/12/30/airport-departure-board-has-lost-the-gps-plot/5318595",
+   "content_html": "A seasonal reminder to all administrators to check their Windows settings or find a lump of coal in their stocking, courtesy of an unexpected pop-up. Today's airbork was spotted by eagle-eyed Register reader DJ Finseltown in Manchester Airport's Terminal 3. A chunk of departures is obscured by Google Chrome asking permission to access some system resources. A click of a mouse is all it would take to dismiss the message, but alas, in the Ryanair base, nobody can find a USB. Indeed, this being a Ryanair base, we'd fully expect the budget airline to find some way to charge passengers to dismiss the message, or demand a fee from Google Chrome to access Windows' resources. The carrier does, after all, have a reputation for finding creative ways to increase revenue. That said, the company recently inked a five-year agreement with Google Cloud, so perhaps it would let this one go. Finseltown noted, \"Problems with GPS settings are the last thing you want to see as you await to board Michael O'Leary's sleigh to hotter climes,\" and we'd have to agree. There are some exciting destinations listed, even if certain low-cost carriers are notable for landing at airports a good few hours' drive from where passengers want to be. This might explain the message asking for location services – an airline employee might have innocently asked where Paris is, only to be directed to Barcelona all because Windows was unable to use GPS signals. The picture was snapped on Boxing Day, a Saturday in the UK and a national holiday. It is therefore unlikely that a lower-resourced-than-normal IT team had time to bother with the borkage which, frankly, wouldn't have even shown its mincepie-smeared face if someone had configured the system properly in the first place. \"A good job Father Christmas isn't relying on the airport's flight information screens to get back to the North Pole,\" wrote Finseltown, \"else he (and Mrs Claus) might be spending New Year's Eve in Manchester!\" ®",
+   "date_published": "2026-12-30T15:00:07+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5318598&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be0eaf54",
+   "_first_seen": "2026-12-30T15:15:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be0eaf50": {
+   "title": "International Space Station chills out during the holidays",
+   "url": "https://www.theregister.com/science/2026/12/30/international-space-station-chills-out-during-the-holidays/5318603",
+   "content_html": "It took three spacewalks and some quick thinking from engineers, but the International Space Station (ISS) is back up to full cooling capacity after a pump failure knocked one of two coolant loops out of commission. A pair of astronauts, NASA's Anil Menon and the Canadian Space Agency's (CSA's) Joshua Kutryk, kicked off proceedings on December 24, with a spacewalk to remove the faulty pump. The duo managed to loosen bolts on both the failed and spare pump modules, disconnect three of five electrical connectors, and disconnect two of four quick-disconnect fluid lines before running into problems with a spool positioning device, a clamp that had to be removed prior to uninstalling the quick-disconnect. Engineers on the ground pondered the problem, and they postponed a second spacewalk to December 27. Then, the duo headed out of the outpost again with instructions to dismantle a bail handle that, according to NASA, \"provides mechanical leverage to engage, lock, or release pressurized fluid lines.\" Once disassembled, the team was able to remove the stuck spool-positioning device and disconnect the remaining fluid lines. The failed pump module could then be removed, and the spare bolted in place and connected to power. Ground controllers performed a short spin-up of the pump's motors to check it was operational. The astronauts connected the fluid lines on a final third spacewalk on December 29, and ground controllers verified that cooling Loop B was operating normally once again. The next task will be restoring power to payloads and non-essential systems shut down after the loop went offline on December 21. The loop was launched in 2002 and made operational as part of STS-116, a Space Shuttle mission in 2006. The Loop A pump was replaced in 2013 after a failure. The pump's longevity is impressive, and the repair work will provide important lessons for operating any future Moon base, where similar failures requiring tool-wielding humans in spacesuits are inevitable. In the meantime, the actions of the astronauts and engineers have ensured the ISS will soon be fully operational once again. Although the crew was never in any danger, a failure of the other cooling loop would have required some swift action. With redundancy restored, the station's crew and controllers on the ground can get back to making the best use of the ISS's remaining years in orbit. ®",
+   "date_published": "2026-12-30T15:00:07+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=1589584&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be0eaf50",
+   "_first_seen": "2026-12-30T15:15:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be0f6531": {
+   "title": "BMDS und Sprind antworten auf 40C3-Kritik an der digitalen Wallet d-you",
+   "url": "https://www.heise.de/news/d-you-EUDI-Wallet-erstmal-ohne-Banken-aber-mit-aktivem-Telemetriedienst-11573393.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/d-you-EUDI-Wallet-erstmal-ohne-Banken-aber-mit-aktivem-Telemetriedienst-11573393.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/9/8/3/shutterstock_2300216901-4b3310cbd55ff90c.jpeg\" alt=\"Ein Samsung Galaxy S23 Ultra in den Händen einer Person\"></a></p><p>Nach den 40C3-Vorträgen bestätigen Antworten vom Digitalministerium und Sprind zentrale Befunde von Sicherheitsforschern. Banken sind zum Start noch außen vor.</p>",
+   "date_published": "2026-12-30T14:53:49+00:00",
+   "authors": [
+    {
+     "name": "Marie-Claire Koch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be0f6531",
+   "_first_seen": "2026-12-30T15:15:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be0f9b38": {
+   "title": "SYNLAB hacked: medical, banking data and Social Security numbers stolen",
+   "url": "https://databreaches.net/2026/12/30/synlab-hacked-medical-banking-data-and-social-security-numbers-stolen/",
+   "content_html": "FrenchBreaches reports: Health data, home addresses, Social Security numbers and even banking information… SYNLAB France, which operates nearly 400 medical testing laboratories across the country, confirms it has been the victim of a cyberattack. In an official communication published on December 29, 2026, the laboratory network urges its patients to be vigilant against the risks...",
+   "date_published": "2026-12-30T14:51:53+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be0f9b38",
+   "_first_seen": "2026-12-30T15:15:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be0ff997": {
+   "title": "Hacker: Wie Katzenbilder beim Schutz der Privatsphäre helfen",
+   "url": "https://www.golem.de/news/hacker-wie-katzenbilder-beim-schutz-der-privatsphaere-helfen-2612-216843.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216843-616407-616405_rc.jpg\" width=\"416\" height=\"234\" alt=\"216843-616407-616405_rc.jpg\"> Wer verschlüsselte Messenger für belanglose Alltagsgespräche nutzt, hilft damit auch politisch Verfolgten. Ein US-Bürgerrechtler erklärt, warum. (<a href=\"https://www.golem.de/specials/40c3/\">40C3</a>, <a href=\"https://www.golem.de/specials/datenschutz/\">Datenschutz</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216843&amp;page=1&amp;ts=1798641541\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-30T14:48:47+00:00",
+   "authors": [
+    {
+     "name": "Peter Steinlechner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be0ff997",
+   "_first_seen": "2026-12-30T15:15:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be08ac58": {
+   "title": "d-you: EUDI-Wallet erstmal ohne Banken, aber mit aktivem Telemetriedienst",
+   "url": "https://www.heise.de/news/d-you-EUDI-Wallet-erstmal-ohne-Banken-aber-mit-aktivem-Telemetriedienst-11573393.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/d-you-EUDI-Wallet-erstmal-ohne-Banken-aber-mit-aktivem-Telemetriedienst-11573393.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/9/8/3/shutterstock_2300216901-4b3310cbd55ff90c.jpeg\" alt=\"Ein Samsung Galaxy S23 Ultra in den Händen einer Person\"></a></p><p>Nach den 40C3-Vorträgen bestätigen Antworten vom Digitalministerium und Sprind zentrale Befunde von Sicherheitsforschern. Banken sind zum Start noch außen vor.</p>",
+   "date_published": "2026-12-30T14:43:04+00:00",
+   "authors": [
+    {
+     "name": "Marie-Claire Koch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be08ac58",
+   "_first_seen": "2026-12-30T15:15:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be0afcc6": {
+   "title": "SpaceX bedroht mit Mond-Internet die ruhigste Funkzone des Sonnensystems",
+   "url": "https://www.heise.de/news/SpaceX-bedroht-mit-Mond-Internet-die-ruhigste-Funkzone-des-Sonnensystems-11573617.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/SpaceX-bedroht-mit-Mond-Internet-die-ruhigste-Funkzone-des-Sonnensystems-11573617.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/6/0/9/6/Earthset__art002e009288_-96e7873a8756c010.jpeg\" alt=\"Die Erde geht über der Mondoberfläche auf.\"></a></p><p>SpaceX möchte mit einem zweiten Satelliteninternet den Mond abdecken. „Lunarlink“ könnte einen der unberührtesten Flecken des Sonnensystems gefährden.</p>",
+   "date_published": "2026-12-30T14:23:40+00:00",
+   "authors": [
+    {
+     "name": "Martin Holland"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be0afcc6",
+   "_first_seen": "2026-12-30T15:15:39+00:00"
   }
  }
 }
