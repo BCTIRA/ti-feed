@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-30T01:34:52+00:00",
+ "updated": "2026-12-30T02:41:01+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-29T09:40:19+00:00",
-  "newest": "2026-12-30T00:03:41+00:00",
+  "oldest": "2026-12-29T09:44:21+00:00",
+  "newest": "2026-12-30T02:10:54+00:00",
   "new_items": 1
  },
  "items": {
@@ -5126,6 +5126,26 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bfa5e481",
    "_first_seen": "2026-12-30T01:34:52+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bfbc16a9": {
+   "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
+   "url": "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac",
+   "content_html": "Global AI strategies often fall short in the Asia-Pacific region. In this video Q&amp;A, IQSIGHT's Sudhir Tiku explains why localized governance, edge AI, and data sovereignty matter, and how to find a better approach.",
+   "date_published": "2026-12-30T02:10:54+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt5c9765566beff374/6b25c03205416f185314b7c7/global1800_NicoElNino_GettyImages.jpg?width=1600&amp;quality=80&amp;disable=upscale"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Kristina Beek"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bfbc16a9",
+   "_first_seen": "2026-12-30T02:41:01+00:00"
   }
  }
 }
