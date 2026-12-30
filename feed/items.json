@@ -1,52 +1,12 @@
 {
- "updated": "2026-12-30T10:15:38+00:00",
+ "updated": "2026-12-30T10:59:10+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-29T12:46:04+00:00",
-  "newest": "2026-12-30T10:06:14+00:00",
-  "new_items": 4
+  "oldest": "2026-12-29T12:55:49+00:00",
+  "newest": "2026-12-30T10:55:18+00:00",
+  "new_items": 6
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71b9818f70": {
-   "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-   "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-   "content_html": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \n \n\"It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519 key agreement, ChaCha20 encryption, LZMA",
-   "date_published": "2026-12-25T10:47:13+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGcwDxb6QWsP2-HgWeC8ocda224r38JJNJEy54e9qhWOEcyFyWUQlziY_JnwbSKFMhD-_SZmuhGf4pZRk_z1EGboeFdGptVLb4mbaH-NA-Tslp_jDSrKqy_G3W2N2kwqkWZ6avjdw5KRjMGyi4ZUFEmX2VMfDE1sMaiXizQB8gvQ0m35zgHAFHSntHugJw/s1600/chrome-passwords.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b9818f70",
-   "_first_seen": "2026-12-25T10:58:29+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b9818f64": {
-   "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-   "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-   "content_html": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. \n \nThe result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a TLS library that servers and embedded devices",
-   "date_published": "2026-12-25T10:47:13+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgffQPfSQJTRJFaTYC76SEjUnAO5U5pSOooDAzcM9lVDpc4NR1dLnLFt1jUW1yGvCumPT0wN0tzyh40Er5X4C8Ps9NaaLbO8MxMZj80J_PXPs5bndpCa-KqiOCsuso7fHkUB92fsKfO8iTwAruXixPrZN9g9mMYbUvQTNDNnGOm4RnbVt74HfniVDAJUso/s1600/wolfssl.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b9818f64",
-   "_first_seen": "2026-12-25T10:58:29+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71b99ae4d3": {
    "title": "World Liberty Financial: Neue Hinweise auf verdeckte Kryptozahlungen an Trump",
    "url": "https://www.golem.de/news/world-liberty-financial-neue-hinweise-auf-verdeckte-kryptozahlungen-an-trump-2612-216722.html",
@@ -5326,6 +5286,86 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bfd5bf84",
    "_first_seen": "2026-12-30T10:15:38+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bfe3d55d": {
+   "title": "Anzeige: Sehr beliebter Roborock-Saugroboter bei Amazon fast zum halben Preis",
+   "url": "https://www.golem.de/news/anzeige-sehr-beliebter-roborock-saugroboter-bei-amazon-fast-zum-halben-preis-2612-216832.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216832-616361-616359_rc.jpg\" width=\"416\" height=\"234\" alt=\"216832-616361-616359_rc.jpg\">Der Roborock Qrevo S Pro saugt mit 18.500 Pa Saugdruck. Der beliebte Saugroboter kostet bei Amazon zum Jahresende wieder weniger als 330 Euro. (<a href=\"https://www.golem.de/specials/roborock/\">Roborock</a>, <a href=\"https://www.golem.de/specials/amazon/\">Amazon</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216832&amp;page=1&amp;ts=1798627621\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-30T10:55:18+00:00",
+   "authors": [
+    {
+     "name": "Ingo Pakalski"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bfe3d55d",
+   "_first_seen": "2026-12-30T10:59:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bfecccff": {
+   "title": "Freenet, a decentralized web alternative, goes 1.0 without flagship privacy guarantee",
+   "url": "https://www.theregister.com/networks/2026/12/30/freenet-a-decentralized-web-alternative-goes-10-without-flagship-privacy-guarantee/5318588",
+   "content_html": "Twenty-seven years after development began, Freenet 1.0 was released on Christmas Day, marking a backward-compatibility milestone after a year of live testing. An alternative to the World Wide Web, Freenet is a peer-to-peer network in which each peer, or user’s computer, serves as a node to ferry traffic to its destination. No web servers required. Freenet version 1.0 has a design far different from what was originally envisioned, even as it remains a decentralized alternative to the web. Privacy seekers may want to check out Hyphanet — built from the old Freenet code — instead. A directory built on Freenet called Atlas contains over 180 Freenet apps and sites. Thus far, people have uploaded chat apps, games, blogging sites, search consoles, and other apps into this alternative virtual universe. What it lacks is built-in anonymity for its users, which graybeards will remember as one of the chief features the project originally promised. “We still consider anonymity important, but we've changed our approach to it,” wrote Freenet founder Ian Clarke in an email to The Register. “Strong anonymity comes with significant tradeoffs in latency and bandwidth, particularly for the real-time applications the new Freenet supports.” Real-time apps killed the anonymity Clarke started the Freenet project at the University of Edinburgh in 1999. A foundational 2001 paper [PDF] co-written by Clarke and others described the architecture as “an adaptive peer-to-peer network application that permits the publication, replication, and retrieval of data while protecting the anonymity of both authors and readers.” In contrast, the new system moves anonymity to application-layer protocols, such as one that supports the chat system, Clarke wrote in a more recent white paper posted in November, which only occasionally mentions anonymity. This Freenet is actually a ground-up redesign of the original software. In 2019, Clarke and his mates started rewriting Freenet in Rust (from Java), for all the usual reasons. It was originally called Locutus but adopted the Freenet name in 2023. Meanwhile, the original Java codebase was renamed Hyphanet. It's still maintained and keeps some of the original Freenet’s anonymity-focused design (the latest version, 0.7.5 build 1507, was released in September). Decentralization over privacy In a YouTube video posted in September, Clarke downplayed the concept of anonymity. “Rather than just asking ‘Am I anonymous?’ I think the better question is ‘anonymous against whom, and what can that attacker actually do?’” Tor, for instance, anonymizes traffic through routing rules. Freenet also routes traffic through chains of peers, limiting what individual nodes can see, but makes no explicit anonymity guarantees. In fact, analyzing raw P2P traffic could give eavesdroppers more information about a user than could be garnered from individual hops. “Like Tor and I2P, Freenet routes requests through chains of peers, where no individual peer sees the entire path. This inherently makes some forms of surveillance more difficult, although Freenet 1.0 doesn't make any explicit anonymity guarantees,” Clarke wrote. The original Freenet was a publish-and-retrieve network largely built around files, Clarke further explained. Someone may publish a document that isn't read until much later, with the delay helping to obscure the publisher's identity. The new Freenet is an entirely different matter. Freenet apps such as collaborative software and group chat are real-time. Changes to an application's shared state can propagate rapidly to other participating nodes. “From an anonymity perspective, that immediacy can also give an attacker more information,” Clarke said in the video, noting that tracing the timing of activity across different nodes is an established attack method called a traffic correlation attack. In this regard, it makes sense to make anonymity a “service” at the app layer, he wrote. “This would allow different anonymity systems to coexist and evolve independently, giving users the freedom to choose the protection appropriate to their needs rather than imposing a one-size-fits-all solution on everyone.” Alt web Running your own Freenet node requires downloading and installing the application, which turns the user's machine into a live Freenet node that connects to other nodes over the internet. For an easier test, users can try the River chat app directly from their browsers without signing up or installing anything. Opening Freenet gives the user a UI dashboard and the ability to connect to Freenet apps through a browser, which talks to the local node over WebSocket. “Freenet is essentially a global decentralized key-value store where keys are WebAssembly code called Contracts,” the docs explain. Contracts are components that make up the apps, and local delegates hold the users' secrets, such as private keys. The 1.0 release signifies that the network is ready for broader use and developers can expect backward compatibility going forward, as Clarke explained in the Christmas release note. ®",
+   "date_published": "2026-12-30T10:47:00+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5318592&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bfecccff",
+   "_first_seen": "2026-12-30T10:59:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bfed0468": {
+   "title": "OpenAI: Wie eigenständig habe KI-Agenten ihre Hochzeit wirklich geplant?",
+   "url": "https://www.golem.de/news/openai-wie-eigenstaendig-habe-ki-agenten-ihre-hochzeit-wirklich-geplant-2612-216830.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216830-616357-616355_rc.jpg\" width=\"416\" height=\"234\" alt=\"216830-616357-616355_rc.jpg\">OpenAI hat einen Bericht zu seinen KI-Agenten mit Hochzeitsplänen veröffentlicht. Ein Journalist sieht Menschen als Treiber der Fehlfunktionen. (<a href=\"https://www.golem.de/specials/openai/\">OpenAI</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216830&amp;page=1&amp;ts=1798627262\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-30T10:45:08+00:00",
+   "authors": [
+    {
+     "name": "Tobias Költzsch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bfed0468",
+   "_first_seen": "2026-12-30T10:59:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bfee1d67": {
+   "title": "Rockstar Games: GTA 6 soll sich bereits über 65 Millionen Mal verkauft haben",
+   "url": "https://www.golem.de/news/rockstar-games-gta-6-soll-sich-bereits-ueber-65-millionen-mal-verkauft-haben-2612-216829.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216829-616353-616351_rc.jpg\" width=\"416\" height=\"234\" alt=\"216829-616353-616351_rc.jpg\">Sogar bei bei den täglichen Spielerzahlen lässt GTA 6 die Multiplayer-Konkurrenz hinter sich. (<a href=\"https://www.golem.de/specials/gta-6/\">GTA 6</a>, <a href=\"https://www.golem.de/specials/red-dead-redemption/\">Red Dead Redemption</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216829&amp;page=1&amp;ts=1798626362\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-30T10:35:37+00:00",
+   "authors": [
+    {
+     "name": "Peter Steinlechner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bfee1d67",
+   "_first_seen": "2026-12-30T10:59:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bfeea7fe": {
+   "title": "Huawei warnt vor anhaltenden Engpässen bei der Chipfertigung",
+   "url": "https://www.heise.de/news/Huawei-warnt-vor-anhaltenden-Engpaessen-bei-der-Chipfertigung-11573417.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Huawei-warnt-vor-anhaltenden-Engpaessen-bei-der-Chipfertigung-11573417.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/9/9/5/shutterstock_2483260411-06936941e1cad780.jpeg\" alt=\"Das Huawei-Logo und Schriftzug an einem Gebäude\"></a></p><p>Der chinesische Nvidia-Rivale Huawei rechnet mit einem Rekordumsatz. Doch bei der Herstellung moderner Chips sieht der Konzern auf längere Sicht Probleme.</p>",
+   "date_published": "2026-12-30T10:30:52+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bfeea7fe",
+   "_first_seen": "2026-12-30T10:59:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bfeea7f4": {
+   "title": "Nasa-Astronauten schließen ISS-Reparatur erfolgreich ab",
+   "url": "https://www.heise.de/news/Nach-drei-Ausseneinsaetzen-Kuehlkreislauf-der-ISS-wieder-repariert-11573409.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Nach-drei-Ausseneinsaetzen-Kuehlkreislauf-der-ISS-wieder-repariert-11573409.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/9/9/1/753461main_s134e010665_full-3b897d85a54232d9.jpeg\" alt=\"Die Internationale Raumstation im Orbit vor dem Hintergrund der Erde\"></a></p><p>Kurz vor Weihnachten fiel an der ISS ein Kühlkreislauf aus. Zur Reparatur mussten Astronauten die Station dreimal stundenlang verlassen.</p>",
+   "date_published": "2026-12-30T10:30:52+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bfeea7f4",
+   "_first_seen": "2026-12-30T10:59:10+00:00"
   }
  }
 }
