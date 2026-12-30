@@ -1,45 +1,12 @@
 {
- "updated": "2026-12-30T18:15:30+00:00",
+ "updated": "2026-12-30T19:41:26+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-30T03:34:08+00:00",
-  "newest": "2026-12-30T18:00:52+00:00",
-  "new_items": 6
+  "oldest": "2026-12-30T05:32:45+00:00",
+  "newest": "2026-12-30T19:09:26+00:00",
+  "new_items": 3
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71b9be4596": {
-   "title": "Kleiner Akku, keine Federgabel, viel Fahrspaß: Die 10 besten leichten E-Bikes",
-   "url": "https://www.heise.de/bestenlisten/testsieger/bestes-leichtes-e-bike-im-test-die-top-10/j2zddqy?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p>Ein leichtes E-Bike fährt sich fast wie ein normales Fahrrad und lässt sich auch mal die Treppe hochtragen. Wir zeigen die zehn besten aus unseren Tests.</p>",
-   "date_published": "2026-12-25T19:14:51+00:00",
-   "authors": [
-    {
-     "name": "heise online"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b9be4596",
-   "_first_seen": "2026-12-25T19:36:06+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b9b8ea27": {
-   "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-   "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-   "content_html": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \n \n\"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall,\" Censys researchers Andrew Northern and",
-   "date_published": "2026-12-25T18:36:44+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgAXWFfXP2r9CM4SreXKkXvFunBN8DqblHrS3vnr_PTPAE1XTVu5KhNBmNuF1-s2szW22ejXm9BJ7GqNiNld_6kiXiX_IwKOJiOndlRzxOx1vAQ4aeCTkBbDR5ErJRd8MOxsj2iNEZ5G0omMfc1jN5RC3xJCFVfPmDe0zlW_NFQf43O1AxNeiG4iPR87IZt/s1600/wordpress-exploit.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b9b8ea27",
-   "_first_seen": "2026-12-25T19:36:06+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71b9cb780b": {
    "title": "Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California",
    "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html",
@@ -5933,6 +5900,47 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71be125d4d",
    "_first_seen": "2026-12-30T18:15:30+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be28a046": {
+   "title": "Top 10: Der beste Smart Ring im Test – Oura Ring ist Testsieger vor Ringconn",
+   "url": "https://www.heise.de/bestenlisten/testsieger/top-10-der-beste-smart-ring-im-test-oura-ring-ist-testsieger-vor-ringconn/rgglr38?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p>Ein Smart Ring ist die diskrete Alternative zur Smartwatch für Fitness-Tracking und Schlafanalyse. Wir zeigen die besten Modelle – mit und ohne Abo.</p>",
+   "date_published": "2026-12-30T19:09:26+00:00",
+   "authors": [
+    {
+     "name": "heise online"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be28a046",
+   "_first_seen": "2026-12-30T19:41:26+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be28a045": {
+   "title": "D64-Co-Vorsitzende Windwehr: Big Tech regulieren statt Kinder",
+   "url": "https://www.heise.de/news/D64-Co-Vorsitzende-Windwehr-Big-Tech-regulieren-statt-Kinder-11573869.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/D64-Co-Vorsitzende-Windwehr-Big-Tech-regulieren-statt-Kinder-11573869.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/6/2/2/2/40C3_Thumbnail_Svea_Windwehr_Neuste-c5f780d08b8d99f5.png\" alt=\"Eine Frau und ein Mann stehen vor einer Grafik.\"></a></p><p>Warum Altersverifikationen beim EU Kids Act der falsche Weg sind, erläutert D64-Co-Vorsitzende Svea Windwehr im Interview. </p>",
+   "date_published": "2026-12-30T19:09:26+00:00",
+   "authors": [
+    {
+     "name": "Keywan Tonekaboni"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be28a045",
+   "_first_seen": "2026-12-30T19:41:26+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be2b6651": {
+   "title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
+   "url": "https://therecord.media/singapore-cyberattacks-hiv-ai",
+   "content_html": "A Singapore nonprofit providing HIV prevention and treatment said it received a ransom demand from a hacker claiming to have breached its testing registration system, the latest in a string of cyber incidents affecting the country.",
+   "date_published": "2026-12-30T18:41:55+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/Singapore_23fda7d4e3.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be2b6651",
+   "_first_seen": "2026-12-30T19:41:26+00:00"
   }
  }
 }
