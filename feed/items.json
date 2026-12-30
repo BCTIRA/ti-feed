@@ -1,25 +1,12 @@
 {
- "updated": "2026-12-30T21:29:07+00:00",
+ "updated": "2026-12-30T22:11:50+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-30T07:30:48+00:00",
-  "newest": "2026-12-30T21:25:18+00:00",
-  "new_items": 3
+  "oldest": "2026-12-30T07:45:56+00:00",
+  "newest": "2026-12-30T22:06:16+00:00",
+  "new_items": 1
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71b9cb780b": {
-   "title": "Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California",
-   "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html",
-   "content_html": "<p>Scientists are <a href=\"https://www.theguardian.com/environment/2026/dec/15/jumbo-squid-california-el-nino\">warning</a> that this season’s El Nino will result in more jumbo squid off the Calfornia coast.</p>",
-   "date_published": "2026-12-25T22:05:39+00:00",
-   "authors": [
-    {
-     "name": "Bruce Schneier"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b9cb780b",
-   "_first_seen": "2026-12-25T22:35:36+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71b9cfd737": {
    "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
    "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
@@ -6001,6 +5988,19 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71be203107",
    "_first_seen": "2026-12-30T21:29:07+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be380fac": {
+   "title": "Some encryption algorithms need to be mitigated ‘immediately,’ federal agencies warn",
+   "url": "https://cyberscoop.com/federal-agencies-warn-mitigate-encryption-algorithms-post-quantum-immediately/",
+   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-1387623388-1-1.jpg\" alt=\"GettyImages-1387623388-1-1.jpg\"></p><p>U.S. national security agencies urged speedier migration to post-quantum cryptography on Wednesday for several encryption algorithms, following discoveries by frontier artificial intelligence labs that point to greater risk to those algorithms.</p> \n \n \n \n<p>The listed algorithms are already deprecated or on their way out because of their perceived vulnerability, but senior administration officials said they’re aware some are still in use, particularly with legacy systems.</p> \n \n \n \n<p>The call to action is a follow-up to a <a href=\"https://cyberscoop.com/nsa-post-quantum-cryptography-advisory/\">joint statement</a> earlier this month, when the National Security Agency, Office of the National Cyber Director and Cybersecurity and Infrastructure Security Agency issued a less specific statement in response to disclosures from AI labs, which the Trump administration refers to as “super intelligence,” or SI.</p> \n \n \n \n<p>“This call for accelerated post-quantum cryptographic migration should be treated with an increased sense of urgency and prioritization,” a senior administration official said. “We’ve been advising the community to migrate to post-quantum for over a decade. Due to the recent advances in frontier SI labs, this urgency has increased.”</p> \n \n \n \n<p>Targeted for quicker post-quantum cryptography migration: the Digital Signature Algorithm, or DSA; deprecated Diffie-Hellman groups; cryptography based on prime-field elliptic curves other than P384 or P521; and pairing-based elliptic curve cryptography.</p> \n \n \n \n<p>The first three need to be “mitigated immediately,” agencies said in a new joint statement, which a senior administration official said “speaks to the severity of the issue.”</p> \n \n \n \n<p>Officials said the National Institute of Standards and Technology and CISA would soon release further guidance on specifics of the accelerated timeline.</p> \n \n \n \n<p>“Where needed as an interim step, industry should migrate to algorithms that remain approved in NIST’s revised cryptographic algorithm guidelines,” the joint statement reads. “National security systems owners should migrate to Commercial National Security Algorithm (CNSA) 2.0, or CNSA 1.0 until the 2.0 algorithm implementations are possible in your environment.”</p> \n \n \n \n<p>“High-value assets and related systems should be prioritized over other assets, assuming algorithms and exposure are the same,” the statement continues. “Along with algorithm brittleness and system value, prioritization should account for confidentiality risks to long-term sensitive data, keys underpinning trust infrastructure and authentication, exposure to adversarial attack (e.g., internet-facing versus internal system), and time to transition.”</p> \n \n \n \n<p>The statement isn’t based on any indication of findings that have made officials more concerned since the statement made earlier this month.</p> \n \n \n \n<p>“We haven’t seen anything that has made it more dire,” an official said. “It’s really just to make sure we focus defenders, given their finite resources, on prioritizing things that they should be fixing. We know there’s been a lot of comments about other algorithms that aren’t necessarily implicated in these findings at this point. So it’s really to get that feedback to those defenders so they can prioritize their work.”</p> \n \n \n \n<p>The AI labs found “a set of novel cryptographic attacks, and that has led to this disclosure process,” an official said. “So we’re going through a responsible disclosure process where we’re trying to alert people, defenders to be able to respond and get their defensive mitigations in place.”</p> \n \n \n \n<p><br>Governments and technology companies have already been planning for quantum computers, which could threaten some widely used encryption methods. However, there has been <a href=\"https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/\">heightened attention</a> to whether artificial intelligence could accelerate research into the mathematics that power encryption protocols. Such a finding could have broad consequences for online security.</p> \n \n \n \n<p>OpenAI, Anthropic and Google <a href=\"https://cyberscoop.com/google-gemini-carbon-neon-cryptography-guardrails-pqc/\">have all recently attached safeguards</a> to their latest models that thwart attempts to break or weaken widely used encryption protocols.</p> \n<p>The post <a href=\"https://cyberscoop.com/federal-agencies-warn-mitigate-encryption-algorithms-post-quantum-immediately/\">Some encryption algorithms need to be mitigated ‘immediately,’ federal agencies warn</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
+   "date_published": "2026-12-30T22:06:16+00:00",
+   "authors": [
+    {
+     "name": "Tim Starks"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be380fac",
+   "_first_seen": "2026-12-30T22:11:50+00:00"
   }
  }
 }
