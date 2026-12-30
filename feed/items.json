@@ -1,64 +1,12 @@
 {
- "updated": "2026-12-30T13:28:59+00:00",
+ "updated": "2026-12-30T14:23:35+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-29T15:10:00+00:00",
-  "newest": "2026-12-30T13:27:47+00:00",
-  "new_items": 13
+  "oldest": "2026-12-29T16:51:14+00:00",
+  "newest": "2026-12-30T14:17:29+00:00",
+  "new_items": 11
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71b9905eaa": {
-   "title": "South Korea says cyberattack may have exposed data of 860,000 travelers",
-   "url": "https://databreaches.net/2026/12/25/south-korea-says-cyberattack-may-have-exposed-data-of-860000-travelers/",
-   "content_html": "SANA reports: South Korean customs authorities said Friday that a suspected AI-assisted cyberattack targeting the country’s online customs declaration system may have exposed the personal information of approximately 860,000 travelers. The Korea Customs Service (KCS) detected suspicious activity on the website on Tuesday and immediately blocked unauthorized access, Yonhap News Agency reported. The potentially compromised...",
-   "date_published": "2026-12-25T14:04:15+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b9905eaa",
-   "_first_seen": "2026-12-25T14:04:17+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b9905ea9": {
-   "title": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
-   "url": "https://databreaches.net/2026/12/25/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/",
-   "content_html": "From the nobody-could-have-possibly-foreseen-this-right? dept., Jessica Lyons reports: ARTEX AI agents posed as an Air Force colonel and used fake military identities to register on a US Department of Defense (DoD) DevSecOps platform, enroll in multi-factor authentication, and obtain access tokens. In the same ARTEX campaign, uncovered by SOCRadar, agents also gained access to a federal...",
-   "date_published": "2026-12-25T14:04:15+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b9905ea9",
-   "_first_seen": "2026-12-25T14:04:17+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b991f6b9": {
-   "title": "Linux: Hintertür in Debian und Ubuntu nach einem Jahr geschlossen",
-   "url": "https://www.heise.de/news/Linux-Hintertuer-in-Debian-und-Ubuntu-nach-einem-Jahr-geschlossen-11571719.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Linux-Hintertuer-in-Debian-und-Ubuntu-nach-einem-Jahr-geschlossen-11571719.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/1/4/4/shutterstock_606174707-7e979a9851d2af69.jpeg\" alt=\"Das Wort Linux aus Klötzen geformt, eingebettet in ein Feld aus dunklen Säulen.\"></a></p><p>Über einen manipulierten Patch gelangte Schadcode in Debian testing und Ubuntu 26.10, der Angreifern volle Systemrechte verschaffte. Ein Fix steht bereit.</p>",
-   "date_published": "2026-12-25T13:44:18+00:00",
-   "authors": [
-    {
-     "name": "Benjamin Kraft"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b991f6b9",
-   "_first_seen": "2026-12-25T14:04:17+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b9932de1": {
-   "title": "Öffentlicher Nahverkehr: Verkehrsverbund Berlin-Brandenburg hält Papierticket für überholt",
-   "url": "https://www.golem.de/news/oeffentlicher-nahverkehr-verkehrsverbund-berlin-brandenburg-haelt-papierticket-fuer-ueberholt-2612-216724.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216724-615758-615756_rc.jpg\" width=\"416\" height=\"234\" alt=\"216724-615758-615756_rc.jpg\">Der VBB will schrittweise auf digitale Tickets umstellen. Papier und Bargeld sollen weniger werden, aber nicht von heute auf morgen verschwinden. (<a href=\"https://www.golem.de/specials/vbb/\">VBB</a>, <a href=\"https://www.golem.de/specials/bvg/\">BVG</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216724&amp;page=1&amp;ts=1798205221\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-25T13:29:25+00:00",
-   "authors": [
-    {
-     "name": "Andreas Donath"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b9932de1",
-   "_first_seen": "2026-12-25T14:04:17+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71b99582f4": {
    "title": "Samsung und SK Hynix: KI-Firmen wollen Speicher für sieben Jahre bunkern",
    "url": "https://www.golem.de/news/samsung-und-sk-hynix-ki-firmen-wollen-speicher-fuer-sieben-jahre-bunkern-2612-216727.html",
@@ -70,19 +18,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b99582f4",
-   "_first_seen": "2026-12-25T14:48:37+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b997f806": {
-   "title": "Exportkontrollen: China erschwert Ukraine den Kauf von Triebwerken für Drohnen",
-   "url": "https://www.golem.de/news/exportkontrollen-china-erschwert-ukraine-den-kauf-von-triebwerken-fuer-drohnen-2612-216725.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216725-615786-615784_rc.jpg\" width=\"416\" height=\"234\" alt=\"216725-615786-615784_rc.jpg\">Die Ukraine braucht kleine Jettriebwerke für Drohnen. Chinas schärfere Exportregeln treffen das Land, während Russland wohl munter einkauft. (<a href=\"https://www.golem.de/specials/drohne/\">Drohne</a>, <a href=\"https://www.golem.de/specials/politik-recht/\">Politik</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216725&amp;page=1&amp;ts=1798207081\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-25T14:08:56+00:00",
-   "authors": [
-    {
-     "name": "Andreas Donath"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b997f806",
    "_first_seen": "2026-12-25T14:48:37+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e71b9a9a703": {
@@ -5652,6 +5587,158 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bff8ee75",
    "_first_seen": "2026-12-30T13:28:59+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be0bb45f": {
+   "title": "EU Kids Act: Kampagne gegen \"digitalen Hausarrest\" gestartet",
+   "url": "https://www.golem.de/news/eu-kids-act-kampagne-gegen-digitalen-hausarrest-gestartet-2612-216841.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216841-616411-616409_rc.jpg\" width=\"416\" height=\"234\" alt=\"216841-616411-616409_rc.jpg\"> Ein Bündnis von Digital- und Jugendorganisationen warnt vor Alterskontrollen durch den Kids Act. Besser sei eine Regulierung der großen IT-Konzerne. (<a href=\"https://www.golem.de/specials/jugendschutz/\">Jugendschutz</a>, <a href=\"https://www.golem.de/specials/datenschutz/\">Datenschutz</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216841&amp;page=1&amp;ts=1798640102\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-30T14:17:29+00:00",
+   "authors": [
+    {
+     "name": "Friedhelm Greis"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be0bb45f",
+   "_first_seen": "2026-12-30T14:23:35+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bff4335d": {
+   "title": "KI-Update Bonusfolge: KI braucht einen menschlichen Kompass",
+   "url": "https://www.heise.de/news/KI-Update-Bonusfolge-KI-braucht-einen-menschlichen-Kompass-11561953.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/KI-Update-Bonusfolge-KI-braucht-einen-menschlichen-Kompass-11561953.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/0/2/3/2/KIupdate_Titel_122023-40c6bd56627dea8a.jpeg\" alt=\"KI-Update-Logo\"></a></p><p>Niedersachsens Digitalbotschafterin sieht in künstlicher Intelligenz große Chancen – und fordert zugleich mehr Schutz, Bildung und persönliche Begegnung.</p>",
+   "date_published": "2026-12-30T14:13:24+00:00",
+   "authors": [
+    {
+     "name": "Isabel Grünewald"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bff4335d",
+   "_first_seen": "2026-12-30T14:23:35+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bff43358": {
+   "title": "Bafin-Chef: Cyberangriffe auf Banken werden gefährlicher",
+   "url": "https://www.heise.de/news/Chef-der-Finanzaufsicht-warnt-vor-wachsender-Cyberbedrohung-11573593.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Chef-der-Finanzaufsicht-warnt-vor-wachsender-Cyberbedrohung-11573593.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/6/0/8/4/shutterstock_1317572711-40b2783dc766191c.jpeg\" alt=\"Mehrere Dokumente mit dem BaFin-Logo\"></a></p><p>Banken haben ihren Schutz vor Cyberangriffen verbessert – doch die Angreifer rüsten auf. Der Chef der Bafin sieht die Lage zunehmend bedrohlich.</p>",
+   "date_published": "2026-12-30T14:13:24+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bff43358",
+   "_first_seen": "2026-12-30T14:23:35+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bff49418": {
+   "title": "Google reports theft of two AI models to SEC",
+   "url": "https://databreaches.net/2026/12/30/google-reports-theft-of-two-ai-models-to-sec/",
+   "content_html": "As reported to the SEC by Alphabet in its 8-K filing yesterday: Item 1.05. Material Cybersecurity Incidents. On December 24 and 25, 2026, Google LLC (“Google”), a subsidiary of Alphabet Inc. (Alphabet”), experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models. The attacker exploited a vulnerability involving an employee credential to...",
+   "date_published": "2026-12-30T14:10:25+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bff49418",
+   "_first_seen": "2026-12-30T14:23:35+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bff4d8df": {
+   "title": "Anzeige: Ankers beliebtes 70-Watt-Ladegerät mit Klappstecker bei Amazon reduziert",
+   "url": "https://www.golem.de/news/anzeige-ankers-beliebtes-70-watt-ladegeraet-mit-klappstecker-bei-amazon-reduziert-2612-216837.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216837-616387-616385_rc.jpg\" width=\"416\" height=\"234\" alt=\"216837-616387-616385_rc.jpg\">Das beliebte Klappstecker-Ladegerät von Anker lädt drei Geräte und ist ein idealer Reisebegleiter. Amazon hat den Preis dafür reduziert. (<a href=\"https://www.golem.de/specials/anker/\">Anker</a>, <a href=\"https://www.golem.de/specials/amazon/\">Amazon</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216837&amp;page=1&amp;ts=1798639322\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-30T14:08:02+00:00",
+   "authors": [
+    {
+     "name": "Ingo Pakalski"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bff4d8df",
+   "_first_seen": "2026-12-30T14:23:35+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bff5447e": {
+   "title": "Apache Software Foundation discloses breach, resets credentials",
+   "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/30/Apache-Software-Foundation.jpg\" alt=\"Apache-Software-Foundation.jpg\"></p>The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+   "date_published": "2026-12-30T14:04:30+00:00",
+   "authors": [
+    {
+     "name": "Sergiu Gatlan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bff5447e",
+   "_first_seen": "2026-12-30T14:23:35+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bff545e4": {
+   "title": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
+   "url": "https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation",
+   "content_html": "The two areas have vied for the questionable honor of riskiest region in 2026, with more than 3,400 attacks targeting organizations, on average, each week.",
+   "date_published": "2026-12-30T14:04:27+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt17358b24801338e1/6b256f308552d0afff29ee2c/africa-and-latin-america-blue-graphic-imageBROKER-shutterstock.jpg?width=1600&amp;quality=80&amp;disable=upscale"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Robert Lemos"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bff545e4",
+   "_first_seen": "2026-12-30T14:23:35+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bff6859d": {
+   "title": "Chef der Finanzaufsicht warnt vor wachsender Cyberbedrohung",
+   "url": "https://www.heise.de/news/Chef-der-Finanzaufsicht-warnt-vor-wachsender-Cyberbedrohung-11573593.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Chef-der-Finanzaufsicht-warnt-vor-wachsender-Cyberbedrohung-11573593.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/6/0/8/4/shutterstock_1317572711-40b2783dc766191c.jpeg\" alt=\"Mehrere Dokumente mit dem BaFin-Logo\"></a></p><p>Banken haben ihren Schutz vor Cyberangriffen verbessert – doch die Angreifer rüsten auf. Der Chef der Bafin sieht die Lage zunehmend bedrohlich.</p>",
+   "date_published": "2026-12-30T13:53:49+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bff6859d",
+   "_first_seen": "2026-12-30T14:23:35+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bff741db": {
+   "title": "SMR: Kleine Kernreaktoren werden immer größer",
+   "url": "https://www.golem.de/news/smr-kleine-kernreaktoren-werden-immer-groesser-2612-216839.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216839-616391-616389_rc.jpg\" width=\"416\" height=\"234\" alt=\"216839-616391-616389_rc.jpg\">Die führenden Startups für Mini-Atomkraftwerke planen immer größer. Einige haben die angestrebte Leistung um das 50-fache erhöht. (<a href=\"https://www.golem.de/specials/atomkraft/\">Atomkraft</a>, <a href=\"https://www.golem.de/specials/wirtschaft/\">Wirtschaft</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216839&amp;page=1&amp;ts=1798638362\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-30T13:47:08+00:00",
+   "authors": [
+    {
+     "name": "Mario Petzold"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bff741db",
+   "_first_seen": "2026-12-30T14:23:35+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bff79ee3": {
+   "title": "Anhörung von fünf KI-CEOs im US-Kongress im Februar",
+   "url": "https://www.heise.de/news/Anhoerung-von-fuenf-KI-CEOs-im-US-Kongress-im-Februar-11573541.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Anhoerung-von-fuenf-KI-CEOs-im-US-Kongress-im-Februar-11573541.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/6/0/5/8/USA-Kapitol-Technologie-2d28459de064ea7d.jpeg\" alt=\"Das US-Kapitol mit einer amerikanischen Flagge vor einem blauen Hintergrund mit elektronischen Schaltkreisen.\"></a></p><p>Im US-Kongress steht im Februar eine Mega-Anhörung mit KI-Bossen an. Die Demokraten wollen über Regeln für Künstliche Intelligenz reden.</p>",
+   "date_published": "2026-12-30T13:43:58+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bff79ee3",
+   "_first_seen": "2026-12-30T14:23:35+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bff142ab": {
+   "title": "Slovakia confirms cyberattack on government systems",
+   "url": "https://therecord.media/slovakia-cyberattack-government-office",
+   "content_html": "Slovakia’s Government Office —  a body supporting the prime minister and cabinet — has taken some services offline as a precaution following a cyberattack.",
+   "date_published": "2026-12-30T13:29:52+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/Slovakia_Government_Office_8ee0095352.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bff142ab",
+   "_first_seen": "2026-12-30T14:23:35+00:00"
   }
  }
 }
