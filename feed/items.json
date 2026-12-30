@@ -1,25 +1,12 @@
 {
- "updated": "2026-12-30T15:15:39+00:00",
+ "updated": "2026-12-30T16:03:27+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-29T17:26:08+00:00",
-  "newest": "2026-12-30T15:09:22+00:00",
-  "new_items": 8
+  "oldest": "2026-12-29T18:48:36+00:00",
+  "newest": "2026-12-30T15:56:24+00:00",
+  "new_items": 10
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71b9a9a703": {
-   "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-   "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/25/malicious-linux.jpg\" alt=\"malicious-linux.jpg\"></p>Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
-   "date_published": "2026-12-25T15:25:15+00:00",
-   "authors": [
-    {
-     "name": "Lawrence Abrams"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b9a9a703",
-   "_first_seen": "2026-12-25T15:28:12+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71b9adf58d": {
    "title": "Nvidia und Super Micro: Serverattrappen sollen Schmuggel von Nvidia-Chip erlaubt haben",
    "url": "https://www.golem.de/news/nvidia-und-super-micro-serverattrappen-sollen-schmuggel-von-nvidia-chip-erlaubt-haben-2612-216728.html",
@@ -44,19 +31,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b9ae3a0d",
-   "_first_seen": "2026-12-25T16:09:45+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b9a8851d": {
-   "title": "Oft ungeplant: Supercomputer Jupiter fiel 2026 für Wochen aus",
-   "url": "https://www.golem.de/news/oft-ungeplant-supercomputer-jupiter-fiel-2026-fuer-wochen-aus-2612-216729.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216729-615806-615804_rc.jpg\" width=\"416\" height=\"234\" alt=\"216729-615806-615804_rc.jpg\">Die Administration eines Supercomputers ist nicht trivial. Jupiter musste 2026 mehrfach ungeplant abgeschaltet werden. (<a href=\"https://www.golem.de/specials/supercomputer/\">Supercomputer</a>, <a href=\"https://www.golem.de/specials/computer/\">Computer</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216729&amp;page=1&amp;ts=1798212841\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-25T15:38:27+00:00",
-   "authors": [
-    {
-     "name": "Johannes Hiltscher"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b9a8851d",
    "_first_seen": "2026-12-25T16:09:45+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e71b9a343dc": {
@@ -5808,6 +5782,158 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71be0afcc6",
    "_first_seen": "2026-12-30T15:15:39+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be07bb81": {
+   "title": "Unu Scooter beim 40C3: Wie Hacker einem E-Scooter neues Leben einhauchten",
+   "url": "https://www.spiegel.de/netzwelt/gadgets/unu-scooter-beim-40c3-wie-hacker-einem-e-scooter-neues-leben-einhauchten-a-786be6b1-8f46-4d84-b31f-1facc537a616#ref=rss",
+   "content_html": "Eigentlich waren die Scooter einer Berliner Firma nach dem Konkurs dazu verdammt, am Straßenrand zu verrosten. Doch dann schlossen sich Hacker zu einer Rettungsaktion zusammen.",
+   "date_published": "2026-12-30T15:56:24+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/f05bcd91-b487-48a6-8b93-88c257f4a489_w520_r2.08_fpx49_fpy44.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be07bb81",
+   "_first_seen": "2026-12-30T16:03:27+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be01a9ea": {
+   "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+   "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+   "content_html": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. \n \nThe activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints located in 69 countries for CVE-2026-19490 (CVSS score: 9.3), an authentication bypass vulnerability that was patched by",
+   "date_published": "2026-12-30T15:40:48+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYXEdywW0acKlyCGyiV7fuvLm3tPOBeQ5Qbs6iMzCRHE3Hfa008lspnDIXdzIvYsKV1jHSabL3Fdo5Dn-CNGTGvMNX22ea0Gn8RXgKgPp7KrotH121r-oblCHHbJOdU9H4pOWxHMPzGAEJ5pCVWXObJTZFC2t87uhHmqiBI1v7K64WpDP0epZipHQt-Kd9/s1600/citrix-breach.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be01a9ea",
+   "_first_seen": "2026-12-30T16:03:27+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be01a9e7": {
+   "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+   "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+   "content_html": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. \n \nThe list of critical- and high-severity flaws is below - \n \n \n  CVE-2026-162355 (CVSS score: 9.6) - An external control of file name or path vulnerability that could be exploited by an attacker with access to the",
+   "date_published": "2026-12-30T15:40:48+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixcawg2yWest-jrgYCUn3mLlVOfeXLFNH3xgwKgmzIbjBZkzcjrGKi-MbjcO4XgfvDLB_Y1Ut3mw4PKi_LltQyBK_3CS9Nuht9Mgb0peKYRHGXrK8r5CC09jH-uFYX7Nj_4qm48EWi5g7iOd-Mbb2V-dACHlgmEcO6qaQd2fbOng8mNe9c3Pd_1ZPAawIs/s1600/unifi.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be01a9e7",
+   "_first_seen": "2026-12-30T16:03:27+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be01e8a0": {
+   "title": "40C3: Wie Daten-Broker unser Ich vermessen",
+   "url": "https://www.heise.de/news/40C3-Wie-Daten-Broker-unser-Ich-vermessen-11573441.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/40C3-Wie-Daten-Broker-unser-Ich-vermessen-11573441.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/6/0/0/7/Picture1-bbefc3a5870ebda9.png\" alt=\"Kim Albrecht steht an einem Pult vor einer gemalten Wand.\"></a></p><p>Auf dem 40C3 beleuchtet Kim Albrecht die Praktiken von Daten-Brokern wie Oracle und Acxiom – und deren drohende Rolle beim KI-Training.</p>",
+   "date_published": "2026-12-30T15:38:54+00:00",
+   "authors": [
+    {
+     "name": "Carolin Riethmüller"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be01e8a0",
+   "_first_seen": "2026-12-30T16:03:27+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be0237d7": {
+   "title": "Künstliche Intelligenz: Das KI-Jahr 2026 endet mit düsteren Prognosen – und ganz realem Irrsinn",
+   "url": "https://www.spiegel.de/netzwelt/web/kuenstliche-intelligenz-das-ki-jahr-2026-endet-mit-duesteren-prognosen-und-ganz-realem-irrsinn-a-561ce2db-4232-4d17-b3a4-17ee9ad72a1d#ref=rss",
+   "content_html": "Metas KI-Chef Alexandr Wang bezeichnet Menschen als »Vollidioten«, Google wird wichtiger Code gestohlen, und Anthropic muss sich für Schnüffelei verantworten. Das KI-Jahr endet wild und es heißt: 2027 wird noch krasser.",
+   "date_published": "2026-12-30T15:36:21+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/7b77601c-95d4-4a5e-9ef0-751c9a412112_w520_r2.08_fpx47.32_fpy55.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be0237d7",
+   "_first_seen": "2026-12-30T16:03:27+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be0237d5": {
+   "title": "Frankreich: Große Welle von Cyberangriffen trifft Frankreich",
+   "url": "https://www.spiegel.de/netzwelt/web/frankreich-grosse-welle-von-cyberangriffen-trifft-frankreich-a-d702ae1d-bb3a-45f1-8188-42080acbb0ee#ref=rss",
+   "content_html": "Nächtliche Hackerangriffe haben die Internetseite der französischen Nationalversammlung lahmgelegt, über Stunden war sie nicht erreichbar. Premierminister Sébastien Lecornu warnt vor einer neuen Dimension der Bedrohung.",
+   "date_published": "2026-12-30T15:36:21+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/718d56b6-e722-4a70-b9f6-79dafa83a03f_w520_r2.08_fpx40.66_fpy54.99.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be0237d5",
+   "_first_seen": "2026-12-30T16:03:27+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be026800": {
+   "title": "SpaceX unveils plans to sling satellites at the the Moon",
+   "url": "https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-the-moon/5318627",
+   "content_html": "SpaceX has filed an application to create a Lunarlink constellation of satellites around the Moon, and has requested a waiver from the US Federal Communications Commission. According to SpaceX, \"Lunarlink will provide connectivity in cislunar space, on the lunar surface, and back to Earth.\" Things are set to get rather busy on the lunar surface and around the Moon in the coming years, and connectivity will be a priority. SpaceX is jabbing a stick in the regolith with its waiver request, and the scale of Lunarlink is an order of magnitude larger than planned relays such as Altus from Intuitive Machines. The system will consist of 605 spacecraft, of which 288 will form a lunar constellation at an altitude between 300 and 1,800 km (up to 10 will go below 300 km for high-resolution imaging). The rest will be made up mainly of relay satellites and 48 cislunar cyclers in a 9-day elliptical Earth -Moon orbit. Never one for modesty, SpaceX posted, \"Humanity is ready to establish a permanent presence on the Moon, and we're developing Lunarlink to connect with future explorers and self-growing cities,\" and included an image of a 2001-style obelisk with a Starlink dish attached. The company's boss, Elon Musk, added, \"Important to have Internet &amp; GPS for the Moon civilization!\" Longer, more complex lunar missions will require some form of relay network to maintain communication when there is no direct line of sight to Earth. Intuitive Machines plans to launch a network of satellites developed under the company's Near Space Network Services contract with NASA. The first, Altus-1, is due for launch next year along with the company's next attempt at a lunar lander – IM-3. SpaceX did not provide any timelines for its network, although it noted in its filing that the spacecraft would have a mass of 2,500 kg and a design life of five years. Starship would launch the satellites, which would be initially deployed in low Earth orbit below 300 km. The company also stated it would \"work closely with NASA to determine the optimal parameters of Lunarlink to best serve while aligning with other planned lunar missions.\" One challenge will be avoiding lunar clutter. SpaceX plans either to send expiring spacecraft on a targeted collision course with the Moon or to leave spent satellites in a graveyard orbit. There's also the option of atmospheric reentry for the cislunar cyclers. Once they get launched, of course. It is, after all, only a few days since SpaceX managed to bring a complete Starship system back to Earth for the first time, and many developmental steps remain before the company can start firing Lunarlink satellites from the behemoth. Still, the ambition is clear. SpaceX called on the FCC to move swiftly to authorize the system \"to ensure a mature, time-tested communications link is in place well in advance of a large-scale human presence on the Moon.\" ®",
+   "date_published": "2026-12-30T15:34:45+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=234630&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be026800",
+   "_first_seen": "2026-12-30T16:03:27+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be027880": {
+   "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+   "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/30/Remote_Support_Workspace.jpg\" alt=\"Remote_Support_Workspace.jpg\"></p>An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
+   "date_published": "2026-12-30T15:34:12+00:00",
+   "authors": [
+    {
+     "name": "Ionut Ilascu"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be027880",
+   "_first_seen": "2026-12-30T16:03:27+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be031479": {
+   "title": "Shaheds und Co.: Der Mann, der tonnenweise Drohnen aus der Ukraine mitnimmt",
+   "url": "https://www.golem.de/news/shaheds-und-co-der-mann-der-tonnenweise-drohnen-aus-der-ukraine-mitnimmt-2612-216845.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216845-616419-616417_rc.jpg\" width=\"416\" height=\"234\" alt=\"216845-616419-616417_rc.jpg\"> Der Museumsdirektor Enno Lenze und sein Team analysieren diverse Drohnen, die in der Ukraine teils einfach auf dem Boden liegen. Eine Drohne lief mit Ubuntu. (<a href=\"https://www.golem.de/specials/40c3/\">40C3</a>, <a href=\"https://www.golem.de/specials/ccc/\">CCC</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216845&amp;page=1&amp;ts=1798644181\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-30T15:29:13+00:00",
+   "authors": [
+    {
+     "name": "Oliver Nickel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be031479",
+   "_first_seen": "2026-12-30T16:03:27+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be0316f8": {
+   "title": "Umstrittener Partner für KI-Sicherheit: Zitis dockt beim AISI Deutschland an",
+   "url": "https://www.heise.de/news/Umstrittener-Partner-fuer-KI-Sicherheit-Zitis-dockt-beim-AISI-Deutschland-an-11573655.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Umstrittener-Partner-fuer-KI-Sicherheit-Zitis-dockt-beim-AISI-Deutschland-an-11573655.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/6/1/1/5/shutterstock_1483190885-d5d7deb5abc8332f.jpeg\" alt=\"Eine wellenförmige Oberfläche aus leuchtenden Punkten in den Landesfarben\"></a></p><p>Die Hackerbehörde Zitis zieht in den Aufbaustab des Berliner KI-Sicherheitsinstituts ein. Das weckt Zweifel an Unabhängigkeit und Glaubwürdigkeit der Instanz.</p>",
+   "date_published": "2026-12-30T15:29:08+00:00",
+   "authors": [
+    {
+     "name": "Stefan Krempl"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be0316f8",
+   "_first_seen": "2026-12-30T16:03:27+00:00"
   }
  }
 }
