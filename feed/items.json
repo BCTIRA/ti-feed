@@ -1,32 +1,12 @@
 {
- "updated": "2026-12-30T17:34:25+00:00",
+ "updated": "2026-12-30T18:15:30+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-29T20:43:41+00:00",
-  "newest": "2026-12-30T17:17:30+00:00",
-  "new_items": 3
+  "oldest": "2026-12-30T03:34:08+00:00",
+  "newest": "2026-12-30T18:00:52+00:00",
+  "new_items": 6
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71b9a433fb": {
-   "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-   "content_html": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. \n \nIt called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected. \n \n\"Earlier this morning we detected a deposit processing bug that was exploited",
-   "date_published": "2026-12-25T17:54:56+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinwm3y8LfpqK5yBdVrADlCuclNW6CMaQg_ThVBlHm4eMBPbGTuIcS7RPZGAVA3dGkWgGnYVsfC-u8YnBgorEJaY8enRkAuddQ88W0bdneXefLTA_bXqtevEIM2ira0MwjSK89ksAFxOWJpRSzKWQ2fTJAWuVm7Tav0n2HTSNuX7eW0ZMyoREYJhjqZ8Wk/s1600/COINBASE.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b9a433fb",
-   "_first_seen": "2026-12-25T17:59:41+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71b9be4596": {
    "title": "Kleiner Akku, keine Federgabel, viel Fahrspaß: Die 10 besten leichten E-Bikes",
    "url": "https://www.heise.de/bestenlisten/testsieger/bestes-leichtes-e-bike-im-test-die-top-10/j2zddqy?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -5875,6 +5855,84 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71be1ef3c6",
    "_first_seen": "2026-12-30T17:34:25+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be17e341": {
+   "title": "Trump-Beiträge in Echtzeit: Richter hält API-Zugang für wohl verfassungswidrig",
+   "url": "https://www.heise.de/news/Trump-Beitraege-in-Echtzeit-Richter-haelt-API-Zugang-fuer-wohl-verfassungswidrig-11573649.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Trump-Beitraege-in-Echtzeit-Richter-haelt-API-Zugang-fuer-wohl-verfassungswidrig-11573649.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/6/1/1/2/shutterstock_2416733873-3880be54bcc7e6d1.jpeg\" alt=\"Ein Smartphone zeigt im App Store die Detailseite der App Truth Social.\"></a></p><p>Seit dem Sommer kann man für viel Geld schneller erfahren, was Donald Trump auf Truth Social schreibt. Ein Richter hält das für wohl verfassungswidrig.</p>",
+   "date_published": "2026-12-30T18:00:52+00:00",
+   "authors": [
+    {
+     "name": "Martin Holland"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be17e341",
+   "_first_seen": "2026-12-30T18:15:30+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be17e33f": {
+   "title": "Agibot stellt humanoiden Roboter Nora als KI-Bühnenstar vor",
+   "url": "https://www.heise.de/news/Agibots-Hyper-Humanoid-Nora-KI-Idol-mit-Model-Massen-11573621.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Agibots-Hyper-Humanoid-Nora-KI-Idol-mit-Model-Massen-11573621.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/6/0/9/8/nora-f4b98359704a9a14.png\" alt=\"Agitbots Nora auf der Bühne\"></a></p><p>Agibot präsentiert Nora als seinen ersten „Hyper-Humanoid“. Der Roboter soll als KI-Idol auftreten, tanzen und Klavier spielen. </p>",
+   "date_published": "2026-12-30T18:00:52+00:00",
+   "authors": [
+    {
+     "name": "Dr. Volker Zota"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be17e33f",
+   "_first_seen": "2026-12-30T18:15:30+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be11891d": {
+   "title": "Navient Investigates Claim That Hackers Stole 1.1 Million Student Loan Records",
+   "url": "https://databreaches.net/2026/12/30/navient-investigates-claim-that-hackers-stole-1-1-million-student-loan-records/",
+   "content_html": "Robert Farrington reports: Student loan company Navient is investigating a claim that hackers stole about 1.1 million student loan records. A cyber extortion group calling itself Redwire made the claim on its website and gave Navient 48 hours to respond, Reuters reported on December 24. Navient says its first look points the other way. The...",
+   "date_published": "2026-12-30T17:46:22+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be11891d",
+   "_first_seen": "2026-12-30T18:15:30+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be11891e": {
+   "title": "Anzeige: Sicherheitsbefunde mit KI auswerten und dokumentieren",
+   "url": "https://www.golem.de/news/anzeige-sicherheitsbefunde-mit-ki-auswerten-und-dokumentieren-2612-216806.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216806-616255-616253_rc.jpg\" width=\"416\" height=\"234\" alt=\"216806-616255-616253_rc.jpg\">KI in der IT-Sicherheit kann helfen, Befunde zu strukturieren. Ein Online-Workshop zeigt, wie Teams Ergebnisse prüfen und Empfehlungen daraus ableiten. (<a href=\"https://www.golem.de/specials/golemakademie/\">Golem Karrierewelt</a>, <a href=\"https://www.golem.de/specials/serverapps/\">Server-Applikationen</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216806&amp;page=1&amp;ts=1798652702\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-30T17:46:22+00:00",
+   "authors": [
+    {
+     "name": "Golem Karrierewelt"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be11891e",
+   "_first_seen": "2026-12-30T18:15:30+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be125929": {
+   "title": "Agibots „Hyper-Humanoid“ Nora: KI-Idol mit Model-Maßen",
+   "url": "https://www.heise.de/news/Agibots-Hyper-Humanoid-Nora-KI-Idol-mit-Model-Massen-11573621.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Agibots-Hyper-Humanoid-Nora-KI-Idol-mit-Model-Massen-11573621.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/6/0/9/8/nora-f4b98359704a9a14.png\" alt=\"Agitbots Nora auf der Bühne\"></a></p><p>Agibot präsentiert Nora als seinen ersten „Hyper-Humanoid“. Der Roboter soll als KI-Idol auftreten, tanzen und Klavier spielen. </p>",
+   "date_published": "2026-12-30T17:39:27+00:00",
+   "authors": [
+    {
+     "name": "Dr. Volker Zota"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be125929",
+   "_first_seen": "2026-12-30T18:15:30+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be125d4d": {
+   "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+   "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+   "content_html": "<p>The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog.</p> \n<p>The post <a href=\"https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/\">CISA Urges Immediate Patching of Seven Exploited Vulnerabilities</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-30T17:39:17+00:00",
+   "authors": [
+    {
+     "name": "Ionut Arghire"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be125d4d",
+   "_first_seen": "2026-12-30T18:15:30+00:00"
   }
  }
 }
