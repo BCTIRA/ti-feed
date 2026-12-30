@@ -1,77 +1,12 @@
 {
- "updated": "2026-12-30T16:03:27+00:00",
+ "updated": "2026-12-30T16:50:28+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-29T18:48:36+00:00",
-  "newest": "2026-12-30T15:56:24+00:00",
-  "new_items": 10
+  "oldest": "2026-12-29T19:24:07+00:00",
+  "newest": "2026-12-30T16:43:28+00:00",
+  "new_items": 3
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71b9adf58d": {
-   "title": "Nvidia und Super Micro: Serverattrappen sollen Schmuggel von Nvidia-Chip erlaubt haben",
-   "url": "https://www.golem.de/news/nvidia-und-super-micro-serverattrappen-sollen-schmuggel-von-nvidia-chip-erlaubt-haben-2612-216728.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216728-615778-615776_rc.jpg\" width=\"416\" height=\"234\" alt=\"216728-615778-615776_rc.jpg\">US-Behörden werfen Beschäftigten von Super Micro vor, Nvidia-Chips über Umwege nach China geschleust zu haben. (<a href=\"https://www.golem.de/specials/nvidia/\">Nvidia</a>, <a href=\"https://www.golem.de/specials/server/\">Server</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216728&amp;page=1&amp;ts=1798214641\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-25T16:07:42+00:00",
-   "authors": [
-    {
-     "name": "Andreas Donath"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b9adf58d",
-   "_first_seen": "2026-12-25T16:09:45+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b9ae3a0d": {
-   "title": "Seoul National University Hospital payment agency hacked… some patient information leaked",
-   "url": "https://databreaches.net/2026/12/25/seoul-national-university-hospital-payment-agency-hacked-some-patient-information-leaked/",
-   "content_html": "Eum Young-tae reports: The card payment processing agency for Seoul National University Hospital has been hacked, leading to the leak of some patients’ personal information. According to a notice posted on the Seoul National University Hospital website on the 24th, an unauthorized outsider gained access to the merchant system of Korea Payment Network, the hospital’s...",
-   "date_published": "2026-12-25T16:04:32+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b9ae3a0d",
-   "_first_seen": "2026-12-25T16:09:45+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b9a343dc": {
-   "title": "Meta Hyperion: Für Meta-Stromleitung sollen Grundstücke enteignet werden",
-   "url": "https://www.golem.de/news/meta-hyperion-fuer-meta-stromleitung-sollen-grundstuecke-enteignet-werden-2612-216730.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216730-615810-615808_rc.jpg\" width=\"416\" height=\"234\" alt=\"216730-615810-615808_rc.jpg\">Für Rechenzentren sollen in den USA neue Hochspannungsleitungen gebaut werden. Das führt zu Konflikten mit Anwohnern, über deren Land sie führen. (<a href=\"https://www.golem.de/specials/energie/\">Energie</a>, <a href=\"https://www.golem.de/specials/rechenzentrum/\">Rechenzentrum</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216730&amp;page=1&amp;ts=1798216502\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-25T16:36:12+00:00",
-   "authors": [
-    {
-     "name": "Johannes Hiltscher"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b9a343dc",
-   "_first_seen": "2026-12-25T16:50:05+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b9ac7f57": {
-   "title": "Datenklau bei KFC Japan: Möglicherweise bis zu 17,45 Millionen Kunden betroffen",
-   "url": "https://www.heise.de/news/Datenklau-bei-KFC-Japan-Moeglicherweise-bis-zu-17-45-Millionen-Kunden-betroffen-11571775.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Datenklau-bei-KFC-Japan-Moeglicherweise-bis-zu-17-45-Millionen-Kunden-betroffen-11571775.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/1/7/3/kfc-logo-2018_effekt_glitch-c50c8dae59b94786.jpeg\" alt=\"Das KFC-Logo mit starkem Glitch-Effekt.\"></a></p><p>Kurz vor Weihnachten haben sich Angreifer Zugriff auf einen Server mit Nutzerdaten der KFC-App verschafft. Es geht um zahlreiche sensible Daten.</p>",
-   "date_published": "2026-12-25T16:23:24+00:00",
-   "authors": [
-    {
-     "name": "Benjamin Kraft"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b9ac7f57",
-   "_first_seen": "2026-12-25T16:50:05+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b9ad72f6": {
-   "title": "Datendeal mit den USA: Dobrindt bereitet Verhandlungen über Polizeidaten vor",
-   "url": "https://www.heise.de/news/Datendeal-mit-den-USA-Dobrindt-bereitet-Verhandlungen-ueber-Polizeidaten-vor-11571801.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Datendeal-mit-den-USA-Dobrindt-bereitet-Verhandlungen-ueber-Polizeidaten-vor-11571801.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/1/8/6/shutterstock_2684868329-512967309acb5bb6.jpeg\" alt=\"Bundesfinanzminister Klingbeil, Bundeskanzler Merz und Bundesinnenminister Dobrindt.\"></a></p><p>Die EU hat das umstrittene Biometrie-Abkommen mit den USA unterzeichnet. Datenschützer warnen vor Rasterfahndung und politisch motivierten Datenabfragen.</p>",
-   "date_published": "2026-12-25T16:13:07+00:00",
-   "authors": [
-    {
-     "name": "Hartmut Gieselmann"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b9ad72f6",
-   "_first_seen": "2026-12-25T16:50:05+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71b9a6b6b0": {
    "title": "Pseudozufallszahlen statt Messwerte: Hunderte Forschungsarbeiten unter Verdacht",
    "url": "https://www.heise.de/news/Pseudozufallszahlen-statt-Messwerte-Hunderte-Forschungsarbeiten-unter-Verdacht-11571743.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -5934,6 +5869,45 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71be0316f8",
    "_first_seen": "2026-12-30T16:03:27+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be19a8e6": {
+   "title": "Princess Cruises phishing emails use real customer booking data",
+   "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/30/princess-cruise-sun-princess.jpg\" alt=\"princess-cruise-sun-princess.jpg\"></p>Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
+   "date_published": "2026-12-30T16:43:28+00:00",
+   "authors": [
+    {
+     "name": "Lawrence Abrams"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be19a8e6",
+   "_first_seen": "2026-12-30T16:50:28+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be19c20d": {
+   "title": "Audio-Leak: Metas KI-Chef hält Menschen für „so dumm“ und warnt vor Jobverlust",
+   "url": "https://www.heise.de/news/Audio-Leak-Metas-KI-Chef-haelt-Menschen-fuer-so-dumm-und-warnt-vor-Jobverlust-11573757.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Audio-Leak-Metas-KI-Chef-haelt-Menschen-fuer-so-dumm-und-warnt-vor-Jobverlust-11573757.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/6/1/6/6/Screenshot_2026-12-30_at_16-57-28_Alexandr_Wang_Chief_AI_Officer_Meta__de__effekt_vignette-2cf0751d536aaac1.png\" alt=\"Porträt von Alexandr Wang\"></a></p><p>In einer Gesprächsaufnahme malt Metas Superintelligenz-Chef ein düsteres KI-Bild, das Zuckerbergs Optimismus widerspricht. Der 29-Jährige entschuldigt sich.</p>",
+   "date_published": "2026-12-30T16:42:43+00:00",
+   "authors": [
+    {
+     "name": "Stefan Krempl"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be19c20d",
+   "_first_seen": "2026-12-30T16:50:28+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be19c204": {
+   "title": "40C3-Einblick: Wie Datenhändler Bürger durchleuchten",
+   "url": "https://www.heise.de/news/40C3-Wie-Daten-Broker-unser-Ich-vermessen-11573441.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/40C3-Wie-Daten-Broker-unser-Ich-vermessen-11573441.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/6/0/0/7/Picture1-bbefc3a5870ebda9.png\" alt=\"Kim Albrecht steht an einem Pult vor einer gemalten Wand.\"></a></p><p>Auf dem 40C3 beleuchtet Kim Albrecht die Praktiken von Daten-Brokern wie Oracle und Acxiom – und deren drohende Rolle beim KI-Training.</p>",
+   "date_published": "2026-12-30T16:42:43+00:00",
+   "authors": [
+    {
+     "name": "Carolin Riethmüller"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be19c204",
+   "_first_seen": "2026-12-30T16:50:28+00:00"
   }
  }
 }
