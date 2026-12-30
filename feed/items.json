@@ -1,38 +1,12 @@
 {
- "updated": "2026-12-30T03:42:35+00:00",
+ "updated": "2026-12-30T05:38:49+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-29T09:50:04+00:00",
-  "newest": "2026-12-30T03:34:08+00:00",
-  "new_items": 1
+  "oldest": "2026-12-29T10:21:41+00:00",
+  "newest": "2026-12-30T05:32:45+00:00",
+  "new_items": 3
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71b9650e92": {
-   "title": "heise+ | Tatis „Mein Onkel“ im 4K-Heimkinotest: Das Smart Home als Gefängnis",
-   "url": "https://www.heise.de/tests/Tatis-Mein-Onkel-im-4K-Heimkinotest-Das-Smart-Home-als-Gefaengnis-11536844.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-   "content_html": "<p><a href=\"https://www.heise.de/tests/Tatis-Mein-Onkel-im-4K-Heimkinotest-Das-Smart-Home-als-Gefaengnis-11536844.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/0/7/5/2/9/Mein_Onkel_Aufmacher2-15a4207b852fa8ea.jpeg\" alt=\"Mein Onkel\"></a></p><p>Bereits vor knapp 70 Jahren nahm Jacques Tati das Smart Home aufs Korn. Doch beim Kauf der neuen UHD-Box für 130 Euro ist Vorsicht geboten.</p>",
-   "date_published": "2026-12-25T05:17:44+00:00",
-   "authors": [
-    {
-     "name": "Timo Wolters"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b9650e92",
-   "_first_seen": "2026-12-25T05:38:01+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b9650e91": {
-   "title": "Nach knapp fünf Jahren geht eine millionenschwere VR-Welt offline",
-   "url": "https://www.heise.de/hintergrund/Zenith-VR-Was-aus-der-45-Millionen-Dollar-Wette-auf-das-Metaverse-wurde-11565062.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Zenith-VR-Was-aus-der-45-Millionen-Dollar-Wette-auf-das-Metaverse-wurde-11565062.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/1/8/1/5/Zenith-The-Last-City-Waterfall-Landscape-1200x675-02e91d1859033962.jpeg\" alt=\"Schwebende Inseln, Wasserfälle und überwucherte Ruinen in VR-Rollenspiel „Zenith: The Last City“.\"></a></p><p>Ramen VR sammelte für ein VR-MMO Millionen ein und versprach eine Super-App. Während für die Spieler eine Welt zusammenbricht, setzt das Studio längst auf KI.</p>",
-   "date_published": "2026-12-25T05:17:44+00:00",
-   "authors": [
-    {
-     "name": "Josef Erl"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b9650e91",
-   "_first_seen": "2026-12-25T05:38:01+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71b9784cdc": {
    "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
    "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
@@ -5166,6 +5140,52 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bfb5f046",
    "_first_seen": "2026-12-30T03:42:35+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bfccf99e": {
+   "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+   "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+   "content_html": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. \n \nDetails of the flaws are below - \n \n \n  CVE-2020-15175 (CVSS score: 7.4) - A files or directories accessible to external",
+   "date_published": "2026-12-30T05:32:45+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCZZboCFvYOFu6neZitb0zbkVsR8g74jXsUWDbBypUMI1q9QWeYgtrH6tqfUmp23xG8qSuC1jB9yBzw7MDXiDQIxDT4L9cvH8MR69Okbmw0d8v_-MMH6Gaye1rzcwgZ5uiMK14MyXzcAil7qg3bZ7LW8iUPz6boZnA50Fnz_YhlM-COsPxOFJKUWV7VHKj/s1600/cisa-www.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bfccf99e",
+   "_first_seen": "2026-12-30T05:38:49+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bfce21ac": {
+   "title": "Bit-Rauschen, der Prozessor-Podcast: So lief das turbulente Chip-Jahr 2026",
+   "url": "https://www.heise.de/meinung/Bit-Rauschen-der-Prozessor-Podcast-So-lief-das-turbulente-Chip-Jahr-2026-11568122.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/meinung/Bit-Rauschen-der-Prozessor-Podcast-So-lief-das-turbulente-Chip-Jahr-2026-11568122.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/3/5/0/Podcast_Bitrauschen_16_9-9bdff0d53ac3c8a7.jpeg\" alt=\"Logo von Bit-Rauschen - der Prozessor-Podcast von c’t\"></a></p><p>2026 stand im Zeichen von RAM-Krise, Nvidia-Krise und knappen Komponenten. Aber es kamen auch MacBook Neo und Core 300: Folge 2026/26 des Podcasts Bit-Rauschen.</p>",
+   "date_published": "2026-12-30T05:19:42+00:00",
+   "authors": [
+    {
+     "name": "Christof Windeck"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bfce21ac",
+   "_first_seen": "2026-12-30T05:38:49+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bfce21a4": {
+   "title": "Durchbruch für Balkonkraftwerke in den USA",
+   "url": "https://www.heise.de/news/Das-Zeitalter-der-Balkonkraftwerke-bricht-auch-in-den-USA-an-11572057.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Das-Zeitalter-der-Balkonkraftwerke-bricht-auch-in-den-USA-an-11572057.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/3/1/5/balkon-df7c2caf02ff19b1.jpeg\" alt=\"Photovoltaikpanel an einem Balkongeländer\"></a></p><p>Ab Jahreswechsel sind Balkonkraftwerke in neun US-Staaten legal. Die Vorschriftenvarianz macht es schwierig.</p>",
+   "date_published": "2026-12-30T05:19:42+00:00",
+   "authors": [
+    {
+     "name": "Daniel AJ Sokolov"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bfce21a4",
+   "_first_seen": "2026-12-30T05:38:49+00:00"
   }
  }
 }
