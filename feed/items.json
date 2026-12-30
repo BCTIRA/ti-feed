@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-30T20:32:22+00:00",
+ "updated": "2026-12-30T21:29:07+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-30T06:25:27+00:00",
-  "newest": "2026-12-30T20:07:04+00:00",
-  "new_items": 1
+  "oldest": "2026-12-30T07:30:48+00:00",
+  "newest": "2026-12-30T21:25:18+00:00",
+  "new_items": 3
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e71b9cb780b": {
@@ -5956,6 +5956,51 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71be22f0cd",
    "_first_seen": "2026-12-30T20:32:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be3bbc12": {
+   "title": "Bringing old OSes back to life on modern hardware",
+   "url": "https://www.theregister.com/on-prem/2026/12/30/bringing-old-oses-back-to-life-on-modern-hardware/5318633",
+   "content_html": "Emulators that can run old OSes aren't new, but translation layers that make them usefully able to exploit modern kit are, for us, even more impressive. There is so much LLM-assisted development happening everywhere now that it's becoming a significant challenge for the Reg FOSS desk to find projects to write about that do not involve LLMs in any way. However, one area where we are willing to cut the prompt-fondlers some slack is in the area of improved and enhanced emulation of vintage OSes. MacPhoenix MacPhoenix is a crafty bit of emulation, but what's clever about it is subtler than it looks at first glance. Yes, it can run classic Mac OS versions from System 6.0.8 up to Mac OS 9.0.4 in your web browser. That's nifty, but we reported on Infinite Mac doing that in 2022. What's impressive about MacPhoenix is that its Executor mode can run classic Mac applications and even Apple's Finder up to Mac OS 8.6 without using Apple's proprietary ROM firmware. Emulating Macintosh hardware is a very long established science. There have been software emulators for decades, such as vMac, which appeared around 1997. Back in the 1980s, though, devices such as Magic Sac and Spectre GCR could run real Macintosh system software on an Atari ST. Amiga users got something very similar in ReadySoft A-Max. These early efforts needed original physical ROM chips from a real Mac – so every emulator user had to take a real Mac out of service, which may be why Apple left the vendors alone. Today, software emulators such as Mini vMac, Basilisk II, and SheepShaver need Apple ROMs as files. Even Apple's official Macintosh Application Environment included these. Ingenious developers have been trying to work around that for decades, and one of the more successful efforts was ARDI Executor. This is a ground-up compatible reimplementation of the Apple Toolbox ROMs and of enough of classic Mac OS to run some Mac apps. Developer Cliff Matthews made it FOSS in 2008, and there's a modernized fork, Executor 2000. MacPhoenix builds on this. In the words of the repo's README: \"Executor runs classic Mac applications, 68k and PowerPC, on a reimplementation of the Mac Toolbox in C++, without a Mac ROM. MacPhoenix took Executor 2000's Toolbox ('romlib'), put it on MAME's CPU cores and its own front ends, and has since grown it to run Apple’s System 7.5.5, 7.6.1 and Mac OS 8.6 System Folders and Finder (9.0.4 under way) as well as its own System.\" It's already impressive what it can do. A small example is that it has native HiDPI display support, allowing classic Mac OS apps to draw elegantly on modern Retina-style displays. We've seen some other efforts which seem to be working in a similar direction. Jeff Price's PiOS project looks promising: he says that he's translating Apple's \"Toolbox\" ROM to run on the Raspberry Pi, enabling Mac OS 9 to boot and run on the Pi. We've been watching with interest for months, but so far, there's no code and no downloads, just a Facebook discussion group with some intriguing screenshots. Meanwhile, MacPhoenix is here now, and you can play with it, either locally or in your browser. Neo98 Viennese developer Andreas Horvath is building something which we find comparable in a loose conceptual way: his Neo98 project runs the upper layers of a real copy of Windows 98 on top of macOS on Apple silicon or Linux on x86-64. He explains how it works in a nine-minute YouTube video. His explanation is quite high-level, and we found it lacking in technical depth. (So, normal for YouTube, then.) Horvath says he's used LLM assistance to reimplement some of Windows' lower layers, including Microsoft's KERNEL32, USER32, and GDI32. You can import your own installed copy of 98SE, or install a fresh one from an original ISO file. The first-stage Windows setup program runs in a QEMU VM, but post-install, Neo98 uses DOSBox Pure in place of Microsoft's DOS, on top of which run Horvath's Windows kernel replacements. Above them, it uses real original Microsoft code, complete with its own device drivers for graphics, sound, and so on. On Apple silicon, 32-bit code runs on the FEX emulator, as also used in Valve's Steam Frame headset. It can run 16-bit and DOS binaries too, which run via the Unicorn engine. This sounds like a serious amount of work to assemble, so we were unsurprised that Horvath said that he made \"extensive use of AI agents.\" The end result is that the bits of Windows 98 SE most important for compatibility – including Explorer, parts of DirectX, and so on – run from a folder on the host system, thanks in part to existing, heavily optimized emulation packages. There's no need for a VM, whole-system emulation, or Wine. He shows it running Office XP, but hardware-accelerated gaming seems to be the real goal here. Horvath has a hobby of building x86 handheld gaming consoles. His first effort was in 2020, and his much smaller v2 device was in 2025. His original goal was to replace large, warm-running, and not-very-98-compatible x86 boards with a Raspberry Pi or similar modern Arm hardware. All very clever, but why bother? There are multiple reasons why this interests us, but here are a few of the top ones for this jaded old vulture. One aspect is the potential lifespan. Our admiration for vibe-coded projects is very limited, and in part, it’s because we don’t want to put much reliance on anything vibe-coded. A developer who invested little effort has less reason to stick around, and we suspect many such projects, however shiny they briefly look, will quickly be abandoned and left to bit-rot. Without the original prompts and the specific model that extruded it, the chances of anyone else resurrecting the results are poor. If the software we actually want to run is some handcrafted antique from three decades ago that hasn't been updated since the millennium, though, at least the target isn't moving. That’s the focus of interest here, not the slop. Once it’s working well, the job’s done, and we need never see or touch the mechanically recovered code directly. Another is an appreciation for classic OS design. LLMs are accelerating the decline and decay of user interface design along with all other 2020s software, as the splendid Grumpy Website regularly illustrates. The industry has more to learn from the best 1980s and 1990s UI than ever. And finally, for now, we feel that there’s a use for this software archeology: OSes and apps designed for megahertz-class machines with megabytes of RAM could, in principle, run very well indeed on extremely low-end 21st century hardware – such as ancient models of Raspberry Pi, bargain-basement SBCs, or ancient PC kit. We reckon that making obsolete kit useful again is a worthy goal. ®",
+   "date_published": "2026-12-30T21:25:18+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5318640&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be3bbc12",
+   "_first_seen": "2026-12-30T21:29:07+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be25b1e9": {
+   "title": "Snap to pay $350 million and make sweeping changes in deal over child safety harms",
+   "url": "https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement",
+   "content_html": "A proposed settlement with dozens of state attorneys general includes significant changes to how Snapchat will treat minors.",
+   "date_published": "2026-12-30T21:04:40+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/snapchat_joshua_hoehne_M0gebv_RN_Fb_Y_unsplash_672178d1c3.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be25b1e9",
+   "_first_seen": "2026-12-30T21:29:07+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be203107": {
+   "title": "Frankreich laut Premierminister von beispielloser Welle von Cyberangriffen betroffen",
+   "url": "https://www.spiegel.de/netzwelt/web/frankreich-grosse-welle-von-cyberangriffen-trifft-frankreich-a-d702ae1d-bb3a-45f1-8188-42080acbb0ee#ref=rss",
+   "content_html": "Nächtliche Hackerangriffe haben die Internetseite der französischen Nationalversammlung lahmgelegt, über Stunden war sie nicht erreichbar. Premierminister Sébastien Lecornu warnt vor einer neuen Dimension der Bedrohung.",
+   "date_published": "2026-12-30T20:36:27+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/718d56b6-e722-4a70-b9f6-79dafa83a03f_w520_r2.08_fpx40.66_fpy54.99.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be203107",
+   "_first_seen": "2026-12-30T21:29:07+00:00"
   }
  }
 }
