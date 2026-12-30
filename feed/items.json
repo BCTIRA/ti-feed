@@ -1,52 +1,12 @@
 {
- "updated": "2026-12-30T05:38:49+00:00",
+ "updated": "2026-12-30T06:30:55+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-29T10:21:41+00:00",
-  "newest": "2026-12-30T05:32:45+00:00",
-  "new_items": 3
+  "oldest": "2026-12-29T10:31:47+00:00",
+  "newest": "2026-12-30T06:25:27+00:00",
+  "new_items": 1
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71b9784cdc": {
-   "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-   "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
-   "content_html": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI",
-   "date_published": "2026-12-25T06:20:31+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfFRJMEArKDHv7kZ3iJjTHpVjzZYXaPnKIAAdbAuwhzlyH33YxzSnwJgUtiRdk6TYrioTI1YUG7gFx7UL7xPxfIjNaqk35FRG6XFSE_56EICY8Btx43Jn1o0ww6JTeP7AudDQBJJ0t7vvxi02RKj2TC1wlmuCJHGN3_9bAThUbeQ82d1kXYnbtopQQuD0/s1600/temurin17.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b9784cdc",
-   "_first_seen": "2026-12-25T06:30:49+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b9784cd8": {
-   "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-   "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-   "content_html": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. \n \nThe modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job",
-   "date_published": "2026-12-25T06:20:31+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVK0zyY9GSDqx0bid0-4NSPt2RghJwRvOMjOyKQDOVYkIV0TxUvc86dydg7N-4ajv0mY07FpYtom6bqPoMBZIJBHWmtka2HTD3Zryk8FkUkYhkI7qI4P_hzhqga-Dbe00-zRa8nRqo9w822VEDTu334nC9v29QrFyfen0s19VVGQ-L6iK-ZMqOPOD8VjBp/s1600/linux-backdoor.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b9784cd8",
-   "_first_seen": "2026-12-25T06:30:49+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71b97ca222": {
    "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
    "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
@@ -5186,6 +5146,19 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bfce21a4",
    "_first_seen": "2026-12-30T05:38:49+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bfc04bfa": {
+   "title": "Anzeige: Wiederkehrende Büroaufgaben mit Claude automatisieren",
+   "url": "https://www.golem.de/news/anzeige-wiederkehrende-bueroaufgaben-mit-claude-automatisieren-2612-216805.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216805-616251-616249_rc.jpg\" width=\"416\" height=\"234\" alt=\"216805-616251-616249_rc.jpg\">KI-Agenten brauchen klare Arbeitsanweisungen und Prüfschritte. Ein Online-Workshop zeigt anhand von zwei Beispielen, wie Claude wiederkehrende Büroaufgaben übernimmt. (<a href=\"https://www.golem.de/specials/golemakademie/\">Golem Karrierewelt</a>, <a href=\"https://www.golem.de/specials/programmiersprache/\">Programmiersprachen</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216805&amp;page=1&amp;ts=1798611302\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-30T06:25:27+00:00",
+   "authors": [
+    {
+     "name": "Golem Karrierewelt"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bfc04bfa",
+   "_first_seen": "2026-12-30T06:30:55+00:00"
   }
  }
 }
