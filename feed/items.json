@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-30T19:41:26+00:00",
+ "updated": "2026-12-30T20:32:22+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-30T05:32:45+00:00",
-  "newest": "2026-12-30T19:09:26+00:00",
-  "new_items": 3
+  "oldest": "2026-12-30T06:25:27+00:00",
+  "newest": "2026-12-30T20:07:04+00:00",
+  "new_items": 1
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e71b9cb780b": {
@@ -5941,6 +5941,21 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71be2b6651",
    "_first_seen": "2026-12-30T19:41:26+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be22f0cd": {
+   "title": "Rhode Island cancels New Year court dates after cyberattack",
+   "url": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
+   "content_html": "The Rhode Island Judiciary said the incident began on Sunday, December 27 and forced the court’s Chief Justice to issue an executive order suspending court dates until January 6.",
+   "date_published": "2026-12-30T20:07:04+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/Providence_county_courthouse_Rhode_Island_1_ebada5c62c.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be22f0cd",
+   "_first_seen": "2026-12-30T20:32:22+00:00"
   }
  }
 }
