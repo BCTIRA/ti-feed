@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-29T23:29:22+00:00",
+ "updated": "2026-12-30T01:34:52+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-29T09:34:39+00:00",
-  "newest": "2026-12-29T23:24:08+00:00",
+  "oldest": "2026-12-29T09:40:19+00:00",
+  "newest": "2026-12-30T00:03:41+00:00",
   "new_items": 1
  },
  "items": {
@@ -5111,6 +5111,21 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bfa12238",
    "_first_seen": "2026-12-29T23:29:22+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bfa5e481": {
+   "title": "Google cries thief as attacker steals code from two AI models",
+   "url": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581",
+   "content_html": "Google said in a government filing on Tuesday that an unidentified attacker broke into a cloud testing environment and obtained copies of code from two of its proprietary AI models, Gemini 4 Hydrogen and Carbon. This is a particularly embarrassing gaffe as, like most proprietary software companies, the Chocolate Factory jealously guards the source code for its most important commercial products, even as it makes open source contributions where advantageous to do so. Indeed, the transformer architecture that sparked the current AI boom was first described in a paper by Google researchers in 2017, and the company released some early versions of code used to train LLMs under open source licenses. Google also has its own open-weight model family, Gemma. But these are two of its most advanced models meant to compete with the latest from frontier labs Anthropic and OpenAI. Google unveiled Carbon in late October, whereupon it scored top marks in several benchmarks. In a touching bit of irony, the company boasted of Carbon's \"state-of-the-art\" capabilities in cybersecurity, as well as its ability to succeed in long-running tasks. Hydrogen followed two weeks later, with a focus on \"rapid execution across diverse agentic workflows.\" The SEC filing said the intrusion occurred over Christmas Eve and Day, and that the attacker got in by exploiting a \"vulnerability involving an employee credential.\" The company's security gurus blocked the attacker's access to the test environment, and Google said there are \"no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data.\" It did not say whether the intruder accessed the models' weights, the learned numerical parameters that help determine how they turn inputs into outputs. A third party could potentially use those weights to build or improve its own models, or strip out some of the original models' safeguards. But if we were to guess, this looks like a calculated IP heist by an adversarial company or nation-state. In a blog post, the Chocolate Factory said it had seen a number of attempts to \"access, distill, or exfiltrate\" code from AI models belonging to Google and other companies. We'll note, however, that distillation – essentially training one AI model to mimic another, often larger one – is different from breaking in and stealing code and is not inherently illegal. Frontier labs, particularly Anthropic, have often complained about Chinese companies trying to distill their models. The FBI has been called in to investigate the heist, according to the FT. ®",
+   "date_published": "2026-12-30T00:03:41+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5318585&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bfa5e481",
+   "_first_seen": "2026-12-30T01:34:52+00:00"
   }
  }
 }
