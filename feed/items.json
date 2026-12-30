@@ -1,25 +1,12 @@
 {
- "updated": "2026-12-30T11:39:01+00:00",
+ "updated": "2026-12-30T12:20:46+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-29T13:06:09+00:00",
-  "newest": "2026-12-30T11:37:02+00:00",
-  "new_items": 3
+  "oldest": "2026-12-29T13:37:52+00:00",
+  "newest": "2026-12-30T12:13:54+00:00",
+  "new_items": 9
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71b99ae4d3": {
-   "title": "World Liberty Financial: Neue Hinweise auf verdeckte Kryptozahlungen an Trump",
-   "url": "https://www.golem.de/news/world-liberty-financial-neue-hinweise-auf-verdeckte-kryptozahlungen-an-trump-2612-216722.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216722-615774-615772_rc.jpg\" width=\"416\" height=\"234\" alt=\"216722-615774-615772_rc.jpg\">Auffällige zeitliche Zusammenhänge legen nahe, dass über Donald Trumps Kryptowährungen Einfluss gekauft worden sein könnte. (<a href=\"https://www.golem.de/specials/donaldtrump/\">Donald Trump</a>, <a href=\"https://www.golem.de/specials/politik-recht/\">Politik</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216722&amp;page=1&amp;ts=1798199822\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-25T11:59:58+00:00",
-   "authors": [
-    {
-     "name": "Johannes Hiltscher"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b99ae4d3",
-   "_first_seen": "2026-12-25T12:15:47+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71b99daf2c": {
    "title": "Gericht: Verkauf von Metas Smart Glasses in Niederlanden verboten",
    "url": "https://www.golem.de/news/gericht-verkauf-von-metas-smart-glasses-in-niederlanden-verboten-2612-216726.html",
@@ -5405,6 +5392,132 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bfe1d47e",
    "_first_seen": "2026-12-30T11:39:01+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bffa383f": {
+   "title": "Semsrott im Interview: Warum er trotz Angriffen aufs IFG nicht klein beigibt",
+   "url": "https://www.heise.de/news/Semsrott-im-Interview-Warum-er-trotz-Angriffen-aufs-IFG-nicht-klein-beigibt-11573255.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Semsrott-im-Interview-Warum-er-trotz-Angriffen-aufs-IFG-nicht-klein-beigibt-11573255.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/9/1/4/40C3_Thumb_Semsrott-7a56861ccd30a92c.jpeg\" alt=\"Text &quot;Gefahr für die Informationsfreiheit&quot;, 40C3 Logo sowo Foto von Özgür Uludaǧ und Arne Semsrott\"></a></p><p>Arne Semsrott zieht auf dem 40C3 Bilanz zu den Angriffen aufs IFG und erklärt im Interview mit c’t, warum er weitermacht.</p>",
+   "date_published": "2026-12-30T12:13:54+00:00",
+   "authors": [
+    {
+     "name": "Keywan Tonekaboni"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bffa383f",
+   "_first_seen": "2026-12-30T12:20:46+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bffa383c": {
+   "title": "Website der französischen Nationalversammlung gekapert",
+   "url": "https://www.heise.de/news/Website-der-franzoesischen-Nationalversammlung-gekapert-11573453.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Website-der-franzoesischen-Nationalversammlung-gekapert-11573453.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/6/0/1/4/shutterstock_1868503645-7434609724a2833a.jpeg\" alt=\"Grafik der französischen Flagge\"></a></p><p>In der Nacht auf Mittwoch erscheint auf der Webseite plötzlich die Botschaft eines Cyberkriminellen. Wartungsarbeiten laufen.</p>",
+   "date_published": "2026-12-30T12:13:54+00:00",
+   "authors": [
+    {
+     "name": "Niklas Engelking"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bffa383c",
+   "_first_seen": "2026-12-30T12:20:46+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bffac190": {
+   "title": "MariaDB welcomes AI-assisted contributions, but wants humans accountable",
+   "url": "https://www.theregister.com/databases/2026/12/30/mariadb-welcomes-ai-assisted-contributions-but-wants-humans-accountable/5317036",
+   "content_html": "Where there was once code, now there is AI – and AI code, not all of it good. It's true in open source software as much as the proprietary stuff. According to a Linux Foundation survey in October, the time-saving upside to AI-assisted coding is winning back hours of work, but it also offers maintainers piles more substandard code. Open source communities are battling to respond. Among them is the MariaDB Foundation, the nonprofit custodian of the database system forked from MySQL in 2009. Speaking to The Register this month, CEO Anna Widenius said the advent of AI has boosted developer involvement. \"We have never seen as many external contributions – from outside the Foundation or the PLC – as we have in the past year,\" says Widenius. \"It is the combination of AI – because people write code more – but also our work with the community and hackathons that we are running and generally having more activity around engaging more contributions into the service.\" The new governance policy sets out a number of common-sense but important principles: stand behind your code, check its provenance, and so on. The Foundation is also working to make its contribution review process more transparent. \"There was our collaboration track with the commercial companies, where they basically provide a certain amount of engineering resources to do in-depth reviews of everything that is being submitted to us,\" says Widenius. \"On the coordination side, we have a team that does first-level review and reviews according to their subject matter expertise. Whenever something more complicated comes in, we reach out to subject matter experts, mainly on the contributor side, and we share with our contributors basically expectations on how fast they can get a review, so people don't lose motivation. We have been running a lot of tools and surveys that show that this actually has an effect and motivates people to contribute more,\" Widenius says. The foundation has come a long way in the three years since \"dark clouds\" lifted. MariaDB plc faced severe financial distress and stock delisting threats after going public via SPAC, creating uncertainty across the ecosystem. Then-CEO Kaj Arnö's comments concerned the Foundation's relationship with MariaDB plc, the commercial company built around the open source database. The plc launched its ill-fated SPAC-enabled IPO in late 2022, after which followed layoffs and \"going concern\" warnings, a sub-dollar share price warning, and a new management team. In October 2023, it ditched flagship products it had launched earlier in the year. Later that month, the plc also announced a new finance package to stabilize the company. K1 Investment Management subsequently took it private in September 2024. After all that, \"sanity returned to MariaDB plc,\" Arnö told The Register at the time, and with it a better relationship with the Foundation. Earlier this year, the project got a vote of confidence from Adobe, which named MariaDB as the default and recommended database required for its Adobe Commerce platform. MySQL 8.4 is therefore the final MySQL version Adobe intends to certify. MariaDB was forked out of MySQL in 2009 by its creator Michael Widenius, who had first developed the latter open source relational system in 1995, after which it became the database of choice for a generation of dotcom and mid-2000s developers. MySQL was bought by Sun Microsystems in 2008, and then by Oracle in 2010 through its acquisition of Sun. Critics have argued Oracle has been losing interest in MySQL, and innovation on the system has suffered as a result, although the vendor denies this point. Earlier this year, Oracle promised more open governance of the database, although some community members are waiting to see the evidence. Like Adobe, many organizations are taking the opportunity to review their relationship with MySQL and take an interest in MariaDB. \"We win on technological development and innovations,\" Anna Widenius says. \"It's not necessarily competition, but we do see a lot of migrations.\" She says the Adobe backing highlighted all the recent flagship features in MariaDB, notably new analytics capabilities, a DuckDB storage engine and a Model Context Protocol (MCP) server for AI skills. Nonetheless, the MariaDB community is not blind to the fact that PostgreSQL has been the success story for the last five years in terms of open source databases. It became the most popular choice of database among developers in 2023, according to the Stack Overflow survey. The three dominant hyperscalers also compete to provide the best database services based on PostgreSQL. \"PostgreSQL is in a very strong position,\" says Widenius. \"We really try to learn how to position ourselves based on the PostgreSQL example. Developers are choosing their cloud provider; they're choosing their database for their application, and this is where historically and organically PostgreSQL has gained a very strong position. We are not lacking anything technically compared to them.\" In fact, the cloud providers also provide backing to MariaDB, she points out. The database has been available on AWS's Relational Database Service (RDS) since 2015. AWS also sponsors MariaDB events and contributes code, specifically a chunk of MariaDB Vector. Widenius says that in 2026 the foundation was focusing on \"a huge program\" to understand what drives developers' choices and how they chose their LLM providers. \"It has been a year of understanding this new user base of application developers, to understand how to talk to the younger generation about their work with LLMs to present our features in the best way,\" she said. In the meantime, the database is adding to its list of users, which currently includes ecommerce hosting company Hypernode, cloud server provider Kamatera, managed open source tool provider Elestio, cloud infrastructure developer Railway, cloud provider IONOS, and Rackspace. It hopes to bring another high-profile European tech company on board early next year. ®",
+   "date_published": "2026-12-30T12:09:32+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5317053&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bffac190",
+   "_first_seen": "2026-12-30T12:20:46+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bffb71d5": {
+   "title": "40C3: Azubitag, Live-Gaming-Performance zum Sturm aufs Kapitol",
+   "url": "https://www.heise.de/news/40C3-Azubitag-Live-Gaming-Performance-zum-Sturm-aufs-Kapitol-11573373.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/40C3-Azubitag-Live-Gaming-Performance-zum-Sturm-aufs-Kapitol-11573373.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/9/7/3/40c3symbolbild-c6ee1ec0ecce39d2.jpeg\" alt=\"Große Dekorationen an Traversen auf dem Congress: Der Schriftzug &quot;40C3&quot; ist auf stilisierten Platinen angebracht.\"></a></p><p>Azubitag, Wiper-Malware, Polizeibefugnisse und ein gehacktes Android-Autoradio: Rückblick auf den dritten Tag des 40. Chaos Communication Congress.</p>",
+   "date_published": "2026-12-30T12:04:14+00:00",
+   "authors": [
+    {
+     "name": "Kathrin Stoll"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bffb71d5",
+   "_first_seen": "2026-12-30T12:20:46+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bfe442cb": {
+   "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+   "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+   "content_html": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. \n \nAccording to Jamf Threat Labs, the malware can steal browser passwords, cryptocurrency wallet data, and credentials for artificial intelligence (AI) coding tools, including Claude Code, Codex, and",
+   "date_published": "2026-12-30T11:57:18+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgIMvNFeFYpTESKFed9mq736kzf_AsSvjVlPg3SkWI_fzVcGjirEIrABDmHguQ1pfiKnW2RN_ZhXB8QfHkMmbghZ0GIzYEFYfIka3pfAIhIG5e8hnRAXpUbZxfo_Nu2XDFEYYJwDZrU3no1HUwGroklmJnlMcd7l_8sBbPHXFBvqIWnjfwyTLSbeSuk2sT/s1600/chrome-macos.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bfe442cb",
+   "_first_seen": "2026-12-30T12:20:46+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bfe44a94": {
+   "title": "Taumelnder Stern: Erdnächstes schwarzes Loch wohl 400 Lichtjahre entfernt",
+   "url": "https://www.golem.de/news/taumelnder-stern-erdnaechstes-schwarzes-loch-wohl-400-lichtjahre-entfernt-2612-216835.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216835-616379-616377_rc.jpg\" width=\"416\" height=\"234\" alt=\"216835-616379-616377_rc.jpg\">Neue Daten der Gaia-Mission zeigen einen taumelnden weißen Zwerg, dessen nicht sichtbarer Partner höchstwahrscheinlich ein schwarzes Loch ist. (<a href=\"https://www.golem.de/specials/astronomie/\">Astronomie</a>, <a href=\"https://www.golem.de/specials/weltraumteleskop/\">Weltraumteleskop</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216835&amp;page=1&amp;ts=1798631761\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-30T11:57:04+00:00",
+   "authors": [
+    {
+     "name": "Mario Petzold"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bfe44a94",
+   "_first_seen": "2026-12-30T12:20:46+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bfe4b354": {
+   "title": "30.000 Kilometer ohne Fahrer: Was das Ende von Kira für den ÖPNV bedeutet",
+   "url": "https://www.heise.de/news/30-000-Kilometer-ohne-Fahrer-Was-das-Ende-von-Kira-fuer-den-OePNV-bedeutet-11573429.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/30-000-Kilometer-ohne-Fahrer-Was-das-Ende-von-Kira-fuer-den-OePNV-bedeutet-11573429.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/6/0/0/1/DB257845-c8c68a938e823841-6c0b8035051ee9c4-07dcb3a37de1c5a8.jpeg\" alt=\"Ein SUV der Kira-Flotte steht auf einem Betriebshof.\"></a></p><p>Das Level-4-Projekt Kira in Hessen liefert Ernüchterung und Hoffnung: Fahrgäste fühlen sich sicher, fordern im Ernstfall aber dringend menschliche Leitstellen.</p>",
+   "date_published": "2026-12-30T11:53:39+00:00",
+   "authors": [
+    {
+     "name": "Stefan Krempl"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bfe4b354",
+   "_first_seen": "2026-12-30T12:20:46+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bfe5fd73": {
+   "title": "Brainstorming beim CCC: Wie können wir die KI-Zukunft mitgestalten?",
+   "url": "https://www.heise.de/news/Brainstorming-beim-CCC-Wie-koennen-wir-die-KI-Zukunft-mitgestalten-11573377.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Brainstorming-beim-CCC-Wie-koennen-wir-die-KI-Zukunft-mitgestalten-11573377.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/9/7/5/40C3-Aufmacher-4e5f829d98bee647.png\" alt=\"Bild einer leeren Bühne beim Congress. Viele bunt beleuchtete Logos mit &quot;40C3&quot; hängen darüber.\"></a></p><p>Wie können wir die Zukunft mit KI aktiv mitgestalten? Ein CCC-Workshop sammelt Ideen von Public AI bis zu Öffentlichkeitskampagnen.</p>",
+   "date_published": "2026-12-30T11:42:41+00:00",
+   "authors": [
+    {
+     "name": "Carolin Riethmüller"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bfe5fd73",
+   "_first_seen": "2026-12-30T12:20:46+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bfe5fd70": {
+   "title": "Huawei setzt auf Ascend-Chips gegen Nvidia-Dominanz",
+   "url": "https://www.heise.de/news/Huawei-warnt-vor-anhaltenden-Engpaessen-bei-der-Chipfertigung-11573417.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Huawei-warnt-vor-anhaltenden-Engpaessen-bei-der-Chipfertigung-11573417.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/9/9/5/shutterstock_2483260411-06936941e1cad780.jpeg\" alt=\"Das Huawei-Logo und Schriftzug an einem Gebäude\"></a></p><p>Der chinesische Nvidia-Rivale Huawei rechnet mit einem Rekordumsatz. Doch bei der Herstellung moderner Chips sieht der Konzern auf längere Sicht Probleme.</p>",
+   "date_published": "2026-12-30T11:42:41+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bfe5fd70",
+   "_first_seen": "2026-12-30T12:20:46+00:00"
   }
  }
 }
