@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-30T02:41:01+00:00",
+ "updated": "2026-12-30T03:42:35+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-29T09:44:21+00:00",
-  "newest": "2026-12-30T02:10:54+00:00",
+  "oldest": "2026-12-29T09:50:04+00:00",
+  "newest": "2026-12-30T03:34:08+00:00",
   "new_items": 1
  },
  "items": {
@@ -5146,6 +5146,26 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bfbc16a9",
    "_first_seen": "2026-12-30T02:41:01+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bfb5f046": {
+   "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+   "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+   "content_html": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. \n \nThe way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was identified on December 8. \n \nThe demo gave visitors administrator credentials for",
+   "date_published": "2026-12-30T03:34:08+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbc4NoscVtF67lvndXEJp3Zn7msKO-1d3Kw4KZPxcLa5iVbPjt1i4lFkZ89HKeail8PkKIEMYonqyH-sluAxTffhs1iCg7saUQr4upebdF-6liJKjXY_MlJb1uCSbvgMUph0FS6op6sXeNpKCUMXQC1EKxNIyJvSiLb3tsmiEIGCQBmc9PyosE7OAZCP4/s1600/apache-hacked.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bfb5f046",
+   "_first_seen": "2026-12-30T03:42:35+00:00"
   }
  }
 }
