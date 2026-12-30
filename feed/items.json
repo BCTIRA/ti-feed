@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-30T22:11:50+00:00",
+ "updated": "2026-12-30T23:00:59+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-30T07:45:56+00:00",
-  "newest": "2026-12-30T22:06:16+00:00",
-  "new_items": 1
+  "oldest": "2026-12-30T07:57:24+00:00",
+  "newest": "2026-12-30T22:57:07+00:00",
+  "new_items": 3
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e71b9cfd737": {
@@ -6001,6 +6001,49 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71be380fac",
    "_first_seen": "2026-12-30T22:11:50+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be3395ea": {
+   "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+   "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/30/WeakCrypto01.jpg\" alt=\"WeakCrypto01.jpg\"></p>The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]",
+   "date_published": "2026-12-30T22:57:07+00:00",
+   "authors": [
+    {
+     "name": "Ionut Ilascu"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be3395ea",
+   "_first_seen": "2026-12-30T23:00:59+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be3d2e4c": {
+   "title": "Elon Musk hat offenbar Zugang zu Anthropic-KI bei SpaceX und Tesla kurzzeitig gekappt",
+   "url": "https://www.spiegel.de/netzwelt/elon-musk-hat-offenbar-zugang-zu-anthropic-ki-bei-spacex-und-tesla-kurzzeitig-gekappt-a-a1e97bf7-7a52-48c6-8074-1c112756d2db#ref=rss",
+   "content_html": "Es soll einen Streit um »verunreinigte Daten« gegeben haben, nun preist Elon Musk das Verhältnis zu Konkurrent Anthropic wieder. Sogar einen langfristigen Deal soll es geben.",
+   "date_published": "2026-12-30T22:38:21+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/94c72e7b-690a-4727-bb69-fbd70bd0dea5_w520_r2.08_fpx47.34_fpy47.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be3d2e4c",
+   "_first_seen": "2026-12-30T23:00:59+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be3f45f7": {
+   "title": "Intelligence and security agencies specify four cryptologic algorithms that need attention now",
+   "url": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
+   "content_html": "The NSA and several other agencies took an extra step in trying to warn about specific vulnerable cryptologic algorithms, saying organizations should replace four for higher-security, post-quantum encryption.",
+   "date_published": "2026-12-30T22:14:55+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/paul_campbell_BTV_Mk_Bwi_T88_unsplash_76264f7989.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be3f45f7",
+   "_first_seen": "2026-12-30T23:00:59+00:00"
   }
  }
 }
