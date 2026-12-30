@@ -1,53 +1,12 @@
 {
- "updated": "2026-12-30T08:38:26+00:00",
+ "updated": "2026-12-30T09:27:47+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-29T11:22:53+00:00",
-  "newest": "2026-12-30T08:34:58+00:00",
-  "new_items": 9
+  "oldest": "2026-12-29T12:22:41+00:00",
+  "newest": "2026-12-30T09:22:29+00:00",
+  "new_items": 6
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71b989d27b": {
-   "title": "heise-Angebot: iX-Workshop: Keycloak – der fundierte Einstieg in IAM und SSO",
-   "url": "https://www.heise.de/news/iX-Workshop-Keycloak-der-fundierte-Einstieg-in-IAM-und-SSO-11550399.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/iX-Workshop-Keycloak-der-fundierte-Einstieg-in-IAM-und-SSO-11550399.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/3/8/2/Grundlagen-SSO-Ticker-Header-16-9-cd7505646879f902.jpeg\" alt=\"iX-Workshop: SSO und IAM mit Keycloak\"></a></p><p>SSO und Multifaktor-Authentifizierung – mehr Sicherheit und einfache Zugangsverwaltung mit dem OpenID-Connect-Provider Keycloak.</p>",
-   "date_published": "2026-12-25T09:14:11+00:00",
-   "authors": [
-    {
-     "name": "Ilona Krause"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b989d27b",
-   "_first_seen": "2026-12-25T09:25:00+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b98a1a11": {
-   "title": "(g+) Steam Machine im Test: Valves Steam Machine überzeugt vor allem als Linux-PC",
-   "url": "https://www.golem.de/news/steam-machine-im-test-valves-steam-machine-ueberzeugt-vor-allem-als-linux-pc-2612-216665.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216665-615468-615466_rc.jpg\" width=\"416\" height=\"234\" alt=\"216665-615468-615466_rc.jpg\">Der Mini-PC mit SteamOS ist leise und sparsam, schafft Spiele in Full HD und WQHD, kostet aber mehr als 1.000 Euro. Ein Test von Marius Quabeck (<a href=\"https://www.golem.de/specials/steam-machine/\">Steam Machine</a>, <a href=\"https://www.golem.de/specials/steam/\">Steam</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216665&amp;page=1&amp;ts=1798189202\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-25T09:11:04+00:00",
-   "authors": [
-    {
-     "name": "Marius Quabeck"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b98a1a11",
-   "_first_seen": "2026-12-25T09:25:00+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b974da19": {
-   "title": "BOFH: O Christmas tree, O Christmas tree, how lethal are your branches",
-   "url": "https://www.theregister.com/bofh/2026/12/25/bofh-o-christmas-tree-o-christmas-tree-how-lethal-are-your-branches/5316958",
-   "content_html": "\"What about the old Christmas spirit?\" the Boss cries, feigning bonhomie. \"They're not serving that this year,\" the PFY counters. \"Cost cuts.\" Morale is at an all-time low, and not just because of the Company's no-bonus policy. Interdepartmental morale has taken a turn for the worse, and low-level sniping has turned into outright hostility. The Boss is concerned. \"Surely we could do something?\" he asks. \"HR rejected my leave application because I used the old leave-application web page – and they won't tell me what the new page is because they said it's on the intranet, and they won't tell me where on the intranet it is, and Finance have rejected next year's budget because my forecasting figures don't add up – by 1 penny, because of rounding.\" \"Just add 1p to one of the periods of the forecast,\" I suggest. \"I tried that, but then they rejected the budget because I'd forecasted 3 equal payments, and one of them wasn't equal – by 1p.\" \"Have you tried talking to them?\" the PFY asks. \"HR said they could make a meeting on January 10, and Finance can't make a meeting till January 17 – both Sundays, I might add – but I have to have my budget and forecast in by the end of the year.\" \"Well, you'll have plenty of time to do that on those holiday days that you can't take!\" I say, pointing out the bright side. \"Surely we can defuse the situation. Can we extend some sort of olive branch in the spirit of the season?\" \"You mean like a peace pipe?\" I ask. \"Yeah, something like that.\" \"Well, how about we do the old 'Vendor Ensemble'?\" \"The... Vendor Ensemble?\" \"Yeah, you know, the vendor who treats you like a leper all year, suddenly sends you a food hamper, along with a card signed by all the staff, some branded coffee mugs, a branded picnic blanket, and a branded Christmas tree. And it has nothing to do with you planning next year's budget...\" \"So, we should get them all that stuff – even a Christmas Tree?\" the Boss asks. \"Nah, just buy a couple of expensive bottles of top-shelf whiskey each, a couple of Christmas cakes, a bucket of picky bits, and the PFY and I will whip up a couple of 'IT' Christmas trees.\" \"IT Christmas trees?\" \"Yeah, you know, something that looks like a Christmas tree but is crammed with techy bling.\" \"I'm not sure our budget will run to something like that,\" the Boss says, no doubt thinking that the figure we're talking about would bear a striking resemblance to two Christmas bonuses. \"Oh, don't worry about the budget. We can whip up a couple of geeky trees from parts and components we have sitting around the office and store,\" I suggest. \"I think I'd probably want to... approve... something like that,\" the Boss says cautiously. \"Sure.\" ... A day later... \"Here's where we are so far,\" I say to the Boss. \"The lights are addressable, removed from some advertising hoardings.\" \"The flashing's a bit... erratic,\" the Boss observes. \"That's not erratic, it's spelling MERRY CHRISTMAS in Morse code!\" the PFY says. \"Oh. Yes, well, I guess that's OK.\" \"No, not just that. Clap your hands.\" The Boss obliges and the LEDs on the tree start a chase pattern. \"And again,\" the PFY says. The Boss claps once more and the tree flashes slowly through the colour spectrum. \"Well, I guess that's... not too bad,\" he admits, \"though it's hardly... techie.\" \"We've not even started! You can give it commands to play a Christmas carol through a hidden speaker, it's got an 'Advent Calendar' function that pops out a surprise gift every day up until – and including – Christmas Day, and it's got repurposed haptic motors inside the little bells on the tree to play jingle bells,\" the PFY says, getting into the spirit of it all. \"Oh, well, that really does sound-\" \"AND,\" I add, \"it has a small linear motor in the base which will make the tree sway in time with the music or bells. And it's all controlled by a couple of microcontrollers we scavenged from some kit in the basement. Total cost: Nada.\" \"Well, you do seem to... have outdone yourselves,\" the Boss says, looking upon the two trees in a proprietary manner. \"Yes, but remember, the trees are meaningless if you don't add the ensemble.\" And so it is that the Boss goes out and buys the suggested gifts, delivering them and our special tree to the two departments concerned. This is followed shortly thereafter by an almost springtime thaw of policy toward IT. And finally the Christmas break. Holidays are taken, staff are farewelled. The two heads of HR and Finance head off to their respective holidays, taking the magic trees with them. [Christmas Day. 3am] WAKEUP TRIGGER... 9.. 8.. 7.. 6.. 5.. 4.. 3.. SELFTEST: OK 2.. 1 BOOTING LINEAR ACTUATOR: OK DOG DOO DISPENSER: OK IGNITER: OK INFRARED TRANSMITTER: OK AMBIENT TEMP: 18C INFRARED COMMAND: TV ON INFRARED COMMAND: VOLUME+ INFRARED COMMAND: VOLUME+ INFRARED COMMAND: VOLUME+ INFRARED COMMAND: VOLUME+ INFRARED COMMAND: VOLUME+ INFRARED COMMAND: VOLUME+ INFRARED COMMAND: VOLUME+ INFRARED COMMAND: VOLUME+ INFRARED COMMAND: VOLUME+ INFRARED COMMAND: VOLUME+ INFRARED COMMAND: VOLUME+ INFRARED COMMAND: VOLUME+ INFRARED COMMAND: VOLUME+ IGNITING TREE... IGNITED DISPENSING ADVENT DOG DOO... DISPENSED TREE ANGLE: 90 DEGREES ACTUATING LINEAR ARM... ACTUATED TREE ANGLE: 0 DEGREES AMBIENT TEMP: 30C And to all a good night.  BOFH: Previous episodes on The Register  The Compleat BOFH Archives 95-99",
-   "date_published": "2026-12-25T08:41:15+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5316966&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b974da19",
-   "_first_seen": "2026-12-25T09:25:00+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71b9818f70": {
    "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
    "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
@@ -5235,6 +5194,84 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bfd82f46",
    "_first_seen": "2026-12-30T08:38:26+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bfd66a00": {
+   "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/21/coinbase.jpg\" alt=\"coinbase.jpg\"></p>Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
+   "date_published": "2026-12-30T09:22:29+00:00",
+   "authors": [
+    {
+     "name": "Sergiu Gatlan"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bfd66a00",
+   "_first_seen": "2026-12-30T09:27:47+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bfd6c8e9": {
+   "title": "Oscar Health Data Breaches Impact 8.1 Million People",
+   "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2025/07/data-breach-healthcare-medical.jpg\" alt=\"data-breach-healthcare-medical.jpg\"></p><p>Contact information, Social Security numbers, and health insurance details were stolen in three separate incidents.</p> \n<p>The post <a href=\"https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/\">Oscar Health Data Breaches Impact 8.1 Million People</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-30T09:19:06+00:00",
+   "authors": [
+    {
+     "name": "Ionut Arghire"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bfd6c8e9",
+   "_first_seen": "2026-12-30T09:27:47+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bfd73735": {
+   "title": "Google Gemini: Google-App enthält Hinweise auf Offline-Chats mit Gemma 4",
+   "url": "https://www.golem.de/news/google-gemini-google-app-enthaelt-hinweise-auf-offline-chats-mit-gemma-4-2612-216827.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216827-616341-616339_rc.jpg\" width=\"416\" height=\"234\" alt=\"216827-616341-616339_rc.jpg\">Bald lässt sich Gemini womöglich offline verwenden. Ein Wechsel von online zu offline und zurück mitten im Chat ist vorgesehen. (<a href=\"https://www.golem.de/specials/gemini/\">Gemini</a>, <a href=\"https://www.golem.de/specials/google/\">Google</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216827&amp;page=1&amp;ts=1798621741\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-30T09:15:20+00:00",
+   "authors": [
+    {
+     "name": "Tobias Költzsch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bfd73735",
+   "_first_seen": "2026-12-30T09:27:47+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bfd7ef57": {
+   "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+   "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
+   "content_html": "<p>Four December cyberattacks, two of them believed to be AI-assisted, disrupted state services and exposed personal information.</p> \n<p>The post <a href=\"https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/\">Wyoming Becomes Fourth State to Declare Cyber Emergency in December</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-30T09:09:01+00:00",
+   "authors": [
+    {
+     "name": "Eduard Kovacs"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bfd7ef57",
+   "_first_seen": "2026-12-30T09:27:47+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bfd7f569": {
+   "title": "heise-Angebot: iX-Workshop: Spurensicherung nach M365-Angriff ‒ Protokolle gezielt auswerten",
+   "url": "https://www.heise.de/news/iX-Workshop-Spurensicherung-nach-M365-Angriff-Protokolle-gezielt-auswerten-11550495.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/iX-Workshop-Spurensicherung-nach-M365-Angriff-Protokolle-gezielt-auswerten-11550495.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/4/3/4/M365-Forensik-Incident-Response_ticker_1920x1080-d56ea33bd6c35edd.png\" alt=\"iX-Workshop M365 Forensik und Incident Response: Angriffe erkennen, eindämmen und forensisch untersuchen\"></a></p><p>Lernen Sie, wie Sie mit Angriffen auf Ihre Microsoft-365-Umgebung richtig umgehen, digitale Spuren gezielt sichern und sich vor Angriffen schützen.</p>",
+   "date_published": "2026-12-30T09:08:50+00:00",
+   "authors": [
+    {
+     "name": "Ilona Krause"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bfd7f569",
+   "_first_seen": "2026-12-30T09:27:47+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bfd05420": {
+   "title": "Truth Social: 100.000 Dollar für Trumps Posts wohl verfassungswidrig",
+   "url": "https://www.golem.de/news/truth-social-100-000-dollar-fuer-trumps-posts-wohl-verfassungswidrig-2612-216823.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216823-616329-616327_rc.jpg\" width=\"416\" height=\"234\" alt=\"216823-616329-616327_rc.jpg\">Finanzfirmen kaufen sich einen Vorsprung bei Trumps Posts. Ein US-Richter sieht das kritisch, der Dienst läuft aber vorerst weiter. (<a href=\"https://www.golem.de/specials/politik-recht/\">Politik</a>, <a href=\"https://www.golem.de/specials/boerse/\">Börse</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216823&amp;page=1&amp;ts=1798621081\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-30T09:05:33+00:00",
+   "authors": [
+    {
+     "name": "Nils Matthiesen"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bfd05420",
+   "_first_seen": "2026-12-30T09:27:47+00:00"
   }
  }
 }
