@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-30T09:27:47+00:00",
+ "updated": "2026-12-30T10:15:38+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-29T12:22:41+00:00",
-  "newest": "2026-12-30T09:22:29+00:00",
-  "new_items": 6
+  "oldest": "2026-12-29T12:46:04+00:00",
+  "newest": "2026-12-30T10:06:14+00:00",
+  "new_items": 4
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e71b9818f70": {
@@ -5272,6 +5272,60 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bfd05420",
    "_first_seen": "2026-12-30T09:27:47+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bfe981c6": {
+   "title": "Nach drei Außeneinsätzen: Kühlkreislauf der ISS wieder repariert",
+   "url": "https://www.heise.de/news/Nach-drei-Ausseneinsaetzen-Kuehlkreislauf-der-ISS-wieder-repariert-11573409.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Nach-drei-Ausseneinsaetzen-Kuehlkreislauf-der-ISS-wieder-repariert-11573409.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/9/9/1/753461main_s134e010665_full-3b897d85a54232d9.jpeg\" alt=\"Die Internationale Raumstation im Orbit vor dem Hintergrund der Erde\"></a></p><p>Kurz vor Weihnachten fiel an der ISS ein Kühlkreislauf aus. Zur Reparatur mussten Astronauten die Station dreimal stundenlang verlassen.</p>",
+   "date_published": "2026-12-30T10:06:14+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bfe981c6",
+   "_first_seen": "2026-12-30T10:15:38+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bfd5096f": {
+   "title": "Film-KI-Engineer Matthias Weiner: \"Nichts ist schlimmer, als gar nicht erst anzufangen\"",
+   "url": "https://www.golem.de/news/film-ki-engineer-matthias-weiner-nichts-ist-schlimmer-als-gar-nicht-erst-anzufangen-2612-216800.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216800-616229-616227_rc.jpg\" width=\"416\" height=\"234\" alt=\"216800-616229-616227_rc.jpg\"> Die Filmbranche hat den KI-Schock früher erlebt als viele andere Branchen. Was können Unternehmen daraus lernen? (<a href=\"https://www.golem.de/specials/chefsvondevs/\">Chefs von Devs</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216800&amp;page=1&amp;ts=1798623001\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-30T09:34:49+00:00",
+   "authors": [
+    {
+     "name": "Golem"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bfd5096f",
+   "_first_seen": "2026-12-30T10:15:38+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bfd5096d": {
+   "title": "Dateiversionverlauf: In Windows integriertes Backup ist seit Monaten kaputt",
+   "url": "https://www.golem.de/news/dateiversionverlauf-in-windows-integriertes-backup-ist-seit-monaten-kaputt-2612-216826.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216826-616345-616343_rc.jpg\" width=\"416\" height=\"234\" alt=\"216826-616345-616343_rc.jpg\">Eigentlich hat Microsoft schon im September einen Patch für den Dateiversionsverlauf in Windows gebracht. User haben weiter Probleme. (<a href=\"https://www.golem.de/specials/windows-11/\">Windows 11</a>, <a href=\"https://www.golem.de/specials/microsoft/\">Microsoft</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216826&amp;page=1&amp;ts=1798622761\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-30T09:34:49+00:00",
+   "authors": [
+    {
+     "name": "Oliver Nickel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bfd5096d",
+   "_first_seen": "2026-12-30T10:15:38+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bfd5bf84": {
+   "title": "Many are queued, few are chosen in the scrap for public supercomputer time",
+   "url": "https://www.theregister.com/hpc/2026/12/30/many-are-queued-few-are-chosen-in-the-scrap-for-public-supercomputer-time/5312374",
+   "content_html": "Public supercomputers have a problem that has little to do with floating-point arithmetic: more people want to use them than there are computing hours to go around. University researchers want to simulate everything from molecules to the universe. Manufacturers need to test designs they cannot easily build. AI startups want access to GPUs they could not otherwise afford. Governments paying for the machines would also like some scientific discoveries and economic returns for their money. The tension is visible at Oak Ridge's Leadership Computing Facility, where CTO Scott Atchley says requests for Frontier run three to five times higher than available capacity. The European Union and the UK have their own schemes for dividing publicly backed AI compute between research and industry. So when scientists and businesses both have a good case for access, who gets the GPUs? And what does the public get in exchange? The queue is longer than the machine Publicly funded computing sounds like an open door. In practice, there are different queues, and the rules depend on which one you join. At Oak Ridge, 60 percent of Frontier's traditional computing allocation goes through INCITE, a peer-reviewed scheme for large scientific projects. Another 30 percent goes through the ASCR Leadership Computing Challenge, which supports US Department of Energy priorities. The remaining 10 percent is reserved for smaller, director-approved projects, including work to get applications ready for larger runs. Atchley estimates that about half of Frontier's users are academics, 40 percent come from government, and 10 percent from industry. Those are proportions of users, not shares of the machine's node-hours. Without node-hour figures for each group, the percentages tell us who's getting through the door, not how much of the machine they take. EuroHPC's AI Factories have different routes for scientific AI research and industrial innovation. Britain's AI Research Resource has offered access to universities, companies, and public sector teams through calls tied to particular research aims. These aren't all applicants jostling in one enormous queue. Governments have built different doors into their machines, deciding which kinds of work each door is meant to admit. Good science. Can your code handle it? Getting a public allocation is not just a matter of having a clever research question. Reviewers also want to know whether the application will make good use of some very expensive hardware. INCITE proposals undergo both a technical-readiness assessment and peer review of their scientific or technical impact. Does the software use GPUs effectively, and can it scale? Atchley says applicants generally need to show they can use at least 20 percent of the machine. The trade-off is familiar elsewhere, even if the tests differ. Under EuroHPC's industrial access rules, smaller Playground and Fast Lane requests undergo eligibility and technical checks. Large Scale proposals also face expert assessment of their innovation and impact. The UK's AI open access route used eligibility checks followed by peer review. Reviewers are also deciding whether the proposed work truly needs a leadership-class machine. Scarce national capacity is an expensive place to run experiments that could fit elsewhere. This raises a chicken-and-egg problem. Smaller teams could need access to a powerful machine and expert help, just to prove their software is ready for the allocation they want. Oak Ridge's Director's Discretionary scheme and EuroHPC's Playground route can help applicants test and tune their code. Scientific ambition can get the reviewers interested. But getting the GPUs means showing you can put them to work. Free compute comes with strings attached A company getting taxpayer-backed GPU time sounds like a nice deal. But whether it amounts to a free ride depends on what the company is required to share. At Oak Ridge, researchers generally pay nothing for an allocation if they agree to publish the results. \"It's a public resource,\" Atchley says, comparing the machine with a scientific instrument. Companies who need proprietary work can instead pay a cost-recovery fee and keep the findings private. GE Aerospace is an example of what an open industrial project can look like. Researchers at the University of Melbourne working with the manufacturer have used Frontier to study airflow and heat transfer in high-pressure turbines. The published research can help other scientists. Publication, however, isn't the same as giving away an engine design. Research can explain an engineering problem without disclosing every proprietary decision made using the findings. This is why the publication rule can suit both the manufacturer and the public research mission. EuroHPC also combines public reporting requirements with protection for commercially sensitive work. Eligible startups and smaller companies using EuroHPC's industrial AI access can retain ownership of the models and data they create, and put them to commercial use. They also commit to reporting results and publishing findings, with exceptions for confidential material. The arrangements allow public research and private advantage to coexist. They don't mean the benefits are identical because an openly available scientific result can be inspected, but the value of a commercial model is harder to see from outside. AI gets a queue of its own Governments are no longer buying big computers only because scientists need bigger simulations. Increasingly, the machines come with a job description that includes helping domestic AI businesses and supporting national technology programs. Oak Ridge's new Lux system shows this transition. The system is developed through a partnership with AMD and HPE to support the US Department of Energy's Genesis Mission. Atchley says it does not follow Frontier's INCITE and ALCC allocation routes: computing time is set aside for the mission and AMD, with a smaller share helping teams prepare for the future Discovery supercomputer. The European approach puts the business objective front and center. EuroHPC's AI Factories offer startups and small businesses routes from limited Playground access to larger commercial AI projects. For its biggest industrial allocations, reviewers are explicitly asked to weigh innovation and expected impact, including potential economic and technological benefits. Policy choices can start before the queue even forms. A system bought primarily for AI development can have a different mix of accelerators, memory, and networking from one designed around massive scientific simulations. Governments are deciding what to buy and who gets to use it. Britain's AI Research Resource also connects access to national research priorities. Its AI open access call included businesses alongside academic and public-sector applicants, and targets areas such as materials, fusion, and medical research. None of this shows that a particular scientist has lost compute to a startup. But it changes the question for those allocating time: are they rewarding the best science, backing the most useful industrial project, or fulfilling the mission for which the GPUs were bought? So what does the taxpayer get back? Awarding compute time is straightforward to count. Working out what the public got for it is another matter. In its 2025 activity report, EuroHPC recorded 225 awards from 319 industrial AI Factory proposals, alongside 82 awards from 136 applications to its separate AI-for-science and collaborative projects call. For open scientific projects, papers and datasets offer something tangible. Oak Ridge requires progress reporting and closeout reports for its main allocations. EuroHPC's industrial users need to submit final reports, too, even when confidentiality limits what they can disclose publicly. Yet the tougher questions lie beyond all this. How much of the granted time was actually used? What did the projects finish? Did startup ac",
+   "date_published": "2026-12-30T09:28:22+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5313444&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bfd5bf84",
+   "_first_seen": "2026-12-30T10:15:38+00:00"
   }
  }
 }
