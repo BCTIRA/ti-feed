@@ -1,40 +1,12 @@
 {
- "updated": "2026-12-31T11:10:47+00:00",
+ "updated": "2026-12-31T11:56:05+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-30T11:42:41+00:00",
-  "newest": "2026-12-31T11:07:32+00:00",
-  "new_items": 7
+  "oldest": "2026-12-30T11:57:18+00:00",
+  "newest": "2026-12-31T11:51:18+00:00",
+  "new_items": 3
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71b9f80f62": {
-   "title": "Kickstarter: Neue Cartridge macht den Game Boy zum Musikplayer",
-   "url": "https://www.golem.de/news/kickstarter-neue-cartridge-macht-den-game-boy-zum-musikplayer-2612-216732.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216732-615830-615828_rc.jpg\" width=\"416\" height=\"234\" alt=\"216732-615830-615828_rc.jpg\">Eine neue Cartridge macht den Game Boy zum Musikplayer und bringt MP3, Flac sowie Albumcover auf das Handheld. (<a href=\"https://www.golem.de/specials/gameboy/\">Game Boy</a>, <a href=\"https://www.golem.de/specials/games/\">Spiele</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216732&amp;page=1&amp;ts=1798285201\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-26T11:49:20+00:00",
-   "authors": [
-    {
-     "name": "Andreas Donath"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b9f80f62",
-   "_first_seen": "2026-12-26T12:03:28+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b9f89865": {
-   "title": "Charlie the Unicorn: Zynisches Einhorn sendet Botschaft an junge trans Menschen",
-   "url": "https://www.spiegel.de/netzwelt/charlie-the-unicorn-zynisches-einhorn-sendet-botschaft-an-junge-trans-menschen-a-0941ac91-c7b8-4118-a91b-05a9f39395c5#ref=rss",
-   "content_html": "Das YouTube-Video »Charlie the Unicorn« begeisterte Millionen Menschen weltweit. Nun kehrt das lethargische und zynische Einhorn zurück – und spricht plötzlich von Liebe und der Schönheit des Sonnenaufgangs.",
-   "date_published": "2026-12-26T11:42:28+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://cdn.prod.www.spiegel.de/images/42ca2d9e-abef-4532-bc0f-3c8a6d142bd5_w520_r2.08_fpx47.06_fpy50.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b9f89865",
-   "_first_seen": "2026-12-26T12:03:28+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71b9f0ccfa": {
    "title": "Blackboard takes its learning platform offline worldwide over security incident, cutting off universities",
    "url": "https://databreaches.net/2026/12/26/blackboard-takes-its-learning-platform-offline-worldwide-over-security-incident-cutting-off-universities/",
@@ -6188,6 +6160,47 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71be798606",
    "_first_seen": "2026-12-31T11:10:47+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be709bdb": {
+   "title": "57 Sekunden: KI hat 15 Jahre alten Weltrekord in Super Mario Bros. geknackt",
+   "url": "https://www.golem.de/news/57-sekunden-ki-hat-15-jahre-alten-weltrekord-in-super-mario-bros-geknackt-2612-216856.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216856-616473-616471_rc.jpg\" width=\"416\" height=\"234\" alt=\"216856-616473-616471_rc.jpg\">Der TAS-Speedrun in Super Mario Bros. von 4:54:032 Minuten wurde nicht nur unterboten, sondern fiel auf 57 Sekunden. (<a href=\"https://www.golem.de/specials/claude/\">Claude</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216856&amp;page=1&amp;ts=1798717622\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-31T11:51:18+00:00",
+   "authors": [
+    {
+     "name": "Oliver Nickel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be709bdb",
+   "_first_seen": "2026-12-31T11:56:05+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be7164e2": {
+   "title": "Microsoft Windows woefully behind the times at keeping time",
+   "url": "https://www.theregister.com/offbeat/2026/12/31/microsoft-windows-woefully-behind-the-times-at-keeping-time/5313847",
+   "content_html": "Does anybody really know what time it is? Not Microsoft Windows, apparently. In a new paper from the Proceedings of the ACM on Networking, eight European researchers examined how Microsoft, Apple, Google, Ubuntu, Amazon Web Services, Cloudflare and Meta maintain time on behalf of their users. Microsoft, Apple, and Google alone are the official timekeepers for at least 6.6 billion active devices, yet all have deficiencies in timekeeping, the researchers note. Windows admin lore has long included references about the dangers of falsetickers, or inaccurate NTP times coming from Windows upstream servers. Now they have some science to confirm their suspicions. “These problems are easy to fix,” the boffins collectively wrote. Timely work The internet runs on precise time, for financial transactions, data caches, network routing and, well, pretty much everything else. In July, Australian telecom giant Telstra suffered a 12-hour mobile outage, including emergency calls, when a single NTP server in its network set its clock back to 2006. The change propagated downstream, causing multiple servers to reject certificates. France’s International Bureau of Weights and Measures (BIPM) maintains the world’s official time (kept as Coordinated Universal Time, or UTC). It collects timestamps from about 400 atomic clocks maintained by the various government labs across the globe and distributes the time around the globe via Internet servers, using the Network Time Protocol (NTP). Using the RIPE Atlas global Internet testing network, the researchers polled time servers from over 15,000 “vantage points,” or \"probes,\" across 183 countries, including approximately 9,000 probes that pinged Microsoft. More than half of these requests returned only a single IP address for time.windows.com. For Microsoft’s most industrial users, single-sourcing the time can be bad news. If Microsoft’s time server goes down or goes awry, the host has no way of checking the time with another server. The Internet Engineering Task Force (IETF) recommends that each client have at least four IP sources of time (RFC 8633). Single-sourcing time information can also cause clocks to more quickly drift and become inaccurate. Most providers, the authors noted, stayed within ~21 milliseconds of true time, whereas three of Microsoft's European servers drifted out of sync by up to 50 milliseconds for several hours. The affected Windows devices had no way to detect or reject the bad timestamps. “Microsoft gives more than half of our [vantage points] a single server, and three of its servers served inaccurate time for hours: a fault its clients had no way to detect,” the researchers wrote. What difference does a drift of a few dozen milliseconds make? For everyday web browsing or logins, almost none. Other applications are more sensitive. European algorithmic trading sytems require clock accuracy within 100 microseconds. 5G mobile networks demand 1.5-microsecond precision. Neither could tolerate even a 21-millisecond drift. That's why telecom operators don't rely on public internet NTP at all, the researchers note, and instead use local GPS receivers and Precision Time Protocol (PTP). Windows actually supports PTP, just not via its public time.windows.com servers. Windows users can follow along at home by typing timedate.cpl in the Run dialog box to see which time server is being used (Windows offers the NIST time server as a second option). Admins can even add multiple time servers to their Windows boxen by invoking w32tm at the command line. While good for facilitating failover, this service doesn’t offer cross-checking for accuracy. Stingy with the IP addresses And while we are piling on Microsoft, the researchers also note the company has not been keeping up with the latest time-keeping technologies. Of the companies surveyed, only Microsoft is still using version 3 of NTP, which debuted in 1992. To be fair, most of the other providers surveyed are not keeping pace with the latest advances in timekeeping either. Of the seven companies surveyed, only Cloudflare and Canonical's Ubuntu support Network Time Security (NTS), a 2020 standard to authenticate time packets. It’s not like the current time is some sort of secret, but NTS provides a guarantee that NTP packets haven’t been hijacked and changed, which could be fatal for large-scale distributed systems. They may have good reasons not to adopt NTS though: many Internet engineers have expressed dissatisfaction with the overhead of key management that NTS adds to large-scale operations. DNSSEC could be used to prevent an attacker from redirecting a time server lookup to a rogue server. But of the seven providers studied, only Cloudflare protects its time service with DNSSEC—signing time.cloudflare.com so attackers can’t spoof the initial address lookup before time packets are ever sent. In general, cloud providers haven’t settled on an architecture to distribute time to their customers. Google, Cloudflare, and Meta use IP Anycast, which load-balances hundreds of servers behind a handful of IP addresses. In contrast, AWS, Apple, and Microsoft use unicast, where each IP number maps to a single server. Servers are chosen by geolocation-based DNS routing. Both Anycast and unicast have their advantages and drawbacks, though the researchers called out Microsoft for being extra stingy, offering a single IP address rather than the four the IETF recommends. Even Apple provides five. When this report was compiled, AWS dedicated 90 IPv4 addresses to time-keeping; Apple has 53 IPv4 addresses on the ready, but Microsoft has just 12 IPv4 addresses covering time.windows.com for its 1.4 billion devices out in the wild – and none of these servers are in the Southern Hemisphere. We specify IPv4 here, because unlike Apple or AWS, Microsoft doesn’t support IPv6 for time-related ops. Sure, Windows has long supported IPv6, though when it needs the time, it must speak IPv4 to Microsoft’s NTP servers. If it is connected to an IPv6 network, it is up to the service provider to supply a bridge back to IPv4-land for time services. Cloudflare and Meta should also provide more than a single anycast address per IP version, the researchers assert. Microsoft is not the only laggard of the bunch, though the company was called out most often in the paper. Overall though, it sounds like all the Internet players have some catching up to do … when it comes to time. ®",
+   "date_published": "2026-12-31T11:43:49+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5313873&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be7164e2",
+   "_first_seen": "2026-12-31T11:56:05+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be73c94d": {
+   "title": "Künstliche Intelligenz: Für Metas KI-Chef sind Menschen \"behindert\" und \"dumm\"",
+   "url": "https://www.golem.de/news/kuenstliche-intelligenz-fuer-metas-ki-chef-sind-menschen-behindert-und-dumm-2612-216854.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216854-616469-616467_rc.jpg\" width=\"416\" height=\"234\" alt=\"216854-616469-616467_rc.jpg\">Alexandr Wang erregte wegen düsterer Prognosen zu KI Aufmerksamkeit. Nun entschuldigt sich Metas KI-Chef ein bisschen. (<a href=\"https://www.golem.de/specials/ki/\">KI</a>, <a href=\"https://www.golem.de/specials/mark-zuckerberg/\">Mark Zuckerberg</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216854&amp;page=1&amp;ts=1798715641\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-31T11:21:22+00:00",
+   "authors": [
+    {
+     "name": "Andreas Donath"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be73c94d",
+   "_first_seen": "2026-12-31T11:56:05+00:00"
   }
  }
 }
