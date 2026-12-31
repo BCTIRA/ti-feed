@@ -1,38 +1,12 @@
 {
- "updated": "2026-12-31T16:14:01+00:00",
+ "updated": "2026-12-31T17:03:06+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-30T14:51:53+00:00",
-  "newest": "2026-12-31T15:59:54+00:00",
-  "new_items": 3
+  "oldest": "2026-12-30T15:29:08+00:00",
+  "newest": "2026-12-31T16:53:51+00:00",
+  "new_items": 5
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71b80680eb": {
-   "title": "Orlando Health confirms AI-powered ARTEX cyberattack",
-   "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/26/orlando-health.jpg\" alt=\"orlando-health.jpg\"></p>Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
-   "date_published": "2026-12-26T16:57:17+00:00",
-   "authors": [
-    {
-     "name": "Lawrence Abrams"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b80680eb",
-   "_first_seen": "2026-12-26T17:03:26+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b8012b2f": {
-   "title": "Datenpanne: Newsletter-Versender CleverReach gehackt",
-   "url": "https://www.golem.de/news/datenpanne-newsletter-versender-cleverreach-gehackt-2612-216737.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216737-615862-615860_rc.jpg\" width=\"416\" height=\"234\" alt=\"216737-615862-615860_rc.jpg\">Der Newsletter-Versender CleverReach ist Opfer eines Hackerangriffs geworden, wobei auch personenbezogene Daten abflossen. (<a href=\"https://www.golem.de/specials/datenschutz/\">Datenschutz</a>, <a href=\"https://www.golem.de/specials/spam/\">Spam</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216737&amp;page=1&amp;ts=1798301761\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-26T16:26:01+00:00",
-   "authors": [
-    {
-     "name": "Andreas Donath"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b8012b2f",
-   "_first_seen": "2026-12-26T17:03:26+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71b8044af7": {
    "title": "JPN: My Number data from 300,000 accounts possibly leaked in cyberattack",
    "url": "https://databreaches.net/2026/12/26/jpn-my-number-data-from-300000-accounts-possibly-leaked-in-cyberattack/",
@@ -6550,6 +6524,75 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71be9ec330",
    "_first_seen": "2026-12-31T16:14:01+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be971d5c": {
+   "title": "Influencer 2026: Wie Internetstars wie Marcant, Parshad und Ben Berndt das Jahr prägten",
+   "url": "https://www.spiegel.de/netzwelt/web/influencer-2026-wie-internetstars-wie-marcant-parshad-und-ben-berndt-das-jahr-praegten-a-3347102d-53fe-47df-8824-d142c82c65cb#ref=rss",
+   "content_html": "Es geht um Themen wie die AfD, digitale Gewalt und den Kampf gegen den inneren Schweinehund: Content-Creator haben 2026 viele Debatten geprägt. Fünf Frauen und fünf Männer, die Sie kennen sollten.",
+   "date_published": "2026-12-31T16:53:51+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/778e64ba-b2be-481a-9e67-685a2aa56114_w520_r2.08_fpx43.49_fpy50.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be971d5c",
+   "_first_seen": "2026-12-31T17:03:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be975003": {
+   "title": "Auch Daten abgegriffen: Webseite der französischen Nationalversammlung gekapert",
+   "url": "https://www.heise.de/news/Website-der-franzoesischen-Nationalversammlung-gekapert-11573453.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Website-der-franzoesischen-Nationalversammlung-gekapert-11573453.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/6/0/1/4/shutterstock_2587251713-69440638898d2354.jpeg\" alt=\"Blick auf die Fassade der französischen Nationalversammlung\"></a></p><p>Bei einem Angriff auf die Webseite der französischen Nationalversammlung wurden auch Daten erbeutet, wie heise online erfuhr  – womöglich auch personenbezogene.</p>",
+   "date_published": "2026-12-31T16:52:12+00:00",
+   "authors": [
+    {
+     "name": "Niklas Engelking"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be975003",
+   "_first_seen": "2026-12-31T17:03:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be974ff3": {
+   "title": "US-Jugendschutz: Richter stellt sich gegen Tech-Konzerne",
+   "url": "https://www.heise.de/news/Tech-Konzerne-scheitern-mit-Eilantrag-gegen-Jugendschutzgesetz-11574033.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Tech-Konzerne-scheitern-mit-Eilantrag-gegen-Jugendschutzgesetz-11574033.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/6/3/0/4/shutterstock_1926882518-5a70690af905d312.jpeg-37397f0eba1d12de.jpeg\" alt=\"Das Bild zeigt Kinder, die auf ihre Handy starren. (Bild: BearFotos/Shutterstock.com)\"></a></p><p>Ein US-Bundesrichter lehnte den Antrag von Meta, Google und TikTok auf eine einstweilige Verfügung ab, das kalifornische Gesetz für Soziale Medien zu stoppen.</p>",
+   "date_published": "2026-12-31T16:52:12+00:00",
+   "authors": [
+    {
+     "name": "Johannes Schuster"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be974ff3",
+   "_first_seen": "2026-12-31T17:03:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be9175c9": {
+   "title": "ManxOS steps onto the stage to honor the Isle of Man",
+   "url": "https://www.theregister.com/os-platforms/2026/12/31/manxos-steps-onto-the-stage-to-honor-the-isle-of-man/5318738",
+   "content_html": "Along with all the updates, here is something new. ManxOS is a new distro from the Isle of Man, the location of the Irish Sea wing of Vulture Towers. In a sense, this isn’t the first ever Manx Linux distro: Ubuntu’s parent company Canonical is legally based in the Isle of Man. However, the corporate HQ is in London. The ManxOS about page has a little more info: the distro is based on Kubuntu 26.04, and much like Ubuntu, the company behind it is London-based: it’s developed by Rick Timmis from “Software Atelier” Timmisun Ltd. The company has a case study which discusses the project. KDE Plasma is a pragmatic choice: it’s much more immediately familiar to Windows users, and ManxOS is being positioned as a digitally sovereign replacement for Windows. Better still, as we reported in August, Kubuntu 26.04’s Plasma version 6.6 is getting three years of vendor-sponsored long-term support. ManxOS is not just a rebranded Kubuntu. Although it does still have Canonical’s Snap support included, it also includes Flatpak support, and has also added an entirely-local AI Assistant called Evie. We gave the new distro a quick spin in VirtualBox, and it worked well. Despite its 1.0.1 version number, though, be warned: this is still just an alpha release. Don’t expect it to be flawless. First, we tried the complete install with optional-extra apps, but this threw some packaging errors and failed. A normal install worked fine, however. It defaults to Wayland, but in this release, it’s still possible to install X.org for an X11 session if you prefer. By default, in a Full install, there are no Snap or Flatpak packages installed at all. Everything is a native Debian package, and there are additional APT repositories configured for Mozilla’s native packages and a ManxOS repo for Evie. There’s Isle of Man theming and branding, such as a triskelion-themed wallpaper with an astronomical look, a nod to the Island’s 26 Dark Skies sites. There are desktop links to the Kubuntu Focus how-to guides as well as to Kubuntu.org. The project plans to publish an accompanying ManxOS Magazine with additional guides and info. Only the first issue will be free, so the distro does have a revenue stream planned, which is something many distros omit. Another aspect that we were happy to read was that the company is investigating the possibility of localizing the OS into the Manx Gaelic language. This would be a little late for the Year of the Manx Language, which is just coming to an end as we write, but better late than never. Manx is a unique Celtic language, related to but not really mutually comprehensible with Irish and Scottish Gaelic. It’s been successfully revived in the 21st century: there’s even a Manx language primary school, Bunscoill Ghaelgagh. A Manx language Linux would be a helpful addition, and a source of national pride. Overall, this is a promising start. KDE Plasma is a conventional, Windows-like desktop, a native browser package resolves some of Snap’s sandboxing issues, and a local LLM to give help and guidance will be a useful addition for many nervous newbies. It wouldn’t be our choice of on-ramp, but it must be said that one of the Reg FOSS desk’s personal friends who is an especially keen AI advocate raves about its use for custom tutorials and guidance.®",
+   "date_published": "2026-12-31T16:34:54+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5318761&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be9175c9",
+   "_first_seen": "2026-12-31T17:03:06+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be93414c": {
+   "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/01/anthropic.jpg\" alt=\"anthropic.jpg\"></p>Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+   "date_published": "2026-12-31T16:20:47+00:00",
+   "authors": [
+    {
+     "name": "Lawrence Abrams"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be93414c",
+   "_first_seen": "2026-12-31T17:03:06+00:00"
   }
  }
 }
