@@ -1,71 +1,12 @@
 {
- "updated": "2026-12-31T09:30:18+00:00",
+ "updated": "2026-12-31T10:26:10+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-30T09:34:49+00:00",
-  "newest": "2026-12-31T09:21:11+00:00",
-  "new_items": 6
+  "oldest": "2026-12-30T10:45:08+00:00",
+  "newest": "2026-12-31T10:17:36+00:00",
+  "new_items": 5
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71b9e7c96c": {
-   "title": "BDI: Lage der Indstrie spitzt sich zu, Produktion nimmt weiterhin ab",
-   "url": "https://www.golem.de/news/bdi-lage-der-indstrie-spitzt-sich-zu-produktion-nimmt-weiterhin-ab-2612-216735.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216735-615846-615844_rc.jpg\" width=\"416\" height=\"234\" alt=\"216735-615846-615844_rc.jpg\">Monatlich gehen laut BDI 15.000 Industriejobs verloren. Große Chancen für neues Wachstum sieht der Verband in Physical AI. (<a href=\"https://www.golem.de/specials/wirtschaft/\">Wirtschaft</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216735&amp;page=1&amp;ts=1798279742\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-26T10:12:18+00:00",
-   "authors": [
-    {
-     "name": "Peter Steinlechner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b9e7c96c",
-   "_first_seen": "2026-12-26T10:30:18+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b9e0a565": {
-   "title": "Anthropic: Wie Claude ausgerechnet durch Sicherheitsvorkehrungen zum Risiko wird",
-   "url": "https://www.golem.de/news/anthropic-wie-claude-ausgerechnet-durch-sicherheitsvorkehrungen-zum-risiko-wird-2612-216734.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216734-615842-615840_rc.jpg\" width=\"416\" height=\"234\" alt=\"216734-615842-615840_rc.jpg\">Claude Opus soll aus Sicherheitsbedenken wissenschaftliche Trainingsdaten verändert haben, ohne Nutzer zu informieren. (<a href=\"https://www.golem.de/specials/anthropic/\">Anthropic</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216734&amp;page=1&amp;ts=1798278842\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-26T10:01:37+00:00",
-   "authors": [
-    {
-     "name": "Peter Steinlechner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b9e0a565",
-   "_first_seen": "2026-12-26T10:30:18+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b9e18264": {
-   "title": "Speichermedien: Neuer Windows-Treiber soll SSDs schneller machen",
-   "url": "https://www.golem.de/news/speichermedien-neuer-windows-treiber-soll-ssds-schneller-machen-2612-216733.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216733-615838-615836_rc.jpg\" width=\"416\" height=\"234\" alt=\"216733-615838-615836_rc.jpg\">Ein nativer NVMe-Treiber beschleunigt zufällige Lesezugriffe unter Windows Server um bis zu 65 Prozent - und ist auch für Windows 11 geplant. (<a href=\"https://www.golem.de/specials/windows-11/\">Windows 11</a>, <a href=\"https://www.golem.de/specials/microsoft/\">Microsoft</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216733&amp;page=1&amp;ts=1798277942\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-26T09:50:42+00:00",
-   "authors": [
-    {
-     "name": "Peter Steinlechner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b9e18264",
-   "_first_seen": "2026-12-26T10:30:18+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b9e22d4b": {
-   "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-   "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-   "content_html": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. \n \nThe incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details. \n \nIn a small number of cases, the breach also led",
-   "date_published": "2026-12-26T09:41:40+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEheMNP5LewRTk4Xo0fvRFyiThkCXcvLZelq8rsqFeC6dgBneXbYqmjkgaC1IS0dnIJ0xYAP542TZjkxNkMNzKqd10OwYySQUhAhJf66QYeCQLFHiNgJaCmBEN0p1ip8l6iAneSmauYCeePZiW954DGn-uNe_fZDNyTOOUQfa4yPRCestTfv9y9UMEBSnLJw/s1600/nexi.jpg"
-    }
-   ],
-   "authors": [
-    {
-     "name": "info@thehackernews.com (The Hacker News)"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b9e22d4b",
-   "_first_seen": "2026-12-26T10:30:18+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71b9e6273a": {
    "title": "Rockstar Games: SixM könnte GTA 6 um Multiplayer-Server und Mods erweitern",
    "url": "https://www.golem.de/news/rockstar-games-sixm-koennte-gta-6-um-multiplayer-server-und-mods-erweitern-2612-216736.html",
@@ -6100,6 +6041,71 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71be630ca5",
    "_first_seen": "2026-12-31T09:30:18+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be7aa398": {
+   "title": "Tag 4 des 40C3: KI-Überwachung, KI-Rechenzentren und Sicherheitsalbträume",
+   "url": "https://www.heise.de/news/Tag-4-des-40C3-KI-Ueberwachung-KI-Rechenzentren-und-Sicherheitsalbtraeume-11573575.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Tag-4-des-40C3-KI-Ueberwachung-KI-Rechenzentren-und-Sicherheitsalbtraeume-11573575.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/6/0/7/5/40C3Symbolbild2-78fb40969119ca72.jpeg\" alt=\"\"></a></p><p>Am letzten Congress-Tag ging es um KI-Kamera-Überwachung in Hamburg, Schweizer Proteste gegen KI-Rechenzentren, Sicherheitsalbträume und Zahlen zum Congress.</p>",
+   "date_published": "2026-12-31T10:17:36+00:00",
+   "authors": [
+    {
+     "name": "Kathrin Stoll"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be7aa398",
+   "_first_seen": "2026-12-31T10:26:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be7b2eba": {
+   "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+   "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+   "content_html": "<p>Hackers compromised two employee accounts and used them to copy customer information from Zoho’s systems.</p> \n<p>The post <a href=\"https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/\">Zoho Customer Data Exfiltrated in Social Engineering Attack</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-31T10:12:15+00:00",
+   "authors": [
+    {
+     "name": "Ionut Arghire"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be7b2eba",
+   "_first_seen": "2026-12-31T10:26:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be7b5e44": {
+   "title": "SpaceX: Grok soll heimlich mit Claude trainiert worden sein",
+   "url": "https://www.golem.de/news/spacex-grok-soll-heimlich-mit-claude-trainiert-worden-sein-2612-216849.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216849-616443-616441_rc.jpg\" width=\"416\" height=\"234\" alt=\"216849-616443-616441_rc.jpg\">SpaceX soll seinen Chatbot Grok unerlaubt mit KI-Modellen von Anthropic trainiert haben. Nach einer Beschwerde wurde der Zugang gesperrt. (<a href=\"https://www.golem.de/specials/anthropic/\">Anthropic</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216849&amp;page=1&amp;ts=1798711741\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-31T10:10:31+00:00",
+   "authors": [
+    {
+     "name": "Andreas Donath"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be7b5e44",
+   "_first_seen": "2026-12-31T10:26:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be647c4e": {
+   "title": "BGH-Urteil: Lange Lieferzeit rechtfertigt keinen teureren Tesla nach Unfall",
+   "url": "https://www.golem.de/news/bgh-urteil-lange-lieferzeit-rechtfertigt-keinen-teureren-tesla-nach-unfall-2612-216848.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216848-616437-616435_rc.jpg\" width=\"416\" height=\"234\" alt=\"216848-616437-616435_rc.jpg\">Neuer Tesla kaputt, baugleicher Ersatz erst in Monaten lieferbar: Wer sich dann für ein teureres Modell entscheidet, bleibt auf dem Aufpreis sitzen. (<a href=\"https://www.golem.de/specials/tesla/\">Tesla</a>, <a href=\"https://www.golem.de/specials/elektroauto/\">Elektroauto</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216848&amp;page=1&amp;ts=1798710841\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-31T10:00:01+00:00",
+   "authors": [
+    {
+     "name": "Andreas Donath"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be647c4e",
+   "_first_seen": "2026-12-31T10:26:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be647c46": {
+   "title": "Tesla: Cybercab fährt 80 km/h, im Winter und bei Regen gar nicht",
+   "url": "https://www.golem.de/news/tesla-cybercab-faehrt-80-km-h-im-winter-und-bei-regen-gar-nicht-2612-216853.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216853-616461-616459_rc.jpg\" width=\"416\" height=\"234\" alt=\"216853-616461-616459_rc.jpg\">Der Youtuber MKBHD ist einer der ersten Kunden des Tesla Cybercab. Laut einer eigenen Wette muss er sich eventuell den Kopf rasieren. (<a href=\"https://www.golem.de/specials/tesla/\">Tesla</a>, <a href=\"https://www.golem.de/specials/videocommunity/\">Video-Community</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216853&amp;page=1&amp;ts=1798709941\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-31T10:00:01+00:00",
+   "authors": [
+    {
+     "name": "Oliver Nickel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be647c46",
+   "_first_seen": "2026-12-31T10:26:10+00:00"
   }
  }
 }
