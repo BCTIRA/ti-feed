@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31T20:28:25+00:00",
+ "updated": "2026-12-31T21:09:13+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-30T15:56:24+00:00",
-  "newest": "2026-12-31T19:56:30+00:00",
-  "new_items": 2
+  "oldest": "2026-12-30T16:43:28+00:00",
+  "newest": "2026-12-31T21:06:47+00:00",
+  "new_items": 3
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e71b823e212": {
@@ -6638,6 +6638,45 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bea607a3",
    "_first_seen": "2026-12-31T20:28:25+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bebfb768": {
+   "title": "Intruder Breached Mistral AI’s Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+   "url": "https://databreaches.net/2026/12/31/intruder-breached-mistral-ais-vibe-sandboxes-exposure-of-customer-code-and-secrets-unresolved/",
+   "content_html": "Mistral.ai recently confirmed what may have been its third security incident in 2026. Swati Khandelwal reports: An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and...",
+   "date_published": "2026-12-31T21:06:47+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bebfb768",
+   "_first_seen": "2026-12-31T21:09:13+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bebfb760": {
+   "title": "Update your Claude install to kill Anthropic’s data theft",
+   "url": "https://databreaches.net/2026/12/31/update-your-claude-install-to-kill-anthropics-data-theft/",
+   "content_html": "William Gallagher reports: Claude for Mac and iPhone had code that collected and reported data about your device, your use patterns, and could even report how much you typed. You should update now. … According to Anthropic software engineer Addy Osmani writing on X, the intention was to cut down on fraudulent sharing of Claude’s...",
+   "date_published": "2026-12-31T21:06:47+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bebfb760",
+   "_first_seen": "2026-12-31T21:09:13+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bebfca11": {
+   "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+   "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/31/virginia-flag.jpg\" alt=\"virginia-flag.jpg\"></p>Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
+   "date_published": "2026-12-31T21:05:51+00:00",
+   "authors": [
+    {
+     "name": "Lawrence Abrams"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bebfca11",
+   "_first_seen": "2026-12-31T21:09:13+00:00"
   }
  }
 }
