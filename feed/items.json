@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-31T19:34:40+00:00",
+ "updated": "2026-12-31T20:28:25+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-30T15:40:48+00:00",
-  "newest": "2026-12-31T18:47:57+00:00",
+  "oldest": "2026-12-30T15:56:24+00:00",
+  "newest": "2026-12-31T19:56:30+00:00",
   "new_items": 2
  },
  "items": {
@@ -6610,6 +6610,34 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bea3f805",
    "_first_seen": "2026-12-31T19:34:40+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bea53de6": {
+   "title": "No needle needed! Play your records with an iPhone camera and GPT instead",
+   "url": "https://www.theregister.com/offbeat/2026/12/31/no-needle-needed-play-your-records-with-an-iphone-camera-and-gpt-instead/5318770",
+   "content_html": "An AI researcher has found a way to play his tunes without a needle, relying instead on his iPhone camera and AI-written software to read and interpret the grooves in vinyl records. Matt Beton, a Cambridge mathematics graduate who helped establish the research team at open source AI company EXO Labs, put his expertise to work this December reconstructing record audio using OpenAI’s GPT-6.3 Astra in Codex and footage of a spinning record captured with his iPhone 17 Pro Max’s ultrawide camera. Based on the somewhat muffled audio he posted on X, it worked. Normally, one would use a needle that follows a record’s groove and transmits tiny vibrations to a cartridge that converts them into an electrical signal, which is amplified and turned into sound. But in a blog post accompanying the video demonstration, Beton explains how he did it optically. It seems simple at first glance: Point a camera at a spinning record, shoot a video, and get an AI model to write the software to figure out the rest. Broadly, yes: Video of the spinning record was captured at a shutter speed of 1/8,000 of a second at 60 fps, and AI was used to reconstruct the audio, but it was tricky, Beton explained. Reconstructing the audio required “some fiddly math,” Beton wrote, as well as considerable work aligning images of the record’s grooves. That work “was performed by GPT 6.3 Astra and almost certainly wouldn't have been possible with human hands.” First, there’s the problem of analyzing images of grooves whose centers were spaced just 0.12 millimeters apart on the record Beton used. That translates to about ten pixels between adjacent groove centers, which is “workable,” as Beton notes, but quite tricky. Not only did optical aberrations in the ultrawide lens reduce the usable area of each image, but Beton also had to figure out how to pinpoint the center of each groove at such a low resolution. Simply choosing the darkest pixel wasn’t good enough, Beton said, because that would limit estimates of the groove’s position to whole-pixel increments, producing excessively large jumps in the reconstructed audio signal. Beton addressed that by fitting a sine wave to the pixel brightness values, which he said allowed him to estimate the groove’s center to a fraction of a pixel. Stitching the images together yielded around 38,000 samples per revolution, resulting in an effective sample rate of around 21 kHz at 33⅓ rpm. With a way to establish the center of each groove, the images were aligned and denoised using pixel interpolation based on the groove path. An extra denoising step was undertaken to reduce hissing present in the output, and voilà: Run the footage through the AI-written software and you get audio from nothing but the camera’s pixels, without a microphone or reference recording. “This proof-of-concept showed that audio reconstruction using a video taken on an iPhone 17 Pro Max camera is possible,” Beton said, though he admits “there are a number of improvements to be made.” Fidelity could be improved by slowing the record’s rotation to reduce motion blur or capturing higher-resolution images, Beton noted. The latter, however, isn’t straightforward, he told us. “Apple's camera API applies some non-optional post-processing and doesn't allow access to raw sensor data at the native resolution,” Beton explained in an email. “So there's a tradeoff of getting the raw unprocessed data from the camera versus getting higher resolution.” Beton told us he got inspiration for the project while working on using an iPhone camera to scan 35 mm film negatives. “It was primarily just for fun and to see how far the capabilities of new models could take us,” Beton explained. “I don't expect that it will ever be realistic to expect hifi-quality audio from an iPhone camera.” In other words, don’t expect anyone to come out with an iPhone camera-to-audio product that’ll serve as an alternative to just buying a new record needle - that is how you get the best sound anyhow, right? Anyone who wants to prove Beton wrong is welcome to give it a shot themselves - he’s published his work on Hugging Face and welcomes others to play around with it. ®",
+   "date_published": "2026-12-31T19:56:30+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5318783&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bea53de6",
+   "_first_seen": "2026-12-31T20:28:25+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bea607a3": {
+   "title": "France prosecutors say suspect same hacker behind holiday cyberattacks",
+   "url": "https://databreaches.net/2026/12/31/france-prosecutors-say-suspect-same-hacker-behind-holiday-cyberattacks/",
+   "content_html": "Clara Wright and Kilian Fichou report: French prosecutors said Thursday they suspected the “same malicous actor” was behind four cyberattacks that could have stolen the data of millions of people during the year-end holidays. Paris prosecutor Laure Beccuau’s office said that it suspected the same hacker “OxRuby” was responsible for cyberattacks on the parliament and...",
+   "date_published": "2026-12-31T19:46:51+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bea607a3",
+   "_first_seen": "2026-12-31T20:28:25+00:00"
   }
  }
 }
