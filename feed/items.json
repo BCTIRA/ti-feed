@@ -1,38 +1,12 @@
 {
- "updated": "2026-12-31T13:44:33+00:00",
+ "updated": "2026-12-31T14:36:01+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-30T13:29:52+00:00",
-  "newest": "2026-12-31T13:42:27+00:00",
-  "new_items": 9
+  "oldest": "2026-12-30T14:04:30+00:00",
+  "newest": "2026-12-31T14:33:58+00:00",
+  "new_items": 5
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71b80ac41b": {
-   "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
-   "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2025/09/24/Kali.jpg\" alt=\"Kali.jpg\"></p>Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
-   "date_published": "2026-12-26T14:33:44+00:00",
-   "authors": [
-    {
-     "name": "Lawrence Abrams"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b80ac41b",
-   "_first_seen": "2026-12-26T15:00:34+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b9f42587": {
-   "title": "Speicherkrise könnte durch noch längere Rahmenverträge anhalten",
-   "url": "https://www.heise.de/news/Speicherkrise-koennte-durch-noch-laengere-Rahmenvertraege-anhalten-11571909.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Speicherkrise-koennte-durch-noch-laengere-Rahmenvertraege-anhalten-11571909.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/2/4/0/ct-foto-DIMMs-1a511b82bc4c5744.jpeg\" alt=\"Eine Hand hält Speichermodule wie einen Fächer mit Spielkarten, im Hintergrund weitere DIMMs in Sortierkästen.\"></a></p><p>Samsung und SK Hynix haben laut einem Bericht aus Südkorea ihre Langzeitverträge von vier auf sieben Jahre erweitert. DRAM und SSDs könnten teuer bleiben.</p>",
-   "date_published": "2026-12-26T14:16:50+00:00",
-   "authors": [
-    {
-     "name": "Nico Ernst"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b9f42587",
-   "_first_seen": "2026-12-26T15:00:34+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71b80da555": {
    "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
    "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
@@ -6400,6 +6374,87 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71be8a6cec",
    "_first_seen": "2026-12-31T13:44:33+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be872d7f": {
+   "title": "France pulls the plug on state websites amid ‘unprecedented’ hacks",
+   "url": "https://therecord.media/france-cyberattacks-website-offline",
+   "content_html": "The French government took its tax website offline and suspended driver’s license applications following a cyber intrusion, with Prime Minister Sébastien Lecornu warning that an unprecedented wave of cyberattacks is disrupting public services.",
+   "date_published": "2026-12-31T14:33:58+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/ANSSI_9afa0eb9cf.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be872d7f",
+   "_first_seen": "2026-12-31T14:36:01+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be872d7e": {
+   "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
+   "url": "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
+   "content_html": "",
+   "date_published": "2026-12-31T14:33:58+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltd066ef06ad2271b4/6b2c2d6b7586536e29af9591/analytics-andreypopov-getty-2264719422.jpg?width=1600&amp;quality=80&amp;disable=upscale"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Eshaan Jain"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be872d7e",
+   "_first_seen": "2026-12-31T14:36:01+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be81c636": {
+   "title": "How to decide what to patch in a same-day exploitation era",
+   "url": "https://cyberscoop.com/how-to-prioritize-vulnerability-patching-same-day-exploitation-2027/",
+   "content_html": "<p>The recent onslaught of attacks brought on by the <a href=\"https://cyberscoop.com/nemesiis-cve-2026-142748-microsoft-aspnet-vulnerability-exploited/\">NemesIIS</a> vulnerability is a perfect example of the “Patch Tuesday, Exploit Wednesday” phenomenon that <a href=\"https://cyberscoop.com/ai-cyberattacks-two-years-insane-vulnerabilities-kevin-mandia-alex-stamos-morgan-adamski-rsac-2026/\">experts warned about earlier this year</a>. The phrase is a succinct way to describe how AI has upended the way organizations guard their IT systems: exploitation now starts way before the patch cycles defenders organized their work around. Yet once reports showed attackers were using agentic offensive frameworks like ARTEX to target that particular Microsoft flaw, companies had a clear reason to move it to the front of the patch queue.</p> \n \n \n \n<p>NemesIIS may also be an outlier in how easy it was for defensive teams to prioritize. The exploitation was highly visible, which made thousands of practitioners move as fast as possible. The harder call may be what patch comes next: which of the hundreds of thousands of flaws in a list that doubled in a year, earn a place anywhere near the front.</p> \n \n \n \n<p>The number of flaws found in 2026 serves as the foundation of this new paradigm. The National Vulnerability Database published 124,307 valid CVEs through Dec. 22, nearly 2.7 times the same stretch of 2025, <a href=\"https://www.stingrai.io/blog/cve-statistics-2026\">according to a count</a> published by cybersecurity firm Stingrai. Much of the volume arrived through machine-scale discovery. Yet, as of Dec. 23, the Cybersecurity and Infrastructure Security Agency had listed only 285 of those flaws in its Known Exploited Vulnerabilities catalog, of all 0.23% of all named CVEs.</p> \n \n \n \n<p>That record, along with AI’s effect on cybersecurity, has formed a new central question heading into 2027: with disclosures arriving at record volume and the evidence of exploitation arriving mere hours after details are released, how does anyone figure out which flaws need attention?</p> \n \n \n \n<p>Two bellweathers may no longer work as well as they once did: CISA adds a flaw to its KEV catalog only after reliable evidence of a real attack, which keeps the list trustworthy. Yet, it may serve to be a late signal: a flaw under attack today may not show up on the list for a few days.</p> \n \n \n \n<p>The Common Vulnerability Scoring System, which measures severity, has long been the standing fallback while evidence has yet to arrive. How well it works as a patching barometer is a question <a href=\"https://sbomify.com/research/exploited-cves-2026/\">sbomify</a>, a software supply chain firm, set out to answer. Its test was simple in design: it took the flaws disclosed from January through August of each year, gave every one of them the same 90 days in which evidence of an attack could surface, and then counted how many had ended up on CISA’s list.</p> \n \n \n \n<p>Both measures came back weak. Of the flaws published in those months of 2025, one in 282 landed on the list within 90 days; in 2026, it took 416 to find a single one, even with identical time allowed. Run the same test on flaws rated critical, the ratings defenders reach for first, and one in 99 made the list within 90 days, down from one in 61 a year earlier. Neither tool, in other words, tells a defender which of the year’s 124,307 flaws to prioritize.</p> \n \n \n \n<figure><img height=\"872\" width=\"1600\" alt=\"\" src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/sbomify-1-in-99-critical-cves-from-2026-reached-kev-within-90.png?resize=1600,872\" data-inoreader-upscale=\"query_resize\"><figcaption>(Courtesy of sbomify)</figcaption></figure> \n \n \n \n<h4>What comes next</h4> \n \n \n \n<p>What the industry is doing about it comes in two parts: deciding which flaws to fix first, and moving faster once the decision is made. The decision starts with a concession. “Vulnerability databases were never meant to be sources of threat intelligence,” said Or Begam, a senior security researcher at Microsoft Security. “When prioritizing the highest-risk vulnerabilities for protective action, defenders should always be threat aware.”</p> \n \n \n \n<p>“Organizations need to prepare to move faster for a larger number of vulnerabilities being exploited in the wild,” Patrick Garrity, a security researcher with VulnCheck, told CyberScoop.</p> \n \n \n \n<p>The ordering is simple: what attackers are already using goes first. “The data shows that vulnerabilities already exploited in the wild carry the highest risk,” Begam said. “For those not yet exploited, focusing on vulnerabilities that allow for system takeover is the most effective way to protect against what attackers are likely to target next.” Begam added that defenders should “prioritize vulnerabilities based on real-world threat intelligence and their own exposure” before patches are complete.</p> \n \n \n \n<p><a href=\"https://www.microsoft.com/en-us/security/blog/2026/11/02/exploited-vulnerabilities-common-data-driven-analysis-real-world-attacks/\">Microsoft is attempting to practice what it preaches</a>. The company fixed more than 5,500 “critical” and “important” CVEs in the first 11 months of 2026, about 4.5 times as many as it fixed in all of 2025. The company is also focusing on what happens after a flaw is disclosed, while customers are still rolling out a patch. Its approach accounts for where the vulnerable software is running and what an attacker could reach from it. That helps security teams decide which systems need temporary protection while automated tools work to cut off attacks in progress.</p> \n \n \n \n<p>Sophos <a href=\"https://www.sophos.com/en-us/blog/outrunning-ai-enabled-attacks-closing-the-speed-gap-in-patching-and-incident-response\">built its guidance</a> on the same premise. “When exploitation can precede the patch, the goal shifts from patching everything quickly to making exploitation fail or be noticed within hours,” wrote Patrick Barnett, a principal incident response engineer at the firm. Its recommendations: rank work by exploitation evidence and internet exposure, stand up an emergency patch lane with change approvals granted in advance, apply virtual patches and segmentation while vendor fixes are in testing, and assume edge devices were compromised, rotating the credentials that passed through them.</p> \n \n \n \n<p>Unit 42, Palo Alto Networks’ incident response team, said that timing is perhaps the biggest change teams need to make. “A risk committee meeting set for 9:00 a.m. the next morning is still the default,” <a href=\"https://unit42.paloaltonetworks.com/incident-response-tipping-point/\">wrote</a> Andy Piazza, senior director of threat intelligence at Unit 42. “That cadence cannot keep pace with agentic attacks.” The team advised patching edge systems immediately or taking them off the internet, predefining containment actions and delegating those decisions in advance, and holding secrets to a single benchmark, the ability to revoke and rotate any API key or session cookie within 15 minutes.</p> \n \n \n \n<p>Whatever the fix, keeping pace with exploitation comes down to how quickly a company can prevent a NemesIIS-like attack once it knows about a particular vulnerability. The median time to fully remediate a known exploited vulnerability is 43 days. The interval between disclosure and the first known attack, Begam said, is “the shortest it’s ever been.”</p> \n \n \n \n<p>Across a year of more than 124,000 disclosures, only a small share of flaws showed up in documented attacks. For companies caught in that share, much can depend on what they can do in the hours before a patch is ready to deploy.</p> \n<p>The post <a href=\"https://cyberscoop.com/how-to-prioritize-vulnerability-patching-same-day-exploitation-2027/\">How to decide what to patch in a same-day exploitation era</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
+   "date_published": "2026-12-31T14:09:43+00:00",
+   "authors": [
+    {
+     "name": "Greg Otto"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be81c636",
+   "_first_seen": "2026-12-31T14:36:01+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be81e70b": {
+   "title": "The Good News: Cybersecurity's Bright Spots in 2026",
+   "url": "https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026",
+   "content_html": "Industry leaders highlight AI-driven patching gains, communitywide collaboration, and a heightened public security conversation as silver linings in a rocky year.",
+   "date_published": "2026-12-31T14:08:31+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt4ae72fd6f56a5013/6b23e73c52e72e42888fe7e0/Good_news-jadamprostore-GettyImages-1362465371.jpg?width=1600&amp;quality=80&amp;disable=upscale"
+    }
+   ],
+   "authors": [
+    {
+     "name": "Alexander Culafi"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be81e70b",
+   "_first_seen": "2026-12-31T14:36:01+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be82bc7e": {
+   "title": "Tech-Konzerne scheitern mit Eilantrag gegen Jugendschutzgesetz",
+   "url": "https://www.heise.de/news/Tech-Konzerne-scheitern-mit-Eilantrag-gegen-Jugendschutzgesetz-11574033.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Tech-Konzerne-scheitern-mit-Eilantrag-gegen-Jugendschutzgesetz-11574033.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/6/3/0/4/shutterstock_1926882518-5a70690af905d312.jpeg-37397f0eba1d12de.jpeg\" alt=\"Das Bild zeigt Kinder, die auf ihre Handy starren. (Bild: BearFotos/Shutterstock.com)\"></a></p><p>Ein US-Bundesrichter lehnte den Antrag von Meta, Google und TikTok auf eine einstweilige Verfügung ab, das kalifornische Gesetz für Soziale Medien zu stoppen.</p>",
+   "date_published": "2026-12-31T14:01:02+00:00",
+   "authors": [
+    {
+     "name": "Johannes Schuster"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be82bc7e",
+   "_first_seen": "2026-12-31T14:36:01+00:00"
   }
  }
 }
