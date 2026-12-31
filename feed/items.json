@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31T14:36:01+00:00",
+ "updated": "2026-12-31T15:25:48+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-30T14:04:30+00:00",
-  "newest": "2026-12-31T14:33:58+00:00",
-  "new_items": 5
+  "oldest": "2026-12-30T14:23:40+00:00",
+  "newest": "2026-12-31T14:52:01+00:00",
+  "new_items": 6
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e71b80da555": {
@@ -18,32 +18,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b80da555",
-   "_first_seen": "2026-12-26T16:00:18+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b80ecbe4": {
-   "title": "Industrie: Produktion geht zurück, Chancen durch KI",
-   "url": "https://www.heise.de/news/Industrie-Produktion-geht-zurueck-Chancen-durch-KI-11571931.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Industrie-Produktion-geht-zurueck-Chancen-durch-KI-11571931.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/2/5/1/hp-0c0f870945f58895.jpeg\" alt=\"Sparks,In,Nickel,Or,Ferronickel,Production,Smelter,Furnaces\"></a></p><p>Zum fünften Mal in Folge sinkt die Produktion in der deutschen Industrie. Betriebe machen dicht. Wie geht es weiter?</p>",
-   "date_published": "2026-12-26T15:20:51+00:00",
-   "authors": [
-    {
-     "name": "dpa"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b80ecbe4",
-   "_first_seen": "2026-12-26T16:00:18+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b80fa075": {
-   "title": "IKEA, Flaconi & Co.: Datenabfluss bei Dienstleister betrifft Millionen",
-   "url": "https://www.heise.de/news/IKEA-Flaconi-Co-Datenabfluss-bei-Dienstleister-betrifft-Millionen-11571923.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/IKEA-Flaconi-Co-Datenabfluss-bei-Dienstleister-betrifft-Millionen-11571923.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/2/4/7/online-shopping-681c817b6d84bf2d.jpeg\" alt=\"Online-Shop auf dem Smartphone-Bildschirm\"></a></p><p>IKEA, Flaconi, Patagonia und andere melden den Abfluss von Kundendaten. Millionen sind betroffen. Dahinter steckt ein Vorfall bei einem globalen Dienstleister.</p>",
-   "date_published": "2026-12-26T15:11:12+00:00",
-   "authors": [
-    {
-     "name": "Volker Briegleb"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b80fa075",
    "_first_seen": "2026-12-26T16:00:18+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e71b80680eb": {
@@ -6455,6 +6429,92 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71be82bc7e",
    "_first_seen": "2026-12-31T14:36:01+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be854f0d": {
+   "title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+   "url": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+   "content_html": "The company said it received the demand on December 30 and was investigating whether the attack was linked to a breach disclosed earlier this month, when a ransomware group claimed to have stolen data from four major Italian luxury brands.",
+   "date_published": "2026-12-31T14:52:01+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpg",
+     "url": "http://cms.therecord.media/uploads/brunello_cucinelli_0641ef1e89.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be854f0d",
+   "_first_seen": "2026-12-31T15:25:48+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be8553b7": {
+   "title": "Zoho confirms data breach after hackers compromise employee accounts",
+   "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/31/zoho.jpg\" alt=\"zoho.jpg\"></p>Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+   "date_published": "2026-12-31T14:51:50+00:00",
+   "authors": [
+    {
+     "name": "Bill Toulas"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be8553b7",
+   "_first_seen": "2026-12-31T15:25:48+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be85f8b3": {
+   "title": "ARTEX Cyberattack Disrupts IT Systems at 28 Orlando Health Hospitals",
+   "url": "https://databreaches.net/2026/12/31/artex-cyberattack-disrupts-it-systems-at-28-orlando-health-hospitals/",
+   "content_html": "Deeba Ahmed reports: Orlando Health is working towards restoring hospital IT systems after suffering a cyberattack involving ARTEX, an AI-enabled hacking tool. It is one of Florida’s major healthcare providers operating 28 hospitals across Florida, Alabama and Puerto Rico. Orlando Health took select IT systems offline on December 20, 2026, to protect patients and staff...",
+   "date_published": "2026-12-31T14:45:34+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be85f8b3",
+   "_first_seen": "2026-12-31T15:25:48+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be862989": {
+   "title": "Ladybird browser flies onto Windows",
+   "url": "https://www.theregister.com/software/2026/12/31/ladybird-browser-flies-onto-windows/5318719",
+   "content_html": "The independent Ladybird web browser has hit Windows devices, with an alpha version for the operating system to go alongside the macOS and Linux incarnations released in November. The alpha label is important to note. While we found it pretty stable on Windows 11, the maker warned: \"We make no promises about security.\" So, it's unlikely to be something you'd want anywhere near production for the time being. However, warnings aside, it is a stable browser and handled whatever we threw at it. It's also a welcome alternative to the likes of Google's Blink, which lurks beneath the dominant Chrome browser. It's also only for x64 PCs, according to Ladybird, although we found it perfectly acceptable on an Arm64-based device under Windows 11. A native version would be nice. While the browser uses the same engine as on macOS and Linux (a slightly \"younger\" version, so the maker warned that users should \"expect some bugs that macOS and Linux don't have\") there is plenty of native functionality behind the scenes: pages are drawn with Direct3D, the GPU is used to decode video and, according to Ladybird, web content is run in a sandbox. Integration with Windows services such as spell checking is also part of the package. The alpha has arrived ahead of schedule. In its announcement, Ladybird wrote, \"We were originally going to do this much later. But so many of you kept asking for it that we made it a priority, and here we are. :^)\" And indeed we are. There was already a healthy flow of bug reports for fixing from the macOS and Linux alphas, and stirring Windows into the mix is likely to increase it. As Ladybird acknowledges, \"there are far more kinds of Windows PCs out there than we could ever test ourselves.\" The browser was forked from SerenityOS, and Ladybird states it \"is no longer bound by this culture.\" SerenityOS describes itself as \"a love letter to '90s user interfaces with a custom Unix-like core. It flatters with sincerity by stealing beautiful ideas from various other systems.\" The engine remains mostly crafted in C++ for now, although Kling noted in February 2026 that conversion to Rust was underway, with the assistance of Claude and Codex. The porting of subsystems to Rust, however, was described as a \"sidetrack,\" with development continuing in C++. The release of a new independent browser on Windows, even in an alpha state, is something to welcome. The fact that, in our very limited testing, it appears stable and lighter-weight than something like Chrome is doubly welcome. ®",
+   "date_published": "2026-12-31T14:43:47+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5318735&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be862989",
+   "_first_seen": "2026-12-31T15:25:48+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be862986": {
+   "title": "Pushing 50, Voyager 1 returns to science operations",
+   "url": "https://www.theregister.com/science/2026/12/31/pushing-50-voyager-1-returns-to-science-operations/5318713",
+   "content_html": "In 2027, it will be half a century since NASA's Voyager probes were launched, and the engineering team behind the spacecraft has served up a festive treat for scientists: Voyager One has resumed returning science data back to Earth. The spacecraft started giving engineers the silent treatment as it passed the one-light-day milestone earlier this year. The probe's carrier signal remained, meaning that the spacecraft was still operational, but no data was forthcoming. In December, controllers reset the Flight Data Subsystem (FDS) computer to get the data flowing again, and found some configuration settings were set incorrectly. The team left the spacecraft in an operational mode that transmitted only telemetry until controllers were confident science operations could resume, and just before Christmas, NASA confirmed that the science data was back. Interestingly, particularly for anyone complaining about having to document projects, it was documentation from a similar incident 45 years ago that helped guide the fix. The spacecraft is not entirely out of the woods. The question remains of how the misconfiguration happened in the first place, and the full memory readouts from Voyager 1's computers will require study. Engineers also expect the clock in the computer command subsystem to be out of sync with the FDS due to the recent issue. Kareem Badaruddin, Voyager mission manager at NASA’s Jet Propulsion Laboratory, said, \"A timing test we've uplinked to the spacecraft will tell us if we need to reset the clock. \"We also plan to correct the timing of the stored sequence that controls where the spacecraft points. Both fixes are planned for the first few weeks of the new year.\" According to NASA, \"Despite the potential timing mismatch, Voyager 1 still can position its antenna accurately enough to communicate with Earth.\" However, the agency cautioned that fine-tuning the antenna's aim could take months to accomplish. Still, closing out 2026 with both Voyagers in a healthy state is an undoubted engineering achievement, for both the current team and those who came before. 2027 will, after all, mark 50 years since the launch of the probes, and the fact that both remain operational is a tribute to those – past and present – on the mission team. ®",
+   "date_published": "2026-12-31T14:43:47+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=249462&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be862986",
+   "_first_seen": "2026-12-31T15:25:48+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be862982": {
+   "title": "Acorn A3000 finds new life in a modern desktop companion",
+   "url": "https://www.theregister.com/offbeat/2026/12/31/acorn-a3000-finds-new-life-in-a-modern-desktop-companion/5318707",
+   "content_html": "Pondering how to fill that odd time between seasonal celebrations and the start of a new year? How about getting an Acorn Archimedes emulator up and running on a microcontroller descended from the technology? Andy Nightingale has resurrected the Acorn Archimedes A3000 on the RP2350-powered Pimoroni Presto. Nightingale told The Register, \"There's something rather satisfying about a modern Arm microcontroller emulating its 1980s ancestor.\" Indeed there is. Nightingale told us that the work built on 8bitkick's BBC Micro and Master emulators, and other machines, such as the Commodore 64 and ZX Spectrum, have already found their way to the diminutive device. The A3000, however, is an altogether more challenging beast. The device was a computer-in-a-keyboard affair and, at the risk of enraging Acorn fans, bore a distinct external resemblance to Commodore's Amiga 500. It used an ARM2 processor which is, alas, somewhat different to the more modern technology found in the RP2350 microcontroller. \"I had an Arm processor,\" wrote Nightingale in the project's repository, \"and I wanted to run software written for an Arm processor. Annoyingly, they speak different dialects.\" This meant that every instruction would need to be interpreted or translated – something familiar to many an emulator author. And then there is the floppy drive, the keyboard, and all the other hardware required to be available (if virtually) before actual Archimedes software, such as a native version of Elite, could be fired up. And, of course, there's the memory. The Archimedes A3000 has more of the stuff than an RP2350, which meant using external memory for RAM. \"Yes, it is a constraint,\" admitted Nightingale, \"but our early hardware tests actually showed that instruction interpretation was the bigger bottleneck. \"In the initial synthetic benchmark, moving from internal SRAM to PSRAM reduced throughput from 7.25 to 6.05 million instruction slots per second; competing display traffic reduced that to 5.77 million. Once we introduced the more complete ARM2 interpreter, even internal SRAM only managed 2.43 million. This helped guide us towards better instruction caching, faster execution paths and reducing unnecessary memory accesses.\" Much of the heavy lifting in terms of coding was performed by ChatGPT Codex. Nightingale told us: \"I wanted to explore whether an AI-driven development project could recreate an Acorn Archimedes A3000 on a modern Arm microcontroller, the RP2350.\" And did he?… well, nearasdammit. An unmodified RISC OS 3.11 ROM was persuaded to boot, and the games Elite and Star Fighter 3000 drove the optimization work. Nightingale said, \"The desktop boot time fell from 123 to 21 seconds, and Star Fighter reached over 98% of the original ARM2 timing target in a full demo on the Presto.\" For the uninitiated, the Pimoroni Presto is described as a \"desktop companion\". It consists of a 4\" square touchscreen IPS display on an aluminum stand with an RP2350 running behind the scenes. Pimoroni suggests it would be good for showing a calendar or weather updates. Enthusiasts have, unsurprisingly, found all manner of uses for the device, including emulation. Nightingale's Archimedes A3000 emulator can be added to the list. While plenty of Archimedes emulators exist, and the RISC OS originally developed for the machine still enjoys an enthusiastic following, getting an emulator up and running on the RP2350-based Presto is an impressive feat. ®",
+   "date_published": "2026-12-31T14:43:47+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=195361&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be862982",
+   "_first_seen": "2026-12-31T15:25:48+00:00"
   }
  }
 }
