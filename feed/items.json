@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31T02:40:37+00:00",
+ "updated": "2026-12-31T06:34:12+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-30T08:18:21+00:00",
-  "newest": "2026-12-31T02:37:09+00:00",
-  "new_items": 2
+  "oldest": "2026-12-30T08:25:15+00:00",
+  "newest": "2026-12-31T06:17:17+00:00",
+  "new_items": 1
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e71b9d737d3": {
@@ -18,19 +18,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b9d737d3",
-   "_first_seen": "2026-12-26T06:47:24+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b9d2ad14": {
-   "title": "Günstiger heizen: Wärmepumpen, Thermostate und mehr | c’t uplink",
-   "url": "https://www.heise.de/news/Guenstiger-heizen-Waermepumpen-Thermostate-und-mehr-c-t-uplink-11570471.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Guenstiger-heizen-Waermepumpen-Thermostate-und-mehr-c-t-uplink-11570471.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/5/2/1/uplink_heizen-a79e69a58d256cdb.jpeg\" alt=\"Aufmacherbild c’t uplink Richtig heizen\"></a></p><p>Knackig kalte Winter, knackig hohe Gaspreise: Wir diskutieren überholte Vorbehalte gegen Wärmepumpen und den Nutzen von smarten Heizungsthermostaten.</p>",
-   "date_published": "2026-12-26T05:44:06+00:00",
-   "authors": [
-    {
-     "name": "Jörg Wirtgen"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b9d2ad14",
    "_first_seen": "2026-12-26T06:47:24+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e71b9d4d68c": {
@@ -6058,6 +6045,19 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71be42b1ca",
    "_first_seen": "2026-12-31T02:40:37+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be521a89": {
+   "title": "Anzeige: Microsoft 365 nach dem Zero-Trust-Prinzip absichern",
+   "url": "https://www.golem.de/news/anzeige-microsoft-365-nach-dem-zero-trust-prinzip-absichern-2612-216808.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216808-616259-616257_rc.jpg\" width=\"416\" height=\"234\" alt=\"216808-616259-616257_rc.jpg\">Zero Trust in Microsoft 365 verbindet Zugriffskontrollen mit dem Schutz sensibler Daten. Ein Online-Workshop zeigt, wie sich diese Maßnahmen umsetzen lassen. (<a href=\"https://www.golem.de/specials/golemakademie/\">Golem Karrierewelt</a>, <a href=\"https://www.golem.de/specials/serverapps/\">Server-Applikationen</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216808&amp;page=1&amp;ts=1798697701\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-31T06:17:17+00:00",
+   "authors": [
+    {
+     "name": "Golem Karrierewelt"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be521a89",
+   "_first_seen": "2026-12-31T06:34:12+00:00"
   }
  }
 }
