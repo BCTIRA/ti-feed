@@ -1,25 +1,12 @@
 {
- "updated": "2026-12-31T10:26:10+00:00",
+ "updated": "2026-12-31T11:10:47+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-30T10:45:08+00:00",
-  "newest": "2026-12-31T10:17:36+00:00",
-  "new_items": 5
+  "oldest": "2026-12-30T11:42:41+00:00",
+  "newest": "2026-12-31T11:07:32+00:00",
+  "new_items": 7
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71b9e6273a": {
-   "title": "Rockstar Games: SixM könnte GTA 6 um Multiplayer-Server und Mods erweitern",
-   "url": "https://www.golem.de/news/rockstar-games-sixm-koennte-gta-6-um-multiplayer-server-und-mods-erweitern-2612-216736.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216736-615850-615848_rc.jpg\" width=\"416\" height=\"234\" alt=\"216736-615850-615848_rc.jpg\">Eine Markenanmeldung von Take-Two gibt Hinweise auf Rollenspielserver, Modding-Werkzeuge und einen Marktplatz für GTA 6. (<a href=\"https://www.golem.de/specials/gta-6/\">GTA 6</a>, <a href=\"https://www.golem.de/specials/take2/\">Take-Two</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216736&amp;page=1&amp;ts=1798281062\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-26T10:32:26+00:00",
-   "authors": [
-    {
-     "name": "Peter Steinlechner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b9e6273a",
-   "_first_seen": "2026-12-26T11:28:39+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71b9f80f62": {
    "title": "Kickstarter: Neue Cartridge macht den Game Boy zum Musikplayer",
    "url": "https://www.golem.de/news/kickstarter-neue-cartridge-macht-den-game-boy-zum-musikplayer-2612-216732.html",
@@ -6106,6 +6093,101 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71be647c46",
    "_first_seen": "2026-12-31T10:26:10+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be7d4e59": {
+   "title": "The velocity gap: AI’s cybersecurity risk is hiding in plain sight",
+   "url": "https://cyberscoop.com/ai-velocity-gap-legacy-tech-post-quantum-cryptography-cisco-op-ed/",
+   "content_html": "<p><img src=\"https://cyberscoop.com/wp-content/uploads/sites/3/2026/12/GettyImages-2201372614-1.jpg\" alt=\"GettyImages-2201372614-1.jpg\"></p><p>Recently disclosed flaws weakening widely used public-key encryption threaten water treatment, electric grids, financial systems and other essential services unless newer algorithms are deployed quickly. Increasingly capable AI models are pulling this risk forward, potentially years before scalable quantum computers become operational. Even before these revelations, aging technology posed a dire problem.</p> \n \n \n \n<p>In 2018, attackers needed roughly 60 days to weaponize a newly disclosed software vulnerability. Today, automated and agentic frameworks have cut that time to less than 60 minutes. Yet standard patch cycles across government and enterprise IT still take 30 to 90 days. Human patch schedules cannot keep pace with machine-speed threats. That disconnect is the velocity gap.</p> \n \n \n \n<p>Cyber-capable AI models can help. In recent months, Cisco has used cyber models from Anthropic and OpenAI to scan 6.7 billion lines of code, helping our experts ship nearly 4,000 fixes in security hardening releases. Using a range of frontier models, we are moving off the attacker’s clock and onto our own.</p> \n \n \n \n<p>But faster patching helps only devices that can still be updated. The defining cyber risk of the AI era is not who has or lacks access to the most powerful model. It is the unsupported technology still underpinning global networks.</p> \n \n \n \n<p>Even before frontier AI, roughly one-third of the most exploited vulnerabilities affected equipment more than a decade old, and 40 percent of attacks targeted assets that cannot or will not be updated.</p> \n \n \n \n<p>Time used to favor defenders. Flaws surfaced slowly, leaving room for long update windows and deferred hardware refreshes. AI removes that cushion by accelerating discoveries that would have taken months or years. Running equipment until it fails and accepting the risk may have worked at human speed. It fails catastrophically at machine speed.</p> \n \n \n \n<p>Recent encryption warnings only raise the stakes. On Dec. 2, the National Security Agency <a href=\"https://cyberscoop.com/nsa-post-quantum-cryptography-advisory/\">advised an immediate transition</a> to lattice-based, post-quantum cryptography (PQC) approved by the National Institute of Standards and Technology. The advisory cited recent discoveries by frontier AI companies that affect some cryptographic systems in use. The threat no longer waits for “Q-day.” The time to act is now.</p> \n \n \n \n<p>We cannot achieve AI and quantum resistance without first addressing technical debt, the shadow liability of legacy or outdated technology that cannot be patched or operated securely. Modernizing legacy infrastructure builds the cryptographic agility needed to adopt PQC.</p> \n \n \n \n<p>Closing the velocity gap requires three disciplines: Patch, Pitch and Protect.</p> \n \n \n \n<p><strong>Patch at the speed of the threat.</strong> Fixing vulnerabilities one at a time cannot keep pace with AI-speed exploitation. Compliance processes must let related fixes ship as unified service updates, and government reviews must stop stalling critical protections. Cadence must match the threat, not the paperwork.</p> \n \n \n \n<p><strong>Pitch or ditch what can’t be supported.</strong> Unsupported infrastructure is a magnet for exploitation and cannot adopt the PQC algorithms approved by NIST. The status quo is not free—its cost just isn’t being accounted for.</p> \n \n \n \n<p>Retiring legacy tech is an opportunity to rethink how organizations, including government agencies, buy technology. Rather than replacing an obsolete system with a newer version, consider shifting to subscription and as-a-service models that continuously upgrade infrastructure, much like leased vehicle fleets, so critical systems stay supportable and patchable.</p> \n \n \n \n<p><strong>Protect what you can’t yet patch or pitch.</strong> This is the hardest problem and the most neglected. Replacement takes budget, procurement and downtime that mission owners cannot absorb overnight. A controller on a plant floor, a medical device at a bedside or a sensor buried in the ground cannot easily be replaced and cannot be left unprotected.</p> \n \n \n \n<p>For that exposed middle, defenders need rigorous segmentation to shrink the blast radius, observability to spot anomalies and compensating controls that deploy at disclosure, not at the next maintenance window. These are not best practices. They are the baseline for resilience.</p> \n \n \n \n<p>Next comes agentic defense. Picture AI agents that continuously map vulnerable devices, analyze each disclosure the moment it lands and build tailored shields that block exploitation of a specific flaw on a specific device until that technology is updated or replaced. A shield buys time; it is not the finish line. Treating agentic protection as a license to defer retirement indefinitely would repeat the mistake that built today’s technical debt.</p> \n \n \n \n<p>We have the tools to defend against AI-enabled threats, but they function only when the foundation is sound.</p> \n \n \n \n<p>Patch at machine speed. Retire what can’t be supported. Shield everything in between.</p> \n \n \n \n<p>The technology is ready. Now we need the commitment to modernize.</p> \n \n \n \n<p>Security is a journey, not a destination. The best day to set out was yesterday. The second-best day is today.</p> \n<p>The post <a href=\"https://cyberscoop.com/ai-velocity-gap-legacy-tech-post-quantum-cryptography-cisco-op-ed/\">The velocity gap: AI’s cybersecurity risk is hiding in plain sight</a> appeared first on <a href=\"https://cyberscoop.com\">CyberScoop</a>.</p>",
+   "date_published": "2026-12-31T11:07:32+00:00",
+   "authors": [
+    {
+     "name": "Greg Otto"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be7d4e59",
+   "_first_seen": "2026-12-31T11:10:47+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be7de7f2": {
+   "title": "Internetsicherheit: NSA präzisiert, welche Verschlüsselungstechniken im KI-Zeitalter gefährdet sind",
+   "url": "https://www.spiegel.de/netzwelt/web/internetsicherheit-nsa-praezisiert-welche-verschluesselungstechniken-im-ki-zeitalter-gefaehrdet-sind-a-1350e8d6-eeba-43db-bf99-f9852d108dd0#ref=rss",
+   "content_html": "Anfang des Monats rief die NSA dazu auf, zeitnah auf sogenannte Post-Quanten-Verschlüsselung umzusteigen. Jetzt liefert der US-Geheimdienst mehr Details dazu, welche Verfahren als nicht mehr sicher genug gelten.",
+   "date_published": "2026-12-31T11:01:57+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/919185a4-0e92-4700-bd2d-c76fab6716d8_w520_r2.08_fpx43.49_fpy50.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be7de7f2",
+   "_first_seen": "2026-12-31T11:10:47+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be7df610": {
+   "title": "SpaceX: Hat das Starship den Heiligen Gral der Raumfahrt gefunden?",
+   "url": "https://www.golem.de/news/spacex-hat-das-starship-den-heiligen-gral-der-raumfahrt-gefunden-2612-216840.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216840-616427-616425_rc.jpg\" width=\"416\" height=\"234\" alt=\"216840-616427-616425_rc.jpg\">SpaceX will mit nur einem Flug schnelle und vollständige Wiederverwendung gezeigt haben und schweigt über Probleme und Geschäftsmodelle. Eine Analyse von Frank Wunderlich-Pfeiffer (<a href=\"https://www.golem.de/specials/starship/\">Starship</a>, <a href=\"https://www.golem.de/specials/rechenzentrum/\">Rechenzentrum</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216840&amp;page=1&amp;ts=1798714802\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-31T11:01:29+00:00",
+   "authors": [
+    {
+     "name": "Frank Wunderlich-Pfeiffer"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be7df610",
+   "_first_seen": "2026-12-31T11:10:47+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be7f1672": {
+   "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+   "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+   "content_html": "<p>Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards.</p> \n<p>The post <a href=\"https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/\">In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-31T10:50:58+00:00",
+   "authors": [
+    {
+     "name": "SecurityWeek News"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be7f1672",
+   "_first_seen": "2026-12-31T11:10:47+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be781e3c": {
+   "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+   "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+   "content_html": "<p><img src=\"https://www.securityweek.com/wp-content/uploads/2022/08/VMWare.jpg\" alt=\"VMWare.jpg\"></p><p>CVE-2026-149566 is a high-severity authenticated command injection in sendmail workflow that leads to arbitrary command execution.</p> \n<p>The post <a href=\"https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/\">Third VMware vCenter Flaw Flagged as Exploited in Two Months</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+   "date_published": "2026-12-31T10:41:06+00:00",
+   "authors": [
+    {
+     "name": "Ionut Arghire"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be781e3c",
+   "_first_seen": "2026-12-31T11:10:47+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be78ec74": {
+   "title": "European banks shut off online services as cyberattacks surge",
+   "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+   "content_html": "At least 18 banks in six European countries have restricted their online services over the past two weeks — some after security breaches while others as a precaution — amid growing concerns that AI-enabled cyberattacks could cause widespread disruption to the financial sector.",
+   "date_published": "2026-12-31T10:33:44+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/png",
+     "url": "http://cms.therecord.media/uploads/Screenshot_2026_12_31_at_10_20_54_baa74fd010.png"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be78ec74",
+   "_first_seen": "2026-12-31T11:10:47+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be798606": {
+   "title": "40C3: Warum Helfer im Drohnenkrieg selbst zur Zielscheibe werden können",
+   "url": "https://www.heise.de/news/40C3-Warum-Helfer-im-Drohnenkrieg-selbst-zur-Zielscheibe-werden-koennen-11569464.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/40C3-Warum-Helfer-im-Drohnenkrieg-selbst-zur-Zielscheibe-werden-koennen-11569464.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/0/3/6/40C3_Thumb_Cadus-6518d1a051b423bd.png\" alt=\"40C3: Helfer im Drohnenvisier - Ruben Neugebauer steht vor Cadus Sanitätswagen, ein umgebauter Bulli\"></a></p><p>Wie rasant neue Technik den Kriegsalltag verändert, zeigte die Hilfsorganisation CADUS auf dem 40C3. Ruben Neugebauer erklärt im Interview, wie CADUS reagiert.</p>",
+   "date_published": "2026-12-31T10:28:01+00:00",
+   "authors": [
+    {
+     "name": "Keywan Tonekaboni"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be798606",
+   "_first_seen": "2026-12-31T11:10:47+00:00"
   }
  }
 }
