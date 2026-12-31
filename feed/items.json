@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31T11:56:05+00:00",
+ "updated": "2026-12-31T12:43:15+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-30T11:57:18+00:00",
-  "newest": "2026-12-31T11:51:18+00:00",
-  "new_items": 3
+  "oldest": "2026-12-30T12:59:19+00:00",
+  "newest": "2026-12-31T12:38:11+00:00",
+  "new_items": 9
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e71b9f0ccfa": {
@@ -44,19 +44,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b9f0ef5d",
-   "_first_seen": "2026-12-26T13:21:32+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b9fe6e55": {
-   "title": "Ruby 4.1 beschleunigt parallele Programme und spart Speicher",
-   "url": "https://www.heise.de/news/Ruby-4-1-beschleunigt-parallele-Programme-und-spart-Speicher-11571881.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Ruby-4-1-beschleunigt-parallele-Programme-und-spart-Speicher-11571881.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/2/2/6/ruby-ix-8e38637464870e99.jpeg\" alt=\"Ein grafisches Symbolbild, welches das Ruby-Logo, einen Rubin, auf einem Notebookdisplay zeigt.\"></a></p><p>Mit Ruby 4.1 sollen Programme, die ihre Arbeit auf mehrere Kerne verteilen, deutlich schneller laufen. Der JIT-Compiler ZJIT gilt jetzt als produktionsreif.</p>",
-   "date_published": "2026-12-26T12:09:48+00:00",
-   "authors": [
-    {
-     "name": "Stefan Wintermeyer"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b9fe6e55",
    "_first_seen": "2026-12-26T13:21:32+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e71b80ac41b": {
@@ -6201,6 +6188,134 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71be73c94d",
    "_first_seen": "2026-12-31T11:56:05+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be8b8ce9": {
+   "title": "„Grief-Tech“ auf dem 40C3: Geschäft mit der Trauer und seine Risiken",
+   "url": "https://www.heise.de/news/Grief-Tech-auf-dem-40C3-Geschaeft-mit-der-Trauer-und-seine-Risiken-11511344.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Grief-Tech-auf-dem-40C3-Geschaeft-mit-der-Trauer-und-seine-Risiken-11511344.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/1/9/4/6/0/9/Bildschirmfoto_2026-12-31_um_10.45.50_ausschnitt-a96efd5f0d87fd9e.png\" alt=\"Manuel Hofmann beim Vortragen\"></a></p><p>KI-Avatare Verstorbener versprechen Trost, doch bei Abschaltungen droht ein „Second Loss“. Wir sprachen im Podcast mit Manuel Hofmann über „Grief-Tech“.</p>",
+   "date_published": "2026-12-31T12:38:11+00:00",
+   "authors": [
+    {
+     "name": "Marie-Claire Koch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be8b8ce9",
+   "_first_seen": "2026-12-31T12:43:15+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be74077a": {
+   "title": "Ruby 4.1.0 addresses the RAMpocalypse",
+   "url": "https://www.theregister.com/devops/2026/12/31/ruby-410-addresses-the-rampocalypse/5318658",
+   "content_html": "The core maintainers behind Ruby 4.1.0, the newest version of the language powering Ruby on Rails, understand that RAM is costly these days, so they endeavored to make Ruby use less of it during its own ops. In benchmark tests run on railsbench, Ruby 4.1 trimmed footprint requirements by 16 percent compared to Ruby 4.0, using less overhead than any previous release evaluated. “One of Ruby’s strengths has always been the ability to adapt to the demands of the era,” wrote Peter Zhu, a Ruby core committer and Shopify staff engineer, in a blog post introducing the improvements. “Driven by the AI boom, beginning around the end of 2025, computer memory has been facing a shortage and has been skyrocketing in price.” It is one of a number of ways that the language, first released in 1995, has been updated in this release to fit the times. In addition to eradicating the latest bugs, the language refresh includes a second – and sometimes speedier – production-ready just-in-time (JIT) compiler, as well as a nimbler garbage collector for the almost-finished concurrency model, and accommodations for post-quantum cryptography that is now expected from every language going forward. Ruby is best known as the language behind the Ruby on Rails open source web framework, which is currently used on at least 486,201 live websites, according to web profiling site BuiltWith. Making the most of memory The superior memory efficiency comes from a number of refinements, Zhu explained. One is a wider range of sizes into which objects can be allocated. Previously, Ruby offered five different fits: 40, 80, 160, 320, and 640 bytes. Thanks to the work of Shopify developer and Ruby core committer Matt Valentine-House, Ruby now offers 12 different slot sizes, ranging from 32 bytes to 1,024 bytes on 64-bit platforms. “Finer sizes allow objects to waste less memory because they can be allocated in a size closer to what they need,” Zhu wrote. Small hashes, used for key-value lookups, received similar treatment that made their storage more granular. Previously, hashes with eight or fewer elements were always 160 bytes regardless of size. Now they can be as small as 64 bytes for hashes with two elements, and grow incrementally according to their specific needs. Local variable states were also put on a diet, among other optimizations. Faster execution some of the time Much like early JavaScript engines, Ruby has historically converted source code into bytecode for execution via an interpreter as needed. However, mirroring modern JavaScript engines, the language now provides a growing suite of JIT options engineered to accelerate overall runtime performance. Since Ruby 3.1, this has traditionally been the work of YJIT. In Ruby 4.1, the newer but equally horribly named ZJIT, a method-based JIT introduced in Ruby 4.0 and built for deeper optimizations, is now deemed production-ready alongside YJIT. On a recent rubybench test, ZJIT was faster than YJIT on 30 of 49 benchmarks, but it was also 3 percent slower on average for the 16 closest app-like benchmarks. The docs direct users to test both to see which works best for their own workloads. Garbage collection for concurrent workers Like Python, Ruby has been muscling up for parallel processing. In Ruby’s case, the core designers are polishing a concurrency model, using isolated workers called Ractors (short for Ruby Actors). Ractors are still in experimental development – hopes are high for production readiness in 4.2 – though Ruby 4.1 has removed one major scalability obstacle by modifying the garbage collector to run locally per Ractor. “Each Ractor collects its own heap on its own thread without stopping the others, and a stop-the-world collection runs only when it is really needed,” the release notes stated. Overall, Ractors should speed up operations. Ruby 4.1 Ractors execute a JSON parsing task 8.6 times faster than workers running on Ruby 4.0 and also get the job done more quickly than forked processes. The core team is also rewriting the Ractor specification to make it easier for developers to understand. It's a post-quantum world now And like the rest of the industry, the Ruby core development team has been hustling to meet the new expectations of post-quantum cryptography (PQC). When built against OpenSSL 3.5 or later, the language’s standard libraries and bundled gems support the NIST-approved ML-KEM, ML-DSA, and SLH-DSA algorithms. Also, the OpenSSL library adds key encapsulation mechanisms (KEMs) to support these quantum-resistant safeguards.®",
+   "date_published": "2026-12-31T12:33:33+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5318662&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be74077a",
+   "_first_seen": "2026-12-31T12:43:15+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be743af6": {
+   "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+   "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+   "content_html": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \n \n\"Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions workflows,\" Vladimir Fedorov, GitHub's Chief Technology Officer, said in an X post. \n \n\"We took",
+   "date_published": "2026-12-31T12:31:50+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhR84uk7_7F9BI0Fzr16wLLGmmOUPgYYXLMRaYYb6ECnOxQtLhmvx37-61pcXj-ZsWiEgD4OrvNCDgKtVOeiyGujk1ixvq0645vU-CyRGaYb0i3La3EHpPh-VNp2FhEH6S21utGDlcxI0-Ct3rmwC7xOpFj25A_TphjTvvmD1zMi1aZwRkkhQ4E6cpsn9dG/s1600/github-actions-flaw.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be743af6",
+   "_first_seen": "2026-12-31T12:43:15+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be7450e5": {
+   "title": "(g+) Security: KI beschleunigt die Schwachstellensuche und setzt Admins unter Druck",
+   "url": "https://www.golem.de/news/security-ki-beschleunigt-die-schwachstellensuche-und-setzt-admins-unter-druck-2612-216828.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216828-616349-616347_rc.jpg\" width=\"416\" height=\"234\" alt=\"216828-616349-616347_rc.jpg\">KI hat in einem Labor mit 40 virtuellen Routern bei der Fehlersuche geholfen. Admins können schon vor dem nächsten Patch handeln - wir erklären, wie. Ein Ratgebertext von Steffen Zahn (<a href=\"https://www.golem.de/specials/router-sicherheitsluecke/\">Router-Lücke</a>, <a href=\"https://www.golem.de/specials/php/\">PHP</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216828&amp;page=1&amp;ts=1798720202\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-31T12:31:05+00:00",
+   "authors": [
+    {
+     "name": "Steffen Zahn"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be7450e5",
+   "_first_seen": "2026-12-31T12:43:15+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be7450dc": {
+   "title": "USA: Trump setzt Importverbot für chinesische Autos in Kraft",
+   "url": "https://www.golem.de/news/usa-trump-setzt-importverbot-fuer-chinesische-autos-in-kraft-2612-216858.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216858-616483-616481_rc.jpg\" width=\"416\" height=\"234\" alt=\"216858-616483-616481_rc.jpg\">Mindestens 15 Jahre darf China keine Autos in den USA verkaufen - mit Option auf endlose Verlängerung. (<a href=\"https://www.golem.de/specials/politik-recht/\">Politik</a>, <a href=\"https://www.golem.de/specials/donaldtrump/\">Donald Trump</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216858&amp;page=1&amp;ts=1798720022\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-31T12:31:05+00:00",
+   "authors": [
+    {
+     "name": "Oliver Nickel"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be7450dc",
+   "_first_seen": "2026-12-31T12:43:15+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be754e77": {
+   "title": "Südkorea: Nordkorea soll Kryptowerte für sieben Milliarden US-Dollar erbeutet haben",
+   "url": "https://www.golem.de/news/suedkorea-nordkorea-soll-kryptowerte-fuer-sieben-milliarden-us-dollar-erbeutet-haben-2612-216857.html",
+   "content_html": "<img src=\"https://www.golem.de/2612/216857-616477-616475_rc.jpg\" width=\"416\" height=\"234\" alt=\"216857-616477-616475_rc.jpg\">Der südkoreanische Geheimdienst schätzt Nordkoreas Kryptobeute 2026 auf umgerechnet 6,95 Milliarden US-Dollar, so viel wie nie zuvor. (<a href=\"https://www.golem.de/specials/nordkorea/\">Nordkorea</a>, <a href=\"https://www.golem.de/specials/cyberwar/\">Cyberwar</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216857&amp;page=1&amp;ts=1798719121\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2026-12-31T12:21:52+00:00",
+   "authors": [
+    {
+     "name": "Andreas Donath"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be754e77",
+   "_first_seen": "2026-12-31T12:43:15+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be7742b0": {
+   "title": "Snapchat: Für US-Teenager gilt bald ein 90-Minuten-Tageslimit",
+   "url": "https://www.spiegel.de/netzwelt/apps/snapchat-fuer-us-teenager-gilt-bald-ein-90-minuten-tageslimit-a-8d458811-9499-465c-9a6a-5a4b879dc9ec#ref=rss",
+   "content_html": "In einem Rechtsstreit über den Schutz von Minderjährigen hat die Snapchat-Mutterfirma Zahlungen in Höhe von bis zu 500 Millionen Dollar zugestimmt. Das Unternehmen will die Nutzung zudem zu bestimmten Uhrzeiten beschränken.",
+   "date_published": "2026-12-31T12:04:07+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/6aee1aa6-d1f2-46d4-84ef-549db47b2493_w520_r2.08_fpx39.32_fpy54.99.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be7742b0",
+   "_first_seen": "2026-12-31T12:43:15+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be7766fd": {
+   "title": "Recht auf Reparatur ist vielen noch unbekannt",
+   "url": "https://www.heise.de/news/Recht-auf-Reparatur-ist-vielen-noch-unbekannt-11573989.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Recht-auf-Reparatur-ist-vielen-noch-unbekannt-11573989.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/6/2/8/2/shutterstock_377577979-85ceb73693a4cb88.jpeg\" alt=\"Repairman,Is,Repairing,A,Washing,Machine,On,The,White,Background.\"></a></p><p>Ein halbes Jahr nach Einführung des Rechts auf Reparatur wissen viele Verbraucher noch nicht über die Regelungen Bescheid. Dabei könnten sie viel Geld sparen.</p>",
+   "date_published": "2026-12-31T12:02:45+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be7766fd",
+   "_first_seen": "2026-12-31T12:43:15+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be7766fc": {
+   "title": "Bahn-Chefin Evelyn Palla will Durchsage-Chaos mit KI eindämmen",
+   "url": "https://www.heise.de/news/Bahn-Chefin-Evelyn-Palla-will-Durchsage-Chaos-mit-KI-eindaemmen-11574005.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Bahn-Chefin-Evelyn-Palla-will-Durchsage-Chaos-mit-KI-eindaemmen-11574005.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/6/2/9/0/DB222179-6a4376f65c5b9ba1.jpeg-c1765f9feaf8987f.jpeg\" alt=\"Bahn-Chefin Evelyn Palla\"></a></p><p>Auf Bahnreisende prasseln bei Gleiswechseln und Störungen oft zahlreiche Ansagen ein. Die Bahn-Chefin will das nun mit \nHilfe von Künstlicher Intelligenz ändern.</p>",
+   "date_published": "2026-12-31T12:02:45+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be7766fc",
+   "_first_seen": "2026-12-31T12:43:15+00:00"
   }
  }
 }
