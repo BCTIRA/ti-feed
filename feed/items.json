@@ -1,25 +1,12 @@
 {
- "updated": "2026-12-31T15:25:48+00:00",
+ "updated": "2026-12-31T16:14:01+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-30T14:23:40+00:00",
-  "newest": "2026-12-31T14:52:01+00:00",
-  "new_items": 6
+  "oldest": "2026-12-30T14:51:53+00:00",
+  "newest": "2026-12-31T15:59:54+00:00",
+  "new_items": 3
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71b80da555": {
-   "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-   "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2025/03/14/coinbase-header-bright.jpg\" alt=\"coinbase-header-bright.jpg\"></p>Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
-   "date_published": "2026-12-26T15:33:57+00:00",
-   "authors": [
-    {
-     "name": "Lawrence Abrams"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b80da555",
-   "_first_seen": "2026-12-26T16:00:18+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71b80680eb": {
    "title": "Orlando Health confirms AI-powered ARTEX cyberattack",
    "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
@@ -6515,6 +6502,54 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71be862982",
    "_first_seen": "2026-12-31T15:25:48+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be9dcf6d": {
+   "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+   "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+   "content_html": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. \n \nAccording to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted its internal network, databases and limited billing data, and potentially code repositories. \n \nIn",
+   "date_published": "2026-12-31T15:59:54+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiKwIBLoVFPJQfW-Txeu4HEKZ0ieC2oBKZ0VlVUgDAtxZPtKfxiKN8KKqzTnp4snEHaKuxqkRpGvI7LupC99XHoTUagF8y0UaRpwwkqPccxIxEukWY4jWYjX9Gfde6gnIftp6kzVhmkqV8Vr3mqxj53sxUr_xtsVZWohBVyfva0gpbMfVzZgGUR9YelNEWZ/s1600/zero.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be9dcf6d",
+   "_first_seen": "2026-12-31T16:14:01+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be9e87d9": {
+   "title": "Hanseatic Bank: Hackerangriff macht auch nach zehn Tagen massive Probleme",
+   "url": "https://www.spiegel.de/netzwelt/web/hanseatic-bank-hackerangriff-macht-auch-nach-zehn-tagen-massive-probleme-a-d97ea09b-2d50-4848-8ea2-f3107c8c206b#ref=rss",
+   "content_html": "Für Kunden der Hanseatic Bank endet das Jahr unschön: Wegen eines IT-Sicherheitsvorfalls, bei dem personenbezogene Daten erbeutet wurden, schränkt das Unternehmen seit Tagen seine Digitalservices ein.",
+   "date_published": "2026-12-31T15:53:24+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://cdn.prod.www.spiegel.de/images/b392c988-6c08-47c9-ad28-5b92b7bb054b_w520_r2.08_fpx58.68_fpy50.jpg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be9e87d9",
+   "_first_seen": "2026-12-31T16:14:01+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71be9ec330": {
+   "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+   "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/31/ski.jpg\" alt=\"ski.jpg\"></p>Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+   "date_published": "2026-12-31T15:51:13+00:00",
+   "authors": [
+    {
+     "name": "Bill Toulas"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71be9ec330",
+   "_first_seen": "2026-12-31T16:14:01+00:00"
   }
  }
 }
