@@ -1,38 +1,12 @@
 {
- "updated": "2027-01-01T13:41:03+00:00",
+ "updated": "2027-01-01T14:34:44+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-30T22:57:07+00:00",
-  "newest": "2027-01-01T13:34:33+00:00",
-  "new_items": 3
+  "oldest": "2026-12-31T02:37:09+00:00",
+  "newest": "2027-01-01T13:58:17+00:00",
+  "new_items": 2
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71b8682dfa": {
-   "title": "Jailbreak: Neue PS5-Firmware nach nur neun Tagen geknackt",
-   "url": "https://www.golem.de/news/jailbreak-neue-ps5-firmware-nach-nur-neun-tagen-geknackt-2612-216749.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216749-615943-615941_rc.jpg\" width=\"416\" height=\"234\" alt=\"216749-615943-615941_rc.jpg\">Jailbreaks sind schon immer ein Katz-und-Maus-Spiel gewesen. Sony versucht sie mit mehr Updates zu verhindern - wegen KI mit mäßigem Erfolg. (<a href=\"https://www.golem.de/specials/playstation-5/\">Playstation 5</a>, <a href=\"https://www.golem.de/specials/sony/\">Sony</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216749&amp;page=1&amp;ts=1798380722\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-27T14:21:53+00:00",
-   "authors": [
-    {
-     "name": "Johannes Hiltscher"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b8682dfa",
-   "_first_seen": "2026-12-27T14:29:27+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b86aedc6": {
-   "title": "Jira und Confluence: Cyberangriff auf Adesso",
-   "url": "https://www.golem.de/news/jira-und-confluence-cyberangriff-auf-adesso-2612-216747.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216747-615931-615929_rc.jpg\" width=\"416\" height=\"234\" alt=\"216747-615931-615929_rc.jpg\">Adesso hat mehrere Projekt-Tools nach einem Cyberangriff abgeschaltet. Ob und in welchem Umfang Daten abgeflossen sind, wird noch untersucht. (<a href=\"https://www.golem.de/specials/cybercrime/\">Cybercrime</a>, <a href=\"https://www.golem.de/specials/security/\">Security</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216747&amp;page=1&amp;ts=1798378982\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-27T13:52:29+00:00",
-   "authors": [
-    {
-     "name": "Andreas Donath"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b86aedc6",
-   "_first_seen": "2026-12-27T14:29:27+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71b86dc2ea": {
    "title": "KI kann keine Dächer decken: Digitalminister Wildberger rät zur Lehre",
    "url": "https://www.golem.de/news/ki-kann-keine-daecher-decken-digitalminister-wildberger-raet-zur-lehre-2612-216746.html",
@@ -44,34 +18,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b86dc2ea",
-   "_first_seen": "2026-12-27T15:06:52+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b86f2674": {
-   "title": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
-   "url": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834",
-   "content_html": "Alan Morris was a software test engineer at Microsoft from 1996 until 2014, specializing in Windows print functionality. If you've had to restart the spooler service or wondered what happened to testing at Microsoft, he likely has the answer. Morris left Microsoft in 2014, just as the company decided it didn't need the testing teams of old. \"We had a boatload of testers that were pounding on Windows every day, he recalls. \"You wanted to make sure that you found the bugs and that we could fix the bugs before any customers ever had those.\" Bugs still escaped, and testers had to judge which edge cases customers were likely to encounter. \"I also spent time managing the print lab, which originally was basically two regular offices with a little bit of additional electrical outlets. The rooms were lined with shelves that had printers to the ceiling, and then we had a bunch of computers on the floor, and those were our print servers. \"The testing environment wasn't the greatest,\" Morris laughs, \"until later when we actually got real lab space [in around 1996].\" Morris says his goal, working on Windows and testing the print system, was to ensure that as far as the consumer was concerned, he did not exist: \"That things just worked because we found everything that could go wrong. That's every engineer's dream.\" Printing is harder to ignore when it stops working. \"Quite frankly, I hate printer drivers,\" says Morris. \"I love printer driver developers – I worked with a bunch of them – but just print drivers in general. I hate them. I don't want to test your code.\" The problem is that it was impossible to avoid a vendor's driver, and that driver had to be loaded and could wreak havoc in the Printer Spooler service and the operating system. Morris recalls bugs in Windows that evaded detection in testing. One he nicknamed the \"49 and a half day bug,\" which struck after a print server had been running for roughly 49 days and 17 hours. \"There's a tick timer in Windows,\" Morris explains, \"and it's basically how long the system has been up, and it keeps this number, and it keeps going – it's a 32-bit number – and eventually it starts at zero again.\" All good, except the print spooler team decided to use this number for print jobs. On reflection, the consequence was obvious. When the counter reset, a job could be left stuck in the queue. It didn't print, but there were no errors. \"It was just sitting in the queue,\" Morris says, \"not printing, not doing anything.\" Very much a programmer's nightmare. Morris waited nearly 50 days to reproduce the problem. \"I love crashes,\" he says, \"because when you have a crash you can go 'It's right here in the code!' and you can go fix it.\" Something that takes a while to manifest is not so easy to find, but very satisfying to fix. And then there is security. Morris remembers the security push at Microsoft that resulted in Windows XP Service Pack 2. \"From a security perspective, loading vendor code has always been trusted by the spooler. But at the same time, the print team knows that's not the safest way to go.\" \"During XP SP2 [Windows XP SP2 was released in 2004] there were security policies put in place so that you got warnings when you made a connection to a shared queue, and it like popped up: 'Do you trust the server?' and all this other fun stuff. And then when those policies went into effect and became the defaults, there were so many people that were IT admins just going, 'What the heck? This is scaring my client base. How do I turn this off?' \"I spent a lot of time on Microsoft forums telling people how to turn off Windows print restrictions. So you turn on security, and the first pushback you get from the environment is, 'Oh, we don't want that.'\" There is also backward compatibility. \"Our biggest competitor when we were developing Windows was the previous OS,\" says Morris. \"We always wanted to make sure that the new OS would work with the previous OS in that kind of environment. You always want to build in the interoperability and the compatibility between older and newer versions of Windows, but is that the safest and smartest thing to do? Probably not.\" By the time Morris left Microsoft, testing had taken a back seat. \"There are still good people there,\" he says, \"but there's no more test division for sure. When I was leaving, test became the data team, which was all about telemetry and getting information back from the software to find out what people were doing and how things were working.\" The Windows printing system has become a target for malware authors. The PrintNightmare vulnerability disclosed in 2021 allowed remote code execution on a domain controller. Morris acknowledges: \"In the end, there's still people trying to exploit Microsoft code, and some of that's new code and some of that's old code, but you know there're always people out in the wild that are going to be poking at your code trying to get in any way they can.\" Version 4 printer drivers arrived with Windows 8, near the end of Morris's tenure. Microsoft is now taking a different approach with Windows Ready Print and Windows protected print mode, which avoid loading third-party printer drivers. That should reduce the risks Morris describes, although compatibility remains a challenge. As for Morris, he's now working for PaperCut and focused on what he calls \"responsible printing\" – cutting the waste generated by users printing documents and then not collecting the output. \"When I was at Microsoft, we investigated how to do print management,\" he recalls. However, \"from an architectural point of view, tracking who printed is not really a focus for Microsoft.\" For PaperCut's print release systems, which hold jobs until users arrive to collect them, tracking the user is essential. \"You know, security is really important to Microsoft. And security is really important to PaperCut too. We're in a weird state right now where AI and everything is poking at everything, and if somebody can find an exploit, they're going to exploit things. So we got to be secure. We have to remain diligent.\" But his aim remains simple: \"I still want printing to be simple. I don't want people to have that 'Well, what's going on?'\" ®",
-   "date_published": "2026-12-27T14:34:40+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=254867&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b86f2674",
-   "_first_seen": "2026-12-27T15:06:52+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b86f60ef": {
-   "title": "40C3: Datenschutz könnte unter den Omnibus geraten",
-   "url": "https://www.heise.de/news/40C3-Datenschutz-koennte-unter-den-Omnibus-geraten-11572135.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/40C3-Datenschutz-koennte-unter-den-Omnibus-geraten-11572135.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/3/5/4/Schrems-C3_DSC6496_1-3083bb3b10b69ec0.png\" alt=\"Ein junger Mann mit kurzen Haaren und Hoodie steht hinter einem Rednerpult aus Karton.\"></a></p><p>Der bekannte österreichische Datenschutzaktivist Max Schrems warnt beim Chaos Communication Congress vor heimlichem Aushöhlen der Datenschutzrechte.</p>",
-   "date_published": "2026-12-27T14:31:47+00:00",
-   "authors": [
-    {
-     "name": "Falk Steiner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b86f60ef",
    "_first_seen": "2026-12-27T15:06:52+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e71b8615366": {
@@ -6609,6 +6555,32 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71befd6c8f",
    "_first_seen": "2027-01-01T13:41:03+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bef700eb": {
+   "title": "Info on thousands of Sotheby’s high-wealth bidders leaked after “nothing but silence and stalling”",
+   "url": "https://databreaches.net/2027/01/01/info-on-thousands-of-sothebys-high-wealth-bidders-leaked-after-nothing-but-silence-and-stalling/",
+   "content_html": "The Ransomnews Research Team reports: An extortion group calling itself CuckLeaks has published a file it says it took from Sotheby’s. Ransomnews went through it. It holds 4,622 client records, and 678 of them list the lots that client bought or lost at auction, with the amounts. One marks a client as a losing bidder,...",
+   "date_published": "2027-01-01T13:58:17+00:00",
+   "authors": [
+    {
+     "name": "Dissent"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bef700eb",
+   "_first_seen": "2027-01-01T14:34:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bef7fd06": {
+   "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+   "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2026/12/31/apple-raining.jpg\" alt=\"apple-raining.jpg\"></p>A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
+   "date_published": "2027-01-01T13:46:09+00:00",
+   "authors": [
+    {
+     "name": "Lawrence Abrams"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bef7fd06",
+   "_first_seen": "2027-01-01T14:34:44+00:00"
   }
  }
 }
