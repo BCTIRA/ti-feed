@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-01T07:56:51+00:00",
+ "updated": "2027-01-01T08:44:58+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-30T17:46:22+00:00",
-  "newest": "2027-01-01T07:17:39+00:00",
-  "new_items": 3
+  "oldest": "2026-12-30T18:00:52+00:00",
+  "newest": "2027-01-01T08:17:04+00:00",
+  "new_items": 1
  },
  "items": {
   "http://www.inoreader.com/article/3a9c6e71b840c157": {
@@ -6759,6 +6759,19 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bed79e68",
    "_first_seen": "2027-01-01T07:56:51+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71beeb186c": {
+   "title": "Neu in .NET 11.0 [4]: Der Aufbau von .NET 11.0",
+   "url": "https://www.heise.de/blog/Neu-in-NET-11-0-4-Der-Aufbau-von-NET-11-0-11569383.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/blog/Neu-in-NET-11-0-4-Der-Aufbau-von-NET-11-0-11569383.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/9/9/5/dotnet-sign-f6c3faf94630d972.jpeg\" alt=\"Verkehrsschild mit Aufschrift .NET\"></a></p><p>Die asynchrone Runtime, die CoreCLR für Android, iOS und Mac Catalyst und eine Projektvorlage für MCP-Server sind neu in .NET 11.0.</p>",
+   "date_published": "2027-01-01T08:17:04+00:00",
+   "authors": [
+    {
+     "name": "Dr. Holger Schwichtenberg"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71beeb186c",
+   "_first_seen": "2027-01-01T08:44:58+00:00"
   }
  }
 }
