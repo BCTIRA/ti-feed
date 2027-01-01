@@ -1,9 +1,9 @@
 {
- "updated": "2027-01-01T02:44:12+00:00",
+ "updated": "2027-01-01T04:50:26+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-30T17:03:30+00:00",
-  "newest": "2027-01-01T02:16:48+00:00",
+  "oldest": "2026-12-30T17:08:23+00:00",
+  "newest": "2027-01-01T04:05:48+00:00",
   "new_items": 1
  },
  "items": {
@@ -6684,6 +6684,21 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bec20cec",
    "_first_seen": "2027-01-01T02:44:12+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bedbb021": {
+   "title": "Linux Mint and Deepin both turn 27 amid distro release flurry",
+   "url": "https://www.theregister.com/os-platforms/2027/01/01/linux-mint-and-deepin-both-turn-27-amid-distro-release-flurry/5318731",
+   "content_html": "It's not just the end of the working week, it's the end of the working year, and a lot of projects are pushing to prod before they knock off. First and probably set to be the most popular was Linux Mint 27. The new version débuted a week before Christmas, and the project has pages describing what's new in the release nicknamed \"Adrien\" and more detailed release notes which also include some caveats and gotchas. We looked at the beta at the start of the month and detailed what we thought were the most important changes. Sharing a version number, the Chinese Deepin 27 is also out, as is an updated installation guide. This restores the superficially Mac-like Fashion Mode desktop layout, now offers a Wayland desktop session via its own Treeland compositor, and includes a desktop AI Assistant. It can also take dictation in English. We last looked at Deepin 25 in January and if you're not worried about running a Chinese OS, this is one of the shiniest and most attractive desktops in the Linux world. It does recommend slightly newer, higher-spec hardware than many distros, though. There's also a new release of the Arch-based EndeavourOS, with its new Triton release. This is moving away from X11 in the direction of Wayland: this release includes the COSMIC desktop, replaces i3 with Sway, and drops MATE and LXDE. We last looked at EndeavourOS back in 2022 and found it considerably easier than Arch – and it also stays rather closer to its upstream than, for instance, Manjaro. Kali Linux 26.4 is also here, for the pentesters as well as wannabe elite hackers. Since we last looked at it a few years ago, it has switched from Xfce to GNOME. As we said then, we’re not qualified to check out its security-testing functionality. It supports even more platforms than before: the NetHunter edition supports various phones and even smartwatches. Zorin OS 18.2 is also out, now including WINE 11 for better Windows app compatibility, and an 80 percent larger built-in database of over 430 Windows applications for which it can automatically suggest alternatives. This is especially helpful for newbie users who download Windows installers. It also now includes eight more Microsoft-compatible FOSS fonts. Last year, Zorin OS 17.3 switched its default browser to Brave, a move that we criticized at the time – although Zorin disables Brave’s more egregious features. Now, this version switches to the cut-down Brave Origin browser, which appeared in June and is a paid product on Windows and macOS. Existing Zorin users upgrading from 18.1 will keep what Zorin calls its streamlined version of Brave, but new installs get Origin instead. Several smaller projects have updated after long intervals. LinuxConsole 2026 is the first major release of this independent distro aimed at kids and recreational use since its 2019 release. Although it's built on the foundations of LinuxFromScratch, it supports upgrades from older releases as well as installing Flatpak and Debian packages. Its release notes have more information. Salix 2026.12 is the first new release of this cut-down version of Slackware in over four years. It follows a couple of weeks after Slax 2026.13, another lightweight Slackware-based distro, which we last looked at in 2022. Perhaps they're getting impatient with the long wait since Slackware 15 back in 2022, although back in September, Linux Journal reported that Slackware 16 had reached the alpha-test stage. ®",
+   "date_published": "2027-01-01T04:05:48+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5318758&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bedbb021",
+   "_first_seen": "2027-01-01T04:50:26+00:00"
   }
  }
 }
