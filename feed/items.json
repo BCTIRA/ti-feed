@@ -1,25 +1,12 @@
 {
- "updated": "2027-01-01T06:43:35+00:00",
+ "updated": "2027-01-01T07:56:51+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-30T17:39:17+00:00",
-  "newest": "2027-01-01T06:31:51+00:00",
-  "new_items": 2
+  "oldest": "2026-12-30T17:46:22+00:00",
+  "newest": "2027-01-01T07:17:39+00:00",
+  "new_items": 3
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71b84a9d96": {
-   "title": "Missing Link: Smart Meter eingebaut, Daten gesperrt – Transparenz Fehlanzeige",
-   "url": "https://www.heise.de/hintergrund/Missing-Link-Smart-Meter-eingebaut-Daten-gesperrt-Transparenz-Fehlanzeige-11571583.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Missing-Link-Smart-Meter-eingebaut-Daten-gesperrt-Transparenz-Fehlanzeige-11571583.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/0/7/5/shutterstock_1033815145_overlay_missing-link-fed5c342d6152fa5.jpeg\" alt=\"\"></a></p><p>Intelligente Stromzähler sollen Verbrauchern helfen, ihren Energiebedarf zu verstehen und auf Preise zu reagieren. Doch bei der Verbrauchstransparenz hapert es.</p>",
-   "date_published": "2026-12-27T06:49:23+00:00",
-   "authors": [
-    {
-     "name": "Stefan Krempl"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b84a9d96",
-   "_first_seen": "2026-12-27T07:50:06+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71b840c157": {
    "title": "heise-Angebot: iX-Workshop: Active Directory Hardening – Vom Audit zur sicheren Umgebung",
    "url": "https://www.heise.de/news/iX-Workshop-Active-Directory-Hardening-Vom-Audit-zur-sicheren-Umgebung-11550429.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -6719,6 +6706,59 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bed3158e",
    "_first_seen": "2027-01-01T06:43:35+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bed744a7": {
+   "title": "Staubsaugen mit VR-Brille und KI: Wird aus Pflicht Vergnügen?",
+   "url": "https://www.heise.de/tests/Staubsaugen-mit-VR-Brille-und-KI-Wird-aus-Pflicht-Vergnuegen-11571695.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/tests/Staubsaugen-mit-VR-Brille-und-KI-Wird-aus-Pflicht-Vergnuegen-11571695.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/1/3/2/Dusty-6b7d1ab54935a3ae.png\" alt=\"Ein Staubsauger trägt eine virtuelle Grasschicht auf dem Wohnzimmerboden ab.\"></a></p><p>Mit einer VR-Brille soll Staubsaugen Spaß machen und obendrein gründlicher gelingen. Das verspricht die Mixed-Reality-App Dusty. Wir haben sie ausprobiert.</p>",
+   "date_published": "2027-01-01T07:17:39+00:00",
+   "authors": [
+    {
+     "name": "Tomislav  Bezmalinović"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bed744a7",
+   "_first_seen": "2027-01-01T07:56:51+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bed79e6f": {
+   "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+   "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+   "content_html": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \n \n\"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials,\" the company said in an advisory.",
+   "date_published": "2027-01-01T07:12:06+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuabpgWW_P8VyF_uVYeygyI5lNKB6wkjg_yOjtwMrpdc6TZ6ehnpPXfgOPgkR7RwYwOROtN96BbIF-UhxklIsOmjbRr5tBTpoByHb2_d5yvOCF7fyKUSUth9BgaH1Gz0bow2pF2TEQu0cp1mo8fxAT_2AJyLy0QWqmZWSW1_Tp9bHp6OXnU775w00e_xBI/s1600/1000136494.png"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bed79e6f",
+   "_first_seen": "2027-01-01T07:56:51+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bed79e68": {
+   "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+   "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+   "content_html": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. \n \nThe company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records and Zap configuration data between March 30 and July 27, 2026. It did not",
+   "date_published": "2027-01-01T07:12:06+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjVjoQWi8FlRBkkjeN8NKIswsJIN4xUiOiyX9V6mW8OgmzB0Zks3szkC598MAU6al8hk6oDyTwPi2iQdDNUfEy8Y6WH6O1JZr3T0hFH8KIO4TiovIMmtNV87RYprSbvebXRpq5-LfZ_hbqVzJTmypkDlSGU_I6VknzGBvYoXaFI6kSM9R2phlKShonKA46/s1600/1000136492.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bed79e68",
+   "_first_seen": "2027-01-01T07:56:51+00:00"
   }
  }
 }
