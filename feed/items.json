@@ -1,25 +1,12 @@
 {
- "updated": "2027-01-01T14:34:44+00:00",
+ "updated": "2027-01-01T15:27:08+00:00",
  "last_snapshot": {
   "item_count": 100,
   "oldest": "2026-12-31T02:37:09+00:00",
-  "newest": "2027-01-01T13:58:17+00:00",
-  "new_items": 2
+  "newest": "2027-01-01T15:00:58+00:00",
+  "new_items": 1
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71b86dc2ea": {
-   "title": "KI kann keine Dächer decken: Digitalminister Wildberger rät zur Lehre",
-   "url": "https://www.golem.de/news/ki-kann-keine-daecher-decken-digitalminister-wildberger-raet-zur-lehre-2612-216746.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216746-615950-615945_rc.jpg\" width=\"416\" height=\"234\" alt=\"216746-615950-615945_rc.jpg\">Der Digitalminister sieht im Handwerk einen vergleichsweise stabilen Weg durch den KI-Wandel. Studien stützen diese Einschätzung mit Einschränkungen. (<a href=\"https://www.golem.de/specials/karstenwildberger/\">Karsten Wildberger</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216746&amp;page=1&amp;ts=1798383001\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-27T14:52:08+00:00",
-   "authors": [
-    {
-     "name": "Andreas Donath"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b86dc2ea",
-   "_first_seen": "2026-12-27T15:06:52+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71b8615366": {
    "title": "Rogers warns of data breach impacting internet and TV customers",
    "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
@@ -31,19 +18,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b8615366",
-   "_first_seen": "2026-12-27T16:01:42+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b86c11b3": {
-   "title": "40C3: Warum verschlüsselte Gruppenchats trügerische Sicherheit bieten",
-   "url": "https://www.heise.de/news/40C3-Warum-verschluesselte-Gruppenchats-truegerische-Sicherheit-bieten-11572173.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/40C3-Warum-verschluesselte-Gruppenchats-truegerische-Sicherheit-bieten-11572173.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/3/7/3/Gegenhuber-Judmayer-99d4985d3af68ea1.jpeg\" alt=\"Gabriel Gegenhuber und Aljosha Judmayer bei ihrem Vortrag auf dem 40C3.\"></a></p><p>Auf dem 40C3 zeigten Forscher, dass Ende-zu-Ende-Verschlüsselung nicht vor Manipulation schützt – und warum Anbieter wie WhatsApp das Problem nicht lösen.</p>",
-   "date_published": "2026-12-27T15:12:31+00:00",
-   "authors": [
-    {
-     "name": "Stefan Krempl"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b86c11b3",
    "_first_seen": "2026-12-27T16:01:42+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e71b879b69f": {
@@ -6581,6 +6555,19 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bef7fd06",
    "_first_seen": "2027-01-01T14:34:44+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bd09cb38": {
+   "title": "Mutmaßlicher Cyberangriff: Landtage in Deutschland betroffen",
+   "url": "https://www.heise.de/news/Mutmasslicher-Cyberangriff-Landtage-in-Deutschland-betroffen-11574201.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Mutmasslicher-Cyberangriff-Landtage-in-Deutschland-betroffen-11574201.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/6/3/8/9/plenarsaal-landtag-brandenburg-68ea79f6d216c177.jpeg\" alt=\"\"></a></p><p>Mehrere Landtage sind möglicherweise indirekt von einem Hackerangriff betroffen. Brandenburg nahm einen Teil seiner Internetangebote vorsorglich vom Netz.</p>",
+   "date_published": "2027-01-01T15:00:58+00:00",
+   "authors": [
+    {
+     "name": "dpa"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bd09cb38",
+   "_first_seen": "2027-01-01T15:27:08+00:00"
   }
  }
 }
