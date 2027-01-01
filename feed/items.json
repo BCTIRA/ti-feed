@@ -1,25 +1,12 @@
 {
- "updated": "2027-01-01T11:14:19+00:00",
+ "updated": "2027-01-01T11:54:59+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-30T20:07:04+00:00",
-  "newest": "2027-01-01T10:52:09+00:00",
-  "new_items": 2
+  "oldest": "2026-12-30T21:25:18+00:00",
+  "newest": "2027-01-01T11:37:37+00:00",
+  "new_items": 3
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71b85e1f1b": {
-   "title": "Oxfam: Gebrauchte CDs und DVDs plötzlich wieder gefragt",
-   "url": "https://www.golem.de/news/oxfam-gebrauchte-cds-und-dvds-ploetzlich-wieder-gefragt-2612-216740.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216740-615899-615897_rc.jpg\" width=\"416\" height=\"234\" alt=\"216740-615899-615897_rc.jpg\">Die britische Hilfsorganisation Oxfam verkauft deutlich mehr gebrauchte CDs und DVDs. Maxell begrüßt die Zahlen, auch wenn sie nicht direkt für mehr eigene Aufträge sorgen. (<a href=\"https://www.golem.de/specials/compact-disc/\">CD</a>, <a href=\"https://www.golem.de/specials/audio-video/\">Audio/Video</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216740&amp;page=1&amp;ts=1798370462\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-27T11:29:25+00:00",
-   "authors": [
-    {
-     "name": "Andreas Donath"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b85e1f1b",
-   "_first_seen": "2026-12-27T11:36:06+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71b85137f3": {
    "title": "Industrieroboter: Kawasaki-Chef bremst den Hype um Humanoide",
    "url": "https://www.golem.de/news/industrieroboter-kawasaki-chef-bremst-den-hype-um-humanoide-2612-216745.html",
@@ -85,21 +72,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b853ac77",
-   "_first_seen": "2026-12-27T12:43:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b85c7cc9": {
-   "title": "Supercomputing gets trendy as the AI kids confront the same problems HPC boffins have been solving for decades",
-   "url": "https://www.theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276",
-   "content_html": "The 39th International Conference for High Performance Computing, Networking, Storage, and Analysis – aka SC26 – in Chicago in November pulled in a final count of 23,777 people. That's 44 percent more than last year's 16,499 in St Louis and still more than 30 percent above the old record of 18,104 set in Atlanta in 2024. So why the big jump? The famous Chicago deep dish pizza? Vienna all-beef hotdogs? Did we suddenly do a whole lot more science in 2026? Nope. I've been saying for years that HPC is not an application or a set of applications. HPC is a broad category of workloads that share a set of demanding characteristics: high computational intensity, fast time-to-solution and quality-of-solution requirements, and problems that cannot be efficiently run or scaled reliably on garden-variety compute infrastructure. The outcomes from HPC applications are critically important whether pushing the boundaries of pure science, discovering new materials, designing airplane wings, or making sure products are safe and effective. AI is one application within the HPC category. It's a very important one, yes, and will have a huge impact, but AI isn't a completely different \"thing\" as too many seem to think. I think most of the new SC attendees are from commercial AI and enterprise teams who have discovered that adding AI to their application mix ramps up compute infrastructure requirements (and costs) to painful levels. Many of them don't think of themselves as HPC in any way. But as they start running serious AI workloads, they are expanding into HPC whether they call it that or not. They flocked to SC26 to learn about the technology, techniques, and practices that the HPC community has been developing for decades. So what did they learn? On the floor, the new commercial attendees were mostly asking practical questions. How much power does this actually draw under load? Can I retrofit liquid cooling into the facility I already have, or do I need a new build? How do I get more useful work out of the GPUs I can actually get my hands on? Those are the same questions traditional HPC shops have been answering for years. High performance systems with AI accelerators are power hungry and the need for more juice is only growing. So the first lesson is that power is the final boss. Electricity has been the binding constraint on this kind of computing for at least twenty years. Far more organizations now feel this directly and understand that using it efficiently is critical. Nearly every watt a system draws turns into heat that has to be removed, so higher power density immediately becomes a cooling problem, a facility problem, and an operating-cost problem. Facility upgrades often take longer than the hardware lead time, and \"just buy more power\" is no longer a simple answer when grid interconnect times are measured in years. But as chips become more tolerant of higher temperatures, the need for expensive and power sucking chillers drops radically. Dry coolers are much less expensive to acquire and run, which improves both the capex and opex of a redesigned cooling infrastructure. That's why there were so many vendors pitching liquid cooling at SC26. This is no longer a niche topic for hyperscalers and national labs; it's going mainstream. The same is true for the narrower accelerator options that were more visible this year. None of them is going to displace general-purpose GPUs, but some of them offer better efficiency or simpler facility requirements on specific workloads. When fresh GPUs are scarce and expensive, those tradeoffs become worth measuring. Two other results from the conference reinforce why efficiency and operations matter more than raw scale for most of the new attendees. This excellent blog entry from ARC Compute highlights some recent research, including one analysis of 14 million GPU jobs across a dozen institutions that found roughly 90 percent used a single GPU and 99 percent stayed on one node. Most real work does not need massive multi-node clusters. An Nvidia study looking at reliability in mature GPU clusters found a small fraction of nodes cause a large fraction of the failures and nodes which fail more than once have a median time between failures of only about five days. Operational process matters more than the hardware badge. Both findings underline the same point: efficiency, right-sizing, and day-to-day operations are becoming more important than raw scale. I would add that operational efficiency skills, basic blocking, and tackling best practices performed on a rinse and repeat basis will go a long ways towards getting the most bang for the buck out of your infrastructure. Overall, SC26 looked less like a pure research conference and more like the place where a wider set of organizations came to learn how to run dense compute inside real power and facility limits. The constraints are not new. The number of people who have to live with them is. To me, that's the clearest takeaway from the record attendance, my meetings, and floor conversations. Additional footnote: In the run-up to SC26, I thought there was a better than even chance that we'd see anti-datacenter demonstrators attempting to disrupt the show. It seemed to me that this conference would have been the perfect target, no? But they didn’t show up. That's too bad. I was hoping to see how those arguments went over when confronted by people who actually understand the power and water numbers. Oh well, maybe next year. ®",
-   "date_published": "2026-12-27T11:50:01+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5313346&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b85c7cc9",
    "_first_seen": "2026-12-27T12:43:23+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e71b855125a": {
@@ -6716,6 +6688,59 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bee7f674",
    "_first_seen": "2027-01-01T11:14:19+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71befae6c5": {
+   "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+   "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+   "content_html": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no longer keep up with the pace of new application updates and releases, infrastructure changes, and",
+   "date_published": "2027-01-01T11:37:37+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiIw9b-L8QkocMTgsIrUYkcz1tBTZu4jhNIeT34U3Qipjdhm7tKFTAxzyM5D4dxLSdwojvQqAW4bnA1e5ShcyDwaAsjbpWKkiEyiJmG6nHuZdUhrRg_YiXcUkLFe6PuqCJlhBL4rD-aonmjQ0oLB-CkxyvcQw0PEyFZq2Lgyg-GNRSD2c5M-xzzcLMDwSo/s1600/breachlocks.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71befae6c5",
+   "_first_seen": "2027-01-01T11:54:59+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71befae6c1": {
+   "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+   "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+   "content_html": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-templates. \n \nThe cybersecurity company blamed the incident on an internal red team exercise and",
+   "date_published": "2027-01-01T11:37:37+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1UeENH2qg1X8_9Hw18tTMEMdPh2O3aTgxf5s5v18h6d6kuMY2zvGw3JjhLOsld8DiUrfOUdExcDsrmjrHM8n3ZfcT2pDHtUDgFS7o4AZeV6gcT_XeVRh4_M6FIc0OCrWgmckUiL6QK0ZM8y5V9Ylni3PV9j3q6dL3P3agv0yvlf_M3FYT4ZyN8gFevs2R/s1600/1000136522.png"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71befae6c1",
+   "_first_seen": "2027-01-01T11:54:59+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71befb5f72": {
+   "title": "NSA: US-Behörden wollen verbreitete Kryptografieverfahren schneller abschaffen",
+   "url": "https://www.golem.de/news/nsa-us-behoerden-wollen-verbreitete-kryptografieverfahren-schneller-abschaffen-2701-216861.html",
+   "content_html": "<img src=\"https://www.golem.de/2701/216861-616505-616503_rc.jpg\" width=\"416\" height=\"234\" alt=\"216861-616505-616503_rc.jpg\">Die USA erhöhen das Tempo beim Umstieg auf quantensichere Verschlüsselung. Das könnte auch Folgen für Kryptowährungen haben. (<a href=\"https://www.golem.de/specials/nsa/\">NSA</a>, <a href=\"https://www.golem.de/specials/datenschutz/\">Datenschutz</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216861&amp;page=1&amp;ts=1798802581\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2027-01-01T11:31:56+00:00",
+   "authors": [
+    {
+     "name": "Peter Steinlechner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71befb5f72",
+   "_first_seen": "2027-01-01T11:54:59+00:00"
   }
  }
 }
