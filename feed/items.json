@@ -1,90 +1,12 @@
 {
- "updated": "2027-01-01T16:58:19+00:00",
+ "updated": "2027-01-01T17:33:05+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-31T08:07:52+00:00",
-  "newest": "2027-01-01T16:36:49+00:00",
-  "new_items": 1
+  "oldest": "2026-12-31T08:22:11+00:00",
+  "newest": "2027-01-01T17:28:09+00:00",
+  "new_items": 2
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71b879b69f": {
-   "title": "(g+) Intelligente Robotik: Die nächste KI-Revolution könnte am Fließband stattfinden",
-   "url": "https://www.golem.de/news/intelligente-robotik-die-naechste-ki-revolution-koennte-am-fliessband-stattfinden-2612-216707.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216707-615658-615656_rc.jpg\" width=\"416\" height=\"234\" alt=\"216707-615658-615656_rc.jpg\">Bei Foxconn verkürzen intelligente Roboter die Montagezeiten, bei Siemens hat KI die Produktivität einer Verpackungslinie mehr als verdoppelt. Wie lernfähige Roboter schon heute die Produktivität steigern. Von The Editorial Board (<a href=\"https://www.golem.de/specials/ki/\">KI</a>, <a href=\"https://www.golem.de/specials/robots/\">Roboter</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216707&amp;page=1&amp;ts=1798390801\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-27T17:01:14+00:00",
-   "authors": [
-    {
-     "name": "The Editorial Board"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b879b69f",
-   "_first_seen": "2026-12-27T17:04:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b879dbff": {
-   "title": "IT-Sicherheitsvorfall bei Adesso: Auch Kunden werden informiert",
-   "url": "https://www.heise.de/news/IT-Sicherheitsvorfall-bei-Adesso-Auch-Kunden-werden-informiert-11572213.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/IT-Sicherheitsvorfall-bei-Adesso-Auch-Kunden-werden-informiert-11572213.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/3/9/3/JL14097-0635-1e707596d63581e8.jpeg\" alt=\"Blick auf den Hauptsitz von Adesso in Dortmund\"></a></p><p>Die IT-Beratung Adesso meldet einen Cyberangriff auf Projektmanagement-Tools. Auch Kunden und Behörden wurden informiert.</p>",
-   "date_published": "2026-12-27T16:59:34+00:00",
-   "authors": [
-    {
-     "name": "Niklas Engelking"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b879dbff",
-   "_first_seen": "2026-12-27T17:04:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b879dbfa": {
-   "title": "Kryptobörse Coinbase erleidet Cyberangriff",
-   "url": "https://www.heise.de/news/Waehrend-der-Weihnachtstage-Kryptoboerse-Coinbase-erleidet-Cyberangriff-11572151.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Waehrend-der-Weihnachtstage-Kryptoboerse-Coinbase-erleidet-Cyberangriff-11572151.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/3/6/2/shutterstock_2283269045-7e1f70dfd0caf83b.jpeg\" alt=\"Ether-Münzen vor Coinbase-Schriftzug\"></a></p><p>Unbekannte haben bei Coinbase Kryptowährung im Wert von vermutlich rund 86 Millionen US-Dollar entwendet.</p>",
-   "date_published": "2026-12-27T16:59:34+00:00",
-   "authors": [
-    {
-     "name": "Niklas Engelking"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b879dbfa",
-   "_first_seen": "2026-12-27T17:04:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b87f8c13": {
-   "title": "Nature.com seit Heiligabend offline: Verlag spricht von Sicherheitsvorfall",
-   "url": "https://www.heise.de/news/Nature-com-seit-Heiligabend-offline-Verlag-spricht-von-Sicherheitsvorfall-11572219.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Nature-com-seit-Heiligabend-offline-Verlag-spricht-von-Sicherheitsvorfall-11572219.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/3/9/6/Screenshot_2026-12-27_172500-6bf5fb3cc89e250f.png\" alt=\"Fehlermeldung 503 Service Unavailable von Springer Nature.\"></a></p><p>Seit Heiligabend sind Nature.com, Springer Nature Link und das Einreichungssystem Snapp nicht erreichbar. Der Verlag meldet einen Sicherheitsvorfall.</p>",
-   "date_published": "2026-12-27T17:25:28+00:00",
-   "authors": [
-    {
-     "name": "Kristina Beer"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b87f8c13",
-   "_first_seen": "2026-12-27T17:59:22+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b87f8c0f": {
-   "title": "Cyberangriff auf Adesso: Kundendaten betroffen",
-   "url": "https://www.heise.de/news/IT-Sicherheitsvorfall-bei-Adesso-Auch-Kunden-werden-informiert-11572213.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/IT-Sicherheitsvorfall-bei-Adesso-Auch-Kunden-werden-informiert-11572213.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/3/9/3/JL14097-0635-1e707596d63581e8.jpeg\" alt=\"Blick auf den Hauptsitz von Adesso in Dortmund\"></a></p><p>Die IT-Beratung Adesso meldet einen Cyberangriff auf Projektmanagement-Tools. Auch Kunden und Behörden wurden informiert.</p>",
-   "date_published": "2026-12-27T17:25:28+00:00",
-   "authors": [
-    {
-     "name": "Niklas Engelking"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b87f8c0f",
-   "_first_seen": "2026-12-27T17:59:22+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b879501a": {
-   "title": "FreakHosting LTD security breach: entire customer database copied",
-   "url": "https://databreaches.net/2026/12/27/freakhosting-ltd-security-breach-entire-customer-database-copied/",
-   "content_html": "A reader alerted us to this breach notification on FreakHosting’s Discord server: ||@everyone||: **Security breach at FREAKHOSTING: please change your passwords** On Saturday 26 December 2026, someone broke into our systems and copied our customer database. If you have or had an account with us, your details were in it. I’m sorry. **What was copied**...",
-   "date_published": "2026-12-27T17:05:40+00:00",
-   "authors": [
-    {
-     "name": "Dissent"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b879501a",
-   "_first_seen": "2026-12-27T17:59:22+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71b87ca3c3": {
    "title": "EUDI-Wallet: D-You vorerst \"einfach nur eine teure App\"",
    "url": "https://www.golem.de/news/eudi-wallet-d-you-vorerst-einfach-nur-eine-teure-app-2612-216750.html",
@@ -6544,6 +6466,32 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bd013ceb",
    "_first_seen": "2027-01-01T16:58:19+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bd04459d": {
+   "title": "Stromerzeugung 2026: Solar überholt Kohle knapp",
+   "url": "https://www.heise.de/news/Stromerzeugung-2026-Solar-ueberholt-Kohle-knapp-11574223.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Stromerzeugung-2026-Solar-ueberholt-Kohle-knapp-11574223.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/6/4/0/1/solar-a25247d8fcb61107-547f3af9ad59f225.jpeg\" alt=\"\"></a></p><p>Photovoltaikanlagen haben 2026 in Deutschland etwas mehr Strom erzeugt als Braun- und Steinkohlekraftwerke zusammen. Teures Gas trieb den Strompreis nach oben.</p>",
+   "date_published": "2027-01-01T17:28:09+00:00",
+   "authors": [
+    {
+     "name": "Sebastian Trepesch"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bd04459d",
+   "_first_seen": "2027-01-01T17:33:05+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bd044595": {
+   "title": "Cyberangriff auf französische Ausweisbehörde",
+   "url": "https://www.heise.de/news/Cyberangriff-auf-franzoesische-Auweisbehoerde-11574219.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/Cyberangriff-auf-franzoesische-Auweisbehoerde-11574219.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/6/3/9/9/shutterstock_1868503645-7434609724a2833a.jpeg\" alt=\"\"></a></p><p>Frankreichs Behörde für Ausweise und Führerscheine hat ihre Onlinedienste abgeschaltet. Ein Angreifer bietet angeblich 45 GByte erbeutete Daten an.</p>",
+   "date_published": "2027-01-01T17:28:09+00:00",
+   "authors": [
+    {
+     "name": "Ulrich Wolf"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bd044595",
+   "_first_seen": "2027-01-01T17:33:05+00:00"
   }
  }
 }
