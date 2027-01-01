@@ -1,25 +1,12 @@
 {
- "updated": "2027-01-01T04:50:26+00:00",
+ "updated": "2027-01-01T06:43:35+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-30T17:08:23+00:00",
-  "newest": "2027-01-01T04:05:48+00:00",
-  "new_items": 1
+  "oldest": "2026-12-30T17:39:17+00:00",
+  "newest": "2027-01-01T06:31:51+00:00",
+  "new_items": 2
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71b84b649f": {
-   "title": "Widerstand in Wenzenbach: Wie sich ein Dorf gegen ein KI-Rechenzentrum wehrte",
-   "url": "https://www.golem.de/news/widerstand-in-wenzenbach-wie-sich-ein-dorf-gegen-ein-ki-rechenzentrum-wehrte-2612-216637.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216637-615320-615318_rc.jpg\" width=\"416\" height=\"234\" alt=\"216637-615320-615318_rc.jpg\">In Wenzenbach ist ein 300-Megawatt-Rechenzentrum vorerst gescheitert. Warum der Protest in Deutschland immer lauter wird und welche Rolle die Bürgerinitiative in Wenzenbach spielte. Ein Bericht von Markus Feilner (<a href=\"https://www.golem.de/specials/rechenzentrum/\">Rechenzentrum</a>, <a href=\"https://www.golem.de/specials/webservice/\">Web Service</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216637&amp;page=1&amp;ts=1798353002\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-27T06:36:36+00:00",
-   "authors": [
-    {
-     "name": "Markus Feilner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b84b649f",
-   "_first_seen": "2026-12-27T06:47:27+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71b84a9d96": {
    "title": "Missing Link: Smart Meter eingebaut, Daten gesperrt – Transparenz Fehlanzeige",
    "url": "https://www.heise.de/hintergrund/Missing-Link-Smart-Meter-eingebaut-Daten-gesperrt-Transparenz-Fehlanzeige-11571583.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -6699,6 +6686,39 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bedbb021",
    "_first_seen": "2027-01-01T04:50:26+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bed247eb": {
+   "title": "The Audacity bei MagentaTV: Große Egos im Silicon Valley - was gibt's sonst Neues?",
+   "url": "https://www.golem.de/news/the-audacity-bei-magentatv-grosse-egos-im-silicon-valley-was-gibt-s-sonst-neues-2701-216579.html",
+   "content_html": "<img src=\"https://www.golem.de/2701/216579-615036-615033_rc.jpg\" width=\"416\" height=\"234\" alt=\"216579-615036-615033_rc.jpg\">Wenn es um die Tech-Elite geht, hat die Realität die Satire längst eingeholt. So wird das skrupellose Treiben der Unsympathen in The Audacity zur reinen Geduldsprobe. Von Peter Osteried (<a href=\"https://www.golem.de/specials/filme-und-serien/\">Filme &amp; Serien</a>, <a href=\"https://www.golem.de/specials/streaming/\">Streaming</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216579&amp;page=1&amp;ts=1798785002\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2027-01-01T06:31:51+00:00",
+   "authors": [
+    {
+     "name": "Peter Osteried"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bed247eb",
+   "_first_seen": "2027-01-01T06:43:35+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bed3158e": {
+   "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+   "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+   "content_html": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. \n \nThe agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by January 3, 2027. \n \n\"",
+   "date_published": "2027-01-01T06:20:36+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7O1aGK3luR-c9ly2jscK75gsqDt-J8Qy82kUw_dK_hIdKvrmHNvqv4rXaE3Fqx7q7hIFStSaXE6dUl-LJNF68dflpclMXD8fxHhxVIF27yULXvrTw0DeFY8ecsy5q8BjDLeHV2UrkT39GZ51-SDfiC0r6xd-bQ321z0ccXVOclXZjx2dJMTcVJLJ9Gwoh/s1600/1000136446.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bed3158e",
+   "_first_seen": "2027-01-01T06:43:35+00:00"
   }
  }
 }
