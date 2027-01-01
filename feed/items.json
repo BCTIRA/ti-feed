@@ -1,64 +1,12 @@
 {
- "updated": "2027-01-01T09:36:56+00:00",
+ "updated": "2027-01-01T11:14:19+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-30T19:09:26+00:00",
-  "newest": "2027-01-01T09:24:40+00:00",
-  "new_items": 3
+  "oldest": "2026-12-30T20:07:04+00:00",
+  "newest": "2027-01-01T10:52:09+00:00",
+  "new_items": 2
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71b85b6135": {
-   "title": "Gewinne in Chinas Autobranche brechen um fast 30 Prozent ein",
-   "url": "https://www.heise.de/news/Gewinne-in-Chinas-Autobranche-brechen-um-fast-30-Prozent-ein-11572033.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Gewinne-in-Chinas-Autobranche-brechen-um-fast-30-Prozent-ein-11572033.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/3/0/3/XPeng_P7_Dirk_Kunde-3ab74f7abae1a551__1_-518a21422328a823.jpeg\" alt=\"Ein Elektroauto XPeng P7 steht an einer Ladesäule.\"></a></p><p>China exportiert Rekordmengen an Autos, doch auf dem Heimatmarkt steckt die Branche in der Krise. Das hinterlässt Spuren in den Bilanzen.</p>",
-   "date_published": "2026-12-27T10:21:59+00:00",
-   "authors": [
-    {
-     "name": "dpa"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b85b6135",
-   "_first_seen": "2026-12-27T10:30:11+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b85b64aa": {
-   "title": "Volkswagen und Xpeng: Chinesische VWs könnten nach Deutschland kommen",
-   "url": "https://www.golem.de/news/volkswagen-und-xpeng-chinesische-vws-koennten-nach-deutschland-kommen-2612-216739.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216739-615891-615889_rc.jpg\" width=\"416\" height=\"234\" alt=\"216739-615891-615889_rc.jpg\">VW prüft, in China entwickelte Autos nach Europa zu holen. Damit könnten in Deutschland zwei technische VW-Welten nebeneinander stehen. (<a href=\"https://www.golem.de/specials/volkswagen/\">VW</a>, <a href=\"https://www.golem.de/specials/elektroauto/\">Elektroauto</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216739&amp;page=1&amp;ts=1798366562\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-27T10:21:49+00:00",
-   "authors": [
-    {
-     "name": "Andreas Donath"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b85b64aa",
-   "_first_seen": "2026-12-27T10:30:11+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b844e8c3": {
-   "title": "Tanium Converge 2026: Dem KI-Wildwuchs begegnen",
-   "url": "https://www.heise.de/hintergrund/Tanium-Converge-2026-Dem-KI-Wildwuchs-begegnen-11571853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/Tanium-Converge-2026-Dem-KI-Wildwuchs-begegnen-11571853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/2/1/2/taniumpodc_overlay_analyse-93067434e4b0cb66.jpeg\" alt=\"Tanium-CTO Harman Kaur mit Podcaster Steven Bartlett auf der Tanium Converge 2026\"></a></p><p>Endpoint-Security-Spezialist Tanium nutzte seine Hauskonferenz, um Kurs in Richtung Agentic Defense zu setzen. Das hat auch mit den Usern zu tun. Ein Rückblick.</p>",
-   "date_published": "2026-12-27T10:01:56+00:00",
-   "authors": [
-    {
-     "name": "Ben Schwan"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b844e8c3",
-   "_first_seen": "2026-12-27T10:30:11+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b8464325": {
-   "title": "Universitäten: China setzt auf KI-Studiengänge statt auf Geisteswissenschaften",
-   "url": "https://www.golem.de/news/universitaeten-china-setzt-auf-ki-studiengaenge-statt-auf-geisteswissenschaften-2612-216741.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216741-615907-615905_rc.jpg\" width=\"416\" height=\"234\" alt=\"216741-615907-615905_rc.jpg\">Chinas Führung will bei Technik an den USA vorbeiziehen. Um das zu ermöglichen, sollen die Absolventenzahlen technischer Studiengänge steigen. (<a href=\"https://www.golem.de/specials/bildung/\">Bildung</a>, <a href=\"https://www.golem.de/specials/robots/\">Roboter</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216741&amp;page=1&amp;ts=1798364342\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-27T09:43:11+00:00",
-   "authors": [
-    {
-     "name": "Johannes Hiltscher"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b8464325",
-   "_first_seen": "2026-12-27T10:30:11+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71b85e1f1b": {
    "title": "Oxfam: Gebrauchte CDs und DVDs plötzlich wieder gefragt",
    "url": "https://www.golem.de/news/oxfam-gebrauchte-cds-und-dvds-ploetzlich-wieder-gefragt-2612-216740.html",
@@ -70,58 +18,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b85e1f1b",
-   "_first_seen": "2026-12-27T11:36:06+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b85880e4": {
-   "title": "Hackintosh 2.0: Projekt bringt MacOS 27 auf Raspberry Pi 5 und Ampere-CPU",
-   "url": "https://www.golem.de/news/hackintosh-2-0-projekt-bringt-macos-27-auf-raspberry-pi-5-und-ampere-cpu-2612-216742.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216742-615911-615909_rc.jpg\" width=\"416\" height=\"234\" alt=\"216742-615911-615909_rc.jpg\">Der Hackintosh ist doch nicht tot: Mit KI bringen Entwickler Apples Betriebssystem auf den Raspberry Pi 5 sowie weitere ARM-Plattformen. (<a href=\"https://www.golem.de/specials/macos/\">MacOS</a>, <a href=\"https://www.golem.de/specials/apple/\">Apple</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216742&amp;page=1&amp;ts=1798369081\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-27T10:59:58+00:00",
-   "authors": [
-    {
-     "name": "Johannes Hiltscher"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b85880e4",
-   "_first_seen": "2026-12-27T11:36:06+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b8592d96": {
-   "title": "KI-Hinweise treiben Anrufe beim Giftnotruf in die Höhe",
-   "url": "https://www.heise.de/news/KI-Hinweise-treiben-Anrufe-beim-Giftnotruf-in-die-Hoehe-11572047.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/KI-Hinweise-treiben-Anrufe-beim-Giftnotruf-in-die-Hoehe-11572047.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/3/1/0/shutterstock_1146470141-690e061e1b7fb83f.jpeg\" alt=\"Gift in einer Flasche mit Zettel, auf dem ein Totenkopf gemalt ist\"></a></p><p>Bei Fragen zu Pflanzen, Nahrung oder Chemikalien wird oft KI befragt. Das hat deutliche Auswirkungen für die Experten beim Giftnotruf.</p>",
-   "date_published": "2026-12-27T10:50:49+00:00",
-   "authors": [
-    {
-     "name": "dpa"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b8592d96",
-   "_first_seen": "2026-12-27T11:36:06+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b8592d94": {
-   "title": "Preiskampf und schwache Nachfrage belasten Chinas Autohersteller",
-   "url": "https://www.heise.de/news/Gewinne-in-Chinas-Autobranche-brechen-um-fast-30-Prozent-ein-11572033.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Gewinne-in-Chinas-Autobranche-brechen-um-fast-30-Prozent-ein-11572033.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/3/0/3/XPeng_P7_Dirk_Kunde-3ab74f7abae1a551__1_-518a21422328a823.jpeg\" alt=\"Ein Elektroauto XPeng P7 steht an einer Ladesäule.\"></a></p><p>China exportiert Rekordmengen an Autos, doch auf dem Heimatmarkt steckt die Branche in der Krise. Das hinterlässt Spuren in den Bilanzen.</p>",
-   "date_published": "2026-12-27T10:50:49+00:00",
-   "authors": [
-    {
-     "name": "dpa"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b8592d94",
-   "_first_seen": "2026-12-27T11:36:06+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b859f519": {
-   "title": "Versicherungsschutz fehlt oft: Luxusyachten im Visier von Hackern",
-   "url": "https://www.golem.de/news/versicherungsschutz-fehlt-oft-luxusyachten-im-visier-von-hackern-2612-216738.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216738-615875-615873_rc.jpg\" width=\"416\" height=\"234\" alt=\"216738-615875-615873_rc.jpg\">Auch auf hoher See sind Luxusyachten nicht vor digitalen Angriffen wie Erpressung, Schadsoftware und manipulierter Navigation sicher. (<a href=\"https://www.golem.de/specials/cybercrime/\">Cybercrime</a>, <a href=\"https://www.golem.de/specials/malware/\">Malware</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216738&amp;page=1&amp;ts=1798367762\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-27T10:40:24+00:00",
-   "authors": [
-    {
-     "name": "Andreas Donath"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b859f519",
    "_first_seen": "2026-12-27T11:36:06+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e71b85137f3": {
@@ -6787,6 +6683,39 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71beef86dc",
    "_first_seen": "2027-01-01T09:36:56+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bee6debb": {
+   "title": "Theoretische Physik: OpenAI findet Hinweise auf unendlich viele mögliche Zukünfte",
+   "url": "https://www.golem.de/news/theoretische-physik-openai-findet-hinweise-auf-unendlich-viele-moegliche-zukuenfte-2701-216860.html",
+   "content_html": "<img src=\"https://www.golem.de/2701/216860-616509-616507_rc.jpg\" width=\"416\" height=\"234\" alt=\"216860-616509-616507_rc.jpg\">Eine KI von OpenAI liefert potenziell bahnbrechende Erkenntnisse zu Einsteins Relativitätstheorie und weiteren großen Rätseln der Wissenschaft. (<a href=\"https://www.golem.de/specials/openai/\">OpenAI</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216860&amp;page=1&amp;ts=1798800602\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2027-01-01T10:52:09+00:00",
+   "authors": [
+    {
+     "name": "Peter Steinlechner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bee6debb",
+   "_first_seen": "2027-01-01T11:14:19+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bee7f674": {
+   "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+   "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+   "content_html": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. \n \n\"We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and fraud,\" the artificial",
+   "date_published": "2027-01-01T10:38:30+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQxKnpX6dxunqysy-rtmzJUg6IOMq0YPOlTHRW3TC0e4x0dCK87oXUcoz-FHNtOm4qUyfDVivu3FdxJ1-V4NOefRoWSh1zhGx8ZOUAuPJSRAI275nPDNPOl9R03Fkz-HSYqNwh0p85w2lNAakMEEiqN8HYLtlLJ9OWu2kSs9s-Pihjw8oFHE8TEP0lpRM7/s1600/1000136519.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bee7f674",
+   "_first_seen": "2027-01-01T11:14:19+00:00"
   }
  }
 }
