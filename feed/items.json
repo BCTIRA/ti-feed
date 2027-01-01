@@ -1,25 +1,12 @@
 {
- "updated": "2026-12-31T21:09:13+00:00",
+ "updated": "2027-01-01T02:44:12+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-30T16:43:28+00:00",
-  "newest": "2026-12-31T21:06:47+00:00",
-  "new_items": 3
+  "oldest": "2026-12-30T17:03:30+00:00",
+  "newest": "2027-01-01T02:16:48+00:00",
+  "new_items": 1
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71b823e212": {
-   "title": "VR-Brillen im Jahresrückblick – Was die Generation 2026 leistet",
-   "url": "https://www.heise.de/hintergrund/VR-Brillen-im-Jahresrueckblick-Was-die-Generation-2026-leistet-11570269.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/hintergrund/VR-Brillen-im-Jahresrueckblick-Was-die-Generation-2026-leistet-11570269.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/4/4/1/01-Pico_Space_Pro_overlay_analyse-dcdd33ff8bc9bb97.jpeg\" alt=\"MR-Brille Pico Space Pro mit zusammengefalteter Kopfhalterung und Anschlusskabel auf Hand.\"></a></p><p>Valve bringt „Half-Life: Alyx“ auf einen Mobile-Chip, während Pimax selbst teure Grafikkarten herausfordert. Was aktuelle VR- und Mixed-Reality-Brillen leisten.</p>",
-   "date_published": "2026-12-26T23:15:21+00:00",
-   "authors": [
-    {
-     "name": "Josef Erl"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b823e212",
-   "_first_seen": "2026-12-26T23:32:56+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71b84b649f": {
    "title": "Widerstand in Wenzenbach: Wie sich ein Dorf gegen ein KI-Rechenzentrum wehrte",
    "url": "https://www.golem.de/news/widerstand-in-wenzenbach-wie-sich-ein-dorf-gegen-ein-ki-rechenzentrum-wehrte-2612-216637.html",
@@ -6677,6 +6664,26 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bebfca11",
    "_first_seen": "2026-12-31T21:09:13+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bec20cec": {
+   "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+   "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+   "content_html": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. \n \nAI is making things messier in both directions. Researchers are finding bugs faster, criminals are",
+   "date_published": "2027-01-01T02:16:48+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPnbazKB4VuY65Vp3PzRDbZ_N-Cb41YjnQHlH71q8Ppv53zFqj6GV_R__oApE0bqlxXKVsCsK1eYpu5U9Y_EfMOvlbYzHZ2Gu4WWjZXlcNeGmXkb93VtdZQx_dMCsaZycT2pAsLoCWo2QdVD-4wDG4D4HqscmHisS4CXYQog7-4uSEkfnpOj-B6Y0SaLsR/s1600/tt-day.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bec20cec",
+   "_first_seen": "2027-01-01T02:44:12+00:00"
   }
  }
 }
