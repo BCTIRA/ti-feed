@@ -1,79 +1,12 @@
 {
- "updated": "2027-01-01T11:54:59+00:00",
+ "updated": "2027-01-01T12:39:58+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-30T21:25:18+00:00",
-  "newest": "2027-01-01T11:37:37+00:00",
-  "new_items": 3
+  "oldest": "2026-12-30T22:06:16+00:00",
+  "newest": "2027-01-01T12:01:01+00:00",
+  "new_items": 1
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71b85137f3": {
-   "title": "Industrieroboter: Kawasaki-Chef bremst den Hype um Humanoide",
-   "url": "https://www.golem.de/news/industrieroboter-kawasaki-chef-bremst-den-hype-um-humanoide-2612-216745.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216745-615923-615921_rc.jpg\" width=\"416\" height=\"234\" alt=\"216745-615923-615921_rc.jpg\">Kawasaki-Chef Hashimoto zweifelt am Fabriknutzen humanoider Roboter und setzt vorerst auf Spezialmaschinen mit klaren Aufgaben. (<a href=\"https://www.golem.de/specials/kawasaki/\">Kawasaki</a>, <a href=\"https://www.golem.de/specials/robots/\">Roboter</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216745&amp;page=1&amp;ts=1798374241\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-27T12:31:08+00:00",
-   "authors": [
-    {
-     "name": "Andreas Donath"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b85137f3",
-   "_first_seen": "2026-12-27T12:43:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b8522e05": {
-   "title": "heise-Angebot: c’t-Webinar: Die faszinierende Welt der Quantenphysik verstehen",
-   "url": "https://www.heise.de/news/c-t-Webinar-Die-faszinierende-Welt-der-Quantenphysik-verstehen-11560093.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/c-t-Webinar-Die-faszinierende-Welt-der-Quantenphysik-verstehen-11560093.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/3/0/8/Quantenphysik-ticker-1920x1080-63e19aef4e7b3a46.png\" alt=\"Stilisierte Darstellung eines Atoms mit einer roten Kugel im Zentrum und mehreren farbigen Kugeln auf elliptischen Bahnen.\"></a></p><p>Entdecken Sie die faszinierende Welt der Quantenphysik! Das Webinar führt kompakt durch die Grundlagen, von Schrödingers Katze bis zum Quantencomputer.</p>",
-   "date_published": "2026-12-27T12:19:32+00:00",
-   "authors": [
-    {
-     "name": "Dr. Sabrina Patsch"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b8522e05",
-   "_first_seen": "2026-12-27T12:43:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b8522e01": {
-   "title": "KI schickt immer mehr Menschen zum Giftnotruf",
-   "url": "https://www.heise.de/news/KI-Hinweise-treiben-Anrufe-beim-Giftnotruf-in-die-Hoehe-11572047.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/KI-Hinweise-treiben-Anrufe-beim-Giftnotruf-in-die-Hoehe-11572047.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/3/1/0/shutterstock_1146470141-690e061e1b7fb83f.jpeg\" alt=\"Gift in einer Flasche mit Zettel, auf dem ein Totenkopf gemalt ist\"></a></p><p>Bei Fragen zu Pflanzen, Nahrung oder Chemikalien wird oft KI befragt. Das hat deutliche Auswirkungen für die Experten beim Giftnotruf.</p>",
-   "date_published": "2026-12-27T12:19:32+00:00",
-   "authors": [
-    {
-     "name": "dpa"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b8522e01",
-   "_first_seen": "2026-12-27T12:43:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b8531d02": {
-   "title": "GPS-Spoofing: Russische Hacker sollen Daten von mehr als 2000 britischen Flügen manipuliert haben",
-   "url": "https://www.spiegel.de/netzwelt/gps-spoofing-russische-hacker-sollen-daten-von-mehr-als-2000-britischen-fluegen-manipuliert-haben-a-68499bd3-c7cf-41e2-ae48-a8a0288dc216#ref=rss",
-   "content_html": "Ein Flugzeug über Bulgarien wurde über der Krim angezeigt: Hacker haben einem Bericht zufolge im Laufe des Jahres die GPS-Daten zahlreicher Flüge britischer Airlines verändert. Womöglich hatten sie aber andere Ziele.",
-   "date_published": "2026-12-27T12:07:28+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://cdn.prod.www.spiegel.de/images/58066e12-1875-491f-bc85-c4af27012145_w520_r2.08_fpx52.66_fpy55.01.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b8531d02",
-   "_first_seen": "2026-12-27T12:43:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b853ac77": {
-   "title": "Weltraum: Curiosity nun längste Mission auf fremdem Planeten",
-   "url": "https://www.golem.de/news/weltraum-curiosity-nun-laengste-mission-auf-fremdem-planeten-2612-216744.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216744-615919-615917_rc.jpg\" width=\"416\" height=\"234\" alt=\"216744-615919-615917_rc.jpg\">Mehr als 14 Jahre nach der Landung macht der Mars-Rover Curiosity noch immer neue Entdeckungen - und übertrifft jetzt die Missionsdauer eines Vorgängers. (<a href=\"https://www.golem.de/specials/curiosity/\">Curiosity</a>, <a href=\"https://www.golem.de/specials/nasa/\">Nasa</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216744&amp;page=1&amp;ts=1798372262\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-27T12:00:31+00:00",
-   "authors": [
-    {
-     "name": "Johannes Hiltscher"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b853ac77",
-   "_first_seen": "2026-12-27T12:43:23+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71b855125a": {
    "title": "Computer Crime Penalties: Maximum Prison Terms for Hacking by Country",
    "url": "https://databreaches.net/2026/12/27/computer-crime-penalties-maximum-prison-terms-for-hacking-by-country/",
@@ -6741,6 +6674,19 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71befb5f72",
    "_first_seen": "2027-01-01T11:54:59+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bef8f837": {
+   "title": "Netz: Ausgerechnet 4chan verbietet Pornos mit realen Menschen",
+   "url": "https://www.golem.de/news/netz-ausgerechnet-4chan-verbietet-pornos-mit-realen-menschen-2701-216863.html",
+   "content_html": "<img src=\"https://www.golem.de/2606/209849-582904-582902_rc.jpg\" width=\"0\" height=\"0\" alt=\"209849-582904-582902_rc.jpg\">Ein neues Gesetz in Kalifornien dürfte das für seine ungefilterte Internetkultur bekannte Imageboard 4chan zum Umdenken gezwungen haben. (<a href=\"https://www.golem.de/specials/jugendschutz/\">Jugendschutz</a>, <a href=\"https://www.golem.de/specials/zensur/\">Zensur</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216863&amp;page=1&amp;ts=1798804681\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2027-01-01T12:01:01+00:00",
+   "authors": [
+    {
+     "name": "Peter Steinlechner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bef8f837",
+   "_first_seen": "2027-01-01T12:39:58+00:00"
   }
  }
 }
