@@ -1,9 +1,9 @@
 {
- "updated": "2027-01-01T16:14:38+00:00",
+ "updated": "2027-01-01T16:58:19+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-31T06:17:17+00:00",
-  "newest": "2027-01-01T15:29:52+00:00",
+  "oldest": "2026-12-31T08:07:52+00:00",
+  "newest": "2027-01-01T16:36:49+00:00",
   "new_items": 1
  },
  "items": {
@@ -44,19 +44,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b879dbfa",
-   "_first_seen": "2026-12-27T17:04:23+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b87ab223": {
-   "title": "Vodafone data breach exposes banking details of some UK customers",
-   "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-   "content_html": "<p><img src=\"https://www.bleepstatic.com/content/hl-images/2025/06/05/Vodafone.jpg\" alt=\"Vodafone.jpg\"></p>Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
-   "date_published": "2026-12-27T16:50:31+00:00",
-   "authors": [
-    {
-     "name": "Lawrence Abrams"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b87ab223",
    "_first_seen": "2026-12-27T17:04:23+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e71b87f8c13": {
@@ -6542,6 +6529,21 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bd0f4f0f",
    "_first_seen": "2027-01-01T16:14:38+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bd013ceb": {
+   "title": "Meet Blood, an agent-first programming language coders actually enjoy",
+   "url": "https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776",
+   "content_html": "Hand coding was declared obsolete in 2026, and human code review may be the next to fall to AI’s omnivorous autocomplete, but – oh, the irony – programming languages themselves are now a hotbed of activity. It's equally ironic that Blood, a programming language built specifically for AI agents, is now rapidly growing in popularity among us meat proxies. “Blood might be the first programming language in history where developers are shipping working apps overnight without knowing a single line of [the code’s] syntax,” said Google AI developer Muhammad Farooq on his Pragmatic Engineering YouTube channel. Debuting December 22, Blood has already garnered over 31,000 stars on GitHub. The newly minted Bloodbath directory lists 242 apps that have already been built using Blood, including a download manager, a markdown editor, a transcriber, and games aplenty. Using Blood “is the most fun I've had building a desktop application in 20 years,” wrote longtime developer Geoffrey Huntley in an X post. 'A stupidly fast language' Blood is largely the creation of Kit Langton, a developer at Anomaly who also created the OpenCode coding agent for the company. The language is still in an “early pre-alpha stage” of gestation, according to its website, and so shouldn’t be used anywhere near production servers. The encryption support and ownership models aren’t shipshape. And don’t even think about backward compatibility before the still-unscheduled 1.0 release. But these limitations didn’t stop Anomaly coming with the marketing guns a-blazin’, labeling it “a stupidly fast language for building anything” and promoting it with an unapologetically AI-generated video. Blood’s terminal engine is 50% faster than Libghostty, the video claimed. Benchmarks also showed a Blood app decoding a PNG image 3.24 times faster (272.1 ms vs. 882.2 ms) than the standard libpng C library at the same task (though other benchmarks were more “noisy,” Anomaly admits). Blood also produces compact code. A GameBoy emulator that Langton built is only 563 KB – smaller than its own icon, he reported in the promotional video. A language focused on agents Under the hood, Blood uses the same LLVM that Rust and C deploy to compile code. It combines compile-time memory safety with built-in verification — including refinement types, property tests, and finite model checking. It also bakes in structured concurrency, requiring neither garbage collection nor Rust-style lifetime annotations. What sets Blood apart from earlier languages is that users aren’t expected to write the syntax itself (though some do); instead, they are expected to task the agent to do the job. No more worries about forgetting a semicolon, or understanding the syntactic difference between an assignment and an equality statement. “We don’t read the code. We don’t write the code, give or take,” Langton told a YouTube interviewer. Each compiler release ships with a SKILL.md file for agents to consult. The command line also detects when agents are driving it (via the CLI’s environment variables) and automatically switches to plain, compact output. It can generate a blood map outlining the directory structure, while blood show pulls up specific function signatures, definitions, and callers. With humans no longer fat-fingering the code, the agents can get immediate feedback on their proposed changes thanks to \"blood check,\" an incremental check that can take as little as about 0.2 seconds on a multi-million-line repository. Blood uses content-addressed caching to test only the code that has changed or whose dependencies have changed. It remains to be determined how much of Blood’s edge comes from its inherent design versus how much is due to a modern rewrite on top of the LLVM interface. Astral founder and author of the Python Ruff linter Charlie Marsh reported rewriting a Python parser in Blood and found it to run 1.5 times faster than the original. He rewrote it again in Rust, which was 2 times faster than the original. “You can just do this forever,” he wrote on X. Welcome to the programming language wars for the post-coding era. ®",
+   "date_published": "2027-01-01T16:36:49+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://image.theregister.com/?imageId=5318780&amp;width=1600"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bd013ceb",
+   "_first_seen": "2027-01-01T16:58:19+00:00"
   }
  }
 }
