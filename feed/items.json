@@ -1,40 +1,12 @@
 {
- "updated": "2027-01-01T19:20:20+00:00",
+ "updated": "2027-01-01T22:30:18+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-31T08:36:35+00:00",
-  "newest": "2027-01-01T19:18:57+00:00",
-  "new_items": 2
+  "oldest": "2026-12-31T08:59:09+00:00",
+  "newest": "2027-01-01T22:08:15+00:00",
+  "new_items": 1
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71b88b80fd": {
-   "title": "GPS-Spoofing: Russische Hacker sollen Daten von mehr als 2000 Flügen britischer Airlines manipuliert haben",
-   "url": "https://www.spiegel.de/netzwelt/gps-spoofing-russische-hacker-sollen-daten-von-mehr-als-2000-fluegen-britischer-airlines-manipuliert-haben-a-68499bd3-c7cf-41e2-ae48-a8a0288dc216#ref=rss",
-   "content_html": "Ein Flugzeug über Bulgarien wurde über der Krim angezeigt: Hacker haben einem Bericht zufolge im Laufe des Jahres die GPS-Daten zahlreicher Flüge britischer Airlines verändert. Womöglich hatten sie aber andere Ziele.",
-   "date_published": "2026-12-27T20:02:01+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://cdn.prod.www.spiegel.de/images/58066e12-1875-491f-bc85-c4af27012145_w520_r2.08_fpx52.66_fpy55.01.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b88b80fd",
-   "_first_seen": "2026-12-27T20:29:52+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b88b83a4": {
-   "title": "40C3: Warum die EU-Staaten die EUDI-Wallet-Frist gerissen haben",
-   "url": "https://www.heise.de/news/40C3-Warum-die-EU-Staaten-die-EUDI-Wallet-Frist-gerissen-haben-11572233.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/40C3-Warum-die-EU-Staaten-die-EUDI-Wallet-Frist-gerissen-haben-11572233.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/4/0/3/bianca-ee132e8241c6257a.jpeg\" alt=\"Vortragsfolie von Bianca Kastl auf dem 40C3 zur EUDI-Wallet\"></a></p><p>Bianca Kastl erklärt auf dem 40C3, warum die EU-Staaten die EUDI-Wallet-Frist verpasst haben und was bei Funktionen und Zertifizierung noch offen ist.</p>",
-   "date_published": "2026-12-27T20:01:50+00:00",
-   "authors": [
-    {
-     "name": "Dr. Volker Zota"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b88b83a4",
-   "_first_seen": "2026-12-27T20:29:52+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71b8994983": {
    "title": "Eudi-Wallet D-You: Wie sich digitale Identitäten stehlen lassen",
    "url": "https://www.golem.de/news/eudi-wallet-d-you-wie-sich-digitale-identitaeten-stehlen-lassen-2612-216754.html",
@@ -6492,6 +6464,19 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bd13203d",
    "_first_seen": "2027-01-01T19:20:20+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bd2f89a3": {
+   "title": "Friday Squid Blogging: New Information on Prehistoric Squid Ancestors",
+   "url": "https://www.schneier.com/blog/archives/2027/01/friday-squid-blogging-new-information-on-prehistoric-squid-ancestors.html",
+   "content_html": "<p><a href=\"https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/\">Interesting</a> article.</p> \n<p>As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered.</p> \n<p><a href=\"https://www.schneier.com/blog/archives/2024/06/new-blog-moderation-policy.html\">Blog moderation policy.</a></p>",
+   "date_published": "2027-01-01T22:08:15+00:00",
+   "authors": [
+    {
+     "name": "Bruce Schneier"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bd2f89a3",
+   "_first_seen": "2027-01-01T22:30:18+00:00"
   }
  }
 }
