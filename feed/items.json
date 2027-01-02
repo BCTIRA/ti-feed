@@ -1,25 +1,12 @@
 {
- "updated": "2027-01-01T22:30:18+00:00",
+ "updated": "2027-01-02T02:43:02+00:00",
  "last_snapshot": {
   "item_count": 100,
   "oldest": "2026-12-31T08:59:09+00:00",
-  "newest": "2027-01-01T22:08:15+00:00",
+  "newest": "2027-01-02T02:40:46+00:00",
   "new_items": 1
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71b8994983": {
-   "title": "Eudi-Wallet D-You: Wie sich digitale Identitäten stehlen lassen",
-   "url": "https://www.golem.de/news/eudi-wallet-d-you-wie-sich-digitale-identitaeten-stehlen-lassen-2612-216754.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216754-616003-616001_rc.jpg\" width=\"416\" height=\"234\" alt=\"216754-616003-616001_rc.jpg\"> Die geplante digitale Brieftasche D-You lässt sich auch von Kriminellen übernehmen. Das ist nach Ansicht des CCC ohne großen Aufwand möglich. Ein Bericht von Friedhelm Greis (<a href=\"https://www.golem.de/specials/eudi-wallet/\">EUDI-Wallet</a>, <a href=\"https://www.golem.de/specials/datenschutz/\">Datenschutz</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216754&amp;page=1&amp;ts=1798417321\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-28T00:30:17+00:00",
-   "authors": [
-    {
-     "name": "Friedhelm Greis"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b8994983",
-   "_first_seen": "2026-12-28T00:34:39+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71b895aa92": {
    "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
    "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
@@ -6477,6 +6464,26 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bd2f89a3",
    "_first_seen": "2027-01-01T22:30:18+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bd3d5ee8": {
+   "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+   "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+   "content_html": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. \n \nThe exploit code has been codenamed d0wnp0ur, a reference to an exploit chain called sl0pra1n on which it's based. \n \nSpecifically, it leverages a working exploit for CVE-2026-132519 that was",
+   "date_published": "2027-01-02T02:40:46+00:00",
+   "attachments": [
+    {
+     "size_in_bytes": 1337,
+     "mime_type": "image/jpeg",
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEienoTZqoDvHNMTJBl2YUTBByM-WUgs8Bz8XG4m_kJRg1_u2TWpQeOj3HNiwV9WBiV9cgBBoOYnfbUdTE7vHE2usj31TlLhnphMYfNO1zgPmtsdzVCnOJ4poXbPYiJLV-n09hy1IelhtgEnKe9dYc7i67gkYApIyWauriqGKRrkFaY6FOaox62X2UFMFpgm/s1600/1000136613.jpg"
+    }
+   ],
+   "authors": [
+    {
+     "name": "info@thehackernews.com (The Hacker News)"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bd3d5ee8",
+   "_first_seen": "2027-01-02T02:43:02+00:00"
   }
  }
 }
