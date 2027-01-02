@@ -1,9 +1,9 @@
 {
- "updated": "2027-01-02T10:29:54+00:00",
+ "updated": "2027-01-02T11:07:17+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-31T10:28:01+00:00",
-  "newest": "2027-01-02T10:19:42+00:00",
+  "oldest": "2026-12-31T10:50:58+00:00",
+  "newest": "2027-01-02T11:02:58+00:00",
   "new_items": 3
  },
  "items": {
@@ -18,34 +18,6 @@
     }
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71b8c07fb7",
-   "_first_seen": "2026-12-28T11:17:50+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b8c19e9d": {
-   "title": "Playstation 5: Sonys Pläne zum KI-Training mit Nutzerdaten erregen Kritik",
-   "url": "https://www.golem.de/news/playstation-5-sonys-plaene-zum-ki-training-mit-nutzerdaten-erregen-kritik-2612-216766.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216766-616083-616081_rc.jpg\" width=\"416\" height=\"234\" alt=\"216766-616083-616081_rc.jpg\">Ob Sony auch Daten aus Offline-Spielsitzungen mit der Playstation 5 für das KI-Training nutzen will, bleibt unklar. (<a href=\"https://www.golem.de/specials/playstation-5/\">Playstation 5</a>, <a href=\"https://www.golem.de/specials/sony/\">Sony</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216766&amp;page=1&amp;ts=1798454941\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-28T10:59:46+00:00",
-   "authors": [
-    {
-     "name": "Peter Steinlechner"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b8c19e9d",
-   "_first_seen": "2026-12-28T11:17:50+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b8c2cc4b": {
-   "title": "Amazon schmeißt Fake-Rezensenten raus",
-   "url": "https://www.spiegel.de/netzwelt/amazon-schmeisst-fake-rezensenten-raus-a-2a8897f1-3e35-4311-ada0-eef83638841e#ref=rss",
-   "content_html": "Rezensionen im Internet sind essenziell für das Vertrauen zwischen Unternehmen und ihren Kunden. Doch fingierte Beurteilungen lassen diese Basis bröckeln. Amazon versucht gegenzusteuern – und kann jetzt Erfolge vermelden.",
-   "date_published": "2026-12-28T10:49:37+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://cdn.prod.www.spiegel.de/images/b662b1f9-a997-4cf3-b92e-78354d50f066_w520_r2.08_fpx33.34_fpy50.jpg"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b8c2cc4b",
    "_first_seen": "2026-12-28T11:17:50+00:00"
   },
   "http://www.inoreader.com/article/3a9c6e71b8dace25": {
@@ -6096,6 +6068,45 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bd5fbbb6",
    "_first_seen": "2027-01-02T10:29:54+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bd50fce4": {
+   "title": "Anthropic: Claude gibt Infos jahrelang an Sift weiter",
+   "url": "https://www.golem.de/news/anthropic-claude-gibt-infos-jahrelang-an-sift-weiter-2701-216865.html",
+   "content_html": "<img src=\"https://www.golem.de/2701/216865-616534-616532_rc.jpg\" width=\"416\" height=\"234\" alt=\"216865-616534-616532_rc.jpg\">2,5 Jahre lang sind Chat-Titel aus Claude-Chats an den Betrugspräventionsanbieter Sift geflossen. Anthropic bestätigt die Übermittlung und lässt nachprüfen. (<a href=\"https://www.golem.de/specials/anthropic/\">Anthropic</a>, <a href=\"https://www.golem.de/specials/ki/\">KI</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216865&amp;page=1&amp;ts=1798887541\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2027-01-02T11:02:58+00:00",
+   "authors": [
+    {
+     "name": "Andreas Donath"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bd50fce4",
+   "_first_seen": "2027-01-02T11:07:17+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bd53ab92": {
+   "title": "D-You-Wallet der Bundesregierung offiziell gestartet",
+   "url": "https://www.heise.de/news/D-You-Wallet-der-Bundesregierung-offiziell-gestartet-11574342.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "content_html": "<p><a href=\"https://www.heise.de/news/D-You-Wallet-der-Bundesregierung-offiziell-gestartet-11574342.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/6/4/6/7/dyou-600795d662255160-40cc0cfe583b7a1b.jpeg\" alt=\"App-Icon der d-you-Wallet\"></a></p><p>Die umstrittene offizielle digitale Brieftasche der Bundesregierung ist seit dem Morgen in den iOS- und Android-App Stores verfügbar.</p>",
+   "date_published": "2027-01-02T10:32:58+00:00",
+   "authors": [
+    {
+     "name": "Falk Steiner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bd53ab92",
+   "_first_seen": "2027-01-02T11:07:17+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bd53b65a": {
+   "title": "Server mit AMD Epyc 9006 Venice: Asus-Server verteilt 192 PCIe-Leitungen über Kupferkabel",
+   "url": "https://www.golem.de/news/server-mit-amd-epyc-9006-venice-asus-server-verteilt-192-pcie-leitungen-ueber-kupferkabel-2701-216869.html",
+   "content_html": "<img src=\"https://www.golem.de/2701/216869-616554-616552_rc.jpg\" width=\"416\" height=\"234\" alt=\"216869-616554-616552_rc.jpg\">Statt klassischer PCIe-Steckplätze verwendet das Asus-K16-SP8-DD32-Mainboard MCIO- und MXIO-Anschlüsse. (<a href=\"https://www.golem.de/specials/mainboard/\">Mainboard</a>, <a href=\"https://www.golem.de/specials/cpu/\">Prozessor</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216869&amp;page=1&amp;ts=1798885502\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2027-01-02T10:32:28+00:00",
+   "authors": [
+    {
+     "name": "Mike Faust"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bd53b65a",
+   "_first_seen": "2027-01-02T11:07:17+00:00"
   }
  }
 }
