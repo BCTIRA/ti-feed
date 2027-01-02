@@ -1,105 +1,12 @@
 {
- "updated": "2027-01-02T11:07:17+00:00",
+ "updated": "2027-01-02T11:59:36+00:00",
  "last_snapshot": {
   "item_count": 100,
-  "oldest": "2026-12-31T10:50:58+00:00",
-  "newest": "2027-01-02T11:02:58+00:00",
-  "new_items": 3
+  "oldest": "2026-12-31T11:01:29+00:00",
+  "newest": "2027-01-02T11:32:25+00:00",
+  "new_items": 1
  },
  "items": {
-  "http://www.inoreader.com/article/3a9c6e71b8c07fb7": {
-   "title": "iPhone Duo: Apple warnt vor Dingen, die Nutzer nicht tun sollten",
-   "url": "https://www.heise.de/news/iPhone-Duo-Apple-warnt-vor-Dingen-die-Nutzer-nicht-tun-sollten-11572279.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/iPhone-Duo-Apple-warnt-vor-Dingen-die-Nutzer-nicht-tun-sollten-11572279.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/4/2/6/sstk-4215453729-bangkok-thailand-23-oktober-2026-mehrere-neue-ap-55b62d6b7199a1ff.jpeg\" alt=\"iPhone-Duo-Geräte in einem Apple-Laden\"></a></p><p>Apples teuerstes iPhone überhaupt ist teilweise recht empfindlich. Die entsprechenden Bereiche trägt Apple in einem offiziellen Hilfsdokument zusammen.</p>",
-   "date_published": "2026-12-28T11:08:49+00:00",
-   "authors": [
-    {
-     "name": "Ben Schwan"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b8c07fb7",
-   "_first_seen": "2026-12-28T11:17:50+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b8dace25": {
-   "title": "macOS: ChatGPT-App verliert Intel-Unterstützung",
-   "url": "https://www.heise.de/news/macOS-ChatGPT-App-verliert-Intel-Unterstuetzung-11572275.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/macOS-ChatGPT-App-verliert-Intel-Unterstuetzung-11572275.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/4/2/4/shutterstock_2427127537_effekt_glitch-675c92ba8f77fb50.jpeg\" alt=\"Logo von OpenAI (mit Glitch)\"></a></p><p>Künftig können Besitzer von x86-Apple-Rechnern die Desktop-App von OpenAI nicht mehr nutzen. Doch bei dieser Abkündigung bleibt es nicht.</p>",
-   "date_published": "2026-12-28T11:56:17+00:00",
-   "authors": [
-    {
-     "name": "Ben Schwan"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b8dace25",
-   "_first_seen": "2026-12-28T12:03:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b8dbfb19": {
-   "title": "Singapur klagt früheren Nvidia-Kunden Megaspeed an",
-   "url": "https://www.heise.de/news/Singapur-klagt-frueheren-Nvidia-Kunden-Megaspeed-an-11572437.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Singapur-klagt-frueheren-Nvidia-Kunden-Megaspeed-an-11572437.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/5/0/5/Megaspeed-Logo-322fbe29ca174acb.png\" alt=\"Das Logo der Firma, das aus einem stilisierten &quot;M&quot; und dem Text &quot;Megaspeed International&quot; besteht.\"></a></p><p>Sind trotz US-Exportkontrollen leistungsstarke KI-Chips nach China gelangt? Eine Schlüsselfirma der Affäre muss sich nun in Singapur vor Gericht verantworten.</p>",
-   "date_published": "2026-12-28T11:46:28+00:00",
-   "authors": [
-    {
-     "name": "dpa"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b8dbfb19",
-   "_first_seen": "2026-12-28T12:03:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b8c46b76": {
-   "title": "Airbus files 10-year flight plan to herd 100+ SAP systems into the cloud",
-   "url": "https://www.theregister.com/databases/2026/12/28/airbus-files-10-year-flight-plan-to-herd-100-sap-systems-into-the-cloud/5315361",
-   "content_html": "Airbus has started a decade-long \"journey\" to consolidate its patchwork of SAP installations by moving to S/4HANA and the ERP vendor’s sovereign public cloud.  “Today we are running more than 100 [SAP] environments in production,” said Catherin Jestin, Airbus executive vice president of digital. She said that along with SAP “we have built together a convergence plan that is bringing us back to around 30 applications.”  The program has two components: the switch to S/4HANA, and a migration to a sovereign cloud that SAP is currently building in Waldorf, Germany.  “So we will move our environment there to have an integrated service from the software to the infrastructure, including cybersecurity, including upgrade. We have started that journey, but again, it will be a 10 year journey… we started in July.\" HR is the first department within Airbus scheduled to move to SAP’s sovereign cloud, Jestin confirmed.  Airbus currently uses multiple versions of SAP, customized to suit its business processes. Last year, Jestin told us she doubted many CIOs would have completed their S/4HANA migrations by 2030, and said Airbus intended to stop tailoring the software because doing so makes upgrades more complex. Running software in the public cloud removes technical complexity, but customers cannot carry their customizations across. Many SAP customers still run ECC 6, for which mainstream support ends at the close of next year. After that, they must pay a premium for extended support, which runs until 2030. SAP is prepared to extend support further for enterprises with a roadmap to S/4HANA in the cloud, and Airbus is one of those.  This month, SAP’s UK &amp; Ireland user group said 44 percent of respondents to its recent survey remain on ECC, while 56 percent are on S/4HANA.  Research by Freeform Dynamics previously indicated that users of SAP’s legacy wares found it challenging to build a positive case for S/4HANA. The payoff versus the difficulty of migration were the main factors. Airbus, evidently, has made its move.  ®",
-   "date_published": "2026-12-28T11:42:40+00:00",
-   "attachments": [
-    {
-     "size_in_bytes": 1337,
-     "mime_type": "image/jpeg",
-     "url": "https://image.theregister.com/?imageId=5274151&amp;width=1600"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b8c46b76",
-   "_first_seen": "2026-12-28T12:03:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b8c4bf12": {
-   "title": "Hackerangriff: Coinbase verliert 80 Millionen Dollar in Kryptowährungen",
-   "url": "https://www.golem.de/news/hackerangriff-coinbase-verliert-80-millionen-dollar-in-kryptowaehrungen-2612-216769.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216769-616091-616089_rc.jpg\" width=\"416\" height=\"234\" alt=\"216769-616091-616089_rc.jpg\">Unbekannte greifen über eine Schwachstelle auf ein Einzahlungssystem der Kryptowährungsbörse Coinbase und erbeuten Unternehmensgelder. (<a href=\"https://www.golem.de/specials/kryptowaehrung/\">Kryptowährung</a>, <a href=\"https://www.golem.de/specials/sicherheitsluecke/\">Sicherheitslücke</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216769&amp;page=1&amp;ts=1798457702\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-28T11:39:50+00:00",
-   "authors": [
-    {
-     "name": "Stefan Beiersmann"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b8c4bf12",
-   "_first_seen": "2026-12-28T12:03:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b8c7208f": {
-   "title": "Nothing Phone 3a und 4a: Nothing-Chef will mit Nutzern Ursache für nächtlichen Akkuverlust finden",
-   "url": "https://www.golem.de/news/nothing-phone-3a-und-4a-nothing-chef-will-mit-nutzern-ursache-fuer-naechtlichen-akkuverlust-finden-2612-216768.html",
-   "content_html": "<img src=\"https://www.golem.de/2612/216768-616087-616085_rc.jpg\" width=\"416\" height=\"234\" alt=\"216768-616087-616085_rc.jpg\">Betroffene Nothing-Nutzer sollen drei Nächte lang 5G, LTE und Flugmodus vergleichen. Eine Lösung steht noch aus. (<a href=\"https://www.golem.de/specials/nothing/\">Nothing</a>, <a href=\"https://www.golem.de/specials/smartphone/\">Smartphone</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216768&amp;page=1&amp;ts=1798456681\" alt=\"\" width=\"1\" height=\"1\">",
-   "date_published": "2026-12-28T11:20:01+00:00",
-   "authors": [
-    {
-     "name": "Tobias Költzsch"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b8c7208f",
-   "_first_seen": "2026-12-28T12:03:19+00:00"
-  },
-  "http://www.inoreader.com/article/3a9c6e71b8c756b7": {
-   "title": "heise-Angebot: Webinar: Der Q-Tag rückt näher – jetzt quantensicher werden!",
-   "url": "https://www.heise.de/news/Webinar-Der-Q-Tag-rueckt-naeher-jetzt-quantensicher-werden-11565984.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "content_html": "<p><a href=\"https://www.heise.de/news/Webinar-Der-Q-Tag-rueckt-naeher-jetzt-quantensicher-werden-11565984.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag\"><img src=\"https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/2/7/3/Quanten-sicher_ticker_1920x1080-c4cbe0709febb8b5.png\" alt=\"Aufmacherbild Quantensicherheits-Webinar\"></a></p><p>Krypto-Bestandsaufnahme, TLS-Dienste umstellen und Bibliotheken auf Post-Quanten-Verfahren migrieren - unser Webinar zeigt, wie Sie diese Aufgaben angehen.</p>",
-   "date_published": "2026-12-28T11:18:13+00:00",
-   "authors": [
-    {
-     "name": "Dr. Christopher Kunz"
-    }
-   ],
-   "id": "http://www.inoreader.com/article/3a9c6e71b8c756b7",
-   "_first_seen": "2026-12-28T12:03:19+00:00"
-  },
   "http://www.inoreader.com/article/3a9c6e71b8d3a156": {
    "title": "40C3: Unsichere eID-Wallets, Router-Bugs und DSGVO-Aushöhlung",
    "url": "https://www.heise.de/news/40C3-Unsichere-eID-Wallets-Router-Bugs-und-DSGVO-Aushoehlung-11572385.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -6107,6 +6014,19 @@
    ],
    "id": "http://www.inoreader.com/article/3a9c6e71bd53b65a",
    "_first_seen": "2027-01-02T11:07:17+00:00"
+  },
+  "http://www.inoreader.com/article/3a9c6e71bd56458f": {
+   "title": "Game Jam: Asmongold lobt 100.000 US-Dollar für bessere Spiele als Concord aus",
+   "url": "https://www.golem.de/news/game-jam-asmongold-lobt-100-000-us-dollar-fuer-bessere-spiele-als-concord-aus-2701-216870.html",
+   "content_html": "<img src=\"https://www.golem.de/2701/216870-616558-616556_rc.jpg\" width=\"416\" height=\"234\" alt=\"216870-616558-616556_rc.jpg\">In nur 28 Tagen sollen mit KI konkurrenzfähige Spiele entstehen. Auch der frühere Chef von Sony Online Entertainment macht mit. (<a href=\"https://www.golem.de/specials/spiele-entwicklung/\">Spiele-Entwicklung</a>, <a href=\"https://www.golem.de/specials/sony/\">Sony</a>) <img src=\"https://cpx.golem.de/cpx.php?class=17&amp;aid=216870&amp;page=1&amp;ts=1798889101\" alt=\"\" width=\"1\" height=\"1\">",
+   "date_published": "2027-01-02T11:32:25+00:00",
+   "authors": [
+    {
+     "name": "Peter Steinlechner"
+    }
+   ],
+   "id": "http://www.inoreader.com/article/3a9c6e71bd56458f",
+   "_first_seen": "2027-01-02T11:59:36+00:00"
   }
  }
 }
